@@ -85,6 +85,36 @@ docs/             診断報告・SDK選定・データパイプライン設計
 本番では、PMTiles をオブジェクトストレージ（Cloudflare R2、S3 等。HTTP Range 対応が必要）に置きます。
 タイルは OSM の派生データベースなので、**ODbL の帰属表示と share-alike 条件**が適用されます。
 
+## 企業関係の自動取得（すべて「未検証の参考情報」）
+
+| スクリプト | 内容 |
+|---|---|
+| `scripts/ingest/wikidata-relations.ts` / `wikidata-japan.ts` | Wikidata の所有者・運営者・施工者など（初期エリア／全国） |
+| `scripts/ingest/crawl-portfolios.ts` | 不動産会社・REIT の公式サイトを1社ずつ巡回し、物件一覧（物件名・所在地）を取得。robots.txt を守り1.2秒に1回、1社最大80ページ |
+| `scripts/ingest/jawiki-revenue.ts` / `wikidata-revenue.ts` / `wikidata-industry.ts` | 会社の売上高・業種（企業ボタンの並び順専用） |
+
+物件と地図の建物の照合は、所在地があれば国土地理院の住所検索→座標を含む建物、なければ全国の建物名と完全一致かつ同名1棟の場合のみ（`scripts/lib/locate.ts`）。
+
+## 自動更新
+
+`npm run update` で、企業関係の候補と会社情報を取り直し、公開データを作り直します。
+前回の全国更新から30日以上たっていれば、日本全国の OSM を最新版にダウンロードし、全国タイルと建物名索引も作り直します（`--full` で強制、`--no-full` で抑止）。
+AI は使わないので、何度実行してもトークンはかかりません。各工程の成否は `data/ingest/update-runs.json` に記録されます。
+
+週1回（日曜3:00）自動で実行するには、次のコマンドで Windows のタスクスケジューラに登録します（PC が起動している必要があります）。
+
+```bash
+schtasks /Create /SC WEEKLY /D SUN /ST 03:00 /TN re-corp-map-update /TR "C:\Users\Owner\Downloads\re-corp-map\scripts\update.cmd"
+```
+
+解除するときは次のコマンドです。
+
+```bash
+schtasks /Delete /TN re-corp-map-update /F
+```
+
+所要時間の目安：毎週の更新は約1.5〜2.5時間（Wikidata 全国 約1時間、公式サイト巡回 約20〜90分）。全国更新を含む月は、ダウンロード（2.6GB）とタイル生成で数十分増えます。
+
 ## 実データの投入手順
 
 1. **建物レコード**を `data/curated/buildings.json` に追加します。`candidate_refs` に対応するOSM地物（例：`{"source_dataset":"osm","source_feature_id":"way/123"}`）を指定し、棟の判断根拠を `identity_note` に書きます。公開するときは `record_status: "published"` にします。

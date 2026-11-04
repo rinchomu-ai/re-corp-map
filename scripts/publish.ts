@@ -138,15 +138,59 @@ for (const f of hintSources) {
         valid_to: c.valid_to,
         reference_urls: c.reference_urls,
         flags: c.review_flags,
+        source: "wikidata",
       });
       hintCount++;
     }
   }
 }
+
+// ---- 公式サイトの物件一覧（crawl-portfolios.ts で自動取得・未検証）----
+// 地図の建物と照合できたものだけ。REIT は「所有」、それ以外の会社は「公式物件一覧に掲載」として載せる。
+// 同じ建物・同じ会社が Wikidata にもあれば「Wikidataと一致」を付ける（相互確認の目安）。
+type PfCand = {
+  company_qid: string; company: string; kind: "reit" | "real_estate"; property_name: string; source_url: string;
+  osm_cid: string | null; lng: number | null; lat: number | null; review_flags: string[];
+};
+for (const c of read<{ candidates: PfCand[] }>("data/ingest/portfolio/relationship-candidates.json", { candidates: [] }).candidates) {
+  if (!c.osm_cid) continue;
+  const cid = c.osm_cid;
+  const lc = localCentroid.get(cid);
+  const h = (hints[cid] ??= {
+    building_label: c.property_name,
+    wikidata_item: "",
+    lng: lc?.[0] ?? c.lng,
+    lat: lc?.[1] ?? c.lat,
+    items: [],
+  });
+  const role = c.kind === "reit" ? "owner" : "other";
+  const key = `${role}|${c.company_qid}`;
+  const items = h.items as { key: string; company_wikidata: string; flags: string[]; reference_urls: string[]; source: string }[];
+  const fromWd = items.some((x) => x.company_wikidata === c.company_qid && x.source === "wikidata");
+  const existing = items.find((x) => x.key === key);
+  if (existing) {
+    if (!existing.reference_urls.includes(c.source_url)) existing.reference_urls.push(c.source_url);
+    if (!existing.flags.includes("公式サイトの物件一覧にも掲載")) existing.flags.push("公式サイトの物件一覧にも掲載");
+    continue;
+  }
+  items.push({
+    key,
+    role,
+    role_label: c.kind === "reit" ? "所有（REIT）" : "公式物件一覧に掲載",
+    company: c.company,
+    company_wikidata: c.company_qid,
+    valid_from: null,
+    valid_to: null,
+    reference_urls: [c.source_url],
+    flags: [...c.review_flags, ...(fromWd ? ["Wikidataと一致"] : [])],
+    source: "official_site",
+  } as never);
+  hintCount++;
+}
 // 会社の売上高（並び順専用の概算。jawiki-revenue.ts で取得）
 const size = read<{ companies: Record<string, { revenue_jpy: number }> }>("data/ingest/company-size.json", { companies: {} }).companies;
 const company_revenue = Object.fromEntries(Object.entries(size).map(([q, v]) => [q, Math.round(v.revenue_jpy / 1e6)])); // 百万円単位
-write("public/data/hints.json", { generated_at: new Date().toISOString(), status: "unverified", source: "Wikidata (CC0 1.0)", company_revenue_million_jpy: company_revenue, company_real_estate: Object.keys(read<{ real_estate: Record<string, string> }>("data/ingest/company-industry.json", { real_estate: {} }).real_estate), buildings: hints });
+write("public/data/hints.json", { generated_at: new Date().toISOString(), status: "unverified", source: "Wikidata (CC0 1.0) / 各社公式サイトの物件一覧（自動取得）", company_revenue_million_jpy: company_revenue, company_real_estate: Object.keys(read<{ real_estate: Record<string, string> }>("data/ingest/company-industry.json", { real_estate: {} }).real_estate), buildings: hints });
 
 const real = bundle("real", "data/curated");
 const demo = bundle("demo", "data/demo");

@@ -46,19 +46,23 @@ export function HintsSection({ cid, compact = false }: { cid: string | null | un
   return (
     <section className="hints" aria-label="未検証の参考情報">
       <div className="hints__head">
-        <span className="badge badge--warn">未検証</span> 参考情報（Wikidata）
+        <span className="badge badge--warn">未検証</span> 参考情報（自動取得）
       </div>
       <ul className="hints__list">
         {items.map((i) => (
           <li key={i.key}>
             <span className="hints__role">{i.role_label}</span> {i.company}
+            <span className="muted"> ・{i.source === "official_site" ? "公式サイト" : "Wikidata"}</span>
+            {i.flags.includes("Wikidataと一致") || i.flags.includes("公式サイトの物件一覧にも掲載") ? <span className="badge badge--ok">2つの情報源で一致</span> : null}
             {i.valid_to && <span className="muted">（〜{i.valid_to}）</span>}
             {!compact && (
               <span className="hints__links">
                 {" "}
-                <a href={`https://www.wikidata.org/wiki/${h.wikidata_item}`} target="_blank" rel="noreferrer noopener">
-                  Wikidata
-                </a>
+                {h.wikidata_item && (
+                  <a href={`https://www.wikidata.org/wiki/${h.wikidata_item}`} target="_blank" rel="noreferrer noopener">
+                    Wikidata
+                  </a>
+                )}
                 {i.reference_urls.map((u, n) => (
                   <a key={u} href={u} target="_blank" rel="noreferrer noopener">
                     {" "}
@@ -72,7 +76,7 @@ export function HintsSection({ cid, compact = false }: { cid: string | null | un
         {compact && h.items.length > items.length && <li className="muted">ほか{h.items.length - items.length}件</li>}
       </ul>
       <p className="hints__note">
-        Wikidata（誰でも編集できる共有データベース）から自動取得した情報です。出典確認・レビューを行っていないため、事実と異なる場合があります。
+        Wikidata（誰でも編集できる共有データベース）や各社公式サイトの物件一覧から自動取得した情報です。建物との対応付けを含め人の確認を行っていないため、事実と異なる場合があります。
       </p>
     </section>
   );
@@ -109,7 +113,7 @@ export function HintFields({ cid, skipRoles = [] }: { cid: string | null | undef
           </div>
         ))}
       </dl>
-      <p className="hints__note">「未検証」はWikidata（誰でも編集できるデータベース）由来で、出典確認・レビュー前の情報です。</p>
+      <p className="hints__note">「未検証」はWikidataや各社公式サイトから自動取得した、人の確認前の情報です。</p>
     </div>
   );
 }

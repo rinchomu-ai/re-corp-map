@@ -28,7 +28,7 @@ describe("未検証の参考情報", () => {
     );
     await waitFor(() => expect(screen.getByText("テスト社")).toBeTruthy());
     expect(screen.getByText("未検証")).toBeTruthy();
-    expect(screen.getByText(/出典確認・レビューを行っていない/)).toBeTruthy();
+    expect(screen.getByText(/人の確認を行っていない/)).toBeTruthy();
     expect(screen.getByRole("link", { name: /出典1/ }).getAttribute("href")).toBe("https://example.com/a");
   });
 
