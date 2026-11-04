@@ -30,6 +30,8 @@ npm run dev
 | `npm run build:demo` | 架空のデモデータを再生成 |
 | `npm run publish:data` | 公開ゲートを通して `public/data/` を再生成 |
 | `npm run data:all` | `build:demo` → `publish:data` |
+| `npm run tiles:japan` | 全国の建物候補タイル（PMTiles）を生成（要 Java 21+、Planetiler、日本のOSM抽出PBF。後述） |
+| `npm run tiles:stats` | 全国タイルの建物数・タップ対象数を実測し `data/reports/national-tiles-stats.json` に出力 |
 
 ## 環境変数
 
@@ -40,6 +42,8 @@ npm run dev
 | `VITE_BASEMAP_STYLE_URL` | OpenFreeMap positron | ベースマップのスタイルURL |
 | `VITE_DEFAULT_MODE` | `auto` | `auto`（公開済みの実データ関係が0件ならデモ）/ `demo` / `real` |
 | `VITE_ENABLE_GSI_GEOCODER` | `false` | `true` にすると国土地理院の住所検索を使う（入力した語が外部へ送信される） |
+| `VITE_NATIONAL_TILES_URL` | （空） | 全国の建物候補タイルのURL。例 `/tiles/japan-buildings.pmtiles`。空なら全国は「表示のみ」 |
+| `NATIONAL_TILES_DIR` | （空） | 開発・プレビューサーバーで `/tiles/` として配信するフォルダ（Range対応） |
 | `OVERPASS_URL` | overpass-api.de | 取込スクリプト用 |
 | `INGEST_USER_AGENT` | — | 取込スクリプトのUser-Agent。連絡先を含めることを推奨 |
 
@@ -59,6 +63,27 @@ data/demo/        架空のデモデータ
 data/reports/     公開を差し止めた関係とその理由（非公開）
 docs/             診断報告・SDK選定・データパイプライン設計
 ```
+
+## 全国の建物（形状のみ）
+
+全国の建物は2段構えで表示します。
+
+| 状態 | 条件 | できること |
+|---|---|---|
+| 表示のみ | `VITE_NATIONAL_TILES_URL` が空 | ベースマップ（OpenFreeMap）の建物を3D表示。同じ高さの建物が1地物に統合されているため1棟ずつは選べない |
+| 1棟ずつ選択可 | 全国タイルを生成して URL を設定 | 全国の建物を OSM ID（`way/123` 等）で識別し、タップ→ハイライト→カード→詳細ページ |
+
+すべての建物を表示しますが、**建物候補としてタップできるのは条件に合う建物だけ**です（住宅・小規模・学校・寺社などは表示のみ）。
+条件は `src/domain/candidateRules.ts` にまとめており、変更してもタイルの再生成は不要です。
+
+全国タイルの作り方（2026-11-04 実績：日本全国 2.6GB の PBF から約2分半、出力 821MB）:
+
+1. Planetiler（`planetiler.jar`、GitHub onthegomap/planetiler）と、Geofabrik の日本抽出（`japan-YYMMDD.osm.pbf`）を `../re-corp-map-work/` に置きます。
+2. `npm run tiles:japan` を実行します（パスは `package.json` で調整してください）。
+3. `.env.local` に `VITE_NATIONAL_TILES_URL=/tiles/japan-buildings.pmtiles` と `NATIONAL_TILES_DIR=../re-corp-map-work/out` を設定し、開発サーバーを再起動します。
+
+本番では、PMTiles をオブジェクトストレージ（Cloudflare R2、S3 等。HTTP Range 対応が必要）に置きます。
+タイルは OSM の派生データベースなので、**ODbL の帰属表示と share-alike 条件**が適用されます。
 
 ## 実データの投入手順
 

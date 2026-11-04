@@ -1,10 +1,21 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { loadBundle, loadCandidates, centroidOfFeature, type CandidateCollection, type DataMode } from "./data/load";
-import { FILTER_HIGHLIGHT_COLOR, NEUTRAL_VERIFIED_COLOR, SELECTED_COLOR, todayISO, UNVERIFIED_COLOR, type MapMode } from "./domain/logic";
+import {
+  DIMMED_COLOR,
+  FILTER_HIGHLIGHT_COLOR,
+  NEUTRAL_VERIFIED_COLOR,
+  NON_TARGET_COLOR,
+  SELECTED_COLOR,
+  todayISO,
+  UNVERIFIED_COLOR,
+  type MapMode,
+} from "./domain/logic";
 import type { CandidateLite } from "./domain/search";
+import { isTappableCandidate } from "./domain/candidateRules";
 import type { PublicBundle } from "./domain/types";
 import { INITIAL_VIEW } from "./domain/area";
-import { MapView, type FlyRequest } from "./map/MapView";
+import { MapView, type FlyRequest, type NationalBuilding } from "./map/MapView";
+import { NationalCard, NationalDetailPage } from "./components/National";
 import { SearchBox } from "./components/SearchBox";
 import { FilterBar } from "./components/FilterBar";
 import { BuildingCard } from "./components/BuildingCard";
@@ -15,6 +26,7 @@ import { useViewModel } from "./viewModel";
 const STYLE_URL = import.meta.env.VITE_BASEMAP_STYLE_URL || "https://tiles.openfreemap.org/styles/positron";
 const DEFAULT_MODE = (import.meta.env.VITE_DEFAULT_MODE || "auto") as "auto" | DataMode;
 const GSI_ENABLED = import.meta.env.VITE_ENABLE_GSI_GEOCODER === "true";
+const NATIONAL_TILES_URL: string | undefined = import.meta.env.VITE_NATIONAL_TILES_URL || undefined;
 
 function initialMode(): DataMode | "auto" {
   const q = new URLSearchParams(location.search).get("mode");
@@ -32,6 +44,8 @@ export default function App() {
   const [fly, setFly] = useState<FlyRequest | null>(null);
   const [legendOpen, setLegendOpen] = useState(false);
   const [mapReady, setMapReady] = useState(false);
+  const [notice, setNotice] = useState<string | null>(null);
+  const [national, setNational] = useState<NationalBuilding | null>(null);
   const route = useRoute();
   const today = useMemo(() => todayISO(), []);
 
@@ -58,12 +72,26 @@ export default function App() {
   }, [dataMode]);
 
   const vm = useViewModel(bundle, candidates, mapMode, today);
+  const excludeCids = useMemo(
+    () => (candidates ? candidates.features.map((f) => f.properties.candidate_id.replace(/^osm:/, "")) : []),
+    [candidates],
+  );
   const isDemo = dataMode === "demo";
 
   const candidateLites: CandidateLite[] = useMemo(() => {
     if (!vm) return [];
     return vm.candidates.features
-      .filter((f) => f.properties.name)
+      .filter(
+        (f) =>
+          f.properties.name &&
+          (vm.buildingByFid.has(f.properties.fid) ||
+            isTappableCandidate({
+              building: f.properties.building ?? null,
+              name: f.properties.name,
+              height: f.properties.height_m,
+              levels: f.properties.levels,
+            })),
+      )
       .map((f) => {
         const [lng, lat] = centroidOfFeature(f);
         const b = vm.buildingByFid.get(f.properties.fid);
@@ -74,7 +102,11 @@ export default function App() {
   }, [vm]);
 
   const selectFid = useCallback(
-    (fid: number | null, nearby: number[] = []) => setSelected(fid === null ? null : { fid, nearby }),
+    (fid: number | null, nearby: number[] = []) => {
+      setNotice(null);
+      setNational(null);
+      setSelected(fid === null ? null : { fid, nearby });
+    },
     [],
   );
 
@@ -84,6 +116,7 @@ export default function App() {
       if (!f) return;
       const [lng, lat] = centroidOfFeature(f);
       setFly({ lng, lat, zoom: 17.2, key: Date.now() });
+      setNational(null);
       setSelected({ fid, nearby: [] });
     },
     [vm],
@@ -110,6 +143,8 @@ export default function App() {
         <BuildingDetailPage vm={vm} id={route.id} today={today} isDemo={isDemo} />
       ) : route.page === "candidate" ? (
         <CandidateDetailPage vm={vm} fid={route.fid} today={today} isDemo={isDemo} />
+      ) : route.page === "national" ? (
+        <NationalDetailPage cid={route.cid} building={national?.cid === route.cid ? national : null} isDemo={isDemo} />
       ) : route.page === "company" ? (
         <CompanyDetailPage
           vm={vm}
@@ -138,6 +173,12 @@ export default function App() {
           candidates={candidates}
           colorByFid={vm.colorByFid}
           defaultColor={vm.defaultColor}
+          nonTargetColor={vm.matchedFids ? DIMMED_COLOR : NON_TARGET_COLOR}
+          onNotice={(msg) => {
+            setSelected(null);
+            setNational(null);
+            setNotice(msg);
+          }}
           matchedFids={vm.matchedFids}
           selectedFid={selected?.fid ?? null}
           pins={vm.pins}
@@ -146,6 +187,17 @@ export default function App() {
           extraAttribution="建物形状: © OpenStreetMap contributors (ODbL)"
           onSelect={selectFid}
           onReady={() => setMapReady(true)}
+          nationalTilesUrl={NATIONAL_TILES_URL}
+          excludeCids={excludeCids}
+          selectedNationalCid={national?.cid ?? null}
+          onNationalSelect={(b) => {
+            setSelected(null);
+            setNotice(null);
+            setNational(b);
+          }}
+          onNationalClick={() =>
+            setNotice("この地域の建物は形状の表示のみです（地図タイル由来で1棟ずつ識別できません）。建物ごとの情報は、建物候補データの整備後に表示します。")
+          }
         />
       )}
       {!mapReady && (
@@ -229,7 +281,10 @@ export default function App() {
                   <span className="swatch" style={{ background: NEUTRAL_VERIFIED_COLOR }} /> 確認済み・主たる運営会社不明
                 </li>
                 <li>
-                  <span className="swatch" style={{ background: UNVERIFIED_COLOR }} /> 企業関係未確認
+                  <span className="swatch" style={{ background: UNVERIFIED_COLOR }} /> 企業関係未確認（建物候補）
+                </li>
+                <li>
+                  <span className="swatch" style={{ background: NON_TARGET_COLOR }} /> 候補対象外（住宅・小規模等、表示のみ）
                 </li>
               </>
             ) : (
@@ -252,6 +307,17 @@ export default function App() {
         )}
       </div>
 
+      {national && !selected && !notice && route.page === "map" && (
+        <NationalCard b={national} onClose={() => setNational(null)} />
+      )}
+      {notice && !selected && route.page === "map" && (
+        <div className="notice" role="status">
+          <span>{notice}</span>
+          <button className="card__close notice__close" aria-label="閉じる" onClick={() => setNotice(null)}>
+            ×
+          </button>
+        </div>
+      )}
       {vm && selected && route.page === "map" && (
         <BuildingCard
           vm={vm}

@@ -1,0 +1,59 @@
+# 全国の建物候補タイル（PMTiles）を OSM から生成する Planetiler カスタムスキーマ
+#
+#   java -Xmx4g -jar planetiler.jar generate-custom --schema=scripts/tiles/japan-buildings.yml \
+#        --osm_path=<japan-*.osm.pbf> --output=<out>/japan-buildings.pmtiles
+#
+# 方針:
+#  - 1棟（OSM地物）＝1フィーチャー。ベースマップのような同一高さ建物の統合（merge）はしない
+#    → tile_post_process / merge_polygons は使わない
+#  - 各フィーチャーに cid（"way/123" 形式のソースID）を持たせ、地図側で promoteId して建物を識別する
+#  - 高さ・階数はソースのタグ値のみ（推定値は地図側で描画用に計算し、事実としては表示しない）
+#  - ライセンス: ODbL 1.0（© OpenStreetMap contributors）。このタイルは OSM の派生データベース
+
+schema_name: Japan building candidates
+schema_description: Individual OSM building footprints for Japan with source IDs
+attribution: <a href="https://www.openstreetmap.org/copyright" target="_blank">&copy; OpenStreetMap contributors</a>
+
+args:
+  osm_path:
+    description: Path to the Japan OSM extract
+    default: data/japan.osm.pbf
+  minzoom: 13
+  maxzoom: 14
+
+sources:
+  osm:
+    type: osm
+    local_path: '${ args.osm_path }'
+
+layers:
+  - id: building
+    features:
+      - source: osm
+        geometry: polygon
+        min_zoom: 13
+        # z13 では画面上で極小の建物を省く（z14 では全件を残す。z15以上は z14 を拡大表示）
+        min_size: 1
+        min_size_at_max_zoom: 0
+        include_when:
+          building: __any__
+        exclude_when:
+          building: ['no', 'construction', 'demolished', 'proposed']
+        attributes:
+          - key: cid
+            value: '${ feature.osm_type + "/" + string(feature.id) }'
+          - key: name
+            coalesce:
+              - tag_value: 'name:ja'
+              - tag_value: name
+          - key: height
+            tag_value: height
+            type: double
+          - key: min_height
+            tag_value: min_height
+            type: double
+          - key: levels
+            tag_value: 'building:levels'
+            type: integer
+          - key: building
+            tag_value: building

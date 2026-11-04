@@ -1,0 +1,32 @@
+{
+  "measured_at": "2026-11-04T11:25:19.073Z",
+  "file": "../re-corp-map-work/out/japan-buildings.pmtiles",
+  "seconds": 89,
+  "total": {
+    "buildings": 31037427,
+    "tappable": 1357811,
+    "named": 482416,
+    "height": 5121129,
+    "levels": 3341436,
+    "typed": 5903578,
+    "tiles": 56658
+  },
+  "area": {
+    "東京23区（概略矩形）": {
+      "buildings": 2122256,
+      "tappable": 209873
+    },
+    "大阪市（概略矩形）": {
+      "buildings": 724985,
+      "tappable": 68962
+    },
+    "札幌市中心（概略矩形）": {
+      "buildings": 308139,
+      "tappable": 10227
+    },
+    "渋谷〜原宿・表参道（初期エリア）": {
+      "buildings": 7473,
+      "tappable": 1178
+    }
+  }
+}

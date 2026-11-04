@@ -1,0 +1,97 @@
+/**
+ * 全国の建物候補（自動生成タイル由来）の概要カード・詳細ページ。
+ * 企業関係は未調査のため表示しない。値はソース（OSM）のタグのみで、推測しない。
+ */
+import type { NationalBuilding } from "../map/MapView";
+import { href } from "../router";
+import { BuildingGlyph } from "./BuildingCard";
+import { UNKNOWN } from "./info";
+
+const osmUrl = (cid: string) => `https://www.openstreetmap.org/${cid}`;
+
+export function NationalCard({ b, onClose }: { b: NationalBuilding; onClose: () => void }) {
+  const name = b.name ?? "名称未登録の建物";
+  return (
+    <section className="card" aria-label={`${name} の概要`}>
+      <div className="card__grip" aria-hidden="true" />
+      <button className="card__close" onClick={onClose} aria-label="閉じる">
+        ×
+      </button>
+      <div className="card__body">
+        <div className="card__img" aria-label="外観画像">
+          <BuildingGlyph />
+          <span>外観画像なし</span>
+        </div>
+        <div className="card__main">
+          <h2 className="card__title">
+            <a href={href.national(b.cid)}>{name}</a>
+          </h2>
+          <div className="badges">
+            <span className="badge badge--status badge--warn">企業関係未確認</span>
+          </div>
+          <dl className="kv">
+            <dt>高さ</dt>
+            <dd>{b.height !== null ? `${b.height} m（OSMのタグ）` : UNKNOWN}</dd>
+            <dt>階数</dt>
+            <dd>{b.levels !== null ? `${b.levels}階（OSMのタグ）` : UNKNOWN}</dd>
+            <dt>ソースID</dt>
+            <dd>OSM {b.cid}</dd>
+          </dl>
+        </div>
+      </div>
+      <p className="card__note">
+        全国の建物候補（出典: OpenStreetMap）を自動で地図化したものです。関係企業は未調査のため表示していません。関係が「ない」という意味ではありません。
+      </p>
+      <div className="card__actions">
+        <a className="btn btn--primary" href={href.national(b.cid)}>
+          詳細を見る
+        </a>
+      </div>
+    </section>
+  );
+}
+
+export function NationalDetailPage({ cid, building: b, isDemo }: { cid: string; building: NationalBuilding | null; isDemo: boolean }) {
+  return (
+    <div className="page" role="dialog" aria-modal="true" aria-label="建物候補の詳細">
+      <header className="page__head">
+        <a className="page__back" href={href.map()} aria-label="地図に戻る">
+          ← 地図
+        </a>
+        <h1 className="page__title">{b?.name ?? "建物候補"}</h1>
+      </header>
+      {isDemo && <div className="page__demo">デモモード中ですが、この建物候補は実際のOSMデータです（企業情報はありません）</div>}
+      <div className="page__body">
+        <p className="badge badge--status badge--warn">企業関係未確認（全国の建物候補）</p>
+        <p>
+          この建物は公開データ（OpenStreetMap）から自動取得した<strong>建物候補</strong>です。関係企業の調査・レビューは行っていないため、企業情報は表示していません。
+          企業関係が「ない」という意味ではありません。
+        </p>
+        {b ? (
+          <dl className="kv kv--wide">
+            <dt>名称</dt>
+            <dd>{b.name ?? UNKNOWN}</dd>
+            <dt>高さ</dt>
+            <dd>{b.height !== null ? `${b.height} m（OSMの高さタグ）` : UNKNOWN}</dd>
+            <dt>階数</dt>
+            <dd>{b.levels !== null ? `${b.levels}階（OSMのタグ）` : UNKNOWN}</dd>
+            <dt>種別タグ</dt>
+            <dd>{b.building ?? UNKNOWN}</dd>
+            <dt>位置</dt>
+            <dd>
+              {b.lat.toFixed(5)}, {b.lng.toFixed(5)}（タップ地点）
+            </dd>
+          </dl>
+        ) : (
+          <p className="muted">詳細は地図上で建物を選択すると表示されます。</p>
+        )}
+        <p className="muted small">
+          ソース: OpenStreetMap {cid}（© OpenStreetMap contributors, ODbL）。形状・名称・高さの精度は保証されません。1つのOSM地物が1棟に対応するとは限りません。{" "}
+          <a href={osmUrl(cid)} target="_blank" rel="noreferrer noopener">
+            OSMで見る
+          </a>
+        </p>
+      </div>
+    </div>
+  );
+}

@@ -13,9 +13,33 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
 
 maplibregl.setWorkerUrl(workerUrl);
+import { Protocol } from "pmtiles";
+let pmtilesRegistered = false;
 import type { CandidateCollection } from "../data/load";
 import { INITIAL_VIEW } from "../domain/area";
 import { SELECTED_COLOR } from "../domain/logic";
+import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
+
+const LOCAL_TAPPABLE = tappableExpression({ building: "building", name: "name", height: "height_m", levels: "levels" });
+const NATIONAL_TAPPABLE = tappableExpression();
+const NOT_TARGET_MSG = "この建物は建物候補の対象外です（住宅・小規模な建物・学校など）。形状のみ表示しています。";
+
+/** 独自GeoJSON：選択中 > 建物レコードの色 > 候補（対象）> 対象外 */
+function localColor(defaultColor: string, nonTarget: string) {
+  return [
+    "case",
+    ["boolean", ["feature-state", "selected"], false],
+    SELECTED_COLOR,
+    ["to-boolean", ["feature-state", "color"]],
+    ["feature-state", "color"],
+    LOCAL_TAPPABLE,
+    defaultColor,
+    nonTarget,
+  ];
+}
+function nationalColor(defaultColor: string, nonTarget: string) {
+  return ["case", ["boolean", ["feature-state", "selected"], false], SELECTED_COLOR, NATIONAL_TAPPABLE, defaultColor, nonTarget];
+}
 
 export interface Pin {
   fid: number;
@@ -39,6 +63,8 @@ interface Props {
   /** fid -> 色（建物レコードを持つもの） */
   colorByFid: Map<number, string>;
   defaultColor: string;
+  /** 建物候補の対象外（住宅・小規模等）の色 */
+  nonTargetColor: string;
   matchedFids: Set<number> | null;
   selectedFid: number | null;
   pins: Pin[];
@@ -47,11 +73,34 @@ interface Props {
   extraAttribution: string;
   onSelect: (fid: number | null, nearby: number[]) => void;
   onReady?: () => void;
+  /** 全国表示（個別識別なし）の建物がタップされた */
+  onNationalClick?: () => void;
+  /** 案内メッセージ（対象外の建物をタップした等） */
+  onNotice?: (msg: string) => void;
+  /** 全国の建物候補タイル（PMTiles）のURL。未設定ならベースマップの建物を表示のみ */
+  nationalTilesUrl?: string;
+  /** 全国タイルから除外するソースID（独自GeoJSON側で描画している建物） */
+  excludeCids?: string[];
+  selectedNationalCid?: string | null;
+  onNationalSelect?: (b: NationalBuilding) => void;
+}
+
+/** 全国タイル上の建物（ソースのタグ値のみ） */
+export interface NationalBuilding {
+  cid: string; // "way/123"
+  name: string | null;
+  height: number | null;
+  levels: number | null;
+  building: string | null;
+  lng: number;
+  lat: number;
 }
 
 const SRC = "bldg";
 const L_3D = "bldg-3d";
 const L_OUTLINE = "bldg-outline";
+const L_NATIONAL = "bldg-national";
+const SRC_NATIONAL = "national";
 
 export function MapView(p: Props) {
   const ref = useRef<HTMLDivElement>(null);
@@ -69,6 +118,11 @@ export function MapView(p: Props) {
   // ---- 初期化 ----
   useEffect(() => {
     if (!ref.current) return;
+    if (p.nationalTilesUrl && !pmtilesRegistered) {
+      const protocol = new Protocol();
+      maplibregl.addProtocol("pmtiles", protocol.tile);
+      pmtilesRegistered = true;
+    }
     const map = new maplibregl.Map({
       container: ref.current,
       style: p.styleUrl,
@@ -80,6 +134,7 @@ export function MapView(p: Props) {
       attributionControl: { compact: true, customAttribution: p.extraAttribution },
     });
     mapRef.current = map;
+    if (import.meta.env.DEV) (window as unknown as { __map: MLMap }).__map = map;
     map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "bottom-right");
     map.addControl(
       new maplibregl.GeolocateControl({ positionOptions: { enableHighAccuracy: true }, trackUserLocation: false }),
@@ -94,6 +149,61 @@ export function MapView(p: Props) {
       }
       map.addSource(SRC, { type: "geojson", data: latest.current.candidates as never, promoteId: "fid" });
       const firstSymbol = map.getStyle().layers?.find((l) => l.type === "symbol")?.id;
+      // 全国の建物形状（ベースマップタイル）。表示専用：同じ高さの建物が1地物に統合されているため1棟ずつは選べない。
+      // 独自データ（初期エリア）と重なる箇所は、高さを僅かに下げ同色にして独自レイヤーの内側に隠す
+      // （MapLibre の within は多角形地物に未対応のため、範囲で除外できない）。
+      const nat = latest.current.nationalTilesUrl;
+      if (nat) {
+        // 自前生成の全国建物タイル：1棟＝1フィーチャー、cid で識別
+        map.addSource(SRC_NATIONAL, {
+          type: "vector",
+          url: `pmtiles://${new URL(nat, location.href).href}`,
+          promoteId: { building: "cid" },
+          attribution: "建物形状: © OpenStreetMap contributors (ODbL)",
+        });
+        const exclude = latest.current.excludeCids ?? [];
+        map.addLayer(
+          {
+            id: L_NATIONAL,
+            type: "fill-extrusion",
+            source: SRC_NATIONAL,
+            "source-layer": "building",
+            minzoom: 13,
+            // 独自GeoJSONで描画している建物はIDで除外（match はハッシュ参照で高速）
+            ...(exclude.length ? { filter: ["match", ["get", "cid"], exclude, false, true] as never } : {}),
+            paint: {
+              "fill-extrusion-color": nationalColor(latest.current.defaultColor, latest.current.nonTargetColor) as never,
+              "fill-extrusion-height": [
+                "coalesce",
+                ["get", "height"],
+                ["*", ["get", "levels"], 3.3],
+                9,
+              ],
+              "fill-extrusion-base": ["coalesce", ["get", "min_height"], 0],
+              "fill-extrusion-opacity": 0.92,
+            },
+          },
+          firstSymbol,
+        );
+      } else if (map.getSource("openmaptiles")) {
+        map.addLayer(
+          {
+            id: L_NATIONAL,
+            type: "fill-extrusion",
+            source: "openmaptiles",
+            "source-layer": "building",
+            minzoom: 13,
+            filter: ["!=", ["get", "hide_3d"], true],
+            paint: {
+              "fill-extrusion-color": latest.current.defaultColor,
+              "fill-extrusion-height": ["*", ["coalesce", ["get", "render_height"], 6], 0.96],
+              "fill-extrusion-base": 0,
+              "fill-extrusion-opacity": 0.92,
+            },
+          },
+          firstSymbol,
+        );
+      }
       map.addLayer(
         {
           id: L_3D,
@@ -101,12 +211,7 @@ export function MapView(p: Props) {
           source: SRC,
           minzoom: 13,
           paint: {
-            "fill-extrusion-color": [
-              "case",
-              ["boolean", ["feature-state", "selected"], false],
-              SELECTED_COLOR,
-              ["coalesce", ["feature-state", "color"], latest.current.defaultColor],
-            ],
+            "fill-extrusion-color": localColor(latest.current.defaultColor, latest.current.nonTargetColor) as never,
             "fill-extrusion-height": ["get", "render_height"],
             "fill-extrusion-base": ["get", "render_min_height"],
             "fill-extrusion-opacity": 0.92,
@@ -154,8 +259,22 @@ export function MapView(p: Props) {
         ],
         { layers: [L_3D] },
       );
-      const fids = [...new Set(near.map((f) => Number(f.id)))];
-      const top = e.features?.[0]?.id;
+      const ok = (f: { id?: string | number; properties: Record<string, unknown> }) =>
+        latest.current.colorByFid.has(Number(f.id)) ||
+        isTappableCandidate({
+          building: (f.properties.building as string) ?? null,
+          name: (f.properties.name as string) ?? null,
+          height: typeof f.properties.height_m === "number" ? f.properties.height_m : null,
+          levels: typeof f.properties.levels === "number" ? f.properties.levels : null,
+        });
+      const fids = [...new Set(near.filter(ok).map((f) => Number(f.id)))];
+      const topF = e.features?.[0];
+      if (topF && !ok(topF)) {
+        onSelectRef.current(null, []);
+        latest.current.onNotice?.(NOT_TARGET_MSG);
+        return;
+      }
+      const top = topF?.id;
       // モバイルでは下部の概要カードに隠れないよう、選択地点を画面上側へ寄せる
       if (map.getContainer().clientWidth < 900)
         map.easeTo({ center: e.lngLat, offset: [0, -map.getContainer().clientHeight * 0.22], duration: 400 });
@@ -163,9 +282,35 @@ export function MapView(p: Props) {
     });
     map.on("click", (e) => {
       const hits = map.getLayer(L_3D) ? map.queryRenderedFeatures(e.point, { layers: [L_3D] }) : [];
-      if (!hits.length) onSelectRef.current(null, []);
+      if (hits.length) return;
+      onSelectRef.current(null, []);
+      const natHits = map.getLayer(L_NATIONAL) ? map.queryRenderedFeatures(e.point, { layers: [L_NATIONAL] }) : [];
+      if (!natHits.length) return;
+      if (!map.getSource(SRC_NATIONAL)) return latest.current.onNationalClick?.();
+      const f = natHits[0];
+      const pr = f.properties as Record<string, unknown>;
+      const tags = {
+        building: (pr.building as string) ?? null,
+        name: (pr.name as string) ?? null,
+        height: typeof pr.height === "number" ? pr.height : null,
+        levels: typeof pr.levels === "number" ? pr.levels : null,
+      };
+      if (!isTappableCandidate(tags)) return latest.current.onNotice?.(NOT_TARGET_MSG);
+      if (map.getContainer().clientWidth < 900)
+        map.easeTo({ center: e.lngLat, offset: [0, -map.getContainer().clientHeight * 0.22], duration: 400 });
+      latest.current.onNationalSelect?.({
+        cid: String(pr.cid),
+        name: (pr.name as string) ?? null,
+        height: typeof pr.height === "number" ? pr.height : null,
+        levels: typeof pr.levels === "number" ? pr.levels : null,
+        building: (pr.building as string) ?? null,
+        lng: e.lngLat.lng,
+        lat: e.lngLat.lat,
+      });
     });
     map.on("mouseenter", L_3D, () => (map.getCanvas().style.cursor = "pointer"));
+    map.on("mouseenter", L_NATIONAL, () => (map.getCanvas().style.cursor = "help"));
+    map.on("mouseleave", L_NATIONAL, () => (map.getCanvas().style.cursor = ""));
     map.on("mouseleave", L_3D, () => (map.getCanvas().style.cursor = ""));
 
     return () => {
@@ -183,7 +328,7 @@ export function MapView(p: Props) {
   function applyStates() {
     const map = mapRef.current;
     if (!map || !readyRef.current) return;
-    const { colorByFid, matchedFids, selectedFid, defaultColor } = latest.current;
+    const { colorByFid, matchedFids, selectedFid, defaultColor, nonTargetColor } = latest.current;
     // 色
     for (const [fid] of appliedColors.current) {
       if (!colorByFid.has(fid)) {
@@ -197,12 +342,13 @@ export function MapView(p: Props) {
         appliedColors.current.set(fid, color);
       }
     }
-    map.setPaintProperty(L_3D, "fill-extrusion-color", [
-      "case",
-      ["boolean", ["feature-state", "selected"], false],
-      SELECTED_COLOR,
-      ["coalesce", ["feature-state", "color"], defaultColor],
-    ]);
+    map.setPaintProperty(L_3D, "fill-extrusion-color", localColor(defaultColor, nonTargetColor) as never);
+    if (map.getLayer(L_NATIONAL))
+      map.setPaintProperty(
+        L_NATIONAL,
+        "fill-extrusion-color",
+        (map.getSource(SRC_NATIONAL) ? nationalColor(defaultColor, nonTargetColor) : defaultColor) as never,
+      );
     // フィルター該当
     const nextMatch = matchedFids ?? new Set<number>();
     for (const fid of appliedMatch.current)
@@ -248,8 +394,20 @@ export function MapView(p: Props) {
     });
   }
 
-  useEffect(applyStates, [p.colorByFid, p.matchedFids, p.selectedFid, p.defaultColor]);
+  useEffect(applyStates, [p.colorByFid, p.matchedFids, p.selectedFid, p.defaultColor, p.nonTargetColor]);
   useEffect(applyPoi, [p.hidePoiLabels]);
+
+  const appliedNatSel = useRef<string | null>(null);
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !readyRef.current || !map.getSource(SRC_NATIONAL)) return;
+    const next = p.selectedNationalCid ?? null;
+    if (appliedNatSel.current === next) return;
+    if (appliedNatSel.current)
+      map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: appliedNatSel.current }, { selected: false });
+    if (next) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: next }, { selected: true });
+    appliedNatSel.current = next;
+  }, [p.selectedNationalCid]);
   useEffect(applyPins, [p.pins, p.selectedFid]);
 
   useEffect(() => {

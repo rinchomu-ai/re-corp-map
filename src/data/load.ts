@@ -13,6 +13,7 @@ export interface CandidateFeature {
     address: string | null;
     height_m: number | null;
     levels: number | null;
+    building?: string | null;
     coverage_status: string;
     dup: string | null;
     render_height: number;

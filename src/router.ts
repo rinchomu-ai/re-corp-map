@@ -5,11 +5,14 @@ export type Route =
   | { page: "building"; id: string }
   | { page: "candidate"; fid: number }
   | { page: "company"; id: string }
+  | { page: "national"; cid: string }
   | { page: "about" };
 
 export function parseHash(hash: string): Route {
   const h = hash.replace(/^#\/?/, "");
-  const [kind, raw] = h.split("/");
+  const [kind, raw, rest] = h.split("/");
+  if (kind === "osm" && (raw === "way" || raw === "relation") && rest && /^\d+$/.test(rest))
+    return { page: "national", cid: `${raw}/${rest}` };
   const id = raw ? decodeURIComponent(raw) : "";
   if (kind === "building" && id) return { page: "building", id };
   if (kind === "candidate" && id && Number.isFinite(Number(id))) return { page: "candidate", fid: Number(id) };
@@ -23,6 +26,7 @@ export const href = {
   building: (id: string) => `#/building/${encodeURIComponent(id)}`,
   candidate: (fid: number) => `#/candidate/${fid}`,
   company: (id: string) => `#/company/${encodeURIComponent(id)}`,
+  national: (cid: string) => `#/osm/${cid}`,
   about: () => "#/about",
 };
 

@@ -14,14 +14,18 @@
     "ingest:plateau-catalog": "tsx scripts/ingest/run.ts plateau-catalog",
     "build:demo": "tsx scripts/build-demo.ts",
     "publish:data": "tsx scripts/publish.ts",
-    "data:all": "npm run build:demo && npm run publish:data"
+    "data:all": "npm run build:demo && npm run publish:data",
+    "tiles:japan": "java -Xmx4g -jar ../re-corp-map-work/tools/planetiler.jar generate-custom --schema=scripts/tiles/japan-buildings.yml --osm_path=../re-corp-map-work/osm/japan-261103.osm.pbf --output=../re-corp-map-work/out/japan-buildings.pmtiles --tmpdir=../re-corp-map-work/tmp --nodemap-storage=mmap --force",
+    "tiles:stats": "tsx scripts/tiles/stats.ts ../re-corp-map-work/out/japan-buildings.pmtiles"
   },
   "dependencies": {
     "maplibre-gl": "^6.16.0",
+    "pmtiles": "^4.5.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@mapbox/vector-tile": "^2.0.5",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.8",
     "@turf/turf": "^7.4.0",
@@ -30,6 +34,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.2.1",
     "jsdom": "^30.1.3",
+    "pbf": "^4.0.2",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vite": "^8.3.5",

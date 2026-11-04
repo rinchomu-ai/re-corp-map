@@ -47,6 +47,7 @@ const features = candidates.map((c, i) => {
       address: c.address,
       height_m: c.height_m, // ソースに値がある場合のみ（表示可）
       levels: c.levels,
+      building: c.building_type,
       coverage_status: c.coverage_status,
       dup: c.duplicate_cluster_id,
       render_height: r1(render_height),
