@@ -137,7 +137,7 @@ describe("企業ボタンの並び順", () => {
     render(
       <FilterBar
         companies={[mk("x", "小さい社", 100), mk("y", "大きい社", 9000), mk("z", "不明社", null)]}
-        companyCounts={new Map([["x", 50], ["y", 1], ["z", 99]])}
+        companyCounts={new Map([["x", 50], ["y", 3], ["z", 99]])}
         gcCompanies={[]}
         gcCounts={new Map()}
         mode={{ kind: "normal" }}
@@ -157,7 +157,7 @@ describe("不動産会社タブの並び順", () => {
     render(
       <FilterBar
         companies={[mk("t", "自動車社", 900000, false), mk("m", "不動産M", 20000, true), mk("s", "地所S", 50000, true)]}
-        companyCounts={new Map([["t", 1], ["m", 5], ["s", 3]])}
+        companyCounts={new Map([["t", 3], ["m", 5], ["s", 3]])}
         gcCompanies={[]}
         gcCounts={new Map()}
         mode={{ kind: "normal" }}
@@ -169,5 +169,24 @@ describe("不動産会社タブの並び順", () => {
     const idx = (n: string) => names.findIndex((t) => t.startsWith(n));
     expect(idx("地所S")).toBeLessThan(idx("不動産M"));
     expect(idx("不動産M")).toBeLessThan(idx("自動車社"));
+  });
+});
+
+describe("未検証の会社のボタン", () => {
+  it("関係建物が3棟未満の未検証の会社はボタンに出さない", () => {
+    const mk = (id: string, name: string) => ({ ...company(id, null, { name }), is_unverified: true, revenue: null });
+    render(
+      <FilterBar
+        companies={[mk("a", "多い社"), mk("b", "少ない社")]}
+        companyCounts={new Map([["a", 3], ["b", 2]])}
+        gcCompanies={[]}
+        gcCounts={new Map()}
+        mode={{ kind: "normal" }}
+        matchedCount={null}
+        onChange={() => {}}
+      />,
+    );
+    expect(screen.queryByRole("button", { name: /多い社/ })).toBeTruthy();
+    expect(screen.queryByRole("button", { name: /少ない社/ })).toBeNull();
   });
 });

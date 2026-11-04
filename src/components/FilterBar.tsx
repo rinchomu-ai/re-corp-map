@@ -6,6 +6,8 @@ import { availableGroups, isGroupOn, toggleGroup } from "../domain/roleGroups";
 type ChipCompany = Company & { is_unverified?: boolean; revenue?: number | null; is_real_estate?: boolean };
 type Tab = "estate" | "gc";
 const MAX_CHIPS = 40;
+/** 未検証の会社は、関係建物がこの数以上のときだけボタンに出す（それ以外は検索から選べる） */
+const MIN_BUILDINGS_UNVERIFIED = 3;
 
 interface Props {
   companies: ChipCompany[];
@@ -54,8 +56,9 @@ export function FilterBar({
     (b.revenue ?? -1) - (a.revenue ?? -1) ||
     (counts.get(b.company_id) ?? 0) - (counts.get(a.company_id) ?? 0);
 
-  const estate = companies.filter((c) => !isGc(c) && (companyCounts.get(c.company_id) ?? 0) > 0).sort(sortBy(companyCounts, true));
-  const gcs = gcCompanies.filter((c) => (gcCounts.get(c.company_id) ?? 0) > 0).sort(sortBy(gcCounts));
+  const enough = (c: ChipCompany, counts: Map<string, number>) => (counts.get(c.company_id) ?? 0) >= (c.is_unverified ? MIN_BUILDINGS_UNVERIFIED : 1);
+  const estate = companies.filter((c) => !isGc(c) && enough(c, companyCounts)).sort(sortBy(companyCounts, true));
+  const gcs = gcCompanies.filter((c) => enough(c, gcCounts)).sort(sortBy(gcCounts));
   const list = (tab === "estate" ? estate : gcs).slice(0, MAX_CHIPS);
   const counts = tab === "estate" ? companyCounts : gcCounts;
 

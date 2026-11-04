@@ -16,7 +16,7 @@ export interface HintItem {
   reference_urls: string[];
   flags: string[];
   /** 情報源：wikidata / official_site（公式サイトの物件一覧） */
-  source?: "wikidata" | "official_site";
+  source?: "wikidata" | "official_site" | "jawiki" | "osm";
 }
 export interface HintBuilding {
   building_label: string;

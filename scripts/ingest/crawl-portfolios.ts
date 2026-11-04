@@ -16,6 +16,7 @@ import { join } from "node:path";
 import { parse, type HTMLElement } from "node-html-parser";
 import { qid, sparql } from "../lib/wikidata";
 import { Geocoder, nameSimilarity, normName, TileLocator } from "../lib/locate";
+import { readXlsx } from "../lib/xlsx";
 
 const ROOT = join(import.meta.dirname, "..", "..");
 const OUT = join(ROOT, "data/ingest/portfolio");
@@ -137,14 +138,34 @@ async function get(url: URL): Promise<string | null> {
   }
 }
 
+/** Excel 等のバイナリ取得（10MB まで） */
+async function getBinary(url: URL): Promise<Buffer | null> {
+  if (!(await allowed(url))) return null;
+  const wait = lastFetch + DELAY_MS - Date.now();
+  if (wait > 0) await new Promise((r) => setTimeout(r, wait));
+  lastFetch = Date.now();
+  try {
+    const r = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow", signal: AbortSignal.timeout(30_000) });
+    if (!r.ok || Number(r.headers.get("content-length") ?? 0) > 10e6) return null;
+    const b = Buffer.from(await r.arrayBuffer());
+    return b.length > 10e6 ? null : b;
+  } catch {
+    return null;
+  }
+}
+
 // ---------- 表の読み取り ----------
 const text = (e: HTMLElement) => e.text.replace(/\s+/g, " ").trim();
 
 export function extractFromHtml(html: string): { name: string; address: string | null }[] {
   const doc = parse(html);
+  return extractFromTables(doc.querySelectorAll("table").map((table) => table.querySelectorAll("tr").map((tr) => tr.querySelectorAll("th,td").map(text))));
+}
+
+/** 表（行×セル）の集まりから物件名・所在地を取り出す。HTML の表と Excel のシートで共通 */
+export function extractFromTables(tables: string[][][]): { name: string; address: string | null }[] {
   const out: { name: string; address: string | null }[] = [];
-  for (const table of doc.querySelectorAll("table")) {
-    const rows = table.querySelectorAll("tr").map((tr) => tr.querySelectorAll("th,td").map(text));
+  for (const rows of tables) {
     // (a) 一覧表：見出し行に「物件名」「所在地」
     const hi = rows.findIndex((r) => r.some((c) => NAME_HEAD.test(c)) && r.some((c) => ADDR_HEAD.test(c)));
     if (hi >= 0) {
@@ -189,8 +210,10 @@ export function candidateLinks(html: string, base: URL, scopePrefix: string | nu
       continue;
     }
     if (!/^https?:$/.test(u.protocol) || u.host.replace(/^www\./, "") !== base.host.replace(/^www\./, "")) continue;
-    if (/\.(pdf|xlsx?|zip|jpg|png)$/i.test(u.pathname) || SKIP_PATH.test(u.pathname)) continue;
+    if (/\.(pdf|xls|zip|jpg|png)$/i.test(u.pathname) || SKIP_PATH.test(u.pathname)) continue;
     u.hash = "";
+    // Excel は物件一覧らしいものだけ（リンク文字かファイル名に「物件」「ポートフォリオ」等）
+    if (/\.xlsx$/i.test(u.pathname) && !(LINK_WORDS.test(text(a)) || /物件|portfolio|property|list/i.test(decodeURIComponent(u.pathname)))) continue;
     const hit = LINK_WORDS.test(text(a)) || LINK_WORDS.test(u.pathname);
     const inScope = scopePrefix !== null && u.pathname.startsWith(scopePrefix) && u.pathname !== scopePrefix;
     if (hit || inScope) urls.push(u);
@@ -214,6 +237,18 @@ async function crawl(c: Company): Promise<PropertyRecord[]> {
     const key = url.href.replace(/\/$/, "");
     if (seen.has(key)) continue;
     seen.add(key);
+    if (/\.xlsx$/i.test(url.pathname)) {
+      const bin = await getBinary(url);
+      if (process.env.CRAWL_DEBUG) console.error(`    ${bin ? "XL " : "-- "}${url.href}`);
+      if (!bin) continue;
+      try {
+        for (const r of extractFromTables(readXlsx(bin)))
+          recs.push({ company_qid: c.qid, company: c.name, kind: c.kind, property_name: r.name, address: r.address, source_url: url.href, fetched_at: now });
+      } catch {
+        /* 壊れた・想定外のファイルは飛ばす */
+      }
+      continue;
+    }
     const html = await get(url);
     if (process.env.CRAWL_DEBUG) console.error(`    ${html ? "OK " : "-- "}${url.href}`);
     if (!html) continue;

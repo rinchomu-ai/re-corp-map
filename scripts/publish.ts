@@ -9,6 +9,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { BuildingCandidate } from "./lib/candidate";
+import { nameSimilarity } from "./lib/locate";
 import { applyPublishGate, type BundleMode } from "../src/domain/publish";
 import type { Building, BuildingImage, Company, Evidence, Facility, PublicBundle, Relationship } from "../src/domain/types";
 
@@ -104,7 +105,7 @@ function bundle(mode: BundleMode, dir: string): PublicBundle {
 type WdCand = {
   wikidata_item: string; building_label: string; osm_candidates: string[]; osm_match: string; role: string;
   property_label: string; company_label: string; company_wikidata: string; valid_from: string | null; valid_to: string | null;
-  reference_urls: string[]; review_flags: string[]; coord: string | null;
+  reference_urls: string[]; review_flags: string[]; coord: string | null; osm_names?: (string | null)[];
 };
 const localCentroid = new Map(candidates.map((c) => [c.source_feature_id, c.centroid]));
 const hintSources = ["data/ingest/wikidata/relationship-candidates.json", "data/ingest/wikidata/japan-relationship-candidates.json"];
@@ -112,7 +113,13 @@ const hints: Record<string, { building_label: string; wikidata_item: string; lng
 let hintCount = 0;
 for (const f of hintSources) {
   for (const c of read<{ candidates: WdCand[] }>(f, { candidates: [] }).candidates) {
-    if (c.osm_match !== "osm_wikidata_tag" || c.role === "other") continue;
+    if (c.role === "other") continue;
+    // 座標だけの対応付けはテナント・駅などの取り違えが多いので、建物名も一致する場合だけ採用
+    const coordOk =
+      c.osm_match === "coordinate_in_footprint" &&
+      !c.review_flags.some((f) => f.includes("解体")) &&
+      nameSimilarity(c.building_label, c.osm_names?.[0] ?? null) >= 0.6;
+    if (c.osm_match !== "osm_wikidata_tag" && !coordOk) continue;
     for (const oc of c.osm_candidates) {
       const cid = oc.replace(/^osm:/, "");
       // ピン位置：初期エリアは OSM 形状の代表点、それ以外は Wikidata の座標
@@ -142,6 +149,81 @@ for (const f of hintSources) {
       });
       hintCount++;
     }
+  }
+}
+
+// ---- 日本語版ウィキペディアの建物記事（jawiki-buildings.ts で自動取得・未検証）----
+// 建物名が地図と食い違うもの・位置が建物の外のものは載せない（取り違えを避ける）
+type JwBuilding = {
+  title: string; url: string; wikidata_item: string | null; lng: number | null; lat: number | null; osm_cid: string | null;
+  relations: { role: string; label: string; company: string; company_id: string; jv: string | null }[]; review_flags: string[];
+};
+for (const b of read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/building-relations.json", { buildings: [] }).buildings) {
+  if (!b.osm_cid || b.review_flags.some((f) => /一致しない|建物の外/.test(f))) continue;
+  const cid = b.osm_cid;
+  const lc = localCentroid.get(cid);
+  const h = (hints[cid] ??= { building_label: b.title.replace(/\s*\(.*\)$/, ""), wikidata_item: b.wikidata_item ?? "", lng: lc?.[0] ?? b.lng, lat: lc?.[1] ?? b.lat, items: [] });
+  const items = h.items as { key: string; company_wikidata: string; flags: string[]; reference_urls: string[]; source: string }[];
+  for (const r of b.relations) {
+    const qid = r.company_id.replace(/^jw:/, "jw:");
+    const key = `${r.role}|${qid}`;
+    const existing = items.find((x) => x.key === key);
+    if (existing) {
+      if (!existing.reference_urls.includes(b.url)) existing.reference_urls.push(b.url);
+      if (!existing.flags.includes("ウィキペディアにも記載")) existing.flags.push("ウィキペディアにも記載");
+      continue;
+    }
+    items.push({
+      key,
+      role: r.role,
+      role_label: r.label,
+      company: r.company,
+      company_wikidata: qid,
+      valid_from: null,
+      valid_to: null,
+      reference_urls: [b.url],
+      flags: [...b.review_flags, ...(r.jv ? [`JV：${r.jv}`] : [])],
+      source: "jawiki",
+    } as never);
+    hintCount++;
+  }
+}
+
+// ---- OSM の operator / owner タグ（osm-operators.ts で抽出・未検証、ODbL）----
+// 店舗・郵便局・交番など「建物の中の施設の運営者」になりやすいものは除き、名前のある建物だけ載せる
+type OsmTag = { cid: string; name: string | null; operator: string | null; operator_wikidata: string | null; owner: string | null; lng: number; lat: number };
+const FACILITY_NAME = /(店|局|交番|駐在所|出張所|営業所|支店|支所|センター|ステーション|SS|サービスエリア)$/;
+const NOT_COMPANY = /^(管理組合|自治会|町内会|個人|private|不明)$/i;
+for (const t of read<{ buildings: OsmTag[] }>("data/ingest/osm-tags/relations.json", { buildings: [] }).buildings) {
+  if (!t.name || FACILITY_NAME.test(t.name)) continue;
+  const lc = localCentroid.get(t.cid);
+  for (const [role, label, company, qid] of [
+    ["operator", "運営者", t.operator, t.operator_wikidata],
+    ["owner", "所有者", t.owner, null],
+  ] as const) {
+    if (!company || NOT_COMPANY.test(company.trim())) continue;
+    const h = (hints[t.cid] ??= { building_label: t.name, wikidata_item: "", lng: lc?.[0] ?? t.lng, lat: lc?.[1] ?? t.lat, items: [] });
+    const id = qid ?? `osm:${company.trim()}`;
+    const key = `${role}|${id}`;
+    const items = h.items as { key: string; flags: string[]; source: string }[];
+    const existing = items.find((x) => x.key === key);
+    if (existing) {
+      if (!existing.flags.includes("OSMのタグにも記載")) existing.flags.push("OSMのタグにも記載");
+      continue;
+    }
+    items.push({
+      key,
+      role,
+      role_label: label,
+      company: company.trim(),
+      company_wikidata: id,
+      valid_from: null,
+      valid_to: null,
+      reference_urls: [`https://www.openstreetmap.org/${t.cid}`],
+      flags: ["OSMのタグ（地図の有志編集者が記録）。建物内の施設の運営者の場合あり"],
+      source: "osm",
+    } as never);
+    hintCount++;
   }
 }
 

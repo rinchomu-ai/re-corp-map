@@ -60,3 +60,10 @@ layers:
           # 企業関係候補（Wikidata）との対応付け用
           - key: wikidata
             tag_value: wikidata
+          # OSM に記録された運営者・所有者（建物単位の関係の候補。テナントの brand は使わない）
+          - key: operator
+            tag_value: operator
+          - key: operator_wikidata
+            tag_value: 'operator:wikidata'
+          - key: owner
+            tag_value: owner

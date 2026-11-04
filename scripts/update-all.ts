@@ -105,6 +105,7 @@ async function main() {
       }
       run("建物名索引の作成", "npx", ["tsx", "scripts/tiles/name-index.ts", TILES, NAME_INDEX], { needs: ["全国タイルの生成"] });
       run("全国の建物数の集計", "npx", ["tsx", "scripts/tiles/stats.ts", TILES], { needs: ["全国タイルの生成"] });
+      run("OSMの運営者・所有者タグ", "npx", ["tsx", "scripts/tiles/osm-operators.ts", TILES], { needs: ["全国タイルの生成"] });
     } else if (!existsSync(PLANETILER)) steps.push({ name: "全国タイルの生成", status: "skipped", seconds: 0, detail: "planetiler.jar がない" });
     run("初期エリアのOSM取得", "npx", ["tsx", "scripts/ingest/run.ts", "osm"]);
   }
@@ -117,6 +118,7 @@ async function main() {
   run("会社の売上高（ウィキペディア）", "npx", ["tsx", "scripts/ingest/jawiki-revenue.ts"]);
   run("会社の業種", "npx", ["tsx", "scripts/ingest/wikidata-industry.ts"]);
   run("公式サイトの物件一覧", "npx", ["tsx", "scripts/ingest/crawl-portfolios.ts"]);
+  run("ウィキペディアの建物記事", "npx", ["tsx", "scripts/ingest/jawiki-buildings.ts"]);
   run("公開データ", "npx", ["tsx", "scripts/publish.ts"]);
 
   const runs = existsSync(RUNS) ? JSON.parse(readFileSync(RUNS, "utf8")) : [];

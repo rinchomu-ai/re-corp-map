@@ -52,8 +52,8 @@ export function HintsSection({ cid, compact = false }: { cid: string | null | un
         {items.map((i) => (
           <li key={i.key}>
             <span className="hints__role">{i.role_label}</span> {i.company}
-            <span className="muted"> ・{i.source === "official_site" ? "公式サイト" : "Wikidata"}</span>
-            {i.flags.includes("Wikidataと一致") || i.flags.includes("公式サイトの物件一覧にも掲載") ? <span className="badge badge--ok">2つの情報源で一致</span> : null}
+            <span className="muted"> ・{i.source === "official_site" ? "公式サイト" : i.source === "jawiki" ? "ウィキペディア" : i.source === "osm" ? "OSM" : "Wikidata"}</span>
+            {i.flags.some((f) => f === "Wikidataと一致" || f === "公式サイトの物件一覧にも掲載" || f === "ウィキペディアにも記載" || f === "OSMのタグにも記載") ? <span className="badge badge--ok">2つの情報源で一致</span> : null}
             {i.valid_to && <span className="muted">（〜{i.valid_to}）</span>}
             {!compact && (
               <span className="hints__links">
@@ -76,7 +76,7 @@ export function HintsSection({ cid, compact = false }: { cid: string | null | un
         {compact && h.items.length > items.length && <li className="muted">ほか{h.items.length - items.length}件</li>}
       </ul>
       <p className="hints__note">
-        Wikidata（誰でも編集できる共有データベース）や各社公式サイトの物件一覧から自動取得した情報です。建物との対応付けを含め人の確認を行っていないため、事実と異なる場合があります。
+        Wikidata・ウィキペディア（誰でも編集できる百科事典・データベース）や各社公式サイトの物件一覧から自動取得した情報です。建物との対応付けを含め人の確認を行っていないため、事実と異なる場合があります。
       </p>
     </section>
   );
@@ -113,7 +113,7 @@ export function HintFields({ cid, skipRoles = [] }: { cid: string | null | undef
           </div>
         ))}
       </dl>
-      <p className="hints__note">「未検証」はWikidataや各社公式サイトから自動取得した、人の確認前の情報です。</p>
+      <p className="hints__note">「未検証」はWikidata・ウィキペディア・各社公式サイトから自動取得した、人の確認前の情報です。</p>
     </div>
   );
 }

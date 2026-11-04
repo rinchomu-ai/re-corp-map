@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-04T14:16:08.822Z",
+ "updated_at": "2026-11-04T14:47:41.732Z",
  "per_company": [
   {
    "qid": "Q117073993",
@@ -71,7 +71,7 @@
    "qid": "Q11592154",
    "name": "福岡リート",
    "site": "http://www.fukuoka-reit.jp/index.php",
-   "properties": 0
+   "properties": 7
   },
   {
    "qid": "Q18337039",
@@ -358,13 +358,76 @@
  ],
  "records": [
   {
+   "company_qid": "Q11592154",
+   "company": "福岡リート",
+   "kind": "reit",
+   "property_name": "商業施設ショウギョウシセツ",
+   "address": null,
+   "source_url": "http://www.fukuoka-reit.jp/file/portfolio_rate-753fdd154ec63ebc75e4168bd0808653ec01d225.xlsx",
+   "fetched_at": "2026-11-04T14:31:23.055Z"
+  },
+  {
+   "company_qid": "Q11592154",
+   "company": "福岡リート",
+   "kind": "reit",
+   "property_name": "オフィスビル",
+   "address": null,
+   "source_url": "http://www.fukuoka-reit.jp/file/portfolio_rate-753fdd154ec63ebc75e4168bd0808653ec01d225.xlsx",
+   "fetched_at": "2026-11-04T14:31:23.055Z"
+  },
+  {
+   "company_qid": "Q11592154",
+   "company": "福岡リート",
+   "kind": "reit",
+   "property_name": "その他タ",
+   "address": null,
+   "source_url": "http://www.fukuoka-reit.jp/file/portfolio_rate-753fdd154ec63ebc75e4168bd0808653ec01d225.xlsx",
+   "fetched_at": "2026-11-04T14:31:23.055Z"
+  },
+  {
+   "company_qid": "Q11592154",
+   "company": "福岡リート",
+   "kind": "reit",
+   "property_name": "加重平均カジュウヘイキン",
+   "address": null,
+   "source_url": "http://www.fukuoka-reit.jp/file/portfolio_rate-753fdd154ec63ebc75e4168bd0808653ec01d225.xlsx",
+   "fetched_at": "2026-11-04T14:31:23.055Z"
+  },
+  {
+   "company_qid": "Q11592154",
+   "company": "福岡リート",
+   "kind": "reit",
+   "property_name": "期中平均稼働率キチュウヘイキンカドウリツ",
+   "address": null,
+   "source_url": "http://www.fukuoka-reit.jp/file/portfolio_rate-753fdd154ec63ebc75e4168bd0808653ec01d225.xlsx",
+   "fetched_at": "2026-11-04T14:31:23.055Z"
+  },
+  {
+   "company_qid": "Q11592154",
+   "company": "福岡リート",
+   "kind": "reit",
+   "property_name": "各月末時点での数値です。カクゲツマツジテンスウチ",
+   "address": null,
+   "source_url": "http://www.fukuoka-reit.jp/file/portfolio_rate-753fdd154ec63ebc75e4168bd0808653ec01d225.xlsx",
+   "fetched_at": "2026-11-04T14:31:23.055Z"
+  },
+  {
+   "company_qid": "Q11592154",
+   "company": "福岡リート",
+   "kind": "reit",
+   "property_name": "最新月は速報値のため、稼働率が確定後、変更となる場合があります。サイシンヅキソクホウチカドウリツカクテイゴヘンコウバアイ",
+   "address": null,
+   "source_url": "http://www.fukuoka-reit.jp/file/portfolio_rate-753fdd154ec63ebc75e4168bd0808653ec01d225.xlsx",
+   "fetched_at": "2026-11-04T14:31:23.055Z"
+  },
+  {
    "company_qid": "Q18337039",
    "company": "ジャパン・ホテル・リート投資法人",
    "kind": "reit",
    "property_name": "the b 八王子",
    "address": "東京都八王子市",
    "source_url": "http://www.jhrth.co.jp/ja/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:01:08.777Z"
+   "fetched_at": "2026-11-04T14:31:38.499Z"
   },
   {
    "company_qid": "Q27017042",
@@ -373,7 +436,7 @@
    "property_name": "年 8月",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -382,7 +445,7 @@
    "property_name": "H-1",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -391,7 +454,7 @@
    "property_name": "H-2",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -400,7 +463,7 @@
    "property_name": "H-3",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -409,7 +472,7 @@
    "property_name": "H-4",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -418,7 +481,7 @@
    "property_name": "H-5",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -427,7 +490,7 @@
    "property_name": "H-6",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -436,7 +499,7 @@
    "property_name": "H-7",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -445,7 +508,7 @@
    "property_name": "S-1",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -454,7 +517,7 @@
    "property_name": "S-2",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -463,7 +526,7 @@
    "property_name": "S-3",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -472,7 +535,7 @@
    "property_name": "S-4",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -481,7 +544,7 @@
    "property_name": "S-5",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -490,7 +553,7 @@
    "property_name": "S-6",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -499,7 +562,7 @@
    "property_name": "S-8",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -508,7 +571,7 @@
    "property_name": "S-12",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -517,7 +580,7 @@
    "property_name": "S-14",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -526,7 +589,7 @@
    "property_name": "年 2月",
    "address": null,
    "source_url": "https://nhr-reit.com/ja/portfolio/result.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q27017042",
@@ -535,7 +598,7 @@
    "property_name": "大江戸温泉物語 Premium 伊勢志摩",
    "address": "三重県志摩市",
    "source_url": "https://nhr-reit.com/ja/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:10.311Z"
+   "fetched_at": "2026-11-04T14:32:41.035Z"
   },
   {
    "company_qid": "Q28685083",
@@ -544,7 +607,7 @@
    "property_name": "新宿三井ビルディング",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -553,7 +616,7 @@
    "property_name": "飯田橋グラン・ブルーム",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -562,7 +625,7 @@
    "property_name": "六本木ティーキューブ",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -571,7 +634,7 @@
    "property_name": "西新宿三井ビルディング",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -580,7 +643,7 @@
    "property_name": "セレスティン芝三井ビルディング",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -589,7 +652,7 @@
    "property_name": "NBF品川タワー",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -598,7 +661,7 @@
    "property_name": "日本橋本町M-SQUARE",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -607,7 +670,7 @@
    "property_name": "NBFプラチナタワー",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -616,7 +679,7 @@
    "property_name": "NBFコモディオ汐留",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -625,7 +688,7 @@
    "property_name": "G-BASE田町",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -634,7 +697,7 @@
    "property_name": "虎ノ門琴平タワー",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -643,7 +706,7 @@
    "property_name": "NBF渋谷ガーデンフロント",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -652,7 +715,7 @@
    "property_name": "NBF銀座通りビル",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -661,7 +724,7 @@
    "property_name": "新宿三井ビルディング二号館",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -670,7 +733,7 @@
    "property_name": "興和西新橋ビルB棟",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -679,7 +742,7 @@
    "property_name": "リバーシティM-SQUARE",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -688,7 +751,7 @@
    "property_name": "新橋M-SQUARE",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -697,7 +760,7 @@
    "property_name": "NBF虎ノ門ビル（底地）",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -706,7 +769,7 @@
    "property_name": "グラントウキョウサウスタワー",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -715,7 +778,7 @@
    "property_name": "NBF ALLIANCE",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -724,7 +787,7 @@
    "property_name": "四谷メディカルビル",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -733,7 +796,7 @@
    "property_name": "NBF渋谷イースト",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -742,7 +805,7 @@
    "property_name": "NBF高輪ビル",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -751,7 +814,7 @@
    "property_name": "NBF赤坂山王スクエア",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -760,7 +823,7 @@
    "property_name": "ＮＢＦ神田須田町ビル",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -769,7 +832,7 @@
    "property_name": "NBF小川町ビルディング",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -778,7 +841,7 @@
    "property_name": "NBF東銀座スクエア",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -787,7 +850,7 @@
    "property_name": "日本橋兜町M-SQUARE",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -796,7 +859,7 @@
    "property_name": "NBF八丁堀テラス",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -805,7 +868,7 @@
    "property_name": "龍角散ビル",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -814,7 +877,7 @@
    "property_name": "神宮前M-SQUARE",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -823,7 +886,7 @@
    "property_name": "豊洲ベイサイドクロスタワー",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -832,7 +895,7 @@
    "property_name": "NBF大崎ビル",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -841,7 +904,7 @@
    "property_name": "ゲートシティ大崎",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -850,7 +913,7 @@
    "property_name": "NBF豊洲キャナルフロント",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -859,7 +922,7 @@
    "property_name": "上野イーストタワー",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -868,7 +931,7 @@
    "property_name": "NBF豊洲ガーデンフロント",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -877,7 +940,7 @@
    "property_name": "大崎ブライトコア・ブライトプラザ",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -886,7 +949,7 @@
    "property_name": "中目黒GTタワー",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -895,7 +958,7 @@
    "property_name": "大崎ブライトタワー",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -904,7 +967,7 @@
    "property_name": "NBF池袋イースト",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -913,7 +976,7 @@
    "property_name": "東五反田スクエア",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -922,7 +985,7 @@
    "property_name": "東五反田スクエア（追加取得）",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -931,7 +994,7 @@
    "property_name": "NBF池袋タワー",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -940,7 +1003,7 @@
    "property_name": "NBF池袋シティビル",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -949,7 +1012,7 @@
    "property_name": "調布サウスゲートビル",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -958,7 +1021,7 @@
    "property_name": "横浜三井ビルディング",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -967,7 +1030,7 @@
    "property_name": "NBF武蔵小杉ビルＮ棟・Ｓ棟",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -976,7 +1039,7 @@
    "property_name": "横浜STビル",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -985,7 +1048,7 @@
    "property_name": "パレール三井ビルディング",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -994,7 +1057,7 @@
    "property_name": "シーノ大宮ノースウィング",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1003,7 +1066,7 @@
    "property_name": "NBF浦和ビル",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1012,7 +1075,7 @@
    "property_name": "NBF松戸ビル",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1021,7 +1084,7 @@
    "property_name": "NBF CONNECT SAPPORO",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1030,7 +1093,7 @@
    "property_name": "札幌エルプラザ",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1039,7 +1102,7 @@
    "property_name": "Dタワー富山",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1048,7 +1111,7 @@
    "property_name": "三井住友銀行名古屋ビル",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1057,7 +1120,7 @@
    "property_name": "名古屋三井ビルディング新館",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1066,7 +1129,7 @@
    "property_name": "名古屋三井ビルディング本館",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1075,7 +1138,7 @@
    "property_name": "NBF名古屋広小路ビル",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1084,7 +1147,7 @@
    "property_name": "中之島三井ビルディング",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1093,7 +1156,7 @@
    "property_name": "アクア堂島NBFタワー",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1102,7 +1165,7 @@
    "property_name": "中之島セントラルタワー",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1111,7 +1174,7 @@
    "property_name": "信濃橋三井ビルディング",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1120,7 +1183,7 @@
    "property_name": "堺筋本町センタービル",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1129,7 +1192,7 @@
    "property_name": "淀屋橋フレックスタワー",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1138,7 +1201,7 @@
    "property_name": "広島袋町ビルディング",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1147,7 +1210,7 @@
    "property_name": "NBF松山日銀前ビル",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1156,7 +1219,7 @@
    "property_name": "博多祇園M-SQUARE",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q28685083",
@@ -1165,7 +1228,7 @@
    "property_name": "NBF熊本ビル",
    "address": null,
    "source_url": "http://www.nbf-m.com/nbf/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:34.375Z"
+   "fetched_at": "2026-11-04T14:33:07.504Z"
   },
   {
    "company_qid": "Q38276324",
@@ -1174,7 +1237,7 @@
    "property_name": "コンフォートホテル黒崎",
    "address": "福岡県北九州市",
    "source_url": "http://www.invincible-inv.co.jp/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:53.073Z"
+   "fetched_at": "2026-11-04T14:33:20.932Z"
   },
   {
    "company_qid": "Q38276324",
@@ -1183,7 +1246,7 @@
    "property_name": "コンフォートホテル燕三条",
    "address": "新潟県三条市",
    "source_url": "http://www.invincible-inv.co.jp/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:53.073Z"
+   "fetched_at": "2026-11-04T14:33:20.932Z"
   },
   {
    "company_qid": "Q38276324",
@@ -1192,7 +1255,7 @@
    "property_name": "アートホテル小倉 ニュータガワ",
    "address": "福岡県北九州市",
    "source_url": "http://www.invincible-inv.co.jp/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:53.073Z"
+   "fetched_at": "2026-11-04T14:33:20.932Z"
   },
   {
    "company_qid": "Q38276324",
@@ -1201,7 +1264,7 @@
    "property_name": "亀の井ホテル 鳥羽",
    "address": "三重県鳥羽市",
    "source_url": "http://www.invincible-inv.co.jp/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:02:53.073Z"
+   "fetched_at": "2026-11-04T14:33:20.932Z"
   },
   {
    "company_qid": "Q105481318",
@@ -1210,7 +1273,7 @@
    "property_name": "KDX八王子ビル",
    "address": "東京都 八王子市",
    "source_url": "https://www.kdx-reit.com/ja/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:04:33.710Z"
+   "fetched_at": "2026-11-04T14:35:17.203Z"
   },
   {
    "company_qid": "Q105481318",
@@ -1219,7 +1282,7 @@
    "property_name": "KDXレジデンス三鷹",
    "address": "東京都 三鷹市",
    "source_url": "https://www.kdx-reit.com/ja/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:04:33.710Z"
+   "fetched_at": "2026-11-04T14:35:17.203Z"
   },
   {
    "company_qid": "Q105481318",
@@ -1228,7 +1291,7 @@
    "property_name": "KDXレジデンス八王子大塚",
    "address": "東京都 八王子市",
    "source_url": "https://www.kdx-reit.com/ja/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:04:33.710Z"
+   "fetched_at": "2026-11-04T14:35:17.203Z"
   },
   {
    "company_qid": "Q105481318",
@@ -1237,7 +1300,7 @@
    "property_name": "もねの里モール",
    "address": "千葉県 四街道市",
    "source_url": "https://www.kdx-reit.com/ja/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:04:33.710Z"
+   "fetched_at": "2026-11-04T14:35:17.203Z"
   },
   {
    "company_qid": "Q105481318",
@@ -1246,7 +1309,7 @@
    "property_name": "イーアス高尾",
    "address": "東京都 八王子市",
    "source_url": "https://www.kdx-reit.com/ja/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:04:33.710Z"
+   "fetched_at": "2026-11-04T14:35:17.203Z"
   },
   {
    "company_qid": "Q105481318",
@@ -1255,7 +1318,7 @@
    "property_name": "DCM・MEGAドン・キホーテUNY近江八幡店",
    "address": "滋賀県 近江八幡市",
    "source_url": "https://www.kdx-reit.com/ja/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:04:33.710Z"
+   "fetched_at": "2026-11-04T14:35:17.203Z"
   },
   {
    "company_qid": "Q105481318",
@@ -1264,7 +1327,7 @@
    "property_name": "バロー一宮西店",
    "address": "愛知県 一宮市",
    "source_url": "https://www.kdx-reit.com/ja/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:04:33.710Z"
+   "fetched_at": "2026-11-04T14:35:17.203Z"
   },
   {
    "company_qid": "Q105481318",
@@ -1273,7 +1336,7 @@
    "property_name": "ジョイステージ八王子",
    "address": "東京都 八王子市",
    "source_url": "https://www.kdx-reit.com/ja/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:04:33.710Z"
+   "fetched_at": "2026-11-04T14:35:17.203Z"
   },
   {
    "company_qid": "Q105481333",
@@ -1282,7 +1345,7 @@
    "property_name": "さわやか和布刈館type1",
    "address": "福岡県 北九州市",
    "source_url": "https://hcm3455.co.jp/ja/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:06:09.982Z"
+   "fetched_at": "2026-11-04T14:37:00.070Z"
   },
   {
    "company_qid": "Q105481333",
@@ -1291,7 +1354,7 @@
    "property_name": "はなことば三浦type1",
    "address": "神奈川県 三浦市",
    "source_url": "https://hcm3455.co.jp/ja/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:06:09.982Z"
+   "fetched_at": "2026-11-04T14:37:00.070Z"
   },
   {
    "company_qid": "Q105481427",
@@ -1300,7 +1363,7 @@
    "property_name": "ザイマックス八王子ビル",
    "address": "東京都八王子市",
    "source_url": "https://centralreit.co.jp/ja/portfolio/index.html",
-   "fetched_at": "2026-11-04T14:07:46.572Z"
+   "fetched_at": "2026-11-04T14:38:39.923Z"
   },
   {
    "company_qid": "Q105481435",
@@ -1309,7 +1372,7 @@
    "property_name": "ラグゼナ八王子南町",
    "address": "東京都八王子市",
    "source_url": "https://mirarth-reit.com/ja/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:07:52.627Z"
+   "fetched_at": "2026-11-04T14:38:48.745Z"
   },
   {
    "company_qid": "Q105481435",
@@ -1318,7 +1381,7 @@
    "property_name": "ラグゼナ八王子新町",
    "address": "東京都八王子市",
    "source_url": "https://mirarth-reit.com/ja/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:07:52.627Z"
+   "fetched_at": "2026-11-04T14:38:48.745Z"
   },
   {
    "company_qid": "Q105481435",
@@ -1327,7 +1390,7 @@
    "property_name": "テックランド八王子高尾店",
    "address": "東京都八王子市",
    "source_url": "https://mirarth-reit.com/ja/portfolio/list.html",
-   "fetched_at": "2026-11-04T14:07:52.627Z"
+   "fetched_at": "2026-11-04T14:38:48.745Z"
   },
   {
    "company_qid": "Q114996808",
@@ -1336,7 +1399,7 @@
    "property_name": "名古屋ビル （正式名称 名古屋ビルディング）",
    "address": "〒450-0002 名古屋市中村区名駅4丁目6番17号MAP",
    "source_url": "https://www.meibil.co.jp/office/nagoya_billding/",
-   "fetched_at": "2026-11-04T14:07:59.861Z"
+   "fetched_at": "2026-11-04T14:38:56.072Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1345,7 +1408,7 @@
    "property_name": "東京証券取引所ビル",
    "address": "東京都中央区日本橋兜町2-1",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1354,7 +1417,7 @@
    "property_name": "ＫＡＢＵＴＯ ＯＮＥ",
    "address": "東京都中央区日本橋兜町7-1",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1363,7 +1426,7 @@
    "property_name": "日証館",
    "address": "東京都中央区日本橋兜町1-10",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1372,7 +1435,7 @@
    "property_name": "兜町平和ビル",
    "address": "東京都中央区日本橋兜町3-3",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1381,7 +1444,7 @@
    "property_name": "兜町第１平和ビル（6階 ＸＰＯＲＴ日本橋兜町）",
    "address": "東京都中央区日本橋兜町5-1",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1390,7 +1453,7 @@
    "property_name": "兜町第２平和ビル",
    "address": "東京都中央区日本橋兜町9-1",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1399,7 +1462,7 @@
    "property_name": "兜町第４平和ビル",
    "address": "東京都中央区日本橋兜町8-1",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1408,7 +1471,7 @@
    "property_name": "兜町第６平和ビル",
    "address": "東京都中央区日本橋兜町6-5",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1417,7 +1480,7 @@
    "property_name": "兜町第７平和ビル",
    "address": "東京都中央区日本橋兜町6-7",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1426,7 +1489,7 @@
    "property_name": "ＫＩＴＯＫＩ",
    "address": "東京都中央区日本橋兜町8-5",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1435,7 +1498,7 @@
    "property_name": "茅場町平和ビル",
    "address": "東京都中央区日本橋茅場町3-1-2",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1444,7 +1507,7 @@
    "property_name": "茅場町一丁目平和ビル",
    "address": "東京都中央区日本橋茅場町1-8-1",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1453,7 +1516,7 @@
    "property_name": "茅場町第２平和ビル",
    "address": "東京都中央区日本橋茅場町2-9-8",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1462,7 +1525,7 @@
    "property_name": "茅場町ブロードスクエア",
    "address": "東京都中央区日本橋茅場町3‐9‐10",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1471,7 +1534,7 @@
    "property_name": "平和不動産日本橋ビル（旧＝ヒューリック江戸橋ビル）",
    "address": "東京都中央区日本橋2-15-3",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1480,7 +1543,7 @@
    "property_name": "クアトロ室町ビル",
    "address": "東京都中央区日本橋室町4-1-6",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1489,7 +1552,7 @@
    "property_name": "東八重洲シティービル",
    "address": "東京都中央区八丁堀3-14-2",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1498,7 +1561,7 @@
    "property_name": "三田平和ビル",
    "address": "東京都港区芝2-32-1",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1507,7 +1570,7 @@
    "property_name": "内幸町平和ビル",
    "address": "東京都千代田区内幸町1-5-2",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q5701186",
@@ -1516,7 +1579,7 @@
    "property_name": "新橋スクエアビル",
    "address": "東京都港区新橋5-14-10",
    "source_url": "http://www.heiwa-net.co.jp/business/building/list/",
-   "fetched_at": "2026-11-04T14:09:15.944Z"
+   "fetched_at": "2026-11-04T14:40:16.805Z"
   },
   {
    "company_qid": "Q11330273",
@@ -1525,7 +1588,7 @@
    "property_name": "住友商事千里ビル",
    "address": "大阪府豊中市新千里西町1－2－2",
    "source_url": "https://www.hulic.co.jp/business/rent/asset?listType=1&page=1",
-   "fetched_at": "2026-11-04T14:13:41.742Z"
+   "fetched_at": "2026-11-04T14:44:54.974Z"
   },
   {
    "company_qid": "Q11330273",
@@ -1534,7 +1597,7 @@
    "property_name": "NEC相模原事業場 (底地）",
    "address": "神奈川県相模原市中央区下九沢1120",
    "source_url": "https://www.hulic.co.jp/business/rent/asset?listType=1&page=1",
-   "fetched_at": "2026-11-04T14:13:41.742Z"
+   "fetched_at": "2026-11-04T14:44:54.974Z"
   },
   {
    "company_qid": "Q11330273",
@@ -1543,7 +1606,7 @@
    "property_name": "ヒューリック松戸",
    "address": "千葉県松戸市松飛台357",
    "source_url": "https://www.hulic.co.jp/business/rent/asset?listType=1&page=1",
-   "fetched_at": "2026-11-04T14:13:41.742Z"
+   "fetched_at": "2026-11-04T14:44:54.974Z"
   },
   {
    "company_qid": "Q11330273",
@@ -1552,7 +1615,7 @@
    "property_name": "ヒューリックロジスティクス野田Ⅰ",
    "address": "千葉県野田市中根283-3",
    "source_url": "https://www.hulic.co.jp/business/rent/asset?listType=1&page=1",
-   "fetched_at": "2026-11-04T14:13:41.742Z"
+   "fetched_at": "2026-11-04T14:44:54.974Z"
   },
   {
    "company_qid": "Q11330273",
@@ -1561,7 +1624,7 @@
    "property_name": "ヒューリックロジスティクス橋本",
    "address": "神奈川県相模原市中央区南橋本1－23－2",
    "source_url": "https://www.hulic.co.jp/business/rent/asset?listType=1&page=1",
-   "fetched_at": "2026-11-04T14:13:41.742Z"
+   "fetched_at": "2026-11-04T14:44:54.974Z"
   },
   {
    "company_qid": "Q11330273",
@@ -1570,7 +1633,7 @@
    "property_name": "ヒューリックロジスティクス柏",
    "address": "千葉県柏市新十余二9－1",
    "source_url": "https://www.hulic.co.jp/business/rent/asset?listType=1&page=1",
-   "fetched_at": "2026-11-04T14:13:41.742Z"
+   "fetched_at": "2026-11-04T14:44:54.974Z"
   },
   {
    "company_qid": "Q11330273",
@@ -1579,7 +1642,7 @@
    "property_name": "ヒューリックロジスティクス野田Ⅱ",
    "address": "千葉県野田市花井新田字横内前291番4 (地番）",
    "source_url": "https://www.hulic.co.jp/business/rent/asset?listType=1&page=1",
-   "fetched_at": "2026-11-04T14:13:41.742Z"
+   "fetched_at": "2026-11-04T14:44:54.974Z"
   },
   {
    "company_qid": "Q11330273",
@@ -1588,7 +1651,7 @@
    "property_name": "WING NRT",
    "address": "千葉県成田市下福田一部および上福田",
    "source_url": "https://www.hulic.co.jp/business/rent/asset?listType=1&page=1",
-   "fetched_at": "2026-11-04T14:13:41.742Z"
+   "fetched_at": "2026-11-04T14:44:54.974Z"
   }
  ]
 }
