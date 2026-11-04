@@ -11,36 +11,58 @@ afterEach(cleanup);
 
 const companies = [company("A", "#0000ff", { name: "会社A" }), company("B", "#00ff00", { name: "建設B" })];
 const rels = [rel("1", "A", "operator", { primary_designation: "primary" }), rel("1", "B", "general_contractor"), rel("2", "B", "developer")];
-const counts = new Map([
-  ["A", 1],
-  ["B", 2],
-]);
+
+const companies3 = [...companies, company("C", "#ff00ff", { name: "不動産C" })];
 
 function renderBar(mode: MapMode, onChange = vi.fn()) {
   render(
-    <FilterBar companies={companies} companyCounts={counts} gcCompanies={[companies[1]]} gcCounts={new Map([["B", 1]])} mode={mode} matchedCount={2} companyRoles={new Map([["B", new Set(["general_contractor", "developer"])], ["A", new Set(["operator"])]])} onChange={onChange} />,
+    <FilterBar
+      companies={companies3}
+      companyCounts={new Map([["A", 1], ["B", 2], ["C", 3]])}
+      gcCompanies={[companies[1]]}
+      gcCounts={new Map([["B", 1]])}
+      gcCompanyIds={new Set(["B"])}
+      mode={mode}
+      matchedCount={2}
+      companyRoles={new Map([["B", new Set(["general_contractor"])], ["A", new Set(["operator"])], ["C", new Set(["owner", "operator", "developer"])]])}
+      onChange={onChange}
+    />,
   );
   return onChange;
 }
 
 describe("FilterBar", () => {
-  it("企業チップで企業フィルター（全役割）を適用", () => {
+  it("不動産会社の列にゼネコンは出さない", () => {
+    renderBar({ kind: "normal" });
+    expect(screen.getByRole("button", { name: /不動産C/ })).toBeTruthy();
+    expect(screen.queryByRole("button", { name: /建設B/ })).toBeNull();
+  });
+
+  it("不動産会社を選ぶと企業フィルター、再度押すと解除", () => {
     const on = renderBar({ kind: "normal" });
-    fireEvent.click(screen.getByRole("button", { name: /建設B/ }));
-    expect(on).toHaveBeenCalledWith({ kind: "company", companyId: "B", roles: null });
+    fireEvent.click(screen.getByRole("button", { name: /不動産C/ }));
+    expect(on).toHaveBeenCalledWith({ kind: "company", companyId: "C", roles: null });
+    cleanup();
+    const on2 = renderBar({ kind: "company", companyId: "C", roles: null });
+    fireEvent.click(screen.getByRole("button", { name: /不動産C/ }));
+    expect(on2).toHaveBeenCalledWith({ kind: "normal" });
   });
 
-  it("選択中のチップを再度押すと解除", () => {
-    const on = renderBar({ kind: "company", companyId: "B", roles: null });
-    fireEvent.click(screen.getByRole("button", { name: /建設B/ }));
-    expect(on).toHaveBeenCalledWith({ kind: "normal" });
+  it("ゼネコンのタブではゼネコンだけが並び、選ぶとゼネコン絞り込み（施工のみ）", () => {
+    const on = renderBar({ kind: "normal" });
+    fireEvent.click(screen.getByRole("tab", { name: /ゼネコン/ }));
+    expect(screen.queryByRole("button", { name: /不動産C/ })).toBeNull();
+    const b = screen.getByRole("button", { name: /建設B/ });
+    expect(b.textContent).toContain("1"); // 施工としての件数
+    fireEvent.click(b);
+    expect(on).toHaveBeenCalledWith({ kind: "gc", companyId: "B" });
   });
 
-  it("役割ボタンはデータがある役割だけ出す（1種類しかなければ出さない）", () => {
-    renderBar({ kind: "company", companyId: "B", roles: null });
-    expect(screen.getByRole("button", { name: "施工" })).toBeTruthy();
+  it("役割ボタンはデータがある役割だけ出し、施工はゼネコン側で扱う", () => {
+    renderBar({ kind: "company", companyId: "C", roles: null });
+    expect(screen.getByRole("button", { name: "運営" })).toBeTruthy();
     expect(screen.getByRole("button", { name: "所有・開発" })).toBeTruthy();
-    expect(screen.queryByRole("button", { name: "運営" })).toBeNull();
+    expect(screen.queryByRole("button", { name: "施工" })).toBeNull();
     expect(screen.queryByRole("button", { name: "投資" })).toBeNull();
     cleanup();
     renderBar({ kind: "company", companyId: "A", roles: null });
@@ -48,24 +70,15 @@ describe("FilterBar", () => {
   });
 
   it("役割を外すと役割限定フィルターになる", () => {
-    const on = renderBar({ kind: "company", companyId: "B", roles: null });
-    fireEvent.click(screen.getByRole("button", { name: "施工" }));
+    const on = renderBar({ kind: "company", companyId: "C", roles: null });
+    fireEvent.click(screen.getByRole("button", { name: "運営" }));
     expect(on.mock.calls[0][0].roles).toEqual(["owner", "developer"]);
   });
 
-  it("ゼネコン絞り込みは別条件として適用され、件数を表示", () => {
-    const on = renderBar({ kind: "normal" });
-    fireEvent.click(screen.getByRole("button", { name: /ゼネコン/ }));
-    const opt = screen.getByRole("option", { name: /建設B/ });
-    expect(opt.textContent).toContain("1棟"); // 施工としては1棟（開発の建物2は含まない）
-    fireEvent.click(opt);
-    expect(on).toHaveBeenCalledWith({ kind: "gc", companyId: "B" });
-  });
-
-  it("ゼネコン選択中は件数と注記を表示", () => {
+  it("ゼネコン選択中は『建てた建物』として件数を表示", () => {
     renderBar({ kind: "gc", companyId: "B" });
-    expect(screen.getByText(/施工 2棟/)).toBeTruthy();
-    expect(screen.getByText(/施工以外の関係は含みません/)).toBeTruthy();
+    expect(screen.getByText(/が建てた建物/)).toBeTruthy();
+    expect(screen.getByRole("tab", { name: /ゼネコン/ }).getAttribute("aria-selected")).toBe("true");
   });
 });
 

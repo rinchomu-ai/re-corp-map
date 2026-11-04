@@ -20,6 +20,7 @@ import { NationalCard, NationalDetailPage } from "./components/National";
 import { useHintIndex } from "./components/Hints";
 import { hintCompaniesAsCompanies, hintCounts, hintMatches, isHintCompanyId, pinLabel } from "./domain/hints";
 import { generalContractorBuildings } from "./domain/logic";
+import { isGeneralContractorCompany } from "./domain/roleGroups";
 import { SearchBox } from "./components/SearchBox";
 import { FilterBar } from "./components/FilterBar";
 import { BuildingCard } from "./components/BuildingCard";
@@ -127,6 +128,22 @@ export default function App() {
     if (hintsActive) for (const c of hintIndex.companies.values()) for (const role of c.byRole.keys()) add(c.id, role);
     return m;
   }, [vm, hintsActive, hintIndex]);
+  // 不動産会社とゼネコンの振り分け（施工の建物数がそれ以外以上ならゼネコン）
+  const gcCompanyIds = useMemo(() => {
+    const other = new Map<string, Set<string>>();
+    const add = (id: string, key: string) => {
+      let s = other.get(id);
+      if (!s) other.set(id, (s = new Set()));
+      s.add(key);
+    };
+    for (const r of vm?.bundle.relationships ?? []) if (r.role !== "general_contractor") add(r.company_id, r.building_id);
+    if (hintsActive)
+      for (const c of hintIndex.companies.values())
+        for (const [role, cids] of c.byRole) if (role !== "general_contractor") cids.forEach((cid) => add(c.id, cid));
+    const ids = new Set<string>();
+    for (const [id, n] of gcCounts) if (isGeneralContractorCompany(n, other.get(id)?.size ?? 0)) ids.add(id);
+    return ids;
+  }, [vm, hintsActive, hintIndex, gcCounts]);
   const hintMatched = useMemo(() => (hintsActive ? hintMatches(hintIndex, mapMode, today) : null), [hintsActive, hintIndex, mapMode, today]);
   const hintPins = useMemo(() => {
     const features: unknown[] = [];
@@ -319,10 +336,16 @@ export default function App() {
                 const fid = vm.candidates.features.find((f) => f.properties.candidate_id === c.candidate_id)?.properties.fid;
                 if (fid !== undefined) flyToFid(fid);
               }}
-              onCompanyFilter={(c) => setMapMode({ kind: "company", companyId: c.company_id, roles: null })}
+              onCompanyFilter={(c) =>
+                setMapMode(
+                  gcCompanyIds.has(c.company_id) ? { kind: "gc", companyId: c.company_id } : { kind: "company", companyId: c.company_id, roles: null },
+                )
+              }
               onCompanyDetail={(c) =>
                 isHintCompanyId(c.company_id)
-                  ? setMapMode({ kind: "company", companyId: c.company_id, roles: null })
+                  ? setMapMode(
+                      gcCompanyIds.has(c.company_id) ? { kind: "gc", companyId: c.company_id } : { kind: "company", companyId: c.company_id, roles: null },
+                    )
                   : (location.hash = href.company(c.company_id))
               }
               onPlace={(p) => setFly({ lng: p.lng, lat: p.lat, zoom: p.zoom, key: Date.now() })}
@@ -349,6 +372,7 @@ export default function App() {
             matchedCount={vm.matchedBuildingIds ? vm.matchedBuildingIds.size + (hintMatched?.size ?? 0) : null}
             matchedUnverified={hintMatched?.size ?? 0}
             companyRoles={companyRoles}
+            gcCompanyIds={gcCompanyIds}
             onChange={changeMapMode}
           />
         )}

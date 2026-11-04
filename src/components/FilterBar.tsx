@@ -4,15 +4,18 @@ import { type Company } from "../domain/types";
 import { availableGroups, isGroupOn, toggleGroup } from "../domain/roleGroups";
 
 type ChipCompany = Company & { is_unverified?: boolean };
-const MAX_CHIPS = 30;
-const MAX_GC = 60;
+type Tab = "estate" | "gc";
+const MAX_CHIPS = 40;
 
 interface Props {
   companies: ChipCompany[];
+  /** 会社ごとの関係建物数（全役割） */
   companyCounts: Map<string, number>;
   gcCompanies: ChipCompany[];
   /** 施工会社としての建物数 */
   gcCounts: Map<string, number>;
+  /** ゼネコンとして扱う会社（施工の件数が他の役割以上）。不動産会社の列から除く */
+  gcCompanyIds?: Set<string>;
   mode: MapMode;
   matchedCount: number | null;
   /** うち未検証の参考情報による該当数 */
@@ -22,36 +25,76 @@ interface Props {
   onChange: (m: MapMode) => void;
 }
 
-export function FilterBar({ companies, companyCounts, gcCompanies, gcCounts, mode, matchedCount, matchedUnverified = 0, companyRoles, onChange }: Props) {
-  const [gcOpen, setGcOpen] = useState(false);
-  // 関係が確認された建物の多い順（未決事項#5の暫定ルール）
-  // 確認済みの企業を先に、未検証の参考情報の企業は建物数の多い順に上位のみ（他は検索から選べる）
-  const byCount = (a: ChipCompany, b: ChipCompany) => (companyCounts.get(b.company_id) ?? 0) - (companyCounts.get(a.company_id) ?? 0);
-  const withCount = companies.filter((c) => (companyCounts.get(c.company_id) ?? 0) > 0);
-  const chips = [
-    ...withCount.filter((c) => !c.is_unverified).sort(byCount),
-    ...withCount.filter((c) => c.is_unverified).sort(byCount).slice(0, MAX_CHIPS),
-  ];
-  if (selected(mode) && !chips.some((c) => c.company_id === selected(mode))) {
-    const extra = companies.find((c) => c.company_id === selected(mode));
-    if (extra && mode.kind === "company") chips.unshift(extra);
-  }
-  const gcList = [...gcCompanies]
-    .sort((a, b) => Number(!!a.is_unverified) - Number(!!b.is_unverified) || (gcCounts.get(b.company_id) ?? 0) - (gcCounts.get(a.company_id) ?? 0))
-    .slice(0, MAX_GC);
+/**
+ * 企業フィルター。不動産会社（開発・所有・運営・投資）とゼネコン（施工）を別の列に分ける。
+ *  - 不動産会社を選ぶ → 企業別フィルター（関係する建物）
+ *  - ゼネコンを選ぶ   → ゼネコン絞り込み（施工した建物だけ）
+ */
+export function FilterBar({
+  companies,
+  companyCounts,
+  gcCompanies,
+  gcCounts,
+  gcCompanyIds,
+  mode,
+  matchedCount,
+  matchedUnverified = 0,
+  companyRoles,
+  onChange,
+}: Props) {
+  const [tabState, setTab] = useState<Tab>("estate");
+  const tab: Tab = mode.kind === "gc" ? "gc" : mode.kind === "company" ? "estate" : tabState;
 
-  const selectedCompany = mode.kind === "company" ? mode.companyId : null;
-  const selectedGc = mode.kind === "gc" ? mode.companyId : null;
+  const isGc = (c: ChipCompany) => gcCompanyIds?.has(c.company_id) ?? false;
+  const sortBy = (counts: Map<string, number>) => (a: ChipCompany, b: ChipCompany) =>
+    Number(!!a.is_unverified) - Number(!!b.is_unverified) || (counts.get(b.company_id) ?? 0) - (counts.get(a.company_id) ?? 0);
+
+  const estate = companies.filter((c) => !isGc(c) && (companyCounts.get(c.company_id) ?? 0) > 0).sort(sortBy(companyCounts));
+  const gcs = gcCompanies.filter((c) => (gcCounts.get(c.company_id) ?? 0) > 0).sort(sortBy(gcCounts));
+  const list = (tab === "estate" ? estate : gcs).slice(0, MAX_CHIPS);
+  const counts = tab === "estate" ? companyCounts : gcCounts;
+
+  const selectedId = mode.kind === "normal" ? null : mode.companyId;
+  if (selectedId && !list.some((c) => c.company_id === selectedId)) {
+    const extra = (tab === "estate" ? companies : gcCompanies).find((c) => c.company_id === selectedId);
+    if (extra) list.unshift(extra);
+  }
   const roles = mode.kind === "company" ? mode.roles : null;
   const nameOf = (id: string) => companies.find((c) => c.company_id === id)?.name ?? id;
+  // 選択中の会社にデータがある役割だけボタンを出す（1種類しかなければ出さない）。施工はゼネコンの列で扱う
+  const groups = mode.kind === "company" ? availableGroups(companyRoles?.get(mode.companyId)).filter((g) => g.id !== "build") : [];
 
-  // 選択中の会社にデータがある役割だけボタンを出す（1種類しかなければ出さない）
-  const groups = mode.kind === "company" ? availableGroups(companyRoles?.get(mode.companyId)) : [];
+  function pick(c: ChipCompany) {
+    if (selectedId === c.company_id) return onChange({ kind: "normal" });
+    onChange(tab === "gc" ? { kind: "gc", companyId: c.company_id } : { kind: "company", companyId: c.company_id, roles: null });
+  }
 
   return (
     <div className="filters">
-      <div className="chipsrow">
-      <div className="chips" role="toolbar" aria-label="企業別フィルター">
+      <div className="tabs" role="tablist" aria-label="会社の種類">
+        {(
+          [
+            ["estate", "不動産会社", estate.length],
+            ["gc", "ゼネコン", gcs.length],
+          ] as const
+        ).map(([id, label, n]) => (
+          <button
+            key={id}
+            role="tab"
+            aria-selected={tab === id}
+            className={`tab ${tab === id ? "tab--on" : ""}`}
+            onClick={() => {
+              setTab(id);
+              if (mode.kind !== "normal") onChange({ kind: "normal" });
+            }}
+          >
+            {label}
+            <span className="chip__count">{n}</span>
+          </button>
+        ))}
+      </div>
+
+      <div className="chips" role="toolbar" aria-label={tab === "estate" ? "不動産会社で絞り込む" : "ゼネコンで絞り込む"}>
         <button
           className={`chip chip--all ${mode.kind === "normal" ? "chip--on" : ""}`}
           aria-pressed={mode.kind === "normal"}
@@ -59,60 +102,20 @@ export function FilterBar({ companies, companyCounts, gcCompanies, gcCounts, mod
         >
           すべて
         </button>
-        {chips.map((c) => (
+        {list.map((c) => (
           <button
             key={c.company_id}
-            className={`chip ${selectedCompany === c.company_id ? "chip--on" : ""} ${c.is_unverified ? "chip--unverified" : ""}`}
+            className={`chip ${selectedId === c.company_id ? "chip--on" : ""} ${c.is_unverified ? "chip--unverified" : ""}`}
             title={c.is_unverified ? "未検証の参考情報（Wikidata）による企業" : undefined}
-            aria-pressed={selectedCompany === c.company_id}
-            onClick={() =>
-              onChange(selectedCompany === c.company_id ? { kind: "normal" } : { kind: "company", companyId: c.company_id, roles: null })
-            }
+            aria-pressed={selectedId === c.company_id}
+            onClick={() => pick(c)}
           >
             <span className="chip__dot" style={{ background: c.display_color?.value ?? "#9aa3ae" }} aria-hidden="true" />
             {c.name}
-            <span className="chip__count">{companyCounts.get(c.company_id)}</span>
+            <span className="chip__count">{counts.get(c.company_id)}</span>
           </button>
         ))}
-        {gcCompanies.length > 0 && (
-          <button
-            className={`chip chip--gc ${mode.kind === "gc" ? "chip--on" : ""}`}
-            aria-expanded={gcOpen}
-            aria-haspopup="listbox"
-            onClick={() => setGcOpen((v) => !v)}
-          >
-            ゼネコン{selectedGc ? `：${nameOf(selectedGc)}` : ""} ▾
-          </button>
-        )}
-        {chips.length === 0 && <span className="chips__empty">企業関係の公開データはまだありません</span>}
-      </div>
-
-      {gcOpen && (
-        <div className="popover" role="listbox" aria-label="施工会社（ゼネコン）で絞り込む">
-          <div className="popover__title">施工会社として確認された建物だけを表示</div>
-          {gcList.map((c) => {
-            const n = gcCounts.get(c.company_id) ?? 0;
-            return (
-              <button
-                key={c.company_id}
-                role="option"
-                aria-selected={selectedGc === c.company_id}
-                className={`popover__item ${selectedGc === c.company_id ? "popover__item--on" : ""}`}
-                onClick={() => {
-                  onChange({ kind: "gc", companyId: c.company_id });
-                  setGcOpen(false);
-                }}
-              >
-                <span>
-                  {c.name}
-                  {c.is_unverified && <span className="tag-unverified">未検証</span>}
-                </span>
-                <span className="chip__count">{n}棟</span>
-              </button>
-            );
-          })}
-        </div>
-      )}
+        {list.length === 0 && <span className="chips__empty">この種類の企業データはまだありません</span>}
       </div>
 
       {mode.kind === "company" && (
@@ -148,21 +151,16 @@ export function FilterBar({ companies, companyCounts, gcCompanies, gcCounts, mod
       {mode.kind === "gc" && (
         <div className="filterbar" aria-live="polite">
           <div className="filterbar__head">
-            施工会社 <strong>{nameOf(mode.companyId)}</strong>
+            <strong>{nameOf(mode.companyId)}</strong> が建てた建物
             <span className="filterbar__count">
-              施工 {matchedCount ?? 0}棟{matchedUnverified > 0 && <small>（うち未検証 {matchedUnverified}）</small>}
+              {matchedCount ?? 0}棟{matchedUnverified > 0 && <small>（うち未検証 {matchedUnverified}）</small>}
             </span>
             <button className="btn btn--small" onClick={() => onChange({ kind: "normal" })}>
               解除
             </button>
           </div>
-          <div className="filterbar__note">開発・所有・運営など施工以外の関係は含みません</div>
         </div>
       )}
     </div>
   );
-}
-
-function selected(m: MapMode): string | null {
-  return m.kind === "normal" ? null : m.companyId;
 }

@@ -40,3 +40,11 @@ export function toggleGroup(g: RoleGroup, roles: readonly Role[] | null, shown: 
   if (onGroups.size === shown.length) return null;
   return shown.filter((x) => onGroups.has(x.id)).flatMap((x) => x.roles);
 }
+
+/**
+ * ゼネコンとして扱うか：施工として関わる建物数が、それ以外の役割の建物数以上なら「ゼネコン」の列に入れる。
+ * 例：清水建設（施工84・所有1）→ ゼネコン、三井不動産（所有19・運営1）→ 不動産会社
+ */
+export function isGeneralContractorCompany(gcBuildings: number, otherBuildings: number): boolean {
+  return gcBuildings > 0 && gcBuildings >= otherBuildings;
+}

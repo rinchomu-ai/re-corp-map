@@ -14,3 +14,12 @@ describe("役割ボタンのまとめ方", () => {
     expect(toggleGroup(shown[0], r1, shown)).toBeNull(); // 施工をONに戻す
   });
 });
+
+import { isGeneralContractorCompany } from "../src/domain/roleGroups";
+describe("不動産会社とゼネコンの振り分け", () => {
+  it("施工が多ければゼネコン、それ以外が多ければ不動産会社", () => {
+    expect(isGeneralContractorCompany(84, 1)).toBe(true);
+    expect(isGeneralContractorCompany(0, 19)).toBe(false);
+    expect(isGeneralContractorCompany(2, 5)).toBe(false);
+  });
+});
