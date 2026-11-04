@@ -6,10 +6,11 @@
  *   public/data/demo/bundle.json    デモ：架空データ
  *   data/reports/withheld-*.json    公開差し止めの理由（非公開）
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { BuildingCandidate } from "./lib/candidate";
 import { nameSimilarity } from "./lib/locate";
+import { splitHints, type HintsFile } from "../src/domain/hints";
 import { applyPublishGate, type BundleMode } from "../src/domain/publish";
 import type { Building, BuildingImage, Company, Evidence, Facility, PublicBundle, Relationship } from "../src/domain/types";
 
@@ -272,10 +273,18 @@ for (const c of read<{ candidates: PfCand[] }>("data/ingest/portfolio/relationsh
 // 会社の売上高（並び順専用の概算。jawiki-revenue.ts で取得）
 const size = read<{ companies: Record<string, { revenue_jpy: number }> }>("data/ingest/company-size.json", { companies: {} }).companies;
 const company_revenue = Object.fromEntries(Object.entries(size).map(([q, v]) => [q, Math.round(v.revenue_jpy / 1e6)])); // 百万円単位
-write("public/data/hints.json", { generated_at: new Date().toISOString(), status: "unverified", source: "Wikidata (CC0 1.0) / 各社公式サイトの物件一覧（自動取得）", company_revenue_million_jpy: company_revenue, company_real_estate: Object.keys(read<{ real_estate: Record<string, string> }>("data/ingest/company-industry.json", { real_estate: {} }).real_estate), buildings: hints });
+const hintsFile = { generated_at: new Date().toISOString(), status: "unverified", source: "Wikidata (CC0 1.0) / 各社公式サイトの物件一覧（自動取得）", company_revenue_million_jpy: company_revenue, company_real_estate: Object.keys(read<{ real_estate: Record<string, string> }>("data/ingest/company-industry.json", { real_estate: {} }).real_estate), buildings: hints };
+// 全件（取込スクリプトが会社IDの対応に使う。配信しない）
+write("data/ingest/hints-full.json", hintsFile);
+// 配信用：軽い索引 ＋ 地域ごとの詳細（0.25度格子）
+rmSync(join(ROOT, "public/data/hints"), { recursive: true, force: true });
+rmSync(join(ROOT, "public/data/hints.json"), { force: true });
+const split = splitHints(hintsFile as HintsFile);
+write("public/data/hints/index.json", split.index);
+for (const [key, reg] of split.regions) write(`public/data/hints/r/${key}.json`, reg);
 
 const real = bundle("real", "data/curated");
 const demo = bundle("demo", "data/demo");
 write("public/data/real/bundle.json", real);
 write("public/data/demo/bundle.json", demo);
-console.log({ candidates: features.length, real: real.stats, demo: demo.stats, hints: { buildings: Object.keys(hints).length, items: hintCount } });
+console.log({ candidates: features.length, real: real.stats, demo: demo.stats, hints: { buildings: Object.keys(hints).length, items: hintCount, regions: split.regions.size } });

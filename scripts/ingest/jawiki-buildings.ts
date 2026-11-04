@@ -46,7 +46,7 @@ async function listArticles(): Promise<string[]> {
 /** 既知の会社名 → Wikidata ID（フィルターで同じ会社としてまとめるため） */
 function companyIds(): Map<string, string> {
   const m = new Map<string, string>();
-  const f = join(ROOT, "public/data/hints.json");
+  const f = join(ROOT, "data/ingest/hints-full.json");
   if (!existsSync(f)) return m;
   const h = JSON.parse(readFileSync(f, "utf8")) as { buildings: Record<string, { items: { company: string; company_wikidata: string; source?: string }[] }> };
   for (const b of Object.values(h.buildings))

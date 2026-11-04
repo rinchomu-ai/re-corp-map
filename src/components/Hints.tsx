@@ -5,11 +5,16 @@
  * - 「参考情報（未検証）も表示」がオンのときだけ、企業フィルター・ゼネコン絞り込み・会社名ピン・カードの欄に使う
  *   （確認済みの赤とは別のオレンジで表示。運営会社の色分けには使わない）
  */
-import { createContext, useContext, useEffect, useMemo, useState } from "react";
-import { buildHintIndex, type HintIndex, type HintsFile } from "../domain/hints";
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
+import { buildHintIndex, expandHintsIndex, hintRegion, type HintBuilding, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
 
 export type { HintItem, HintsFile } from "../domain/hints";
 const Ctx = createContext<HintsFile | null>(null);
+/** 地域ごとの詳細（出典URL・注意書き）。読み込み済みの地域だけ入る */
+const DetailCtx = createContext<{ details: Map<string, Record<string, HintBuilding>>; load: (region: string) => void }>({ details: new Map(), load: () => {} });
+
+/** 参考情報の索引（起動時に読む軽いファイル）の URL */
+export const HINTS_INDEX_URL = `${import.meta.env.BASE_URL}data/hints/index.json`;
 const IndexCtx = createContext<HintIndex>(buildHintIndex(null));
 
 export function useHintIndex() {
@@ -18,25 +23,48 @@ export function useHintIndex() {
 
 export function HintsProvider({ children }: { children: React.ReactNode }) {
   const [data, setData] = useState<HintsFile | null>(null);
+  const [details, setDetails] = useState<Map<string, Record<string, HintBuilding>>>(new Map());
+  const requested = useRef(new Set<string>());
   useEffect(() => {
-    fetch(`${import.meta.env.BASE_URL}data/hints.json`)
-      .then((r) => (r.ok ? r.json() : null))
-      .then(setData)
+    fetch(HINTS_INDEX_URL)
+      .then((r) => (r.ok ? (r.json() as Promise<HintsIndexFile>) : null))
+      .then((ix) => setData(ix ? expandHintsIndex(ix) : null))
       .catch(() => setData(null));
   }, []);
+  const load = useCallback((region: string) => {
+    if (requested.current.has(region)) return;
+    requested.current.add(region);
+    fetch(`${import.meta.env.BASE_URL}data/hints/r/${region}.json`)
+      .then((r) => (r.ok ? (r.json() as Promise<HintsRegionFile>) : null))
+      .then((f) => f && setDetails((m) => new Map(m).set(region, f.buildings)))
+      .catch(() => requested.current.delete(region));
+  }, []);
   const index = useMemo(() => buildHintIndex(data), [data]);
+  const detailValue = useMemo(() => ({ details, load }), [details, load]);
   return (
     <Ctx.Provider value={data}>
-      <IndexCtx.Provider value={index}>{children}</IndexCtx.Provider>
+      <DetailCtx.Provider value={detailValue}>
+        <IndexCtx.Provider value={index}>{children}</IndexCtx.Provider>
+      </DetailCtx.Provider>
     </Ctx.Provider>
   );
 }
 
-/** cid: "way/123" または "osm:way/123" */
+/**
+ * cid: "way/123" または "osm:way/123"
+ * まず索引の情報（会社・役割）を返し、その地域の詳細が届いたら出典URL・注意書き付きに差し替える
+ */
 export function useHints(cid: string | null | undefined) {
   const data = useContext(Ctx);
-  if (!cid || !data) return null;
-  return data.buildings[cid.replace(/^osm:/, "")] ?? null;
+  const { details, load } = useContext(DetailCtx);
+  const key = cid?.replace(/^osm:/, "") ?? "";
+  const light = data?.buildings[key] ?? null;
+  const region = light ? hintRegion(light.lng, light.lat) : null;
+  useEffect(() => {
+    if (region) load(region);
+  }, [region, load]);
+  if (!light) return null;
+  return (region && details.get(region)?.[key]) || light;
 }
 
 export function HintsSection({ cid, compact = false }: { cid: string | null | undefined; compact?: boolean }) {

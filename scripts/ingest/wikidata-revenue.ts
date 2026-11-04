@@ -14,7 +14,7 @@ const ROOT = join(import.meta.dirname, "..", "..");
 /** 概算の円換算レート（2026年の目安。並び順専用） */
 const JPY_PER: Record<string, number> = { Q8146: 1, Q4917: 150, Q4916: 165, Q25224: 195, Q39099: 21, Q1104069: 110, Q202040: 0.11, Q4730: 20 };
 
-const hints = JSON.parse(readFileSync(join(ROOT, "public/data/hints.json"), "utf8")) as {
+const hints = JSON.parse(readFileSync(join(ROOT, "data/ingest/hints-full.json"), "utf8")) as {
   buildings: Record<string, { items: { company_wikidata: string }[] }>;
 };
 const qids = [...new Set(Object.values(hints.buildings).flatMap((b) => b.items.map((i) => i.company_wikidata)))];

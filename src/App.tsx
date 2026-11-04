@@ -17,7 +17,7 @@ import type { PublicBundle } from "./domain/types";
 import { INITIAL_VIEW } from "./domain/area";
 import { MapView, type FlyRequest, type NationalBuilding } from "./map/MapView";
 import { NationalCard, NationalDetailPage } from "./components/National";
-import { useHintIndex } from "./components/Hints";
+import { HINTS_INDEX_URL, useHintIndex } from "./components/Hints";
 import { hintCompaniesAsCompanies, hintCounts, hintMatches, isHintCompanyId, pinLabel } from "./domain/hints";
 import { generalContractorBuildings } from "./domain/logic";
 import { isGeneralContractorCompany } from "./domain/roleGroups";
@@ -70,7 +70,7 @@ export default function App() {
     // 実データの確認済み関係、または参考情報（未検証）があれば実データ。どちらもなければデモ
     Promise.all([
       loadBundle("real").catch(() => null),
-      fetch(`${import.meta.env.BASE_URL}data/hints.json`)
+      fetch(HINTS_INDEX_URL)
         .then((r) => (r.ok ? r.json() : null))
         .catch(() => null),
     ]).then(([b, h]) => {

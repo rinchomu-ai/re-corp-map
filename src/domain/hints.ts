@@ -129,3 +129,90 @@ export function pinLabel(b: HintBuilding): { company: string; role_label: string
   }
   return null;
 }
+
+// ---- 地域分割配信 ----
+// 起動時は軽い索引（hints/index.json：会社・役割・建物の位置と名前だけ）を読み、
+// 出典URL・注意書きなどの詳細は、建物を開いたときにその地域のファイル（hints/r/{地域}.json）だけを読む。
+
+/** 地域キー（緯度・経度0.25度の格子。位置不明は "x"） */
+export function hintRegion(lng: number | null, lat: number | null): string {
+  if (lng == null || lat == null) return "x";
+  return `${Math.floor(lat * 4)}_${Math.floor(lng * 4)}`;
+}
+
+/** 索引の建物：[名前, WikidataID, 経度, 緯度, [[会社番号, 役割番号, 終了日|0, 情報源番号], …]] */
+export type HintIndexBuilding = [string, string, number | null, number | null, [number, number, string | 0, number][]];
+export interface HintsIndexFile {
+  generated_at: string;
+  company_revenue_million_jpy?: Record<string, number>;
+  company_real_estate?: string[];
+  companies: [string, string][]; // [QID, 名前]
+  roles: [string, string][]; // [役割, 表示名]
+  sources: string[];
+  buildings: Record<string, HintIndexBuilding>;
+}
+export interface HintsRegionFile {
+  buildings: Record<string, HintBuilding>;
+}
+
+/** 公開データ生成用：全件を「索引」と「地域ごとの詳細」に分ける */
+export function splitHints(file: HintsFile): { index: HintsIndexFile; regions: Map<string, HintsRegionFile> } {
+  const companies: [string, string][] = [];
+  const roles: [string, string][] = [];
+  const sources: string[] = [];
+  const ci = new Map<string, number>();
+  const ri = new Map<string, number>();
+  const si = new Map<string, number>();
+  const idx = <K>(m: Map<K, number>, k: K, push: () => void) => {
+    let n = m.get(k);
+    if (n === undefined) {
+      m.set(k, (n = m.size));
+      push();
+    }
+    return n;
+  };
+  const buildings: Record<string, HintIndexBuilding> = {};
+  const regions = new Map<string, HintsRegionFile>();
+  for (const [cid, b] of Object.entries(file.buildings)) {
+    const items = b.items.map((i) => {
+      const c = idx(ci, i.company_wikidata, () => companies.push([i.company_wikidata, i.company]));
+      const r = idx(ri, i.role, () => roles.push([i.role, i.role_label]));
+      const s = idx(si, i.source ?? "wikidata", () => sources.push(i.source ?? "wikidata"));
+      return [c, r, i.valid_to ?? 0, s] as [number, number, string | 0, number];
+    });
+    buildings[cid] = [b.building_label, b.wikidata_item, b.lng, b.lat, items];
+    const key = hintRegion(b.lng, b.lat);
+    let reg = regions.get(key);
+    if (!reg) regions.set(key, (reg = { buildings: {} }));
+    reg.buildings[cid] = b;
+  }
+  return {
+    index: { generated_at: file.generated_at, company_revenue_million_jpy: file.company_revenue_million_jpy, company_real_estate: file.company_real_estate, companies, roles, sources, buildings },
+    regions,
+  };
+}
+
+/** アプリ用：索引を HintsFile 形に戻す（出典URL・注意書きは空。詳細は地域ファイルで補う） */
+export function expandHintsIndex(ix: HintsIndexFile): HintsFile {
+  const buildings: Record<string, HintBuilding> = {};
+  for (const [cid, [label, wd, lng, lat, items]] of Object.entries(ix.buildings))
+    buildings[cid] = {
+      building_label: label,
+      wikidata_item: wd,
+      lng,
+      lat,
+      items: items.map(([c, r, to, s], n) => ({
+        key: `${ix.roles[r][0]}|${ix.companies[c][0]}|${n}`,
+        role: ix.roles[r][0],
+        role_label: ix.roles[r][1],
+        company: ix.companies[c][1],
+        company_wikidata: ix.companies[c][0],
+        valid_from: null,
+        valid_to: to || null,
+        reference_urls: [],
+        flags: [],
+        source: ix.sources[s] as HintItem["source"],
+      })),
+    };
+  return { generated_at: ix.generated_at, company_revenue_million_jpy: ix.company_revenue_million_jpy, company_real_estate: ix.company_real_estate, buildings };
+}

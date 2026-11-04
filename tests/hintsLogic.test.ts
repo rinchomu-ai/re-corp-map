@@ -40,3 +40,37 @@ describe("参考情報（未検証）のフィルター判定", () => {
     expect(pinLabel(file.buildings["way/2"])?.company).toBe("建設X");
   });
 });
+
+import { expandHintsIndex, hintRegion, splitHints, type HintsFile as HF } from "../src/domain/hints";
+
+describe("参考情報の地域分割", () => {
+  const file: HF = {
+    generated_at: "2026-11-05",
+    company_revenue_million_jpy: { Q1: 100 },
+    buildings: {
+      "way/1": { building_label: "A", wikidata_item: "Q9", lng: 139.70, lat: 35.66, items: [
+        { key: "operator|Q1", role: "operator", role_label: "運営者", company: "甲社", company_wikidata: "Q1", valid_from: null, valid_to: null, reference_urls: ["https://example.com"], flags: ["注意"], source: "osm" },
+        { key: "general_contractor|Q2", role: "general_contractor", role_label: "施工", company: "乙建設", company_wikidata: "Q2", valid_from: null, valid_to: "2020-01-01", reference_urls: [], flags: [], source: "jawiki" },
+      ] },
+      "way/2": { building_label: "B", wikidata_item: "", lng: 135.5, lat: 34.7, items: [
+        { key: "owner|Q1", role: "owner", role_label: "所有者", company: "甲社", company_wikidata: "Q1", valid_from: null, valid_to: null, reference_urls: [], flags: [], source: "wikidata" },
+      ] },
+      "way/3": { building_label: "C", wikidata_item: "", lng: null, lat: null, items: [] },
+    },
+  };
+  it("索引から会社・役割・終了日・情報源を復元でき、詳細は地域ファイルに入る", () => {
+    const { index, regions } = splitHints(file);
+    expect(index.companies).toHaveLength(2);
+    const back = expandHintsIndex(JSON.parse(JSON.stringify(index)));
+    const a = back.buildings["way/1"];
+    expect(a.items.map((i) => [i.role, i.company, i.company_wikidata, i.valid_to, i.source])).toEqual([
+      ["operator", "甲社", "Q1", null, "osm"],
+      ["general_contractor", "乙建設", "Q2", "2020-01-01", "jawiki"],
+    ]);
+    expect(a.items[0].reference_urls).toEqual([]); // 詳細は索引に含めない
+    expect(back.company_revenue_million_jpy).toEqual({ Q1: 100 });
+    expect(regions.get(hintRegion(139.7, 35.66))!.buildings["way/1"].items[0].reference_urls).toEqual(["https://example.com"]);
+    expect(regions.get("x")!.buildings["way/3"]).toBeTruthy();
+    expect(regions.size).toBe(3);
+  });
+});

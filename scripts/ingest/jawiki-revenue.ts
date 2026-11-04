@@ -13,7 +13,7 @@ import { qid, sparql, UA } from "../lib/wikidata";
 import { parseYen } from "../lib/yen";
 
 const ROOT = join(import.meta.dirname, "..", "..");
-const hints = JSON.parse(readFileSync(join(ROOT, "public/data/hints.json"), "utf8")) as {
+const hints = JSON.parse(readFileSync(join(ROOT, "data/ingest/hints-full.json"), "utf8")) as {
   buildings: Record<string, { items: { company_wikidata: string }[] }>;
 };
 const qids = [...new Set(Object.values(hints.buildings).flatMap((b) => b.items.map((i) => i.company_wikidata)))];

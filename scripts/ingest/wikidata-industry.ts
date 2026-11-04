@@ -10,7 +10,7 @@ import { join } from "node:path";
 import { qid, sparql } from "../lib/wikidata";
 
 const ROOT = join(import.meta.dirname, "..", "..");
-const hints = JSON.parse(readFileSync(join(ROOT, "public/data/hints.json"), "utf8")) as {
+const hints = JSON.parse(readFileSync(join(ROOT, "data/ingest/hints-full.json"), "utf8")) as {
   buildings: Record<string, { items: { company_wikidata: string; company: string }[] }>;
 };
 const names = new Map<string, string>();
