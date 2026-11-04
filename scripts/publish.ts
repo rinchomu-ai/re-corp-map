@@ -143,7 +143,10 @@ for (const f of hintSources) {
     }
   }
 }
-write("public/data/hints.json", { generated_at: new Date().toISOString(), status: "unverified", source: "Wikidata (CC0 1.0)", buildings: hints });
+// 会社の売上高（並び順専用の概算。jawiki-revenue.ts で取得）
+const size = read<{ companies: Record<string, { revenue_jpy: number }> }>("data/ingest/company-size.json", { companies: {} }).companies;
+const company_revenue = Object.fromEntries(Object.entries(size).map(([q, v]) => [q, Math.round(v.revenue_jpy / 1e6)])); // 百万円単位
+write("public/data/hints.json", { generated_at: new Date().toISOString(), status: "unverified", source: "Wikidata (CC0 1.0)", company_revenue_million_jpy: company_revenue, company_real_estate: Object.keys(read<{ real_estate: Record<string, string> }>("data/ingest/company-industry.json", { real_estate: {} }).real_estate), buildings: hints });
 
 const real = bundle("real", "data/curated");
 const demo = bundle("demo", "data/demo");

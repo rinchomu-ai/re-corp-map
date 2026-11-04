@@ -25,6 +25,10 @@ export interface HintBuilding {
 }
 export interface HintsFile {
   generated_at: string;
+  /** 会社の売上高（百万円、概算・並び順専用） */
+  company_revenue_million_jpy?: Record<string, number>;
+  /** 不動産業と判定された会社（Wikidata の QID） */
+  company_real_estate?: string[];
   buildings: Record<string, HintBuilding>;
 }
 
@@ -35,6 +39,8 @@ export const isHintCompanyId = (id: string) => id.startsWith("wd:");
 export interface HintCompany {
   id: string;
   name: string;
+  revenue: number | null;
+  is_real_estate: boolean;
   cids: Set<string>;
   byRole: Map<string, Set<string>>;
 }
@@ -48,12 +54,14 @@ export function buildHintIndex(file: HintsFile | null): HintIndex {
   const byCid = new Map<string, HintBuilding>();
   const companies = new Map<string, HintCompany>();
   if (!file) return { byCid, companies };
+  const realEstate = new Set(file.company_real_estate ?? []);
   for (const [cid, b] of Object.entries(file.buildings)) {
     byCid.set(cid, b);
     for (const i of b.items) {
       const id = hintCompanyId(i.company_wikidata);
       let c = companies.get(id);
-      if (!c) companies.set(id, (c = { id, name: i.company, cids: new Set(), byRole: new Map() }));
+      if (!c)
+        companies.set(id, (c = { id, name: i.company, revenue: file.company_revenue_million_jpy?.[i.company_wikidata] ?? null, is_real_estate: realEstate.has(i.company_wikidata), cids: new Set(), byRole: new Map() }));
       c.cids.add(cid);
       let s = c.byRole.get(i.role);
       if (!s) c.byRole.set(i.role, (s = new Set()));
@@ -82,7 +90,7 @@ export function hintMatches(index: HintIndex, mode: MapMode, today: string): Set
 }
 
 /** フィルターチップ・検索用に Company 形へ変換（未検証であることを is_unverified で示す） */
-export function hintCompaniesAsCompanies(index: HintIndex): (Company & { is_unverified: true })[] {
+export function hintCompaniesAsCompanies(index: HintIndex): (Company & { is_unverified: true; revenue: number | null; is_real_estate: boolean })[] {
   return [...index.companies.values()].map((c) => ({
     company_id: c.id,
     name: c.name,
@@ -94,6 +102,8 @@ export function hintCompaniesAsCompanies(index: HintIndex): (Company & { is_unve
     created_at: "",
     updated_at: "",
     is_unverified: true,
+    revenue: c.revenue,
+    is_real_estate: c.is_real_estate,
   }));
 }
 

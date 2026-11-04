@@ -3,7 +3,7 @@ import { type MapMode } from "../domain/logic";
 import { type Company } from "../domain/types";
 import { availableGroups, isGroupOn, toggleGroup } from "../domain/roleGroups";
 
-type ChipCompany = Company & { is_unverified?: boolean };
+type ChipCompany = Company & { is_unverified?: boolean; revenue?: number | null; is_real_estate?: boolean };
 type Tab = "estate" | "gc";
 const MAX_CHIPS = 40;
 
@@ -46,10 +46,15 @@ export function FilterBar({
   const tab: Tab = mode.kind === "gc" ? "gc" : mode.kind === "company" ? "estate" : tabState;
 
   const isGc = (c: ChipCompany) => gcCompanyIds?.has(c.company_id) ?? false;
-  const sortBy = (counts: Map<string, number>) => (a: ChipCompany, b: ChipCompany) =>
-    Number(!!a.is_unverified) - Number(!!b.is_unverified) || (counts.get(b.company_id) ?? 0) - (counts.get(a.company_id) ?? 0);
+  // 大きい会社（売上高の大きい順）から左に。売上高が不明な会社は後ろに回し、その中では建物数順
+  // 不動産会社タブでは、不動産業の会社を先に並べる（確認済みの企業は常に先頭）
+  const sortBy = (counts: Map<string, number>, realEstateFirst = false) => (a: ChipCompany, b: ChipCompany) =>
+    Number(!!a.is_unverified) - Number(!!b.is_unverified) ||
+    (realEstateFirst ? Number(!!b.is_real_estate) - Number(!!a.is_real_estate) : 0) ||
+    (b.revenue ?? -1) - (a.revenue ?? -1) ||
+    (counts.get(b.company_id) ?? 0) - (counts.get(a.company_id) ?? 0);
 
-  const estate = companies.filter((c) => !isGc(c) && (companyCounts.get(c.company_id) ?? 0) > 0).sort(sortBy(companyCounts));
+  const estate = companies.filter((c) => !isGc(c) && (companyCounts.get(c.company_id) ?? 0) > 0).sort(sortBy(companyCounts, true));
   const gcs = gcCompanies.filter((c) => (gcCounts.get(c.company_id) ?? 0) > 0).sort(sortBy(gcCounts));
   const list = (tab === "estate" ? estate : gcs).slice(0, MAX_CHIPS);
   const counts = tab === "estate" ? companyCounts : gcCounts;

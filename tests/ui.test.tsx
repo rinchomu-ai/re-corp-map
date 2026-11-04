@@ -130,3 +130,44 @@ describe("BuildingCard", () => {
     expect(pick).toHaveBeenCalledWith(11);
   });
 });
+
+describe("企業ボタンの並び順", () => {
+  it("売上高の大きい会社から左に、不明な会社は後ろ（その中では建物数順）", () => {
+    const mk = (id: string, name: string, revenue: number | null) => ({ ...company(id, null, { name }), is_unverified: true, revenue });
+    render(
+      <FilterBar
+        companies={[mk("x", "小さい社", 100), mk("y", "大きい社", 9000), mk("z", "不明社", null)]}
+        companyCounts={new Map([["x", 50], ["y", 1], ["z", 99]])}
+        gcCompanies={[]}
+        gcCounts={new Map()}
+        mode={{ kind: "normal" }}
+        matchedCount={null}
+        onChange={() => {}}
+      />,
+    );
+    const names = screen.getAllByRole("button").map((b) => b.textContent);
+    const order = ["大きい社", "小さい社", "不明社"].map((n) => names.findIndex((t) => t?.startsWith(n)));
+    expect(order).toEqual([...order].sort((a, b) => a - b));
+  });
+});
+
+describe("不動産会社タブの並び順", () => {
+  it("不動産業の会社を、売上高の大きい他業種より先に並べる", () => {
+    const mk = (id: string, name: string, revenue: number | null, re: boolean) => ({ ...company(id, null, { name }), is_unverified: true, revenue, is_real_estate: re });
+    render(
+      <FilterBar
+        companies={[mk("t", "自動車社", 900000, false), mk("m", "不動産M", 20000, true), mk("s", "地所S", 50000, true)]}
+        companyCounts={new Map([["t", 1], ["m", 5], ["s", 3]])}
+        gcCompanies={[]}
+        gcCounts={new Map()}
+        mode={{ kind: "normal" }}
+        matchedCount={null}
+        onChange={() => {}}
+      />,
+    );
+    const names = screen.getAllByRole("button").map((b) => b.textContent ?? "");
+    const idx = (n: string) => names.findIndex((t) => t.startsWith(n));
+    expect(idx("地所S")).toBeLessThan(idx("不動産M"));
+    expect(idx("不動産M")).toBeLessThan(idx("自動車社"));
+  });
+});
