@@ -2,27 +2,19 @@
  * 未検証の参考情報（Wikidata 由来の企業関係候補）
  *
  * - 出典確認・レビュー済みの「関係企業」とは別枠で、明確に「未検証」と注記して表示する（仕様§2.4）
- * - 地図の色分け・企業フィルター・ゼネコン絞り込みには使わない
+ * - 「参考情報（未検証）も表示」がオンのときだけ、企業フィルター・ゼネコン絞り込み・会社名ピン・カードの欄に使う
+ *   （確認済みの赤とは別のオレンジで表示。運営会社の色分けには使わない）
  */
-import { createContext, useContext, useEffect, useState } from "react";
+import { createContext, useContext, useEffect, useMemo, useState } from "react";
+import { buildHintIndex, type HintIndex, type HintsFile } from "../domain/hints";
 
-export interface HintItem {
-  key: string;
-  role: string;
-  role_label: string;
-  company: string;
-  company_wikidata: string;
-  valid_from: string | null;
-  valid_to: string | null;
-  reference_urls: string[];
-  flags: string[];
-}
-export interface HintsFile {
-  generated_at: string;
-  buildings: Record<string, { building_label: string; wikidata_item: string; items: HintItem[] }>;
-}
-
+export type { HintItem, HintsFile } from "../domain/hints";
 const Ctx = createContext<HintsFile | null>(null);
+const IndexCtx = createContext<HintIndex>(buildHintIndex(null));
+
+export function useHintIndex() {
+  return useContext(IndexCtx);
+}
 
 export function HintsProvider({ children }: { children: React.ReactNode }) {
   const [data, setData] = useState<HintsFile | null>(null);
@@ -32,7 +24,12 @@ export function HintsProvider({ children }: { children: React.ReactNode }) {
       .then(setData)
       .catch(() => setData(null));
   }, []);
-  return <Ctx.Provider value={data}>{children}</Ctx.Provider>;
+  const index = useMemo(() => buildHintIndex(data), [data]);
+  return (
+    <Ctx.Provider value={data}>
+      <IndexCtx.Provider value={index}>{children}</IndexCtx.Provider>
+    </Ctx.Provider>
+  );
 }
 
 /** cid: "way/123" または "osm:way/123" */
@@ -78,5 +75,41 @@ export function HintsSection({ cid, compact = false }: { cid: string | null | un
         Wikidata（誰でも編集できる共有データベース）から自動取得した情報です。出典確認・レビューを行っていないため、事実と異なる場合があります。
       </p>
     </section>
+  );
+}
+
+const FIELD_ROLES: { role: string; label: string }[] = [
+  { role: "operator", label: "運営会社" },
+  { role: "general_contractor", label: "施工会社" },
+  { role: "owner", label: "所有者" },
+  { role: "developer", label: "開発・建築主" },
+];
+
+/**
+ * 概要カード用：参考情報の会社を役割の欄に「未検証」の印付きで表示する。
+ * skipRoles には確認済みの関係で既に表示している役割を渡す（確認済みを優先し、重ねて出さない）。
+ */
+export function HintFields({ cid, skipRoles = [] }: { cid: string | null | undefined; skipRoles?: string[] }) {
+  const h = useHints(cid);
+  if (!h) return null;
+  const rows = FIELD_ROLES.filter((r) => !skipRoles.includes(r.role))
+    .map((r) => ({ ...r, names: [...new Set(h.items.filter((i) => i.role === r.role).map((i) => i.company))] }))
+    .filter((r) => r.names.length);
+  if (!rows.length) return null;
+  return (
+    <div className="hintfields">
+      <dl className="kv">
+        {rows.map((r) => (
+          <div key={r.role} style={{ display: "contents" }}>
+            <dt>{r.label}</dt>
+            <dd>
+              {r.names.join("、")}
+              <span className="tag-unverified">未検証</span>
+            </dd>
+          </div>
+        ))}
+      </dl>
+      <p className="hints__note">「未検証」はWikidata（誰でも編集できるデータベース）由来で、出典確認・レビュー前の情報です。</p>
+    </div>
   );
 }

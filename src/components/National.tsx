@@ -6,11 +6,11 @@ import type { NationalBuilding } from "../map/MapView";
 import { href } from "../router";
 import { BuildingGlyph } from "./BuildingCard";
 import { UNKNOWN } from "./info";
-import { HintsSection } from "./Hints";
+import { HintFields, HintsSection } from "./Hints";
 
 const osmUrl = (cid: string) => `https://www.openstreetmap.org/${cid}`;
 
-export function NationalCard({ b, onClose }: { b: NationalBuilding; onClose: () => void }) {
+export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuilding; onClose: () => void; hintsOn?: boolean }) {
   const name = b.name ?? "名称未登録の建物";
   return (
     <section className="card" aria-label={`${name} の概要`}>
@@ -40,7 +40,7 @@ export function NationalCard({ b, onClose }: { b: NationalBuilding; onClose: () 
           </dl>
         </div>
       </div>
-      <HintsSection cid={b.cid} compact />
+      {hintsOn && <HintFields cid={b.cid} />}
       <p className="card__note">
         全国の建物候補（出典: OpenStreetMap）を自動で地図化したものです。出典確認済みの関係企業はまだ登録されていません。関係が「ない」という意味ではありません。
       </p>
@@ -53,7 +53,7 @@ export function NationalCard({ b, onClose }: { b: NationalBuilding; onClose: () 
   );
 }
 
-export function NationalDetailPage({ cid, building: b, isDemo }: { cid: string; building: NationalBuilding | null; isDemo: boolean }) {
+export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }: { cid: string; building: NationalBuilding | null; isDemo: boolean; hintsOn?: boolean }) {
   return (
     <div className="page" role="dialog" aria-modal="true" aria-label="建物候補の詳細">
       <header className="page__head">
@@ -69,7 +69,7 @@ export function NationalDetailPage({ cid, building: b, isDemo }: { cid: string; 
           この建物は公開データ（OpenStreetMap）から自動取得した<strong>建物候補</strong>です。関係企業の調査・レビューは行っていないため、確認済みの企業情報はまだありません。
           企業関係が「ない」という意味ではありません。
         </p>
-        <HintsSection cid={cid} />
+        {hintsOn && <HintsSection cid={cid} />}
         {b ? (
           <dl className="kv kv--wide">
             <dt>名称</dt>

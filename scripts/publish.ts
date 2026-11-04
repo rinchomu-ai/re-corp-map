@@ -104,17 +104,28 @@ function bundle(mode: BundleMode, dir: string): PublicBundle {
 type WdCand = {
   wikidata_item: string; building_label: string; osm_candidates: string[]; osm_match: string; role: string;
   property_label: string; company_label: string; company_wikidata: string; valid_from: string | null; valid_to: string | null;
-  reference_urls: string[]; review_flags: string[];
+  reference_urls: string[]; review_flags: string[]; coord: string | null;
 };
+const localCentroid = new Map(candidates.map((c) => [c.source_feature_id, c.centroid]));
 const hintSources = ["data/ingest/wikidata/relationship-candidates.json", "data/ingest/wikidata/japan-relationship-candidates.json"];
-const hints: Record<string, { building_label: string; wikidata_item: string; items: unknown[] }> = {};
+const hints: Record<string, { building_label: string; wikidata_item: string; lng: number | null; lat: number | null; items: unknown[] }> = {};
 let hintCount = 0;
 for (const f of hintSources) {
   for (const c of read<{ candidates: WdCand[] }>(f, { candidates: [] }).candidates) {
     if (c.osm_match !== "osm_wikidata_tag" || c.role === "other") continue;
     for (const oc of c.osm_candidates) {
       const cid = oc.replace(/^osm:/, "");
-      const h = (hints[cid] ??= { building_label: c.building_label, wikidata_item: c.wikidata_item, items: [] });
+      // ピン位置：初期エリアは OSM 形状の代表点、それ以外は Wikidata の座標
+      const m = /Point\(([-\d.]+) ([-\d.]+)\)/.exec(c.coord ?? "");
+      const lc = localCentroid.get(cid);
+      const pos = lc ?? (m ? [Number(m[1]), Number(m[2])] : null);
+      const h = (hints[cid] ??= {
+        building_label: c.building_label,
+        wikidata_item: c.wikidata_item,
+        lng: pos ? Math.round(pos[0] * 1e6) / 1e6 : null,
+        lat: pos ? Math.round(pos[1] * 1e6) / 1e6 : null,
+        items: [],
+      });
       const key = `${c.role}|${c.company_wikidata}`;
       if ((h.items as { key: string }[]).some((x) => x.key === key)) continue;
       h.items.push({

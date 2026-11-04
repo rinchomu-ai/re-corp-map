@@ -8,6 +8,7 @@ export const GC_HIGHLIGHT_COLOR = "#e5243b"; // ゼネコン絞り込みも同�
 export const NEUTRAL_VERIFIED_COLOR = "#9aa3ae"; // 確認済みだが主たる運営会社が不明
 export const UNVERIFIED_COLOR = "#e4e7ec"; // 企業関係未確認（建物候補）
 export const DIMMED_COLOR = "#eef0f3"; // フィルター時の対象外
+export const HINT_MATCH_COLOR = "#ff8a00"; // 未検証の参考情報でフィルターに該当（確認済みの赤と区別）
 export const NON_TARGET_COLOR = "#f4f5f7"; // 建物候補の対象外（住宅・小規模等）。表示のみ
 export const SELECTED_COLOR = "#2f6bff";
 

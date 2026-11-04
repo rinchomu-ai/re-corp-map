@@ -4,7 +4,7 @@ import type { CandidateFeature } from "../data/load";
 import { href } from "../router";
 import type { ViewModel } from "../viewModel";
 import { companyNames, latestCheckedDate, operatorSummary, relationshipStatusLabel, UNKNOWN } from "./info";
-import { HintsSection } from "./Hints";
+import { HintFields } from "./Hints";
 
 interface Props {
   vm: ViewModel;
@@ -14,11 +14,13 @@ interface Props {
   isDemo: boolean;
   onClose: () => void;
   onPick: (fid: number) => void;
+  /** 未検証の参考情報も表示するか */
+  hintsOn?: boolean;
 }
 
 const SUMMARY_ROLES: Role[] = ["developer", "owner", "general_contractor"];
 
-export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick }: Props) {
+export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, hintsOn = false }: Props) {
   const f = vm.featureByFid.get(fid);
   if (!f) return null;
   const b = vm.buildingByFid.get(fid);
@@ -77,7 +79,12 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick }
         </div>
       </div>
       {/* デモの架空建物（実在建物の形状を借用）には実在企業の参考情報を出さない */}
-      {!b?.is_fictional && <HintsSection cid={f.properties.candidate_id} compact />}
+      {hintsOn && !b?.is_fictional && (
+        <HintFields
+          cid={f.properties.candidate_id}
+          skipRoles={[...(op ? ["operator"] : []), ...SUMMARY_ROLES.filter((r) => byRole.has(r)).map((r) => (r === "developer" ? "developer" : r))]}
+        />
+      )}
       {!b && (
         <p className="card__note">
           この建物は自動取得した建物候補です（出典: OpenStreetMap）。出典確認済みの関係企業はまだ登録されていません。関係が「ない」という意味ではありません。

@@ -17,7 +17,7 @@ import { Protocol } from "pmtiles";
 let pmtilesRegistered = false;
 import type { CandidateCollection } from "../data/load";
 import { INITIAL_VIEW } from "../domain/area";
-import { SELECTED_COLOR } from "../domain/logic";
+import { HINT_MATCH_COLOR, SELECTED_COLOR } from "../domain/logic";
 import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
 
 const LOCAL_TAPPABLE = tappableExpression({ building: "building", name: "name", height: "height_m", levels: "levels" });
@@ -30,6 +30,8 @@ function localColor(defaultColor: string, nonTarget: string) {
     "case",
     ["boolean", ["feature-state", "selected"], false],
     SELECTED_COLOR,
+    ["boolean", ["feature-state", "hint"], false],
+    HINT_MATCH_COLOR,
     ["to-boolean", ["feature-state", "color"]],
     ["feature-state", "color"],
     LOCAL_TAPPABLE,
@@ -38,7 +40,16 @@ function localColor(defaultColor: string, nonTarget: string) {
   ];
 }
 function nationalColor(defaultColor: string, nonTarget: string) {
-  return ["case", ["boolean", ["feature-state", "selected"], false], SELECTED_COLOR, NATIONAL_TAPPABLE, defaultColor, nonTarget];
+  return [
+    "case",
+    ["boolean", ["feature-state", "selected"], false],
+    SELECTED_COLOR,
+    ["boolean", ["feature-state", "hint"], false],
+    HINT_MATCH_COLOR,
+    NATIONAL_TAPPABLE,
+    defaultColor,
+    nonTarget,
+  ];
 }
 
 export interface Pin {
@@ -83,6 +94,11 @@ interface Props {
   excludeCids?: string[];
   selectedNationalCid?: string | null;
   onNationalSelect?: (b: NationalBuilding) => void;
+  /** 未検証の参考情報でフィルターに該当した建物（cid "way/123"）。通常時 null */
+  hintMatchedCids?: Set<string> | null;
+  /** 参考情報の会社名ピン（GeoJSON Point、properties: cid, label, match） */
+  hintPins?: { type: "FeatureCollection"; features: unknown[] };
+  onHintPinClick?: (cid: string, lng: number, lat: number) => void;
 }
 
 /** 全国タイル上の建物（ソースのタグ値のみ） */
@@ -101,6 +117,10 @@ const L_3D = "bldg-3d";
 const L_OUTLINE = "bldg-outline";
 const L_NATIONAL = "bldg-national";
 const SRC_NATIONAL = "national";
+const SRC_PINS = "hint-pins";
+const L_PIN_DOT = "hint-pin-dot";
+const L_PIN_LABEL = "hint-pin-label";
+const EMPTY_FC = { type: "FeatureCollection", features: [] };
 
 export function MapView(p: Props) {
   const ref = useRef<HTMLDivElement>(null);
@@ -243,6 +263,45 @@ export function MapView(p: Props) {
           ],
         },
       });
+      // 参考情報（未検証）の会社名ピン
+      const textFont = (map.getStyle().layers?.find((l) => l.type === "symbol" && (l.layout as Record<string, unknown>)?.["text-font"])?.layout as Record<string, unknown> | undefined)?.["text-font"] ?? ["Noto Sans Regular"];
+      map.addSource(SRC_PINS, { type: "geojson", data: (latest.current.hintPins ?? EMPTY_FC) as never });
+      map.addLayer({
+        id: L_PIN_DOT,
+        type: "circle",
+        source: SRC_PINS,
+        minzoom: 10,
+        paint: {
+          "circle-radius": ["interpolate", ["linear"], ["zoom"], 10, 3, 15, 7],
+          "circle-color": ["case", ["boolean", ["get", "match"], false], HINT_MATCH_COLOR, "#ffffff"],
+          "circle-stroke-color": HINT_MATCH_COLOR,
+          "circle-stroke-width": 2.5,
+        },
+      });
+      map.addLayer({
+        id: L_PIN_LABEL,
+        type: "symbol",
+        source: SRC_PINS,
+        minzoom: 14,
+        layout: {
+          "text-field": ["get", "label"],
+          "text-font": textFont as never,
+          "text-size": 12,
+          "text-offset": [0, 1.1],
+          "text-anchor": "top",
+          "text-max-width": 9,
+          "text-optional": true,
+        },
+        paint: { "text-color": "#7a3d00", "text-halo-color": "#ffffff", "text-halo-width": 1.6 },
+      });
+      map.on("click", L_PIN_DOT, (e) => {
+        const f = e.features?.[0];
+        if (!f) return;
+        const [lng, lat] = (f.geometry as unknown as { coordinates: [number, number] }).coordinates;
+        latest.current.onHintPinClick?.(String(f.properties.cid), lng, lat);
+      });
+      map.on("mouseenter", L_PIN_DOT, () => (map.getCanvas().style.cursor = "pointer"));
+      map.on("mouseleave", L_PIN_DOT, () => (map.getCanvas().style.cursor = ""));
       readyRef.current = true;
       map.once("idle", () => latest.current.onReady?.());
       applyStates();
@@ -283,6 +342,7 @@ export function MapView(p: Props) {
     map.on("click", (e) => {
       const hits = map.getLayer(L_3D) ? map.queryRenderedFeatures(e.point, { layers: [L_3D] }) : [];
       if (hits.length) return;
+      if (map.getLayer(L_PIN_DOT) && map.queryRenderedFeatures(e.point, { layers: [L_PIN_DOT] }).length) return;
       onSelectRef.current(null, []);
       const natHits = map.getLayer(L_NATIONAL) ? map.queryRenderedFeatures(e.point, { layers: [L_NATIONAL] }) : [];
       if (!natHits.length) return;
@@ -396,6 +456,31 @@ export function MapView(p: Props) {
 
   useEffect(applyStates, [p.colorByFid, p.matchedFids, p.selectedFid, p.defaultColor, p.nonTargetColor]);
   useEffect(applyPoi, [p.hidePoiLabels]);
+
+  // 参考情報によるフィルター該当（全国タイルは cid、独自GeoJSONは fid で feature-state）
+  const appliedHint = useRef(new Set<string>());
+  const localFidByCid = useRef<Map<string, number> | null>(null);
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !readyRef.current) return;
+    if (!localFidByCid.current)
+      localFidByCid.current = new Map(p.candidates.features.map((f) => [f.properties.candidate_id.replace(/^osm:/, ""), f.properties.fid]));
+    const next = p.hintMatchedCids ?? new Set<string>();
+    const set = (cid: string, v: boolean) => {
+      const fid = localFidByCid.current!.get(cid);
+      if (fid !== undefined) map.setFeatureState({ source: SRC, id: fid }, { hint: v });
+      else if (map.getSource(SRC_NATIONAL)) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { hint: v });
+    };
+    for (const cid of appliedHint.current) if (!next.has(cid)) set(cid, false);
+    for (const cid of next) if (!appliedHint.current.has(cid)) set(cid, true);
+    appliedHint.current = new Set(next);
+  }, [p.hintMatchedCids, p.candidates]);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !readyRef.current) return;
+    (map.getSource(SRC_PINS) as GeoJSONSource | undefined)?.setData((p.hintPins ?? EMPTY_FC) as never);
+  }, [p.hintPins]);
 
   const appliedNatSel = useRef<string | null>(null);
   useEffect(() => {

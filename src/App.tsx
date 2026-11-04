@@ -3,6 +3,7 @@ import { loadBundle, loadCandidates, centroidOfFeature, type CandidateCollection
 import {
   DIMMED_COLOR,
   FILTER_HIGHLIGHT_COLOR,
+  HINT_MATCH_COLOR,
   NEUTRAL_VERIFIED_COLOR,
   NON_TARGET_COLOR,
   SELECTED_COLOR,
@@ -16,6 +17,9 @@ import type { PublicBundle } from "./domain/types";
 import { INITIAL_VIEW } from "./domain/area";
 import { MapView, type FlyRequest, type NationalBuilding } from "./map/MapView";
 import { NationalCard, NationalDetailPage } from "./components/National";
+import { useHintIndex } from "./components/Hints";
+import { hintCompaniesAsCompanies, hintCounts, hintMatches, isHintCompanyId, pinLabel } from "./domain/hints";
+import { generalContractorBuildings } from "./domain/logic";
 import { SearchBox } from "./components/SearchBox";
 import { FilterBar } from "./components/FilterBar";
 import { BuildingCard } from "./components/BuildingCard";
@@ -46,6 +50,15 @@ export default function App() {
   const [mapReady, setMapReady] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   const [national, setNational] = useState<NationalBuilding | null>(null);
+  // 未検証の参考情報（Wikidata）も地図・フィルターに使うか。既定はオン（ユーザー決定 2026-11-04）
+  const [showHints, setShowHints] = useState(() => {
+    try {
+      return localStorage.getItem("showHints") !== "false";
+    } catch {
+      return true;
+    }
+  });
+  const hintIndex = useHintIndex();
   const route = useRoute();
   const today = useMemo(() => todayISO(), []);
 
@@ -53,9 +66,16 @@ export default function App() {
   useEffect(() => {
     const m = initialMode();
     if (m !== "auto") return setDataMode(m);
-    loadBundle("real")
-      .then((b) => setDataMode(b.relationships.length > 0 ? "real" : "demo"))
-      .catch(() => setDataMode("demo"));
+    // 実データの確認済み関係、または参考情報（未検証）があれば実データ。どちらもなければデモ
+    Promise.all([
+      loadBundle("real").catch(() => null),
+      fetch(`${import.meta.env.BASE_URL}data/hints.json`)
+        .then((r) => (r.ok ? r.json() : null))
+        .catch(() => null),
+    ]).then(([b, h]) => {
+      const hasHints = !!h && Object.keys((h as { buildings?: object }).buildings ?? {}).length > 0;
+      setDataMode((b?.relationships.length ?? 0) > 0 || hasHints ? "real" : "demo");
+    });
   }, []);
 
   useEffect(() => {
@@ -77,6 +97,42 @@ export default function App() {
     [candidates],
   );
   const isDemo = dataMode === "demo";
+  // デモ（架空データ）には実在企業の参考情報を混ぜない
+  const hintsActive = showHints && !isDemo && hintIndex.byCid.size > 0;
+
+  const hintStuff = useMemo(() => {
+    if (!hintsActive) return null;
+    return { hc: hintCompaniesAsCompanies(hintIndex), counts: hintCounts(hintIndex) };
+  }, [hintsActive, hintIndex]);
+
+  const chipCompanies = useMemo(() => (vm ? [...vm.bundle.companies, ...(hintStuff?.hc ?? [])] : []), [vm, hintStuff]);
+  const chipCounts = useMemo(() => new Map([...(vm?.companyCounts ?? []), ...(hintStuff?.counts.all ?? [])]), [vm, hintStuff]);
+  const gcCompanies = useMemo(
+    () => (vm ? [...vm.gcCompanies, ...(hintStuff ? hintStuff.hc.filter((c) => hintStuff.counts.gc.has(c.company_id)) : [])] : []),
+    [vm, hintStuff],
+  );
+  const gcCounts = useMemo(() => {
+    const m = new Map(hintStuff?.counts.gc ?? []);
+    for (const c of vm?.gcCompanies ?? []) m.set(c.company_id, generalContractorBuildings(c.company_id, vm!.bundle.relationships).size);
+    return m;
+  }, [vm, hintStuff]);
+  const hintMatched = useMemo(() => (hintsActive ? hintMatches(hintIndex, mapMode, today) : null), [hintsActive, hintIndex, mapMode, today]);
+  const hintPins = useMemo(() => {
+    const features: unknown[] = [];
+    if (hintsActive)
+      for (const [cid, b] of hintIndex.byCid) {
+        if (b.lng === null || b.lat === null) continue;
+        if (hintMatched && !hintMatched.has(cid)) continue;
+        const l = pinLabel(b);
+        if (!l) continue;
+        features.push({
+          type: "Feature",
+          geometry: { type: "Point", coordinates: [b.lng, b.lat] },
+          properties: { cid, label: l.company, match: !!hintMatched },
+        });
+      }
+    return { type: "FeatureCollection" as const, features };
+  }, [hintsActive, hintIndex, hintMatched]);
 
   const candidateLites: CandidateLite[] = useMemo(() => {
     if (!vm) return [];
@@ -100,6 +156,31 @@ export default function App() {
       })
       .filter((c) => c.name);
   }, [vm]);
+  const searchCandidates: CandidateLite[] = useMemo(() => {
+    if (!hintsActive) return candidateLites;
+    const local = new Set(candidateLites.map((c) => c.candidate_id.replace(/^osm:/, "")));
+    const extra: CandidateLite[] = [];
+    for (const [cid, b] of hintIndex.byCid)
+      if (!local.has(cid) && b.lng !== null && b.lat !== null)
+        extra.push({ candidate_id: `hint:${cid}`, name: b.building_label, building_id: null, lng: b.lng, lat: b.lat });
+    return [...candidateLites, ...extra];
+  }, [candidateLites, hintsActive, hintIndex]);
+
+  const openHintBuilding = useCallback(
+    (cid: string, lng: number, lat: number) => {
+      const fid = vm?.candidates.features.find((f) => f.properties.candidate_id === `osm:${cid}`)?.properties.fid;
+      setFly({ lng, lat, zoom: 17, key: Date.now() });
+      setNotice(null);
+      if (fid !== undefined) {
+        setNational(null);
+        setSelected({ fid, nearby: [] });
+      } else {
+        setSelected(null);
+        setNational({ cid, name: hintIndex.byCid.get(cid)?.building_label ?? null, height: null, levels: null, building: null, lng, lat });
+      }
+    },
+    [vm, hintIndex],
+  );
 
   const selectFid = useCallback(
     (fid: number | null, nearby: number[] = []) => {
@@ -144,7 +225,7 @@ export default function App() {
       ) : route.page === "candidate" ? (
         <CandidateDetailPage vm={vm} fid={route.fid} today={today} isDemo={isDemo} />
       ) : route.page === "national" ? (
-        <NationalDetailPage cid={route.cid} building={national?.cid === route.cid ? national : null} isDemo={isDemo} />
+        <NationalDetailPage cid={route.cid} building={national?.cid === route.cid ? national : null} isDemo={isDemo} hintsOn={hintsActive} />
       ) : route.page === "company" ? (
         <CompanyDetailPage
           vm={vm}
@@ -190,6 +271,9 @@ export default function App() {
           nationalTilesUrl={NATIONAL_TILES_URL}
           excludeCids={excludeCids}
           selectedNationalCid={national?.cid ?? null}
+          hintMatchedCids={hintMatched}
+          hintPins={hintPins}
+          onHintPinClick={openHintBuilding}
           onNationalSelect={(b) => {
             setSelected(null);
             setNotice(null);
@@ -211,20 +295,25 @@ export default function App() {
           {vm && (
             <SearchBox
               buildings={vm.bundle.buildings}
-              companies={vm.bundle.companies}
-              candidates={candidateLites}
-              companyCounts={vm.companyCounts}
+              companies={chipCompanies}
+              candidates={searchCandidates}
+              companyCounts={chipCounts}
               gsiEnabled={GSI_ENABLED}
               onBuilding={(b) => {
                 const fid = vm.fidsByBuilding.get(b.building_id)?.[0];
                 if (fid !== undefined) flyToFid(fid);
               }}
               onCandidate={(c) => {
+                if (c.candidate_id.startsWith("hint:")) return openHintBuilding(c.candidate_id.slice(5), c.lng, c.lat);
                 const fid = vm.candidates.features.find((f) => f.properties.candidate_id === c.candidate_id)?.properties.fid;
                 if (fid !== undefined) flyToFid(fid);
               }}
               onCompanyFilter={(c) => setMapMode({ kind: "company", companyId: c.company_id, roles: null })}
-              onCompanyDetail={(c) => (location.hash = href.company(c.company_id))}
+              onCompanyDetail={(c) =>
+                isHintCompanyId(c.company_id)
+                  ? setMapMode({ kind: "company", companyId: c.company_id, roles: null })
+                  : (location.hash = href.company(c.company_id))
+              }
               onPlace={(p) => setFly({ lng: p.lng, lat: p.lat, zoom: p.zoom, key: Date.now() })}
             />
           )}
@@ -241,12 +330,13 @@ export default function App() {
         </div>
         {vm && (
           <FilterBar
-            companies={vm.bundle.companies}
-            companyCounts={vm.companyCounts}
-            gcCompanies={vm.gcCompanies}
-            relationships={vm.bundle.relationships}
+            companies={chipCompanies}
+            companyCounts={chipCounts}
+            gcCompanies={gcCompanies}
+            gcCounts={gcCounts}
             mode={mapMode}
-            matchedCount={vm.matchedBuildingIds?.size ?? null}
+            matchedCount={vm.matchedBuildingIds ? vm.matchedBuildingIds.size + (hintMatched?.size ?? 0) : null}
+            matchedUnverified={hintMatched?.size ?? 0}
             onChange={changeMapMode}
           />
         )}
@@ -257,7 +347,24 @@ export default function App() {
             </span>
           ) : (
             <span>
-              <strong>実データ</strong>：公開中の企業関係 {vm?.bundle.stats.published_relationship_count ?? 0}件（出典確認済みのみ）
+              <strong>実データ</strong>：確認済みの企業関係 {vm?.bundle.stats.published_relationship_count ?? 0}件
+              {hintIndex.byCid.size > 0 && (
+                <label className="hinttoggle">
+                  <input
+                    type="checkbox"
+                    checked={showHints}
+                    onChange={(e) => {
+                      setShowHints(e.target.checked);
+                      try {
+                        localStorage.setItem("showHints", String(e.target.checked));
+                      } catch {
+                        /* 保存できなくても動作は継続 */
+                      }
+                    }}
+                  />
+                  参考情報（未検証）も表示 {hintIndex.byCid.size.toLocaleString()}棟
+                </label>
+              )}
             </span>
           )}
           <button className="linkbtn" onClick={() => setDataMode(isDemo ? "real" : "demo")}>
@@ -297,6 +404,11 @@ export default function App() {
                 </li>
               </>
             )}
+            {hintsActive && (
+              <li>
+                <span className="swatch" style={{ background: HINT_MATCH_COLOR }} /> 未検証の参考情報（Wikidata）で該当／会社名ピン
+              </li>
+            )}
             <li>
               <span className="swatch" style={{ background: SELECTED_COLOR }} /> 選択中
             </li>
@@ -308,7 +420,7 @@ export default function App() {
       </div>
 
       {national && !selected && !notice && route.page === "map" && (
-        <NationalCard b={national} onClose={() => setNational(null)} />
+        <NationalCard b={national} onClose={() => setNational(null)} hintsOn={hintsActive} />
       )}
       {notice && !selected && route.page === "map" && (
         <div className="notice" role="status">
@@ -327,6 +439,7 @@ export default function App() {
           isDemo={isDemo}
           onClose={() => setSelected(null)}
           onPick={flyToFid}
+          hintsOn={hintsActive}
         />
       )}
       {page}

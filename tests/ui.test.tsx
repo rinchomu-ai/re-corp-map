@@ -18,7 +18,7 @@ const counts = new Map([
 
 function renderBar(mode: MapMode, onChange = vi.fn()) {
   render(
-    <FilterBar companies={companies} companyCounts={counts} gcCompanies={[companies[1]]} relationships={rels} mode={mode} matchedCount={2} onChange={onChange} />,
+    <FilterBar companies={companies} companyCounts={counts} gcCompanies={[companies[1]]} gcCounts={new Map([["B", 1]])} mode={mode} matchedCount={2} onChange={onChange} />,
   );
   return onChange;
 }
@@ -53,7 +53,7 @@ describe("FilterBar", () => {
 
   it("ゼネコン選択中は件数と注記を表示", () => {
     renderBar({ kind: "gc", companyId: "B" });
-    expect(screen.getByText(/施工として確認 2棟/)).toBeTruthy();
+    expect(screen.getByText(/施工 2棟/)).toBeTruthy();
     expect(screen.getByText(/施工以外の関係は含みません/)).toBeTruthy();
   });
 });

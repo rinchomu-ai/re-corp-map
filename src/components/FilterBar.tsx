@@ -1,23 +1,41 @@
 import { useState } from "react";
-import { generalContractorBuildings, type MapMode } from "../domain/logic";
-import { ROLES, ROLE_LABELS, type Company, type Relationship, type Role } from "../domain/types";
+import { type MapMode } from "../domain/logic";
+import { ROLES, ROLE_LABELS, type Company, type Role } from "../domain/types";
+
+type ChipCompany = Company & { is_unverified?: boolean };
+const MAX_CHIPS = 30;
+const MAX_GC = 60;
 
 interface Props {
-  companies: Company[];
+  companies: ChipCompany[];
   companyCounts: Map<string, number>;
-  gcCompanies: Company[];
-  relationships: Relationship[];
+  gcCompanies: ChipCompany[];
+  /** 施工会社としての建物数 */
+  gcCounts: Map<string, number>;
   mode: MapMode;
   matchedCount: number | null;
+  /** うち未検証の参考情報による該当数 */
+  matchedUnverified?: number;
   onChange: (m: MapMode) => void;
 }
 
-export function FilterBar({ companies, companyCounts, gcCompanies, relationships, mode, matchedCount, onChange }: Props) {
+export function FilterBar({ companies, companyCounts, gcCompanies, gcCounts, mode, matchedCount, matchedUnverified = 0, onChange }: Props) {
   const [gcOpen, setGcOpen] = useState(false);
   // 関係が確認された建物の多い順（未決事項#5の暫定ルール）
-  const chips = companies
-    .filter((c) => (companyCounts.get(c.company_id) ?? 0) > 0)
-    .sort((a, b) => (companyCounts.get(b.company_id) ?? 0) - (companyCounts.get(a.company_id) ?? 0));
+  // 確認済みの企業を先に、未検証の参考情報の企業は建物数の多い順に上位のみ（他は検索から選べる）
+  const byCount = (a: ChipCompany, b: ChipCompany) => (companyCounts.get(b.company_id) ?? 0) - (companyCounts.get(a.company_id) ?? 0);
+  const withCount = companies.filter((c) => (companyCounts.get(c.company_id) ?? 0) > 0);
+  const chips = [
+    ...withCount.filter((c) => !c.is_unverified).sort(byCount),
+    ...withCount.filter((c) => c.is_unverified).sort(byCount).slice(0, MAX_CHIPS),
+  ];
+  if (selected(mode) && !chips.some((c) => c.company_id === selected(mode))) {
+    const extra = companies.find((c) => c.company_id === selected(mode));
+    if (extra && mode.kind === "company") chips.unshift(extra);
+  }
+  const gcList = [...gcCompanies]
+    .sort((a, b) => Number(!!a.is_unverified) - Number(!!b.is_unverified) || (gcCounts.get(b.company_id) ?? 0) - (gcCounts.get(a.company_id) ?? 0))
+    .slice(0, MAX_GC);
 
   const selectedCompany = mode.kind === "company" ? mode.companyId : null;
   const selectedGc = mode.kind === "gc" ? mode.companyId : null;
@@ -45,7 +63,8 @@ export function FilterBar({ companies, companyCounts, gcCompanies, relationships
         {chips.map((c) => (
           <button
             key={c.company_id}
-            className={`chip ${selectedCompany === c.company_id ? "chip--on" : ""}`}
+            className={`chip ${selectedCompany === c.company_id ? "chip--on" : ""} ${c.is_unverified ? "chip--unverified" : ""}`}
+            title={c.is_unverified ? "未検証の参考情報（Wikidata）による企業" : undefined}
             aria-pressed={selectedCompany === c.company_id}
             onClick={() =>
               onChange(selectedCompany === c.company_id ? { kind: "normal" } : { kind: "company", companyId: c.company_id, roles: null })
@@ -72,8 +91,8 @@ export function FilterBar({ companies, companyCounts, gcCompanies, relationships
       {gcOpen && (
         <div className="popover" role="listbox" aria-label="施工会社（ゼネコン）で絞り込む">
           <div className="popover__title">施工会社として確認された建物だけを表示</div>
-          {gcCompanies.map((c) => {
-            const n = generalContractorBuildings(c.company_id, relationships).size;
+          {gcList.map((c) => {
+            const n = gcCounts.get(c.company_id) ?? 0;
             return (
               <button
                 key={c.company_id}
@@ -85,7 +104,10 @@ export function FilterBar({ companies, companyCounts, gcCompanies, relationships
                   setGcOpen(false);
                 }}
               >
-                {c.name}
+                <span>
+                  {c.name}
+                  {c.is_unverified && <span className="tag-unverified">未検証</span>}
+                </span>
                 <span className="chip__count">{n}棟</span>
               </button>
             );
@@ -98,7 +120,9 @@ export function FilterBar({ companies, companyCounts, gcCompanies, relationships
         <div className="filterbar" aria-live="polite">
           <div className="filterbar__head">
             <strong>{nameOf(mode.companyId)}</strong> が関係する建物
-            <span className="filterbar__count">該当 {matchedCount ?? 0}棟</span>
+            <span className="filterbar__count">
+              該当 {matchedCount ?? 0}棟{matchedUnverified > 0 && <small>（うち未検証 {matchedUnverified}）</small>}
+            </span>
             <button className="btn btn--small" onClick={() => onChange({ kind: "normal" })}>
               解除
             </button>
@@ -119,7 +143,9 @@ export function FilterBar({ companies, companyCounts, gcCompanies, relationships
         <div className="filterbar" aria-live="polite">
           <div className="filterbar__head">
             施工会社 <strong>{nameOf(mode.companyId)}</strong>
-            <span className="filterbar__count">施工として確認 {matchedCount ?? 0}棟</span>
+            <span className="filterbar__count">
+              施工 {matchedCount ?? 0}棟{matchedUnverified > 0 && <small>（うち未検証 {matchedUnverified}）</small>}
+            </span>
             <button className="btn btn--small" onClick={() => onChange({ kind: "normal" })}>
               解除
             </button>
@@ -129,4 +155,8 @@ export function FilterBar({ companies, companyCounts, gcCompanies, relationships
       )}
     </div>
   );
+}
+
+function selected(m: MapMode): string | null {
+  return m.kind === "normal" ? null : m.companyId;
 }
