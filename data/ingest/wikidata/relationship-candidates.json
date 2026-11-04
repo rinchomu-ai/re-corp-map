@@ -1,0 +1,2163 @@
+{
+  "fetched_at": "2026-11-04T11:41:55.718Z",
+  "license": "CC0 1.0 (Wikidata)",
+  "scope": "initial_area",
+  "candidates": [
+    {
+      "wikidata_item": "Q583055",
+      "building_label": "Bunkamura",
+      "osm_candidates": [
+        "osm:way/137083600"
+      ],
+      "osm_names": [
+        null
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.695 35.660833)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q130740395",
+      "company_label": "株式会社東急文化村",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [
+        "https://www.bunkamura.co.jp/company/aboutus/services.html"
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q583055#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q125394189",
+      "building_label": "GYRE",
+      "osm_candidates": [
+        "osm:way/139043792"
+      ],
+      "osm_names": [
+        "ジャイル"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.7069 35.6674)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q3116531",
+      "company_label": "竹中工務店",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q125394189#P84",
+      "review_flags": [
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q125394189",
+      "building_label": "GYRE",
+      "osm_candidates": [
+        "osm:way/139043792"
+      ],
+      "osm_names": [
+        "ジャイル"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.7069 35.6674)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q932801",
+      "company_label": "MVRDV",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q125394189#P84",
+      "review_flags": [
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q124291063",
+      "building_label": "JR東日本渋谷駅",
+      "osm_candidates": [
+        "osm:way/904652357"
+      ],
+      "osm_names": [
+        "渋谷"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.701742 35.657954)",
+      "wikidata_property": "P127",
+      "property_label": "所有者",
+      "role": "owner",
+      "company_wikidata": "Q499071",
+      "company_label": "東日本旅客鉄道",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q124291063#P127",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q124291063",
+      "building_label": "JR東日本渋谷駅",
+      "osm_candidates": [
+        "osm:way/904652357"
+      ],
+      "osm_names": [
+        "渋谷"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.701742 35.657954)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q499071",
+      "company_label": "東日本旅客鉄道",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q124291063#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q6327697",
+      "building_label": "KDDI デザイニングスタジオ",
+      "osm_candidates": [
+        "osm:way/521431349"
+      ],
+      "osm_names": [
+        "New Balance"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.706882516 35.669972479)",
+      "wikidata_property": "P193",
+      "property_label": "施工者",
+      "role": "general_contractor",
+      "company_wikidata": "Q11527014",
+      "company_label": "東急建設",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [
+        "https://www.tokyu-cnst.co.jp/works/55.html"
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q6327697#P193",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認",
+        "Wikidata上で解体・廃止（2014-11-16）：過去の建物の可能性"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q773124",
+      "building_label": "NHKホール",
+      "osm_candidates": [
+        "osm:way/102123743"
+      ],
+      "osm_names": [
+        "NHKホール"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.69737778 35.66634722)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q11235007",
+      "company_label": "NHKサービスセンター",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q773124#P137",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q125055635",
+      "building_label": "Nintendo TOKYO",
+      "osm_candidates": [
+        "osm:way/451564412"
+      ],
+      "osm_names": [
+        "渋谷Parco"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.6989888 35.661925)",
+      "wikidata_property": "P127",
+      "property_label": "所有者",
+      "role": "owner",
+      "company_wikidata": "Q8093",
+      "company_label": "任天堂",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q125055635#P127",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q111067687",
+      "building_label": "OYO Hotel New Washington Shibuya",
+      "osm_candidates": [
+        "osm:way/138382975"
+      ],
+      "osm_names": [
+        null
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.6940599 35.664903974)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q24906315",
+      "company_label": "オヨ",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q111067687#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q11240208",
+      "building_label": "QFRONT",
+      "osm_candidates": [
+        "osm:way/136691386"
+      ],
+      "osm_names": [
+        "QFRONT"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.700306 35.659917)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q11285799",
+      "company_label": "アール・アイ・エー",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q11240208#P84",
+      "review_flags": [
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q110144078",
+      "building_label": "Shibuya Sakura Stage",
+      "osm_candidates": [
+        "osm:way/1200029947"
+      ],
+      "osm_names": [
+        "Shibuya Sakura Stage SHIBUYA Tower"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.702 35.6567)",
+      "wikidata_property": "P193",
+      "property_label": "施工者",
+      "role": "general_contractor",
+      "company_wikidata": "Q1081154",
+      "company_label": "鹿島建設",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q110144078#P193",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q110144078",
+      "building_label": "Shibuya Sakura Stage",
+      "osm_candidates": [
+        "osm:way/1200029947"
+      ],
+      "osm_names": [
+        "Shibuya Sakura Stage SHIBUYA Tower"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.702 35.6567)",
+      "wikidata_property": "P193",
+      "property_label": "施工者",
+      "role": "general_contractor",
+      "company_wikidata": "Q11496515",
+      "company_label": "戸田建設",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q110144078#P193",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q116281743",
+      "building_label": "SHIBUYA SKY",
+      "osm_candidates": [
+        "osm:way/617560918"
+      ],
+      "osm_names": [
+        "渋谷スクランブルスクエア"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.702264 35.658462)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q11368837",
+      "company_label": "乃村工藝社",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q116281743#P84",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認",
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q116281743",
+      "building_label": "SHIBUYA SKY",
+      "osm_candidates": [
+        "osm:way/617560918"
+      ],
+      "osm_names": [
+        "渋谷スクランブルスクエア"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.702264 35.658462)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q2804130",
+      "company_label": "日建設計",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q116281743#P84",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認",
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q111866026",
+      "building_label": "SHIBUYA STREAM HOTEL",
+      "osm_candidates": [],
+      "osm_names": [],
+      "osm_match": "none",
+      "coord": "Point(139.70288 35.657017)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q119658325",
+      "company_label": "東急ホテルズ&リゾーツ",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q111866026#P137",
+      "review_flags": [
+        "OSM建物と未対応"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q85870294",
+      "building_label": "ウィズ原宿",
+      "osm_candidates": [
+        "osm:way/548694425"
+      ],
+      "osm_names": [
+        "WITH HARAJUKU"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.703194 35.670556)",
+      "wikidata_property": "P193",
+      "property_label": "施工者",
+      "role": "general_contractor",
+      "company_wikidata": "Q3116531",
+      "company_label": "竹中工務店",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [
+        "https://withharajuku.jp/about/architecture/"
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q85870294#P193",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q85870294",
+      "building_label": "ウィズ原宿",
+      "osm_candidates": [
+        "osm:way/548694425"
+      ],
+      "osm_names": [
+        "WITH HARAJUKU"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.703194 35.670556)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q11236221",
+      "company_label": "NTT都市開発",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q85870294#P137",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q140729663",
+      "building_label": "ウェディングアベニュー南青山店",
+      "osm_candidates": [
+        "osm:way/139986651"
+      ],
+      "osm_names": [
+        null
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.713782094 35.660039006)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q140730138",
+      "company_label": "株式会社WEDDING AVE.",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q140729663#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q140729887",
+      "building_label": "ウェディングアベニュー表参道店",
+      "osm_candidates": [
+        "osm:way/140116570"
+      ],
+      "osm_names": [
+        null
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.7143924 35.666426)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q140730138",
+      "company_label": "株式会社WEDDING AVE.",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q140729887#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q904037",
+      "building_label": "スパイラル",
+      "osm_candidates": [
+        "osm:way/140087598"
+      ],
+      "osm_names": [
+        "スパイラル"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.71168 35.66368)",
+      "wikidata_property": "P127",
+      "property_label": "所有者",
+      "role": "owner",
+      "company_wikidata": "Q909522",
+      "company_label": "ワコール",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q904037#P127",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q5065298",
+      "building_label": "セルリアンタワー",
+      "osm_candidates": [
+        "osm:way/55441040"
+      ],
+      "osm_names": [
+        "セルリアンタワー"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.69947 35.65647)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q11527026",
+      "company_label": "東急設計コンサルタント",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q5065298#P84",
+      "review_flags": [
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q5065298",
+      "building_label": "セルリアンタワー",
+      "osm_candidates": [
+        "osm:way/55441040"
+      ],
+      "osm_names": [
+        "セルリアンタワー"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.69947 35.65647)",
+      "wikidata_property": "P127",
+      "property_label": "所有者",
+      "role": "owner",
+      "company_wikidata": "Q1332242",
+      "company_label": "東急",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q5065298#P127",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q5065298",
+      "building_label": "セルリアンタワー",
+      "osm_candidates": [
+        "osm:way/55441040"
+      ],
+      "osm_names": [
+        "セルリアンタワー"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.69947 35.65647)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q11630511",
+      "company_label": "観光企画設計社",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q5065298#P84",
+      "review_flags": [
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q5065298",
+      "building_label": "セルリアンタワー",
+      "osm_candidates": [
+        "osm:way/55441040"
+      ],
+      "osm_names": [
+        "セルリアンタワー"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.69947 35.65647)",
+      "wikidata_property": "P193",
+      "property_label": "施工者",
+      "role": "general_contractor",
+      "company_wikidata": "Q11527014",
+      "company_label": "東急建設",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q5065298#P193",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q130746555",
+      "building_label": "セルリアンタワー能楽堂",
+      "osm_candidates": [
+        "osm:way/55441040"
+      ],
+      "osm_names": [
+        "セルリアンタワー"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.699429 35.656439)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q130740395",
+      "company_label": "株式会社東急文化村",
+      "valid_from": "2011-12-01",
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [
+        "https://www.bunkamura.co.jp/company/aboutus/services.html"
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q130746555#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q111406671",
+      "building_label": "ドーミーインPREMIUM渋谷神宮前",
+      "osm_candidates": [
+        "osm:way/138917082"
+      ],
+      "osm_names": [
+        null
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.70212 35.665733)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q11323504",
+      "company_label": "ドーミーイン",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q111406671#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q131437508",
+      "building_label": "プラウド神宮前",
+      "osm_candidates": [
+        "osm:way/138932248"
+      ],
+      "osm_names": [
+        null
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.702502469 35.668270664)",
+      "wikidata_property": "P193",
+      "property_label": "施工者",
+      "role": "general_contractor",
+      "company_wikidata": "Q4050344",
+      "company_label": "三井住友建設",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [
+        "https://note.com/mansion_tokyo/n/n0b96a2f920c3"
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q131437508#P193",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q56322351",
+      "building_label": "プラダ青山店",
+      "osm_candidates": [
+        "osm:way/140009030"
+      ],
+      "osm_names": [
+        null
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.8255742 35.695599)",
+      "wikidata_property": "P127",
+      "property_label": "所有者",
+      "role": "owner",
+      "company_wikidata": "Q193136",
+      "company_label": "プラダ",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q56322351#P127",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q56322351",
+      "building_label": "プラダ青山店",
+      "osm_candidates": [
+        "osm:way/140009030"
+      ],
+      "osm_names": [
+        null
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.8255742 35.695599)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q308776",
+      "company_label": "ヘルツォーク&ド・ムーロン",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q56322351#P84",
+      "review_flags": [
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q11345967",
+      "building_label": "ユーロスペース",
+      "osm_candidates": [
+        "osm:way/136570590"
+      ],
+      "osm_names": [
+        "プリンセス"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.695193888 35.659278055)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q104711465",
+      "company_label": "ユーロスペース",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q11345967#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q1770607",
+      "building_label": "ラフォーレ原宿",
+      "osm_candidates": [
+        "osm:way/139043545"
+      ],
+      "osm_names": [
+        "ラフォーレ原宿"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.7055 35.669083)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q1770691",
+      "company_label": "森ビル",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q1770607#P137",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q11351353",
+      "building_label": "ワシントンハイツ",
+      "osm_candidates": [
+        "osm:way/138695731"
+      ],
+      "osm_names": [
+        null
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.700225639 35.670215341)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q1062935",
+      "company_label": "在日米軍",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q11351353#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認",
+        "Wikidata上で解体・廃止（1964-01-01）：過去の建物の可能性"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q11473108",
+      "building_label": "岡本太郎記念館",
+      "osm_candidates": [
+        "osm:way/139986625"
+      ],
+      "osm_names": [
+        null
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.715583 35.661308)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q106178875",
+      "company_label": "岡本太郎記念現代芸術振興財団",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q11473108#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q109934109",
+      "building_label": "宮益坂ビルディング",
+      "osm_candidates": [
+        "osm:way/491722174"
+      ],
+      "osm_names": [
+        "宮益坂ビルディング"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.703805555 35.659611111)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q17212048",
+      "company_label": "日建ハウジングシステム",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q109934109#P84",
+      "review_flags": [
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q124291578",
+      "building_label": "京王電鉄渋谷駅",
+      "osm_candidates": [
+        "osm:way/87250190"
+      ],
+      "osm_names": [
+        "渋谷マークシティEAST"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.699444444 35.658611111)",
+      "wikidata_property": "P127",
+      "property_label": "所有者",
+      "role": "owner",
+      "company_wikidata": "Q1332506",
+      "company_label": "京王電鉄",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q124291578#P127",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q124291578",
+      "building_label": "京王電鉄渋谷駅",
+      "osm_candidates": [
+        "osm:way/87250190"
+      ],
+      "osm_names": [
+        "渋谷マークシティEAST"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.699444444 35.658611111)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q1332506",
+      "company_label": "京王電鉄",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q124291578#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q1069457",
+      "building_label": "国立代々木競技場",
+      "osm_candidates": [
+        "osm:way/101925760"
+      ],
+      "osm_names": [
+        "代々木第一体育館"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.700278 35.6675)",
+      "wikidata_property": "P193",
+      "property_label": "施工者",
+      "role": "general_contractor",
+      "company_wikidata": "Q7496874",
+      "company_label": "清水建設",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q1069457#P193",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q1069457",
+      "building_label": "国立代々木競技場",
+      "osm_candidates": [
+        "osm:way/101925760"
+      ],
+      "osm_names": [
+        "代々木第一体育館"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.700278 35.6675)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q11506553",
+      "company_label": "日本スポーツ振興センター",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q1069457#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q1069457",
+      "building_label": "国立代々木競技場",
+      "osm_candidates": [
+        "osm:way/101925760"
+      ],
+      "osm_names": [
+        "代々木第一体育館"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.700278 35.6675)",
+      "wikidata_property": "P193",
+      "property_label": "施工者",
+      "role": "general_contractor",
+      "company_wikidata": "Q384730",
+      "company_label": "大林組",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q1069457#P193",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q123338101",
+      "building_label": "住友不動産渋谷タワー",
+      "osm_candidates": [
+        "osm:way/1493582798"
+      ],
+      "osm_names": [
+        "アベマタワーズ"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.69628046 35.66246674)",
+      "wikidata_property": "P193",
+      "property_label": "施工者",
+      "role": "general_contractor",
+      "company_wikidata": "Q11628762",
+      "company_label": "西松建設",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q123338101#P193",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q123338101",
+      "building_label": "住友不動産渋谷タワー",
+      "osm_candidates": [
+        "osm:way/1493582798"
+      ],
+      "osm_names": [
+        "アベマタワーズ"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.69628046 35.66246674)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q11369636",
+      "company_label": "久米設計",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q123338101#P84",
+      "review_flags": [
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q97310199",
+      "building_label": "渋谷 パルコ・ヒューリックビル",
+      "osm_candidates": [
+        "osm:way/451564412"
+      ],
+      "osm_names": [
+        "渋谷Parco"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.698944444 35.661972222)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q3116531",
+      "company_label": "竹中工務店",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q97310199#P84",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認",
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q97310199",
+      "building_label": "渋谷 パルコ・ヒューリックビル",
+      "osm_candidates": [
+        "osm:way/451564412"
+      ],
+      "osm_names": [
+        "渋谷Parco"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.698944444 35.661972222)",
+      "wikidata_property": "P127",
+      "property_label": "所有者",
+      "role": "owner",
+      "company_wikidata": "Q10620164",
+      "company_label": "パルコ",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q97310199#P127",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q97310199",
+      "building_label": "渋谷 パルコ・ヒューリックビル",
+      "osm_candidates": [
+        "osm:way/451564412"
+      ],
+      "osm_names": [
+        "渋谷Parco"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.698944444 35.661972222)",
+      "wikidata_property": "P193",
+      "property_label": "施工者",
+      "role": "general_contractor",
+      "company_wikidata": "Q3116531",
+      "company_label": "竹中工務店",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q97310199#P193",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q97310199",
+      "building_label": "渋谷 パルコ・ヒューリックビル",
+      "osm_candidates": [
+        "osm:way/451564412"
+      ],
+      "osm_names": [
+        "渋谷Parco"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.698944444 35.661972222)",
+      "wikidata_property": "P127",
+      "property_label": "所有者",
+      "role": "owner",
+      "company_wikidata": "Q11330273",
+      "company_label": "ヒューリック",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q97310199#P127",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q111406672",
+      "building_label": "渋谷エクセルホテル東急",
+      "osm_candidates": [
+        "osm:way/87250190"
+      ],
+      "osm_names": [
+        "渋谷マークシティEAST"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.6997 35.65875)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q11527004",
+      "company_label": "東急ホテルズ",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q111406672#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q64026922",
+      "building_label": "渋谷スクランブルスクエア",
+      "osm_candidates": [
+        "osm:way/617560918"
+      ],
+      "osm_names": [
+        "渋谷スクランブルスクエア"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.701611111 35.658277777)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q11309024",
+      "company_label": "JR東日本建築設計",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q64026922#P84",
+      "review_flags": [
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q64026922",
+      "building_label": "渋谷スクランブルスクエア",
+      "osm_candidates": [
+        "osm:way/617560918"
+      ],
+      "osm_names": [
+        "渋谷スクランブルスクエア"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.701611111 35.658277777)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q499071",
+      "company_label": "東日本旅客鉄道",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q64026922#P84",
+      "review_flags": [
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q64026922",
+      "building_label": "渋谷スクランブルスクエア",
+      "osm_candidates": [
+        "osm:way/617560918"
+      ],
+      "osm_names": [
+        "渋谷スクランブルスクエア"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.701611111 35.658277777)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q2804130",
+      "company_label": "日建設計",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q64026922#P84",
+      "review_flags": [
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q64026922",
+      "building_label": "渋谷スクランブルスクエア",
+      "osm_candidates": [
+        "osm:way/617560918"
+      ],
+      "osm_names": [
+        "渋谷スクランブルスクエア"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.701611111 35.658277777)",
+      "wikidata_property": "P193",
+      "property_label": "施工者",
+      "role": "general_contractor",
+      "company_wikidata": "Q11527014",
+      "company_label": "東急建設",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q64026922#P193",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q64026922",
+      "building_label": "渋谷スクランブルスクエア",
+      "osm_candidates": [
+        "osm:way/617560918"
+      ],
+      "osm_names": [
+        "渋谷スクランブルスクエア"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.701611111 35.658277777)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q11527026",
+      "company_label": "東急設計コンサルタント",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q64026922#P84",
+      "review_flags": [
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q64026922",
+      "building_label": "渋谷スクランブルスクエア",
+      "osm_candidates": [
+        "osm:way/617560918"
+      ],
+      "osm_names": [
+        "渋谷スクランブルスクエア"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.701611111 35.658277777)",
+      "wikidata_property": "P193",
+      "property_label": "施工者",
+      "role": "general_contractor",
+      "company_wikidata": "Q3178370",
+      "company_label": "大成建設",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q64026922#P193",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q64026922",
+      "building_label": "渋谷スクランブルスクエア",
+      "osm_candidates": [
+        "osm:way/617560918"
+      ],
+      "osm_names": [
+        "渋谷スクランブルスクエア"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.701611111 35.658277777)",
+      "wikidata_property": "P127",
+      "property_label": "所有者",
+      "role": "owner",
+      "company_wikidata": "Q1332242",
+      "company_label": "東急",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q64026922#P127",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q64026922",
+      "building_label": "渋谷スクランブルスクエア",
+      "osm_candidates": [
+        "osm:way/617560918"
+      ],
+      "osm_names": [
+        "渋谷スクランブルスクエア"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.701611111 35.658277777)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q682894",
+      "company_label": "東京地下鉄",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q64026922#P84",
+      "review_flags": [
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q64026922",
+      "building_label": "渋谷スクランブルスクエア",
+      "osm_candidates": [
+        "osm:way/617560918"
+      ],
+      "osm_names": [
+        "渋谷スクランブルスクエア"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.701611111 35.658277777)",
+      "wikidata_property": "P127",
+      "property_label": "所有者",
+      "role": "owner",
+      "company_wikidata": "Q499071",
+      "company_label": "東日本旅客鉄道",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q64026922#P127",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q64026922",
+      "building_label": "渋谷スクランブルスクエア",
+      "osm_candidates": [
+        "osm:way/617560918"
+      ],
+      "osm_names": [
+        "渋谷スクランブルスクエア"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.701611111 35.658277777)",
+      "wikidata_property": "P127",
+      "property_label": "所有者",
+      "role": "owner",
+      "company_wikidata": "Q682894",
+      "company_label": "東京地下鉄",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q64026922#P127",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q64026922",
+      "building_label": "渋谷スクランブルスクエア",
+      "osm_candidates": [
+        "osm:way/617560918"
+      ],
+      "osm_names": [
+        "渋谷スクランブルスクエア"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.701611111 35.658277777)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q139882163",
+      "company_label": "隈研吾建築都市設計事務所",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q64026922#P84",
+      "review_flags": [
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q17992805",
+      "building_label": "渋谷パルコ",
+      "osm_candidates": [
+        "osm:way/451564412"
+      ],
+      "osm_names": [
+        "渋谷Parco"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.698952777 35.661988888)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q10620164",
+      "company_label": "パルコ",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q17992805#P137",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q85882092",
+      "building_label": "渋谷フクラス",
+      "osm_candidates": [
+        "osm:way/55588118"
+      ],
+      "osm_names": [
+        "渋谷フクラス"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.700306 35.657667)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q7814064",
+      "company_label": "東急不動産",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q85882092#P137",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q85882092",
+      "building_label": "渋谷フクラス",
+      "osm_candidates": [
+        "osm:way/55588118"
+      ],
+      "osm_names": [
+        "渋谷フクラス"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.700306 35.657667)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q2804130",
+      "company_label": "日建設計",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q85882092#P84",
+      "review_flags": [
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q85882092",
+      "building_label": "渋谷フクラス",
+      "osm_candidates": [
+        "osm:way/55588118"
+      ],
+      "osm_names": [
+        "渋谷フクラス"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.700306 35.657667)",
+      "wikidata_property": "P193",
+      "property_label": "施工者",
+      "role": "general_contractor",
+      "company_wikidata": "Q7496874",
+      "company_label": "清水建設",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q85882092#P193",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q85882092",
+      "building_label": "渋谷フクラス",
+      "osm_candidates": [
+        "osm:way/55588118"
+      ],
+      "osm_names": [
+        "渋谷フクラス"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.700306 35.657667)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q7496874",
+      "company_label": "清水建設",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q85882092#P84",
+      "review_flags": [
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q5364903",
+      "building_label": "渋谷マークシティ",
+      "osm_candidates": [
+        "osm:way/355250632"
+      ],
+      "osm_names": [
+        null
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.698694 35.658278)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q11527026",
+      "company_label": "東急設計コンサルタント",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q5364903#P84",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認",
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q5364903",
+      "building_label": "渋谷マークシティ",
+      "osm_candidates": [
+        "osm:way/355250632"
+      ],
+      "osm_names": [
+        null
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.698694 35.658278)",
+      "wikidata_property": "P84",
+      "property_label": "設計者",
+      "role": "other",
+      "company_wikidata": "Q11509101",
+      "company_label": "日本設計",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q5364903#P84",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認",
+        "設計者は本アプリの役割一覧外（other扱い）"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q65266322",
+      "building_label": "常盤松御用邸",
+      "osm_candidates": [
+        "osm:way/141296986"
+      ],
+      "osm_names": [
+        "常盤松御用邸"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.7125 35.6575)",
+      "wikidata_property": "P193",
+      "property_label": "施工者",
+      "role": "general_contractor",
+      "company_wikidata": "Q7496874",
+      "company_label": "清水建設",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [
+        "https://www.daas.jp/search_site/detailInfo.php?a_id=3252"
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q65266322#P193",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q4389637",
+      "building_label": "神泉駅",
+      "osm_candidates": [
+        "osm:way/60264930"
+      ],
+      "osm_names": [
+        null
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.693611111 35.657222222)",
+      "wikidata_property": "P127",
+      "property_label": "所有者",
+      "role": "owner",
+      "company_wikidata": "Q1332506",
+      "company_label": "京王電鉄",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q4389637#P127",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q4389637",
+      "building_label": "神泉駅",
+      "osm_candidates": [
+        "osm:way/60264930"
+      ],
+      "osm_names": [
+        null
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.693611111 35.657222222)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q1332506",
+      "company_label": "京王電鉄",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q4389637#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q105597976",
+      "building_label": "青山グランドホテル",
+      "osm_candidates": [
+        "osm:way/475458674"
+      ],
+      "osm_names": [
+        "theARGYLEaoyama"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.715805555 35.669444444)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q65242214",
+      "company_label": "プラン ドゥ シー",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q105597976#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q1204253",
+      "building_label": "代々木公園",
+      "osm_candidates": [],
+      "osm_names": [],
+      "osm_match": "none",
+      "coord": "Point(139.697685 35.671975)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q11525258",
+      "company_label": "東京都公園協会",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q1204253#P137",
+      "review_flags": [
+        "OSM建物と未対応"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q11526958",
+      "building_label": "東急シアターオーブ",
+      "osm_candidates": [
+        "osm:way/204091879"
+      ],
+      "osm_names": [
+        "渋谷ヒカリエ"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.70341667 35.65894444)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q130740395",
+      "company_label": "株式会社東急文化村",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [
+        "https://www.bunkamura.co.jp/company/aboutus/services.html"
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q11526958#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q124291116",
+      "building_label": "東急電鉄・東京メトロ渋谷駅",
+      "osm_candidates": [
+        "osm:way/204091879"
+      ],
+      "osm_names": [
+        "渋谷ヒカリエ"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.703529 35.659055)",
+      "wikidata_property": "P127",
+      "property_label": "所有者",
+      "role": "owner",
+      "company_wikidata": "Q80229029",
+      "company_label": "東急電鉄",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q124291116#P127",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q124291116",
+      "building_label": "東急電鉄・東京メトロ渋谷駅",
+      "osm_candidates": [
+        "osm:way/204091879"
+      ],
+      "osm_names": [
+        "渋谷ヒカリエ"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.703529 35.659055)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q80229029",
+      "company_label": "東急電鉄",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q124291116#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q124291116",
+      "building_label": "東急電鉄・東京メトロ渋谷駅",
+      "osm_candidates": [
+        "osm:way/204091879"
+      ],
+      "osm_names": [
+        "渋谷ヒカリエ"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.703529 35.659055)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q682894",
+      "company_label": "東京地下鉄",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q124291116#P137",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q124291116",
+      "building_label": "東急電鉄・東京メトロ渋谷駅",
+      "osm_candidates": [
+        "osm:way/204091879"
+      ],
+      "osm_names": [
+        "渋谷ヒカリエ"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.703529 35.659055)",
+      "wikidata_property": "P127",
+      "property_label": "所有者",
+      "role": "owner",
+      "company_wikidata": "Q682894",
+      "company_label": "東京地下鉄",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q124291116#P127",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q11527021",
+      "building_label": "東急百貨店本店",
+      "osm_candidates": [],
+      "osm_names": [],
+      "osm_match": "none",
+      "coord": "Point(139.696056 35.660583)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q863194",
+      "company_label": "東急百貨店",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q11527021#P137",
+      "review_flags": [
+        "OSM建物と未対応",
+        "Wikidata上で解体・廃止（2023-01-31）：過去の建物の可能性"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q11527015",
+      "building_label": "東急文化会館",
+      "osm_candidates": [
+        "osm:way/204091879"
+      ],
+      "osm_names": [
+        "渋谷ヒカリエ"
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.703333 35.658889)",
+      "wikidata_property": "P127",
+      "property_label": "所有者",
+      "role": "owner",
+      "company_wikidata": "Q863194",
+      "company_label": "東急百貨店",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q11527015#P127",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q11525356",
+      "building_label": "東京都知事公館",
+      "osm_candidates": [
+        "osm:way/137084070"
+      ],
+      "osm_names": [
+        null
+      ],
+      "osm_match": "coordinate_in_footprint",
+      "coord": "Point(139.694412894 35.661262119)",
+      "wikidata_property": "P127",
+      "property_label": "所有者",
+      "role": "owner",
+      "company_wikidata": "Q4050347",
+      "company_label": "住友不動産",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q11525356#P127",
+      "review_flags": [
+        "座標による対応付け：建物内のテナント・施設・駅の可能性。建物単位の関係か要確認"
+      ],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    },
+    {
+      "wikidata_item": "Q1076070",
+      "building_label": "表参道ヒルズ",
+      "osm_candidates": [
+        "osm:way/139070534"
+      ],
+      "osm_names": [
+        "表参道ヒルズ"
+      ],
+      "osm_match": "osm_wikidata_tag",
+      "coord": "Point(139.70874 35.66725)",
+      "wikidata_property": "P137",
+      "property_label": "運営者",
+      "role": "operator",
+      "company_wikidata": "Q1770691",
+      "company_label": "森ビル",
+      "valid_from": null,
+      "valid_to": null,
+      "point_in_time": null,
+      "reference_urls": [],
+      "source_url": "https://www.wikidata.org/wiki/Q1076070#P137",
+      "review_flags": [],
+      "verification_status": "under_review",
+      "extraction_method": "import",
+      "note": "Wikidata（CC0）由来の候補。一次資料での確認とレビューが必要"
+    }
+  ]
+}

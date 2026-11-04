@@ -4,6 +4,7 @@ import type { CandidateFeature } from "../data/load";
 import { href } from "../router";
 import type { ViewModel } from "../viewModel";
 import { companyNames, latestCheckedDate, operatorSummary, relationshipStatusLabel, UNKNOWN } from "./info";
+import { HintsSection } from "./Hints";
 
 interface Props {
   vm: ViewModel;
@@ -75,9 +76,11 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick }
           </dl>
         </div>
       </div>
+      {/* デモの架空建物（実在建物の形状を借用）には実在企業の参考情報を出さない */}
+      {!b?.is_fictional && <HintsSection cid={f.properties.candidate_id} compact />}
       {!b && (
         <p className="card__note">
-          この建物は自動取得した建物候補です（出典: OpenStreetMap）。関係企業は未調査のため表示していません。関係が「ない」という意味ではありません。
+          この建物は自動取得した建物候補です（出典: OpenStreetMap）。出典確認済みの関係企業はまだ登録されていません。関係が「ない」という意味ではありません。
         </p>
       )}
       <div className="card__actions">

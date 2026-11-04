@@ -57,3 +57,6 @@ layers:
             type: integer
           - key: building
             tag_value: building
+          # 企業関係候補（Wikidata）との対応付け用
+          - key: wikidata
+            tag_value: wikidata

@@ -6,6 +6,7 @@ import type { NationalBuilding } from "../map/MapView";
 import { href } from "../router";
 import { BuildingGlyph } from "./BuildingCard";
 import { UNKNOWN } from "./info";
+import { HintsSection } from "./Hints";
 
 const osmUrl = (cid: string) => `https://www.openstreetmap.org/${cid}`;
 
@@ -39,8 +40,9 @@ export function NationalCard({ b, onClose }: { b: NationalBuilding; onClose: () 
           </dl>
         </div>
       </div>
+      <HintsSection cid={b.cid} compact />
       <p className="card__note">
-        全国の建物候補（出典: OpenStreetMap）を自動で地図化したものです。関係企業は未調査のため表示していません。関係が「ない」という意味ではありません。
+        全国の建物候補（出典: OpenStreetMap）を自動で地図化したものです。出典確認済みの関係企業はまだ登録されていません。関係が「ない」という意味ではありません。
       </p>
       <div className="card__actions">
         <a className="btn btn--primary" href={href.national(b.cid)}>
@@ -64,9 +66,10 @@ export function NationalDetailPage({ cid, building: b, isDemo }: { cid: string; 
       <div className="page__body">
         <p className="badge badge--status badge--warn">企業関係未確認（全国の建物候補）</p>
         <p>
-          この建物は公開データ（OpenStreetMap）から自動取得した<strong>建物候補</strong>です。関係企業の調査・レビューは行っていないため、企業情報は表示していません。
+          この建物は公開データ（OpenStreetMap）から自動取得した<strong>建物候補</strong>です。関係企業の調査・レビューは行っていないため、確認済みの企業情報はまだありません。
           企業関係が「ない」という意味ではありません。
         </p>
+        <HintsSection cid={cid} />
         {b ? (
           <dl className="kv kv--wide">
             <dt>名称</dt>

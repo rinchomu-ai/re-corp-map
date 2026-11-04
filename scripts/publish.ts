@@ -98,8 +98,44 @@ function bundle(mode: BundleMode, dir: string): PublicBundle {
   };
 }
 
+// ---- 未検証の参考情報（Wikidata由来の関係候補）----
+// 公開ゲートを通った「確認済み関係」とは別ファイル・別表示。仕様§2.4「要確認情報は明確に注記」に基づく。
+// 誤対応が多い「座標による対応付け」は含めず、OSM の wikidata タグで建物が特定できたものだけを載せる。
+type WdCand = {
+  wikidata_item: string; building_label: string; osm_candidates: string[]; osm_match: string; role: string;
+  property_label: string; company_label: string; company_wikidata: string; valid_from: string | null; valid_to: string | null;
+  reference_urls: string[]; review_flags: string[];
+};
+const hintSources = ["data/ingest/wikidata/relationship-candidates.json", "data/ingest/wikidata/japan-relationship-candidates.json"];
+const hints: Record<string, { building_label: string; wikidata_item: string; items: unknown[] }> = {};
+let hintCount = 0;
+for (const f of hintSources) {
+  for (const c of read<{ candidates: WdCand[] }>(f, { candidates: [] }).candidates) {
+    if (c.osm_match !== "osm_wikidata_tag" || c.role === "other") continue;
+    for (const oc of c.osm_candidates) {
+      const cid = oc.replace(/^osm:/, "");
+      const h = (hints[cid] ??= { building_label: c.building_label, wikidata_item: c.wikidata_item, items: [] });
+      const key = `${c.role}|${c.company_wikidata}`;
+      if ((h.items as { key: string }[]).some((x) => x.key === key)) continue;
+      h.items.push({
+        key,
+        role: c.role,
+        role_label: c.property_label,
+        company: c.company_label,
+        company_wikidata: c.company_wikidata,
+        valid_from: c.valid_from,
+        valid_to: c.valid_to,
+        reference_urls: c.reference_urls,
+        flags: c.review_flags,
+      });
+      hintCount++;
+    }
+  }
+}
+write("public/data/hints.json", { generated_at: new Date().toISOString(), status: "unverified", source: "Wikidata (CC0 1.0)", buildings: hints });
+
 const real = bundle("real", "data/curated");
 const demo = bundle("demo", "data/demo");
 write("public/data/real/bundle.json", real);
 write("public/data/demo/bundle.json", demo);
-console.log({ candidates: features.length, real: real.stats, demo: demo.stats });
+console.log({ candidates: features.length, real: real.stats, demo: demo.stats, hints: { buildings: Object.keys(hints).length, items: hintCount } });

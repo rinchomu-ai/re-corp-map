@@ -5,6 +5,7 @@ import { href } from "../router";
 import type { ViewModel } from "../viewModel";
 import { BuildingGlyph } from "../components/BuildingCard";
 import { latestCheckedDate, operatorSummary, RelationshipMeta, relationshipStatusLabel, UNKNOWN } from "../components/info";
+import { HintsSection } from "../components/Hints";
 
 function Shell({ title, children, isDemo }: { title: string; children: ReactNode; isDemo: boolean }) {
   return (
@@ -90,6 +91,8 @@ export function BuildingDetailPage({ vm, id, today, isDemo }: { vm: ViewModel; i
         </section>
       ))}
 
+      {!b.is_fictional && <HintsSection cid={feat?.properties.candidate_id} />}
+
       <h2>3. 資本・投資関係</h2>
       {capital.some((r) => r.stake_percentage !== null) ? (
         <ul>
@@ -169,9 +172,10 @@ export function CandidateDetailPage({ vm, fid, today, isDemo }: { vm: ViewModel;
     <Shell title={p.name ?? "名称未登録の建物"} isDemo={isDemo}>
       <p className="badge badge--status badge--warn">企業関係未確認（建物候補）</p>
       <p>
-        この建物は公開データから自動取得した<strong>建物候補</strong>です。関係企業の調査・レビューが済んでいないため、企業情報は表示していません。
+        この建物は公開データから自動取得した<strong>建物候補</strong>です。関係企業の調査・レビューが済んでいないため、確認済みの企業情報はまだありません。
         企業関係が「ない」という意味ではありません。
       </p>
+      <HintsSection cid={p.candidate_id} />
       <dl className="kv kv--wide">
         <dt>名称</dt>
         <dd>{v(p.name)}</dd>
