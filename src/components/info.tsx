@@ -1,0 +1,72 @@
+import { formatStake, isActive, primaryOperatorId } from "../domain/logic";
+import { ROLE_LONG_LABELS, SCOPE_LABELS, type Building, type Company, type Evidence, type Relationship } from "../domain/types";
+
+export const UNKNOWN = "公開情報では確認できず";
+
+export function latestCheckedDate(rels: Relationship[], evidenceById: Map<string, Evidence>): string | null {
+  let max: string | null = null;
+  for (const r of rels)
+    for (const s of r.source_ids) {
+      const d = evidenceById.get(s)?.accessed_at;
+      if (d && (!max || d > max)) max = d;
+    }
+  return max;
+}
+
+export function companyNames(rels: Relationship[], companyById: Map<string, Company>): string {
+  return [...new Set(rels.map((r) => companyById.get(r.company_id)?.name ?? r.company_id))].join("、");
+}
+
+/** 運営会社の表示文言（主たる会社が判定できない場合は列挙し、その旨を明示） */
+export function operatorSummary(rels: Relationship[], companyById: Map<string, Company>, today: string) {
+  const ops = rels.filter((r) => r.role === "operator" && isActive(r, today));
+  if (!ops.length) return null;
+  const primary = primaryOperatorId(rels, today);
+  if (primary) return { text: companyById.get(primary)?.name ?? primary, primary: true };
+  return { text: `${companyNames(ops, companyById)}（主たる運営会社は未判定）`, primary: false };
+}
+
+export function relationshipStatusLabel(b: Building | undefined, relCount: number): { text: string; tone: "ok" | "muted" | "warn" } {
+  if (!b) return { text: "企業関係未確認", tone: "warn" };
+  if (relCount > 0) return { text: "企業関係 確認済み", tone: "ok" };
+  if (b.relationship_review.status === "completed") return { text: "調査済み：公開情報では確認できず", tone: "muted" };
+  if (b.relationship_review.status === "in_progress") return { text: "企業関係 調査中（未確認）", tone: "warn" };
+  return { text: "企業関係未確認", tone: "warn" };
+}
+
+export function RelationshipMeta({ r, evidenceById }: { r: Relationship; evidenceById: Map<string, Evidence> }) {
+  const stake = formatStake(r);
+  const meta: string[] = [];
+  if (r.relationship_scope !== "building") meta.push(`対象: ${SCOPE_LABELS[r.relationship_scope]}`);
+  if (r.directness === "indirect") meta.push("間接");
+  if (r.jv) meta.push(`JV: ${r.jv.jv_name}`);
+  if (r.role === "other" && r.role_detail) meta.push(r.role_detail);
+  if (stake) meta.push(`出資比率 ${stake}${r.stake_subject ? `（${SCOPE_LABELS[r.stake_subject]}に対して）` : ""}`);
+  else if (r.role === "investor") meta.push(`出資比率: ${UNKNOWN}`);
+  if (r.valid_from || r.valid_to) meta.push(`期間: ${r.valid_from ?? "不明"} 〜 ${r.valid_to ?? "現在"}`);
+  if (r.as_of_date) meta.push(`対象時点: ${r.as_of_date}`);
+  const srcs = r.source_ids.map((s) => evidenceById.get(s)).filter((e): e is Evidence => !!e);
+  return (
+    <div className="relmeta">
+      {meta.length > 0 && <div className="relmeta__line">{meta.join(" ／ ")}</div>}
+      <ul className="relmeta__sources">
+        {srcs.map((e) => (
+          <li key={e.source_id}>
+            出典:{" "}
+            {e.source_url ? (
+              <a href={e.source_url} target="_blank" rel="noreferrer noopener">
+                {e.source_title}
+              </a>
+            ) : (
+              e.source_title
+            )}
+            （{e.publisher}、確認日 {e.accessed_at}
+            {e.locator ? `、${e.locator}` : ""}）
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+export { ROLE_LONG_LABELS };

@@ -1,0 +1,126 @@
+import { groupByRole } from "../domain/logic";
+import { ROLE_LABELS, type Role } from "../domain/types";
+import type { CandidateFeature } from "../data/load";
+import { href } from "../router";
+import type { ViewModel } from "../viewModel";
+import { companyNames, latestCheckedDate, operatorSummary, relationshipStatusLabel, UNKNOWN } from "./info";
+
+interface Props {
+  vm: ViewModel;
+  fid: number;
+  nearby: number[];
+  today: string;
+  isDemo: boolean;
+  onClose: () => void;
+  onPick: (fid: number) => void;
+}
+
+const SUMMARY_ROLES: Role[] = ["developer", "owner", "general_contractor"];
+
+export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick }: Props) {
+  const f = vm.featureByFid.get(fid);
+  if (!f) return null;
+  const b = vm.buildingByFid.get(fid);
+  const rels = b ? (vm.relsByBuilding.get(b.building_id) ?? []) : [];
+  const byRole = groupByRole(rels);
+  const status = relationshipStatusLabel(b, rels.length);
+  const op = operatorSummary(rels, vm.companyById, today);
+  const checked = latestCheckedDate(rels, vm.evidenceById);
+  const name = b?.name ?? f.properties.name ?? "名称未登録の建物";
+  const detailHref = b ? href.building(b.building_id) : href.candidate(fid);
+  const others = nearby.filter((x) => x !== fid);
+
+  return (
+    <section className="card" aria-label={`${name} の概要`}>
+      <div className="card__grip" aria-hidden="true" />
+      <button className="card__close" onClick={onClose} aria-label="閉じる">
+        ×
+      </button>
+      <div className="card__body">
+        <div className="card__img" aria-label="外観画像">
+          <BuildingGlyph />
+          <span>外観画像なし</span>
+        </div>
+        <div className="card__main">
+          <h2 className="card__title">
+            <a href={detailHref}>{name}</a>
+          </h2>
+          <div className="badges">
+            {isDemo && b?.is_fictional && <span className="badge badge--demo">架空データ</span>}
+            {[...byRole.keys()].map((r) => (
+              <span key={r} className={`badge badge--role badge--${r}`}>
+                {ROLE_LABELS[r]}
+              </span>
+            ))}
+            <span className={`badge badge--status badge--${status.tone}`}>{status.text}</span>
+          </div>
+          <dl className="kv">
+            {op && (
+              <>
+                <dt>運営会社</dt>
+                <dd>{op.text}</dd>
+              </>
+            )}
+            {SUMMARY_ROLES.filter((r) => byRole.has(r)).map((r) => (
+              <FragmentKV key={r} k={r === "general_contractor" ? "施工会社" : r === "developer" ? "開発会社" : "所有者"} v={companyNames(byRole.get(r)!, vm.companyById)} />
+            ))}
+            <dt>所在地</dt>
+            <dd>{b?.address ?? f.properties.address ?? UNKNOWN}</dd>
+            {checked && (
+              <>
+                <dt>確認日</dt>
+                <dd>{checked}</dd>
+              </>
+            )}
+          </dl>
+        </div>
+      </div>
+      {!b && (
+        <p className="card__note">
+          この建物は自動取得した建物候補です（出典: OpenStreetMap）。関係企業は未調査のため表示していません。関係が「ない」という意味ではありません。
+        </p>
+      )}
+      <div className="card__actions">
+        <a className="btn btn--primary" href={detailHref}>
+          詳細を見る
+        </a>
+      </div>
+      {others.length > 0 && (
+        <div className="nearby">
+          <div className="nearby__title">この付近の別の建物</div>
+          {others.map((o) => {
+            const ob = vm.buildingByFid.get(o);
+            const on = ob?.name ?? vm.featureByFid.get(o)?.properties.name ?? `名称未登録の建物 #${o}`;
+            return (
+              <button key={o} className="nearby__item" onClick={() => onPick(o)}>
+                {on}
+              </button>
+            );
+          })}
+        </div>
+      )}
+    </section>
+  );
+}
+
+function FragmentKV({ k, v }: { k: string; v: string }) {
+  return (
+    <>
+      <dt>{k}</dt>
+      <dd>{v}</dd>
+    </>
+  );
+}
+
+export function BuildingGlyph() {
+  return (
+    <svg viewBox="0 0 24 24" width="36" height="36" aria-hidden="true">
+      <path
+        fill="currentColor"
+        d="M5 21V4a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v5h3a1 1 0 0 1 1 1v11h-6v-4h-2v4H5Zm3-14v2h2V7H8Zm4 0v2h2V7h-2Zm-4 4v2h2v-2H8Zm4 0v2h2v-2h-2Zm4 1v2h2v-2h-2Zm0 4v2h2v-2h-2Z"
+      />
+    </svg>
+  );
+}
+
+export type { CandidateFeature };

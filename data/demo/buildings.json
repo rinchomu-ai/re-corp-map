@@ -1,0 +1,642 @@
+[
+  {
+    "building_id": "demo-b01",
+    "name": "デモタワーA（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町1-1（架空住所）",
+    "latitude": 35.658415,
+    "longitude": 139.702108,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "事務所・商業",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": "demo-f01",
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/617560918"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b02",
+    "name": "デモタワーB（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町2-8（架空住所）",
+    "latitude": 35.656349,
+    "longitude": 139.699453,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "事務所",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": "demo-f01",
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/55441040"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b03",
+    "name": "デモスクエアC（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町3-15（架空住所）",
+    "latitude": 35.659049,
+    "longitude": 139.70355,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "商業",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/204091879"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b04",
+    "name": "デモビルD（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町4-2（架空住所）",
+    "latitude": 35.65705,
+    "longitude": 139.701539,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "事務所",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/1200029947"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b05",
+    "name": "デモビルE（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町5-9（架空住所）",
+    "latitude": 35.657209,
+    "longitude": 139.703032,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "商業",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/521438304"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b06",
+    "name": "デモレジデンスF（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町6-16（架空住所）",
+    "latitude": 35.66414,
+    "longitude": 139.697792,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "共同住宅",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/740991257"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b07",
+    "name": "デモビルG（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町7-3（架空住所）",
+    "latitude": 35.655715,
+    "longitude": 139.702648,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "事務所",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/1200029949"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": "デモ：調査済みだが公開情報で関係企業を確認できなかった例"
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b08",
+    "name": "デモビルH（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町8-10（架空住所）",
+    "latitude": 35.657959,
+    "longitude": 139.708934,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "事務所",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/232972172"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b09",
+    "name": "デモテラスI（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町9-17（架空住所）",
+    "latitude": 35.659227,
+    "longitude": 139.704558,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "商業・事務所",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/1031373713"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b10",
+    "name": "デモビルJ（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町10-4（架空住所）",
+    "latitude": 35.659854,
+    "longitude": 139.69712,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "ホテル",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/1246201081"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b11",
+    "name": "デモビルK（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町11-11（架空住所）",
+    "latitude": 35.670637,
+    "longitude": 139.706699,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "事務所",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/521431350"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b12",
+    "name": "デモビルL（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町12-18（架空住所）",
+    "latitude": 35.656376,
+    "longitude": 139.696475,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "商業",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/680254745"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b13",
+    "name": "デモビルM（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町13-5（架空住所）",
+    "latitude": 35.662435,
+    "longitude": 139.69624,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "事務所",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/1493582798"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b14",
+    "name": "デモビルN（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町14-12（架空住所）",
+    "latitude": 35.657678,
+    "longitude": 139.700237,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "事務所",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/55588118"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b15",
+    "name": "デモビルO（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町15-19（架空住所）",
+    "latitude": 35.66588,
+    "longitude": 139.696014,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "共同住宅",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/544210710"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "in_progress",
+      "completed_at": null,
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b16",
+    "name": "デモビルP（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町16-6（架空住所）",
+    "latitude": 35.667773,
+    "longitude": 139.715855,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "商業",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/518122379"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b17",
+    "name": "デモビルQ（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町17-13（架空住所）",
+    "latitude": 35.662002,
+    "longitude": 139.698759,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "事務所",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/451564412"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b18",
+    "name": "デモビルR（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町18-20（架空住所）",
+    "latitude": 35.667583,
+    "longitude": 139.713353,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "事務所",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/822792711"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b19",
+    "name": "デモビルS（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町19-7（架空住所）",
+    "latitude": 35.669576,
+    "longitude": 139.715881,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "商業",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/475458674"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  },
+  {
+    "building_id": "demo-b20",
+    "name": "デモビルT（架空）",
+    "aliases": [],
+    "address": "デモ区デモ町20-14（架空住所）",
+    "latitude": 35.655284,
+    "longitude": 139.700961,
+    "completion_year": null,
+    "completion_date": null,
+    "usage": "事務所",
+    "height_m": null,
+    "above_ground_floors": null,
+    "below_ground_floors": null,
+    "facility_id": null,
+    "record_status": "published",
+    "candidate_refs": [
+      {
+        "source_dataset": "osm",
+        "source_feature_id": "way/140493157"
+      }
+    ],
+    "identity_note": "デモ用：OSM建物形状を借用した架空建物",
+    "source_ids": [],
+    "relationship_review": {
+      "status": "completed",
+      "completed_at": "2026-11-04",
+      "note": null
+    },
+    "created_at": "2026-11-04T00:00:00Z",
+    "updated_at": "2026-11-04T00:00:00Z",
+    "is_fictional": true
+  }
+]

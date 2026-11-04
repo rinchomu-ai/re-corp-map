@@ -1,0 +1,108 @@
+import { describe, expect, it, vi, afterEach } from "vitest";
+import { cleanup, render, screen, fireEvent } from "@testing-library/react";
+import { FilterBar } from "../src/components/FilterBar";
+import { BuildingCard } from "../src/components/BuildingCard";
+import type { MapMode } from "../src/domain/logic";
+import type { ViewModel } from "../src/viewModel";
+import type { CandidateFeature } from "../src/data/load";
+import { building, company, evidence, rel } from "./fixtures";
+
+afterEach(cleanup);
+
+const companies = [company("A", "#0000ff", { name: "会社A" }), company("B", "#00ff00", { name: "建設B" })];
+const rels = [rel("1", "A", "operator", { primary_designation: "primary" }), rel("1", "B", "general_contractor"), rel("2", "B", "developer")];
+const counts = new Map([
+  ["A", 1],
+  ["B", 2],
+]);
+
+function renderBar(mode: MapMode, onChange = vi.fn()) {
+  render(
+    <FilterBar companies={companies} companyCounts={counts} gcCompanies={[companies[1]]} relationships={rels} mode={mode} matchedCount={2} onChange={onChange} />,
+  );
+  return onChange;
+}
+
+describe("FilterBar", () => {
+  it("企業チップで企業フィルター（全役割）を適用", () => {
+    const on = renderBar({ kind: "normal" });
+    fireEvent.click(screen.getByRole("button", { name: /建設B/ }));
+    expect(on).toHaveBeenCalledWith({ kind: "company", companyId: "B", roles: null });
+  });
+
+  it("選択中のチップを再度押すと解除", () => {
+    const on = renderBar({ kind: "company", companyId: "B", roles: null });
+    fireEvent.click(screen.getByRole("button", { name: /建設B/ }));
+    expect(on).toHaveBeenCalledWith({ kind: "normal" });
+  });
+
+  it("役割を外すと役割限定フィルターになる", () => {
+    const on = renderBar({ kind: "company", companyId: "B", roles: null });
+    fireEvent.click(screen.getByRole("button", { name: "施工" }));
+    expect(on.mock.calls[0][0].roles).not.toContain("general_contractor");
+  });
+
+  it("ゼネコン絞り込みは別条件として適用され、件数を表示", () => {
+    const on = renderBar({ kind: "normal" });
+    fireEvent.click(screen.getByRole("button", { name: /ゼネコン/ }));
+    const opt = screen.getByRole("option", { name: /建設B/ });
+    expect(opt.textContent).toContain("1棟"); // 施工としては1棟（開発の建物2は含まない）
+    fireEvent.click(opt);
+    expect(on).toHaveBeenCalledWith({ kind: "gc", companyId: "B" });
+  });
+
+  it("ゼネコン選択中は件数と注記を表示", () => {
+    renderBar({ kind: "gc", companyId: "B" });
+    expect(screen.getByText(/施工として確認 2棟/)).toBeTruthy();
+    expect(screen.getByText(/施工以外の関係は含みません/)).toBeTruthy();
+  });
+});
+
+function feature(fid: number, name: string | null): CandidateFeature {
+  return {
+    type: "Feature",
+    id: fid,
+    properties: { fid, candidate_id: `osm:way/${fid}`, name, address: null, height_m: null, levels: null, coverage_status: "building_candidate", dup: null, render_height: 10, render_min_height: 0, render_height_basis: "default", src_ver: "v" },
+    geometry: { type: "Polygon", coordinates: [[[0, 0], [1, 0], [1, 1], [0, 0]]] },
+  };
+}
+
+function vm(): ViewModel {
+  const b1 = building("1", { name: "確認済みビル", address: "渋谷区1-1" });
+  return {
+    featureByFid: new Map([
+      [10, feature(10, "OSM名")],
+      [11, feature(11, "候補だけの建物")],
+    ]),
+    buildingByFid: new Map([[10, b1]]),
+    buildingById: new Map([["1", b1]]),
+    relsByBuilding: new Map([["1", rels.filter((r) => r.building_id === "1")]]),
+    companyById: new Map(companies.map((c) => [c.company_id, c])),
+    evidenceById: new Map([["s1", evidence()]]),
+  } as unknown as ViewModel;
+}
+
+describe("BuildingCard", () => {
+  it("建物レコードは運営会社・施工会社・確認日・詳細リンクを表示", () => {
+    render(<BuildingCard vm={vm()} fid={10} nearby={[]} today="2026-11-04" isDemo={false} onClose={() => {}} onPick={() => {}} />);
+    expect(screen.getByRole("heading", { name: "確認済みビル" })).toBeTruthy();
+    expect(screen.getByText("会社A")).toBeTruthy();
+    expect(screen.getByText("建設B")).toBeTruthy();
+    expect(screen.getByText("2026-11-01")).toBeTruthy();
+    expect(screen.getByRole("link", { name: "詳細を見る" }).getAttribute("href")).toBe("#/building/1");
+  });
+
+  it("建物候補は『企業関係未確認』を表示し、関係なしとは表示しない", () => {
+    render(<BuildingCard vm={vm()} fid={11} nearby={[]} today="2026-11-04" isDemo={false} onClose={() => {}} onPick={() => {}} />);
+    expect(screen.getByText("企業関係未確認")).toBeTruthy();
+    expect(screen.getByText(/関係が「ない」という意味ではありません/)).toBeTruthy();
+    expect(screen.queryByText("運営会社")).toBeNull();
+  });
+
+  it("付近の候補リストから別の建物を選べる", () => {
+    const pick = vi.fn();
+    render(<BuildingCard vm={vm()} fid={10} nearby={[10, 11]} today="2026-11-04" isDemo={false} onClose={() => {}} onPick={pick} />);
+    fireEvent.click(screen.getByRole("button", { name: "候補だけの建物" }));
+    expect(pick).toHaveBeenCalledWith(11);
+  });
+});

@@ -1,0 +1,67 @@
+{
+  "fetched_at": "2026-11-04T09:38:36.596Z",
+  "datasets": [
+    {
+      "id": "d_13113_bldg",
+      "name": "建築物モデル（渋谷区）",
+      "year": 2025,
+      "items": [
+        {
+          "id": "di_13113_bldg_lod1",
+          "format": "CESIUM3DTILES",
+          "lod": 1,
+          "url": "https://assets.cms.plateau.reearth.io/assets/cf/26763c-faae-41b3-b110-2a4dd602f250/13113_shibuya-ku_pref_2025_citygml_1_op_bldg_3dtiles_13113_shibuya-ku_lod1/tileset.json"
+        },
+        {
+          "id": "di_13113_bldg_lod2",
+          "format": "CESIUM3DTILES",
+          "lod": 2,
+          "url": "https://assets.cms.plateau.reearth.io/assets/16/b016d3-42ef-4428-ad99-d229310b39fd/13113_shibuya-ku_pref_2025_citygml_1_op_bldg_3dtiles_13113_shibuya-ku_lod2/tileset.json"
+        },
+        {
+          "id": "di_13113_bldg_lod2_no_texture",
+          "format": "CESIUM3DTILES",
+          "lod": 2,
+          "url": "https://assets.cms.plateau.reearth.io/assets/4c/92c509-8082-47cb-9c0c-cab712d49dbd/13113_shibuya-ku_pref_2025_citygml_1_op_bldg_3dtiles_13113_shibuya-ku_lod2_no_texture/tileset.json"
+        }
+      ]
+    },
+    {
+      "id": "d_13103_bldg",
+      "name": "建築物モデル（港区）",
+      "year": 2025,
+      "items": [
+        {
+          "id": "di_13103_bldg_lod1",
+          "format": "CESIUM3DTILES",
+          "lod": 1,
+          "url": "https://assets.cms.plateau.reearth.io/assets/71/15d8f0-c4e1-4866-8df4-e66cac71c248/13103_minato-ku_pref_2025_citygml_1_op_bldg_3dtiles_13103_minato-ku_lod1/tileset.json"
+        },
+        {
+          "id": "di_13103_bldg_lod2",
+          "format": "CESIUM3DTILES",
+          "lod": 2,
+          "url": "https://assets.cms.plateau.reearth.io/assets/b5/b5f79e-0c6c-4fc7-adde-6522014243a2/13103_minato-ku_pref_2025_citygml_1_op_bldg_3dtiles_13103_minato-ku_lod2/tileset.json"
+        },
+        {
+          "id": "di_13103_bldg_lod2_no_texture",
+          "format": "CESIUM3DTILES",
+          "lod": 2,
+          "url": "https://assets.cms.plateau.reearth.io/assets/c7/1aabcb-eb54-4cfe-9b75-3a6458c9d29e/13103_minato-ku_pref_2025_citygml_1_op_bldg_3dtiles_13103_minato-ku_lod2_no_texture/tileset.json"
+        },
+        {
+          "id": "di_13103_bldg_lod3",
+          "format": "CESIUM3DTILES",
+          "lod": 3,
+          "url": "https://assets.cms.plateau.reearth.io/assets/c7/ffcc73-1d33-434b-a49a-aa0289160814/13103_minato-ku_pref_2025_citygml_1_op_bldg_3dtiles_13103_minato-ku_lod3/tileset.json"
+        },
+        {
+          "id": "di_13103_bldg_lod3_no_texture",
+          "format": "CESIUM3DTILES",
+          "lod": 3,
+          "url": "https://assets.cms.plateau.reearth.io/assets/cb/a78f63-b217-4460-8f0c-b329c840ed2b/13103_minato-ku_pref_2025_citygml_1_op_bldg_3dtiles_13103_minato-ku_lod3_no_texture/tileset.json"
+        }
+      ]
+    }
+  ]
+}

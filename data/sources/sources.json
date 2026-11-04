@@ -1,0 +1,48 @@
+{
+  "_note": "建物候補ソースのライセンス台帳。approval が approved のソースだけ取込スクリプトが実行される。確認日は 2026-11-04（Claudeによる一次確認。公開前に法務・運営者の確認が必要）。",
+  "osm": {
+    "name": "OpenStreetMap（Overpass API 経由）",
+    "license": "ODbL 1.0",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "attribution_text": "© OpenStreetMap contributors",
+    "commercial_use": "可（ODbLの条件下）",
+    "redistribution": "可。派生データベースを公開利用する場合はODbLでの提供（share-alike）が必要になり得る",
+    "share_alike": true,
+    "update_frequency": "随時（Overpassは分単位の差分反映）",
+    "api_limits": "公開Overpass: 目安 1日1万リクエスト未満・1GB未満、識別可能なUser-Agent。全国取得は地域抽出PBF（Geofabrik等）を使う",
+    "coverage_note": "都市部は建物形状の収録が比較的多いが、名称・住所・高さタグの充足率は地物ごとにばらつく。網羅性は保証されない",
+    "geometry_accuracy_note": "マッパーによる航空写真トレース等。精度は保証されない",
+    "approval": "approved",
+    "checked_at": "2026-11-04"
+  },
+  "plateau": {
+    "name": "PLATEAU 3D都市モデル（国土交通省）建築物モデル",
+    "license": "公共データ利用規約 第1.0版（PDL1.0、CC BY 4.0互換）",
+    "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+    "attribution_text": "出典：国土交通省 PLATEAU（3D都市モデル）を加工して作成",
+    "commercial_use": "可（出典表記・加工の明示が条件）",
+    "redistribution": "可",
+    "share_alike": false,
+    "update_frequency": "年度単位（渋谷区は2025年度版をカタログAPIで確認）",
+    "api_limits": "データカタログ GraphQL（api.plateauview.mlit.go.jp）。配布ファイルは区単位で大容量",
+    "coverage_note": "整備済み都市のみ（全国全域ではない）。渋谷区・港区はLOD1/LOD2あり（カタログで確認）",
+    "geometry_accuracy_note": "都市計画基礎調査等に基づく。建物IDは年度更新で変わり得る",
+    "approval": "approved_catalog_only",
+    "checked_at": "2026-11-04"
+  },
+  "openfreemap": {
+    "name": "OpenFreeMap（ベースマップタイル）",
+    "license": "地図データ ODbL（OSM）/ OpenMapTiles スキーマ",
+    "license_url": "https://openfreemap.org/",
+    "attribution_text": "© OpenMapTiles Data from OpenStreetMap",
+    "commercial_use": "可",
+    "redistribution": "タイルの再配布は対象外（表示のみ利用）",
+    "share_alike": false,
+    "update_frequency": "週次程度",
+    "api_limits": "公開インスタンスは閲覧数制限なし・APIキー不要・SLAなし。本番は自前ホストまたは有償プロバイダーへの切替を推奨",
+    "coverage_note": "全世界",
+    "geometry_accuracy_note": "-",
+    "approval": "approved",
+    "checked_at": "2026-11-04"
+  }
+}

@@ -1,0 +1,37 @@
+import { useEffect, useState } from "react";
+
+export type Route =
+  | { page: "map" }
+  | { page: "building"; id: string }
+  | { page: "candidate"; fid: number }
+  | { page: "company"; id: string }
+  | { page: "about" };
+
+export function parseHash(hash: string): Route {
+  const h = hash.replace(/^#\/?/, "");
+  const [kind, raw] = h.split("/");
+  const id = raw ? decodeURIComponent(raw) : "";
+  if (kind === "building" && id) return { page: "building", id };
+  if (kind === "candidate" && id && Number.isFinite(Number(id))) return { page: "candidate", fid: Number(id) };
+  if (kind === "company" && id) return { page: "company", id };
+  if (kind === "about") return { page: "about" };
+  return { page: "map" };
+}
+
+export const href = {
+  map: () => "#/",
+  building: (id: string) => `#/building/${encodeURIComponent(id)}`,
+  candidate: (fid: number) => `#/candidate/${fid}`,
+  company: (id: string) => `#/company/${encodeURIComponent(id)}`,
+  about: () => "#/about",
+};
+
+export function useRoute(): Route {
+  const [route, setRoute] = useState(() => parseHash(location.hash));
+  useEffect(() => {
+    const on = () => setRoute(parseHash(location.hash));
+    window.addEventListener("hashchange", on);
+    return () => window.removeEventListener("hashchange", on);
+  }, []);
+  return route;
+}

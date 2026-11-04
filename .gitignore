@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+.env.local
+data/ingest/**/raw-*.json
+*.log
+tsconfig.tsbuildinfo

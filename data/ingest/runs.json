@@ -1,0 +1,42 @@
+[
+  {
+    "source": "osm",
+    "started_at": "2026-11-04T09:37:48.986Z",
+    "bbox": [
+      139.6935,
+      35.6545,
+      139.7165,
+      35.6725
+    ],
+    "duplicate_candidates": 21,
+    "finished_at": "2026-11-04T09:38:33.992Z",
+    "status": "ok",
+    "source_version": "2026-11-04T09:37:01Z",
+    "candidate_count": 7494,
+    "error_count": 0,
+    "errors_sample": [],
+    "diff": {
+      "added": 7494,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 0
+    }
+  },
+  {
+    "source": "plateau-catalog",
+    "started_at": "2026-11-04T09:38:36.596Z",
+    "bbox": [
+      139.6935,
+      35.6545,
+      139.7165,
+      35.6725
+    ],
+    "finished_at": "2026-11-04T09:38:37.045Z",
+    "status": "ok",
+    "source_version": "catalog-years:2025",
+    "candidate_count": 0,
+    "error_count": 0,
+    "errors_sample": [],
+    "diff": null
+  }
+]
