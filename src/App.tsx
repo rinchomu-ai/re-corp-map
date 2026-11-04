@@ -116,6 +116,17 @@ export default function App() {
     for (const c of vm?.gcCompanies ?? []) m.set(c.company_id, generalContractorBuildings(c.company_id, vm!.bundle.relationships).size);
     return m;
   }, [vm, hintStuff]);
+  const companyRoles = useMemo(() => {
+    const m = new Map<string, Set<string>>();
+    const add = (id: string, role: string) => {
+      let r = m.get(id);
+      if (!r) m.set(id, (r = new Set()));
+      r.add(role);
+    };
+    for (const r of vm?.bundle.relationships ?? []) add(r.company_id, r.role);
+    if (hintsActive) for (const c of hintIndex.companies.values()) for (const role of c.byRole.keys()) add(c.id, role);
+    return m;
+  }, [vm, hintsActive, hintIndex]);
   const hintMatched = useMemo(() => (hintsActive ? hintMatches(hintIndex, mapMode, today) : null), [hintsActive, hintIndex, mapMode, today]);
   const hintPins = useMemo(() => {
     const features: unknown[] = [];
@@ -337,6 +348,7 @@ export default function App() {
             mode={mapMode}
             matchedCount={vm.matchedBuildingIds ? vm.matchedBuildingIds.size + (hintMatched?.size ?? 0) : null}
             matchedUnverified={hintMatched?.size ?? 0}
+            companyRoles={companyRoles}
             onChange={changeMapMode}
           />
         )}

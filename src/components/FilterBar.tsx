@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { type MapMode } from "../domain/logic";
-import { ROLES, ROLE_LABELS, type Company, type Role } from "../domain/types";
+import { type Company } from "../domain/types";
+import { availableGroups, isGroupOn, toggleGroup } from "../domain/roleGroups";
 
 type ChipCompany = Company & { is_unverified?: boolean };
 const MAX_CHIPS = 30;
@@ -16,10 +17,12 @@ interface Props {
   matchedCount: number | null;
   /** うち未検証の参考情報による該当数 */
   matchedUnverified?: number;
+  /** 会社ごとにデータがある役割（ボタンを必要な分だけ出すため） */
+  companyRoles?: Map<string, Set<string>>;
   onChange: (m: MapMode) => void;
 }
 
-export function FilterBar({ companies, companyCounts, gcCompanies, gcCounts, mode, matchedCount, matchedUnverified = 0, onChange }: Props) {
+export function FilterBar({ companies, companyCounts, gcCompanies, gcCounts, mode, matchedCount, matchedUnverified = 0, companyRoles, onChange }: Props) {
   const [gcOpen, setGcOpen] = useState(false);
   // 関係が確認された建物の多い順（未決事項#5の暫定ルール）
   // 確認済みの企業を先に、未検証の参考情報の企業は建物数の多い順に上位のみ（他は検索から選べる）
@@ -42,12 +45,8 @@ export function FilterBar({ companies, companyCounts, gcCompanies, gcCounts, mod
   const roles = mode.kind === "company" ? mode.roles : null;
   const nameOf = (id: string) => companies.find((c) => c.company_id === id)?.name ?? id;
 
-  function toggleRole(r: Role) {
-    if (mode.kind !== "company") return;
-    const cur = mode.roles ?? [...ROLES];
-    const next = cur.includes(r) ? cur.filter((x) => x !== r) : [...cur, r];
-    onChange({ ...mode, roles: next.length === ROLES.length ? null : next });
-  }
+  // 選択中の会社にデータがある役割だけボタンを出す（1種類しかなければ出さない）
+  const groups = mode.kind === "company" ? availableGroups(companyRoles?.get(mode.companyId)) : [];
 
   return (
     <div className="filters">
@@ -127,16 +126,23 @@ export function FilterBar({ companies, companyCounts, gcCompanies, gcCounts, mod
               解除
             </button>
           </div>
-          <div className="roles" role="group" aria-label="対象とする役割">
-            {ROLES.map((r) => {
-              const on = !roles || roles.includes(r);
-              return (
-                <button key={r} className={`role ${on ? "role--on" : ""}`} aria-pressed={on} onClick={() => toggleRole(r)}>
-                  {ROLE_LABELS[r]}
-                </button>
-              );
-            })}
-          </div>
+          {groups.length >= 2 && (
+            <div className="roles" role="group" aria-label="対象とする役割">
+              {groups.map((g) => {
+                const on = isGroupOn(g, roles);
+                return (
+                  <button
+                    key={g.id}
+                    className={`role ${on ? "role--on" : ""}`}
+                    aria-pressed={on}
+                    onClick={() => mode.kind === "company" && onChange({ ...mode, roles: toggleGroup(g, roles, groups) })}
+                  >
+                    {g.label}
+                  </button>
+                );
+              })}
+            </div>
+          )}
         </div>
       )}
       {mode.kind === "gc" && (

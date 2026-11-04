@@ -18,7 +18,7 @@ const counts = new Map([
 
 function renderBar(mode: MapMode, onChange = vi.fn()) {
   render(
-    <FilterBar companies={companies} companyCounts={counts} gcCompanies={[companies[1]]} gcCounts={new Map([["B", 1]])} mode={mode} matchedCount={2} onChange={onChange} />,
+    <FilterBar companies={companies} companyCounts={counts} gcCompanies={[companies[1]]} gcCounts={new Map([["B", 1]])} mode={mode} matchedCount={2} companyRoles={new Map([["B", new Set(["general_contractor", "developer"])], ["A", new Set(["operator"])]])} onChange={onChange} />,
   );
   return onChange;
 }
@@ -36,10 +36,21 @@ describe("FilterBar", () => {
     expect(on).toHaveBeenCalledWith({ kind: "normal" });
   });
 
+  it("役割ボタンはデータがある役割だけ出す（1種類しかなければ出さない）", () => {
+    renderBar({ kind: "company", companyId: "B", roles: null });
+    expect(screen.getByRole("button", { name: "施工" })).toBeTruthy();
+    expect(screen.getByRole("button", { name: "所有・開発" })).toBeTruthy();
+    expect(screen.queryByRole("button", { name: "運営" })).toBeNull();
+    expect(screen.queryByRole("button", { name: "投資" })).toBeNull();
+    cleanup();
+    renderBar({ kind: "company", companyId: "A", roles: null });
+    expect(screen.queryByRole("group", { name: "対象とする役割" })).toBeNull();
+  });
+
   it("役割を外すと役割限定フィルターになる", () => {
     const on = renderBar({ kind: "company", companyId: "B", roles: null });
     fireEvent.click(screen.getByRole("button", { name: "施工" }));
-    expect(on.mock.calls[0][0].roles).not.toContain("general_contractor");
+    expect(on.mock.calls[0][0].roles).toEqual(["owner", "developer"]);
   });
 
   it("ゼネコン絞り込みは別条件として適用され、件数を表示", () => {
