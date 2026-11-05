@@ -29,3 +29,13 @@ describe("J-REIT公式サイトの物件一覧の読み取り", () => {
     expect(detailAddress(html)).toBe("東京都品川区東五反田一丁目2番42号");
   });
 });
+
+import { officialSiteFromWikitext } from "../scripts/ingest/reit-portfolios";
+describe("記事から公式サイトを取る", () => {
+  it("情報欄の外部リンク・{{Official website}}・外部リンク節の順に探す", () => {
+    expect(officialSiteFromWikitext("{{基礎情報 会社\n| 外部リンク = https://www.example-reit.co.jp/\n}}")).toBe("https://www.example-reit.co.jp/");
+    expect(officialSiteFromWikitext("本文\n== 外部リンク ==\n* {{Official website|https://reit.example.jp/}}")).toBe("https://reit.example.jp/");
+    expect(officialSiteFromWikitext("== 外部リンク ==\n* [https://a.example.jp/ 公式]")).toBe("https://a.example.jp/");
+    expect(officialSiteFromWikitext("リンクなし")).toBeNull();
+  });
+});

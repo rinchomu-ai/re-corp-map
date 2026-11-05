@@ -25,6 +25,8 @@ export interface ReitSite {
   /** 日本語版ウィキペディアの記事名（Wikidata ID の取得に使う） */
   article: string;
   urls: string[];
+  /** Wikidata ID（自動探索で分かっている場合） */
+  qid?: string;
   /** 公式サイトの地図が読む物件データ（物件名・所在地・座標）。あればこちらを優先する */
   mapXml?: string;
 }
@@ -143,8 +145,129 @@ async function allowed(url: string): Promise<boolean> {
 }
 
 async function qidOf(article: string): Promise<string | null> {
-  const j = await (await fetch(`https://ja.wikipedia.org/w/api.php?format=json&formatversion=2&action=query&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=${encodeURIComponent(article)}`, { headers: { "User-Agent": UA } })).json();
-  return j.query.pages[0]?.pageprops?.wikibase_item ?? null;
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    try {
+      const res = await fetch(`https://ja.wikipedia.org/w/api.php?format=json&formatversion=2&action=query&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=${encodeURIComponent(article)}`, { headers: { "User-Agent": UA } });
+      if (res.ok) return (await res.json()).query.pages[0]?.pageprops?.wikibase_item ?? null;
+    } catch {
+      /* 再試行 */
+    }
+    await sleep(attempt * 15000);
+  }
+  return null;
+}
+
+/** 記事の情報欄・外部リンクから公式サイトの URL を取る（Wikidata に公式サイトがない会社用） */
+export function officialSiteFromWikitext(w: string): string | null {
+  const m =
+    /\|\s*(?:外部リンク|ウェブサイト|公式サイト|URL|url|website)\s*=\s*(?:\{\{\s*(?:URL|Official website|公式ウェブサイト)\s*\|\s*)?\[?(https?:\/\/[^\s\]|}<]+)/.exec(w) ??
+    /\{\{\s*(?:Official website|公式ウェブサイト|URL)\s*\|\s*(https?:\/\/[^\s|}]+)/i.exec(w) ??
+    /==\s*外部リンク\s*==[\s\S]*?\[(https?:\/\/[^\s\]]+)/.exec(w);
+  return m?.[1] ?? null;
+}
+
+// ---------- 残りの J-REIT：公式サイトを自動で見つけ、よくある置き場所を順に試す ----------
+const MAP_PATHS = ["/ja/portfolio/map.xml", "/portfolio/map.xml", "/ja_cms/portfolio/map.xml", "/jp/portfolio/map.xml"];
+const LIST_PATHS = ["/ja/portfolio/list.html", "/portfolio/list.html", "/portfolio/list/", "/jp/portfolio/list.html", "/ja/portfolio/index.html", "/portfolio/index.html", "/portfolio/", "/ja/portfolio/"];
+
+/** 題名が「〜投資法人」の記事 → Wikidata の公式サイト（P856） */
+export async function discoverReits(): Promise<{ article: string; qid: string; site: string }[]> {
+  const titles = new Set<string>();
+  for (const q of ["intitle:投資法人", "投資法人 リート", "投資法人 東京証券取引所", "投資法人 不動産投資信託"]) {
+    const j = await (await fetch(`https://ja.wikipedia.org/w/api.php?format=json&formatversion=2&action=query&list=search&srsearch=${encodeURIComponent(q)}&srlimit=500&srnamespace=0`, { headers: { "User-Agent": UA } })).json();
+    for (const x of j.query.search as { title: string }[]) if (/投資法人$/.test(x.title)) titles.add(x.title);
+    await sleep(1000);
+  }
+  const list = [...titles];
+  const qids = new Map<string, string>();
+  for (let i = 0; i < list.length; i += 50) {
+    const j = await (await fetch(`https://ja.wikipedia.org/w/api.php?format=json&formatversion=2&action=query&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=${encodeURIComponent(list.slice(i, i + 50).join("|"))}`, { headers: { "User-Agent": UA } })).json();
+    for (const p of j.query.pages as { title: string; pageprops?: { wikibase_item?: string } }[]) if (p.pageprops?.wikibase_item) qids.set(p.pageprops.wikibase_item, p.title);
+    await sleep(1000);
+  }
+  const ids = [...qids.keys()];
+  const out: { article: string; qid: string; site: string }[] = [];
+  for (let i = 0; i < ids.length; i += 50) {
+    try {
+      const j = (await (await fetch(`https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids=${ids.slice(i, i + 50).join("|")}`, { headers: { "User-Agent": UA } })).json()) as {
+        entities: Record<string, { claims?: { P856?: { mainsnak?: { datavalue?: { value?: string } } }[] } }>;
+      };
+      for (const [q, e] of Object.entries(j.entities)) {
+        const v = e.claims?.P856?.[0]?.mainsnak?.datavalue?.value;
+        if (v) out.push({ article: qids.get(q)!, qid: q, site: v });
+      }
+    } catch (e) {
+      console.error(`Wikidata の取得に失敗: ${e}`);
+    }
+    await sleep(2000);
+  }
+  // Wikidata に公式サイトがない会社は、記事の情報欄・外部リンクから
+  const missing = ids.filter((q) => !out.some((o) => o.qid === q));
+  for (let i = 0; i < missing.length; i += 20) {
+    const titles20 = missing.slice(i, i + 20).map((q) => qids.get(q)!);
+    try {
+      const res = await fetch("https://ja.wikipedia.org/w/api.php", {
+        method: "POST",
+        headers: { "User-Agent": UA, "Content-Type": "application/x-www-form-urlencoded" },
+        body: `format=json&formatversion=2&action=query&prop=revisions&rvprop=content&rvslots=main&titles=${encodeURIComponent(titles20.join("|"))}`,
+      });
+      if (res.ok)
+        for (const p of (await res.json()).query.pages as { title: string; revisions?: { slots: { main: { content: string } } }[] }[]) {
+          const site = officialSiteFromWikitext(p.revisions?.[0]?.slots.main.content ?? "");
+          const q = missing.find((x) => qids.get(x) === p.title);
+          if (site && q) out.push({ article: p.title, qid: q, site });
+        }
+    } catch (e) {
+      console.error(`記事の取得に失敗: ${e}`);
+    }
+    await sleep(2000);
+  }
+  return out;
+}
+
+/** 公式サイトで、物件データの置き場所を探す（見つからなければ null） */
+async function probe(site: string): Promise<{ mapXml?: string; urls: string[]; status: string } | null> {
+  let origin: string;
+  try {
+    origin = new URL(site).origin;
+  } catch {
+    return null;
+  }
+  // https を優先し、つながらなければ元の http で試す
+  for (const o of [...new Set([origin.replace(/^http:/, "https:"), origin])]) {
+    try {
+      await fetch(o + "/", { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(15000) });
+      origin = o;
+      break;
+    } catch {
+      /* 次の候補 */
+    }
+  }
+  let status = "物件一覧が見つからない";
+  for (const p of MAP_PATHS) {
+    const u = origin + p;
+    if (!(await allowed(u))) continue;
+    try {
+      const res = await fetch(u, { headers: { "User-Agent": UA } });
+      if (res.status === 403) return { urls: [], status: "HTTP 403（自動取得を拒否）" };
+      if (res.ok && parseMapXml(await res.text()).length >= 3) return { mapXml: u, urls: [origin + "/"], status: "ok" };
+    } catch {
+      status = "サイトに接続できない";
+    }
+    await sleep(1200);
+  }
+  for (const p of LIST_PATHS) {
+    const u = origin + p;
+    if (!(await allowed(u))) continue;
+    try {
+      const res = await fetch(u, { headers: { "User-Agent": UA } });
+      if (res.ok && extractRows(await res.text(), u).length >= 3) return { urls: [u], status: "ok" };
+    } catch {
+      status = "サイトに接続できない";
+    }
+    await sleep(1200);
+  }
+  return { urls: [], status };
 }
 
 const dist = (a: [number, number], b: [number, number]) => {
@@ -153,7 +276,18 @@ const dist = (a: [number, number], b: [number, number]) => {
 };
 
 async function main() {
-  const sites = only ? SITES.filter((s) => s.key === only) : SITES;
+  let sites: (ReitSite & { status?: string })[] = [...SITES];
+  if (!only) {
+    // 設定済み以外の J-REIT は自動で探す（自動取得を拒否しているサイトは対象にしない）
+    const known = new Set(SITES.map((s) => s.article));
+    for (const r of await discoverReits()) {
+      if (known.has(r.article) || /日本ビルファンド|日本都市ファンド/.test(r.article)) continue;
+      known.add(r.article);
+      const p = await probe(r.site);
+      console.error(`探索 ${r.article}: ${p?.status ?? "公式サイトのURLが不正"}`);
+      sites.push({ key: r.article, article: r.article, qid: r.qid, urls: p?.urls ?? [], mapXml: p?.mapXml, status: p?.status ?? "公式サイトのURLが不正" });
+    }
+  } else sites = SITES.filter((s) => s.key === only);
   const nameIndex: Map<string, { cid: string; lng: number; lat: number }[]> = existsSync(NAME_INDEX) ? new Map(Object.entries(JSON.parse(readFileSync(NAME_INDEX, "utf8")))) : new Map();
   const geo = new Geocoder(join(ROOT, "data/ingest/geocode-cache.json"));
   const tiles = existsSync(TILES) ? await TileLocator.open(TILES) : null;
@@ -161,9 +295,9 @@ async function main() {
   const perSite: { key: string; company: string; status: string; properties: number; matched: number }[] = [];
 
   for (const s of sites) {
-    const qid = await qidOf(s.article);
+    const qid = s.qid ?? (await qidOf(s.article));
     const rows: { name: string; address: string | null; link: string | null; url: string; pos?: [number, number] }[] = [];
-    let status = "ok";
+    let status = s.status ?? "ok";
     if (s.mapXml && (await allowed(s.mapXml))) {
       const res = await fetch(s.mapXml, { headers: { "User-Agent": UA } });
       if (res.ok) for (const x of parseMapXml(await res.text())) rows.push({ name: x.name, address: x.address, link: null, url: s.urls[0], pos: [x.lng, x.lat] });
