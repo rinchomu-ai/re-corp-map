@@ -1,0 +1,207 @@
+{
+  "measured_at": "2026-11-05T03:24:59.228Z",
+  "seconds": 60,
+  "hint_buildings": 15945,
+  "rows": [
+    {
+      "bucket": "全国",
+      "total": 1357811,
+      "covered": 15089,
+      "strong": 2714,
+      "operator": 14177,
+      "gc": 893,
+      "covered_pct": 1.1,
+      "strong_pct": 0.2
+    },
+    {
+      "bucket": "規模:低層（4階以下）",
+      "total": 669045,
+      "covered": 3027,
+      "strong": 479,
+      "operator": 2916,
+      "gc": 122,
+      "covered_pct": 0.5,
+      "strong_pct": 0.1
+    },
+    {
+      "bucket": "種類:種類不明・その他",
+      "total": 358065,
+      "covered": 10944,
+      "strong": 2009,
+      "operator": 10336,
+      "gc": 543,
+      "covered_pct": 3.1,
+      "strong_pct": 0.6
+    },
+    {
+      "bucket": "名前:あり",
+      "total": 461317,
+      "covered": 14984,
+      "strong": 2609,
+      "operator": 14121,
+      "gc": 835,
+      "covered_pct": 3.2,
+      "strong_pct": 0.6
+    },
+    {
+      "bucket": "規模:中層（5〜9階）",
+      "total": 128577,
+      "covered": 818,
+      "strong": 315,
+      "operator": 681,
+      "gc": 152,
+      "covered_pct": 0.6,
+      "strong_pct": 0.2
+    },
+    {
+      "bucket": "名前:なし",
+      "total": 896494,
+      "covered": 105,
+      "strong": 105,
+      "operator": 56,
+      "gc": 58,
+      "covered_pct": 0,
+      "strong_pct": 0
+    },
+    {
+      "bucket": "規模:規模不明",
+      "total": 522911,
+      "covered": 10600,
+      "strong": 1432,
+      "operator": 10230,
+      "gc": 293,
+      "covered_pct": 2,
+      "strong_pct": 0.3
+    },
+    {
+      "bucket": "種類:オフィス・商業・ホテル等",
+      "total": 427860,
+      "covered": 3683,
+      "strong": 670,
+      "operator": 3406,
+      "gc": 326,
+      "covered_pct": 0.9,
+      "strong_pct": 0.2
+    },
+    {
+      "bucket": "種類:マンション等",
+      "total": 571886,
+      "covered": 462,
+      "strong": 35,
+      "operator": 435,
+      "gc": 24,
+      "covered_pct": 0.1,
+      "strong_pct": 0
+    },
+    {
+      "bucket": "規模:高層（10〜19階）",
+      "total": 35128,
+      "covered": 360,
+      "strong": 228,
+      "operator": 250,
+      "gc": 130,
+      "covered_pct": 1,
+      "strong_pct": 0.6
+    },
+    {
+      "bucket": "10階以上×種類:種類不明・その他",
+      "total": 15329,
+      "covered": 264,
+      "strong": 206,
+      "operator": 136,
+      "gc": 133,
+      "covered_pct": 1.7,
+      "strong_pct": 1.3
+    },
+    {
+      "bucket": "10階以上×種類:オフィス・商業・ホテル等",
+      "total": 2936,
+      "covered": 311,
+      "strong": 256,
+      "operator": 168,
+      "gc": 172,
+      "covered_pct": 10.6,
+      "strong_pct": 8.7
+    },
+    {
+      "bucket": "10階以上×種類:マンション等",
+      "total": 19013,
+      "covered": 69,
+      "strong": 26,
+      "operator": 46,
+      "gc": 21,
+      "covered_pct": 0.4,
+      "strong_pct": 0.1
+    },
+    {
+      "bucket": "規模:超高層（20階以上）",
+      "total": 2150,
+      "covered": 284,
+      "strong": 260,
+      "operator": 100,
+      "gc": 196,
+      "covered_pct": 13.2,
+      "strong_pct": 12.1
+    },
+    {
+      "bucket": "東京23区",
+      "total": 209873,
+      "covered": 1286,
+      "strong": 605,
+      "operator": 1007,
+      "gc": 300,
+      "covered_pct": 0.6,
+      "strong_pct": 0.3
+    },
+    {
+      "bucket": "東京23区×規模:規模不明",
+      "total": 41970,
+      "covered": 713,
+      "strong": 262,
+      "operator": 633,
+      "gc": 84,
+      "covered_pct": 1.7,
+      "strong_pct": 0.6
+    },
+    {
+      "bucket": "東京23区×規模:低層（4階以下）",
+      "total": 131694,
+      "covered": 184,
+      "strong": 52,
+      "operator": 172,
+      "gc": 15,
+      "covered_pct": 0.1,
+      "strong_pct": 0
+    },
+    {
+      "bucket": "東京23区×規模:高層（10〜19階）",
+      "total": 7493,
+      "covered": 101,
+      "strong": 73,
+      "operator": 61,
+      "gc": 46,
+      "covered_pct": 1.3,
+      "strong_pct": 1
+    },
+    {
+      "bucket": "東京23区×規模:中層（5〜9階）",
+      "total": 27854,
+      "covered": 149,
+      "strong": 86,
+      "operator": 102,
+      "gc": 51,
+      "covered_pct": 0.5,
+      "strong_pct": 0.3
+    },
+    {
+      "bucket": "東京23区×規模:超高層（20階以上）",
+      "total": 862,
+      "covered": 139,
+      "strong": 132,
+      "operator": 39,
+      "gc": 104,
+      "covered_pct": 16.1,
+      "strong_pct": 15.3
+    }
+  ]
+}
