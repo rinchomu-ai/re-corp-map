@@ -120,6 +120,8 @@ async function main() {
   run("公式サイトの物件一覧", "npx", ["tsx", "scripts/ingest/crawl-portfolios.ts"]);
   run("ウィキペディアの建物記事", "npx", ["tsx", "scripts/ingest/jawiki-buildings.ts"]);
   run("公開データ", "npx", ["tsx", "scripts/publish.ts"]);
+  // 自分の端末向けに配信している本番版（dist/）にも新しいデータを反映する
+  run("本番ビルド", "npm", ["run", "build"]);
 
   const runs = existsSync(RUNS) ? JSON.parse(readFileSync(RUNS, "utf8")) : [];
   runs.push({ started_at: started, finished_at: new Date().toISOString(), full, steps });

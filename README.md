@@ -115,6 +115,16 @@ schtasks /Delete /TN re-corp-map-update /F
 
 所要時間の目安：毎週の更新は約1.5〜2.5時間（Wikidata 全国 約1時間、公式サイト巡回 約20〜90分）。全国更新を含む月は、ダウンロード（2.6GB）とタイル生成で数十分増えます。
 
+## 自分の端末（スマホ等）から開く
+
+このPCで本番版を配信し、Tailscale Serve で**同じ Tailscale アカウントの端末だけ**に公開しています（他人は開けません。未検証の参考情報を外部に公開しないため）。
+
+- リンク：https://desktop-l9540sa.tail323dc7.ts.net/
+- 条件：このPCが起動していて、配信サーバー（`scripts/serve.cmd`）が動いていること。見る側の端末で Tailscale がオンになっていること
+- Tailscale Serve の設定はPCを再起動しても残ります。配信サーバーは再起動後に `scripts/serve.cmd` を実行し直します（ログオン時に自動で起動したい場合は、`scripts/serve.cmd` のショートカットをスタートアップフォルダ `shell:startup` に置きます）
+- 週1回の自動更新（`npm run update`）の最後に本番ビルドを作り直すので、配信中の地図にも新しいデータが反映されます
+- 共有をやめるとき：`tailscale serve --https=443 off`
+
 ## 実データの投入手順
 
 1. **建物レコード**を `data/curated/buildings.json` に追加します。`candidate_refs` に対応するOSM地物（例：`{"source_dataset":"osm","source_feature_id":"way/123"}`）を指定し、棟の判断根拠を `identity_note` に書きます。公開するときは `record_status: "published"` にします。

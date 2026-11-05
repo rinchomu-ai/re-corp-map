@@ -44,6 +44,8 @@ export default defineConfig(({ mode }) => {
   return {
     plugins: [react(), nationalTiles(env.NATIONAL_TILES_DIR)],
     worker: { format: "es" },
+    // 自分の端末から Tailscale Serve（https://<PC名>.<tailnet>.ts.net）経由で開くため。サーバー自体は 127.0.0.1 のみで待ち受ける
+    preview: { allowedHosts: [".ts.net"] },
     test: {
       environment: "jsdom",
       include: ["tests/**/*.test.{ts,tsx}"],
