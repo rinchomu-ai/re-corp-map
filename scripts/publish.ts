@@ -159,7 +159,12 @@ type JwBuilding = {
   title: string; url: string; wikidata_item: string | null; lng: number | null; lat: number | null; osm_cid: string | null;
   relations: { role: string; label: string; company: string; company_id: string; jv: string | null }[]; review_flags: string[];
 };
-for (const b of read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/building-relations.json", { buildings: [] }).buildings) {
+// 建物記事の情報欄（jawiki-buildings.ts）＋ J-REIT・ゼネコンの記事の一覧（jawiki-company-lists.ts）
+const jwAll = [
+  ...read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/building-relations.json", { buildings: [] }).buildings,
+  ...read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/company-lists.json", { buildings: [] }).buildings,
+];
+for (const b of jwAll) {
   if (!b.osm_cid || b.review_flags.some((f) => /一致しない|建物の外/.test(f))) continue;
   const cid = b.osm_cid;
   const lc = localCentroid.get(cid);

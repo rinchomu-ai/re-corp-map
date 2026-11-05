@@ -119,6 +119,7 @@ async function main() {
   run("会社の業種", "npx", ["tsx", "scripts/ingest/wikidata-industry.ts"]);
   run("公式サイトの物件一覧", "npx", ["tsx", "scripts/ingest/crawl-portfolios.ts"]);
   run("ウィキペディアの建物記事", "npx", ["tsx", "scripts/ingest/jawiki-buildings.ts"]);
+  run("J-REIT・ゼネコンの記事の一覧", "npx", ["tsx", "scripts/ingest/jawiki-company-lists.ts"]);
   run("公開データ", "npx", ["tsx", "scripts/publish.ts"]);
   // 自分の端末向けに配信している本番版（dist/）にも新しいデータを反映する
   run("本番ビルド", "npm", ["run", "build"]);
