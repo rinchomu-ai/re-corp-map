@@ -80,8 +80,8 @@ export function HintsSection({ cid, compact = false }: { cid: string | null | un
         {items.map((i) => (
           <li key={i.key}>
             <span className="hints__role">{i.role_label}</span> {i.company}
-            <span className="muted"> ・{i.source === "official_site" ? "公式サイト" : i.source === "jawiki" ? "ウィキペディア" : i.source === "osm" ? "OSM" : "Wikidata"}</span>
-            {i.flags.some((f) => f === "Wikidataと一致" || f === "公式サイトの物件一覧にも掲載" || f === "ウィキペディアにも記載" || f === "OSMのタグにも記載") ? <span className="badge badge--ok">2つの情報源で一致</span> : null}
+            <span className="muted"> ・{i.source === "official_site" ? "公式サイト" : i.source === "jawiki" ? "ウィキペディア" : i.source === "osm" ? "OSM" : i.source === "brand" ? "建物名から推定" : "Wikidata"}</span>
+            {i.flags.some((f) => f === "Wikidataと一致" || f === "公式サイトの物件一覧にも掲載" || f === "ウィキペディアにも記載" || f === "OSMのタグにも記載" || f === "建物名のブランドとも一致") ? <span className="badge badge--ok">2つの情報源で一致</span> : null}
             {i.valid_to && <span className="muted">（〜{i.valid_to}）</span>}
             {!compact && (
               <span className="hints__links">

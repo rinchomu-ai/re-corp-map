@@ -120,6 +120,10 @@ async function main() {
   run("公式サイトの物件一覧", "npx", ["tsx", "scripts/ingest/crawl-portfolios.ts"]);
   run("ウィキペディアの建物記事", "npx", ["tsx", "scripts/ingest/jawiki-buildings.ts"]);
   run("J-REIT・ゼネコンの記事の一覧", "npx", ["tsx", "scripts/ingest/jawiki-company-lists.ts"]);
+  if (haveTiles) {
+    run("建物名のブランドからの推定", "npx", ["tsx", "scripts/tiles/brand-buildings.ts", TILES]);
+    run("ブランド推定の確認用一覧", "npx", ["tsx", "scripts/tiles/brand-review.ts"], { needs: ["建物名のブランドからの推定"] });
+  }
   run("公開データ", "npx", ["tsx", "scripts/publish.ts"]);
   // 自分の端末向けに配信している本番版（dist/）にも新しいデータを反映する
   run("本番ビルド", "npm", ["run", "build"]);

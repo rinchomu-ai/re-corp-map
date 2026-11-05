@@ -233,6 +233,33 @@ for (const t of read<{ buildings: OsmTag[] }>("data/ingest/osm-tags/relations.js
   }
 }
 
+// ---- 建物名のブランドからの推定（brand-buildings.ts。未検証）----
+// 分譲マンションのブランドは「分譲時の開発会社」。同じ会社・役割が他の情報源にあれば、そちらに一致の印を付けるだけ
+type BrandHit = { cid: string; name: string; company: string; company_id: string; role: string; role_label: string; note: string; lng: number; lat: number };
+for (const t of read<{ buildings: BrandHit[] }>("data/ingest/brands/relations.json", { buildings: [] }).buildings) {
+  const lc = localCentroid.get(t.cid);
+  const h = (hints[t.cid] ??= { building_label: t.name, wikidata_item: "", lng: lc?.[0] ?? t.lng, lat: lc?.[1] ?? t.lat, items: [] });
+  const items = h.items as { key: string; company_wikidata: string; role: string; flags: string[]; source: string }[];
+  const same = items.find((x) => x.company_wikidata === t.company_id && (x.role === t.role || (t.role === "developer" && x.role === "owner")));
+  if (same) {
+    if (!same.flags.includes("建物名のブランドとも一致")) same.flags.push("建物名のブランドとも一致");
+    continue;
+  }
+  items.push({
+    key: `${t.role}|${t.company_id}`,
+    role: t.role,
+    role_label: t.role_label,
+    company: t.company,
+    company_wikidata: t.company_id,
+    valid_from: null,
+    valid_to: null,
+    reference_urls: [`https://www.openstreetmap.org/${t.cid}`],
+    flags: [t.note],
+    source: "brand",
+  } as never);
+  hintCount++;
+}
+
 // ---- 公式サイトの物件一覧（crawl-portfolios.ts で自動取得・未検証）----
 // 地図の建物と照合できたものだけ。REIT は「所有」、それ以外の会社は「公式物件一覧に掲載」として載せる。
 // 同じ建物・同じ会社が Wikidata にもあれば「Wikidataと一致」を付ける（相互確認の目安）。
