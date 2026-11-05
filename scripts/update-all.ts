@@ -118,6 +118,7 @@ async function main() {
   run("会社の売上高（ウィキペディア）", "npx", ["tsx", "scripts/ingest/jawiki-revenue.ts"]);
   run("会社の業種", "npx", ["tsx", "scripts/ingest/wikidata-industry.ts"]);
   run("公式サイトの物件一覧", "npx", ["tsx", "scripts/ingest/crawl-portfolios.ts"]);
+  run("大手J-REITの物件一覧", "npx", ["tsx", "scripts/ingest/reit-portfolios.ts"]);
   run("ウィキペディアの建物記事", "npx", ["tsx", "scripts/ingest/jawiki-buildings.ts"]);
   run("J-REIT・ゼネコンの記事の一覧", "npx", ["tsx", "scripts/ingest/jawiki-company-lists.ts"]);
   if (haveTiles) {

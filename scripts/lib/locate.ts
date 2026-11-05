@@ -58,6 +58,9 @@ export interface TileBuilding {
   cid: string;
   name: string | null;
   wikidata: string | null;
+  building?: string | null;
+  levels?: number | null;
+  height?: number | null;
 }
 
 export class TileLocator {
@@ -119,7 +122,14 @@ export class TileLocator {
 }
 
 function props(p: Record<string, unknown>): TileBuilding {
-  return { cid: String(p.cid), name: (p.name as string) ?? null, wikidata: (p.wikidata as string) ?? null };
+  return {
+    cid: String(p.cid),
+    name: (p.name as string) ?? null,
+    wikidata: (p.wikidata as string) ?? null,
+    building: typeof p.building === "string" ? p.building : null,
+    levels: typeof p.levels === "number" ? p.levels : null,
+    height: typeof p.height === "number" ? p.height : null,
+  };
 }
 
 function inRings(px: number, py: number, rings: { x: number; y: number }[][]) {

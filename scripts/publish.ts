@@ -267,7 +267,12 @@ type PfCand = {
   company_qid: string; company: string; kind: "reit" | "real_estate"; property_name: string; source_url: string;
   osm_cid: string | null; lng: number | null; lat: number | null; review_flags: string[];
 };
-for (const c of read<{ candidates: PfCand[] }>("data/ingest/portfolio/relationship-candidates.json", { candidates: [] }).candidates) {
+// 汎用の巡回（crawl-portfolios.ts）＋ 大手J-REITの会社ごとの読み取り（reit-portfolios.ts）
+const pfAll = [
+  ...read<{ candidates: PfCand[] }>("data/ingest/portfolio/relationship-candidates.json", { candidates: [] }).candidates,
+  ...read<{ candidates: PfCand[] }>("data/ingest/portfolio/reit-official.json", { candidates: [] }).candidates,
+];
+for (const c of pfAll) {
   if (!c.osm_cid) continue;
   const cid = c.osm_cid;
   const lc = localCentroid.get(cid);
