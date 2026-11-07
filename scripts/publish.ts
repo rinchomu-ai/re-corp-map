@@ -158,11 +158,15 @@ for (const f of hintSources) {
 type JwBuilding = {
   title: string; url: string; wikidata_item: string | null; lng: number | null; lat: number | null; osm_cid: string | null;
   relations: { role: string; label: string; company: string; company_id: string; jv: string | null }[]; review_flags: string[];
+  /** 既定はウィキペディア。ゼネコン公式サイトの施工実績（gc-works.ts）は official_site */
+  source?: "jawiki" | "official_site";
 };
 // 建物記事の情報欄（jawiki-buildings.ts）＋ J-REIT・ゼネコンの記事の一覧（jawiki-company-lists.ts）
 const jwAll = [
   ...read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/building-relations.json", { buildings: [] }).buildings,
   ...read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/company-lists.json", { buildings: [] }).buildings,
+  ...read<{ buildings: JwBuilding[] }>("data/ingest/gc-official/works.json", { buildings: [] }).buildings,
+  ...read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/focus-by-name.json", { buildings: [] }).buildings,
 ];
 for (const b of jwAll) {
   if (!b.osm_cid || b.review_flags.some((f) => /一致しない|建物の外/.test(f))) continue;
@@ -176,7 +180,8 @@ for (const b of jwAll) {
     const existing = items.find((x) => x.key === key);
     if (existing) {
       if (!existing.reference_urls.includes(b.url)) existing.reference_urls.push(b.url);
-      if (!existing.flags.includes("ウィキペディアにも記載")) existing.flags.push("ウィキペディアにも記載");
+      const also = b.source === "official_site" ? "公式サイトの施工実績にも掲載" : "ウィキペディアにも記載";
+      if (existing.source !== (b.source ?? "jawiki") && !existing.flags.includes(also)) existing.flags.push(also);
       continue;
     }
     items.push({
@@ -189,7 +194,7 @@ for (const b of jwAll) {
       valid_to: null,
       reference_urls: [b.url],
       flags: [...b.review_flags, ...(r.jv ? [`JV：${r.jv}`] : [])],
-      source: "jawiki",
+      source: b.source ?? "jawiki",
     } as never);
     hintCount++;
   }
@@ -266,6 +271,8 @@ for (const t of read<{ buildings: BrandHit[] }>("data/ingest/brands/relations.js
 type PfCand = {
   company_qid: string; company: string; kind: "reit" | "real_estate"; property_name: string; source_url: string;
   osm_cid: string | null; lng: number | null; lat: number | null; review_flags: string[];
+  /** REIT の所有形態・建物の持分（公式サイトの記載のまま。出資比率ではない） */
+  ownership?: { building: string | null; land: string | null; building_share_pct: number | null; share_text: string | null } | null;
 };
 // 汎用の巡回（crawl-portfolios.ts）＋ 大手J-REITの会社ごとの読み取り（reit-portfolios.ts）
 const pfAll = [
@@ -291,6 +298,7 @@ for (const c of pfAll) {
   if (existing) {
     if (!existing.reference_urls.includes(c.source_url)) existing.reference_urls.push(c.source_url);
     if (!existing.flags.includes("公式サイトの物件一覧にも掲載")) existing.flags.push("公式サイトの物件一覧にも掲載");
+    if (c.ownership && !(existing as { ownership?: unknown }).ownership) (existing as { ownership?: unknown }).ownership = { ...c.ownership, source_url: c.source_url };
     continue;
   }
   items.push({
@@ -304,9 +312,45 @@ for (const c of pfAll) {
     reference_urls: [c.source_url],
     flags: [...c.review_flags, ...(fromWd ? ["Wikidataと一致"] : [])],
     source: "official_site",
+    ...(c.ownership ? { ownership: { ...c.ownership, source_url: c.source_url } } : {}),
   } as never);
   hintCount++;
 }
+// ---- 重点エリアの個別調査（data/focus/research.json。Web の公開資料を1棟ずつ調べた結果・未検証）----
+// 出典URLのない関係は載せない。「調べたが不明」は unknown として調査ファイルに残し、地図には出さない
+type Research = { name: string; checked_at: string; relations: { role: string; company: string; source_url: string; note?: string }[] };
+const RESEARCH_LABEL: Record<string, string> = { developer: "開発・建築主", owner: "所有者", operator: "運営・管理", general_contractor: "施工" };
+// 位置は重点エリアの一覧（data/focus/<area>.json）から
+const focusPos = new Map<string, [number, number]>();
+for (const f of ["tokyo-station"]) for (const r of read<{ rows: { cid: string; lng: number; lat: number }[] }>(`data/focus/${f}.json`, { rows: [] }).rows) focusPos.set(r.cid, [r.lng, r.lat]);
+for (const [cid, r] of Object.entries(read<{ buildings: Record<string, Research> }>("data/focus/research.json", { buildings: {} }).buildings)) {
+  const lc = localCentroid.get(cid) ?? focusPos.get(cid);
+  const h = (hints[cid] ??= { building_label: r.name, wikidata_item: "", lng: lc?.[0] ?? null, lat: lc?.[1] ?? null, items: [] });
+  const items = h.items as { key: string; role: string; company: string; flags: string[]; reference_urls: string[]; source: string }[];
+  for (const rel of r.relations) {
+    if (!rel.source_url || !RESEARCH_LABEL[rel.role]) continue;
+    const same = items.find((x) => x.role === rel.role && x.company.replace(/株式会社|\s/g, "") === rel.company.replace(/株式会社|\s/g, ""));
+    if (same) {
+      if (!same.reference_urls.includes(rel.source_url)) same.reference_urls.push(rel.source_url);
+      if (!same.flags.includes("個別調査でも確認")) same.flags.push("個別調査でも確認");
+      continue;
+    }
+    items.push({
+      key: `${rel.role}|research:${rel.company}`,
+      role: rel.role,
+      role_label: RESEARCH_LABEL[rel.role],
+      company: rel.company,
+      company_wikidata: `research:${rel.company}`,
+      valid_from: null,
+      valid_to: null,
+      reference_urls: [rel.source_url],
+      flags: [`個別調査（${r.checked_at}、公開資料から。人の確認前）${rel.note ? `：${rel.note}` : ""}`],
+      source: "research",
+    } as never);
+    hintCount++;
+  }
+}
+
 // 会社の売上高（並び順専用の概算。jawiki-revenue.ts で取得）
 const size = read<{ companies: Record<string, { revenue_jpy: number }> }>("data/ingest/company-size.json", { companies: {} }).companies;
 const company_revenue = Object.fromEntries(Object.entries(size).map(([q, v]) => [q, Math.round(v.revenue_jpy / 1e6)])); // 百万円単位

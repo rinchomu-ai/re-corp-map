@@ -708,6 +708,13 @@ button {
 .hints__links a {
   font-size: 12px;
 }
+.hints__ownership {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  margin: 2px 0 4px;
+  font-size: 12px;
+}
 .hints__note {
   margin: 0;
   font-size: 11px;

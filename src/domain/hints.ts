@@ -16,7 +16,12 @@ export interface HintItem {
   reference_urls: string[];
   flags: string[];
   /** 情報源：wikidata / official_site（公式サイトの物件一覧） */
-  source?: "wikidata" | "official_site" | "jawiki" | "osm" | "brand";
+  source?: "wikidata" | "official_site" | "jawiki" | "osm" | "brand" | "research";
+  /**
+   * 所有形態と建物の持分（REIT の公式サイトの記載のまま）。
+   * 「建物の所有割合」であり、SPC・ファンドへの出資比率ではない。補完・100%への調整はしない
+   */
+  ownership?: { building: string | null; land: string | null; building_share_pct: number | null; share_text: string | null; source_url: string };
 }
 export interface HintBuilding {
   building_label: string;

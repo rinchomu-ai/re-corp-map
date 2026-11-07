@@ -39,3 +39,25 @@ describe("記事から公式サイトを取る", () => {
     expect(officialSiteFromWikitext("リンクなし")).toBeNull();
   });
 });
+
+import { ownershipOf } from "../scripts/ingest/reit-portfolios";
+describe("REITの所有形態・持分", () => {
+  it("「建物所有割合」の明記を持分として読む（補完・調整はしない）", () => {
+    const o = ownershipOf({
+      ownership_land: "所有権 （注1）",
+      ownership_building: "区分所有権 （注2）",
+      supplements: ["1階～8階の共有持分100,000分の33,364及び10階～14階の共有持分100,000分の33,115。建物所有割合：31.345％"],
+    });
+    expect(o).toEqual({ building: "区分所有権", land: "所有権", building_share_pct: 31.345, share_text: "建物所有割合：31.345％" });
+  });
+  it("建物の欄に持分が1つだけあれば読む。分数も％にする", () => {
+    expect(ownershipOf({ ownership_building: "所有権の共有（共有持分25%）" })?.building_share_pct).toBe(25);
+    expect(ownershipOf({ ownership_building: "所有権の共有（共有持分 100分の75）" })?.building_share_pct).toBe(75);
+  });
+  it("複数の持分が並ぶなど一意に読めないときは数字を出さない", () => {
+    const o = ownershipOf({ ownership_building: "区分所有権（持分30%）及び共有持分（持分50%）" });
+    expect(o?.building_share_pct).toBeNull();
+    expect(o?.building).toContain("区分所有権");
+    expect(ownershipOf({ name: "x" })).toBeNull();
+  });
+});

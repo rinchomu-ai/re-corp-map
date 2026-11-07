@@ -111,6 +111,56 @@ export function parseMapXml(xml: string): { name: string; address: string | null
   return out;
 }
 
+export interface Ownership {
+  /** 建物の所有形態（例「区分所有権」「所有権の共有」）。公式サイトの記載のまま */
+  building: string | null;
+  /** 土地の所有形態（例「所有権」「定期借地権の準共有（準共有持分23%）」） */
+  land: string | null;
+  /** 建物の持分（％）。記載から一意に読み取れるときだけ。補完・100%への調整はしない */
+  building_share_pct: number | null;
+  /** 持分を読み取った元の記載 */
+  share_text: string | null;
+}
+
+const clean = (t: unknown) => (typeof t === "string" ? t.replace(/[（(]注\d*[)）]/g, "").replace(/\s+/g, " ").trim() || null : null);
+
+/** 公式サイトの物件データ（detail-data.json の1件）から所有形態と建物の持分を読む */
+export function ownershipOf(rec: Record<string, unknown>): Ownership | null {
+  const building = clean(rec.ownership_building);
+  const land = clean(rec.ownership_land);
+  const sup = [rec.supplement, ...(Array.isArray(rec.supplements) ? rec.supplements : [])].map(clean).filter((x): x is string => !!x);
+  let pct: number | null = null;
+  let text: string | null = null;
+  // ①「建物所有割合：31.345％」のような明記
+  for (const t of [building ?? "", ...sup]) {
+    const m = /建物(?:の)?(?:所有|持分)割合[:：\s]*([\d.]+)\s*[%％]/.exec(t);
+    if (m) {
+      pct = Number(m[1]);
+      text = m[0];
+      break;
+    }
+  }
+  // ② 建物の所有形態の欄に持分が1つだけ書かれている（「共有持分25%」「100分の75」）
+  if (pct === null && building) {
+    const ps = [...building.matchAll(/持分[^\d%％]{0,6}([\d.]+)\s*[%％]/g)];
+    const fr = [...building.matchAll(/([\d,]+)\s*分の\s*([\d,]+)/g)];
+    if (ps.length === 1 && fr.length === 0) {
+      pct = Number(ps[0][1]);
+      text = ps[0][0];
+    } else if (fr.length === 1 && ps.length === 0) {
+      const den = Number(fr[0][1].replace(/,/g, ""));
+      const num = Number(fr[0][2].replace(/,/g, ""));
+      if (den > 0 && num <= den) {
+        pct = Math.round((num / den) * 100000) / 1000;
+        text = fr[0][0];
+      }
+    }
+  }
+  if (pct !== null && !(pct > 0 && pct <= 100)) pct = null;
+  if (!building && !land && pct === null) return null;
+  return { building, land, building_share_pct: pct, share_text: text };
+}
+
 /** 物件詳細ページから所在地（住居表示を優先）を取り出す */
 export function detailAddress(html: string): string | null {
   const doc = parse(html);
@@ -296,12 +346,29 @@ async function main() {
 
   for (const s of sites) {
     const qid = s.qid ?? (await qidOf(s.article));
-    const rows: { name: string; address: string | null; link: string | null; url: string; pos?: [number, number] }[] = [];
+    const rows: { name: string; address: string | null; link: string | null; url: string; pos?: [number, number]; ownership?: Ownership | null }[] = [];
     let status = s.status ?? "ok";
     if (s.mapXml && (await allowed(s.mapXml))) {
       const res = await fetch(s.mapXml, { headers: { "User-Agent": UA } });
       if (res.ok) for (const x of parseMapXml(await res.text())) rows.push({ name: x.name, address: x.address, link: null, url: s.urls[0], pos: [x.lng, x.lat] });
       await sleep(1500);
+      // 同じ場所の物件データ（detail-data.json）から所有形態・持分を読む
+      const dd = s.mapXml.replace(/map.xml$/, "detail-data.json");
+      if (rows.length && (await allowed(dd))) {
+        try {
+          const r2 = await fetch(dd, { headers: { "User-Agent": UA } });
+          if (r2.ok) {
+            const recs = Object.values((await r2.json()) as Record<string, Record<string, unknown>>);
+            for (const row of rows) {
+              const rec = recs.find((x) => typeof x?.name === "string" && normName(x.name as string) === normName(row.name));
+              if (rec) row.ownership = ownershipOf(rec);
+            }
+          }
+        } catch {
+          /* 物件データがなければ所有形態なし */
+        }
+        await sleep(1500);
+      }
     }
     for (const url of rows.length ? [] : s.urls) {
       if (!(await allowed(url))) {
@@ -395,6 +462,7 @@ async function main() {
         osm_cid: cid,
         osm_name: osmName,
         review_flags: cid ? flags : [...flags, "地図の建物と照合できず"],
+        ownership: r.ownership ?? null,
       });
     }
     perSite.push({ key: s.key, company: s.article, status, properties: rows.length, matched });

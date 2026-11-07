@@ -1,0 +1,509 @@
+{
+ "fetched_at": "2026-11-07T15:01:07.926Z",
+ "area": "tokyo-station",
+ "buildings": [
+  {
+   "title": "新日石ビルヂング",
+   "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%97%A5%E7%9F%B3%E3%83%93%E3%83%AB",
+   "wikidata_item": null,
+   "lng": 139.7624123096466,
+   "lat": 35.67695150884451,
+   "located_by": "建物名",
+   "osm_cid": "way/91264839",
+   "osm_name": "新日石ビルヂング",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三菱地所",
+     "company_id": "jw:三菱地所",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "新日本石油",
+     "company_id": "jw:新日本石油",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "グラントウキョウサウスタワー",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%88%E3%82%A6%E3%82%AD%E3%83%A7%E3%82%A6",
+   "wikidata_item": null,
+   "lng": 139.766988158226,
+   "lat": 35.678420011391296,
+   "located_by": "建物名",
+   "osm_cid": "way/95274405",
+   "osm_name": "グラントウキョウサウスタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "鹿島建設",
+     "company_id": "jw:鹿島建設",
+     "jv": "東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "jw:清水建設",
+     "jv": "東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大林組",
+     "company_id": "jw:大林組",
+     "jv": "東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "竹中工務店",
+     "company_id": "jw:竹中工務店",
+     "jv": "東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大成建設",
+     "company_id": "jw:大成建設",
+     "jv": "東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "鉄建建設",
+     "company_id": "jw:鉄建建設",
+     "jv": "東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "三井住友建設",
+     "company_id": "jw:三井住友建設",
+     "jv": "東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体"
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東日本旅客鉄道",
+     "company_id": "jw:東日本旅客鉄道",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三井不動産",
+     "company_id": "jw:三井不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引いた（記事に座標がなく位置は未確認）"
+   ]
+  },
+  {
+   "title": "丸の内二丁目ビル",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E3%81%AE%E5%86%85%E4%BA%8C%E4%B8%81%E7%9B%AE%E3%83%93%E3%83%AB",
+   "wikidata_item": null,
+   "lng": 139.7631150484085,
+   "lat": 35.68048981330597,
+   "located_by": "建物名",
+   "osm_cid": "way/145394389",
+   "osm_name": "丸の内二丁目ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三菱地所",
+     "company_id": "jw:三菱地所",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "新国際ビル",
+   "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%9B%BD%E9%9A%9B%E3%83%93%E3%83%AB",
+   "wikidata_item": null,
+   "lng": 139.76170420646667,
+   "lat": 35.67615841907982,
+   "located_by": "建物名",
+   "osm_cid": "way/145394393",
+   "osm_name": "新国際ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "jw:清水建設",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三菱地所",
+     "company_id": "jw:三菱地所",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "Otemachi One タワー",
+   "url": "https://ja.wikipedia.org/wiki/Otemachi%20One",
+   "wikidata_item": null,
+   "lng": 139.76307213306427,
+   "lat": 35.688158506064,
+   "located_by": "建物名",
+   "osm_cid": "way/145397142",
+   "osm_name": "Otemachi One タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "鹿島建設",
+     "company_id": "jw:鹿島建設",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三井物産",
+     "company_id": "jw:三井物産",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三井不動産",
+     "company_id": "jw:三井不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "大手センタービル",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%89%8B%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%93%E3%83%AB",
+   "wikidata_item": null,
+   "lng": 139.7626268863678,
+   "lat": 35.686250116194024,
+   "located_by": "建物名",
+   "osm_cid": "way/145397144",
+   "osm_name": "大手センタービル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "竹中工務店",
+     "company_id": "jw:竹中工務店",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "TAKリアルティ",
+     "company_id": "jw:TAKリアルティ",
+     "jv": null
+    },
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "TAKリアルティ",
+     "company_id": "jw:TAKリアルティ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引いた（記事に座標がなく位置は未確認）"
+   ]
+  },
+  {
+   "title": "三菱仲8号館",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E4%BB%B28%E5%8F%B7%E9%A4%A8",
+   "wikidata_item": null,
+   "lng": 139.76548612117767,
+   "lat": 35.67658982602832,
+   "located_by": "建物名",
+   "osm_cid": "way/149371741",
+   "osm_name": "三菱仲8号館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三菱合資会社",
+     "company_id": "jw:三菱合資会社",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三菱地所",
+     "company_id": "jw:三菱地所",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引いた（記事に座標がなく位置は未確認）"
+   ]
+  },
+  {
+   "title": "ヒューリック銀座2丁目ビル",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB%E9%8A%80%E5%BA%A7%E6%9D%B1%E4%BA%AC",
+   "wikidata_item": null,
+   "lng": 139.7684097290039,
+   "lat": 35.67272886876582,
+   "located_by": "建物名",
+   "osm_cid": "way/284622641",
+   "osm_name": "ヒューリック銀座2丁目ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "熊谷組",
+     "company_id": "jw:熊谷組",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "ヒューリック",
+     "company_id": "jw:ヒューリック",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "グラントウキョウノースタワー",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%88%E3%82%A6%E3%82%AD%E3%83%A7%E3%82%A6",
+   "wikidata_item": null,
+   "lng": 139.76880133152008,
+   "lat": 35.68200618147524,
+   "located_by": "建物名",
+   "osm_cid": "relation/3818454",
+   "osm_name": "グラントウキョウノースタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "鹿島建設",
+     "company_id": "jw:鹿島建設",
+     "jv": "東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "jw:清水建設",
+     "jv": "東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大林組",
+     "company_id": "jw:大林組",
+     "jv": "東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "竹中工務店",
+     "company_id": "jw:竹中工務店",
+     "jv": "東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大成建設",
+     "company_id": "jw:大成建設",
+     "jv": "東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "鉄建建設",
+     "company_id": "jw:鉄建建設",
+     "jv": "東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "三井住友建設",
+     "company_id": "jw:三井住友建設",
+     "jv": "東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体"
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東日本旅客鉄道",
+     "company_id": "jw:東日本旅客鉄道",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三井不動産",
+     "company_id": "jw:三井不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引いた（記事に座標がなく位置は未確認）"
+   ]
+  },
+  {
+   "title": "ヤンマー東京",
+   "url": "https://ja.wikipedia.org/wiki/YANMAR%20TOKYO",
+   "wikidata_item": null,
+   "lng": 139.76958453655243,
+   "lat": 35.67960525189919,
+   "located_by": "建物名",
+   "osm_cid": "way/98250475",
+   "osm_name": "ヤンマー東京",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "竹中工務店",
+     "company_id": "jw:竹中工務店",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "セイレイ興産",
+     "company_id": "jw:セイレイ興産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "八重洲ダイビル",
+   "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E9%87%8D%E6%B4%B2%E3%83%80%E3%82%A4%E3%83%93%E3%83%AB",
+   "wikidata_item": null,
+   "lng": 139.77037847042084,
+   "lat": 35.679609609368576,
+   "located_by": "建物名",
+   "osm_cid": "way/149144184",
+   "osm_name": "八重洲ダイビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "鹿島建設",
+     "company_id": "jw:鹿島建設",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大阪建物",
+     "company_id": "jw:大阪建物",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "ダイビル",
+     "company_id": "jw:ダイビル",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引いた（記事に座標がなく位置は未確認）"
+   ]
+  },
+  {
+   "title": "八重洲ビル",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E3%83%8E%E5%86%85%E5%85%AB%E9%87%8D%E6%B4%B2%E3%83%93%E3%83%AB%E3%83%82%E3%83%B3%E3%82%B0",
+   "wikidata_item": null,
+   "lng": 139.77106511592865,
+   "lat": 35.68054645976147,
+   "located_by": "建物名",
+   "osm_cid": "way/694253348",
+   "osm_name": "八重洲ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大林組",
+     "company_id": "jw:大林組",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三菱合資会社",
+     "company_id": "jw:三菱合資会社",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三菱地所",
+     "company_id": "jw:三菱地所",
+     "jv": null
+    },
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "三菱地所",
+     "company_id": "jw:三菱地所",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "TOFROM YAESU THE FRONT",
+   "url": "https://ja.wikipedia.org/wiki/TOFROM%20YAESU",
+   "wikidata_item": null,
+   "lng": 139.7700136899948,
+   "lat": 35.68023272504093,
+   "located_by": "建物名",
+   "osm_cid": "way/1158747229",
+   "osm_name": "TOFROM YAESU THE FRONT",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大成建設",
+     "company_id": "jw:大成建設",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京駅前八重洲一丁目東A地区市街地再開発組合",
+     "company_id": "jw:東京駅前八重洲一丁目東A地区市街地再開発組合",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  }
+ ]
+}

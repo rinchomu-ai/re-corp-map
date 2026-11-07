@@ -1,0 +1,117 @@
+/**
+ * 重点エリアの「埋まり具合」と未入力の建物一覧を作る
+ *   npx tsx scripts/focus/area-gaps.ts [--area=tokyo-station]
+ * 出力: data/focus/<area>.json（機械用）, data/focus/<area>.txt（人が見る一覧）
+ *
+ * 重点エリアでは「10階以上（または高さ35m以上）の建物」を主要ビルとして、運営・施工・所有（REIT は持分も）の
+ * どれが入っているかを1棟ずつ記録する。調べた結果「公開情報では分からない」も記録し、未調査と区別する。
+ */
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { open } from "node:fs/promises";
+import { join } from "node:path";
+import { PMTiles, type Source } from "pmtiles";
+import { VectorTile } from "@mapbox/vector-tile";
+import Pbf from "pbf";
+import { isTappableCandidate } from "../../src/domain/candidateRules";
+import type { HintsFile } from "../../src/domain/hints";
+
+const ROOT = join(import.meta.dirname, "..", "..");
+const TILES = process.env.NATIONAL_TILES_FILE ?? join(ROOT, "../re-corp-map-work/out/japan-buildings.pmtiles");
+export const AREAS: Record<string, { label: string; center: [number, number]; radiusKm: number }> = {
+  "tokyo-station": { label: "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）", center: [139.7671, 35.6812], radiusKm: 1.0 },
+};
+const areaKey = process.argv.find((a) => a.startsWith("--area="))?.split("=")[1] ?? "tokyo-station";
+const area = AREAS[areaKey];
+
+const hints = JSON.parse(readFileSync(join(ROOT, "data/ingest/hints-full.json"), "utf8")) as HintsFile;
+/** 調査メモ（人・Claude が調べた結果。「公開情報では不明」もここに残す） */
+const notesPath = join(ROOT, `data/focus/${areaKey}-notes.json`);
+const notes: Record<string, { checked_at: string; result: string }> = existsSync(notesPath) ? JSON.parse(readFileSync(notesPath, "utf8")) : {};
+// 個別調査（data/focus/research.json）で「調べたが公開資料で確認できなかった」役割もメモとして出す
+const researchPath = join(ROOT, "data/focus/research.json");
+if (existsSync(researchPath))
+  for (const [cid, r] of Object.entries(JSON.parse(readFileSync(researchPath, "utf8")).buildings as Record<string, { checked_at: string; unknown?: string[]; memo?: string }>))
+    if (r.unknown?.length || r.memo)
+      notes[cid] ??= { checked_at: r.checked_at, result: `調査済み（${r.checked_at}）${r.unknown?.length ? `：${r.unknown.map((u) => ({ owner: "所有", general_contractor: "施工", operator: "運営", developer: "開発" })[u] ?? u).join("・")}は公開資料で確認できず` : ""}${r.memo ? `。${r.memo}` : ""}` };
+
+const fh = await open(TILES, "r");
+const src: Source = {
+  getKey: () => TILES,
+  getBytes: async (o, l) => {
+    const b = Buffer.alloc(l);
+    await fh.read(b, 0, l, o);
+    return { data: b.buffer.slice(b.byteOffset, b.byteOffset + l) };
+  },
+};
+const pm = new PMTiles(src);
+const n = 2 ** 14;
+const lon2x = (x: number) => Math.floor(((x + 180) / 360) * n);
+const lat2y = (y: number) => Math.floor(((1 - Math.asinh(Math.tan((y * Math.PI) / 180)) / Math.PI) / 2) * n);
+const [cx, cy] = area.center;
+const dLng = area.radiusKm / (111 * Math.cos((cy * Math.PI) / 180));
+const dLat = area.radiusKm / 111;
+
+type Row = { cid: string; name: string | null; levels: number | null; height: number | null; major: boolean; lng: number; lat: number; roles: Record<string, string[]>; share: string | null; note: string | null };
+const rows: Row[] = [];
+const seen = new Set<string>();
+for (let x = lon2x(cx - dLng); x <= lon2x(cx + dLng); x++)
+  for (let y = lat2y(cy + dLat); y <= lat2y(cy - dLat); y++) {
+    const r = await pm.getZxy(14, x, y);
+    if (!r) continue;
+    const L = new VectorTile(new Pbf(new Uint8Array(r.data))).layers.building;
+    if (!L) continue;
+    for (let i = 0; i < L.length; i++) {
+      const f = L.feature(i);
+      const p = f.properties as Record<string, unknown>;
+      const cid = String(p.cid);
+      const t = { building: (p.building as string) ?? null, name: (p.name as string) ?? null, height: (p.height as number) ?? null, levels: (p.levels as number) ?? null };
+      if (seen.has(cid) || !isTappableCandidate(t)) continue;
+      const g = f.loadGeometry()[0][0];
+      const lng = ((x + g.x / L.extent) / n) * 360 - 180;
+      const lat = (Math.atan(Math.sinh(Math.PI * (1 - (2 * (y + g.y / L.extent)) / n))) * 180) / Math.PI;
+      if (Math.hypot((lng - cx) * Math.cos((cy * Math.PI) / 180), lat - cy) * 111 > area.radiusKm) continue;
+      seen.add(cid);
+      const h = hints.buildings[cid];
+      const roles: Record<string, string[]> = {};
+      let share: string | null = null;
+      for (const it of h?.items ?? []) {
+        (roles[it.role] ??= []).includes(it.company) || roles[it.role].push(it.company);
+        if (it.ownership?.building_share_pct != null) share = `${it.company} ${it.ownership.building_share_pct}%`;
+      }
+      rows.push({ cid, name: t.name ?? h?.building_label ?? null, levels: t.levels, height: t.height, major: (t.levels ?? 0) >= 10 || (t.height ?? 0) >= 35, lng, lat, roles, share, note: notes[cid]?.result ?? null });
+    }
+  }
+await fh.close();
+
+const has = (r: Row, ...rs: string[]) => rs.some((x) => r.roles[x]?.length);
+const major = rows.filter((r) => r.major);
+const stat = (list: Row[]) => ({
+  buildings: list.length,
+  any: list.filter((r) => Object.keys(r.roles).length).length,
+  operator_or_owner: list.filter((r) => has(r, "operator", "owner", "developer")).length,
+  general_contractor: list.filter((r) => has(r, "general_contractor")).length,
+  checked_unknown: list.filter((r) => !Object.keys(r.roles).length && r.note).length,
+});
+const summary = { area: area.label, measured_at: new Date().toISOString(), all: stat(rows), major: stat(major) };
+mkdirSync(join(ROOT, "data/focus"), { recursive: true });
+writeFileSync(join(ROOT, `data/focus/${areaKey}.json`), JSON.stringify({ ...summary, rows }, null, 1) + "\n");
+
+const pct = (a: number, b: number) => (b ? `${Math.round((a / b) * 1000) / 10}%` : "-");
+const L: string[] = [];
+L.push(`${area.label}　重点エリアの埋まり具合（${summary.measured_at.slice(0, 10)}）`);
+L.push("");
+L.push(`主要ビル（10階以上または高さ35m以上）${major.length}棟`);
+L.push(`  何らかの企業情報あり ${summary.major.any}棟（${pct(summary.major.any, major.length)}）`);
+L.push(`  運営・所有・開発のどれか ${summary.major.operator_or_owner}棟（${pct(summary.major.operator_or_owner, major.length)}）`);
+L.push(`  施工会社 ${summary.major.general_contractor}棟（${pct(summary.major.general_contractor, major.length)}）`);
+L.push(`タップできる建物すべて ${rows.length}棟　企業情報あり ${summary.all.any}棟（${pct(summary.all.any, rows.length)}）`);
+L.push("");
+L.push("■ 主要ビル（運営・所有／施工の両方がそろっていないもの）");
+for (const r of major.sort((a, b) => (b.levels ?? 0) - (a.levels ?? 0))) {
+  const ok1 = has(r, "operator", "owner", "developer");
+  const ok2 = has(r, "general_contractor");
+  if (ok1 && ok2) continue;
+  L.push(`  ${ok1 ? "○" : "×"}運営・所有 ${ok2 ? "○" : "×"}施工　${r.name ?? "（名前なし）"}　${r.levels ? `${r.levels}階` : ""}${r.height ? ` ${r.height}m` : ""}　${r.cid}　${r.lat.toFixed(5)},${r.lng.toFixed(5)}${r.note ? `　メモ：${r.note}` : ""}`);
+}
+writeFileSync(join(ROOT, `data/focus/${areaKey}.txt`), L.join("\r\n") + "\r\n");
+console.log(summary);
