@@ -318,7 +318,12 @@ for (const c of pfAll) {
 }
 // ---- 重点エリアの個別調査（data/focus/research.json。Web の公開資料を1棟ずつ調べた結果・未検証）----
 // 出典URLのない関係は載せない。「調べたが不明」は unknown として調査ファイルに残し、地図には出さない
-type Research = { name: string; checked_at: string; relations: { role: string; company: string; source_url: string; note?: string }[] };
+type Research = {
+  name: string;
+  checked_at: string;
+  /** share_pct は出典に書かれた建物の所有割合（区分所有・共有持分）。出資比率ではない。補完・調整はしない */
+  relations: { role: string; company: string; source_url: string; note?: string; share_pct?: number; ownership?: string }[];
+};
 const RESEARCH_LABEL: Record<string, string> = { developer: "開発・建築主", owner: "所有者", operator: "運営・管理", general_contractor: "施工" };
 // 位置は重点エリアの一覧（data/focus/<area>.json）から
 const focusPos = new Map<string, [number, number]>();
@@ -346,6 +351,9 @@ for (const [cid, r] of Object.entries(read<{ buildings: Record<string, Research>
       reference_urls: [rel.source_url],
       flags: [`個別調査（${r.checked_at}、公開資料から。人の確認前）${rel.note ? `：${rel.note}` : ""}`],
       source: "research",
+      ...(rel.share_pct != null || rel.ownership
+        ? { ownership: { building: rel.ownership ?? null, land: null, building_share_pct: rel.share_pct ?? null, share_text: rel.note ?? null, source_url: rel.source_url } }
+        : {}),
     } as never);
     hintCount++;
   }

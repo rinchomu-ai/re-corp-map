@@ -264,9 +264,7 @@
   },
   "way/145412771": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "丸の内トラストタワー本館",
    "relations": [
     {
@@ -274,6 +272,12 @@
      "company": "森トラスト",
      "source_url": "https://www.mori-trust.co.jp/assets/media/20050121.pdf",
      "note": "事業者"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://www.mori-trust.co.jp/assets/media/20060214.pdf",
+     "note": "建築工事"
     }
    ]
   },
@@ -325,7 +329,7 @@
    ],
    "name": "JAビル",
    "relations": [],
-   "memo": "大手町連鎖型再開発（経団連会館・JAビル・日経ビル）。建築主・施工は検索1回で確認できず"
+   "memo": "大手町一丁目第1地区第一種市街地再開発事業（2009年4月竣工）。検索2回で建築主・施工者を確認できず"
   },
   "way/315961694": {
    "checked_at": "2026-11-08",
@@ -335,7 +339,7 @@
    ],
    "name": "日経ビル",
    "relations": [],
-   "memo": "検索1回で確認できず"
+   "memo": "大手町一丁目第1地区第一種市街地再開発事業（2009年4月竣工、https://www.UR-net.go.jp/toshisaisei/press/lrmhph000000c1qw-att/20121001.pdf）。検索2回で建築主・施工者を確認できず"
   },
   "way/342446073": {
    "checked_at": "2026-11-08",
@@ -345,7 +349,7 @@
    ],
    "name": "日本生命大手町ビル",
    "relations": [],
-   "memo": "検索1回で確認できず"
+   "memo": "検索2回で確認できず"
   },
   "way/145397121": {
    "checked_at": "2026-11-08",
@@ -355,7 +359,7 @@
    ],
    "name": "KDDI大手町ビル",
    "relations": [],
-   "memo": "検索1回で確認できず"
+   "memo": "検索2回で確認できず"
   },
   "way/187643881": {
    "checked_at": "2026-11-08",
@@ -531,6 +535,285 @@
      "note": "共同事業者"
     }
    ]
+  },
+  "way/1322157808": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "TODA BUILDING",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "戸田建設",
+     "source_url": "https://www.ryutsuu.biz/store/q101142.html",
+     "note": "本社ビル建て替えとして戸田建設が建設。施工・設計・監理も戸田建設（https://www.nikkenren.com/kenchiku/sb/pdf/869/16-068.pdf）"
+    }
+   ]
+  },
+  "way/145397126": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "三井物産ビル（Otemachi One）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井物産",
+     "source_url": "https://digitalpr.jp/r/37852",
+     "note": "三井物産・三井不動産の共同事業"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://digitalpr.jp/r/37852",
+     "note": "共同事業"
+    },
+    {
+     "role": "owner",
+     "company": "三井物産",
+     "source_url": "https://www.mitsui.com/jp/en/release/2024/1250508_14372.html",
+     "note": "本社ビル（三井物産ビル）の所有・賃貸を継続（2024年）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://digitalpr.jp/r/37852",
+     "note": "設計・監理は日建設計・鹿島建設JV"
+    }
+   ]
+  },
+  "way/855400419": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "京橋エドグラン",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "京橋二丁目西地区市街地再開発組合",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal13_01.pdf",
+     "note": "建築主（日本土地建物が特定業務代行者の代表企業）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal13_01.pdf",
+     "note": ""
+    }
+   ]
+  },
+  "way/449621789": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "日本橋室町三井タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本橋室町三丁目地区市街地再開発組合",
+     "source_url": "https://digitalpr.jp/r/29298",
+     "note": "日本橋室町三丁目地区第一種市街地再開発事業 A地区"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://digitalpr.jp/r/29298",
+     "note": "再開発事業の推進"
+    }
+   ],
+   "memo": "施工者は検索2回で確認できず（鹿島開発の制振ダンパー採用の記載のみ）"
+  },
+  "way/23874631": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner"
+   ],
+   "name": "アーバンネット大手町ビル",
+   "relations": [],
+   "memo": "検索1回で確認できず"
+  },
+  "way/39169283": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "イトシアプラザ",
+   "relations": [],
+   "memo": "検索1回で確認できず"
+  },
+  "relation/3817813": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner"
+   ],
+   "name": "丸の内北口ビル",
+   "relations": [],
+   "memo": "検索1回で確認できず"
+  },
+  "way/187598471": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner"
+   ],
+   "name": "日鉄日本橋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "日鉄興和不動産",
+     "source_url": "https://www.nskre.co.jp/company/news/2019/03/190322.pdf",
+     "note": "竣工を発表した事業会社（2019年3月竣工）。所有者かどうかは資料に明記なし"
+    }
+   ]
+  },
+  "way/187643655": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "からくさホテルカラーズ東京八重洲",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "からくさホテルズ",
+     "source_url": "https://karaksahotels.com/wp/wp-content/uploads/2022/11/KH_TokyoYaesu_BookingStart_Final_221130.pdf",
+     "note": "ホテル運営"
+    }
+   ]
+  },
+  "way/187748961": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "OVOL日本橋ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本紙パルプ商事",
+     "source_url": "https://digitalpr.jp/r/27924",
+     "note": "他の権利者とともに推進した建替計画"
+    },
+    {
+     "role": "operator",
+     "company": "三井不動産",
+     "source_url": "https://digitalpr.jp/r/27924",
+     "note": "建物全体の運営管理（一部区画を除く）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.catalan-architects.com/en/architectural-lighting-group-alg-tokyo/project/ovol-nihonbashi-building",
+     "note": "設計・施工"
+    }
+   ]
+  },
+  "way/149371750": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東京交通会館",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東京交通会館",
+     "source_url": "https://www.kotsukaikan.co.jp/wpv2/wp-content/uploads/2013/09/9e40e6c8e5e2c7163b558485d92b94ef.pdf",
+     "note": "区分所有 74%",
+     "share_pct": 74,
+     "ownership": "区分所有"
+    },
+    {
+     "role": "owner",
+     "company": "東京都交通局",
+     "source_url": "https://www.kotsukaikan.co.jp/wpv2/wp-content/uploads/2013/09/9e40e6c8e5e2c7163b558485d92b94ef.pdf",
+     "note": "区分所有 26%",
+     "share_pct": 26,
+     "ownership": "区分所有"
+    },
+    {
+     "role": "operator",
+     "company": "東京交通会館",
+     "source_url": "https://www.kansa.metro.tokyo.lg.jp/documents/d/kansa/r4zaien_p189",
+     "note": "建設と運営管理を目的に1963年設立"
+    }
+   ]
+  },
+  "way/149142986": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "パイロット阪急阪神グリーンビル",
+   "relations": [],
+   "memo": "検索1回で確認できず"
+  },
+  "way/187797427": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner"
+   ],
+   "name": "関電不動産八重洲ビル",
+   "relations": [],
+   "memo": "2022年竣工。所有者は検索1回で確認できず"
+  },
+  "way/187598536": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東京建物日本橋ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://office.tatemono.com/wp-content/uploads/2020/10/秘）リーフ（東建日本橋）20200901担当者変更.pdf",
+     "note": "2015年2月竣工。設計・監理は日本設計"
+    }
+   ]
+  },
+  "way/187643877": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "日本橋八重洲デュープレックスポーション",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "リテック・コンサルタンツ",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0014836/",
+     "note": "分譲会社（分譲マンション。現在の所有者は各区分所有者）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大豊建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0014836/",
+     "note": ""
+    }
+   ]
+  },
+  "way/187598448": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "日本橋プラザビル",
+   "relations": [],
+   "memo": "1988年竣工。検索1回で確認できず"
+  },
+  "way/145394381": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "丸の内三井ビル",
+   "relations": [],
+   "memo": "1981年竣工。検索1回で確認できず"
+  },
+  "way/91264856": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "丸の内中央ビル",
+   "relations": [],
+   "memo": "2003年竣工。検索1回で確認できず"
   }
  }
 }
