@@ -92,7 +92,7 @@ export function HintsSection({ cid, compact = false }: { cid: string | null | un
                 )}
                 {i.ownership.building && <span>建物：{i.ownership.building}</span>}
                 {i.ownership.land && <span>土地：{i.ownership.land}</span>}
-                <span className="muted">（公式サイトの記載のまま。建物の所有割合で、出資比率ではありません）</span>
+                <span className="muted">（出典の記載のまま。建物の所有割合で、出資比率ではありません）</span>
               </div>
             )}
             {!compact && (
