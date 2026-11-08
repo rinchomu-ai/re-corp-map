@@ -1,19 +1,19 @@
 {
  "area": "品川駅周辺（半径1km：港南・高輪）",
- "measured_at": "2026-11-08T11:49:17.282Z",
+ "measured_at": "2026-11-08T12:28:22.425Z",
  "all": {
   "buildings": 507,
-  "any": 49,
-  "operator_or_owner": 42,
-  "general_contractor": 21,
-  "checked_unknown": 0
+  "any": 63,
+  "operator_or_owner": 55,
+  "general_contractor": 40,
+  "checked_unknown": 1
  },
  "major": {
   "buildings": 90,
-  "any": 26,
-  "operator_or_owner": 21,
-  "general_contractor": 17,
-  "checked_unknown": 0
+  "any": 40,
+  "operator_or_owner": 34,
+  "general_contractor": 36,
+  "checked_unknown": 1
  },
  "rows": [
   {
@@ -24,7 +24,13 @@
    "major": true,
    "lng": 139.74197924137115,
    "lat": 35.63073871041622,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設",
+     "竹中工務店",
+     "鹿島建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -90,6 +96,9 @@
    "roles": {
     "operator": [
      "NTTドコモ"
+    ],
+    "general_contractor": [
+     "鹿島建設"
     ]
    },
    "share": null,
@@ -795,7 +804,14 @@
    "major": true,
    "lng": 139.74364757537842,
    "lat": 35.6289161526147,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "中日新聞社"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -810,6 +826,9 @@
    "roles": {
     "general_contractor": [
      "大林組"
+    ],
+    "developer": [
+     "トータルハウジング"
     ]
    },
    "share": null,
@@ -1309,6 +1328,9 @@
    "roles": {
     "developer": [
      "大京"
+    ],
+    "general_contractor": [
+     "三井建設"
     ]
    },
    "share": null,
@@ -1400,6 +1422,10 @@
     ],
     "owner": [
      "住友不動産"
+    ],
+    "general_contractor": [
+     "清水建設",
+     "戸田建設"
     ]
    },
    "share": null,
@@ -1473,7 +1499,14 @@
    "major": true,
    "lng": 139.7450476884842,
    "lat": 35.62685373446443,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "前田建設工業"
+    ],
+    "owner": [
+     "ヤマト運輸"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -1878,7 +1911,7 @@
    "lat": 35.63069074890115,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/166682673",
@@ -1975,6 +2008,10 @@
    "roles": {
     "owner": [
      "日本ビルファンド投資法人"
+    ],
+    "general_contractor": [
+     "大成建設",
+     "三菱重工業"
     ]
    },
    "share": null,
@@ -2025,6 +2062,9 @@
    "roles": {
     "general_contractor": [
      "大林組"
+    ],
+    "owner": [
+     "太陽生命保険"
     ]
    },
    "share": null,
@@ -2129,7 +2169,14 @@
    "major": true,
    "lng": 139.7429984807968,
    "lat": 35.62977947464761,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "コクヨ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2201,7 +2248,15 @@
    "major": true,
    "lng": 139.7361159324646,
    "lat": 35.6290077175147,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "鹿島建設",
+     "東急建設"
+    ],
+    "owner": [
+     "京浜急行電鉄"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2249,7 +2304,13 @@
    "major": true,
    "lng": 139.74161982536316,
    "lat": 35.63173281533979,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設",
+     "竹中工務店",
+     "鹿島建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2261,7 +2322,13 @@
    "major": true,
    "lng": 139.74249958992004,
    "lat": 35.631697934674555,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設",
+     "竹中工務店",
+     "鹿島建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2500,7 +2567,14 @@
    "major": true,
    "lng": 139.74107265472412,
    "lat": 35.630416059669635,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "owner": [
+     "NTTデータ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2972,7 +3046,13 @@
    "major": true,
    "lng": 139.7369420528412,
    "lat": 35.621302818380826,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "鹿島建設",
+     "戸田建設",
+     "大成建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4819,7 +4899,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/326447596",
@@ -4927,7 +5007,14 @@
    "major": true,
    "lng": 139.73749995231628,
    "lat": 35.63325882954429,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "長谷工コーポレーション"
+    ],
+    "developer": [
+     "京阪電鉄不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4966,6 +5053,9 @@
    "roles": {
     "developer": [
      "三井不動産レジデンシャル"
+    ],
+    "general_contractor": [
+     "西松建設"
     ]
    },
    "share": null,
@@ -5070,6 +5160,12 @@
    "roles": {
     "general_contractor": [
      "大成建設"
+    ],
+    "owner": [
+     "はとバス"
+    ],
+    "developer": [
+     "都市再生機構"
     ]
    },
    "share": null,
@@ -5302,6 +5398,9 @@
    "roles": {
     "operator": [
      "アパホテル"
+    ],
+    "general_contractor": [
+     "大成建設"
     ]
    },
    "share": null,
@@ -5327,9 +5426,16 @@
    "major": true,
    "lng": 139.7378647327423,
    "lat": 35.63376894779549,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "芙蓉総合リース"
+    ],
+    "operator": [
+     "近鉄・都ホテルズ"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/1305258602",
@@ -5391,7 +5497,14 @@
    "major": true,
    "lng": 139.7411584854126,
    "lat": 35.637383282148406,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "owner": [
+     "東日本旅客鉄道"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5775,7 +5888,14 @@
    "major": true,
    "lng": 139.74970936775208,
    "lat": 35.63190285836484,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "developer": [
+     "伊藤忠都市開発"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5802,6 +5922,9 @@
    "roles": {
     "developer": [
      "住友不動産"
+    ],
+    "general_contractor": [
+     "竹中工務店"
     ]
    },
    "share": null,
@@ -5875,9 +5998,13 @@
    "major": true,
    "lng": 139.74677503108978,
    "lat": 35.631453769591765,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "スペースデザイン"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。施工会社は竹中工務店とする資料と鹿島建設とする資料があり、確定できず"
   },
   {
    "cid": "way/163551914",

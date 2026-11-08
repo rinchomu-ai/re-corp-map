@@ -5470,6 +5470,465 @@
      "note": "事業主は合同会社新宿みらいデベロップメント"
     }
    ]
+  },
+  "way/155012544": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "シティタワー品川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://cttw-shinagawa.mansion-press.com/outline/",
+     "note": "設計施工。2008年竣工"
+    }
+   ]
+  },
+  "way/382838698": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "パークシティ大崎 ザ タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://www.mitsui-chintai.co.jp/resident/original/parkcity_osaki/tower/outline.html",
+     "note": "設計 日本設計。北品川五丁目第1地区再開発"
+    }
+   ]
+  },
+  "way/157084832": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ストーリア品川（現 オークウッドレジデンス品川）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "トータルハウジング",
+     "source_url": "https://skyscraperclub.com/?p=3100",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/1552004029": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "THE LINKPILLAR 2",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyskysky.net/construction/202411-3.html",
+     "note": "2026年開業"
+    },
+    {
+     "role": "owner",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://skyskysky.net/construction/202411-3.html",
+     "note": "建築主（高輪ゲートウェイシティ）"
+    }
+   ]
+  },
+  "way/155012535": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "フェイバリッチタワー品川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://bb-building.net/tokyo/deta/933.html",
+     "note": "設計施工（木内建設との共同施工とする資料もあり）"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠都市開発",
+     "source_url": "https://bb-building.net/tokyo/deta/933.html",
+     "note": "建築主（フジ都市開発と共同）"
+    }
+   ]
+  },
+  "way/34288307": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "NTTドコモ品川ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/NTT%E3%83%89%E3%82%B3%E3%83%A2%E5%93%81%E5%B7%9D%E3%83%93%E3%83%AB",
+     "note": "鹿島・大林・清水・フジタ・前田・安藤・三井・ナカノ・共立・長谷工JV。2003年竣工"
+    }
+   ]
+  },
+  "way/172281382": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "太陽生命品川ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "太陽生命保険",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E9%99%BD%E7%94%9F%E5%91%BD%E5%93%81%E5%B7%9D%E3%83%93%E3%83%AB",
+     "note": "建築主・ビルオーナー"
+    }
+   ]
+  },
+  "way/172281372": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "NBF品川タワー（旧 三菱重工ビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%82%BB%E3%83%B3%E3%83%88%E3%83%A9%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "大成・三菱重工・戸田・フジタ・東急・佐藤・不動・鉄建の共同事業体。2003年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三菱重工業",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%82%BB%E3%83%B3%E3%83%88%E3%83%A9%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/188352866": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "NTTデータ品川ビル（アレア品川）別館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_28.html",
+     "note": "大林・大成・鹿島・竹中・清水・共立・戸田・フジタJV。2003年竣工（地図の建物は「別館」）"
+    },
+    {
+     "role": "owner",
+     "company": "NTTデータ",
+     "source_url": "https://skyscraperclub.com/?p=3131",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/582256214": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "Shinagawa HEART",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "はとバス",
+     "source_url": "https://www.hatobus.tokyo/business/realestate.html",
+     "note": "自社の不動産事業として保有・運営。建築主ははとバスと都市再生機構（持分は記載なし）"
+    },
+    {
+     "role": "developer",
+     "company": "都市再生機構",
+     "source_url": "https://skyskysky.net/construction/201935.html",
+     "note": "共同の建築主"
+    }
+   ]
+  },
+  "way/376008911": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "品川タワーレジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://library.smtrc.jp/mansion/601936.html",
+     "note": "設計施工"
+    },
+    {
+     "role": "developer",
+     "company": "京阪電鉄不動産",
+     "source_url": "https://ebisu-sales.com/mansion/%E5%A3%B2%E8%B2%B7/2441",
+     "note": "分譲（京阪電気鉄道と共同）"
+    }
+   ]
+  },
+  "way/163551911": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ビュロー品川（現 ウエリスアーバン品川タワー）",
+   "memo": "施工会社は竹中工務店とする資料と鹿島建設とする資料があり、確定できず",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "スペースデザイン",
+     "source_url": "https://skyscraperclub.com/?p=23361",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/172281469": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "NTT品川TWINS アネックス棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=1214",
+     "note": "大成・竹中・鹿島・戸田・間・安藤・共立建設JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyscraperclub.com/?p=1214",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=1214",
+     "note": "JV"
+    }
+   ]
+  },
+  "relation/1411924": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "NTT品川TWINS オフィス棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=10327",
+     "note": "品川ビル新築工事共同企業体（大成・竹中・鹿島・清水・大林・戸田）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyscraperclub.com/?p=10327",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=10327",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/172281465": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "NTT品川TWINS データ棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=10328",
+     "note": "品川ビル新築工事共同企業体（大成・竹中・鹿島・清水・大林・戸田）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyscraperclub.com/?p=10328",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=10328",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/215700214": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "御殿山トラストコート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.toshi-estate.com/towerlist/gotenyama_trust_court_2483",
+     "note": "鹿島・戸田・大成JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://www.toshi-estate.com/towerlist/gotenyama_trust_court_2483",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.toshi-estate.com/towerlist/gotenyama_trust_court_2483",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/157084828": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "品川フロントビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.toshiba-elevator.co.jp/elv/case/new/123.html",
+     "note": "設計・監理 日建設計。2010年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "中日新聞社",
+     "source_url": "https://n-seikei.jp/2010/11/post-5077.html",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/166682671": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "品川センタービルディング",
+   "relations": []
+  },
+  "way/162656845": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "住友不動産高輪パークタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/shinagawa/takanawa_park",
+     "note": "清水建設・戸田建設。1994年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/shinagawa/takanawa_park",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/326299660": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グランドプリンスホテル高輪",
+   "relations": []
+  },
+  "way/172281437": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "京急第1ビル（ウィング高輪WEST）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "http://www.tatemonokiroku.com/2013/08/1_9.html",
+     "note": "鹿島・東急・清水・西武建設。1983年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "http://www.tatemonokiroku.com/2013/08/1_9.html",
+     "note": "JV"
+    },
+    {
+     "role": "owner",
+     "company": "京浜急行電鉄",
+     "source_url": "http://www.tatemonokiroku.com/2013/08/1_9.html",
+     "note": "発注者"
+    }
+   ]
+  },
+  "way/172281409": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "コクヨ東京品川オフィス（THE CAMPUS）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://bb-building.net/tokyo/deta/1712.html",
+     "note": "1979年竣工（2021年の改修も竹中工務店とする掲載あり）"
+    },
+    {
+     "role": "owner",
+     "company": "コクヨ",
+     "source_url": "https://www.kokuyo.com/about/people-and-culture/challenge/the-campus/",
+     "note": "自社ビル"
+    }
+   ]
+  },
+  "way/1302871658": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "アパホテル〈品川 泉岳寺駅前〉",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.apa.co.jp/newsrelease/571",
+     "note": "起工式の発表。設計 IAO竹田設計"
+    }
+   ]
+  },
+  "way/163562818": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ヤマト港南ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.maeda.co.jp/works/2019/02/09/3902.html",
+     "note": "設計 日建設計"
+    },
+    {
+     "role": "owner",
+     "company": "ヤマト運輸",
+     "source_url": "https://www.maeda.co.jp/works/2019/02/09/3902.html",
+     "note": "発注者"
+    }
+   ]
+  },
+  "way/1303289278": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "都シティ 東京高輪",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "芙蓉総合リース",
+     "source_url": "https://shinagawa.keizai.biz/headline/3248/",
+     "note": "建物を建設（近鉄不動産が賃貸）。土地は原澤製薬工業"
+    },
+    {
+     "role": "operator",
+     "company": "近鉄・都ホテルズ",
+     "source_url": "https://shinagawa.keizai.biz/headline/3248/",
+     "note": "ホテル運営"
+    }
+   ]
+  },
+  "way/160911318": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ライオンズマンション高輪",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://www.kokyuchintai.com/outline/3291/",
+     "note": "現 三井住友建設。分譲は大京"
+    }
+   ]
   }
  }
 }
