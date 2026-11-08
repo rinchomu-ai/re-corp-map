@@ -1,19 +1,19 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-08T11:49:15.145Z",
+ "measured_at": "2026-11-08T12:15:17.834Z",
  "all": {
   "buildings": 2878,
-  "any": 120,
-  "operator_or_owner": 110,
-  "general_contractor": 50,
-  "checked_unknown": 0
+  "any": 134,
+  "operator_or_owner": 124,
+  "general_contractor": 73,
+  "checked_unknown": 1
  },
  "major": {
   "buildings": 494,
-  "any": 89,
-  "operator_or_owner": 80,
-  "general_contractor": 45,
-  "checked_unknown": 0
+  "any": 103,
+  "operator_or_owner": 94,
+  "general_contractor": 68,
+  "checked_unknown": 1
  },
  "rows": [
   {
@@ -48,7 +48,14 @@
    "major": true,
    "lng": 139.69060957431793,
    "lat": 35.69477651812484,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "owner": [
+     "中央日本土地建物"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -570,6 +577,11 @@
    "roles": {
     "operator": [
      "住友不動産"
+    ],
+    "general_contractor": [
+     "清水建設",
+     "前田建設工業",
+     "淺沼組"
     ]
    },
    "share": null,
@@ -950,10 +962,13 @@
    "roles": {
     "operator": [
      "警視庁第四方面本部"
+    ],
+    "owner": [
+     "東京都"
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/137626353",
@@ -1082,6 +1097,9 @@
    "roles": {
     "owner": [
      "日本プライムリアルティ投資法人"
+    ],
+    "general_contractor": [
+     "フジタ"
     ]
    },
    "share": null,
@@ -1147,7 +1165,14 @@
    "major": true,
    "lng": 139.70109164714813,
    "lat": 35.696353606529584,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "戸田建設"
+    ],
+    "operator": [
+     "ハイジア"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -1258,6 +1283,9 @@
    "roles": {
     "operator": [
      "アパホテル"
+    ],
+    "general_contractor": [
+     "東急建設"
     ]
    },
    "share": null,
@@ -2963,7 +2991,14 @@
    "major": true,
    "lng": 139.69814658164978,
    "lat": 35.6969853044628,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "奥村組"
+    ],
+    "developer": [
+     "第一リアルター"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3241,7 +3276,7 @@
    "lat": 35.693879045053684,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工・所有は公開資料で確認できず"
   },
   {
    "cid": "way/157671410",
@@ -3627,7 +3662,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/158204758",
@@ -5679,6 +5714,10 @@
    "roles": {
     "operator": [
      "住友不動産"
+    ],
+    "general_contractor": [
+     "鹿島建設",
+     "大成建設"
     ]
    },
    "share": null,
@@ -6004,6 +6043,13 @@
    "roles": {
     "owner": [
      "ジャパンリアルエステイト投資法人"
+    ],
+    "general_contractor": [
+     "鹿島建設"
+    ],
+    "developer": [
+     "三菱地所",
+     "平和不動産"
     ]
    },
    "share": "ジャパンリアルエステイト投資法人 37.16%",
@@ -6019,7 +6065,11 @@
    "lat": 35.696044290544194,
    "roles": {
     "developer": [
-     "三菱地所レジデンス"
+     "三菱地所レジデンス",
+     "平和不動産"
+    ],
+    "general_contractor": [
+     "鹿島建設"
     ]
    },
    "share": null,
@@ -6262,6 +6312,12 @@
    "roles": {
     "general_contractor": [
      "大成建設"
+    ],
+    "developer": [
+     "大和ハウス工業"
+    ],
+    "owner": [
+     "西新宿タワープロジェクト特定目的会社"
     ]
    },
    "share": null,
@@ -11325,6 +11381,10 @@
    "roles": {
     "developer": [
      "住友不動産"
+    ],
+    "general_contractor": [
+     "大成建設",
+     "五洋建設"
     ]
    },
    "share": null,
@@ -15411,9 +15471,13 @@
    "major": true,
    "lng": 139.6926212310791,
    "lat": 35.686498470884416,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "藤田観光"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。本館の施工は熊谷組（・戸田建設）だが、新館単独の施工会社は見つからず"
   },
   {
    "cid": "way/153155972",
@@ -15450,6 +15514,10 @@
    "roles": {
     "owner": [
      "三井不動産"
+    ],
+    "general_contractor": [
+     "戸田建設",
+     "熊谷組"
     ]
    },
    "share": null,
@@ -15502,6 +15570,13 @@
    "roles": {
     "operator": [
      "住友不動産"
+    ],
+    "general_contractor": [
+     "大成建設",
+     "鹿島建設"
+    ],
+    "owner": [
+     "文化学園"
     ]
    },
    "share": null,
@@ -16853,6 +16928,9 @@
    "roles": {
     "developer": [
      "住友不動産"
+    ],
+    "general_contractor": [
+     "清水建設"
     ]
    },
    "share": null,
@@ -16998,7 +17076,11 @@
    "major": true,
    "lng": 139.69234764575958,
    "lat": 35.684415753220634,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -19285,7 +19367,14 @@
    "major": true,
    "lng": 139.69521760940552,
    "lat": 35.690485111405,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "owner": [
+     "工学院大学"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -19309,7 +19398,15 @@
    "major": true,
    "lng": 139.69566822052002,
    "lat": 35.690149631301416,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "owner": [
+     "日本生命保険",
+     "第一生命保険"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -21254,7 +21351,14 @@
    "major": true,
    "lng": 139.69033062458038,
    "lat": 35.68333080135074,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "前田建設工業"
+    ],
+    "developer": [
+     "トーシンパートナーズ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -21926,9 +22030,13 @@
    "major": true,
    "lng": 139.69394087791443,
    "lat": 35.68583183286253,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "文化学園"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/380472358",
@@ -21992,7 +22100,14 @@
    "major": true,
    "lng": 139.69948768615723,
    "lat": 35.685879761272176,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "東日本旅客鉄道"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -22487,7 +22602,17 @@
    "major": true,
    "lng": 139.690083861351,
    "lat": 35.68450289730901,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "積水ハウス"
+    ],
+    "developer": [
+     "TSIホールディングス"
+    ],
+    "owner": [
+     "ラサール不動産投資顧問"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -27999,7 +28124,17 @@
    "major": true,
    "lng": 139.69218134880066,
    "lat": 35.68575776162734,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "owner": [
+     "ツカダ・グローバルホールディング"
+    ],
+    "operator": [
+     "ベストライフスタイル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -31246,6 +31381,9 @@
    "roles": {
     "operator": [
      "住友不動産"
+    ],
+    "general_contractor": [
+     "清水建設"
     ]
    },
    "share": null,
@@ -33698,6 +33836,10 @@
    "roles": {
     "owner": [
      "NTTドコモ"
+    ],
+    "general_contractor": [
+     "鹿島建設",
+     "鉄建建設"
     ]
    },
    "share": null,
@@ -35073,9 +35215,13 @@
    "major": true,
    "lng": 139.7060912847519,
    "lat": 35.69104278949383,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "東急リゾーツ＆ステイ"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。新築時の施工会社は不明（2026年の全館改修は東急Re・デザイン）"
   },
   {
    "cid": "way/478539639",
@@ -35193,7 +35339,15 @@
    "major": true,
    "lng": 139.70257222652435,
    "lat": 35.68523054673124,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店",
+     "共立建設"
+    ],
+    "owner": [
+     "NTTドコモ"
+    ]
+   },
    "share": null,
    "note": null
   },

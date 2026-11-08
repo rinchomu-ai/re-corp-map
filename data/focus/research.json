@@ -3839,6 +3839,553 @@
      "note": "本部ビル。設計 日本設計。1999年竣工"
     }
    ]
+  },
+  "way/157958494": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "シティタワー新宿新都心",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%86%E3%82%A3%E3%82%BF%E3%83%AF%E3%83%BC%E6%96%B0%E5%AE%BF%E6%96%B0%E9%83%BD%E5%BF%83",
+     "note": "設計施工。2005年竣工"
+    }
+   ]
+  },
+  "way/306097616": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿フロントタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kajima.co.jp/project/detail/201105snjkf.html",
+     "note": "2011年竣工。東京都施行の再開発（特定建築者制度）"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://xtech.nikkei.com/kn/article/nfm/news/20110112/545101/",
+     "note": "建築主（平和不動産と共同）"
+    },
+    {
+     "role": "developer",
+     "company": "平和不動産",
+     "source_url": "https://xtech.nikkei.com/kn/article/nfm/news/20110112/545101/",
+     "note": "建築主（三菱地所と共同）"
+    }
+   ]
+  },
+  "way/1228173991": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "シティタワー新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyskysky.net/construction/202038-2.html",
+     "note": "大成・五洋建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://skyskysky.net/construction/202038-2.html",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/137189971": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "NTTドコモ代々木ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=2462",
+     "note": "鹿島・大林・フジタ・共立・東急・淺沼・鉄建JV。2000年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://www.tekken.co.jp/works/000508.html",
+     "note": "JV（鉄建建設の実績ページ）"
+    }
+   ]
+  },
+  "way/143327356": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿スクエアタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://office.tatemono.com/list/detail/150",
+     "note": "1994年竣工"
+    }
+   ]
+  },
+  "way/155278491": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ファーストリアルタワー新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://library.smtrc.jp/mansion/194983.html",
+     "note": "分譲時パンフレットによる"
+    },
+    {
+     "role": "developer",
+     "company": "第一リアルター",
+     "source_url": "https://library.smtrc.jp/mansion/194983.html",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/170267606": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "工学院大学新宿キャンパス高層棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=684",
+     "note": "清水・大林・鹿島・竹中・大成・戸田JV。1989年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "工学院大学",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%B7%A5%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6",
+     "note": "大学の校舎"
+    }
+   ]
+  },
+  "way/170267917": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "エステック情報ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://n-building.com/building/0025002/",
+     "note": "清水・大林・鹿島・大成・竹中・戸田のJV（日本生命の物件ページは清水建設）"
+    },
+    {
+     "role": "owner",
+     "company": "日本生命保険",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B9%E3%83%86%E3%83%83%E3%82%AF%E6%83%85%E5%A0%B1%E3%83%93%E3%83%AB",
+     "note": "事業主は工学院大学・第一生命・日本生命（共有。持分は記載なし）"
+    },
+    {
+     "role": "owner",
+     "company": "第一生命保険",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B9%E3%83%86%E3%83%83%E3%82%AF%E6%83%85%E5%A0%B1%E3%83%93%E3%83%AB",
+     "note": "共同事業主"
+    }
+   ]
+  },
+  "way/158239356": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "あいおいニッセイ同和損保新宿ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "http://www.tatemonokiroku.com/2016/09/blog-post_712.html",
+     "note": "大成・鹿島・清水・五洋JV。1989年竣工（出典はこの1件のみ）"
+    }
+   ]
+  },
+  "way/209331939": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "フェニックス西参道タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000074544/",
+     "note": "設計施工。2008年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "トーシンパートナーズ",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000074544/",
+     "note": "事業主"
+    }
+   ]
+  },
+  "way/571934096": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "フロンティア新宿タワー（旧 TSI新宿タワー）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "積水ハウス",
+     "source_url": "https://skyskysky.net/construction/201844.html",
+     "note": "2018年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "TSIホールディングス",
+     "source_url": "https://skyskysky.net/construction/201844.html",
+     "note": "建築主"
+    },
+    {
+     "role": "owner",
+     "company": "ラサール不動産投資顧問",
+     "source_url": "https://www.japan.lasalle.com/JP/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E3%81%AE%E3%82%BF%E3%83%AF%E3%83%BC%E5%9E%8B%E9%AB%98%E7%B4%9A%E8%B3%83%E8%B2%B8%E3%83%AC%E3%82%B8%E3%83%87%E3%83%B3%E3%82%B9%E3%80%8Ctsi/",
+     "note": "ラサールが運用するファンドで取得"
+    }
+   ]
+  },
+  "relation/12426478": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "日土地西新宿ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.chuo-nittochi.co.jp/business/rent/office/0601.html",
+     "note": "清水・竹中・佐藤工業JV。2002年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "中央日本土地建物",
+     "source_url": "https://www.chuo-nittochi.co.jp/business/rent/office/0601.html",
+     "note": "自社オフィス一覧に掲載"
+    }
+   ]
+  },
+  "way/380472357": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "文化学園大学 A館",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "文化学園",
+     "source_url": "https://www.bunka.ac.jp/access/",
+     "note": "新宿キャンパスの校舎"
+    }
+   ]
+  },
+  "way/153155960": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新宿ワシントンホテル 新館",
+   "memo": "本館の施工は熊谷組（・戸田建設）だが、新館単独の施工会社は見つからず",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "藤田観光",
+     "source_url": "https://www.fujita-kanko.co.jp/group/modal/ir_exp_shinjuku_shin.html",
+     "note": "ホテル運営"
+    }
+   ]
+  },
+  "way/153129213": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東京都健康プラザハイジア",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%81%A5%E5%BA%B7%E3%83%97%E3%83%A9%E3%82%B6%E3%83%8F%E3%82%A4%E3%82%B8%E3%82%A2",
+     "note": "戸田・錢高・ナカノ・三菱建設・小田急・勝村・辰村JV。1993年竣工"
+    },
+    {
+     "role": "operator",
+     "company": "ハイジア",
+     "source_url": "https://www.hygeia.jp/aboutus/",
+     "note": "ビルの運営会社"
+    }
+   ]
+  },
+  "way/1107959867": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "キンプトン新宿東京",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/construction/202119.html",
+     "note": "設計施工。2019年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "ツカダ・グローバルホールディング",
+     "source_url": "https://travel.watch.impress.co.jp/docs/news/1134369.html",
+     "note": "所有・経営。運営はベストライフスタイル"
+    },
+    {
+     "role": "operator",
+     "company": "ベストライフスタイル",
+     "source_url": "https://www.hotelkyujin.com/hotel-detail?c_no=2990",
+     "note": "ホテル運営（IHGブランド）"
+    }
+   ]
+  },
+  "way/153156066": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿文化クイントビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E6%96%87%E5%8C%96%E3%82%AF%E3%82%A4%E3%83%B3%E3%83%88%E3%83%93%E3%83%AB",
+     "note": "大成・鹿島・戸田・安藤・京王・淺沼JV。2003年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E6%96%87%E5%8C%96%E3%82%AF%E3%82%A4%E3%83%B3%E3%83%88%E3%83%93%E3%83%AB",
+     "note": "JV"
+    },
+    {
+     "role": "owner",
+     "company": "文化学園",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E6%96%87%E5%8C%96%E3%82%AF%E3%82%A4%E3%83%B3%E3%83%88%E3%83%93%E3%83%AB",
+     "note": "文化学園を主体とする5事業者が施主（持分は記載なし）"
+    }
+   ]
+  },
+  "way/199584168": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "住友不動産新宿セントラルパークビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/nishishinjuku6_pj2",
+     "note": "鹿島・大成建設共同企業体。設計 日本設計。2009年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/nishishinjuku6_pj2",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/137626208": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿アイランドウイング",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/shinjukuislandwing",
+     "note": "清水・前田・浅沼建設工事共同企業体。設計 日本設計"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/shinjukuislandwing",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/shinjukuislandwing",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/153156007": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿三井ビルディング2号館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://skyscraperclub.com/?p=10878",
+     "note": "戸田建設・熊谷組共同企業体。1983年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://skyscraperclub.com/?p=10878",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/1557731963": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "住友不動産西新宿ビル6号館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/nishishinjuku6bild",
+     "note": "設計・監理 日建設計。2008年竣工"
+    }
+   ]
+  },
+  "way/157671402": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor",
+    "owner"
+   ],
+   "name": "ウエストゲート新宿ビル",
+   "relations": []
+  },
+  "way/158204756": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "住友不動産西新宿八丁目ビル（旧 武富士本社ビル）",
+   "relations": []
+  },
+  "way/484695622": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "JR東京総合病院 病棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.jreast.co.jp/press/2021/20210802_ho01.pdf",
+     "note": "病棟等建替え（新病棟A棟、2025年開院）。設計 久米設計・竹中工務店"
+    },
+    {
+     "role": "owner",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://www.jreast.co.jp/press/2021/20210802_ho01.pdf",
+     "note": "事業主体"
+    }
+   ]
+  },
+  "way/571960033": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "Dタワー西新宿",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://www.daiwahouse.com/about/release/house/20170703135958.html",
+     "note": "事業主・オフィスの貸主"
+    },
+    {
+     "role": "owner",
+     "company": "西新宿タワープロジェクト特定目的会社",
+     "source_url": "https://skyskysky.net/construction/202053.html",
+     "note": "建築主（SPC。出資比率は記載なし）"
+    }
+   ]
+  },
+  "way/153129248": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "アパホテル〈新宿 歌舞伎町タワー〉",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://skyskysky.net/construction/201557.html",
+     "note": "設計 大建設計。2015年竣工"
+    }
+   ]
+  },
+  "way/306097617": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ザ・パークハウス新宿タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://tph-shinjyuku-tower.premium-mansion-selection.com/",
+     "note": "2012年竣工。分譲は三菱地所レジデンス・平和不動産"
+    },
+    {
+     "role": "developer",
+     "company": "平和不動産",
+     "source_url": "https://tph-shinjyuku-tower.premium-mansion-selection.com/",
+     "note": "分譲時の売主（三菱地所レジデンスと共同）"
+    }
+   ]
+  },
+  "way/137626342": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新宿警察署",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東京都",
+     "source_url": "http://www.tatemonokiroku.com/2018/06/blog-post_68.html",
+     "note": "建築主 東京都財務局"
+    }
+   ]
+  },
+  "way/1246223424": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ドコモ代々木第二ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.kensetsu-databank.co.jp/osirase/detail.php?id=65388",
+     "note": "竹中工務店（代表）・共立建設JV。2023年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "共立建設",
+     "source_url": "https://skyskysky.net/construction/202373.html",
+     "note": "JV"
+    },
+    {
+     "role": "owner",
+     "company": "NTTドコモ",
+     "source_url": "https://skyskysky.net/construction/202373.html",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/381974888": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "東急ステイ新宿",
+   "memo": "新築時の施工会社は不明（2026年の全館改修は東急Re・デザイン）",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東急リゾーツ＆ステイ",
+     "source_url": "https://www.tokyu-rs.co.jp/wp/wp-content/uploads/2026/03/20260310%E3%80%90%E6%96%B0%E5%AE%BF%E3%80%91%E3%83%AA%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A2%E3%83%AB%E9%96%8B%E5%A7%8B.pdf",
+     "note": "ホテル運営"
+    }
+   ]
   }
  }
 }
