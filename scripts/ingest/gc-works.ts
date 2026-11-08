@@ -122,7 +122,46 @@ export const GCS: { company: string; article: string; load: () => Promise<Work[]
   },
 ];
 
-const RENOVATION = /改修|改築|耐震|リニューアル|解体|補強|修繕|増築|移築|復元|保存|再建/;
+// 長谷工コーポレーション（マンション施工の最大手）：年別の一覧（建物名のみ）と、用途・地域別の一覧からたどる詳細ページ（所在地あり）
+GCS.push({
+  company: "長谷工コーポレーション",
+  article: "長谷工コーポレーション",
+  load: async () => {
+    const base = "https://www.haseko.co.jp/hc/technology/works/";
+    const out: Work[] = [];
+    const lists = ["year/2019.html", "year/2020.html", "year/2021.html", "year/2022.html", "year/2023.html", "year/past.html", "purpose/mansion.html", "purpose/building.html", "purpose/senior.html", "area/shutoken.html", "area/kinkiken.html", "area/toukaiken.html"];
+    const details = new Set<string>();
+    for (const l of lists) {
+      const html = await getText(base + l);
+      if (!html) continue;
+      for (const m of html.matchAll(/works\/(\d{6}_\d+)\.html/g)) details.add(m[1]);
+      // 年別の一覧は建物名だけ（<p class="textLink"><span>名前</span>）
+      for (const m of html.matchAll(/class="textLink"><span>([^<]{3,60})<\/span>/g))
+        if (!out.some((w) => w.title === m[1].trim())) out.push({ title: m[1].trim(), location: null, year: /year\/(\d{4})/.exec(l)?.[1] ?? null, url: base + l, civil: false });
+    }
+    for (const id of details) {
+      const html = await getText(`${base}${id}.html`);
+      if (!html) continue;
+      const d = parse(html);
+      const title = (d.querySelector("title")?.text ?? "").split("｜")[0].trim();
+      let location: string | null = null;
+      let use = "";
+      for (const th of d.querySelectorAll("th,dt")) {
+        const k = th.text.trim();
+        const v = th.nextElementSibling?.text.replace(/\s+/g, "").trim() ?? "";
+        if (k === "所在地") location = v;
+        if (k === "用途") use = v;
+      }
+      const i = out.findIndex((w) => w.title === title);
+      const w = { title, location, year: id.slice(0, 4), url: `${base}${id}.html`, civil: /土木|橋|道路/.test(use) };
+      if (i >= 0) out[i] = w;
+      else if (title) out.push(w);
+    }
+    return out;
+  },
+});
+
+const RENOVATION =/改修|改築|耐震|リニューアル|解体|補強|修繕|増築|移築|復元|保存|再建/;
 
 /** 実績名を地図の建物名と照合しやすい形に（工事名の語尾・括弧を除く） */
 export function cleanTitle(t: string): string {

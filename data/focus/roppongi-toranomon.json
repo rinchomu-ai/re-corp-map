@@ -1,18 +1,18 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-08T09:07:46.909Z",
+ "measured_at": "2026-11-08T09:55:07.172Z",
  "all": {
   "buildings": 1362,
-  "any": 124,
-  "operator_or_owner": 106,
-  "general_contractor": 46,
+  "any": 132,
+  "operator_or_owner": 116,
+  "general_contractor": 49,
   "checked_unknown": 0
  },
  "major": {
   "buildings": 218,
-  "any": 62,
-  "operator_or_owner": 48,
-  "general_contractor": 29,
+  "any": 66,
+  "operator_or_owner": 56,
+  "general_contractor": 30,
   "checked_unknown": 0
  },
  "rows": [
@@ -557,6 +557,9 @@
     "general_contractor": [
      "竹中工務店",
      "大成建設"
+    ],
+    "owner": [
+     "三井不動産"
     ]
    },
    "share": null,
@@ -4244,7 +4247,11 @@
    "major": true,
    "lng": 139.73951697349548,
    "lat": 35.66833168206532,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "森ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4902,10 +4909,13 @@
    "roles": {
     "general_contractor": [
      "竹中工務店"
+    ],
+    "operator": [
+     "森トラスト"
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。1991年竣工。施工者は検索1回で確認できず（運営は建物名から森トラストと推定済み）"
   },
   {
    "cid": "way/148781282",
@@ -6359,7 +6369,11 @@
    "major": false,
    "lng": 139.73621785640717,
    "lat": 35.66341996912317,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "長谷工コーポレーション"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8516,7 +8530,11 @@
    "major": false,
    "lng": 139.7330904006958,
    "lat": 35.65701729161383,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "長谷工コーポレーション"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8928,7 +8946,11 @@
    "major": false,
    "lng": 139.7415393590927,
    "lat": 35.66590419178618,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "森ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8940,7 +8962,11 @@
    "major": false,
    "lng": 139.74014461040497,
    "lat": 35.66593034108731,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "森ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8973,6 +8999,10 @@
      "住友不動産"
     ],
     "operator": [
+     "住友不動産"
+    ],
+    "developer": [
+     "六本木三丁目東地区市街地再開発組合",
      "住友不動産"
     ]
    },
@@ -9252,6 +9282,9 @@
    "lng": 139.74566459655762,
    "lat": 35.66469695639221,
    "roles": {
+    "operator": [
+     "森トラスト"
+    ],
     "owner": [
      "森トラストリート投資法人"
     ]
@@ -9559,7 +9592,14 @@
    "major": true,
    "lng": 139.7444361448288,
    "lat": 35.666483832618596,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "ホテルオークラ"
+    ],
+    "general_contractor": [
+     "大成建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9727,9 +9767,17 @@
    "major": true,
    "lng": 139.7407078742981,
    "lat": 35.67020999462289,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "森トラスト"
+    ],
+    "developer": [
+     "森トラスト",
+     "NTT都市開発"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/1158709834",
@@ -9760,7 +9808,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。設計は森ビル一級建築士事務所・OMA・久米設計（https://jia-award.jia.or.jp/kenchikusen/2024/excellent-prize/3725）。施工者は検索1回で確認できず"
   },
   {
    "cid": "way/1158726593",
@@ -9824,7 +9872,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。検索1回で施工者を確認できず"
   },
   {
    "cid": "way/1158739445",
@@ -12201,6 +12249,9 @@
    "roles": {
     "general_contractor": [
      "大成建設"
+    ],
+    "developer": [
+     "霞が関7号館PFI株式会社"
     ]
    },
    "share": null,
@@ -13496,9 +13547,13 @@
    "major": true,
    "lng": 139.74870085716248,
    "lat": 35.66237395750875,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "森ビル"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。2001年竣工。施工者は検索1回で確認できず"
   },
   {
    "cid": "way/149718445",
@@ -16785,6 +16840,10 @@
    "roles": {
     "general_contractor": [
      "清水建設"
+    ],
+    "developer": [
+     "新橋田村町地区市街地再開発組合",
+     "三井物産都市開発"
     ]
    },
    "share": null,

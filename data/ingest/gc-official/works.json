@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-07T15:33:07.007Z",
+ "fetched_at": "2026-11-08T09:50:48.908Z",
  "per_company": [
   {
    "company": "大林組",
@@ -28,6 +28,13 @@
    "works": 1986,
    "buildings": 1648,
    "matched": 240
+  },
+  {
+   "company": "長谷工コーポレーション",
+   "status": "ok",
+   "works": 227,
+   "buildings": 227,
+   "matched": 35
   }
  ],
  "buildings": [
@@ -17644,6 +17651,846 @@
    ],
    "review_flags": [
     "清水建設の公式サイトの施工実績から（1916年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "ルネ麻布十番ビル",
+   "url": "https://www.haseko.co.jp/hc/technology/works/year/2019.html",
+   "wikidata_item": null,
+   "lng": 139.732994,
+   "lat": 35.656921,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/220533306",
+   "osm_name": "ルネ麻布十番ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2019年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "ザ・パークハウス オイコス 金沢文庫",
+   "url": "https://www.haseko.co.jp/hc/technology/works/year/2019.html",
+   "wikidata_item": null,
+   "lng": 139.625566,
+   "lat": 35.33914,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "relation/21289437",
+   "osm_name": "ザ・パークハウス オイコス 金沢文庫",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2019年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "リビオタワー小田急相模原",
+   "url": "https://www.haseko.co.jp/hc/technology/works/year/2019.html",
+   "wikidata_item": null,
+   "lng": 139.421428,
+   "lat": 35.51423,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/770782203",
+   "osm_name": "リビオタワー小田急相模原",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2019年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "プラウドシティ東雲キャナルマークス",
+   "url": "https://www.haseko.co.jp/hc/technology/works/year/2020.html",
+   "wikidata_item": null,
+   "lng": 139.803563,
+   "lat": 35.650632,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "relation/16218824",
+   "osm_name": "プラウドシティ東雲キャナルマークス",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2020年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "ルネ南砂町リバーフィール",
+   "url": "https://www.haseko.co.jp/hc/technology/works/year/2020.html",
+   "wikidata_item": null,
+   "lng": 139.841596,
+   "lat": 35.667861,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/761729846",
+   "osm_name": "ルネ南砂町リバーフィール",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2020年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "ローレルタワー御堂筋本町",
+   "url": "https://www.haseko.co.jp/hc/technology/works/year/2021.html",
+   "wikidata_item": null,
+   "lng": 135.498392,
+   "lat": 34.68599,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/241672979",
+   "osm_name": "ローレルタワー御堂筋本町",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2021年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "プラウドタワー名古屋錦",
+   "url": "https://www.haseko.co.jp/hc/technology/works/year/2022.html",
+   "wikidata_item": null,
+   "lng": 136.899267,
+   "lat": 35.171949,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/229365246",
+   "osm_name": "プラウドタワー名古屋錦",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2022年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "NAGOYA the TOWER",
+   "url": "https://www.haseko.co.jp/hc/technology/works/year/2023.html",
+   "wikidata_item": null,
+   "lng": 136.88982,
+   "lat": 35.164266,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1145539676",
+   "osm_name": "NAGOYA the TOWER",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2023年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "プレミスト岡山ザ・レジデンス",
+   "url": "https://www.haseko.co.jp/hc/technology/works/year/2023.html",
+   "wikidata_item": null,
+   "lng": 133.91414,
+   "lat": 34.663888,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1246194165",
+   "osm_name": "プレミスト岡山ザ・レジデンス",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2023年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "ブランシエラ浜松 ザ・レジデンス",
+   "url": "https://www.haseko.co.jp/hc/technology/works/year/past.html",
+   "wikidata_item": null,
+   "lng": 136.196018,
+   "lat": 36.22475,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1548494170",
+   "osm_name": "ブランシエラ浜松 ザ・レジデンス",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "ルピアグランデみずほ台",
+   "url": "https://www.haseko.co.jp/hc/technology/works/year/past.html",
+   "wikidata_item": null,
+   "lng": 139.541785,
+   "lat": 35.829322,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/541005070",
+   "osm_name": "ルピアグランデみずほ台",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "パークウェルステイト湘南藤沢SST",
+   "url": "https://www.haseko.co.jp/hc/technology/works/year/past.html",
+   "wikidata_item": null,
+   "lng": 139.465288,
+   "lat": 35.337473,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1276789228",
+   "osm_name": "パークウェルステイト湘南藤沢SST",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "シエリアシティ大津におの浜",
+   "url": "https://www.haseko.co.jp/hc/technology/works/year/past.html",
+   "wikidata_item": null,
+   "lng": 135.882302,
+   "lat": 35.003658,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/355593467",
+   "osm_name": "シエリアシティ大津におの浜",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "ブランシエラ浦和駒場",
+   "url": "https://www.haseko.co.jp/hc/technology/works/201703_5.html",
+   "wikidata_item": null,
+   "lng": 139.659979,
+   "lat": 35.871316,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1033321154",
+   "osm_name": "ブランシエラ浦和駒場",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2017年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "グランドメゾン京町堀タワー",
+   "url": "https://www.haseko.co.jp/hc/technology/works/200910_01.html",
+   "wikidata_item": null,
+   "lng": 135.492352,
+   "lat": 34.686158,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/254415107",
+   "osm_name": "グランドメゾン京町堀タワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2009年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "レジデンスタワー上本町",
+   "url": "https://www.haseko.co.jp/hc/technology/works/200903_03.html",
+   "wikidata_item": null,
+   "lng": 135.523589,
+   "lat": 34.663089,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/260565779",
+   "osm_name": "レジデンスタワー上本町",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2009年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "ホテルブライトンシティ大阪北浜",
+   "url": "https://www.haseko.co.jp/hc/technology/works/200803_04.html",
+   "wikidata_item": null,
+   "lng": 135.507882,
+   "lat": 34.688989,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1337979040",
+   "osm_name": "ホテルブライトンシティ大阪北浜",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2008年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "清水谷ハウス",
+   "url": "https://www.haseko.co.jp/hc/technology/works/200709_02.html",
+   "wikidata_item": null,
+   "lng": 135.525118,
+   "lat": 34.674375,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/256782790",
+   "osm_name": "清水谷ハウス",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2007年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "東京フロンティアシティ アーバンフォート",
+   "url": "https://www.haseko.co.jp/hc/technology/works/200703_01.html",
+   "wikidata_item": null,
+   "lng": 139.808906,
+   "lat": 35.739241,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/175428940",
+   "osm_name": "東京フロンティアシティ アーバンフォート",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2007年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "パークフロント新都心",
+   "url": "https://www.haseko.co.jp/hc/technology/works/200606_02.html",
+   "wikidata_item": null,
+   "lng": 139.643708,
+   "lat": 35.89078,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/759009510",
+   "osm_name": "パークフロント新都心",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2006年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "グランスイート南大沢",
+   "url": "https://www.haseko.co.jp/hc/technology/works/200604_01.html",
+   "wikidata_item": null,
+   "lng": 139.3636,
+   "lat": 35.610527,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/403647063",
+   "osm_name": "グランスイート南大沢",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2006年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "パークスクエア高槻",
+   "url": "https://www.haseko.co.jp/hc/technology/works/200601_01.html",
+   "wikidata_item": null,
+   "lng": 135.591196,
+   "lat": 34.838772,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/444006631",
+   "osm_name": "パークスクエア高槻",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2006年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "ルネ東生駒ビュージアム",
+   "url": "https://www.haseko.co.jp/hc/technology/works/200502_01.html",
+   "wikidata_item": null,
+   "lng": 135.712647,
+   "lat": 34.687256,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "relation/11016853",
+   "osm_name": "ルネ東生駒ビュージアム",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2005年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "ルネ・アイクレール",
+   "url": "https://www.haseko.co.jp/hc/technology/works/200206_01.html",
+   "wikidata_item": null,
+   "lng": 140.125326,
+   "lat": 35.655261,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/733799411",
+   "osm_name": "ルネ・アイクレール",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2002年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "アクス御殿山",
+   "url": "https://www.haseko.co.jp/hc/technology/works/199612_01.html",
+   "wikidata_item": null,
+   "lng": 139.730183,
+   "lat": 35.62282,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "relation/2526094",
+   "osm_name": "アクス御殿山",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（1996年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "芝2丁目ビル",
+   "url": "https://www.haseko.co.jp/hc/technology/works/199409_01.html",
+   "wikidata_item": null,
+   "lng": 139.752949,
+   "lat": 35.650313,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1212946189",
+   "osm_name": "芝2丁目ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（1994年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "NTTDATA葛西テクノビル",
+   "url": "https://www.haseko.co.jp/hc/technology/works/199104_01.html",
+   "wikidata_item": null,
+   "lng": 139.86366,
+   "lat": 35.665678,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/510666075",
+   "osm_name": "NTTDATA葛西テクノビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（1991年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "パレロワイヤル永田町",
+   "url": "https://www.haseko.co.jp/hc/technology/works/197711_01.html",
+   "wikidata_item": null,
+   "lng": 139.741266,
+   "lat": 35.675531,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/145497918",
+   "osm_name": "パレロワイヤル永田町",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（1977年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "ワコーレ神戸三宮トラッドタワー",
+   "url": "https://www.haseko.co.jp/hc/technology/works/201801_1.html",
+   "wikidata_item": null,
+   "lng": 135.198301,
+   "lat": 34.688517,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/247610765",
+   "osm_name": "ワコーレ神戸三宮トラッドタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2018年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "グランドメゾン池下 ザ・タワー",
+   "url": "https://www.haseko.co.jp/hc/technology/works/201312_01.html",
+   "wikidata_item": null,
+   "lng": 136.94723,
+   "lat": 35.167796,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/307931340",
+   "osm_name": "グランドメゾン池下 ザ・タワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2013年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "住吉川リバーサイドフォーラム ザ・レジデンス",
+   "url": "https://www.haseko.co.jp/hc/technology/works/201309_01.html",
+   "wikidata_item": null,
+   "lng": 135.265909,
+   "lat": 34.719754,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/531376605",
+   "osm_name": "住吉川リバーサイドフォーラム ザ・レジデンス",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2013年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "阿波座ライズタワーズ マーク20",
+   "url": "https://www.haseko.co.jp/hc/technology/works/201308_01.html",
+   "wikidata_item": null,
+   "lng": 135.484659,
+   "lat": 34.681813,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/427307186",
+   "osm_name": "阿波座ライズタワーズ マーク20",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2013年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "ローレルコート豊中服部緑地",
+   "url": "https://www.haseko.co.jp/hc/technology/works/purpose/mansion.html",
+   "wikidata_item": null,
+   "lng": 135.477583,
+   "lat": 34.770463,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/732277043",
+   "osm_name": "ローレルコート豊中服部緑地",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "OURS",
+   "url": "https://www.haseko.co.jp/hc/technology/works/201003_02.html",
+   "wikidata_item": null,
+   "lng": 139.736218,
+   "lat": 35.66342,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/161724921",
+   "osm_name": "OURS",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2010年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "センチュリーハウス玉川上水",
+   "url": "https://www.haseko.co.jp/hc/technology/works/201310_01.html",
+   "wikidata_item": null,
+   "lng": 139.414262,
+   "lat": 35.737077,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/699212391",
+   "osm_name": "センチュリーハウス玉川上水",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長谷工コーポレーション",
+     "company_id": "Q11654016",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "長谷工コーポレーションの公式サイトの施工実績から（2013年竣工。JV・一部工事の可能性あり）",
     "建物名だけで照合（同名の建物は全国に1棟）"
    ]
   }

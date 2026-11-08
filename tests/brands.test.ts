@@ -41,3 +41,11 @@ describe("公式一覧が読めない大手の補い", () => {
     expect(brandOf("渋谷ソラスタ")?.company).toBe("東急不動産");
   });
 });
+
+describe("森ビル・森トラストの表記ゆれ", () => {
+  it("MORIタワー・ARK HILLS・○○トラストタワー", () => {
+    expect(brandOf("愛宕MORIタワー", 139.749, 35.663)?.company).toBe("森ビル");
+    expect(brandOf("ARK HILLS FRONT TOWER", 139.741, 35.667)?.company).toBe("森ビル");
+    expect(brandOf("城山トラストタワー", 139.744, 35.665)?.company).toBe("森トラスト");
+  });
+});

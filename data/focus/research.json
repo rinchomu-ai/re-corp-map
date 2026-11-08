@@ -814,6 +814,307 @@
    "name": "丸の内中央ビル",
    "relations": [],
    "memo": "2003年竣工。検索1回で確認できず"
+  },
+  "way/103007069": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ミッドタウン・タワー",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_Tokyomidtown",
+     "note": "事業者・所有者（三井不動産ほか4社）"
+    }
+   ]
+  },
+  "way/1158726591": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "虎ノ門ヒルズ ステーションタワー",
+   "relations": [],
+   "memo": "設計は森ビル一級建築士事務所・OMA・久米設計（https://jia-award.jia.or.jp/kenchikusen/2024/excellent-prize/3725）。施工者は検索1回で確認できず"
+  },
+  "way/149718440": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "愛宕グリーンヒルズMORIタワー",
+   "relations": [],
+   "memo": "2001年竣工。施工者は検索1回で確認できず"
+  },
+  "way/889456113": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "The Okura Prestige Tower",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ホテルオークラ",
+     "source_url": "https://www.businesswire.com/news/home/20180625005791/en/Hotel-Okura-Tokyo-Reborn-Okura-Tokyo-September",
+     "note": "建て替えを発表した事業会社（所有者としての明記はなし）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.skyscrapercenter.com/building/the-okura-prestige-tower/21232",
+     "note": "Main Contractor"
+    }
+   ]
+  },
+  "way/521438304": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋谷ストリーム",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東急",
+     "source_url": "https://www.tokyu-land.co.jp/news/assets/d9d2b01ab6d2d62f359d81c77f37c62a.pdf",
+     "note": "事業主体の中心（東急株式会社ほか）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.tokyu-land.co.jp/news/assets/d9d2b01ab6d2d62f359d81c77f37c62a.pdf",
+     "note": "東急建設・大林組の共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.tokyu-land.co.jp/news/assets/d9d2b01ab6d2d62f359d81c77f37c62a.pdf",
+     "note": "共同企業体"
+    }
+   ]
+  },
+  "way/740991257": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "パークコート渋谷ザ・タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.livable.co.jp/mansion/library/0000809197/",
+     "note": "分譲（売主）。分譲マンションのため現在の所有者は各区分所有者"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.livable.co.jp/mansion/library/0000809197/",
+     "note": "設計は日本設計"
+    }
+   ]
+  },
+  "way/1158701313": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "赤坂トラストタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "森トラスト",
+     "source_url": "https://www.mori-trust.co.jp/assets/media/20230518.pdf",
+     "note": "森トラスト・NTT都市開発の共同開発（東京ワールドゲート赤坂）"
+    },
+    {
+     "role": "developer",
+     "company": "NTT都市開発",
+     "source_url": "https://www.mori-trust.co.jp/assets/media/20230518.pdf",
+     "note": "共同開発"
+    }
+   ]
+  },
+  "way/1033571787": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "日比谷フォートタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "新橋田村町地区市街地再開発組合",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal36_05.pdf",
+     "note": "事業主（三井物産都市開発が組合を通じて推進）"
+    },
+    {
+     "role": "developer",
+     "company": "三井物産都市開発",
+     "source_url": "https://www.mitsui.com/jp/ja/topics/2021/1241565_12154.html",
+     "note": "組合を通じて推進"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal36_05.pdf",
+     "note": "設計監理は清水建設・日建設計の設計共同企業体"
+    }
+   ]
+  },
+  "way/1158739444": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "麻布台ヒルズレジデンスA",
+   "relations": [],
+   "memo": "検索1回で施工者を確認できず"
+  },
+  "way/148781280": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "城山トラストタワー",
+   "relations": [],
+   "memo": "1991年竣工。施工者は検索1回で確認できず（運営は建物名から森トラストと推定済み）"
+  },
+  "way/1200029949": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "Shibuya Sakura Stage SAKURA Tower",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "渋谷駅桜丘口地区市街地再開発組合",
+     "source_url": "https://www.tokyu-land.co.jp/english/mxd/shibuyasakurastage/",
+     "note": "渋谷駅桜丘口地区第一種市街地再開発事業"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://www.tokyu-land.co.jp/english/mxd/shibuyasakurastage/",
+     "note": "参加組合員"
+    }
+   ]
+  },
+  "way/407879270": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "住友不動産六本木グランドタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "六本木三丁目東地区市街地再開発組合",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal13_05.pdf",
+     "note": "建築主"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal13_05.pdf",
+     "note": "建築主（参加組合員）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal13_05.pdf",
+     "note": "大成・大林建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal13_05.pdf",
+     "note": "共同企業体"
+    }
+   ]
+  },
+  "way/145660847": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "中央合同庁舎第7号館西館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "霞が関7号館PFI株式会社",
+     "source_url": "https://www.mlit.go.jp/kisha/kisha07/14/140926/01.pdf",
+     "note": "中央合同庁舎第7号館整備等事業（PFI）。竣工記念行事の主催者"
+    }
+   ]
+  },
+  "way/1284862498": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "道玄坂通 dogenzaka-dori",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "パン・パシフィック・インターナショナルホールディングス",
+     "source_url": "https://www.watch.impress.co.jp/docs/news/1436587.html",
+     "note": "開発主体（PPIH）"
+    }
+   ]
+  },
+  "way/1246201081": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ホテルインディゴ東京渋谷",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "パン・パシフィック・インターナショナルホールディングス",
+     "source_url": "https://www.travelvoice.jp/20220907-151968",
+     "note": "道玄坂通の開発主体"
+    },
+    {
+     "role": "operator",
+     "company": "IHGホテルズ&リゾーツ",
+     "source_url": "https://www.travelvoice.jp/20220907-151968",
+     "note": "ホテルの運営受託"
+    }
+   ]
+  },
+  "way/1031373713": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋谷アクシュ",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "渋谷二丁目17地区市街地再開発組合",
+     "source_url": "https://www.tokyu.co.jp/company/news/list/Pid=post_53846.html",
+     "note": ""
+    },
+    {
+     "role": "developer",
+     "company": "東急",
+     "source_url": "https://www.tokyu.co.jp/company/news/list/Pid=post_53846.html",
+     "note": "参加組合員"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://mag.tecture.jp/project/20260421-shibuya-axsh/",
+     "note": "建築メディアの記載（1件のみ）"
+    }
+   ]
+  },
+  "way/451564412": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "渋谷PARCO",
+   "relations": [],
+   "memo": "2019年11月開業（市街地再開発事業）。施工者は検索1回で確認できず"
+  },
+  "way/55441047": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "渋谷クロスタワー",
+   "relations": [],
+   "memo": "1975年竣工。検索1回で確認できず"
   }
  }
 }

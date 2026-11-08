@@ -1,10 +1,10 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-08T09:07:43.785Z",
+ "measured_at": "2026-11-08T09:55:04.407Z",
  "all": {
   "buildings": 857,
   "any": 153,
-  "operator_or_owner": 138,
+  "operator_or_owner": 139,
   "general_contractor": 99,
   "checked_unknown": 10
  },
@@ -3676,6 +3676,9 @@
    "lng": 139.76967573165894,
    "lat": 35.683644523889676,
    "roles": {
+    "operator": [
+     "森トラスト"
+    ],
     "developer": [
      "森トラスト"
     ]
@@ -3881,6 +3884,9 @@
    "lng": 139.76924121379852,
    "lat": 35.682877644394445,
    "roles": {
+    "operator": [
+     "森トラスト"
+    ],
     "developer": [
      "森トラスト"
     ],
@@ -4294,6 +4300,9 @@
    "roles": {
     "general_contractor": [
      "戸田建設"
+    ],
+    "operator": [
+     "森トラスト"
     ]
    },
    "share": null,

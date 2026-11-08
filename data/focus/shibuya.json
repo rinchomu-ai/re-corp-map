@@ -1,18 +1,18 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-08T09:07:49.948Z",
+ "measured_at": "2026-11-08T09:55:09.966Z",
  "all": {
   "buildings": 1742,
-  "any": 85,
-  "operator_or_owner": 77,
-  "general_contractor": 23,
+  "any": 88,
+  "operator_or_owner": 81,
+  "general_contractor": 25,
   "checked_unknown": 0
  },
  "major": {
   "buildings": 316,
-  "any": 49,
-  "operator_or_owner": 45,
-  "general_contractor": 15,
+  "any": 52,
+  "operator_or_owner": 49,
+  "general_contractor": 17,
   "checked_unknown": 0
  },
  "rows": [
@@ -7819,7 +7819,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。2019年11月開業（市街地再開発事業）。施工者は検索1回で確認できず"
   },
   {
    "cid": "way/544210710",
@@ -8026,6 +8026,9 @@
    "roles": {
     "developer": [
      "三井不動産レジデンシャル"
+    ],
+    "general_contractor": [
+     "東急建設"
     ]
    },
    "share": null,
@@ -8282,9 +8285,16 @@
    "major": true,
    "lng": 139.6968376636505,
    "lat": 35.65997243733336,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "パン・パシフィック・インターナショナルホールディングス"
+    ],
+    "operator": [
+     "IHGホテルズ&リゾーツ"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/1251343320",
@@ -8306,9 +8316,13 @@
    "major": true,
    "lng": 139.6973419189453,
    "lat": 35.660260100544896,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "パン・パシフィック・インターナショナルホールディングス"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/1284862499",
@@ -12572,10 +12586,14 @@
    "roles": {
     "operator": [
      "東急不動産"
+    ],
+    "developer": [
+     "渋谷駅桜丘口地区市街地再開発組合",
+     "東急不動産"
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/1238520570",
@@ -12878,7 +12896,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：所有・施工は公開資料で確認できず。1975年竣工。検索1回で確認できず"
   },
   {
    "cid": "way/96357002",
@@ -17584,6 +17602,9 @@
     "general_contractor": [
      "東急建設",
      "大林組"
+    ],
+    "developer": [
+     "東急"
     ]
    },
    "share": null,
@@ -17985,7 +18006,15 @@
    "major": true,
    "lng": 139.70415472984314,
    "lat": 35.659100724303656,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "渋谷二丁目17地区市街地再開発組合",
+     "東急"
+    ],
+    "general_contractor": [
+     "竹中工務店"
+    ]
+   },
    "share": null,
    "note": null
   },
