@@ -1,19 +1,19 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-08T15:04:01.425Z",
+ "measured_at": "2026-11-08T15:05:47.177Z",
  "all": {
   "buildings": 2878,
-  "any": 183,
-  "operator_or_owner": 171,
-  "general_contractor": 122,
-  "checked_unknown": 6
+  "any": 195,
+  "operator_or_owner": 177,
+  "general_contractor": 131,
+  "checked_unknown": 12
  },
  "major": {
   "buildings": 494,
-  "any": 152,
-  "operator_or_owner": 141,
-  "general_contractor": 117,
-  "checked_unknown": 6
+  "any": 164,
+  "operator_or_owner": 147,
+  "general_contractor": 126,
+  "checked_unknown": 12
  },
  "rows": [
   {
@@ -180,7 +180,14 @@
    "major": true,
    "lng": 139.7016602754593,
    "lat": 35.69284214611535,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "三井住友建設"
+    ],
+    "owner": [
+     "銀泉"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2851,9 +2858,13 @@
    "major": true,
    "lng": 139.69781935214996,
    "lat": 35.69746016375244,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "電子学園"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/155260774",
@@ -2875,7 +2886,11 @@
    "major": true,
    "lng": 139.69728291034698,
    "lat": 35.69765620575375,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "新開建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2992,7 +3007,7 @@
    "lat": 35.69662806900498,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/155278471",
@@ -3370,7 +3385,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/157671434",
@@ -3666,7 +3681,11 @@
    "major": true,
    "lng": 139.69093680381775,
    "lat": 35.69535594925701,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "藤澤建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4165,9 +4184,13 @@
    "major": true,
    "lng": 139.69785153865814,
    "lat": 35.696392815512475,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "日本リート投資法人"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/158466167",
@@ -5270,7 +5293,7 @@
    "lat": 35.69339980772403,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/170231984",
@@ -6418,7 +6441,7 @@
    "lat": 35.70031797278452,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/584176441",
@@ -13228,7 +13251,7 @@
    "lat": 35.68858984813353,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/136938194",
@@ -13757,7 +13780,7 @@
    "lat": 35.68871620041928,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。新宿駅西南口地区開発のため解体中（解体はフジタ）。新築時の施工会社は不明"
   },
   {
    "cid": "way/138524325",
@@ -15152,7 +15175,17 @@
    "major": true,
    "lng": 139.69027698040009,
    "lat": 35.68549197604082,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "鹿島建設"
+    ],
+    "owner": [
+     "ラサール不動産投資顧問"
+    ],
+    "operator": [
+     "Reqree"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -15321,9 +15354,13 @@
    "major": true,
    "lng": 139.68988001346588,
    "lat": 35.68584054712097,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "東京医科大学"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/153148372",
@@ -15948,7 +15985,11 @@
    "major": true,
    "lng": 139.6910172700882,
    "lat": 35.686751181881014,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -16765,7 +16806,7 @@
    "lat": 35.68730888607515,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/157660752",
@@ -20694,7 +20735,11 @@
    "major": true,
    "lng": 139.68442976474762,
    "lat": 35.68709974745927,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "三幸工務店"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -25026,7 +25071,11 @@
    "major": true,
    "lng": 139.6819567680359,
    "lat": 35.690489468280184,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "國分建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -27962,7 +28011,14 @@
    "major": true,
    "lng": 139.68562602996826,
    "lat": 35.685666261771274,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "小川建設"
+    ],
+    "developer": [
+     "飯田産業"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -34558,7 +34614,11 @@
    "major": true,
    "lng": 139.70275461673737,
    "lat": 35.68834149995411,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "熊谷組"
+    ]
+   },
    "share": null,
    "note": null
   },

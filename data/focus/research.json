@@ -8265,6 +8265,249 @@
      "note": "分譲も徳倉建設。1968年竣工"
     }
    ]
+  },
+  "way/584176330": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ドミール北新宿",
+   "relations": []
+  },
+  "way/844536693": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "中野坂上マンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "國分建設",
+     "source_url": "https://suumo.jp/library/tf_13/sc_13113/to_1001172684/",
+     "note": "渋谷区本町3丁目の物件"
+    }
+   ]
+  },
+  "way/158204750": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "西新宿ローヤルコーポ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "藤澤建設",
+     "source_url": "https://www.mec-h.com/mansion/detail/D74X00125",
+     "note": "分譲も藤澤建設。1977年竣工"
+    }
+   ]
+  },
+  "way/153147993": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "フロンティアグラン西新宿（旧 山之内西新宿ビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/tokyo/deta/113.html",
+     "note": "設計施工。1990年竣工（出典はこの1件のみ）"
+    },
+    {
+     "role": "owner",
+     "company": "ラサール不動産投資顧問",
+     "source_url": "https://reqree.co.jp/project/links-frg_nishishinjuku/",
+     "note": "事業主（2023年に再生。ファンドで保有）"
+    },
+    {
+     "role": "operator",
+     "company": "Reqree",
+     "source_url": "https://reqree.co.jp/project/links-frg_nishishinjuku/",
+     "note": "セットアップオフィス運営"
+    }
+   ]
+  },
+  "way/157671433": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "河合塾 新宿校",
+   "relations": []
+  },
+  "way/155260772": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "日本電子専門学校 8号館",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "電子学園",
+     "source_url": "https://www.jec.ac.jp/school-outline/outline/history/",
+     "note": "学校法人（1980年完成）"
+    }
+   ]
+  },
+  "way/158466164": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "VARCA西新宿（現 フォーキャスト西新宿）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "日本リート投資法人",
+     "source_url": "https://reitbook.net/item.php?build_id=4162",
+     "note": "保有物件（2009年竣工）"
+    }
+   ]
+  },
+  "way/170231976": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新宿プラザ",
+   "relations": []
+  },
+  "way/155260779": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "GSプラザ新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新開建設",
+     "source_url": "https://mansion.odakyu-chukai.com/mansion/190836.html",
+     "note": "西新宿7丁目（出典はこの1件のみ）"
+    }
+   ]
+  },
+  "way/155278406": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "GOWA西新宿",
+   "relations": []
+  },
+  "way/136938191": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "西新宿ユニオンビル",
+   "relations": []
+  },
+  "way/151690990": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿SKYビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.take-office.co.jp/detail/13104100081.html",
+     "note": "1987年竣工（出典は仲介サイト1件のみ）"
+    }
+   ]
+  },
+  "way/851946624": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "センチュリーシティ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "小川建設",
+     "source_url": "https://mansion.odakyu-chukai.com/mansion/35270.html",
+     "note": "2004年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "飯田産業",
+     "source_url": "https://mansion.odakyu-chukai.com/mansion/35270.html",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "relation/17062542": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "NEWNO・GS新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.ginsen-gr.co.jp/building/tokyo/newno_p.html",
+     "note": "2018年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "銀泉",
+     "source_url": "https://www.ginsen-gr.co.jp/building/tokyo/newno_p.html",
+     "note": "自社のビル一覧に掲載（NEWNOはSMFLみらいパートナーズのブランド）"
+    }
+   ]
+  },
+  "way/138522698": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ミヤコ新宿ビル",
+   "relations": [],
+   "memo": "新宿駅西南口地区開発のため解体中（解体はフジタ）。新築時の施工会社は不明"
+  },
+  "way/157660748": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "HAP西新宿ビル",
+   "relations": []
+  },
+  "way/153156173": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "西新宿KSビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/tokyo/deta/374.html",
+     "note": "2005年竣工（出典はこの1件のみ）"
+    }
+   ]
+  },
+  "way/202054378": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "メイクスデザイン渋谷本町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三幸工務店",
+     "source_url": "https://sanko-cothax.jp/works/build/apartment/400/",
+     "note": "三幸工務店の施工実績。2017年竣工"
+    }
+   ]
+  },
+  "way/153148329": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "東京医科大学病院コスモハウス",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東京医科大学",
+     "source_url": "https://tmu-dousoukai.com/history.html",
+     "note": "看護婦宿舎として建設（1981年）"
+    }
+   ]
   }
  }
 }
