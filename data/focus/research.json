@@ -8919,6 +8919,136 @@
      "note": "自社ビル一覧に掲載"
     }
    ]
+  },
+  "way/144508541": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東京国際フォーラム ガラス棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_144.html",
+     "note": "東京国際フォーラムガラス棟JV（大林組ほか）。1996年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "東京都",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E5%9B%BD%E9%9A%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0",
+     "note": "都の施設"
+    }
+   ]
+  },
+  "way/187797460": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "WORK VILLA KYOBASHI（旧 住友商事八重洲ビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.vr-view.jp/builmill/building/wv_kyobashi/",
+     "note": "2011年竣工（2023年リノベーション）"
+    },
+    {
+     "role": "owner",
+     "company": "住友商事",
+     "source_url": "https://www.office-sc.com/workvilla/wv-kyobashi.html",
+     "note": "住友商事のオフィスビル"
+    }
+   ]
+  },
+  "way/187797802": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "井門銀座一丁目ビル",
+   "relations": []
+  },
+  "way/297862816": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "京橋彌生ビル",
+   "relations": []
+  },
+  "way/187797908": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "京橋中央ビル",
+   "relations": []
+  },
+  "way/187598451": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "国分ビルディング",
+   "relations": []
+  },
+  "way/229035611": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "日本橋優和ビル",
+   "relations": []
+  },
+  "way/187643852": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "パーカービル",
+   "relations": []
+  },
+  "way/187643828": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ニュー八重洲ビル",
+   "relations": []
+  },
+  "way/187797243": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "マルヒロ日本橋ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://www.take-office.co.jp/detail/13102060371.html",
+     "note": "2013年竣工（出典は仲介サイト1件のみ）"
+    }
+   ]
+  },
+  "way/187797269": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "JS銀座ビル",
+   "relations": []
+  },
+  "way/91264855": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新幹線総合指令所（JR東日本新幹線運行本部ビル）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://www.koken-archi.co.jp/en/works/transportation-en/w006179/",
+     "note": "1977年竣工。建設時の所有者は日本国有鉄道"
+    }
+   ]
   }
  }
 }

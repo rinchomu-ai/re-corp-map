@@ -1,19 +1,19 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-08T15:11:09.194Z",
+ "measured_at": "2026-11-08T15:12:30.086Z",
  "all": {
   "buildings": 857,
-  "any": 195,
-  "operator_or_owner": 184,
-  "general_contractor": 151,
-  "checked_unknown": 13
+  "any": 199,
+  "operator_or_owner": 187,
+  "general_contractor": 154,
+  "checked_unknown": 21
  },
  "major": {
   "buildings": 194,
-  "any": 127,
-  "operator_or_owner": 122,
-  "general_contractor": 117,
-  "checked_unknown": 13
+  "any": 131,
+  "operator_or_owner": 125,
+  "general_contractor": 120,
+  "checked_unknown": 21
  },
  "rows": [
   {
@@ -450,9 +450,13 @@
    "major": true,
    "lng": 139.76840436458588,
    "lat": 35.68255084691519,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "東日本旅客鉄道"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/92243919",
@@ -702,7 +706,14 @@
    "major": true,
    "lng": 139.76490676403046,
    "lat": 35.67750928154062,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "owner": [
+     "東京都"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4881,7 +4892,7 @@
    "lat": 35.683805741936766,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/187598453",
@@ -6300,7 +6311,7 @@
    "lat": 35.6792610110657,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/187643831",
@@ -6360,7 +6371,7 @@
    "lat": 35.6821499735126,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/187643861",
@@ -6676,7 +6687,11 @@
    "major": true,
    "lng": 139.7721916437149,
    "lat": 35.68231119457968,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "戸田建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -7400,7 +7415,14 @@
    "major": true,
    "lng": 139.7725349664688,
    "lat": 35.6778099542674,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "前田建設工業"
+    ],
+    "owner": [
+     "住友商事"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8391,7 +8413,7 @@
    "lat": 35.677369838732076,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/187797910",
@@ -8986,7 +9008,7 @@
    "lat": 35.68801908186596,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/229035612",
@@ -9506,7 +9528,7 @@
    "lat": 35.67603640457031,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/297862824",
@@ -11325,7 +11347,7 @@
    "lat": 35.673835753715466,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/187797280",
@@ -11497,7 +11519,7 @@
    "lat": 35.67388368933106,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/187797804",
