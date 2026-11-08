@@ -1,19 +1,19 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-08T12:20:58.596Z",
+ "measured_at": "2026-11-08T12:25:29.986Z",
  "all": {
   "buildings": 2878,
-  "any": 173,
-  "operator_or_owner": 153,
-  "general_contractor": 113,
-  "checked_unknown": 2
+  "any": 181,
+  "operator_or_owner": 161,
+  "general_contractor": 121,
+  "checked_unknown": 6
  },
  "major": {
   "buildings": 494,
-  "any": 142,
-  "operator_or_owner": 123,
-  "general_contractor": 108,
-  "checked_unknown": 2
+  "any": 150,
+  "operator_or_owner": 131,
+  "general_contractor": 116,
+  "checked_unknown": 6
  },
  "rows": [
   {
@@ -3281,7 +3281,14 @@
    "major": true,
    "lng": 139.6984738111496,
    "lat": 35.694510762588344,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "佐藤工業"
+    ],
+    "developer": [
+     "ダイカンホーム"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6717,7 +6724,14 @@
    "major": true,
    "lng": 139.69692885875702,
    "lat": 35.699490264241696,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "前田建設工業"
+    ],
+    "developer": [
+     "川鉄商事"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -12734,6 +12748,12 @@
    "roles": {
     "operator": [
      "京王百貨店"
+    ],
+    "general_contractor": [
+     "鹿島建設"
+    ],
+    "owner": [
+     "京王電鉄"
     ]
    },
    "share": null,
@@ -12901,9 +12921,13 @@
    "major": true,
    "lng": 139.69607055187225,
    "lat": 35.6898490050748,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "竹川観光"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/116596174",
@@ -12919,7 +12943,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/116596175",
@@ -13357,6 +13381,10 @@
    "roles": {
     "owner": [
      "ヒューリック"
+    ],
+    "general_contractor": [
+     "大成建設",
+     "飛島建設"
     ]
    },
    "share": null,
@@ -13795,7 +13823,7 @@
    "lat": 35.68764437812623,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工・所有は公開資料で確認できず"
   },
   {
    "cid": "way/138524351",
@@ -13985,7 +14013,14 @@
    "major": true,
    "lng": 139.70167636871338,
    "lat": 35.690698598009,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "安藤建設"
+    ],
+    "developer": [
+     "野村不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14079,7 +14114,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。1998年開業時の施工会社は不明（2022年の改装は船場）"
   },
   {
    "cid": "way/140910265",
@@ -14247,9 +14282,13 @@
    "major": true,
    "lng": 139.69662845134735,
    "lat": 35.6885985620907,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "日本政策金融公庫"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。新築時の施工会社は不明（2023年の内外装改修は栗本建設工業）"
   },
   {
    "cid": "way/144093508",
@@ -14591,7 +14630,14 @@
    "major": true,
    "lng": 139.69735264778137,
    "lat": 35.68718688861586,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "鹿島建設"
+    ],
+    "owner": [
+     "全国労働者共済生活協同組合連合会"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14966,6 +15012,9 @@
    "roles": {
     "developer": [
      "大京"
+    ],
+    "general_contractor": [
+     "小田急建設"
     ]
    },
    "share": null,
@@ -15195,9 +15244,13 @@
    "major": true,
    "lng": 139.6900999546051,
    "lat": 35.684080247591695,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "ダイヤモンド地所"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/153148299",
@@ -15753,7 +15806,14 @@
    "major": true,
    "lng": 139.69199895858765,
    "lat": 35.686110688660534,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "村本建設"
+    ],
+    "developer": [
+     "地産トーカン"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -25150,7 +25210,7 @@
    "lat": 35.68971829766635,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。白石建設の施工例一覧に掲載があるが、施工の記載は確認できず"
   },
   {
    "cid": "way/851686867",
@@ -27855,7 +27915,7 @@
    "lat": 35.68572290455169,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/851946624",
@@ -27891,7 +27951,7 @@
    "lat": 35.68547019029775,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/851946627",

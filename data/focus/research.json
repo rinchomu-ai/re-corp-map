@@ -5227,6 +5227,249 @@
      "note": "設計施工。1991年竣工"
     }
    ]
+  },
+  "way/55897085": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "京王百貨店新宿店（京王ビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1276.html",
+     "note": "1964年竣工。建築主 京王帝都電鉄（出典はこの1件のみ）"
+    },
+    {
+     "role": "owner",
+     "company": "京王電鉄",
+     "source_url": "https://bb-building.net/tokyo/deta/1276.html",
+     "note": "建築主（旧 京王帝都電鉄）"
+    }
+   ]
+  },
+  "way/116596174": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ルミネ新宿 ルミネ1",
+   "relations": []
+  },
+  "way/137626288": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ヒューリック新宿ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.hulic.co.jp/business/rent/office/55",
+     "note": "大成・飛島建設共同企業体。2014年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "飛島建設",
+     "source_url": "https://www.hulic.co.jp/business/rent/office/55",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/140907572": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "Flags（新宿フラッグス）",
+   "memo": "1998年開業時の施工会社は不明（2022年の改装は船場）",
+   "relations": []
+  },
+  "way/138524343": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor",
+    "owner"
+   ],
+   "name": "新宿東京海上日動ビル",
+   "relations": []
+  },
+  "way/151690854": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "全労済会館（スペース・ゼロ）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "http://www.tatemonokiroku.com/2018/04/coop.html",
+     "note": "1988年竣工（出典はこの1件のみ）"
+    },
+    {
+     "role": "owner",
+     "company": "全国労働者共済生活協同組合連合会",
+     "source_url": "http://www.tatemonokiroku.com/2018/04/coop.html",
+     "note": "建築主（こくみん共済 coop）"
+    }
+   ]
+  },
+  "way/153147870": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ライオンズマンション西新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "小田急建設",
+     "source_url": "https://www.athome.co.jp/bldg-library/tokyo/shinjuku/14094/",
+     "note": "西新宿3丁目15-5の物件（第5〜第7とは別）。分譲は大京観光"
+    }
+   ]
+  },
+  "way/153156145": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "トーカン新宿第2キャステール",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "村本建設",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0030962/",
+     "note": "1980年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "地産トーカン",
+     "source_url": "https://ebisu-sales.com/mansion/%E5%A3%B2%E8%B2%B7/5130/",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/851686865": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ラ・ヴィスタ西新宿",
+   "memo": "白石建設の施工例一覧に掲載があるが、施工の記載は確認できず",
+   "relations": []
+  },
+  "way/851946623": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ビルトモア西新宿",
+   "relations": []
+  },
+  "way/851946626": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ハイム三共西新宿",
+   "relations": []
+  },
+  "way/141103466": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "日本政策金融公庫新宿ビル",
+   "memo": "新築時の施工会社は不明（2023年の内外装改修は栗本建設工業）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "日本政策金融公庫",
+     "source_url": "https://www.nikoukei.co.jp/bid_result/detail/012511188",
+     "note": "改修工事の発注者"
+    }
+   ]
+  },
+  "way/625054710": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿ナショナルコート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.daikyo-anabuki.co.jp/building/TO00024085",
+     "note": "事業主は川鉄商事"
+    },
+    {
+     "role": "developer",
+     "company": "川鉄商事",
+     "source_url": "https://www.daikyo-anabuki.co.jp/building/TO00024085",
+     "note": "分譲時の事業主"
+    }
+   ]
+  },
+  "way/157671396": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿ダイカンプラザB館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000016882/",
+     "note": "1979年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "ダイカンホーム",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000016882/",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/153148248": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "西新宿ダイヤモンドビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ダイヤモンド地所",
+     "source_url": "https://www.diamond-jisho.co.jp/company.html",
+     "note": "本社ビル（2007年）"
+    }
+   ]
+  },
+  "way/116596172": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "かどやホテル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "竹川観光",
+     "source_url": "https://www.kadoya-hotel.co.jp/company/",
+     "note": "ホテル運営"
+    }
+   ]
+  },
+  "way/138533194": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ミラザ新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "安藤建設",
+     "source_url": "https://www.nomura-re-hd.co.jp/cfiles/news/o2010083100321.pdf",
+     "note": "設計・監理 野村不動産。2010年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.nomura-re-hd.co.jp/cfiles/news/o2010083100321.pdf",
+     "note": "事業主は合同会社新宿みらいデベロップメント"
+    }
+   ]
   }
  }
 }
