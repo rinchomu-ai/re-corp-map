@@ -1,19 +1,19 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-08T11:49:12.944Z",
+ "measured_at": "2026-11-08T11:56:36.787Z",
  "all": {
   "buildings": 1742,
-  "any": 91,
-  "operator_or_owner": 85,
-  "general_contractor": 36,
-  "checked_unknown": 0
+  "any": 110,
+  "operator_or_owner": 106,
+  "general_contractor": 62,
+  "checked_unknown": 2
  },
  "major": {
   "buildings": 316,
-  "any": 55,
-  "operator_or_owner": 53,
-  "general_contractor": 28,
-  "checked_unknown": 0
+  "any": 74,
+  "operator_or_owner": 74,
+  "general_contractor": 54,
+  "checked_unknown": 2
  },
  "rows": [
   {
@@ -1254,6 +1254,9 @@
    "roles": {
     "owner": [
      "大和証券オフィス投資法人"
+    ],
+    "general_contractor": [
+     "熊谷組"
     ]
    },
    "share": null,
@@ -2519,7 +2522,14 @@
    "major": true,
    "lng": 139.69907999038696,
    "lat": 35.65898304231561,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "東宝"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2837,7 +2847,7 @@
    "lat": 35.65939710780143,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工・所有は公開資料で確認できず"
   },
   {
    "cid": "way/136609020",
@@ -4409,9 +4419,13 @@
    "major": true,
    "lng": 139.69702005386353,
    "lat": 35.661110008525064,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "ヒューリック"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/136730001",
@@ -6052,7 +6066,14 @@
    "major": true,
    "lng": 139.6962583065033,
    "lat": 35.6635986614035,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "鹿島建設"
+    ],
+    "owner": [
+     "日本アムウェイ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6583,7 +6604,14 @@
    "major": true,
    "lng": 139.70059275627136,
    "lat": 35.66349841944182,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "operator": [
+     "三井不動産レジデンシャルリース"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6922,6 +6950,9 @@
    "roles": {
     "operator": [
      "住友不動産"
+    ],
+    "general_contractor": [
+     "大成建設"
     ]
    },
    "share": null,
@@ -7965,6 +7996,15 @@
    "roles": {
     "operator": [
      "渋谷区"
+    ],
+    "general_contractor": [
+     "東急建設"
+    ],
+    "developer": [
+     "三井不動産レジデンシャル"
+    ],
+    "owner": [
+     "渋谷区"
     ]
    },
    "share": null,
@@ -8283,7 +8323,14 @@
    "major": true,
    "lng": 139.7004532814026,
    "lat": 35.66525045647433,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "生和コーポレーション"
+    ],
+    "owner": [
+     "松竹映画劇場"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9216,7 +9263,14 @@
    "major": true,
    "lng": 139.69983637332916,
    "lat": 35.65554403652929,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "owner": [
+     "渋谷区"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9292,7 +9346,14 @@
    "major": true,
    "lng": 139.69205796718597,
    "lat": 35.65399665355458,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "前田建設工業"
+    ],
+    "developer": [
+     "サンケイビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9464,7 +9525,14 @@
    "major": true,
    "lng": 139.69115674495697,
    "lat": 35.6564680931915,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "森本組"
+    ],
+    "developer": [
+     "モリモト"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9648,7 +9716,14 @@
    "major": true,
    "lng": 139.69351172447205,
    "lat": 35.65516918030673,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "operator": [
+     "第一ビルディング"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -12278,9 +12353,13 @@
    "major": true,
    "lng": 139.7018265724182,
    "lat": 35.656271949982525,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "フレンドステージ"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/156474096",
@@ -12637,6 +12716,10 @@
    "roles": {
     "operator": [
      "東急不動産"
+    ],
+    "general_contractor": [
+     "鹿島建設",
+     "戸田建設"
     ]
    },
    "share": null,
@@ -12995,6 +13078,10 @@
    "roles": {
     "owner": [
      "東急リアル・エステート投資法人"
+    ],
+    "general_contractor": [
+     "東急建設",
+     "鹿島建設"
     ]
    },
    "share": null,
@@ -13071,6 +13158,9 @@
     ],
     "owner": [
      "住友不動産"
+    ],
+    "general_contractor": [
+     "淺沼組"
     ]
    },
    "share": null,
@@ -13138,7 +13228,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。「北青山3丁目ビル 施工会社」では再開発・都営住宅の結果しか出ず"
   },
   {
    "cid": "way/96374082",
@@ -13199,6 +13289,13 @@
    "roles": {
     "operator": [
      "警視庁第三方面本部"
+    ],
+    "general_contractor": [
+     "フジタ",
+     "東急建設"
+    ],
+    "owner": [
+     "東京都"
     ]
    },
    "share": null,
@@ -13671,6 +13768,9 @@
    "roles": {
     "owner": [
      "大和証券オフィス投資法人"
+    ],
+    "general_contractor": [
+     "日石エンジニアリング"
     ]
    },
    "share": null,
@@ -13936,7 +14036,14 @@
    "major": true,
    "lng": 139.70479309558868,
    "lat": 35.660334195446694,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "安藤・間"
+    ],
+    "developer": [
+     "大和ハウス工業"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14305,7 +14412,11 @@
    "lat": 35.66126691362451,
    "roles": {
     "general_contractor": [
-     "大成建設"
+     "大成建設",
+     "大林組"
+    ],
+    "owner": [
+     "董友"
     ]
    },
    "share": null,
@@ -14547,7 +14658,14 @@
    "major": true,
    "lng": 139.7095674276352,
    "lat": 35.66075697092399,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "owner": [
+     "青山学院"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -17628,7 +17746,14 @@
    "major": true,
    "lng": 139.70344126224518,
    "lat": 35.65961503614213,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "戸田建設"
+    ],
+    "developer": [
+     "旭化成不動産レジデンス"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -17859,6 +17984,9 @@
     ],
     "developer": [
      "野村不動産"
+    ],
+    "general_contractor": [
+     "東急建設"
     ]
    },
    "share": null,
@@ -17875,6 +18003,9 @@
    "roles": {
     "owner": [
      "東急リアル・エステート投資法人"
+    ],
+    "general_contractor": [
+     "東急建設"
     ]
    },
    "share": null,
@@ -17888,7 +18019,14 @@
    "major": true,
    "lng": 139.70984637737274,
    "lat": 35.662007850206294,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "owner": [
+     "青山学院"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -18047,10 +18185,13 @@
    "roles": {
     "general_contractor": [
      "大成建設"
+    ],
+    "developer": [
+     "NTT東日本プロパティーズ"
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず"
   },
   {
    "cid": "way/1031373713",
@@ -18551,7 +18692,14 @@
    "major": true,
    "lng": 139.7056943178177,
    "lat": 35.65472022228287,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "関電不動産開発"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -18683,7 +18831,14 @@
    "major": true,
    "lng": 139.7035002708435,
    "lat": 35.656067088783296,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "owner": [
+     "SANKYO"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -18719,9 +18874,13 @@
    "major": true,
    "lng": 139.70333397388458,
    "lat": 35.65626759123908,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "村田製作所"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/121680682",
@@ -18731,9 +18890,13 @@
    "major": true,
    "lng": 139.70274925231934,
    "lat": 35.656869095586224,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "日本生活協同組合連合会"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/121680685",
@@ -18794,6 +18957,11 @@
    "roles": {
     "owner": [
      "日本プライムリアルティ投資法人"
+    ],
+    "general_contractor": [
+     "鹿島建設",
+     "西松建設",
+     "東急建設"
     ]
    },
    "share": null,
@@ -19501,7 +19669,7 @@
    "lat": 35.65570095256518,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工・所有は公開資料で確認できず。住友不動産渋谷ファーストタワー（25階）とは階数・位置が違うため別の建物"
   },
   {
    "cid": "way/140483963",
@@ -20063,7 +20231,15 @@
    "major": true,
    "lng": 139.71134841442108,
    "lat": 35.655609418248375,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "鹿島建設",
+     "大成建設"
+    ],
+    "owner": [
+     "國學院大學"
+    ]
+   },
    "share": null,
    "note": null
   },

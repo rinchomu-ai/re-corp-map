@@ -3235,6 +3235,610 @@
      "note": "物件詳細の施工会社欄。2015年竣工（出典は仲介サイト1件、ユーザー確認済み）"
     }
    ]
+  },
+  "way/138582783": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ラ・トゥール渋谷神南",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyskysky.net/construction/201845.html",
+     "note": "建築主 住友不動産。2019年竣工"
+    }
+   ]
+  },
+  "way/1246197014": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "テアトル神南",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "生和コーポレーション",
+     "source_url": "https://skyskysky.net/construction/202374.html",
+     "note": "設計施工。2023年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "松竹映画劇場",
+     "source_url": "https://skyskysky.net/construction/202374.html",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/141322277": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "若木タワー（國學院大學）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%9C%A8%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "鹿島・大成建設工事共同企業体。2006年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%9C%A8%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "JV"
+    },
+    {
+     "role": "owner",
+     "company": "國學院大學",
+     "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%9C%A8%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "大学の校舎"
+    }
+   ]
+  },
+  "way/1238520570": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋谷サクラステージ セントラルビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://office.tokyu-land.co.jp/bldg/central_bldg/",
+     "note": "鹿島・戸田建設共同企業体（A街区は鹿島建設）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://office.tokyu-land.co.jp/bldg/central_bldg/",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/136506575": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "E・スペースタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "http://www.tatemonokiroku.com/2018/07/e.html",
+     "note": "建築主 東泉地所。2002年竣工"
+    }
+   ]
+  },
+  "way/665207881": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋谷区役所",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E5%8C%BA%E5%BD%B9%E6%89%80",
+     "note": "2018年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E5%8C%BA%E5%BD%B9%E6%89%80",
+     "note": "建築主（定期借地権方式の建替え）"
+    },
+    {
+     "role": "owner",
+     "company": "渋谷区",
+     "source_url": "https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/a25703fcdcd949c387dcfcb9acfda055/assets_com_000044740.pdf",
+     "note": "区庁舎"
+    }
+   ]
+  },
+  "way/136379433": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ルフォンプログレ渋谷ヒルトップ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://rf12.jp/building/4310/",
+     "note": "設計施工。2022年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "サンケイビル",
+     "source_url": "https://www.lefond.jp/progres/shibuya-hill-top/",
+     "note": "賃貸レジデンス（公式サイト）"
+    }
+   ]
+  },
+  "way/138576872": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "パーク・アヴェニュー神南",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.mitsui-chintai.co.jp/resident/original/parkavenuejinnan/outline/",
+     "note": "設計施工。1999年竣工"
+    },
+    {
+     "role": "operator",
+     "company": "三井不動産レジデンシャルリース",
+     "source_url": "https://www.mitsui-chintai.co.jp/resident/original/parkavenuejinnan/outline/",
+     "note": "賃貸運営"
+    }
+   ]
+  },
+  "way/136394059": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ピアース渋谷WEST",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "森本組",
+     "source_url": "https://www.morimoto-real.co.jp/shinchiku/pa-shibuyashinsen/outline/index.html",
+     "note": "2020年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "モリモト",
+     "source_url": "https://www.morimoto-real.co.jp/shinchiku/pa-shibuyashinsen/outline/index.html",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/96368965": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "青山オーバルビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "http://www.tatemonokiroku.com/2017/03/blog-post_337.html",
+     "note": "東急・鹿島・東海興業・鉄建・日東JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=11890",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/109037638": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋谷警察署",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://digital.kentsu.co.jp/articles/artcl_rglr/01KTAFZ7TKVH7WYBV5T89MN9QY",
+     "note": "フジタ・東急・守谷・春山JV。1995年完成"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.tokyu-cnst.co.jp/works/288.html",
+     "note": "JV"
+    },
+    {
+     "role": "owner",
+     "company": "東京都",
+     "source_url": "https://www.tokyu-cnst.co.jp/works/288.html",
+     "note": "発注者"
+    }
+   ]
+  },
+  "way/491722174": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "宮益坂ビルディング",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://www.asahi-kasei.co.jp/j-koho/press/20230411-02/index/",
+     "note": "2020年竣工。マンション建替え"
+    },
+    {
+     "role": "developer",
+     "company": "旭化成不動産レジデンス",
+     "source_url": "https://www.asahi-kasei.co.jp/j-koho/press/20230411-02/index/",
+     "note": "建替え支援・分譲"
+    }
+   ]
+  },
+  "way/136587834": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋東シネタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.toho.co.jp/company/info/real_estate/20220729151559",
+     "note": "設計施工。1991年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "東宝",
+     "source_url": "https://www.toho.co.jp/company/info/real_estate/20220729151559",
+     "note": "建築主・自社の不動産一覧"
+    }
+   ]
+  },
+  "way/136609018": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor",
+    "owner"
+   ],
+   "name": "スクエア渋谷",
+   "relations": []
+  },
+  "way/136396070": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋谷ファーストプレイス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.dai-ichi-building.co.jp/building/401",
+     "note": "設計施工。2005年竣工"
+    },
+    {
+     "role": "operator",
+     "company": "第一ビルディング",
+     "source_url": "https://www.dai-ichi-building.co.jp/building/401",
+     "note": "管理物件"
+    }
+   ]
+  },
+  "way/138594093": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "プレミスト渋谷宮益坂",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "安藤・間",
+     "source_url": "https://www.daikyo-anabuki.co.jp/building/TO00095630",
+     "note": "2014年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://www.daikyo-anabuki.co.jp/building/TO00095630",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/121680673": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "SANKYO東京本社ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyscraperclub.com/?p=9969",
+     "note": "大林・新日鐵・不動・長谷工共同企業体。1998年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "SANKYO",
+     "source_url": "https://plantec.co.jp/project/sankyo-tokyo/",
+     "note": "本社ビル"
+    }
+   ]
+  },
+  "way/123660565": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東京建物東渋谷ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/model_b-h26-files-2012_tokyotatemono_higashishibuya",
+     "note": "鹿島・西松・東急建設共同企業体。1993年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://office.tatemono.com/list/detail/517",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://office.tatemono.com/list/detail/517",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/138391433": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "日本アムウェイ本社ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "http://www.tatemonokiroku.com/2015/07/blog-post_42.html",
+     "note": "設計 日本設計。1999年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "日本アムウェイ",
+     "source_url": "https://skyscraperclub.com/?p=13302",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/156471338": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "渋谷グランベルホテル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "フレンドステージ",
+     "source_url": "https://www.hotelkyujin.com/hotel-detail?c_no=503",
+     "note": "ホテル運営"
+    }
+   ]
+  },
+  "way/136730000": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "HULIC &New UDAGAWA",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ヒューリック",
+     "source_url": "https://www.re-port.net/article/news/0000074609/",
+     "note": "開発・開業。2021年竣工"
+    }
+   ]
+  },
+  "way/750988134": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "PMO渋谷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.tokyu-cnst.co.jp/works/732.html",
+     "note": "発注者 野村不動産（東急建設の実績ページ）"
+    }
+   ]
+  },
+  "way/96368993": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "住友不動産青山通ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/aoyama",
+     "note": "設計・監理 日建設計。2006年竣工"
+    }
+   ]
+  },
+  "way/138671600": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋谷董友ビル（キユーピー本社ビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyskysky.net/construction/201567.html",
+     "note": "設計 三菱地所設計。2015年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "董友",
+     "source_url": "https://skyskysky.net/construction/201567.html",
+     "note": "建築主。キユーピー・アヲハタグループの不動産会社"
+    }
+   ]
+  },
+  "way/93185577": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "関電不動産渋谷ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.kanden-rd.co.jp/pdf/240226_02_krd_pr.pdf",
+     "note": "設計施工。2024年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "関電不動産開発",
+     "source_url": "https://www.kanden-rd.co.jp/pdf/240226_02_krd_pr.pdf",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/750988135": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "TOKYU REIT渋谷宮下公園ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.t-build.com/property/tokyureit-shibuya-miyashitapark/",
+     "note": "設計 協立建築設計事務所。2008年竣工"
+    }
+   ]
+  },
+  "way/138589863": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "Daiwa渋谷宮益坂ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日石エンジニアリング",
+     "source_url": "https://search.bestproperty.co.jp/wp-content/uploads/6cbf5a03c76993bca1ad16864484addd.pdf",
+     "note": "新築時の設計施工。1988年竣工（出典はこの1件のみ。2019年外装改修は安藤・間）"
+    }
+   ]
+  },
+  "way/140483962": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor",
+    "owner"
+   ],
+   "name": "トランス・コスモス（地図上の名前）",
+   "memo": "住友不動産渋谷ファーストタワー（25階）とは階数・位置が違うため別の建物",
+   "relations": []
+  },
+  "way/96373166": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "北青山3丁目ビル",
+   "memo": "「北青山3丁目ビル 施工会社」では再開発・都営住宅の結果しか出ず",
+   "relations": []
+  },
+  "way/1015158647": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ネクストサイト渋谷ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "NTT東日本プロパティーズ",
+     "source_url": "https://www.taisei.co.jp/works/31713.html",
+     "note": "発注者（大成建設の実績ページ）"
+    }
+   ]
+  },
+  "way/121680681": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "村田製作所東京支社ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "村田製作所",
+     "source_url": "http://www.tatemonokiroku.com/2015/07/blog-post_12.html",
+     "note": "東京支社ビル。1999年竣工"
+    }
+   ]
+  },
+  "way/60901081": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋谷区文化総合センター大和田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E5%8C%BA%E6%96%87%E5%8C%96%E7%B7%8F%E5%90%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%A4%A7%E5%92%8C%E7%94%B0",
+     "note": "設計 NTTファシリティーズ・日総建。2010年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "渋谷区",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E5%8C%BA%E6%96%87%E5%8C%96%E7%B7%8F%E5%90%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%A4%A7%E5%92%8C%E7%94%B0",
+     "note": "区の施設"
+    }
+   ]
+  },
+  "way/794803717": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "青山学院大学17号館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_edu_201204_aoyama_17.html",
+     "note": "設計 日建設計。2012年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "青山学院",
+     "source_url": "https://www.shimz.co.jp/works/jp_edu_201204_aoyama_17.html",
+     "note": "大学の校舎"
+    }
+   ]
+  },
+  "way/138871298": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "青山学院大学15号館（ガウチャー・メモリアル・ホール）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.aoyamagakuin.jp/outline/christ/chapel.html",
+     "note": "設計 日建設計。2001年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "青山学院",
+     "source_url": "https://www.aoyamagakuin.jp/outline/christ/chapel.html",
+     "note": "大学の校舎"
+    }
+   ]
+  },
+  "way/121680682": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "コーププラザ（日本生協連本部）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "日本生活協同組合連合会",
+     "source_url": "http://www.tatemonokiroku.com/2017/07/blog-post_7.html",
+     "note": "本部ビル。設計 日本設計。1999年竣工"
+    }
+   ]
   }
  }
 }
