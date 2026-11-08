@@ -1,18 +1,18 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-08T11:52:27.011Z",
+ "measured_at": "2026-11-08T12:59:55.796Z",
  "all": {
   "buildings": 1362,
-  "any": 165,
-  "operator_or_owner": 149,
-  "general_contractor": 86,
+  "any": 176,
+  "operator_or_owner": 167,
+  "general_contractor": 97,
   "checked_unknown": 1
  },
  "major": {
   "buildings": 218,
-  "any": 98,
-  "operator_or_owner": 88,
-  "general_contractor": 67,
+  "any": 109,
+  "operator_or_owner": 106,
+  "general_contractor": 78,
   "checked_unknown": 1
  },
  "rows": [
@@ -9366,6 +9366,12 @@
    "roles": {
     "general_contractor": [
      "清水建設"
+    ],
+    "owner": [
+     "三井不動産"
+    ],
+    "operator": [
+     "三井不動産ホテルマネジメント"
     ]
    },
    "share": null,
@@ -10153,87 +10159,136 @@
   },
   {
    "cid": "way/1244966979",
-   "name": null,
+   "name": "東京タワー（地図上は名前のない部分）",
    "levels": null,
    "height": 241,
    "major": true,
    "lng": 139.74543392658234,
    "lat": 35.658643071153755,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "TOKYO TOWER"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
   },
   {
    "cid": "way/1244966985",
-   "name": null,
+   "name": "東京タワー（地図上は名前のない部分）",
    "levels": null,
    "height": 251,
    "major": true,
    "lng": 139.74546611309052,
    "lat": 35.65853410573149,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "TOKYO TOWER"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
   },
   {
    "cid": "way/1244966986",
-   "name": null,
+   "name": "東京タワー（地図上は名前のない部分）",
    "levels": null,
    "height": 227,
    "major": true,
    "lng": 139.74546611309052,
    "lat": 35.65853410573149,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "TOKYO TOWER"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
   },
   {
    "cid": "way/1244966987",
-   "name": null,
+   "name": "東京タワー（地図上は名前のない部分）",
    "levels": null,
    "height": 274,
    "major": true,
    "lng": 139.74543929100037,
    "lat": 35.65860820223481,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "TOKYO TOWER"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
   },
   {
    "cid": "way/1244966988",
-   "name": null,
+   "name": "東京タワー（地図上は名前のない部分）",
    "levels": null,
    "height": 301,
    "major": true,
    "lng": 139.74543929100037,
    "lat": 35.65860820223481,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "TOKYO TOWER"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
   },
   {
    "cid": "way/1244966989",
-   "name": null,
+   "name": "東京タワー（地図上は名前のない部分）",
    "levels": null,
    "height": 311,
    "major": true,
    "lng": 139.74543929100037,
    "lat": 35.65860820223481,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "TOKYO TOWER"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
   },
   {
    "cid": "way/1244966990",
-   "name": null,
+   "name": "東京タワー（地図上は名前のない部分）",
    "levels": null,
    "height": 332.6,
    "major": true,
    "lng": 139.7454446554184,
    "lat": 35.658595126386274,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "TOKYO TOWER"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
   },
   {
    "cid": "way/1245143714",
@@ -10253,39 +10308,60 @@
   },
   {
    "cid": "way/1245337009",
-   "name": null,
+   "name": "東京タワー（地図上は名前のない部分）",
    "levels": null,
    "height": 150,
    "major": true,
    "lng": 139.745551943779,
    "lat": 35.65860820223481,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "TOKYO TOWER"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
   },
   {
    "cid": "way/1245337010",
-   "name": null,
+   "name": "東京タワー（地図上は名前のない部分）",
    "levels": null,
    "height": 150,
    "major": true,
    "lng": 139.7454822063446,
    "lat": 35.658643071153755,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "TOKYO TOWER"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
   },
   {
    "cid": "way/1245337011",
-   "name": null,
+   "name": "東京タワー（地図上は名前のない部分）",
    "levels": null,
    "height": 250,
    "major": true,
    "lng": 139.74543929100037,
    "lat": 35.6586212780812,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "TOKYO TOWER"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
   },
   {
    "cid": "way/1250549966",
@@ -11491,15 +11567,22 @@
   },
   {
    "cid": "way/92676034",
-   "name": null,
+   "name": "虎ノ門琴平タワー（地図上は名前なし）",
    "levels": null,
    "height": 115.2,
    "major": true,
    "lng": 139.74827706813812,
    "lat": 35.669713183071444,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "developer": [
+     "三井不動産"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（金刀比羅宮の隣）と高さ115.2mから判断"
   },
   {
    "cid": "way/131836816",
@@ -12326,6 +12409,9 @@
    "roles": {
     "general_contractor": [
      "大成建設"
+    ],
+    "developer": [
+     "三井物産都市開発"
     ]
    },
    "share": null,
@@ -12559,6 +12645,9 @@
    "roles": {
     "general_contractor": [
      "大林組"
+    ],
+    "owner": [
+     "銀泉"
     ]
    },
    "share": null,
@@ -12646,6 +12735,9 @@
    "roles": {
     "general_contractor": [
      "大成建設"
+    ],
+    "developer": [
+     "昭和産業"
     ]
    },
    "share": null,
@@ -12794,6 +12886,9 @@
    "roles": {
     "general_contractor": [
      "大林組"
+    ],
+    "owner": [
+     "東洋海事工業"
     ]
    },
    "share": null,
@@ -15887,6 +15982,12 @@
    "roles": {
     "general_contractor": [
      "清水建設"
+    ],
+    "developer": [
+     "安田不動産"
+    ],
+    "operator": [
+     "安田不動産"
     ]
    },
    "share": null,
@@ -17153,6 +17254,10 @@
    "roles": {
     "general_contractor": [
      "大林組"
+    ],
+    "developer": [
+     "森ビル",
+     "大林新星和不動産"
     ]
    },
    "share": null,

@@ -1,18 +1,18 @@
 {
  "area": "品川駅周辺（半径1km：港南・高輪）",
- "measured_at": "2026-11-08T12:28:22.425Z",
+ "measured_at": "2026-11-08T13:00:01.899Z",
  "all": {
   "buildings": 507,
-  "any": 63,
-  "operator_or_owner": 55,
-  "general_contractor": 40,
+  "any": 64,
+  "operator_or_owner": 60,
+  "general_contractor": 41,
   "checked_unknown": 1
  },
  "major": {
   "buildings": 90,
-  "any": 40,
-  "operator_or_owner": 34,
-  "general_contractor": 36,
+  "any": 41,
+  "operator_or_owner": 39,
+  "general_contractor": 37,
   "checked_unknown": 1
  },
  "rows": [
@@ -29,6 +29,9 @@
      "大成建設",
      "竹中工務店",
      "鹿島建設"
+    ],
+    "developer": [
+     "日本電信電話"
     ]
    },
    "share": null,
@@ -1537,6 +1540,9 @@
    "roles": {
     "general_contractor": [
      "大林組"
+    ],
+    "owner": [
+     "大林新星和不動産"
     ]
    },
    "share": null,
@@ -1963,15 +1969,25 @@
   },
   {
    "cid": "way/172281363",
-   "name": null,
+   "name": "品川プリンスホテル メインタワー（地図上は名前なし）",
    "levels": 39,
    "height": 143,
    "major": true,
    "lng": 139.73646998405457,
    "lat": 35.62799177727452,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "西武鉄道"
+    ],
+    "operator": [
+     "プリンスホテル"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（高輪4-10-30付近）と高さ143m・39階から判断"
   },
   {
    "cid": "way/172281370",
@@ -2309,6 +2325,9 @@
      "大成建設",
      "竹中工務店",
      "鹿島建設"
+    ],
+    "developer": [
+     "日本電信電話"
     ]
    },
    "share": null,
@@ -2327,6 +2346,9 @@
      "大成建設",
      "竹中工務店",
      "鹿島建設"
+    ],
+    "developer": [
+     "日本電信電話"
     ]
    },
    "share": null,

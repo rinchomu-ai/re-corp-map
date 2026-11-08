@@ -1,17 +1,17 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-08T12:25:29.986Z",
+ "measured_at": "2026-11-08T12:59:59.901Z",
  "all": {
   "buildings": 2878,
   "any": 181,
-  "operator_or_owner": 161,
+  "operator_or_owner": 169,
   "general_contractor": 121,
   "checked_unknown": 6
  },
  "major": {
   "buildings": 494,
   "any": 150,
-  "operator_or_owner": 131,
+  "operator_or_owner": 139,
   "general_contractor": 116,
   "checked_unknown": 6
  },
@@ -7611,6 +7611,9 @@
     "general_contractor": [
      "大成建設",
      "大林組"
+    ],
+    "owner": [
+     "東京医科大学"
     ]
    },
    "share": null,
@@ -12732,6 +12735,12 @@
    "roles": {
     "general_contractor": [
      "大林組"
+    ],
+    "owner": [
+     "中村屋"
+    ],
+    "operator": [
+     "三井不動産商業マネジメント"
     ]
    },
    "share": null,
@@ -12975,6 +12984,15 @@
    "roles": {
     "general_contractor": [
      "清水建設"
+    ],
+    "owner": [
+     "朝日生命保険",
+     "三菱UFJ銀行",
+     "富国生命保険",
+     "三信"
+    ],
+    "operator": [
+     "朝日不動産管理"
     ]
    },
    "share": null,
@@ -14139,6 +14157,12 @@
    "roles": {
     "general_contractor": [
      "大成建設"
+    ],
+    "developer": [
+     "みずほ信託銀行"
+    ],
+    "operator": [
+     "平成ビルディング"
     ]
    },
    "share": null,
@@ -22173,6 +22197,9 @@
    "roles": {
     "general_contractor": [
      "大成建設"
+    ],
+    "owner": [
+     "東日本旅客鉄道"
     ]
    },
    "share": null,
@@ -22340,6 +22367,12 @@
     "general_contractor": [
      "日本電設工業",
      "清水建設"
+    ],
+    "developer": [
+     "東日本旅客鉄道"
+    ],
+    "owner": [
+     "みずほ信託銀行"
     ]
    },
    "share": null,
@@ -32286,6 +32319,9 @@
    "roles": {
     "general_contractor": [
      "大成建設"
+    ],
+    "owner": [
+     "新宿区"
     ]
    },
    "share": null,
@@ -34345,6 +34381,12 @@
    "roles": {
     "general_contractor": [
      "戸田建設"
+    ],
+    "developer": [
+     "丸井"
+    ],
+    "operator": [
+     "丸井グループ"
     ]
    },
    "share": null,

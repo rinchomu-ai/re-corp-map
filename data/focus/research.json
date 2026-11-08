@@ -1021,6 +1021,12 @@
      "company": "錢高組",
      "source_url": "https://skyscraperclub.com/?p=19765",
      "note": "JV"
+    },
+    {
+     "role": "operator",
+     "company": "日本橋プラザ",
+     "source_url": "https://nihonbashiplaza.co.jp/company/",
+     "note": "ビル運営（中央区・みずほ信託銀行・三井不動産・東京建物などが出資する第三セクター。土地は中央区）"
     }
    ]
   },
@@ -3133,6 +3139,12 @@
      "company": "大成建設",
      "source_url": "http://www.tatemonokiroku.com/2017/10/blog-post_14.html",
      "note": "虎ノ門1-1-12。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "昭和産業",
+     "source_url": "http://www.tatemonokiroku.com/2017/10/blog-post_14.html",
+     "note": "建築主。2013年竣工"
     }
    ]
   },
@@ -5688,6 +5700,12 @@
      "company": "鹿島建設",
      "source_url": "https://skyscraperclub.com/?p=1214",
      "note": "JV"
+    },
+    {
+     "role": "developer",
+     "company": "日本電信電話",
+     "source_url": "https://ja.wikipedia.org/wiki/NTT%E5%93%81%E5%B7%9DTWINS",
+     "note": "建築主（エヌ・ティ・ティ・データ通信と共同）"
     }
    ]
   },
@@ -5713,6 +5731,12 @@
      "company": "鹿島建設",
      "source_url": "https://skyscraperclub.com/?p=10327",
      "note": "JV"
+    },
+    {
+     "role": "developer",
+     "company": "日本電信電話",
+     "source_url": "https://ja.wikipedia.org/wiki/NTT%E5%93%81%E5%B7%9DTWINS",
+     "note": "建築主"
     }
    ]
   },
@@ -5738,6 +5762,12 @@
      "company": "鹿島建設",
      "source_url": "https://skyscraperclub.com/?p=10328",
      "note": "JV"
+    },
+    {
+     "role": "developer",
+     "company": "日本電信電話",
+     "source_url": "https://ja.wikipedia.org/wiki/NTT%E5%93%81%E5%B7%9DTWINS",
+     "note": "建築主"
     }
    ]
   },
@@ -5927,6 +5957,724 @@
      "company": "三井建設",
      "source_url": "https://www.kokyuchintai.com/outline/3291/",
      "note": "現 三井住友建設。分譲は大京"
+    }
+   ]
+  },
+  "way/313843816": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "JR東日本本社ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://ja.wikipedia.org/wiki/JR%E6%9D%B1%E6%97%A5%E6%9C%AC%E6%9C%AC%E7%A4%BE%E3%83%93%E3%83%AB",
+     "note": "本社屋・建築主（小田急電鉄との共同計画とする資料もあり）"
+    }
+   ]
+  },
+  "way/140910266": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿ファーストウエスト",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "みずほ信託銀行",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E3%83%95%E3%82%A1%E3%83%BC%E3%82%B9%E3%83%88%E3%82%A6%E3%82%A8%E3%82%B9%E3%83%88",
+     "note": "建築主（旧 安田信託銀行）。新宿区の土地信託による事業"
+    },
+    {
+     "role": "operator",
+     "company": "平成ビルディング",
+     "source_url": "https://www.first-west.jp/privacy/index.html",
+     "note": "ビル統括管理会社"
+    }
+   ]
+  },
+  "way/148561779": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "T-LITE",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東洋海事工業",
+     "source_url": "https://www.seibu-la.co.jp/works/202305110937374594.html",
+     "note": "事業者（東洋海事と表記する資料もあり）"
+    }
+   ]
+  },
+  "way/1245122629": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新虎通りCORE",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://www.mori.co.jp/press/release/core_1/",
+     "note": "建築主（大林新星和不動産と共同）"
+    },
+    {
+     "role": "developer",
+     "company": "大林新星和不動産",
+     "source_url": "https://www.mori.co.jp/img/article/171211.pdf",
+     "note": "建築主（森ビルと共同）"
+    }
+   ]
+  },
+  "way/151312111": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "マークライト虎ノ門",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "安田不動産",
+     "source_url": "https://www.yasuda-re.co.jp/property/mark-light-toranomon/",
+     "note": "企画・開発と管理運営（自社の物件ページ）"
+    },
+    {
+     "role": "operator",
+     "company": "安田不動産",
+     "source_url": "https://www.yasuda-re.co.jp/property/mark-light-toranomon/",
+     "note": "管理運営"
+    }
+   ]
+  },
+  "way/145660865": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "銀泉西新橋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "銀泉",
+     "source_url": "https://www.ginsen-gr.co.jp/building/tokyo/nishishinbashi_p/",
+     "note": "建築主・自社のビル一覧に掲載"
+    }
+   ]
+  },
+  "way/741596536": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "三井ガーデンホテル六本木プレミア",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%83%9B%E3%83%86%E3%83%AB%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2",
+     "note": "所有者"
+    },
+    {
+     "role": "operator",
+     "company": "三井不動産ホテルマネジメント",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2020/0115_02/",
+     "note": "ホテル運営"
+    }
+   ]
+  },
+  "way/145660820": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "日本酒造虎ノ門ビル（NS虎ノ門）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井物産都市開発",
+     "source_url": "https://www.taisei.co.jp/works/31721.html",
+     "note": "発注者（建築主）"
+    }
+   ]
+  },
+  "way/149586580": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿マルイ本館（丸井・喜多ビル）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "丸井",
+     "source_url": "https://www.toda.co.jp/works/commercial/commercial_005.html",
+     "note": "発注者（共同事業者あり。個人名は載せない）"
+    },
+    {
+     "role": "operator",
+     "company": "丸井グループ",
+     "source_url": "https://pdf.0101maruigroup.co.jp/pdf/settlement/09_0210/09_0210_1.pdf",
+     "note": "店舗運営"
+    }
+   ]
+  },
+  "way/750019658": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東京医科大学病院",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東京医科大学",
+     "source_url": "https://www.tokyo-med.ac.jp/news/2018/0413_153439001804.html",
+     "note": "建築主（学校法人）。2019年開院"
+    }
+   ]
+  },
+  "way/484695620": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "JR南新宿ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/h30-h30_top_forum-files-h29_jrminamisinjuku",
+     "note": "2017年時点の事業者・所有者"
+    },
+    {
+     "role": "owner",
+     "company": "みずほ信託銀行",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-minami-shinjuku-building",
+     "note": "2022年時点の所有者（JR東日本不動産投資顧問が組成したファンドへ売却後の信託名義）"
+    }
+   ]
+  },
+  "way/116596176": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿エルタワー",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "朝日生命保険",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E3%82%A8%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "区分所有（持分は記載なし）"
+    },
+    {
+     "role": "owner",
+     "company": "三菱UFJ銀行",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E3%82%A8%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "区分所有（旧 三和銀行）"
+    },
+    {
+     "role": "owner",
+     "company": "富国生命保険",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E3%82%A8%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "区分所有（サッポロビールから取得）"
+    },
+    {
+     "role": "owner",
+     "company": "三信",
+     "source_url": "https://www.e-sanshin.co.jp/list_01.html",
+     "note": "区分所有（自社の保有ビル一覧）"
+    },
+    {
+     "role": "operator",
+     "company": "朝日不動産管理",
+     "source_url": "https://eru-tower.net/company/",
+     "note": "管理運営"
+    }
+   ]
+  },
+  "way/55798486": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿中村屋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "中村屋",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2013/0121/",
+     "note": "事業者"
+    },
+    {
+     "role": "operator",
+     "company": "三井不動産商業マネジメント",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2014/0630_01/",
+     "note": "運営管理（三井不動産がマスターリース）"
+    }
+   ]
+  },
+  "way/163562827": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "oak港南品川",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大林新星和不動産",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_2696.html",
+     "note": "発注者・建築主"
+    }
+   ]
+  },
+  "way/137626248": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿区役所本庁舎",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "新宿区",
+     "source_url": "https://www.city.shinjuku.lg.jp/kusei/soumu03_001007.html",
+     "note": "区庁舎（2015年の免震改修の発注者）"
+    }
+   ]
+  },
+  "way/1244966990": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東京タワー（地図上は名前のない部分）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/20900151959.html",
+     "note": "1958年竣工。設計 内藤多仲・日建設計"
+    },
+    {
+     "role": "owner",
+     "company": "TOKYO TOWER",
+     "source_url": "https://www.takenaka.co.jp/solution/asset/project/07/",
+     "note": "旧 日本電波塔"
+    }
+   ],
+   "memo": "位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
+  },
+  "way/1244966989": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東京タワー（地図上は名前のない部分）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/20900151959.html",
+     "note": "1958年竣工。設計 内藤多仲・日建設計"
+    },
+    {
+     "role": "owner",
+     "company": "TOKYO TOWER",
+     "source_url": "https://www.takenaka.co.jp/solution/asset/project/07/",
+     "note": "旧 日本電波塔"
+    }
+   ],
+   "memo": "位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
+  },
+  "way/1244966988": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東京タワー（地図上は名前のない部分）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/20900151959.html",
+     "note": "1958年竣工。設計 内藤多仲・日建設計"
+    },
+    {
+     "role": "owner",
+     "company": "TOKYO TOWER",
+     "source_url": "https://www.takenaka.co.jp/solution/asset/project/07/",
+     "note": "旧 日本電波塔"
+    }
+   ],
+   "memo": "位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
+  },
+  "way/1244966987": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東京タワー（地図上は名前のない部分）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/20900151959.html",
+     "note": "1958年竣工。設計 内藤多仲・日建設計"
+    },
+    {
+     "role": "owner",
+     "company": "TOKYO TOWER",
+     "source_url": "https://www.takenaka.co.jp/solution/asset/project/07/",
+     "note": "旧 日本電波塔"
+    }
+   ],
+   "memo": "位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
+  },
+  "way/1244966985": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東京タワー（地図上は名前のない部分）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/20900151959.html",
+     "note": "1958年竣工。設計 内藤多仲・日建設計"
+    },
+    {
+     "role": "owner",
+     "company": "TOKYO TOWER",
+     "source_url": "https://www.takenaka.co.jp/solution/asset/project/07/",
+     "note": "旧 日本電波塔"
+    }
+   ],
+   "memo": "位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
+  },
+  "way/1245337011": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東京タワー（地図上は名前のない部分）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/20900151959.html",
+     "note": "1958年竣工。設計 内藤多仲・日建設計"
+    },
+    {
+     "role": "owner",
+     "company": "TOKYO TOWER",
+     "source_url": "https://www.takenaka.co.jp/solution/asset/project/07/",
+     "note": "旧 日本電波塔"
+    }
+   ],
+   "memo": "位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
+  },
+  "way/1244966979": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東京タワー（地図上は名前のない部分）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/20900151959.html",
+     "note": "1958年竣工。設計 内藤多仲・日建設計"
+    },
+    {
+     "role": "owner",
+     "company": "TOKYO TOWER",
+     "source_url": "https://www.takenaka.co.jp/solution/asset/project/07/",
+     "note": "旧 日本電波塔"
+    }
+   ],
+   "memo": "位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
+  },
+  "way/1244966986": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東京タワー（地図上は名前のない部分）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/20900151959.html",
+     "note": "1958年竣工。設計 内藤多仲・日建設計"
+    },
+    {
+     "role": "owner",
+     "company": "TOKYO TOWER",
+     "source_url": "https://www.takenaka.co.jp/solution/asset/project/07/",
+     "note": "旧 日本電波塔"
+    }
+   ],
+   "memo": "位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
+  },
+  "way/1245337009": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東京タワー（地図上は名前のない部分）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/20900151959.html",
+     "note": "1958年竣工。設計 内藤多仲・日建設計"
+    },
+    {
+     "role": "owner",
+     "company": "TOKYO TOWER",
+     "source_url": "https://www.takenaka.co.jp/solution/asset/project/07/",
+     "note": "旧 日本電波塔"
+    }
+   ],
+   "memo": "位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
+  },
+  "way/1245337010": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東京タワー（地図上は名前のない部分）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/20900151959.html",
+     "note": "1958年竣工。設計 内藤多仲・日建設計"
+    },
+    {
+     "role": "owner",
+     "company": "TOKYO TOWER",
+     "source_url": "https://www.takenaka.co.jp/solution/asset/project/07/",
+     "note": "旧 日本電波塔"
+    }
+   ],
+   "memo": "位置（芝公園4丁目、高さ最大332.6m）から東京タワーと判断"
+  },
+  "way/172281363": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "品川プリンスホテル メインタワー（地図上は名前なし）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyscraperclub.com/?p=1344",
+     "note": "設計施工。1994年開業"
+    },
+    {
+     "role": "owner",
+     "company": "西武鉄道",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/tokyo/tokyo-138sina-puri.htm",
+     "note": "建築主"
+    },
+    {
+     "role": "operator",
+     "company": "プリンスホテル",
+     "source_url": "https://www.nikkei.com/article/DGXZQOUC137DE0T11C25A1000000/",
+     "note": "ホテル運営（西武ホールディングス）"
+    }
+   ],
+   "memo": "位置（高輪4-10-30付近）と高さ143m・39階から判断"
+  },
+  "way/92676034": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "虎ノ門琴平タワー（地図上は名前なし）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2004/1125/",
+     "note": "大成・間・白石建設共同企業体。2004年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2004/1125/",
+     "note": "事業者（金刀比羅宮との共同事業）"
+    }
+   ],
+   "memo": "位置（金刀比羅宮の隣）と高さ115.2mから判断"
+  },
+  "way/139107563": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "パークアクシス渋谷桜丘SOUTH",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.mitsui-chintai.co.jp/resident/original/pax_shibuyasakura/outline/",
+     "note": "設計施工。2006年竣工"
+    },
+    {
+     "role": "operator",
+     "company": "三井不動産レジデンシャルリース",
+     "source_url": "https://www.mitsui-chintai.co.jp/resident/original/pax_shibuyasakura/outline/",
+     "note": "賃貸運営"
+    }
+   ]
+  },
+  "way/139107565": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "パークアクシス渋谷桜丘WEST",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.mitsui-chintai.co.jp/resident/original/pax_shibuyasakura/outline/",
+     "note": "設計施工"
+    },
+    {
+     "role": "operator",
+     "company": "三井不動産レジデンシャルリース",
+     "source_url": "https://www.mitsui-chintai.co.jp/resident/original/pax_shibuyasakura/outline/",
+     "note": "賃貸運営"
+    }
+   ]
+  },
+  "way/136396938": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋谷スクエアA",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://office.tokyu-land.co.jp/bldg/shibuya_square_a/",
+     "note": "設計 日建設計。2004年竣工"
+    },
+    {
+     "role": "operator",
+     "company": "東急不動産",
+     "source_url": "https://office.tokyu-land.co.jp/bldg/shibuya_square_a/",
+     "note": "自社オフィス一覧に掲載"
+    }
+   ]
+  },
+  "way/136397700": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋谷道玄坂東急ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://office.tokyu-land.co.jp/bldg/dogenzaka/",
+     "note": "1983年竣工"
+    },
+    {
+     "role": "operator",
+     "company": "東急不動産",
+     "source_url": "https://office.tokyu-land.co.jp/bldg/dogenzaka/",
+     "note": "自社オフィス一覧に掲載"
+    }
+   ]
+  },
+  "way/140641674": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "Daiwa渋谷スクエア（旧 グラスシティ渋谷）",
+   "relations": []
+  },
+  "way/120105804": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "渋谷東映プラザ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東映",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7TOEI",
+     "note": "東映の映画館跡地に建設（1993年）"
+    }
+   ]
+  },
+  "way/136398535": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋谷三菱ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.chitosenet.co.jp/corporation/buildings/shibuya/",
+     "note": "1969年竣工（出典はこの1件のみ）"
+    },
+    {
+     "role": "owner",
+     "company": "千歳コーポレーション",
+     "source_url": "https://www.chitosenet.co.jp/corporation/buildings/shibuya/",
+     "note": "自社のビル一覧に掲載"
+    }
+   ]
+  },
+  "way/123592008": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋谷第一生命ビルディング",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日本建設",
+     "source_url": "https://www.dai-ichi-building.co.jp/building/400",
+     "note": "1979年竣工"
+    },
+    {
+     "role": "operator",
+     "company": "第一ビルディング",
+     "source_url": "https://www.dai-ichi-building.co.jp/building/400",
+     "note": "管理物件"
+    }
+   ]
+  },
+  "way/120105796": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "渋谷東京海上日動ビル",
+   "relations": []
+  },
+  "way/140641774": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "養命酒ビル（養命酒製造本社ビル）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "養命酒製造",
+     "source_url": "https://www.yamashitasekkei.co.jp/project/yomeishuheadoffice/",
+     "note": "本社ビル。設計 山下設計。1989年竣工"
+    }
+   ]
+  },
+  "way/141294014": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "PMO渋谷Ⅱ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_off_202008_PMOshibuya.html",
+     "note": "発注者 野村不動産。2020年竣工"
+    }
+   ]
+  },
+  "way/136692161": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ヒューマックスパビリオン渋谷公園通り",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://bb-building.net/tokyo/deta/546.html",
+     "note": "1992年竣工（出典はこの1件のみ）"
+    },
+    {
+     "role": "owner",
+     "company": "ヒューマックス",
+     "source_url": "https://www.humax.co.jp/facility_p_shibuya_park/",
+     "note": "施主・自社施設"
+    }
+   ]
+  },
+  "way/138589852": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋谷東口ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.t-build.com/property/shibuya-higashiguchi/",
+     "note": "東急建設・清水建設の共同企業体。1980年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.t-build.com/property/shibuya-higashiguchi/",
+     "note": "JV"
     }
    ]
   }

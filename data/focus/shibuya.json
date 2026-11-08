@@ -1,19 +1,19 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-08T11:56:36.787Z",
+ "measured_at": "2026-11-08T12:59:57.879Z",
  "all": {
   "buildings": 1742,
-  "any": 110,
-  "operator_or_owner": 106,
-  "general_contractor": 62,
-  "checked_unknown": 2
+  "any": 118,
+  "operator_or_owner": 113,
+  "general_contractor": 71,
+  "checked_unknown": 3
  },
  "major": {
   "buildings": 316,
-  "any": 74,
-  "operator_or_owner": 74,
-  "general_contractor": 54,
-  "checked_unknown": 2
+  "any": 82,
+  "operator_or_owner": 81,
+  "general_contractor": 63,
+  "checked_unknown": 3
  },
  "rows": [
   {
@@ -357,7 +357,7 @@
    "lat": 35.660478026530406,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/120105799",
@@ -391,9 +391,13 @@
    "major": true,
    "lng": 139.70177829265594,
    "lat": 35.660046532502086,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "東映"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/120105807",
@@ -731,7 +735,14 @@
    "major": true,
    "lng": 139.69943404197693,
    "lat": 35.65726137858927,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "operator": [
+     "東急不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -815,7 +826,14 @@
    "major": true,
    "lng": 139.69832360744476,
    "lat": 35.657069596028514,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "operator": [
+     "東急不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -1007,7 +1025,14 @@
    "major": true,
    "lng": 139.69961643218994,
    "lat": 35.658185415381084,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "東急建設"
+    ],
+    "owner": [
+     "千歳コーポレーション"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4223,7 +4248,14 @@
    "major": true,
    "lng": 139.70007240772247,
    "lat": 35.66120153653721,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "熊谷組"
+    ],
+    "owner": [
+     "ヒューマックス"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -11219,7 +11251,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/140641675",
@@ -11469,9 +11501,13 @@
    "major": true,
    "lng": 139.69428420066833,
    "lat": 35.654572021992806,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "養命酒製造"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/140641776",
@@ -13405,7 +13441,14 @@
    "major": true,
    "lng": 139.7040957212448,
    "lat": 35.657710322328235,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "日本建設"
+    ],
+    "operator": [
+     "第一ビルディング"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -13717,7 +13760,12 @@
    "major": true,
    "lng": 139.70383822917938,
    "lat": 35.658669222832984,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "東急建設",
+     "清水建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -17386,6 +17434,9 @@
     ],
     "developer": [
      "野村不動産"
+    ],
+    "general_contractor": [
+     "清水建設"
     ]
    },
    "share": null,
@@ -19374,6 +19425,12 @@
    "roles": {
     "developer": [
      "三井不動産レジデンシャル"
+    ],
+    "general_contractor": [
+     "熊谷組"
+    ],
+    "operator": [
+     "三井不動産レジデンシャルリース"
     ]
    },
    "share": null,
@@ -19390,6 +19447,12 @@
    "roles": {
     "developer": [
      "三井不動産レジデンシャル"
+    ],
+    "general_contractor": [
+     "熊谷組"
+    ],
+    "operator": [
+     "三井不動産レジデンシャルリース"
     ]
    },
    "share": null,
