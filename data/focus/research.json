@@ -3203,6 +3203,38 @@
      "note": "管理物件"
     }
    ]
+  },
+  "way/145660885": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "虎ノ門ダイビル（虎ノ門ダイビルウエスト・商船三井ビルディング）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.daibiru.co.jp/properties/office/toranomon_west/",
+     "note": "鹿島建設・三井建設JV。1979年竣工（2009年改修は鹿島建設）。地図の建物はWikidataの「虎ノ門ダイビル」と一致"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://www.daibiru.co.jp/properties/office/toranomon_west/",
+     "note": "JV。現 三井住友建設"
+    }
+   ]
+  },
+  "way/297862717": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ACN京橋ビル（旧 55-1京橋ビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "リンクス・ビルド",
+     "source_url": "https://www.take-office.co.jp/detail/13102070387.html",
+     "note": "物件詳細の施工会社欄。2015年竣工（出典は仲介サイト1件、ユーザー確認済み）"
+    }
+   ]
   }
  }
 }

@@ -1,18 +1,18 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-08T11:49:10.665Z",
+ "measured_at": "2026-11-08T11:52:27.011Z",
  "all": {
   "buildings": 1362,
   "any": 165,
   "operator_or_owner": 149,
-  "general_contractor": 85,
+  "general_contractor": 86,
   "checked_unknown": 1
  },
  "major": {
   "buildings": 218,
   "any": 98,
   "operator_or_owner": 88,
-  "general_contractor": 66,
+  "general_contractor": 67,
   "checked_unknown": 1
  },
  "rows": [
@@ -12705,6 +12705,10 @@
     ],
     "developer": [
      "ダイビル"
+    ],
+    "general_contractor": [
+     "鹿島建設",
+     "三井建設"
     ]
    },
    "share": null,

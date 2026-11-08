@@ -1,18 +1,18 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-08T11:49:08.247Z",
+ "measured_at": "2026-11-08T11:52:24.686Z",
  "all": {
   "buildings": 857,
-  "any": 178,
+  "any": 179,
   "operator_or_owner": 168,
-  "general_contractor": 131,
+  "general_contractor": 132,
   "checked_unknown": 1
  },
  "major": {
   "buildings": 194,
-  "any": 110,
+  "any": 111,
   "operator_or_owner": 106,
-  "general_contractor": 97,
+  "general_contractor": 98,
   "checked_unknown": 1
  },
  "rows": [
@@ -9231,7 +9231,11 @@
    "major": true,
    "lng": 139.77137625217438,
    "lat": 35.67592746288633,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "リンクス・ビルド"
+    ]
+   },
    "share": null,
    "note": null
   },
