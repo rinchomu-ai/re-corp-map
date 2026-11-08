@@ -1,18 +1,18 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-08T15:07:08.339Z",
+ "measured_at": "2026-11-08T15:11:13.334Z",
  "all": {
   "buildings": 1742,
-  "any": 136,
-  "operator_or_owner": 125,
-  "general_contractor": 88,
+  "any": 137,
+  "operator_or_owner": 126,
+  "general_contractor": 89,
   "checked_unknown": 9
  },
  "major": {
   "buildings": 316,
-  "any": 100,
-  "operator_or_owner": 93,
-  "general_contractor": 80,
+  "any": 101,
+  "operator_or_owner": 94,
+  "general_contractor": 81,
   "checked_unknown": 9
  },
  "rows": [
@@ -21512,15 +21512,22 @@
   },
   {
    "cid": "way/904666532",
-   "name": null,
+   "name": "SANKYO東京本社ビル（別の部分）",
    "levels": 12,
    "height": 51,
    "major": true,
    "lng": 139.7039133310318,
    "lat": 35.655958119846204,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "owner": [
+     "SANKYO"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。OSMの周辺情報でSANKYO本社の建物の一部と判断"
   },
   {
    "cid": "way/904666549",

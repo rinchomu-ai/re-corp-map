@@ -1,19 +1,19 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-08T15:07:04.008Z",
+ "measured_at": "2026-11-08T15:11:09.194Z",
  "all": {
   "buildings": 857,
-  "any": 189,
-  "operator_or_owner": 178,
-  "general_contractor": 144,
-  "checked_unknown": 11
+  "any": 195,
+  "operator_or_owner": 184,
+  "general_contractor": 151,
+  "checked_unknown": 13
  },
  "major": {
   "buildings": 194,
-  "any": 121,
-  "operator_or_owner": 116,
-  "general_contractor": 110,
-  "checked_unknown": 11
+  "any": 127,
+  "operator_or_owner": 122,
+  "general_contractor": 117,
+  "checked_unknown": 13
  },
  "rows": [
   {
@@ -414,6 +414,9 @@
     ],
     "operator": [
      "三菱地所"
+    ],
+    "general_contractor": [
+     "清水建設"
     ]
    },
    "share": null,
@@ -996,6 +999,9 @@
     ],
     "operator": [
      "三菱地所"
+    ],
+    "general_contractor": [
+     "大林組"
     ]
    },
    "share": null,
@@ -2480,11 +2486,15 @@
    "lat": 35.68419789258324,
    "roles": {
     "owner": [
-     "三菱地所"
+     "三菱地所",
+     "全国銀行協会"
     ],
     "developer": [
      "三菱地所",
      "全国銀行協会"
+    ],
+    "general_contractor": [
+     "大林組"
     ]
    },
    "share": null,
@@ -3998,7 +4008,14 @@
    "major": true,
    "lng": 139.76997077465057,
    "lat": 35.67731319002151,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "明治屋"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6353,7 +6370,14 @@
    "major": true,
    "lng": 139.77296948432922,
    "lat": 35.67910849882931,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "小俣組"
+    ],
+    "owner": [
+     "中央土地"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -7771,9 +7795,13 @@
    "major": true,
    "lng": 139.77301239967346,
    "lat": 35.681988752119764,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "東京凮月堂"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/187797591",
@@ -8258,7 +8286,14 @@
    "major": true,
    "lng": 139.7714138031006,
    "lat": 35.68098655777667,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "operator": [
+     "東京建物"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8421,9 +8456,13 @@
    "major": true,
    "lng": 139.771488904953,
    "lat": 35.67982748253453,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "スターツコーポレーション"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/187797927",
@@ -9189,7 +9228,14 @@
    "major": true,
    "lng": 139.76866722106934,
    "lat": 35.689269533933945,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "いちごオフィスリート投資法人"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -10558,7 +10604,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/693666246",
@@ -11511,7 +11557,7 @@
    "lat": 35.674659370744706,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/187797912",
@@ -11547,7 +11593,7 @@
    "lat": 35.67345226775426,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/195551681",

@@ -1,19 +1,19 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-08T15:07:06.144Z",
+ "measured_at": "2026-11-08T15:11:11.251Z",
  "all": {
   "buildings": 1362,
   "any": 195,
   "operator_or_owner": 181,
   "general_contractor": 136,
-  "checked_unknown": 5
+  "checked_unknown": 6
  },
  "major": {
   "buildings": 218,
   "any": 128,
   "operator_or_owner": 120,
   "general_contractor": 117,
-  "checked_unknown": 5
+  "checked_unknown": 6
  },
  "rows": [
   {
@@ -16310,7 +16310,7 @@
   },
   {
    "cid": "way/151312155",
-   "name": null,
+   "name": "西新橋エクセルアネックス",
    "levels": 14,
    "height": null,
    "major": true,
@@ -16318,7 +16318,7 @@
    "lat": 35.667573371665206,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/151312156",

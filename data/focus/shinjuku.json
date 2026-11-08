@@ -1,18 +1,18 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-08T15:07:10.544Z",
+ "measured_at": "2026-11-08T15:11:15.440Z",
  "all": {
   "buildings": 2878,
-  "any": 195,
-  "operator_or_owner": 177,
-  "general_contractor": 131,
+  "any": 198,
+  "operator_or_owner": 179,
+  "general_contractor": 134,
   "checked_unknown": 12
  },
  "major": {
   "buildings": 494,
-  "any": 164,
-  "operator_or_owner": 147,
-  "general_contractor": 126,
+  "any": 167,
+  "operator_or_owner": 149,
+  "general_contractor": 129,
   "checked_unknown": 12
  },
  "rows": [
@@ -4326,15 +4326,19 @@
   },
   {
    "cid": "way/158475597",
-   "name": null,
+   "name": "ガリシア新宿North",
    "levels": 13,
    "height": null,
    "major": true,
    "lng": 139.69520151615143,
    "lat": 35.70100627123991,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "植木組"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。OSMの周辺情報で判断"
   },
   {
    "cid": "way/158475599",
@@ -34255,15 +34259,22 @@
   },
   {
    "cid": "way/138522676",
-   "name": null,
+   "name": "リンクスクエア新宿（低層部）",
    "levels": 10,
    "height": 47.5,
    "major": true,
    "lng": 139.70274925231934,
    "lat": 35.686607398136296,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "developer": [
+     "三菱地所"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。OSMの周辺情報でリンクスクエア新宿の建物内と判断（地図では名前のない部分）"
   },
   {
    "cid": "way/138522680",
@@ -35242,15 +35253,22 @@
   },
   {
    "cid": "way/153182972",
-   "name": null,
+   "name": "リンクスクエア新宿（中層部）",
    "levels": 12,
    "height": 63.6,
    "major": true,
    "lng": 139.70274925231934,
    "lat": 35.68580133295048,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "developer": [
+     "三菱地所"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。OSMの周辺情報でリンクスクエア新宿の建物内と判断（地図では名前のない部分）"
   },
   {
    "cid": "way/153183106",

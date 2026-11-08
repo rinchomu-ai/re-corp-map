@@ -8656,6 +8656,269 @@
      "note": "1983年竣工。分譲は初穂"
     }
    ]
+  },
+  "way/904666532": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "SANKYO東京本社ビル（別の部分）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyscraperclub.com/?p=9969",
+     "note": "大林・新日鐵・不動・長谷工共同企業体。1998年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "SANKYO",
+     "source_url": "https://plantec.co.jp/project/sankyo-tokyo/",
+     "note": "本社ビル"
+    }
+   ],
+   "memo": "OSMの周辺情報でSANKYO本社の建物の一部と判断"
+  },
+  "way/138522676": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "リンクスクエア新宿（低層部）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_2403.html",
+     "note": "2019年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://www.nikkei.com/article/DGXLRSP517400_W9A820C1000000/",
+     "note": "建築主（日本製粉・ジャパンリアルエステイト投資法人と共同）"
+    }
+   ],
+   "memo": "OSMの周辺情報でリンクスクエア新宿の建物内と判断（地図では名前のない部分）"
+  },
+  "way/153182972": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "リンクスクエア新宿（中層部）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_2403.html",
+     "note": "2019年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://www.nikkei.com/article/DGXLRSP517400_W9A820C1000000/",
+     "note": "建築主（日本製粉・ジャパンリアルエステイト投資法人と共同）"
+    }
+   ],
+   "memo": "OSMの周辺情報でリンクスクエア新宿の建物内と判断（地図では名前のない部分）"
+  },
+  "way/151312155": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "西新橋エクセルアネックス",
+   "relations": []
+  },
+  "way/158475597": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ガリシア新宿North",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "植木組",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000805539/",
+     "note": "北新宿1丁目"
+    }
+   ],
+   "memo": "OSMの周辺情報で判断"
+  },
+  "way/187797884": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "NTA日本橋ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://office.tatemono.com/list/detail/124",
+     "note": "設計 環設計事務所。1991年竣工"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://office.tatemono.com/list/detail/124",
+     "note": "自社オフィス一覧に掲載"
+    }
+   ]
+  },
+  "way/693666242": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "PMO日本橋二丁目",
+   "relations": []
+  },
+  "way/231716177": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "いちご内神田ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.ichigo-office.co.jp/portfolio/O-12.html",
+     "note": "設計 福井健二設計工房。1989年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "いちごオフィスリート投資法人",
+     "source_url": "https://www.ichigo-office.co.jp/portfolio/O-12.html",
+     "note": "2011年取得（ポートフォリオに掲載）"
+    }
+   ]
+  },
+  "way/145412759": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "明治屋京橋ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "http://chuta.cocolog-nifty.com/arch/2016/10/post-98ab.html",
+     "note": "1933年竣工。設計 曾禰中條建築事務所（出典は個人ブログのみ）"
+    },
+    {
+     "role": "owner",
+     "company": "明治屋",
+     "source_url": "https://www.city.chuo.lg.jp/a0052/bunkakankou/rekishi/bunkazai/shiteibunkazai/meijiyakyobashi.html",
+     "note": "区の指定文化財"
+    }
+   ]
+  },
+  "way/187797590": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "東京風月堂日本橋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東京凮月堂",
+     "source_url": "https://news.nissyoku.co.jp/news/nss-8042-0050",
+     "note": "自社ビル（店舗）"
+    }
+   ]
+  },
+  "way/91264839": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新日石ビルヂング",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://bb-building.net/tokyo/deta/203.html",
+     "note": "1981年竣工（出典はこの1件のみ）"
+    }
+   ]
+  },
+  "way/187797925": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "GINZA ONE BUILDING（旧 ホーメスト木箱銀座ビル）",
+   "relations": []
+  },
+  "way/187797901": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "京橋第二有楽ビル",
+   "relations": []
+  },
+  "way/187797924": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "スターツ八重洲中央ビル（旧 中将湯ビル）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "スターツコーポレーション",
+     "source_url": "https://www.starts.co.jp/company/outline/",
+     "note": "本社ビル"
+    }
+   ]
+  },
+  "way/145394389": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "丸の内二丁目ビル（旧 三菱重工ビルヂング）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/tokyo/deta/1514.html",
+     "note": "「大林組など」と記載。1964年竣工（出典はこの1件のみ）"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://bb-building.net/tokyo/deta/1514.html",
+     "note": "建築主（三菱商事と共同）"
+    }
+   ]
+  },
+  "way/878611927": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "銀行会館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_2505.html",
+     "note": "みずほ丸の内タワー・銀行会館・丸の内テラス：大林・大成・清水建設共同企業体。2020年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "全国銀行協会",
+     "source_url": "https://www.mizuho-fg.co.jp/release/20201106_2release_jp.html",
+     "note": "みずほFG・三菱地所との3者共同事業"
+    }
+   ]
+  },
+  "way/187643861": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "八重洲中央ビル（第18中央ビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "小俣組",
+     "source_url": "https://chuotochi.co.jp/searchbuilding/yaesuchuo/",
+     "note": "1976年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "中央土地",
+     "source_url": "https://chuotochi.co.jp/searchbuilding/yaesuchuo/",
+     "note": "自社ビル一覧に掲載"
+    }
+   ]
   }
  }
 }
