@@ -9684,6 +9684,72 @@
     }
    ],
    "memo": "OSMの周辺情報でノア渋谷と判断"
+  },
+  "way/153133398": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新四curumuビル（旧 アーバン新宿ビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://www.utkk.co.jp/rental-building/curumu/",
+     "note": "2012年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "大和証券オフィス投資法人",
+     "source_url": "http://www.tatemonokiroku.com/2013/07/curumu.html",
+     "note": "所有者（建築主はセコムホームライフ）"
+    }
+   ]
+  },
+  "way/158191353": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "コイトビル",
+   "relations": []
+  },
+  "way/157660752": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "廣川ビル",
+   "relations": []
+  },
+  "way/140910270": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "西新宿髙木ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "髙木ビル",
+     "source_url": "https://t-bldg.jp/portfolio/2021/04/19/27/",
+     "note": "貸主（自社のビル一覧に掲載）"
+    }
+   ]
+  },
+  "way/152815113": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "114BLDG.",
+   "relations": []
+  },
+  "way/153147913": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ミツワバイナリー",
+   "relations": []
   }
  }
 }

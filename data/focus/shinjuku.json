@@ -1,19 +1,19 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-08T15:37:35.133Z",
+ "measured_at": "2026-11-08T15:38:48.367Z",
  "all": {
   "buildings": 2878,
-  "any": 206,
-  "operator_or_owner": 184,
-  "general_contractor": 142,
-  "checked_unknown": 22
+  "any": 207,
+  "operator_or_owner": 185,
+  "general_contractor": 143,
+  "checked_unknown": 26
  },
  "major": {
   "buildings": 494,
-  "any": 173,
-  "operator_or_owner": 152,
-  "general_contractor": 135,
-  "checked_unknown": 22
+  "any": 174,
+  "operator_or_owner": 153,
+  "general_contractor": 136,
+  "checked_unknown": 26
  },
  "rows": [
   {
@@ -3580,7 +3580,7 @@
    "lat": 35.69383547814271,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/158191382",
@@ -14274,9 +14274,13 @@
    "major": true,
    "lng": 139.69614565372467,
    "lat": 35.688136721049126,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "髙木ビル"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/140910273",
@@ -14981,7 +14985,7 @@
    "lat": 35.68930438945991,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/153132927",
@@ -15156,7 +15160,7 @@
    "lat": 35.685557333234364,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/153147914",
@@ -16861,7 +16865,7 @@
    "lat": 35.687435240389895,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/157660755",
@@ -35222,6 +35226,9 @@
    "roles": {
     "owner": [
      "大和証券オフィス投資法人"
+    ],
+    "general_contractor": [
+     "淺沼組"
     ]
    },
    "share": null,
