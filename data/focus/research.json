@@ -4070,11 +4070,27 @@
   },
   "way/380472357": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
-   "name": "文化学園大学 A館",
+   "unknown": [],
+   "name": "文化学園 A館",
    "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://skyscraperclub.com/?p=13015",
+     "note": "文化学園A・B・C館：フジタ・淺沼・鹿島建設共同企業体。1998年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://skyscraperclub.com/?p=13015",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=13015",
+     "note": "JV"
+    },
     {
      "role": "owner",
      "company": "文化学園",
@@ -4790,6 +4806,425 @@
      "company": "ヒューリック",
      "source_url": "https://www.hulic.co.jp/business/rent/commercial/296",
      "note": "自社の商業施設一覧に掲載"
+    }
+   ]
+  },
+  "way/153155972": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "文化学園 B館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://skyscraperclub.com/?p=13015",
+     "note": "文化学園A・B・C館：フジタ・淺沼・鹿島建設共同企業体。1998年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://skyscraperclub.com/?p=13015",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=13015",
+     "note": "JV"
+    },
+    {
+     "role": "owner",
+     "company": "文化学園",
+     "source_url": "https://www.bunka.ac.jp/access/",
+     "note": "新宿キャンパスの校舎"
+    }
+   ]
+  },
+  "way/380472358": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "文化学園 C館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://skyscraperclub.com/?p=13015",
+     "note": "文化学園A・B・C館：フジタ・淺沼・鹿島建設共同企業体。1998年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://skyscraperclub.com/?p=13015",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=13015",
+     "note": "JV"
+    },
+    {
+     "role": "owner",
+     "company": "文化学園",
+     "source_url": "https://www.bunka.ac.jp/access/",
+     "note": "新宿キャンパスの校舎"
+    }
+   ]
+  },
+  "way/202054448": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "クレベール西新宿フォレストマンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "工新建設",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0074208/",
+     "note": "1985年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "富士エステート",
+     "source_url": "https://mansion-market.com/mansions/detail/15322",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/230610532": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "PMO西新宿",
+   "relations": []
+  },
+  "way/157958433": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿セントビラ永谷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "間組",
+     "source_url": "https://www.mec-h.com/mansion/detail/D54X31014",
+     "note": "現 安藤ハザマ。1980年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "永谷商事",
+     "source_url": "https://www.mec-h.com/mansion/detail/D54X31014",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/851946622": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "メインステージ西新宿Ⅱ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "松井建設",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000072939/",
+     "note": "2011年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "青山メインランド",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000072939/",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "relation/2118358": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ストーク新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "積水ハウス",
+     "source_url": "https://www.ohkuraya.co.jp/library/mansion/58204.html",
+     "note": "積水ハウス・フジタ工業。1979年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://www.ohkuraya.co.jp/library/mansion/58204.html",
+     "note": "旧 フジタ工業"
+    }
+   ]
+  },
+  "way/158204780": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "エスコート西新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日特建設",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000047114/",
+     "note": "2001年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "松栄建設",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000047114/",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/584176441": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ドミール北新宿Ⅱ",
+   "relations": []
+  },
+  "relation/2114146": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "東建ニューハイツ西新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ebisu-sales.com/mansion/%E5%A3%B2%E8%B2%B7/6969/",
+     "note": "大成建設・小田急建設（東建ニューハイツ西新宿工事共同企業体）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "小田急建設",
+     "source_url": "https://ebisu-sales.com/mansion/%E5%A3%B2%E8%B2%B7/6969/",
+     "note": "JV"
+    },
+    {
+     "role": "developer",
+     "company": "東建住宅サービス",
+     "source_url": "https://ebisu-sales.com/mansion/%E5%A3%B2%E8%B2%B7/6969/",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/136938194": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ラウンドクロス西新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東洋建設",
+     "source_url": "https://www.take-office.co.jp/detail/13104010098.html",
+     "note": "1999年竣工（出典は仲介サイト）"
+    }
+   ]
+  },
+  "way/140910273": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "オリックス不動産西新宿ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.orixjreit.com/file/portfolio_files-74238c5dd965a91d091f2823c7ffe303c38b05fd.pdf",
+     "note": "設計も鹿島建設。2007年竣工（オリックス不動産投資法人の取得資料）"
+    }
+   ]
+  },
+  "way/140910269": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "西新宿室町ビル（旧 新宿ホウライビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1301.html",
+     "note": "三井住友建設・鹿島建設の共同事業体と記載（1977年竣工。出典はこの1件のみ）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1301.html",
+     "note": "JV（出典はこの1件のみ）"
+    },
+    {
+     "role": "owner",
+     "company": "室町建物",
+     "source_url": "https://tm.muromachi.jp/estate/kanto/shinjuku_horai_building/",
+     "note": "自社の物件一覧に掲載"
+    }
+   ]
+  },
+  "way/153155906": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "KDX新宿ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://kenedix-pm.com/building/shinjuku/A066.html",
+     "note": "大成・淺沼建設共同企業体。1993年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://kenedix-pm.com/building/shinjuku/A066.html",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/157656387": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "山手新宿ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://tfc-office.jp/column/landmark-column-40/",
+     "note": "2017年竣工（出典はこの1件のみ）"
+    }
+   ]
+  },
+  "way/199584180": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "メインステージ西新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000083501/",
+     "note": "西新宿6丁目の物件（4丁目のⅡとは別）"
+    }
+   ]
+  },
+  "way/153132932": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "IDC大塚家具 新宿ショールーム（旧 三越新宿南館）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三越",
+     "source_url": "https://bb-building.net/tokyo/deta/097.html",
+     "note": "建築主。1991年竣工"
+    }
+   ]
+  },
+  "way/153133071": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "京王新宿追分第二ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "京王電鉄",
+     "source_url": "https://earthdesign-lab.com/project/%E4%BA%AC%E7%8E%8B%E6%96%B0%E5%AE%BF%E8%BF%BD%E5%88%86%E7%AC%AC%E4%BA%8C%E3%83%93%E3%83%AB/",
+     "note": "京王グループのビル（1969年竣工）"
+    }
+   ]
+  },
+  "way/153182188": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "グランスイート代々木",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://mansion.odakyu-chukai.com/mansion/19194.html",
+     "note": "設計施工。2006年竣工"
+    }
+   ]
+  },
+  "way/306095931": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿グランドプラザ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/Shinjuku_Grand_Tower.pdf",
+     "note": "西新宿八丁目成子地区再開発：大成・鴻池建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/Shinjuku_Grand_Tower.pdf",
+     "note": "JV"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://library.smtrc.jp/mansion/195635.html",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/1475110559": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿オカダヤTFビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.decn.co.jp/?p=172124",
+     "note": "設計施工。2025年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "オカダヤアークス",
+     "source_url": "https://skyscrapers-and-urbandevelopment.com/page-256/page-41114/page-4569/page-7638/",
+     "note": "建築主（東和不動産と共同）"
+    },
+    {
+     "role": "owner",
+     "company": "東和不動産",
+     "source_url": "https://skyscrapers-and-urbandevelopment.com/page-256/page-41114/page-4569/page-7638/",
+     "note": "建築主（オカダヤアークスと共同）"
+    }
+   ]
+  },
+  "way/136938196": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "日本生命新宿西口ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/tokyo/deta/1910.html",
+     "note": "1980年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "日本生命保険",
+     "source_url": "https://bb-building.net/tokyo/deta/1910.html",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/157137221": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "Daiwa西新宿ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.avina-system.com/system/servlet/citystyle.user.Detail?code=00000017841",
+     "note": "設計施工。1991年竣工"
     }
    ]
   }

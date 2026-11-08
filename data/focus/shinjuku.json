@@ -1,19 +1,19 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-08T12:18:24.153Z",
+ "measured_at": "2026-11-08T12:20:58.596Z",
  "all": {
   "buildings": 2878,
-  "any": 157,
-  "operator_or_owner": 140,
-  "general_contractor": 93,
-  "checked_unknown": 1
+  "any": 173,
+  "operator_or_owner": 153,
+  "general_contractor": 113,
+  "checked_unknown": 2
  },
  "major": {
   "buildings": 494,
-  "any": 126,
-  "operator_or_owner": 110,
-  "general_contractor": 88,
-  "checked_unknown": 1
+  "any": 142,
+  "operator_or_owner": 123,
+  "general_contractor": 108,
+  "checked_unknown": 2
  },
  "rows": [
   {
@@ -24,7 +24,12 @@
    "major": true,
    "lng": 139.68927383422852,
    "lat": 35.69323860906593,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "積水ハウス",
+     "フジタ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3806,7 +3811,14 @@
    "major": true,
    "lng": 139.69079732894897,
    "lat": 35.69553457003528,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "日特建設"
+    ],
+    "developer": [
+     "松栄建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5762,7 +5774,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/230621405",
@@ -6038,7 +6050,15 @@
    "major": true,
    "lng": 139.69174146652222,
    "lat": 35.69688946096047,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設",
+     "鴻池組"
+    ],
+    "developer": [
+     "住友不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6399,7 +6419,7 @@
    "lat": 35.70003916665607,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/620878517",
@@ -11835,7 +11855,15 @@
    "major": true,
    "lng": 139.70103800296783,
    "lat": 35.69305998314532,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "owner": [
+     "オカダヤアークス",
+     "東和不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -12437,7 +12465,15 @@
    "major": true,
    "lng": 139.6869295835495,
    "lat": 35.69080316266779,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設",
+     "小田急建設"
+    ],
+    "developer": [
+     "東建住宅サービス"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -13159,6 +13195,9 @@
    "roles": {
     "owner": [
      "オリックス不動産投資法人"
+    ],
+    "general_contractor": [
+     "東洋建設"
     ]
    },
    "share": null,
@@ -13172,7 +13211,14 @@
    "major": true,
    "lng": 139.6986025571823,
    "lat": 35.689378457402,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "owner": [
+     "日本生命保険"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14083,7 +14129,15 @@
    "major": true,
    "lng": 139.69637632369995,
    "lat": 35.687971154741604,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "三井住友建設",
+     "鹿島建設"
+    ],
+    "owner": [
+     "室町建物"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14110,6 +14164,9 @@
    "roles": {
     "owner": [
      "オリックス不動産投資法人"
+    ],
+    "general_contractor": [
+     "鹿島建設"
     ]
    },
    "share": null,
@@ -15476,6 +15533,10 @@
    "roles": {
     "owner": [
      "KDX不動産投資法人"
+    ],
+    "general_contractor": [
+     "大成建設",
+     "淺沼組"
     ]
    },
    "share": null,
@@ -15533,7 +15594,16 @@
    "major": true,
    "lng": 139.69398379325867,
    "lat": 35.685557333234364,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "フジタ",
+     "淺沼組",
+     "鹿島建設"
+    ],
+    "owner": [
+     "文化学園"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -16261,6 +16331,9 @@
    "roles": {
     "owner": [
      "大和証券オフィス投資法人"
+    ],
+    "general_contractor": [
+     "竹中工務店"
     ]
    },
    "share": null,
@@ -16298,7 +16371,11 @@
    "major": true,
    "lng": 139.69703078269958,
    "lat": 35.68805829494629,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -16746,7 +16823,14 @@
    "major": true,
    "lng": 139.68878030776978,
    "lat": 35.68714767510717,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "間組"
+    ],
+    "developer": [
+     "永谷商事"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -19974,7 +20058,11 @@
    "major": true,
    "lng": 139.68733191490173,
    "lat": 35.69185315851701,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "前田建設工業"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -20854,7 +20942,14 @@
    "major": true,
    "lng": 139.68562066555023,
    "lat": 35.68462489887283,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "工新建設"
+    ],
+    "developer": [
+     "富士エステート"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -22115,12 +22210,17 @@
    "lng": 139.69394087791443,
    "lat": 35.68583183286253,
    "roles": {
+    "general_contractor": [
+     "フジタ",
+     "淺沼組",
+     "鹿島建設"
+    ],
     "owner": [
      "文化学園"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
+   "note": null
   },
   {
    "cid": "way/380472358",
@@ -22130,7 +22230,16 @@
    "major": true,
    "lng": 139.69398379325867,
    "lat": 35.685557333234364,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "フジタ",
+     "淺沼組",
+     "鹿島建設"
+    ],
+    "owner": [
+     "文化学園"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -27725,7 +27834,14 @@
    "major": true,
    "lng": 139.68571186065674,
    "lat": 35.685862332762916,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "松井建設"
+    ],
+    "developer": [
+     "青山メインランド"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -34350,9 +34466,13 @@
    "major": true,
    "lng": 139.70337688922882,
    "lat": 35.69051560952627,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "三越"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/153132937",
@@ -34458,9 +34578,13 @@
    "major": true,
    "lng": 139.70469653606415,
    "lat": 35.69038054632927,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "京王電鉄"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/153133072",
@@ -34877,6 +35001,9 @@
    "roles": {
     "developer": [
      "丸紅"
+    ],
+    "general_contractor": [
+     "前田建設工業"
     ]
    },
    "share": null,
