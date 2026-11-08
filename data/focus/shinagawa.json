@@ -1,19 +1,19 @@
 {
  "area": "品川駅周辺（半径1km：港南・高輪）",
- "measured_at": "2026-11-08T10:27:47.560Z",
+ "measured_at": "2026-11-08T10:39:30.718Z",
  "all": {
   "buildings": 507,
-  "any": 48,
-  "operator_or_owner": 41,
-  "general_contractor": 16,
-  "checked_unknown": 1
+  "any": 49,
+  "operator_or_owner": 42,
+  "general_contractor": 21,
+  "checked_unknown": 0
  },
  "major": {
   "buildings": 90,
-  "any": 25,
-  "operator_or_owner": 20,
-  "general_contractor": 12,
-  "checked_unknown": 1
+  "any": 26,
+  "operator_or_owner": 21,
+  "general_contractor": 17,
+  "checked_unknown": 0
  },
  "rows": [
   {
@@ -36,9 +36,15 @@
    "major": true,
    "lng": 139.74026799201965,
    "lat": 35.62519242449707,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組",
+     "大日本土木",
+     "不動テトラ"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-08）：所有・施工は公開資料で確認できず。検索1回で確認できず"
+   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず"
   },
   {
    "cid": "relation/2106999",
@@ -303,10 +309,19 @@
    "roles": {
     "owner": [
      "大東建託"
+    ],
+    "developer": [
+     "大東建託"
+    ],
+    "operator": [
+     "大東建託パートナーズ"
+    ],
+    "general_contractor": [
+     "竹中工務店"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。2003年竣工。検索1回で施工者を確認できず"
+   "note": null
   },
   {
    "cid": "way/157084596",
@@ -318,11 +333,19 @@
    "lat": 35.625672071339174,
    "roles": {
     "developer": [
+     "日鉄興和不動産",
+     "住友生命保険",
      "大林組"
+    ],
+    "general_contractor": [
+     "大林組",
+     "清水建設",
+     "鹿島建設",
+     "長谷工コーポレーション"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
+   "note": null
   },
   {
    "cid": "way/157084599",
@@ -662,11 +685,19 @@
    "lat": 35.62640025695377,
    "roles": {
     "developer": [
+     "日鉄興和不動産",
+     "住友生命保険",
      "大林組"
+    ],
+    "general_contractor": [
+     "大林組",
+     "清水建設",
+     "鹿島建設",
+     "長谷工コーポレーション"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
+   "note": null
   },
   {
    "cid": "way/157084799",
@@ -742,11 +773,19 @@
    "lat": 35.62799613756064,
    "roles": {
     "developer": [
+     "日鉄興和不動産",
+     "住友生命保険",
      "大林組"
+    ],
+    "general_contractor": [
+     "大林組",
+     "清水建設",
+     "鹿島建設",
+     "長谷工コーポレーション"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
+   "note": null
   },
   {
    "cid": "way/157084828",
@@ -2072,12 +2111,15 @@
    "lng": 139.74046111106873,
    "lat": 35.62547585252428,
    "roles": {
+    "owner": [
+     "キヤノンマーケティングジャパン"
+    ],
     "general_contractor": [
      "大林組"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず"
+   "note": null
   },
   {
    "cid": "way/172281409",

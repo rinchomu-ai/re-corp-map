@@ -40,26 +40,29 @@
    "unknown": []
   },
   "way/145397155": {
-   "name": "大手町プレイスイーストタワー",
    "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "大手町プレイスイーストタワー",
    "relations": [
     {
      "role": "developer",
      "company": "都市再生機構",
-     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/ElevatorJournal_No23_20190110.pdf",
-     "note": "建築主（URとNTT都市開発による第一種市街地再開発事業）"
+     "source_url": "https://www.nttud.co.jp/company/news_pdf/180423_news.pdf",
+     "note": "建築主（URとNTT都市開発の第一種市街地再開発事業）"
     },
     {
      "role": "general_contractor",
      "company": "大林組",
      "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/ElevatorJournal_No23_20190110.pdf",
      "note": ""
+    },
+    {
+     "role": "owner",
+     "company": "ヒューリック",
+     "source_url": "https://www.nikkei.com/article/DGXZQOUA117Q40R11C22A1000000/",
+     "note": "2022年に政府保有分をヒューリック中心の企業連合（特定目的会社）へ4364億円で売却。所有はその特定目的会社で、名称・持分は未確認"
     }
-   ],
-   "unknown": [
-    "owner"
-   ],
-   "memo": "2022年に特定目的会社が取得しトーセイがAM受託（https://toseicorp.co.jp/news/files/20221107-01.pdf）。所有者（特定目的会社）の名称・持分は未確認"
+   ]
   },
   "way/563543972": {
    "name": "丸の内二重橋ビル",
@@ -131,53 +134,97 @@
   },
   "way/878611928": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "みずほ丸の内タワー・銀行会館",
    "relations": [
     {
      "role": "developer",
      "company": "みずほフィナンシャルグループ",
-     "source_url": "https://www.watch.impress.co.jp/docs/news/1287652.html",
+     "source_url": "https://www.mizuho-fg.co.jp/release/20201106_2release_jp.html",
      "note": "3者共同事業"
     },
     {
      "role": "developer",
      "company": "全国銀行協会",
-     "source_url": "https://www.watch.impress.co.jp/docs/news/1287652.html",
+     "source_url": "https://www.mizuho-fg.co.jp/release/20201106_2release_jp.html",
      "note": "3者共同事業"
     },
     {
      "role": "developer",
      "company": "三菱地所",
-     "source_url": "https://www.watch.impress.co.jp/docs/news/1287652.html",
+     "source_url": "https://www.mizuho-fg.co.jp/release/20201106_2release_jp.html",
      "note": "3者共同事業"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.mizuho-fg.co.jp/release/20201106_2release_jp.html",
+     "note": "大林・大成・清水建設の共同企業体（代表 大林組）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.mizuho-fg.co.jp/release/20201106_2release_jp.html",
+     "note": "共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.mizuho-fg.co.jp/release/20201106_2release_jp.html",
+     "note": "共同企業体"
     }
    ]
   },
   "way/287723219": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "丸の内永楽ビルディング",
-   "relations": [],
-   "memo": "検索1回では建築主・施工とも確認できず"
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三菱地所",
+     "source_url": "https://www.re-port.net/article/news/0000026937/",
+     "note": "三菱地所・住友信託銀行（現 三井住友信託銀行）・三菱東京UFJ銀行（現 三菱UFJ銀行）の共同開発で、区分所有。「丸の内永楽ビルディング」は三菱地所の所有部分の名称",
+     "ownership": "区分所有"
+    },
+    {
+     "role": "owner",
+     "company": "三井住友信託銀行",
+     "source_url": "https://www.re-port.net/article/news/0000026937/",
+     "note": "共同開発者（区分所有）",
+     "ownership": "区分所有"
+    },
+    {
+     "role": "owner",
+     "company": "三菱UFJ銀行",
+     "source_url": "https://www.re-port.net/article/news/0000026937/",
+     "note": "共同開発者（区分所有）",
+     "ownership": "区分所有"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E3%81%AE%E5%86%85%E6%B0%B8%E6%A5%BD%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "2012年1月竣工"
+    }
+   ]
   },
   "way/187748928": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "武田グローバル本社",
    "relations": [
     {
      "role": "developer",
      "company": "武田薬品工業",
      "source_url": "https://www.takeda.com/jp/newsroom/newsreleases/2018/20180320_7946/",
-     "note": "武田薬品工業・武田薬品不動産が三井不動産と共同の特定街区開発計画"
+     "note": "武田薬品工業・武田薬品不動産が三井不動産と共同で推進"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2018/0320_02/",
+     "note": "三井不動産の竣工リリース"
     }
    ]
   },
@@ -214,51 +261,89 @@
   },
   "way/345027512": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "大手町ファーストスクエア ウエストタワー",
-   "relations": [],
-   "memo": "検索1回では確認できず"
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ダイビル",
+     "source_url": "https://www.daibiru.co.jp/properties/office/otemachi/",
+     "note": "ダイビルの物件情報に掲載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.daibiru.co.jp/properties/office/otemachi/",
+     "note": "竹中工務店・大林組・大成建設・共立建設・鹿島建設・飛島建設・青木建設・錢高組のJV（1992年竣工）"
+    }
+   ]
   },
   "way/345027603": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "大手町ファーストスクエア イーストタワー",
-   "relations": [],
-   "memo": "検索1回では確認できず"
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ダイビル",
+     "source_url": "https://www.daibiru.co.jp/properties/office/otemachi/",
+     "note": "ダイビルの物件情報に掲載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.daibiru.co.jp/properties/office/otemachi/",
+     "note": "竹中工務店ほか8社のJV"
+    }
+   ]
   },
   "way/91264843": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "鉄鋼ビルディング",
    "relations": [
     {
      "role": "owner",
      "company": "鉄鋼ビルディング",
-     "source_url": "https://www.mlit.go.jp/common/000992744.pdf",
-     "note": "建替計画の認定事業者（株式会社鉄鋼ビルディング）"
+     "source_url": "https://ja.wikipedia.org/wiki/%E9%89%84%E9%8B%BC%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "建築主（株式会社鉄鋼ビルディング）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E9%89%84%E9%8B%BC%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "大成・増岡組建設共同企業体（2015年10月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "増岡組",
+     "source_url": "https://ja.wikipedia.org/wiki/%E9%89%84%E9%8B%BC%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "共同企業体"
     }
    ]
   },
   "way/695976473": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "鉄鋼ビルディング南館",
    "relations": [
     {
      "role": "owner",
      "company": "鉄鋼ビルディング",
-     "source_url": "https://www.mlit.go.jp/common/000992744.pdf",
-     "note": "建替計画の認定事業者（株式会社鉄鋼ビルディング）。オフィス棟とサービスアパートメント棟の2棟構成"
+     "source_url": "https://ja.wikipedia.org/wiki/%E9%89%84%E9%8B%BC%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "建築主"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E9%89%84%E9%8B%BC%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "大成・増岡組建設共同企業体（本館・南館）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "増岡組",
+     "source_url": "https://ja.wikipedia.org/wiki/%E9%89%84%E9%8B%BC%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "共同企業体"
     }
    ]
   },
@@ -283,16 +368,20 @@
   },
   "way/91264847": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "丸の内トラストタワーN館",
    "relations": [
     {
      "role": "developer",
      "company": "森トラスト",
      "source_url": "https://www.mori-trust.co.jp/assets/media/20050121.pdf",
-     "note": "事業者（Ⅰ期・Ⅱ期の一体計画）"
+     "note": "事業者"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E3%81%AE%E5%86%85%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88%E3%82%B7%E3%83%86%E3%82%A3",
+     "note": "2003年9月竣工（本館は戸田建設）"
     }
    ]
   },
@@ -323,116 +412,167 @@
   },
   "relation/4251456": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "JAビル",
-   "relations": [],
-   "memo": "大手町一丁目第1地区第一種市街地再開発事業（2009年4月竣工）。検索2回で建築主・施工者を確認できず"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大手町開発",
+     "source_url": "https://ja.wikipedia.org/wiki/JA%E3%83%93%E3%83%AB",
+     "note": "建築主（有限会社大手町開発）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/JA%E3%83%93%E3%83%AB",
+     "note": "2009年4月竣工"
+    }
+   ]
   },
   "way/315961694": {
    "checked_at": "2026-11-08",
    "unknown": [
-    "owner",
-    "general_contractor"
+    "owner"
    ],
    "name": "日経ビル",
-   "relations": [],
-   "memo": "大手町一丁目第1地区第一種市街地再開発事業（2009年4月竣工、https://www.UR-net.go.jp/toshisaisei/press/lrmhph000000c1qw-att/20121001.pdf）。検索2回で建築主・施工者を確認できず"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E7%B5%8C%E6%B8%88%E6%96%B0%E8%81%9E%E7%A4%BE%E6%9D%B1%E4%BA%AC%E6%9C%AC%E7%A4%BE%E3%83%93%E3%83%AB",
+     "note": "日本経済新聞社東京本社ビル"
+    }
+   ]
   },
   "way/342446073": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
-   "name": "日本生命大手町ビル",
-   "relations": [],
-   "memo": "検索2回で確認できず"
-  },
-  "way/145397121": {
-   "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
-   "name": "KDDI大手町ビル",
-   "relations": [],
-   "memo": "検索2回で確認できず"
-  },
-  "way/187643881": {
-   "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
-   "name": "日本橋ダイヤビルディング",
-   "relations": [],
-   "memo": "検索1回で確認できず"
-  },
-  "way/187598491": {
-   "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
-   "name": "八重洲ファーストフィナンシャルビル",
-   "relations": [],
-   "memo": "検索1回で確認できず"
-  },
-  "way/187797858": {
-   "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
-   "name": "オンワードパークビルディング",
-   "relations": [],
-   "memo": "検索1回で確認できず"
-  },
-  "way/145397153": {
-   "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
-   "name": "大手町フィナンシャルシティ ノースタワー",
+   "unknown": [],
+   "name": "日本生命丸の内ガーデンタワー（旧称 日本生命大手町ビル）",
    "relations": [
     {
      "role": "owner",
-     "company": "日本政策金融公庫",
-     "source_url": "https://www.UR-net.go.jp/toshisaisei/press/lrmhph000000c27j-att/20120110.pdf",
-     "note": "区分所有予定者（2012年1月の計画段階。持分は未公表）"
+     "company": "日本生命保険",
+     "source_url": "https://bluestyle.livedoor.biz/tag/(%E4%BB%AE%E7%A7%B0)%E6%97%A5%E6%9C%AC%E7%94%9F%E5%91%BD%E5%A4%A7%E6%89%8B%E7%94%BA%E3%83%93%E3%83%AB%E6%96%B0%E7%AF%89%E5%B7%A5%E4%BA%8B",
+     "note": "建築主"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bluestyle.livedoor.biz/tag/(%E4%BB%AE%E7%A7%B0)%E6%97%A5%E6%9C%AC%E7%94%9F%E5%91%BD%E5%A4%A7%E6%89%8B%E7%94%BA%E3%83%93%E3%83%AB%E6%96%B0%E7%AF%89%E5%B7%A5%E4%BA%8B",
+     "note": "大林・竹中・大成の共同企業体（2014年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://bluestyle.livedoor.biz/tag/(%E4%BB%AE%E7%A7%B0)%E6%97%A5%E6%9C%AC%E7%94%9F%E5%91%BD%E5%A4%A7%E6%89%8B%E7%94%BA%E3%83%93%E3%83%AB%E6%96%B0%E7%AF%89%E5%B7%A5%E4%BA%8B",
+     "note": "共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bluestyle.livedoor.biz/tag/(%E4%BB%AE%E7%A7%B0)%E6%97%A5%E6%9C%AC%E7%94%9F%E5%91%BD%E5%A4%A7%E6%89%8B%E7%94%BA%E3%83%93%E3%83%AB%E6%96%B0%E7%AF%89%E5%B7%A5%E4%BA%8B",
+     "note": "共同企業体"
+    }
+   ]
+  },
+  "way/145397121": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "KDDI大手町ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "KDD開発",
+     "source_url": "https://skyscraperclub.com/?p=776",
+     "note": "建築主（1990年竣工、旧KDD大手町ビル）。現在の所有者は未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=776",
+     "note": "清水・大成・大林・三井建設の共同施工とする情報源もある"
+    }
+   ]
+  },
+  "way/187643881": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "日本橋ダイヤビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三菱倉庫",
+     "source_url": "https://www.mitsubishi-logistics.co.jp/news/2014/140903.html",
+     "note": "建築主（所有地に建設）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/21116832014.html",
+     "note": "2014年9月竣工"
+    }
+   ]
+  },
+  "way/187598491": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "八重洲ファーストフィナンシャルビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三井住友海上火災保険",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/05-21.html",
+     "note": "発注者（三井住友海上・信金中央金庫）"
     },
     {
      "role": "owner",
-     "company": "東京地下鉄",
-     "source_url": "https://www.UR-net.go.jp/toshisaisei/press/lrmhph000000c27j-att/20120110.pdf",
-     "note": "区分所有予定者（計画段階）"
+     "company": "信金中央金庫",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/05-21.html",
+     "note": "発注者"
     },
     {
-     "role": "owner",
-     "company": "NTT都市開発",
-     "source_url": "https://www.UR-net.go.jp/toshisaisei/press/lrmhph000000c27j-att/20120110.pdf",
-     "note": "区分所有予定者（計画段階）"
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "http://www.tatemonokiroku.com/2016/02/blog-post_23.html",
+     "note": "錢高組も施工実績に掲載（JVの可能性）"
     },
     {
-     "role": "owner",
-     "company": "三菱地所",
-     "source_url": "https://www.UR-net.go.jp/toshisaisei/press/lrmhph000000c27j-att/20120110.pdf",
-     "note": "区分所有予定者（計画段階）"
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/05-21.html",
+     "note": "錢高組の施工実績に掲載"
+    }
+   ]
+  },
+  "way/187797858": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "オンワードパークビルディング",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "オンワードホールディングス",
+     "source_url": "https://www.toshiba-elevator.co.jp/elv/case/new/174.html",
+     "note": "施主（本社ビル、2014年竣工）。現在の所有者は未確認"
     },
     {
-     "role": "owner",
-     "company": "東京建物",
-     "source_url": "https://www.UR-net.go.jp/toshisaisei/press/lrmhph000000c27j-att/20120110.pdf",
-     "note": "区分所有予定者（計画段階）"
-    },
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.toshiba-elevator.co.jp/elv/case/new/174.html",
+     "note": "設計・監理・施工"
+    }
+   ]
+  },
+  "way/145397153": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "大手町フィナンシャルシティ ノースタワー",
+   "relations": [
     {
-     "role": "owner",
-     "company": "サンケイビル",
-     "source_url": "https://www.UR-net.go.jp/toshisaisei/press/lrmhph000000c27j-att/20120110.pdf",
-     "note": "区分所有予定者（計画段階）"
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://nfm.nikkeibp.co.jp/atcl/fb/news/20121004/586129/",
+     "note": "サウスタワーは戸田建設"
     }
    ]
   },
@@ -457,21 +597,47 @@
   },
   "relation/4250815": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "大手町パークビルディング",
-   "relations": [],
-   "memo": "施工は検索1回で確認できず"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://office.mec.co.jp/otemachi_park/outline.html",
+     "note": "建築主"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://office.mec.co.jp/otemachi_park/outline.html",
+     "note": "三菱地所の公式物件概要"
+    }
+   ]
   },
   "way/406737276": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "東京スクエアガーデン",
-   "relations": [],
-   "memo": "東京建物資料に「清水・大成（仮称）京橋3-1プロジェクト設計監理共同企業体」とあるが設計監理であり施工者とは断定できない（https://office.tatemono.com/wp-content/uploads/2025/07/d585cc6707a66be6e4e9bd9447cb9e9c.pdf）"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3",
+     "note": "清水・大成新築工事共同企業体（2013年3月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3",
+     "note": "共同企業体"
+    },
+    {
+     "role": "owner",
+     "company": "清水地所",
+     "source_url": "http://www.sjc.co.jp/project/002.html",
+     "note": "清水地所の「主な所有物件」に掲載（開発事業主6社の一つ）"
+    }
+   ]
   },
   "way/629051414": {
    "checked_at": "2026-11-08",
@@ -601,66 +767,102 @@
   },
   "way/449621789": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "日本橋室町三井タワー",
    "relations": [
     {
      "role": "developer",
      "company": "日本橋室町三丁目地区市街地再開発組合",
-     "source_url": "https://digitalpr.jp/r/29298",
-     "note": "日本橋室町三丁目地区第一種市街地再開発事業 A地区"
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2019/0328/",
+     "note": ""
     },
     {
      "role": "developer",
      "company": "三井不動産",
-     "source_url": "https://digitalpr.jp/r/29298",
-     "note": "再開発事業の推進"
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2019/0328/",
+     "note": ""
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2019/0328/",
+     "note": "鹿島・清水・佐藤工業の特定業務代行共同企業体（2019年3月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2019/0328/",
+     "note": "共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2019/0328/",
+     "note": "共同企業体"
     }
-   ],
-   "memo": "施工者は検索2回で確認できず（鹿島開発の制振ダンパー採用の記載のみ）"
+   ]
   },
   "way/23874631": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner"
-   ],
+   "unknown": [],
    "name": "アーバンネット大手町ビル",
-   "relations": [],
-   "memo": "検索1回で確認できず"
+   "relations": [
+    {
+     "role": "owner",
+     "company": "NTT都市開発",
+     "source_url": "https://www.nttud.co.jp/business/office/detail/id/69.html",
+     "note": "建築主・所有（1990年竣工）"
+    }
+   ]
   },
   "way/39169283": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
-   "name": "イトシアプラザ",
-   "relations": [],
-   "memo": "検索1回で確認できず"
+   "unknown": [],
+   "name": "イトシアプラザ（有楽町イトシア）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "有楽町駅前第1地区市街地再開発組合",
+     "source_url": "https://www.toda.co.jp/works/commercial/commercial_007.html",
+     "note": "発注者（有楽町駅前第1地区市街地再開発組合・丸井）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E6%A5%BD%E7%94%BA%E3%82%A4%E3%83%88%E3%82%B7%E3%82%A2",
+     "note": "戸田・大成・鹿島・清水・大林・竹中の建設共同企業体（2007年）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E6%A5%BD%E7%94%BA%E3%82%A4%E3%83%88%E3%82%B7%E3%82%A2",
+     "note": "共同企業体"
+    }
+   ]
   },
   "relation/3817813": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner"
-   ],
-   "name": "丸の内北口ビル",
-   "relations": [],
-   "memo": "検索1回で確認できず"
+   "unknown": [],
+   "name": "丸の内北口ビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三菱地所",
+     "source_url": "https://www.re-port.net/article/news/0000005483/",
+     "note": "丸の内オアゾの一棟。竣工時（2004年）の報道で三菱地所の単独所有"
+    }
+   ]
   },
   "way/187598471": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner"
-   ],
+   "unknown": [],
    "name": "日鉄日本橋ビル",
    "relations": [
     {
-     "role": "operator",
+     "role": "owner",
      "company": "日鉄興和不動産",
      "source_url": "https://www.nskre.co.jp/company/news/2019/03/190322.pdf",
-     "note": "竣工を発表した事業会社（2019年3月竣工）。所有者かどうかは資料に明記なし"
+     "note": "自社保有物件の跡地に建設（2019年3月竣工）"
     }
    ]
   },
@@ -746,12 +948,16 @@
   },
   "way/187797427": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner"
-   ],
+   "unknown": [],
    "name": "関電不動産八重洲ビル",
-   "relations": [],
-   "memo": "2022年竣工。所有者は検索1回で確認できず"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "関電不動産開発",
+     "source_url": "https://www.kanden-rd.co.jp/pdf/%E3%80%90%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%80%91%E9%96%A2%E9%9B%BB%E4%B8%8D%E5%8B%95%E7%94%A3%E5%85%AB%E9%87%8D%E6%B4%B2%E3%83%93%E3%83%AB%E7%AB%A3%E5%B7%A5%EF%BC%88HP%E6%8E%B2%E8%BC%89%E7%94%A8%EF%BC%89.pdf",
+     "note": "建築主（2022年5月竣工）。登記上の所有者は未確認"
+    }
+   ]
   },
   "way/187598536": {
    "checked_at": "2026-11-08",
@@ -788,32 +994,97 @@
   "way/187598448": {
    "checked_at": "2026-11-08",
    "unknown": [
-    "owner",
-    "general_contractor"
+    "owner"
    ],
    "name": "日本橋プラザビル",
-   "relations": [],
-   "memo": "1988年竣工。検索1回で確認できず"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=19765",
+     "note": "大成・清水・戸田・錢高JV（1988年竣工）。情報源は1件"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=19765",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://skyscraperclub.com/?p=19765",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://skyscraperclub.com/?p=19765",
+     "note": "JV"
+    }
+   ]
   },
   "way/145394381": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
-   "name": "丸の内三井ビル",
-   "relations": [],
-   "memo": "1981年竣工。検索1回で確認できず"
+   "unknown": [],
+   "name": "丸の内三井ビルディング",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://bb-building.net/tokyo/deta/522.html",
+     "note": "建築主（1981年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/tokyo/deta/522.html",
+     "note": "鹿島・三井建設・大成建設"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://bb-building.net/tokyo/deta/522.html",
+     "note": "現 三井住友建設"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/tokyo/deta/522.html",
+     "note": ""
+    }
+   ]
   },
   "way/91264856": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "丸の内中央ビル",
-   "relations": [],
-   "memo": "2003年竣工。検索1回で確認できず"
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東海旅客鉄道",
+     "source_url": "https://www.wikiwand.com/ja/%E4%B8%B8%E3%81%AE%E5%86%85%E4%B8%AD%E5%A4%AE%E3%83%93%E3%83%AB",
+     "note": "JR東海所有の駅ビル（2003年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyscraperclub.com/?p=27439",
+     "note": "大林組・名工建設・ジェイアール東海建設のJV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "名工建設",
+     "source_url": "https://skyscraperclub.com/?p=27439",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "ジェイアール東海建設",
+     "source_url": "https://skyscraperclub.com/?p=27439",
+     "note": "JV"
+    }
+   ]
   },
   "way/103007069": {
    "checked_at": "2026-11-08",
@@ -830,21 +1101,41 @@
   },
   "way/1158726591": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "虎ノ門ヒルズ ステーションタワー",
-   "relations": [],
-   "memo": "設計は森ビル一級建築士事務所・OMA・久米設計（https://jia-award.jia.or.jp/kenchikusen/2024/excellent-prize/3725）。施工者は検索1回で確認できず"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://www.mori.co.jp/press/release/post_658/",
+     "note": "建築主・設計・監理"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.mori.co.jp/press/release/post_658/",
+     "note": "建築・土木（電気 きんでん、空調衛生 三建設備工業、昇降機 日立ビルシステム）"
+    }
+   ]
   },
   "way/149718440": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "愛宕グリーンヒルズMORIタワー",
-   "relations": [],
-   "memo": "2001年竣工。施工者は検索1回で確認できず"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/21902812001.html",
+     "note": "竹中工務店・熊谷組JV（2001年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.mori.co.jp/en/projects/atagogreenhills/",
+     "note": "JV"
+    }
+   ]
   },
   "way/889456113": {
    "checked_at": "2026-11-08",
@@ -911,22 +1202,26 @@
   },
   "way/1158701313": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "赤坂トラストタワー",
    "relations": [
     {
      "role": "developer",
      "company": "森トラスト",
-     "source_url": "https://www.mori-trust.co.jp/assets/media/20230518.pdf",
-     "note": "森トラスト・NTT都市開発の共同開発（東京ワールドゲート赤坂）"
+     "source_url": "https://www.mori-trust.co.jp/tokyoworldgateakasaka/outline.html",
+     "note": "森トラスト・NTT都市開発の共同開発"
     },
     {
      "role": "developer",
      "company": "NTT都市開発",
-     "source_url": "https://www.mori-trust.co.jp/assets/media/20230518.pdf",
+     "source_url": "https://www.nttud.co.jp/akasaka_trust/outline/",
      "note": "共同開発"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.mori-trust.co.jp/tokyoworldgateakasaka/outline.html",
+     "note": "設計・施工"
     }
    ]
   },
@@ -957,12 +1252,16 @@
   },
   "way/1158739444": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "麻布台ヒルズレジデンスA",
-   "relations": [],
-   "memo": "検索1回で施工者を確認できず"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.mitsui-chintai.co.jp/resident/original/azabudai_hills_residence_a/outline/",
+     "note": "設計は森ビル・日本設計"
+    }
+   ]
   },
   "way/148781280": {
    "checked_at": "2026-11-08",
@@ -973,22 +1272,26 @@
   },
   "way/1200029949": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "Shibuya Sakura Stage SAKURA Tower",
    "relations": [
     {
      "role": "developer",
      "company": "渋谷駅桜丘口地区市街地再開発組合",
      "source_url": "https://www.tokyu-land.co.jp/english/mxd/shibuyasakurastage/",
-     "note": "渋谷駅桜丘口地区第一種市街地再開発事業"
+     "note": ""
     },
     {
      "role": "developer",
      "company": "東急不動産",
      "source_url": "https://www.tokyu-land.co.jp/english/mxd/shibuyasakurastage/",
      "note": "参加組合員"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://ja.wikipedia.org/wiki/Shibuya_Sakura_Stage",
+     "note": "鹿島・戸田建設JV。SAKURAサイド（B・C街区）は戸田建設"
     }
    ]
   },
@@ -1038,25 +1341,27 @@
   },
   "way/1284862498": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "道玄坂通 dogenzaka-dori",
    "relations": [
     {
      "role": "developer",
      "company": "パン・パシフィック・インターナショナルホールディングス",
      "source_url": "https://www.watch.impress.co.jp/docs/news/1436587.html",
-     "note": "開発主体（PPIH）"
+     "note": "開発主体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.tokyu-sekkei.co.jp/project/907/",
+     "note": "設計・監理は東急設計コンサルタント（2023年3月竣工）"
     }
    ]
   },
   "way/1246201081": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
-   "name": "ホテルインディゴ東京渋谷",
+   "unknown": [],
+   "name": "ホテルインディゴ東京渋谷（道玄坂通）",
    "relations": [
     {
      "role": "developer",
@@ -1069,6 +1374,12 @@
      "company": "IHGホテルズ&リゾーツ",
      "source_url": "https://www.travelvoice.jp/20220907-151968",
      "note": "ホテルの運営受託"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.tokyu-sekkei.co.jp/project/907/",
+     "note": "道玄坂通の施工"
     }
    ]
   },
@@ -1099,22 +1410,41 @@
   },
   "way/451564412": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
-   "name": "渋谷PARCO",
-   "relations": [],
-   "memo": "2019年11月開業（市街地再開発事業）。施工者は検索1回で確認できず"
+   "unknown": [],
+   "name": "渋谷PARCO（渋谷 パルコ・ヒューリックビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/solution/town/parco/",
+     "note": "設計・施工（2019年竣工）"
+    }
+   ]
   },
   "way/55441047": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
-   "name": "渋谷クロスタワー",
-   "relations": [],
-   "memo": "1975年竣工。検索1回で確認できず"
+   "unknown": [],
+   "name": "渋谷クロスタワー（旧 東邦生命ビル）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三菱地所",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E3%82%AF%E3%83%AD%E3%82%B9%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "建物の所有者（2018年にジャパンリアルエステイト投資法人から取得）。土地は同投資法人が所有し、三菱地所に定期借地（70年）"
+    },
+    {
+     "role": "developer",
+     "company": "東邦生命保険",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E3%82%AF%E3%83%AD%E3%82%B9%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "竣工時の建築主（1975年）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E3%82%AF%E3%83%AD%E3%82%B9%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": ""
+    }
+   ]
   },
   "way/819117400": {
    "checked_at": "2026-11-08",
@@ -1187,31 +1517,44 @@
   },
   "way/315961564": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "経団連会館",
-   "relations": [],
-   "memo": "2009年竣工（大手町一丁目地区第一種市街地再開発事業）。施工者は検索2回で確認できず"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.toshiba-elevator.co.jp/elv/case/new/103.html",
+     "note": "設計は日建設計・三菱地所設計"
+    }
+   ]
   },
   "way/148434044": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner"
-   ],
-   "name": "T-CUBE",
-   "relations": [],
-   "memo": "検索1回で確認できず"
+   "unknown": [],
+   "name": "六本木ティーキューブ（T-CUBE）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%96",
+     "note": "地図の「T-CUBE」を六本木ティーキューブと判断（要確認）"
+    }
+   ]
   },
   "way/150861343": {
    "checked_at": "2026-11-08",
    "unknown": [
-    "owner",
-    "general_contractor"
+    "owner"
    ],
-   "name": "愛宕山タワー",
-   "relations": [],
-   "memo": "検索1回で確認できず"
+   "name": "パークキューブ愛宕山タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://ipc-re.co.jp/property_main/245",
+     "note": "設計・施工（大林組とする情報源もあり）"
+    }
+   ]
   },
   "way/187797448": {
    "checked_at": "2026-11-08",
@@ -1299,60 +1642,135 @@
   },
   "way/147830721": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "赤坂溜池タワーレジデンス",
-   "relations": [],
-   "memo": "2000年竣工。検索1回で確認できず"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000075632/",
+     "note": "事業主・分譲（2000年9月竣工）。住宅部分の現在の所有者は各区分所有者"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000075632/",
+     "note": "清水建設・竹中工務店の共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000075632/",
+     "note": "共同企業体"
+    }
+   ]
   },
   "way/1493582798": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner"
-   ],
-   "name": "アベマタワーズ",
-   "relations": [],
-   "memo": "サイバーエージェントの拠点。所有者は検索1回で確認できず"
+   "unknown": [],
+   "name": "住友不動産渋谷タワー（アベマタワーズ）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.nikkei.com/article/DGXMZO29225370Q8A410C1L83000/",
+     "note": "建築主。オフィス全フロアをサイバーエージェントが賃借"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://skyskysky.net/construction/201966.html",
+     "note": "設計は久米設計"
+    }
+   ]
   },
   "way/145660817": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "東京倶楽部ビルディング",
-   "relations": [],
-   "memo": "霞が関三丁目南地区（三井不動産・日鉄興和不動産の告知に記載）。検索1回で所有者・施工者を確認できず"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2007/0926/",
+     "note": "建築主（三井不動産・東京倶楽部）"
+    },
+    {
+     "role": "developer",
+     "company": "東京倶楽部",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2007/0926/",
+     "note": "建築主"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2007/0926/",
+     "note": "2007年竣工"
+    }
+   ]
   },
   "way/145660845": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "大同生命霞が関ビル",
-   "relations": [],
-   "memo": "検索1回で確認できず"
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大同生命保険",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/05-11.html",
+     "note": "発注者（2003年7月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%90%8C%E7%94%9F%E5%91%BD%E9%9C%9E%E3%81%8C%E9%96%A2%E3%83%93%E3%83%AB",
+     "note": "竹中・大林・大成・清水・錢高・西松建設JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%90%8C%E7%94%9F%E5%91%BD%E9%9C%9E%E3%81%8C%E9%96%A2%E3%83%93%E3%83%AB",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%90%8C%E7%94%9F%E5%91%BD%E9%9C%9E%E3%81%8C%E9%96%A2%E3%83%93%E3%83%AB",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%90%8C%E7%94%9F%E5%91%BD%E9%9C%9E%E3%81%8C%E9%96%A2%E3%83%93%E3%83%AB",
+     "note": "JV"
+    }
+   ]
   },
   "way/148781458": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner"
-   ],
+   "unknown": [],
    "name": "神谷町MTビル",
-   "relations": [],
-   "memo": "検索1回で確認できず"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "森トラスト",
+     "source_url": "https://bb-building.net/tokyo/deta/1050.html",
+     "note": "建築主は森ビル開発（現 森トラスト）。当初名は神谷町森ビル。現在の所有者は未確認"
+    }
+   ]
   },
   "way/146193818": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner"
-   ],
+   "unknown": [],
    "name": "国際新赤坂ビル 西館",
-   "relations": [],
-   "memo": "検索1回で確認できず"
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三菱地所",
+     "source_url": "https://nfm.nikkeibp.co.jp/atcl/fb/news/20110330/546692/",
+     "note": "2011年に三菱地所が取得。2022年に解体され建て替え中（地図データが古い可能性）"
+    }
+   ]
   },
   "way/1243122188": {
    "checked_at": "2026-11-08",
@@ -1407,21 +1825,29 @@
   },
   "way/449312281": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "住友不動産渋谷ガーデンタワー",
-   "relations": [],
-   "memo": "施工者は検索1回で確認できず"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/Shibuya_Garden_Tower.pdf",
+     "note": "住友不動産のプレスリリース（2012年竣工、設計・監理は日建設計）"
+    }
+   ]
   },
   "way/149718473": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "愛宕グリーンヒルズ フォレストタワー",
-   "relations": [],
-   "memo": "2001年10月竣工の住宅棟（森ビル開発）。施工者は検索1回で確認できず"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://www.mori.co.jp/en/projects/atagogreenhills/",
+     "note": "森ビルのプロジェクトページ"
+    }
+   ]
   },
   "way/148781440": {
    "checked_at": "2026-11-08",
@@ -1444,46 +1870,85 @@
   },
   "way/148441477": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
-   "name": "ARK HILLS FRONT TOWER",
-   "relations": [],
-   "memo": "2011〜2012年竣工（資料により異なる）。施工者は検索1回で確認できず"
+   "unknown": [],
+   "name": "アークヒルズ フロントタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://www.mori.co.jp/press/release/100m/",
+     "note": "2011年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.mori.co.jp/press/release/100m/",
+     "note": "森ビルの竣工リリース"
+    }
+   ]
   },
   "way/139085564": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "住友不動産御成門タワー",
-   "relations": [],
-   "memo": "検索1回で施工者を確認できず"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.hbs.co.jp/case/office/onarimon_tower/",
+     "note": "設計・監理は日建設計（2018年竣工）"
+    }
+   ]
   },
   "way/140493157": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "渋谷インフォスタワー",
-   "relations": [],
-   "memo": "検索1回で施工者を確認できず"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/sibuyainfostower",
+     "note": "大林・清水・熊谷・鹿島・白石・坂田建設共同体（1998年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/sibuyainfostower",
+     "note": "共同体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/sibuyainfostower",
+     "note": "共同体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/sibuyainfostower",
+     "note": "共同体"
+    }
+   ]
   },
   "way/187643714": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner"
-   ],
+   "unknown": [],
    "name": "太陽生命日本橋ビル",
    "relations": [
     {
      "role": "developer",
      "company": "日本橋二丁目地区市街地再開発組合",
-     "source_url": "https://digitalpr.jp/r/24755",
-     "note": "日本橋二丁目地区第一種市街地再開発事業 A街区"
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2017/1127/",
+     "note": "建築主"
+    },
+    {
+     "role": "owner",
+     "company": "太陽生命保険",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2017/1127/",
+     "note": "組合員（太陽生命・髙島屋・三井不動産・ヒューリックほか、個人地権者を含む区分所有と見られる。持分は未確認）"
     }
-   ],
-   "memo": "所有者・太陽生命との関係は検索2回で確認できず"
+   ]
   },
   "way/514992717": {
    "checked_at": "2026-11-08",
@@ -1500,21 +1965,35 @@
   },
   "way/145394373": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner"
-   ],
-   "name": "三菱商事ビル",
-   "relations": [],
-   "memo": "東京都の環境資料（https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_mitsubishishojibuilding）に記載がある可能性。PDFの本文を自動で読めず未確認"
+   "unknown": [],
+   "name": "三菱商事ビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三菱商事",
+     "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E5%95%86%E4%BA%8B%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "東京都の資料でも事業者・所有者は三菱商事（2020年10月時点）"
+    }
+   ]
   },
   "relation/14140800": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
-   "name": "Roppongi Hills North Tower",
-   "relations": [],
-   "memo": "運営は建物名から森ビルと推定済み。施工者は検索1回で確認できず"
+   "unknown": [],
+   "name": "六本木ヒルズ ノースタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=25009",
+     "note": "鹿島建設・日東建設（1971年竣工、旧 東京日産自動車販売本社ビル）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "日東建設",
+     "source_url": "https://skyscraperclub.com/?p=25009",
+     "note": ""
+    }
+   ]
   },
   "way/153148303": {
    "checked_at": "2026-11-08",
@@ -1587,103 +2066,289 @@
   },
   "way/172281405": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner"
-   ],
+   "unknown": [],
    "name": "キヤノンSタワー",
    "relations": [
+    {
+     "role": "owner",
+     "company": "キヤノンマーケティングジャパン",
+     "source_url": "https://www.2020games.metro.tokyo.lg.jp/taikaijyunbi/kanren/emblem_sousyoku/sousyoku_canon/index.html",
+     "note": "東京都の資料で施設所有者（竣工時の建築主はキヤノン販売）"
+    },
     {
      "role": "general_contractor",
      "company": "大林組",
      "source_url": "https://www.obayashi.co.jp/chronicle/works/37110.html",
-     "note": "品川グランドコモンズ（品川駅東口再開発B-1地区）の一棟"
+     "note": "大林組ほかの共同企業体"
     }
    ]
   },
   "way/157084824": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "品川インターシティA棟",
    "relations": [
     {
      "role": "developer",
+     "company": "日鉄興和不動産",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "事業主（日鉄興和不動産・住友生命保険・大林組）"
+    },
+    {
+     "role": "developer",
+     "company": "住友生命保険",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "事業主"
+    },
+    {
+     "role": "developer",
      "company": "大林組",
-     "source_url": "https://www.obayashi.co.jp/chronicle/works/26000.html",
-     "note": "共同事業者（品川駅東口再開発A-1地区）"
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "事業主"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "大林・清水・鹿島・長谷工 共同企業体（1998年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "共同企業体"
     }
    ]
   },
   "way/157084798": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "品川インターシティB棟",
    "relations": [
     {
      "role": "developer",
+     "company": "日鉄興和不動産",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "事業主（日鉄興和不動産・住友生命保険・大林組）"
+    },
+    {
+     "role": "developer",
+     "company": "住友生命保険",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "事業主"
+    },
+    {
+     "role": "developer",
      "company": "大林組",
-     "source_url": "https://www.obayashi.co.jp/chronicle/works/26000.html",
-     "note": "共同事業者"
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "事業主"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "大林・清水・鹿島・長谷工 共同企業体（1998年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "共同企業体"
     }
    ]
   },
   "way/157084596": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "品川インターシティC棟",
    "relations": [
     {
      "role": "developer",
+     "company": "日鉄興和不動産",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "事業主（日鉄興和不動産・住友生命保険・大林組）"
+    },
+    {
+     "role": "developer",
+     "company": "住友生命保険",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "事業主"
+    },
+    {
+     "role": "developer",
      "company": "大林組",
-     "source_url": "https://www.obayashi.co.jp/chronicle/works/26000.html",
-     "note": "共同事業者"
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "事業主"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "大林・清水・鹿島・長谷工 共同企業体（1998年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.sicity.co.jp/en/about/summary/",
+     "note": "共同企業体"
     }
    ]
   },
   "way/95793048": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "新宿モノリス",
-   "relations": [],
-   "memo": "検索1回で確認できず"
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京シティコア",
+     "source_url": "https://www.shinjuku-monolith.co.jp/bill/bill/",
+     "note": "管理会社（新宿モノリス事業所）。建築主は東京都の土地信託に基づく信託銀行3行"
+    },
+    {
+     "role": "general_contractor",
+     "company": "安藤ハザマ",
+     "source_url": "https://bb-building.net/tokyo/deta/379.html",
+     "note": "間組（現 安藤ハザマ）・鉄建建設・西武建設・不動建設・古久根建設のJV（1990年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://bb-building.net/tokyo/deta/379.html",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西武建設",
+     "source_url": "https://bb-building.net/tokyo/deta/379.html",
+     "note": "JV"
+    }
+   ]
   },
   "way/313922226": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "新宿グリーンタワービル",
-   "relations": [],
-   "memo": "1986年竣工。検索1回で確認できず"
+   "relations": [
+    {
+     "role": "owner",
+     "company": "住友生命保険",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%93%E3%83%AB",
+     "note": "浄風寺・住友生命など9権利者の共有（竣工時。持分は未確認）"
+    },
+    {
+     "role": "operator",
+     "company": "新宿グリーンビル管理",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%93%E3%83%AB",
+     "note": "管理運営"
+    },
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%93%E3%83%AB",
+     "note": "佐藤工業・清水建設の共同企業体（1986年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%93%E3%83%AB",
+     "note": "共同企業体"
+    }
+   ]
   },
   "way/202054571": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
-   "name": "NTT東日本本社ビル",
-   "relations": [],
-   "memo": "検索1回で確認できず"
+   "unknown": [],
+   "name": "NTT東日本本社ビル（NTT新宿本社ビル）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本電信電話",
+     "source_url": "https://bb-building.net/tokyo/deta/366.html",
+     "note": "建築主（1995年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.jma.co.jp/en/works/ntt-shinjuku-headquarters/",
+     "note": "大成・鹿島・ベクテル・竹中・フジタ・間 建築工事共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.jma.co.jp/en/works/ntt-shinjuku-headquarters/",
+     "note": "共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.jma.co.jp/en/works/ntt-shinjuku-headquarters/",
+     "note": "共同企業体"
+    }
+   ]
   },
   "relation/2102189": {
    "checked_at": "2026-11-08",
    "unknown": [
-    "owner",
-    "general_contractor"
+    "owner"
    ],
    "name": "品川Vタワー",
-   "relations": [],
-   "memo": "検索1回で確認できず"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.kencorp.co.jp/housing/properties/127464/",
+     "note": "大林・大日本・不動建設共同企業体（2003年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大日本土木",
+     "source_url": "https://www.kencorp.co.jp/housing/properties/127464/",
+     "note": "共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "不動テトラ",
+     "source_url": "https://www.kencorp.co.jp/housing/properties/127464/",
+     "note": "共同企業体（当時は不動建設）"
+    }
+   ]
   },
   "way/230341831": {
    "checked_at": "2026-11-08",
@@ -1749,22 +2414,65 @@
   },
   "way/312628595": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "東京オペラシティタワー",
-   "relations": [],
-   "memo": "1996年竣工。検索1回で建築主・施工者を確認できず"
+   "relations": [
+    {
+     "role": "owner",
+     "company": "NTT都市開発リート投資法人",
+     "source_url": "https://j-reit.estie.jp/buildings/2520097",
+     "note": "2019年3月以降の所有（不動産情報サイトの記載。持分は投資法人の開示資料で要確認）"
+    },
+    {
+     "role": "operator",
+     "company": "東京オペラシティビル",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%82%AA%E3%83%9A%E3%83%A9%E3%82%B7%E3%83%86%E3%82%A3",
+     "note": "ビルの業務・商業の管理運営"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%82%AA%E3%83%9A%E3%83%A9%E3%82%B7%E3%83%86%E3%82%A3",
+     "note": "東京オペラシティ建設工事共同企業体（11社、1996年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%82%AA%E3%83%9A%E3%83%A9%E3%82%B7%E3%83%86%E3%82%A3",
+     "note": "共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%82%AA%E3%83%9A%E3%83%A9%E3%82%B7%E3%83%86%E3%82%A3",
+     "note": "共同企業体"
+    }
+   ]
   },
   "way/156677200": {
    "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "unknown": [],
    "name": "品川イーストワンタワー",
-   "relations": [],
-   "memo": "2003年竣工。検索1回で施工者を確認できず"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大東建託",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E3%82%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AF%E3%83%B3%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "事業主"
+    },
+    {
+     "role": "operator",
+     "company": "大東建託パートナーズ",
+     "source_url": "https://www.e-onetower.com/about/",
+     "note": "管理・運用"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.e-onetower.com/about/",
+     "note": "2003年竣工"
+    }
+   ]
   }
  }
 }

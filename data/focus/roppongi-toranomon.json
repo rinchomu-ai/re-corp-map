@@ -1,19 +1,19 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-08T10:27:41.966Z",
+ "measured_at": "2026-11-08T10:39:24.720Z",
  "all": {
   "buildings": 1362,
-  "any": 142,
-  "operator_or_owner": 129,
-  "general_contractor": 54,
-  "checked_unknown": 6
+  "any": 148,
+  "operator_or_owner": 135,
+  "general_contractor": 66,
+  "checked_unknown": 0
  },
  "major": {
   "buildings": 218,
-  "any": 75,
-  "operator_or_owner": 68,
-  "general_contractor": 35,
-  "checked_unknown": 6
+  "any": 81,
+  "operator_or_owner": 74,
+  "general_contractor": 47,
+  "checked_unknown": 0
  },
  "rows": [
   {
@@ -242,10 +242,14 @@
    "roles": {
     "operator": [
      "森ビル"
+    ],
+    "general_contractor": [
+     "鹿島建設",
+     "日東建設"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。運営は建物名から森ビルと推定済み。施工者は検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/92672975",
@@ -1514,9 +1518,17 @@
    "major": true,
    "lng": 139.7463619709015,
    "lat": 35.67051941078095,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "三井不動産",
+     "東京倶楽部"
+    ],
+    "general_contractor": [
+     "鹿島建設"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-08）：所有・施工は公開資料で確認できず。霞が関三丁目南地区（三井不動産・日鉄興和不動産の告知に記載）。検索1回で所有者・施工者を確認できず"
+   "note": null
   },
   {
    "cid": "way/146179305",
@@ -1855,9 +1867,13 @@
    "major": true,
    "lng": 139.73625540733337,
    "lat": 35.67187908447102,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "三菱地所"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず。検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/146193821",
@@ -3223,9 +3239,17 @@
    "major": true,
    "lng": 139.73901271820068,
    "lat": 35.671351777872665,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "森ビル"
+    ],
+    "general_contractor": [
+     "清水建設",
+     "竹中工務店"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-08）：所有・施工は公開資料で確認できず。2000年竣工。検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/147830731",
@@ -3829,10 +3853,13 @@
    "roles": {
     "general_contractor": [
      "西松建設"
+    ],
+    "owner": [
+     "三井不動産"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず。検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/148434058",
@@ -4272,10 +4299,16 @@
    "roles": {
     "operator": [
      "森ビル"
+    ],
+    "developer": [
+     "森ビル"
+    ],
+    "general_contractor": [
+     "大成建設"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。2011〜2012年竣工（資料により異なる）。施工者は検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/148441481",
@@ -5125,9 +5158,13 @@
    "major": true,
    "lng": 139.74459171295166,
    "lat": 35.66379914494928,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "森トラスト"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず。検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/148781462",
@@ -9825,10 +9862,13 @@
     "developer": [
      "森トラスト",
      "NTT都市開発"
+    ],
+    "general_contractor": [
+     "大成建設"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
+   "note": null
   },
   {
    "cid": "way/1158709834",
@@ -9856,10 +9896,16 @@
     ],
     "operator": [
      "森ビル"
+    ],
+    "developer": [
+     "森ビル"
+    ],
+    "general_contractor": [
+     "鹿島建設"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。設計は森ビル一級建築士事務所・OMA・久米設計（https://jia-award.jia.or.jp/kenchikusen/2024/excellent-prize/3725）。施工者は検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/1158726593",
@@ -9920,10 +9966,13 @@
    "roles": {
     "operator": [
      "森ビル"
+    ],
+    "general_contractor": [
+     "清水建設"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。検索1回で施工者を確認できず"
+   "note": null
   },
   {
    "cid": "way/1158739445",
@@ -11661,10 +11710,13 @@
     ],
     "owner": [
      "住友不動産"
+    ],
+    "general_contractor": [
+     "三井住友建設"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。検索1回で施工者を確認できず"
+   "note": null
   },
   {
    "cid": "way/139085599",
@@ -12293,9 +12345,19 @@
    "major": true,
    "lng": 139.75132405757904,
    "lat": 35.67068501330237,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "大同生命保険"
+    ],
+    "general_contractor": [
+     "竹中工務店",
+     "大林組",
+     "大成建設",
+     "清水建設"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-08）：所有・施工は公開資料で確認できず。検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/145660847",
@@ -13609,10 +13671,14 @@
    "roles": {
     "operator": [
      "森ビル"
+    ],
+    "general_contractor": [
+     "竹中工務店",
+     "熊谷組"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。2001年竣工。施工者は検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/149718445",
@@ -13637,10 +13703,13 @@
    "roles": {
     "operator": [
      "森ビル"
+    ],
+    "general_contractor": [
+     "戸田建設"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。2001年10月竣工の住宅棟（森ビル開発）。施工者は検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/149718491",
@@ -14046,9 +14115,13 @@
    "major": true,
    "lng": 139.7497844696045,
    "lat": 35.66402141959636,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "三井住友建設"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-08）：所有・施工は公開資料で確認できず。検索1回で確認できず"
+   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず"
   },
   {
    "cid": "way/150885019",

@@ -1,18 +1,18 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-08T10:27:43.833Z",
+ "measured_at": "2026-11-08T10:39:26.682Z",
  "all": {
   "buildings": 1742,
   "any": 91,
-  "operator_or_owner": 84,
-  "general_contractor": 29,
+  "operator_or_owner": 85,
+  "general_contractor": 36,
   "checked_unknown": 0
  },
  "major": {
   "buildings": 316,
   "any": 55,
-  "operator_or_owner": 52,
-  "general_contractor": 21,
+  "operator_or_owner": 53,
+  "general_contractor": 28,
   "checked_unknown": 0
  },
  "rows": [
@@ -7816,10 +7816,13 @@
    "roles": {
     "operator": [
      "パルコ"
+    ],
+    "general_contractor": [
+     "竹中工務店"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。2019年11月開業（市街地再開発事業）。施工者は検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/544210710",
@@ -8298,10 +8301,13 @@
     ],
     "operator": [
      "IHGホテルズ&リゾーツ"
+    ],
+    "general_contractor": [
+     "熊谷組"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
+   "note": null
   },
   {
    "cid": "way/1251343320",
@@ -8326,10 +8332,13 @@
    "roles": {
     "developer": [
      "パン・パシフィック・インターナショナルホールディングス"
+    ],
+    "general_contractor": [
+     "熊谷組"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
+   "note": null
   },
   {
    "cid": "way/1284862499",
@@ -8514,10 +8523,13 @@
    "roles": {
     "general_contractor": [
      "西松建設"
+    ],
+    "developer": [
+     "住友不動産"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず。サイバーエージェントの拠点。所有者は検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/1528064869",
@@ -10399,10 +10411,16 @@
    "roles": {
     "operator": [
      "住友不動産"
+    ],
+    "general_contractor": [
+     "大林組",
+     "清水建設",
+     "熊谷組",
+     "鹿島建設"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。検索1回で施工者を確認できず"
+   "note": null
   },
   {
    "cid": "way/140501118",
@@ -12414,10 +12432,13 @@
     ],
     "owner": [
      "住友不動産"
+    ],
+    "general_contractor": [
+     "西松建設"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。施工者は検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/674381224",
@@ -12597,10 +12618,13 @@
     "developer": [
      "渋谷駅桜丘口地区市街地再開発組合",
      "東急不動産"
+    ],
+    "general_contractor": [
+     "戸田建設"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
+   "note": null
   },
   {
    "cid": "way/1238520570",
@@ -12896,14 +12920,21 @@
    "lat": 35.65874331921093,
    "roles": {
     "owner": [
-     "ジャパンリアルエステイト投資法人"
+     "ジャパンリアルエステイト投資法人",
+     "三菱地所"
     ],
     "operator": [
      "三菱地所"
+    ],
+    "developer": [
+     "東邦生命保険"
+    ],
+    "general_contractor": [
+     "鹿島建設"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：所有・施工は公開資料で確認できず。1975年竣工。検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/96357002",

@@ -1,19 +1,19 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-08T10:27:45.752Z",
+ "measured_at": "2026-11-08T10:39:28.746Z",
  "all": {
   "buildings": 2878,
-  "any": 116,
-  "operator_or_owner": 106,
-  "general_contractor": 46,
-  "checked_unknown": 4
+  "any": 120,
+  "operator_or_owner": 110,
+  "general_contractor": 50,
+  "checked_unknown": 0
  },
  "major": {
   "buildings": 494,
-  "any": 85,
-  "operator_or_owner": 76,
-  "general_contractor": 41,
-  "checked_unknown": 4
+  "any": 89,
+  "operator_or_owner": 80,
+  "general_contractor": 45,
+  "checked_unknown": 0
  },
  "rows": [
   {
@@ -12717,9 +12717,18 @@
    "major": true,
    "lng": 139.69423592090607,
    "lat": 35.688720557391086,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "東京シティコア"
+    ],
+    "general_contractor": [
+     "安藤ハザマ",
+     "鉄建建設",
+     "西武建設"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-08）：所有・施工は公開資料で確認できず。検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/109501208",
@@ -21116,9 +21125,18 @@
    "major": true,
    "lng": 139.68760013580322,
    "lat": 35.68353559259234,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "日本電信電話"
+    ],
+    "general_contractor": [
+     "大成建設",
+     "鹿島建設",
+     "竹中工務店"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-08）：所有・施工は公開資料で確認できず。検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/202054572",
@@ -21754,9 +21772,21 @@
    "major": true,
    "lng": 139.6869456768036,
    "lat": 35.68323929871118,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "NTT都市開発リート投資法人"
+    ],
+    "operator": [
+     "東京オペラシティビル"
+    ],
+    "general_contractor": [
+     "竹中工務店",
+     "大林組",
+     "鹿島建設"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-08）：所有・施工は公開資料で確認できず。1996年竣工。検索1回で建築主・施工者を確認できず"
+   "note": null
   },
   {
    "cid": "way/312784752",
@@ -21813,9 +21843,20 @@
    "major": true,
    "lng": 139.68990683555603,
    "lat": 35.69258509765472,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "住友生命保険"
+    ],
+    "operator": [
+     "新宿グリーンビル管理"
+    ],
+    "general_contractor": [
+     "佐藤工業",
+     "清水建設"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-08）：所有・施工は公開資料で確認できず。1986年竣工。検索1回で確認できず"
+   "note": null
   },
   {
    "cid": "way/322820360",
