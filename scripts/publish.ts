@@ -328,7 +328,7 @@ type Research = {
 const RESEARCH_LABEL: Record<string, string> = { developer: "開発・建築主", owner: "所有者", operator: "運営・管理", general_contractor: "施工" };
 // 位置は重点エリアの一覧（data/focus/<area>.json）から
 const focusPos = new Map<string, [number, number]>();
-for (const f of ["tokyo-station", "roppongi-toranomon", "shibuya"]) for (const r of read<{ rows: { cid: string; lng: number; lat: number }[] }>(`data/focus/${f}.json`, { rows: [] }).rows) focusPos.set(r.cid, [r.lng, r.lat]);
+for (const f of ["tokyo-station", "roppongi-toranomon", "shibuya", "shinjuku", "shinagawa"]) for (const r of read<{ rows: { cid: string; lng: number; lat: number }[] }>(`data/focus/${f}.json`, { rows: [] }).rows) focusPos.set(r.cid, [r.lng, r.lat]);
 for (const [cid, r] of Object.entries(read<{ buildings: Record<string, Research> }>("data/focus/research.json", { buildings: {} }).buildings)) {
   const lc = localCentroid.get(cid) ?? focusPos.get(cid);
   const h = (hints[cid] ??= { building_label: r.name, wikidata_item: "", lng: lc?.[0] ?? null, lat: lc?.[1] ?? null, items: [] });

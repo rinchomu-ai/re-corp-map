@@ -28,7 +28,7 @@ export const BRAND_RULES: BrandRule[] = [
   // ---- 分譲マンション（分譲時の開発会社）----
   { re: r("パーク(?:コート|シティ|ホームズ|リュクス|ナード|タワー(?!ホテル))"), brand: "パークコート・パークシティ・パークホームズ・パークタワー等", company: "三井不動産レジデンシャル", role: "developer", kind: "分譲マンション" },
   { re: r("パークハウス"), brand: "ザ・パークハウス", company: "三菱地所レジデンス", role: "developer", kind: "分譲マンション" },
-  { re: r("(?:シティ(?:タワー|ハウス|テラス)|ワールドシティタワーズ)"), brand: "シティタワー・シティハウス・シティテラス", company: "住友不動産", role: "developer", kind: "分譲マンション" },
+  { re: r("(?:シティ(?:タワー|ハウス|テラス)|ワールドシティタワーズ|city ?(?:tower|house|terrace)(?! hotel))"), brand: "シティタワー・シティハウス・シティテラス", company: "住友不動産", role: "developer", kind: "分譲マンション" },
   { re: r("(?:ブリリア|brillia)"), brand: "Brillia", company: "東京建物", role: "developer", kind: "分譲マンション" },
   { re: r("(?:プラウド|proud)"), brand: "プラウド", company: "野村不動産", role: "developer", kind: "分譲マンション" },
   { re: r("(?:ブランズ|branz)"), brand: "ブランズ", company: "東急不動産", role: "developer", kind: "分譲マンション" },

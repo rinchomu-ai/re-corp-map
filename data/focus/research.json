@@ -1515,6 +1515,256 @@
    "name": "Roppongi Hills North Tower",
    "relations": [],
    "memo": "運営は建物名から森ビルと推定済み。施工者は検索1回で確認できず"
+  },
+  "way/153148303": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿パークタワー",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東京ガス不動産",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_shinjuku-park-tower",
+     "note": "事業者・所有者（2022年11月時点の都資料）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_shinjuku-park-tower",
+     "note": "鹿島・清水・大成の共同企業体（1994年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_shinjuku-park-tower",
+     "note": "共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_shinjuku-park-tower",
+     "note": "共同企業体"
+    }
+   ]
+  },
+  "way/163551914": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "コスモポリス品川",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "コスモスイニシア",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000048313/",
+     "note": "施主（分譲時の社名はリクルートコスモス）。分譲マンションのため現在の所有者は各区分所有者"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000048313/",
+     "note": ""
+    }
+   ]
+  },
+  "way/158140101": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "コンシェリア西新宿タワーズウェスト",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "クレアスライフ",
+     "source_url": "https://www.stepon.co.jp/premier/csra-nishishinjuku-twsw/",
+     "note": "分譲（2008年竣工）。現在の所有者は各区分所有者"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.stepon.co.jp/premier/csra-nishishinjuku-twsw/",
+     "note": ""
+    }
+   ]
+  },
+  "way/172281405": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner"
+   ],
+   "name": "キヤノンSタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/chronicle/works/37110.html",
+     "note": "品川グランドコモンズ（品川駅東口再開発B-1地区）の一棟"
+    }
+   ]
+  },
+  "way/157084824": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "品川インターシティA棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/chronicle/works/26000.html",
+     "note": "共同事業者（品川駅東口再開発A-1地区）"
+    }
+   ]
+  },
+  "way/157084798": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "品川インターシティB棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/chronicle/works/26000.html",
+     "note": "共同事業者"
+    }
+   ]
+  },
+  "way/157084596": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "品川インターシティC棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/chronicle/works/26000.html",
+     "note": "共同事業者"
+    }
+   ]
+  },
+  "way/95793048": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "新宿モノリス",
+   "relations": [],
+   "memo": "検索1回で確認できず"
+  },
+  "way/313922226": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "新宿グリーンタワービル",
+   "relations": [],
+   "memo": "1986年竣工。検索1回で確認できず"
+  },
+  "way/202054571": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "NTT東日本本社ビル",
+   "relations": [],
+   "memo": "検索1回で確認できず"
+  },
+  "relation/2102189": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "品川Vタワー",
+   "relations": [],
+   "memo": "検索1回で確認できず"
+  },
+  "way/230341831": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿パークタワー（同じ建物の別の棟部分）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東京ガス不動産",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_shinjuku-park-tower",
+     "note": "事業者・所有者（2022年11月時点の都資料）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_shinjuku-park-tower",
+     "note": "鹿島・清水・大成の共同企業体（1994年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_shinjuku-park-tower",
+     "note": "共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_shinjuku-park-tower",
+     "note": "共同企業体"
+    }
+   ]
+  },
+  "way/230341832": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿パークタワー（同じ建物の別の棟部分）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東京ガス不動産",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_shinjuku-park-tower",
+     "note": "事業者・所有者（2022年11月時点の都資料）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_shinjuku-park-tower",
+     "note": "鹿島・清水・大成の共同企業体（1994年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_shinjuku-park-tower",
+     "note": "共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_shinjuku-park-tower",
+     "note": "共同企業体"
+    }
+   ]
+  },
+  "way/312628595": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "東京オペラシティタワー",
+   "relations": [],
+   "memo": "1996年竣工。検索1回で建築主・施工者を確認できず"
+  },
+  "way/156677200": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "品川イーストワンタワー",
+   "relations": [],
+   "memo": "2003年竣工。検索1回で施工者を確認できず"
   }
  }
 }
