@@ -1,19 +1,19 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-08T15:00:11.246Z",
+ "measured_at": "2026-11-08T15:02:28.281Z",
  "all": {
   "buildings": 1362,
-  "any": 187,
-  "operator_or_owner": 175,
-  "general_contractor": 120,
-  "checked_unknown": 1
+  "any": 195,
+  "operator_or_owner": 181,
+  "general_contractor": 136,
+  "checked_unknown": 5
  },
  "major": {
   "buildings": 218,
-  "any": 120,
-  "operator_or_owner": 114,
-  "general_contractor": 101,
-  "checked_unknown": 1
+  "any": 128,
+  "operator_or_owner": 120,
+  "general_contractor": 117,
+  "checked_unknown": 5
  },
  "rows": [
   {
@@ -227,7 +227,13 @@
    "major": true,
    "lng": 139.74542319774628,
    "lat": 35.67075038262414,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店",
+     "安藤建設",
+     "三井建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -1110,11 +1116,15 @@
    "lat": 35.669970305225334,
    "roles": {
     "owner": [
-     "大和ハウスリート投資法人"
+     "大和ハウスリート投資法人",
+     "コスモスイニシア"
+    ],
+    "operator": [
+     "コスモスホテルマネジメント"
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/144387974",
@@ -3405,6 +3415,12 @@
    "roles": {
     "owner": [
      "インヴィンシブル投資法人"
+    ],
+    "general_contractor": [
+     "東急建設"
+    ],
+    "operator": [
+     "マイステイズ・ホテル・マネジメント"
     ]
    },
    "share": null,
@@ -3944,7 +3960,15 @@
    "major": true,
    "lng": 139.73909318447113,
    "lat": 35.673234377182695,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "戸田建設"
+    ],
+    "developer": [
+     "サンケイビル",
+     "オリックス"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4083,7 +4107,11 @@
    "major": true,
    "lng": 139.741593003273,
    "lat": 35.67145636788813,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "鹿島建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4805,10 +4833,13 @@
    "roles": {
     "operator": [
      "森ビル"
+    ],
+    "developer": [
+     "森ビル"
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/148653686",
@@ -5657,7 +5688,7 @@
    "lat": 35.66010755200117,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/148812650",
@@ -6635,6 +6666,9 @@
    "roles": {
     "owner": [
      "積水ハウス・リート投資法人"
+    ],
+    "general_contractor": [
+     "五洋建設"
     ]
    },
    "share": null,
@@ -6926,7 +6960,7 @@
    "lat": 35.662264997177516,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/161725058",
@@ -7183,9 +7217,13 @@
    "major": true,
    "lng": 139.73682940006256,
    "lat": 35.66198169962046,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "レーテックコンサルタンツ"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/161726529",
@@ -11074,6 +11112,9 @@
    "roles": {
     "developer": [
      "東急不動産"
+    ],
+    "general_contractor": [
+     "清水建設"
     ]
    },
    "share": null,
@@ -11133,6 +11174,9 @@
     ],
     "owner": [
      "住友不動産"
+    ],
+    "general_contractor": [
+     "前田建設工業"
     ]
    },
    "share": null,
@@ -11716,6 +11760,9 @@
    "roles": {
     "owner": [
      "NTT都市開発リート投資法人"
+    ],
+    "general_contractor": [
+     "大林組"
     ]
    },
    "share": null,
@@ -11744,6 +11791,9 @@
    "roles": {
     "owner": [
      "KDX不動産投資法人"
+    ],
+    "general_contractor": [
+     "鹿島建設"
     ]
    },
    "share": null,
@@ -13240,7 +13290,14 @@
    "major": true,
    "lng": 139.74920511245728,
    "lat": 35.669817775233966,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "owner": [
+     "ヒューリック"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -13429,7 +13486,7 @@
    "lat": 35.668736982945944,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/148693454",
@@ -14210,6 +14267,9 @@
    "roles": {
     "developer": [
      "大京"
+    ],
+    "general_contractor": [
+     "松村組"
     ]
    },
    "share": null,
@@ -14313,7 +14373,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/150861308",
@@ -14679,7 +14739,15 @@
    "major": true,
    "lng": 139.75144743919373,
    "lat": 35.66904640481373,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "owner": [
+     "中央日本土地建物",
+     "日本技術貿易"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14820,7 +14888,7 @@
    "lat": 35.6689025891652,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/150885134",
@@ -15725,7 +15793,14 @@
    "major": true,
    "lng": 139.75370585918427,
    "lat": 35.6662484902317,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "owner": [
+     "大和地所レジデンス"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -15785,7 +15860,14 @@
    "major": true,
    "lng": 139.75323379039764,
    "lat": 35.66813992609286,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "owner": [
+     "明産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -16868,6 +16950,9 @@
    "roles": {
     "operator": [
      "住友不動産"
+    ],
+    "general_contractor": [
+     "清水建設"
     ]
    },
    "share": null,
@@ -16956,6 +17041,12 @@
    "roles": {
     "owner": [
      "KDX不動産投資法人"
+    ],
+    "general_contractor": [
+     "清水建設"
+    ],
+    "developer": [
+     "日本土地建物"
     ]
    },
    "share": null,

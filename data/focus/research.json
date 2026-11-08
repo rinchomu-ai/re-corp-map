@@ -7717,6 +7717,377 @@
      "note": "2025年10月に一括売却を発表（売却先は記載なし）"
     }
    ]
+  },
+  "way/148435310": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "赤坂スターゲートプラザ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kajima.co.jp/tech/kd/works/164/index.html?id=164&sort=year",
+     "note": "設計施工。2011年竣工"
+    }
+   ]
+  },
+  "way/148693422": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "虎ノ門ファーストガーデン",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.hulic.co.jp/business/rent/office/347",
+     "note": "設計 日建設計。2010年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "ヒューリック",
+     "source_url": "https://www.hulic.co.jp/business/rent/office/347",
+     "note": "自社のオフィス一覧に掲載"
+    }
+   ]
+  },
+  "way/150885100": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "虎ノ門イーストビルディング",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.chuo-nittochi.co.jp/business/rent/office/8646.html",
+     "note": "清水建設・日土地建設・増岡組JV。2006年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "中央日本土地建物",
+     "source_url": "https://www.chuo-nittochi.co.jp/news/200604/181000.html",
+     "note": "日本技術貿易との共同ビル（持分は記載なし）"
+    },
+    {
+     "role": "owner",
+     "company": "日本技術貿易",
+     "source_url": "https://www.chuo-nittochi.co.jp/news/200604/181000.html",
+     "note": "共同ビル・本社"
+    }
+   ]
+  },
+  "way/150885132": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "Million Tower Toranomon",
+   "relations": []
+  },
+  "way/148653681": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "虎ノ門37森ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://bb-building.net/tokyo/deta/1073.html",
+     "note": "建築主。1981年竣工"
+    }
+   ]
+  },
+  "way/144387970": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "MIMARU東京 赤坂",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "コスモスイニシア",
+     "source_url": "https://www.daiwahouse.com/about/release/group/20180308150517.html",
+     "note": "事業主（大豊建設と共同）"
+    },
+    {
+     "role": "operator",
+     "company": "コスモスホテルマネジメント",
+     "source_url": "https://www.daiwahouse.com/about/release/group/20180308150517.html",
+     "note": "ホテル運営"
+    }
+   ]
+  },
+  "way/151311943": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "明産西新橋ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/tokyo/deta/885.html",
+     "note": "設計 三菱地所設計。2008年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "明産",
+     "source_url": "https://bb-building.net/tokyo/deta/885.html",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/151179660": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "大和地所レジデンス虎ノ門ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyskysky.net/construction/202384.html",
+     "note": "設計 松田平田設計。2023年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "大和地所レジデンス",
+     "source_url": "https://skyskysky.net/construction/202384.html",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/150861300": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "HOTEL NEXUS DOOR TOKYO",
+   "relations": []
+  },
+  "way/154329531": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "留園ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/minato/ryuuen",
+     "note": "1989年竣工"
+    }
+   ]
+  },
+  "way/147835640": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ホテルマイステイズプレミア赤坂",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.lendlease.com/ja/jp/projects/hotel-mystays-premier-akasaka/",
+     "note": "レンドリースの事例ページの施工者欄。2016年竣工"
+    },
+    {
+     "role": "operator",
+     "company": "マイステイズ・ホテル・マネジメント",
+     "source_url": "https://www.lendlease.com/ja/jp/projects/hotel-mystays-premier-akasaka/",
+     "note": "発注者・ホテル運営（現 アイコニア・ホスピタリティ）"
+    }
+   ]
+  },
+  "way/161726528": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "六本木デュープレックスタワー",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "レーテックコンサルタンツ",
+     "source_url": "http://duplexcs.jp/eng/sa_list/roppongi/index.html",
+     "note": "サービスアパートメント運営（デュープレックス）"
+    }
+   ]
+  },
+  "way/220551393": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ブランズ東麻布",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.daikyo-anabuki.co.jp/building/TO00094471",
+     "note": "事業主 東急不動産。2012年竣工"
+    }
+   ]
+  },
+  "way/331306244": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "KDX虎ノ門一丁目ビル（旧 日土地虎ノ門ビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://kenedix-pm.com/building/minatoku/A-112.html",
+     "note": "2013年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "日本土地建物",
+     "source_url": "http://www.tatemonokiroku.com/2018/07/kdx.html",
+     "note": "建築主（現 中央日本土地建物）"
+    }
+   ]
+  },
+  "relation/11647869": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "特許庁総合庁舎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyscraperclub.com/?p=9167",
+     "note": "竹中・安藤・三井建設工事共同企業体。1989年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "安藤建設",
+     "source_url": "https://skyscraperclub.com/?p=9167",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://skyscraperclub.com/?p=9167",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/1057899285": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "住友不動産麻布十番ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.sumitomo-rd.co.jp/news/files/1701_0003/20170123_release_azabujyubanbuildingshunkou.pdf",
+     "note": "設計 日建設計。2017年竣工"
+    }
+   ]
+  },
+  "way/148693452": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "虎の門センタービルディング",
+   "relations": []
+  },
+  "way/134192214": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "KDX浜松町プレイス（旧 CROSS PLACE浜松町）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://kenedix-pm.com/building/toshin5ku/cross-place.html",
+     "note": "設計施工。2015年竣工"
+    }
+   ]
+  },
+  "way/150861263": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ライオンズマンション愛宕山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "松村組",
+     "source_url": "https://www.daikyo-anabuki.co.jp/building/TO00024611",
+     "note": "1979年竣工。分譲は大京観光"
+    }
+   ]
+  },
+  "way/134192191": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "プレミアステージ芝公園",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://sumai-kyokasho.net/premier-stage-shibakoen/",
+     "note": "大林組・住協建設の共同施工。2006年竣工（出典はこの1件のみ）"
+    },
+    {
+     "role": "owner",
+     "company": "NTT都市開発リート投資法人",
+     "source_url": "http://nud-reit.co.jp/ja/portfolio/detail.php?id=0040",
+     "note": "保有物件（ポートフォリオに掲載）"
+    }
+   ]
+  },
+  "way/161724959": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "エスティメゾン麻布永坂",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://rf12.jp/building/284/",
+     "note": "2004年竣工（出典はこの1件のみ）"
+    }
+   ]
+  },
+  "way/148812612": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ナビールコート麻布台",
+   "relations": []
+  },
+  "way/161725056": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "陽光セントラル六本木ビル",
+   "relations": []
+  },
+  "way/148435269": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "S-GATE赤坂山王",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://www.orix-realestate.co.jp/news/pdf/press_161220_2.pdf",
+     "note": "2016年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "サンケイビル",
+     "source_url": "https://www.orix-realestate.co.jp/news/pdf/press_161220_2.pdf",
+     "note": "オリックスとの共同事業"
+    },
+    {
+     "role": "developer",
+     "company": "オリックス",
+     "source_url": "https://www.orix-realestate.co.jp/news/pdf/press_161220_2.pdf",
+     "note": "サンケイビルとの共同事業"
+    }
+   ]
   }
  }
 }
