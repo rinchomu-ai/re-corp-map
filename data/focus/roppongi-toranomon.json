@@ -1,19 +1,19 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-08T09:55:07.172Z",
+ "measured_at": "2026-11-08T10:01:45.922Z",
  "all": {
   "buildings": 1362,
-  "any": 132,
-  "operator_or_owner": 116,
-  "general_contractor": 49,
-  "checked_unknown": 0
+  "any": 136,
+  "operator_or_owner": 121,
+  "general_contractor": 53,
+  "checked_unknown": 6
  },
  "major": {
   "buildings": 218,
-  "any": 66,
-  "operator_or_owner": 56,
-  "general_contractor": 30,
-  "checked_unknown": 0
+  "any": 70,
+  "operator_or_owner": 61,
+  "general_contractor": 34,
+  "checked_unknown": 6
  },
  "rows": [
   {
@@ -61,7 +61,14 @@
    "major": true,
    "lng": 139.7409063577652,
    "lat": 35.666396668852485,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "森ビル"
+    ],
+    "general_contractor": [
+     "竹中工務店"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -73,7 +80,14 @@
    "major": true,
    "lng": 139.74025189876556,
    "lat": 35.6663574451267,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "森ビル"
+    ],
+    "general_contractor": [
+     "竹中工務店"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -1498,7 +1512,7 @@
    "lat": 35.67051941078095,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：所有・施工は公開資料で確認できず。霞が関三丁目南地区（三井不動産・日鉄興和不動産の告知に記載）。検索1回で所有者・施工者を確認できず"
   },
   {
    "cid": "way/146179305",
@@ -1839,7 +1853,7 @@
    "lat": 35.67187908447102,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず。検索1回で確認できず"
   },
   {
    "cid": "way/146193821",
@@ -3207,7 +3221,7 @@
    "lat": 35.671351777872665,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：所有・施工は公開資料で確認できず。2000年竣工。検索1回で確認できず"
   },
   {
    "cid": "way/147830731",
@@ -3244,6 +3258,10 @@
    "roles": {
     "general_contractor": [
      "竹中工務店"
+    ],
+    "developer": [
+     "サンウッド",
+     "東急不動産"
     ]
    },
    "share": null,
@@ -3810,7 +3828,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず。検索1回で確認できず"
   },
   {
    "cid": "way/148434058",
@@ -5029,7 +5047,11 @@
    "major": true,
    "lng": 139.74018216133118,
    "lat": 35.66547272708097,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "住友不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5095,7 +5117,7 @@
    "lat": 35.66379914494928,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず。検索1回で確認できず"
   },
   {
    "cid": "way/148781462",
@@ -5247,6 +5269,9 @@
    "lat": 35.664291635000595,
    "roles": {
     "operator": [
+     "住友不動産"
+    ],
+    "developer": [
      "住友不動産"
     ]
    },
@@ -9287,6 +9312,12 @@
     ],
     "owner": [
      "森トラストリート投資法人"
+    ],
+    "developer": [
+     "森トラスト"
+    ],
+    "general_contractor": [
+     "清水建設"
     ]
    },
    "share": null,
@@ -12236,7 +12267,7 @@
    "lat": 35.67068501330237,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：所有・施工は公開資料で確認できず。検索1回で確認できず"
   },
   {
    "cid": "way/145660847",
@@ -13575,7 +13606,11 @@
    "major": true,
    "lng": 139.74886178970337,
    "lat": 35.66358994471618,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "森ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -13985,7 +14020,7 @@
    "lat": 35.66402141959636,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：所有・施工は公開資料で確認できず。検索1回で確認できず"
   },
   {
    "cid": "way/150885019",
@@ -16788,6 +16823,12 @@
    "roles": {
     "operator": [
      "森ビル"
+    ],
+    "developer": [
+     "森ビル"
+    ],
+    "general_contractor": [
+     "竹中工務店"
     ]
    },
    "share": null,

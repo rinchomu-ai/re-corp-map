@@ -1,17 +1,17 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-08T09:55:04.407Z",
+ "measured_at": "2026-11-08T10:01:43.032Z",
  "all": {
   "buildings": 857,
   "any": 153,
-  "operator_or_owner": 139,
+  "operator_or_owner": 140,
   "general_contractor": 99,
   "checked_unknown": 10
  },
  "major": {
   "buildings": 194,
   "any": 85,
-  "operator_or_owner": 77,
+  "operator_or_owner": 78,
   "general_contractor": 65,
   "checked_unknown": 10
  },
@@ -2164,7 +2164,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。2009年竣工（大手町一丁目地区第一種市街地再開発事業）。施工者は検索2回で確認できず"
   },
   {
    "cid": "way/315961694",
@@ -7088,6 +7088,10 @@
    "roles": {
     "general_contractor": [
      "戸田建設"
+    ],
+    "owner": [
+     "永坂産業",
+     "石橋財団"
     ]
    },
    "share": null,

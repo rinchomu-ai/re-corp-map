@@ -62,6 +62,8 @@ export const BRAND_RULES: BrandRule[] = [
   { re: /^東京ミッドタウン|三井タワー|^(COREDO|コレド)/i, brand: "東京ミッドタウン・三井タワー・COREDO", company: "三井不動産", role: "operator", kind: "オフィス" },
   { re: /^東急プラザ|^渋谷(ソラスタ|フクラス)|^(Shibuya Sakura Stage|渋谷サクラステージ)/i, brand: "東急プラザ・渋谷ソラスタ等", company: "東急不動産", role: "operator", kind: "オフィス" },
   { re: /トラスト(タワー|シティ)/, brand: "○○トラストタワー・トラストシティ", company: "森トラスト", role: "operator", kind: "オフィス", area: [TOKYO_23] },
+  { re: /^愛宕(フォレスト|MORI)タワー|^愛宕グリーンヒルズ/i, brand: "愛宕グリーンヒルズ", company: "森ビル", role: "operator", kind: "オフィス", area: [TOKYO_23] },
+  { re: /^泉ガーデン/, brand: "泉ガーデン", company: "住友不動産", role: "developer", kind: "オフィス", area: [TOKYO_23] },
   // ---- 商業施設（運営）----
   { re: /^イオンモール/, brand: "イオンモール", company: "イオンモール", role: "operator", kind: "商業施設" },
   { re: /^(?:三井ショッピングパーク)?\s*ららぽーと|^ラゾーナ川崎/, brand: "ららぽーと", company: "三井不動産", role: "operator", kind: "商業施設" },

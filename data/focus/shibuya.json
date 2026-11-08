@@ -1,18 +1,18 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-08T09:55:09.966Z",
+ "measured_at": "2026-11-08T10:01:48.891Z",
  "all": {
   "buildings": 1742,
-  "any": 88,
-  "operator_or_owner": 81,
-  "general_contractor": 25,
+  "any": 91,
+  "operator_or_owner": 84,
+  "general_contractor": 29,
   "checked_unknown": 0
  },
  "major": {
   "buildings": 316,
-  "any": 52,
-  "operator_or_owner": 49,
-  "general_contractor": 17,
+  "any": 55,
+  "operator_or_owner": 52,
+  "general_contractor": 21,
   "checked_unknown": 0
  },
  "rows": [
@@ -8261,7 +8261,14 @@
    "major": true,
    "lng": 139.7017514705658,
    "lat": 35.66314103403254,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "三井不動産"
+    ],
+    "general_contractor": [
+     "竹中工務店"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8510,7 +8517,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず。サイバーエージェントの拠点。所有者は検索1回で確認できず"
   },
   {
    "cid": "way/1528064869",
@@ -12410,7 +12417,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。施工者は検索1回で確認できず"
   },
   {
    "cid": "way/674381224",
@@ -12982,7 +12989,16 @@
    "major": true,
    "lng": 139.70497012138367,
    "lat": 35.66243497522928,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "三井不動産",
+     "住友商事"
+    ],
+    "general_contractor": [
+     "大成建設",
+     "東急建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -13937,7 +13953,14 @@
    "major": true,
    "lng": 139.7029960155487,
    "lat": 35.66070902742569,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "日鉄興和不動産"
+    ],
+    "general_contractor": [
+     "熊谷組"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -18165,6 +18188,9 @@
    "roles": {
     "developer": [
      "三菱地所レジデンス"
+    ],
+    "general_contractor": [
+     "清水建設"
     ]
    },
    "share": null,

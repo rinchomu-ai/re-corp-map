@@ -1115,6 +1115,304 @@
    "name": "渋谷クロスタワー",
    "relations": [],
    "memo": "1975年竣工。検索1回で確認できず"
+  },
+  "way/819117400": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "虎ノ門ヒルズ レジデンシャルタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000407308/",
+     "note": "施主"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000407308/",
+     "note": "不動産サイトの物件概要（分譲時資料に基づく）"
+    }
+   ]
+  },
+  "way/762814227": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "神谷町トラストタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "森トラスト",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal31_03.pdf",
+     "note": "建築主"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal31_03.pdf",
+     "note": "2020年3月竣工"
+    }
+   ]
+  },
+  "way/96368982": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "青山パークタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000045586/",
+     "note": "施主・分譲（三井不動産・住友商事ほか）。分譲マンションのため現在の所有者は各区分所有者"
+    },
+    {
+     "role": "developer",
+     "company": "住友商事",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000045586/",
+     "note": "施主"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000045586/",
+     "note": "大成・東急ほかの共同施工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000045586/",
+     "note": "共同施工"
+    }
+   ]
+  },
+  "way/315961564": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "経団連会館",
+   "relations": [],
+   "memo": "2009年竣工（大手町一丁目地区第一種市街地再開発事業）。施工者は検索2回で確認できず"
+  },
+  "way/148434044": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner"
+   ],
+   "name": "T-CUBE",
+   "relations": [],
+   "memo": "検索1回で確認できず"
+  },
+  "way/150861343": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "愛宕山タワー",
+   "relations": [],
+   "memo": "検索1回で確認できず"
+  },
+  "way/187797448": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ミュージアムタワー京橋",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "永坂産業",
+     "source_url": "https://bijutsutecho.com/magazine/news/headline/26313",
+     "note": "建築主。高層部オフィスを区分所有",
+     "ownership": "区分所有"
+    },
+    {
+     "role": "owner",
+     "company": "石橋財団",
+     "source_url": "https://bijutsutecho.com/magazine/news/headline/26313",
+     "note": "建築主。アーティゾン美術館部分を区分所有",
+     "ownership": "区分所有"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://www.nikkenren.com/publication/ACe/ce/ace2211/pdf/P38-39_202211.pdf",
+     "note": "2019年7月竣工"
+    }
+   ]
+  },
+  "way/147830769": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "赤坂タワーレジデンス Top of the Hill",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "サンウッド",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000075632/",
+     "note": "施主・分譲（サンウッド・東急不動産ほか）。分譲マンションのため現在の所有者は各区分所有者"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000075632/",
+     "note": "施主・分譲"
+    }
+   ]
+  },
+  "relation/4240734": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "六本木アークタワーズ イースト",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000075629/",
+     "note": "分譲会社（1986年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000075629/",
+     "note": ""
+    }
+   ]
+  },
+  "relation/4240748": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "六本木アークタワーズ ウエスト",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://www.stepon.co.jp/premier/ark-tws-west/",
+     "note": "分譲会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.stepon.co.jp/premier/ark-tws-west/",
+     "note": ""
+    }
+   ]
+  },
+  "way/147830721": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "赤坂溜池タワーレジデンス",
+   "relations": [],
+   "memo": "2000年竣工。検索1回で確認できず"
+  },
+  "way/1493582798": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner"
+   ],
+   "name": "アベマタワーズ",
+   "relations": [],
+   "memo": "サイバーエージェントの拠点。所有者は検索1回で確認できず"
+  },
+  "way/145660817": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "東京倶楽部ビルディング",
+   "relations": [],
+   "memo": "霞が関三丁目南地区（三井不動産・日鉄興和不動産の告知に記載）。検索1回で所有者・施工者を確認できず"
+  },
+  "way/145660845": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "大同生命霞が関ビル",
+   "relations": [],
+   "memo": "検索1回で確認できず"
+  },
+  "way/148781458": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner"
+   ],
+   "name": "神谷町MTビル",
+   "relations": [],
+   "memo": "検索1回で確認できず"
+  },
+  "way/146193818": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner"
+   ],
+   "name": "国際新赤坂ビル 西館",
+   "relations": [],
+   "memo": "検索1回で確認できず"
+  },
+  "way/1243122188": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "sequence MIYASHITA PARK（MIYASHITA PARK）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://digitalpr.jp/r/37040",
+     "note": "渋谷区と三井不動産のPPP事業（立体都市公園制度）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://architecturephoto.net/98771",
+     "note": "設計・施工（プロジェクトアーキテクトは日建設計）"
+    }
+   ]
+  },
+  "way/1385351879": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ザ・パークハウス渋谷美竹",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.livable.co.jp/mansion/library/0000074989/",
+     "note": "分譲は三菱地所レジデンス（定期借地権）"
+    }
+   ]
+  },
+  "way/138594103": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "テラス渋谷美竹",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日鉄興和不動産",
+     "source_url": "https://www.land-create.co.jp/mansion_guide/detail.php?id=15309",
+     "note": "分譲時は新日鉄興和不動産（現 日鉄興和不動産）。分譲マンションのため現在の所有者は各区分所有者"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.land-create.co.jp/mansion_guide/detail.php?id=15309",
+     "note": ""
+    }
+   ]
+  },
+  "way/449312281": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "住友不動産渋谷ガーデンタワー",
+   "relations": [],
+   "memo": "施工者は検索1回で確認できず"
   }
  }
 }
