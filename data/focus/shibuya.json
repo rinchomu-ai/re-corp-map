@@ -1,19 +1,19 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-08T15:05:44.868Z",
+ "measured_at": "2026-11-08T15:07:08.339Z",
  "all": {
   "buildings": 1742,
-  "any": 129,
-  "operator_or_owner": 121,
-  "general_contractor": 83,
-  "checked_unknown": 6
+  "any": 136,
+  "operator_or_owner": 125,
+  "general_contractor": 88,
+  "checked_unknown": 9
  },
  "major": {
   "buildings": 316,
-  "any": 93,
-  "operator_or_owner": 89,
-  "general_contractor": 75,
-  "checked_unknown": 6
+  "any": 100,
+  "operator_or_owner": 93,
+  "general_contractor": 80,
+  "checked_unknown": 9
  },
  "rows": [
   {
@@ -134,7 +134,7 @@
    "lat": 35.65941454209057,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/72541058",
@@ -705,7 +705,7 @@
    "lat": 35.65733111758807,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/136396923",
@@ -818,7 +818,14 @@
    "major": true,
    "lng": 139.69897270202637,
    "lat": 35.657126259105766,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "東急建設"
+    ],
+    "operator": [
+     "東急不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3683,7 +3690,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/136691341",
@@ -6079,7 +6086,7 @@
    "lat": 35.66165917502426,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/138391431",
@@ -7359,7 +7366,14 @@
    "major": true,
    "lng": 139.70235228538513,
    "lat": 35.66372941159914,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "東急建設"
+    ],
+    "owner": [
+     "野村不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9706,9 +9720,13 @@
    "major": true,
    "lng": 139.69349026679993,
    "lat": 35.65536532622403,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "東急リゾーツ＆ステイ"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/136396058",
@@ -14243,7 +14261,11 @@
    "major": true,
    "lng": 139.70536172389984,
    "lat": 35.66032983692496,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "真柄建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14587,7 +14609,11 @@
    "major": true,
    "lng": 139.70501840114594,
    "lat": 35.66063929137678,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "西松建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -15373,7 +15399,11 @@
    "major": true,
    "lng": 139.70687985420227,
    "lat": 35.661162310259144,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "辰建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -20175,9 +20205,13 @@
    "major": true,
    "lng": 139.7054100036621,
    "lat": 35.654262544029805,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "ボルテックス"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。地図の名前が「VORT渋谷」のみで、VORT渋谷east／eastⅡのどれか特定できず"
   },
   {
    "cid": "way/141077233",
@@ -20473,7 +20507,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/141478777",

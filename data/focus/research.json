@@ -8508,6 +8508,154 @@
      "note": "看護婦宿舎として建設（1981年）"
     }
    ]
+  },
+  "way/138389323": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ワールド宇田川ビル",
+   "relations": []
+  },
+  "way/138913858": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "GEMS神宮前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.nomura-re.co.jp/cfiles/info/n2018033000154.pdf",
+     "note": "設計 野村不動産。2018年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "野村不動産",
+     "source_url": "https://www.nomura-re.co.jp/cfiles/info/n2018033000154.pdf",
+     "note": "事業主（GEMSシリーズ）"
+    }
+   ]
+  },
+  "way/136396054": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "東急ステイ渋谷",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東急リゾーツ＆ステイ",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000469.000055787.html",
+     "note": "ホテル運営"
+    }
+   ]
+  },
+  "way/136396917": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "SNT渋谷ビル",
+   "relations": []
+  },
+  "way/141478773": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "レジディア代官山",
+   "relations": []
+  },
+  "way/138910916": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "セントラル渋谷246",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "辰建設",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0036856/",
+     "note": "1984年竣工"
+    }
+   ]
+  },
+  "way/60739635": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "渋谷駅前ビル",
+   "relations": []
+  },
+  "way/136397699": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋谷プレイス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://office.tokyu-land.co.jp/bldg/shibuya_place/",
+     "note": "設計 日建設計。2009年竣工"
+    },
+    {
+     "role": "operator",
+     "company": "東急不動産",
+     "source_url": "https://office.tokyu-land.co.jp/bldg/shibuya_place/",
+     "note": "事業主・自社オフィス一覧に掲載"
+    }
+   ]
+  },
+  "way/136691340": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "渋谷フラッグ",
+   "relations": []
+  },
+  "way/141022020": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "VORT渋谷",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ボルテックス",
+     "source_url": "https://www.vortex-net.com/press/84275/",
+     "note": "VORTシリーズの開発会社"
+    }
+   ],
+   "memo": "地図の名前が「VORT渋谷」のみで、VORT渋谷east／eastⅡのどれか特定できず"
+  },
+  "way/138671613": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "スタープラザ青山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://www.homes.co.jp/archive/b-20130132/",
+     "note": "1987年竣工"
+    }
+   ]
+  },
+  "way/138594115": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "グローリア宮益坂",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "真柄建設",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000101166/",
+     "note": "1983年竣工。分譲は初穂"
+    }
+   ]
   }
  }
 }
