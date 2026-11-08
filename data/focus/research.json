@@ -8088,6 +8088,183 @@
      "note": "サンケイビルとの共同事業"
     }
    ]
+  },
+  "way/164002696": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "京急第7ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "京浜急行電鉄",
+     "source_url": "https://best-tokyo.com/office/items/16729",
+     "note": "京急グループのビル（京急EXイン高輪が入居）"
+    }
+   ]
+  },
+  "way/215743327": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "高輪グランドハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://ebisu-sales.com/mansion/%E5%A3%B2%E8%B2%B7/2360/",
+     "note": "1971年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "日綿実業",
+     "source_url": "https://www.dh-realestate.co.jp/zukan/188789",
+     "note": "分譲時の売主（現 双日）"
+    }
+   ]
+  },
+  "way/215743307": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "協和高輪マンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三木組",
+     "source_url": "https://residenceinfo.mitsui-chintai.co.jp/rent/104/outline",
+     "note": "2006年竣工（三井の賃貸の物件概要）"
+    },
+    {
+     "role": "operator",
+     "company": "三井不動産レジデンシャルリース",
+     "source_url": "https://residenceinfo.mitsui-chintai.co.jp/rent/104/outline",
+     "note": "賃貸運営"
+    }
+   ]
+  },
+  "way/157321210": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "レジディア北品川",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "アドバンス・レジデンス投資法人",
+     "source_url": "https://www.adr-reit.com/files/optionallink/00002855_file.pdf",
+     "note": "保有していた（解体前）"
+    }
+   ],
+   "memo": "京急線の連続立体交差事業に伴い解体済み（2025年）"
+  },
+  "way/567610333": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "AXAS品川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "冨士工",
+     "source_url": "https://mansion-investment.jp/case/%E3%82%A2%E3%82%AF%E3%82%B5%E3%82%B9%E5%93%81%E5%B7%9D/",
+     "note": "北品川1丁目の12階建て（出典はこの1件のみ）"
+    }
+   ]
+  },
+  "way/567614917": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ガリシア品川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "伊佐建設",
+     "source_url": "https://isa-const.jp/performance/105/",
+     "note": "伊佐建設の施工実績。2014年竣工（多田建設とする資料もあり）"
+    }
+   ]
+  },
+  "way/160911296": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "レジディア高輪桂坂",
+   "relations": []
+  },
+  "way/160911337": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "シティハイツ桂坂",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "港区",
+     "source_url": "https://www.to-kousya.or.jp/content/000024879.pdf",
+     "note": "区営住宅（都営トミンハイム桂坂を併設）"
+    }
+   ]
+  },
+  "way/157084818": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "藤和高輪ホームズ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0004293/",
+     "note": "分譲は藤和不動産・エフ・ティー都市開発"
+    },
+    {
+     "role": "developer",
+     "company": "藤和不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0004293/",
+     "note": "分譲時の売主（現 三菱地所レジデンス）"
+    }
+   ]
+  },
+  "way/215743317": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "高輪ホワイトマンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "白石建設",
+     "source_url": "https://lifullhomes-index.jp/buildings/b-929706/",
+     "note": "1972年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "白石土地",
+     "source_url": "https://www.ietan.jp/mansion_catalog/detail/M0000006910",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/215743287": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "REGNO PREMIERE TAKANAWA",
+   "relations": []
+  },
+  "way/216782239": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "高輪中央マンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "徳倉建設",
+     "source_url": "https://ebisu-sales.com/mansion/%E5%A3%B2%E8%B2%B7/3405/",
+     "note": "分譲も徳倉建設。1968年竣工"
+    }
+   ]
   }
  }
 }

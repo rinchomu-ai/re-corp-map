@@ -1,19 +1,19 @@
 {
  "area": "品川駅周辺（半径1km：港南・高輪）",
- "measured_at": "2026-11-08T15:02:35.475Z",
+ "measured_at": "2026-11-08T15:04:03.541Z",
  "all": {
   "buildings": 507,
-  "any": 65,
-  "operator_or_owner": 61,
-  "general_contractor": 42,
-  "checked_unknown": 1
+  "any": 75,
+  "operator_or_owner": 68,
+  "general_contractor": 49,
+  "checked_unknown": 2
  },
  "major": {
   "buildings": 90,
-  "any": 42,
-  "operator_or_owner": 40,
-  "general_contractor": 38,
-  "checked_unknown": 1
+  "any": 52,
+  "operator_or_owner": 47,
+  "general_contractor": 45,
+  "checked_unknown": 2
  },
  "rows": [
   {
@@ -771,7 +771,14 @@
    "major": true,
    "lng": 139.73567068576813,
    "lat": 35.62683193271989,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "フジタ"
+    ],
+    "developer": [
+     "藤和不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -965,9 +972,13 @@
    "major": true,
    "lng": 139.73944187164307,
    "lat": 35.62359212740039,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "アドバンス・レジデンス投資法人"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。京急線の連続立体交差事業に伴い解体済み（2025年）"
   },
   {
    "cid": "way/157573093",
@@ -1294,7 +1305,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/160911298",
@@ -1359,9 +1370,13 @@
    "major": true,
    "lng": 139.73791301250458,
    "lat": 35.63480225427653,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "港区"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/160911338",
@@ -1627,9 +1642,13 @@
    "major": true,
    "lng": 139.73522007465363,
    "lat": 35.62905568003953,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "京浜急行電鉄"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/164002697",
@@ -3766,7 +3785,7 @@
    "lat": 35.635268763796084,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/215743291",
@@ -3872,7 +3891,14 @@
    "major": true,
    "lng": 139.7388356924057,
    "lat": 35.63694730356124,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "三木組"
+    ],
+    "operator": [
+     "三井不動産レジデンシャルリース"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3908,7 +3934,14 @@
    "major": true,
    "lng": 139.73906636238098,
    "lat": 35.63718273229371,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "白石建設"
+    ],
+    "developer": [
+     "白石土地"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3968,7 +4001,14 @@
    "major": true,
    "lng": 139.73840653896332,
    "lat": 35.635713471270364,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "developer": [
+     "日綿実業"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4340,7 +4380,11 @@
    "major": true,
    "lng": 139.73765015602112,
    "lat": 35.6329056688479,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "徳倉建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5665,7 +5709,11 @@
    "major": true,
    "lng": 139.74088490009308,
    "lat": 35.62099321155843,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "冨士工"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5773,7 +5821,11 @@
    "major": true,
    "lng": 139.74064350128174,
    "lat": 35.621263572511936,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "伊佐建設"
+    ]
+   },
    "share": null,
    "note": null
   },
