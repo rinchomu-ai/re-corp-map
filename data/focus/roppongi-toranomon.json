@@ -1,19 +1,19 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-08T15:29:21.825Z",
+ "measured_at": "2026-11-08T15:30:59.400Z",
  "all": {
   "buildings": 1362,
-  "any": 196,
-  "operator_or_owner": 182,
-  "general_contractor": 136,
-  "checked_unknown": 6
+  "any": 202,
+  "operator_or_owner": 186,
+  "general_contractor": 140,
+  "checked_unknown": 12
  },
  "major": {
   "buildings": 218,
-  "any": 129,
-  "operator_or_owner": 121,
-  "general_contractor": 117,
-  "checked_unknown": 6
+  "any": 135,
+  "operator_or_owner": 125,
+  "general_contractor": 121,
+  "checked_unknown": 12
  },
  "rows": [
   {
@@ -1846,7 +1846,7 @@
    "lat": 35.67130384073644,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/146193811",
@@ -2564,9 +2564,13 @@
    "major": true,
    "lng": 139.729523062706,
    "lat": 35.66218654564697,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "エスエスユニオンビル"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。新築時の施工会社は不明（外装・耐震改修は幸成ハウジング）"
   },
   {
    "cid": "way/146708445",
@@ -5716,7 +5720,7 @@
    "lat": 35.661057706756736,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/148812661",
@@ -5738,7 +5742,11 @@
    "major": true,
    "lng": 139.74347591400146,
    "lat": 35.66055212122999,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "長谷工コーポレーション"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5963,7 +5971,7 @@
    "lat": 35.66474925577672,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/149707146",
@@ -6399,7 +6407,11 @@
    "major": true,
    "lng": 139.74613666534424,
    "lat": 35.6589089461601,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9216,7 +9228,17 @@
    "major": true,
    "lng": 139.7418987751007,
    "lat": 35.669312245178865,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "developer": [
+     "森ビル"
+    ],
+    "owner": [
+     "大成有楽不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -10545,7 +10567,7 @@
    "lat": 35.67032330208755,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/1378872362",
@@ -10826,9 +10848,13 @@
    "major": true,
    "lng": 139.7371405363083,
    "lat": 35.654109984029304,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "東京都住宅供給公社"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。施工は佐藤工業とする資料と東京都住宅供給公社（分譲元）とする資料があり確定できず"
   },
   {
    "cid": "way/206474935",
@@ -14952,7 +14978,7 @@
    "lat": 35.66847114066506,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/150885142",
@@ -15305,7 +15331,14 @@
    "major": true,
    "lng": 139.7524881362915,
    "lat": 35.66807891273231,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "三井住友建設"
+    ],
+    "owner": [
+     "虎ノ門法曹ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -15579,7 +15612,7 @@
    "lat": 35.666069803882024,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/151179574",

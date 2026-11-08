@@ -9470,6 +9470,156 @@
      "note": "1987年竣工時の施工者（仲介サイトでは東信地所と記載。食い違いあり）"
     }
    ]
+  },
+  "way/149707145": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ランディック虎ノ門ビル",
+   "relations": []
+  },
+  "way/150885214": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "虎ノ門法曹ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.stepon.co.jp/biz/detail_141Z5009/",
+     "note": "2006年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "虎ノ門法曹ビル",
+     "source_url": "http://thb.jp/oah/index.html",
+     "note": "事業主（株式会社虎ノ門法曹ビル）"
+    }
+   ]
+  },
+  "way/148812652": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "パレス麻布",
+   "relations": []
+  },
+  "way/206474919": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ツイン一の橋1号館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京都住宅供給公社",
+     "source_url": "https://library.smtrc.jp/mansion/573798.html",
+     "note": "分譲（1959年）"
+    }
+   ],
+   "memo": "施工は佐藤工業とする資料と東京都住宅供給公社（分譲元）とする資料があり確定できず"
+  },
+  "way/150885141": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "メゾンアンリツ虎ノ門",
+   "relations": []
+  },
+  "way/146708441": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ユニ六本木ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "エスエスユニオンビル",
+     "source_url": "https://kouseihousing.co.jp/gallery/%E3%83%A6%E3%83%8B%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%93%E3%83%AB%E3%80%80%E5%A4%96%E8%A3%85%E6%94%B9%E4%BF%AE/",
+     "note": "改修工事の発注者"
+    }
+   ],
+   "memo": "新築時の施工会社は不明（外装・耐震改修は幸成ハウジング）"
+  },
+  "way/146193808": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "Beltempo Akasaka",
+   "relations": []
+  },
+  "way/151179573": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "マストライフ虎ノ門",
+   "relations": []
+  },
+  "way/1378292574": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "NOIR AKASAKA BLDG",
+   "relations": []
+  },
+  "way/148817931": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "BPRプレイス神谷町（旧 CR神谷町ビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://bb-building.net/tokyo/deta/1028.html",
+     "note": "1989年竣工（旧 麻布台第一生命ビルディング）。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/150858786": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "32芝公園ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.take-office.co.jp/detail/13103060008.html",
+     "note": "1977年竣工（出典は仲介サイト1件のみ）"
+    }
+   ]
+  },
+  "way/502534797": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "赤坂榎坂ビル（旧 赤坂榎坂森ビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.mori.co.jp/press/release/post_179/",
+     "note": "設計施工。2009年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://www.mori.co.jp/press/release/post_179/",
+     "note": "事業者（竣工発表）"
+    },
+    {
+     "role": "owner",
+     "company": "大成有楽不動産",
+     "source_url": "https://www.taisei-yuraku.co.jp/business/building-asset/office/66.html",
+     "note": "自社のビル一覧に掲載"
+    }
+   ]
   }
  }
 }
