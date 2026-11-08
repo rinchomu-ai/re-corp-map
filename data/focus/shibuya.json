@@ -1,19 +1,19 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-08T14:52:23.116Z",
+ "measured_at": "2026-11-08T15:00:13.493Z",
  "all": {
   "buildings": 1742,
-  "any": 119,
-  "operator_or_owner": 114,
-  "general_contractor": 72,
-  "checked_unknown": 3
+  "any": 129,
+  "operator_or_owner": 121,
+  "general_contractor": 83,
+  "checked_unknown": 6
  },
  "major": {
   "buildings": 316,
-  "any": 83,
-  "operator_or_owner": 82,
-  "general_contractor": 64,
-  "checked_unknown": 3
+  "any": 93,
+  "operator_or_owner": 89,
+  "general_contractor": 75,
+  "checked_unknown": 6
  },
  "rows": [
   {
@@ -283,9 +283,13 @@
    "major": true,
    "lng": 139.70190167427063,
    "lat": 35.65974579286107,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "FPG"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/116806280",
@@ -1158,7 +1162,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/136467381",
@@ -1619,7 +1623,14 @@
    "major": true,
    "lng": 139.6948206424713,
    "lat": 35.65902662825734,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "熊谷組"
+    ],
+    "developer": [
+     "山田建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -1991,7 +2002,11 @@
    "major": true,
    "lng": 139.6960437297821,
    "lat": 35.658176698102814,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大日本土木"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6141,7 +6156,12 @@
    "major": true,
    "lng": 139.69664990901947,
    "lat": 35.66417831897468,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組",
+     "三井建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -7092,7 +7112,14 @@
    "major": true,
    "lng": 139.70097362995148,
    "lat": 35.66270519600261,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "五洋建設"
+    ],
+    "developer": [
+     "大年興業"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8666,7 +8693,14 @@
    "major": true,
    "lng": 139.69724535942078,
    "lat": 35.661885814065776,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大日本土木"
+    ],
+    "developer": [
+     "日本保証マンション"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9735,6 +9769,9 @@
    "roles": {
     "owner": [
      "東急リアル・エステート投資法人"
+    ],
+    "general_contractor": [
+     "東急建設"
     ]
    },
    "share": null,
@@ -14562,7 +14599,11 @@
    "major": true,
    "lng": 139.70484137535095,
    "lat": 35.66065236689059,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "フジタ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14574,7 +14615,14 @@
    "major": true,
    "lng": 139.70610737800598,
    "lat": 35.6608179898802,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "developer": [
+     "有楽土地"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -15733,7 +15781,14 @@
    "major": true,
    "lng": 139.70269560813904,
    "lat": 35.666331295965456,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "developer": [
+     "日本開発"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -16863,6 +16918,9 @@
    "roles": {
     "owner": [
      "積水ハウス・リート投資法人"
+    ],
+    "general_contractor": [
+     "積水ハウス"
     ]
    },
    "share": null,
@@ -17745,9 +17803,13 @@
    "major": true,
    "lng": 139.70892906188965,
    "lat": 35.66155893062763,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "青山学院"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/397183779",
@@ -19887,7 +19949,7 @@
    "lat": 35.65533045587394,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/140484002",
@@ -19983,7 +20045,7 @@
    "lat": 35.65444125680263,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/141015963",
@@ -21135,7 +21197,7 @@
    "lat": 35.65140308528164,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/142757261",
@@ -21569,6 +21631,9 @@
    "roles": {
     "developer": [
      "FJネクスト"
+    ],
+    "general_contractor": [
+     "大旺新洋"
     ]
    },
    "share": null,

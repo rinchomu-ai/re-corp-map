@@ -7161,6 +7161,562 @@
      "note": "1971年竣工。建築主 建設省（出典はこの1件のみ）"
     }
    ]
+  },
+  "way/690906049": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ガーラ日本橋一丁目",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "ピーエス三菱",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0014451/",
+     "note": "2002年竣工。分譲はエフ・ジェー・ネクスト"
+    }
+   ]
+  },
+  "way/187797207": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ファミール東京グランリッツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "川田工業",
+     "source_url": "https://www.mec-h.com/selection/detail/B03506?type_roma=selection",
+     "note": "2004年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "丸紅",
+     "source_url": "https://www.mec-h.com/selection/detail/B03506?type_roma=selection",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/187797498": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "Dear日本橋タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "ナカノフドー建設",
+     "source_url": "https://whitelamb20.sakura.ne.jp/Dear_front_contents/index.htm",
+     "note": "建築主 イブキ（出典はこの1件のみ）"
+    }
+   ]
+  },
+  "way/187797516": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "モーニングサイド銀座",
+   "relations": []
+  },
+  "way/1234173067": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "パレステュディオ銀座一丁目",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "アイサワ工業",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0001472/",
+     "note": "分譲は菱和ライフクリエイト"
+    },
+    {
+     "role": "developer",
+     "company": "菱和ライフクリエイト",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0001472/",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/117928770": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "サクセス銀座ファーストビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.success-pro.co.jp/realestate/000002.php",
+     "note": "設計 松田平田設計。2002年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "サクセス・プロ",
+     "source_url": "https://www.success-pro.co.jp/realestate/000002.php",
+     "note": "自社の物件ページ"
+    }
+   ]
+  },
+  "way/187643675": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "エグゼトゥール日本橋",
+   "relations": []
+  },
+  "way/1178732426": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "三井二号館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://bb-building.net/tokyo/deta/298.html",
+     "note": "設計施工。1982年・1985年竣工（現 三井住友建設）"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2020/0826/",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/187598485": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "アーバンネット日本橋二丁目ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/05-38.html",
+     "note": "2016年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "NTT都市開発",
+     "source_url": "https://www.nttud.co.jp/business/office/detail/id/nihonbasi2chome.html",
+     "note": "発注者・自社オフィス"
+    }
+   ]
+  },
+  "way/878611929": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "丸の内テラス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_2505.html",
+     "note": "大林・大成・清水建設共同企業体。2020年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyskysky.net/construction/202037.html",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/construction/202037.html",
+     "note": "JV"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://www.mizuho-fg.co.jp/release/20201106_2release_jp.html",
+     "note": "みずほFG・全国銀行協会との3者共同事業"
+    }
+   ]
+  },
+  "way/187598508": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "日本橋三洋グループビルディング",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "http://www.tatemonokiroku.com/2017/09/blog-post_40.html",
+     "note": "設計監理 日建設計。2014年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "三洋物産",
+     "source_url": "https://www.navitime.co.jp/poi?spot=01376-B1909204401",
+     "note": "グループのビル（入居）"
+    }
+   ]
+  },
+  "way/187600863": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "日本橋HYビル",
+   "relations": []
+  },
+  "way/690916392": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "プレリー日本橋ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "松井建設",
+     "source_url": "https://tucmaps.com/13102-2019-081",
+     "note": "2019年の建築計画概要の届出による（竣工後の資料での確認はできず）。2021年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "プレリーシミズ",
+     "source_url": "https://prairie-shimizu.co.jp/company/",
+     "note": "プレリーの名を冠した自社ビル"
+    }
+   ]
+  },
+  "way/149149727": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "銀座並木通りビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2002/0712/",
+     "note": "大成建設・三井建設JV（設計施工）。2002年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2002/0712/",
+     "note": "JV"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2002/0712/",
+     "note": "事業者"
+    }
+   ]
+  },
+  "way/297862804": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "カクトビル宝町",
+   "relations": []
+  },
+  "way/103509438": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "伊東屋 G.Itoya",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.taisei.co.jp/works/31537.html",
+     "note": "設計施工。2015年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "伊東屋",
+     "source_url": "https://www.jssi.or.jp/bussiness/shuppan_detail/kaishiback/104-homonki-itoya.pdf",
+     "note": "建築主"
+    }
+   ],
+   "memo": "地図上の「伊東屋」2棟のうち中央通り側をG.Itoyaと判断"
+  },
+  "way/187598526": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "画廊ビル",
+   "relations": []
+  },
+  "way/187643697": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "第二SKビル",
+   "relations": []
+  },
+  "way/187643701": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "鹿児島ビル",
+   "relations": []
+  },
+  "way/187643707": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アサヒビル",
+   "relations": []
+  },
+  "way/231540895": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ステイト大手町",
+   "relations": []
+  },
+  "way/149144211": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "モリイチビル",
+   "relations": []
+  },
+  "way/140483998": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ラフォンテ渋谷3丁目",
+   "relations": []
+  },
+  "way/142757260": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "レジーナエビス",
+   "relations": []
+  },
+  "way/136587667": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ノア道玄坂",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大日本土木",
+     "source_url": "https://www.kencorp.co.jp/housing/properties/102161/",
+     "note": "1979年竣工"
+    }
+   ]
+  },
+  "way/138391440": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "原宿パークマンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://library.smtrc.jp/mansion/57619.html",
+     "note": "大林組・三井建設。1970年竣工（建替え中。新築は五洋建設）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://library.smtrc.jp/mansion/57619.html",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/1528064874": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ノア渋谷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大日本土木",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000015960/",
+     "note": "1978年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "日本保証マンション",
+     "source_url": "https://www.daikyo-anabuki.co.jp/building/TO00047272",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/138917074": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "神宮前コーポラス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://ebisu-sales.com/mansion/%E5%A3%B2%E8%B2%B7/7032/",
+     "note": "1971年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "日本開発",
+     "source_url": "https://ebisu-sales.com/mansion/%E5%A3%B2%E8%B2%B7/7032/",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/136467356": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "コラム神泉",
+   "relations": []
+  },
+  "way/136570571": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "マイキャッスル渋谷JP",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.daikyo-anabuki.co.jp/building/TO00037424",
+     "note": "1997年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "山田建設",
+     "source_url": "https://ebisu-sales.com/mansion/%E5%A3%B2%E8%B2%B7/207/",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/138670863": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ダイネス壱番館渋谷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0062735/",
+     "note": "1981年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "大年興業",
+     "source_url": "https://www.daikyo-anabuki.co.jp/building/TO00033232",
+     "note": "分譲時の事業主"
+    }
+   ]
+  },
+  "way/138671614": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "グローリア宮益坂Ⅲ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0180917/",
+     "note": "旧 フジタ工業"
+    }
+   ]
+  },
+  "way/140510310": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "プライムメゾン渋谷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "積水ハウス",
+     "source_url": "https://www.sekisuihouse.co.jp/development_business/case_study/project026/",
+     "note": "2014年竣工（積水ハウスの開発事業）"
+    }
+   ]
+  },
+  "way/141015956": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "VORT渋谷桜丘",
+   "relations": []
+  },
+  "way/136396069": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋谷道玄坂スカイビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.t-build.com/property/shibuya-dogenzaka-sky/",
+     "note": "設計監理 日建設計。1988年竣工"
+    }
+   ]
+  },
+  "way/387751581": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "青山学院大学14号館（総研ビル）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "青山学院",
+     "source_url": "https://www.aoyamagakuin.jp/access/campusmap.html",
+     "note": "大学の校舎（1988年）"
+    }
+   ]
+  },
+  "way/1553605176": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ガーラ・アヴェニュー渋谷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大旺新洋",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000073023/",
+     "note": "分譲はエフ・ジェー・ネクスト"
+    }
+   ]
+  },
+  "way/138671945": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "青山セブンハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.athome.co.jp/bldg-library/tokyo/shibuya/14149/",
+     "note": "1972年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "有楽土地",
+     "source_url": "https://www.athome.co.jp/bldg-library/tokyo/shibuya/14149/",
+     "note": "施主（現 大成有楽不動産）"
+    }
+   ]
+  },
+  "way/116806279": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "FPGリンクスシブヤ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "FPG",
+     "source_url": "https://www.nikkei.com/nkd/disclosure/tdnr/20251031584299/",
+     "note": "2025年10月に一括売却を発表（売却先は記載なし）"
+    }
+   ]
   }
  }
 }

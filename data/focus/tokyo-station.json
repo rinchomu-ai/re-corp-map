@@ -1,19 +1,19 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-08T14:52:19.306Z",
+ "measured_at": "2026-11-08T15:00:09.121Z",
  "all": {
   "buildings": 857,
-  "any": 179,
-  "operator_or_owner": 169,
-  "general_contractor": 132,
-  "checked_unknown": 1
+  "any": 189,
+  "operator_or_owner": 178,
+  "general_contractor": 144,
+  "checked_unknown": 11
  },
  "major": {
   "buildings": 194,
-  "any": 111,
-  "operator_or_owner": 107,
-  "general_contractor": 98,
-  "checked_unknown": 1
+  "any": 121,
+  "operator_or_owner": 116,
+  "general_contractor": 110,
+  "checked_unknown": 11
  },
  "rows": [
   {
@@ -584,7 +584,14 @@
    "major": true,
    "lng": 139.76816296577454,
    "lat": 35.67504720862447,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "owner": [
+     "サクセス・プロ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2044,7 +2051,7 @@
    "lat": 35.690001496780624,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/231540927",
@@ -2514,7 +2521,16 @@
    "major": true,
    "lng": 139.76361393928528,
    "lat": 35.68425889362169,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組",
+     "大成建設",
+     "清水建設"
+    ],
+    "developer": [
+     "三菱地所"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2761,10 +2777,16 @@
    "roles": {
     "operator": [
      "株式会社伊東屋"
+    ],
+    "general_contractor": [
+     "大成建設"
+    ],
+    "owner": [
+     "伊東屋"
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。地図上の「伊東屋」2棟のうち中央通り側をG.Itoyaと判断"
   },
   {
    "cid": "way/103509449",
@@ -3158,7 +3180,15 @@
    "major": true,
    "lng": 139.76606011390686,
    "lat": 35.674219237834095,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設",
+     "三井建設"
+    ],
+    "developer": [
+     "三井不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4441,7 +4471,7 @@
    "lat": 35.67863353028283,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/149144214",
@@ -4994,7 +5024,14 @@
    "major": true,
    "lng": 139.7729104757309,
    "lat": 35.682681566067515,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "錢高組"
+    ],
+    "owner": [
+     "NTT都市開発"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5099,7 +5136,14 @@
    "major": true,
    "lng": 139.77261006832123,
    "lat": 35.683143438690514,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "owner": [
+     "三洋物産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5125,7 +5169,7 @@
    "lat": 35.68102141692165,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/187598528",
@@ -5264,7 +5308,7 @@
    "lat": 35.68140486651129,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/187600869",
@@ -5793,7 +5837,7 @@
    "lat": 35.680999629957824,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/187643677",
@@ -5841,7 +5885,7 @@
    "lat": 35.68086890804993,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/187643701",
@@ -5853,7 +5897,7 @@
    "lat": 35.678502804498684,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/187643702",
@@ -5913,7 +5957,7 @@
    "lat": 35.68114342380915,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/187643708",
@@ -6529,7 +6573,14 @@
    "major": true,
    "lng": 139.77300703525543,
    "lat": 35.67961396683773,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "川田工業"
+    ],
+    "developer": [
+     "丸紅"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -7409,7 +7460,11 @@
    "major": true,
    "lng": 139.77220237255096,
    "lat": 35.682559561532,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "ナカノフドー建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -7435,7 +7490,7 @@
    "lat": 35.675156151510045,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/187797522",
@@ -9381,7 +9436,7 @@
    "lat": 35.67619328033399,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/297862811",
@@ -10239,6 +10294,9 @@
    "roles": {
     "developer": [
      "FJネクスト"
+    ],
+    "general_contractor": [
+     "ピーエス三菱"
     ]
    },
    "share": null,
@@ -10348,7 +10406,14 @@
    "major": true,
    "lng": 139.77464318275452,
    "lat": 35.68118264026908,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "松井建設"
+    ],
+    "owner": [
+     "プレリーシミズ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -10929,7 +10994,14 @@
    "major": true,
    "lng": 139.77263689041138,
    "lat": 35.68658561269782,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "三井建設"
+    ],
+    "owner": [
+     "三井不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -11709,7 +11781,14 @@
    "major": true,
    "lng": 139.77085053920746,
    "lat": 35.672885751030925,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "アイサワ工業"
+    ],
+    "developer": [
+     "菱和ライフクリエイト"
+    ]
+   },
    "share": null,
    "note": null
   },
