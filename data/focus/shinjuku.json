@@ -1,19 +1,19 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-08T15:12:36.330Z",
+ "measured_at": "2026-11-08T15:16:37.762Z",
  "all": {
   "buildings": 2878,
-  "any": 198,
-  "operator_or_owner": 179,
-  "general_contractor": 134,
-  "checked_unknown": 12
+  "any": 203,
+  "operator_or_owner": 182,
+  "general_contractor": 139,
+  "checked_unknown": 16
  },
  "major": {
   "buildings": 494,
-  "any": 167,
-  "operator_or_owner": 149,
-  "general_contractor": 129,
-  "checked_unknown": 12
+  "any": 172,
+  "operator_or_owner": 152,
+  "general_contractor": 134,
+  "checked_unknown": 16
  },
  "rows": [
   {
@@ -249,10 +249,13 @@
    "roles": {
     "developer": [
      "ユニカ"
+    ],
+    "owner": [
+     "ユニカ"
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/137626093",
@@ -2446,7 +2449,11 @@
    "major": true,
    "lng": 139.69707369804382,
    "lat": 35.69769541409618,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "中央クレオ建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2530,7 +2537,14 @@
    "major": true,
    "lng": 139.69769060611725,
    "lat": 35.69776511776846,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "フジタ"
+    ],
+    "developer": [
+     "初穂"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5273,7 +5287,7 @@
    "lat": 35.6930251292605,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/170231970",
@@ -13333,15 +13347,22 @@
   },
   {
    "cid": "way/137189957",
-   "name": null,
+   "name": "ニューステイトメナー（地図上は名前なし）",
    "levels": 12,
    "height": null,
    "major": true,
    "lng": 139.69802856445312,
    "lat": 35.68596254663922,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "東海興業"
+    ],
+    "developer": [
+     "フェアレーンズ"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。OSMの周辺情報で判断（代々木）"
   },
   {
    "cid": "way/137189958",
@@ -13906,7 +13927,14 @@
    "major": true,
    "lng": 139.69819486141205,
    "lat": 35.69004070888642,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "owner": [
+     "ヨドバシカメラ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14355,7 +14383,7 @@
    "lat": 35.689666014643,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/144093517",
@@ -23025,7 +23053,7 @@
    "lat": 35.685640118935986,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。文化学園の施設名（新都心キャンパスC館20階のスペース名）。建物はA・B・C館の一部の可能性"
   },
   {
    "cid": "way/576492050",
@@ -25322,7 +25350,11 @@
    "major": true,
    "lng": 139.68407034873962,
    "lat": 35.69002328128623,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "合田工務店"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -27886,7 +27918,7 @@
    "lat": 35.687661806246176,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/851945008",

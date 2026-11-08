@@ -1,17 +1,17 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-08T15:12:32.139Z",
+ "measured_at": "2026-11-08T15:16:33.553Z",
  "all": {
   "buildings": 1362,
-  "any": 195,
-  "operator_or_owner": 181,
+  "any": 196,
+  "operator_or_owner": 182,
   "general_contractor": 136,
   "checked_unknown": 6
  },
  "major": {
   "buildings": 218,
-  "any": 128,
-  "operator_or_owner": 120,
+  "any": 129,
+  "operator_or_owner": 121,
   "general_contractor": 117,
   "checked_unknown": 6
  },
@@ -4903,15 +4903,19 @@
   },
   {
    "cid": "way/148781167",
-   "name": null,
+   "name": "江戸見坂森ビル（地図上は名前なし）",
    "levels": 12,
    "height": null,
    "major": true,
    "lng": 139.74513351917267,
    "lat": 35.66622669923487,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "森ビル"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。OSMの周辺情報で判断"
   },
   {
    "cid": "way/148781170",

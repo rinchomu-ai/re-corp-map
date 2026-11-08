@@ -9049,6 +9049,154 @@
      "note": "1977年竣工。建設時の所有者は日本国有鉄道"
     }
    ]
+  },
+  "way/148781167": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "江戸見坂森ビル（地図上は名前なし）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://bb-building.net/tokyo/deta/917.html",
+     "note": "建築主。1974年竣工"
+    }
+   ],
+   "memo": "OSMの周辺情報で判断"
+  },
+  "way/137189957": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ニューステイトメナー（地図上は名前なし）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東海興業",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%83%88%E3%83%A1%E3%83%8A%E3%83%BC",
+     "note": "設計 日建設計。1976年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "フェアレーンズ",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000015940/",
+     "note": "分譲主"
+    }
+   ],
+   "memo": "OSMの周辺情報で判断（代々木）"
+  },
+  "way/575505287": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "スペース２１（文化学園）",
+   "relations": [],
+   "memo": "文化学園の施設名（新都心キャンパスC館20階のスペース名）。建物はA・B・C館の一部の可能性"
+  },
+  "way/851686868": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ル・リオン西新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "合田工務店",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000072197/",
+     "note": "2011年竣工。分譲はバンズ・インベスト・マネジメント"
+    }
+   ]
+  },
+  "way/155260629": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ラ・メゾンワタナベ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "中央クレオ建設",
+     "source_url": "https://www.utmpacer.com/%E6%96%B0%E5%AE%BF%E5%8C%BA/%E3%83%A9%E3%83%BB%E3%83%A1%E3%82%BE%E3%83%B3%E3%83%AF%E3%82%BF%E3%83%8A%E3%83%99/",
+     "note": "設計・監理 クレオ。2001年竣工"
+    }
+   ]
+  },
+  "way/851945005": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "田澤BL西新宿",
+   "relations": []
+  },
+  "way/55798484": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新宿ユニカビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユニカ",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%82%AB%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3",
+     "note": "所有者。2010年竣工"
+    }
+   ]
+  },
+  "way/144093508": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "NISHI-SHINJUKU KYOWA BUILDING",
+   "relations": []
+  },
+  "way/170231962": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "フジタ新宿ウエストビルディング（旧 ACN新宿ウエストビルディング）",
+   "relations": []
+  },
+  "way/155260661": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "グローリア初穂生沼ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000017084/",
+     "note": "旧 フジタ工業。施主は初穂"
+    },
+    {
+     "role": "developer",
+     "company": "初穂",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000017084/",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/138524355": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "MY新宿第2ビル（現 ヨドバシ新宿西口駅前ビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "http://www.tatemonokiroku.com/2017/05/my22.html",
+     "note": "設計施工。1971年竣工（2002年改修）"
+    },
+    {
+     "role": "owner",
+     "company": "ヨドバシカメラ",
+     "source_url": "https://nfm.nikkeibp.co.jp/atcl/fb/news/20101025/543949/",
+     "note": "2010年に取得"
+    }
+   ]
   }
  }
 }
