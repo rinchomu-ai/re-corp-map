@@ -1413,6 +1413,108 @@
    "name": "住友不動産渋谷ガーデンタワー",
    "relations": [],
    "memo": "施工者は検索1回で確認できず"
+  },
+  "way/149718473": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "愛宕グリーンヒルズ フォレストタワー",
+   "relations": [],
+   "memo": "2001年10月竣工の住宅棟（森ビル開発）。施工者は検索1回で確認できず"
+  },
+  "way/148781440": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "アークヒルズ サウスタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/journal_201404_closeup_1.pdf",
+     "note": "建築主（2013年竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/journal_201404_closeup_1.pdf",
+     "note": ""
+    }
+   ]
+  },
+  "way/148441477": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ARK HILLS FRONT TOWER",
+   "relations": [],
+   "memo": "2011〜2012年竣工（資料により異なる）。施工者は検索1回で確認できず"
+  },
+  "way/139085564": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "住友不動産御成門タワー",
+   "relations": [],
+   "memo": "検索1回で施工者を確認できず"
+  },
+  "way/140493157": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "渋谷インフォスタワー",
+   "relations": [],
+   "memo": "検索1回で施工者を確認できず"
+  },
+  "way/187643714": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner"
+   ],
+   "name": "太陽生命日本橋ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本橋二丁目地区市街地再開発組合",
+     "source_url": "https://digitalpr.jp/r/24755",
+     "note": "日本橋二丁目地区第一種市街地再開発事業 A街区"
+    }
+   ],
+   "memo": "所有者・太陽生命との関係は検索2回で確認できず"
+  },
+  "way/514992717": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "六本木グランドタワーレジデンス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000075622/",
+     "note": "施主・分譲（2016年3月竣工）。分譲マンションのため現在の所有者は各区分所有者"
+    }
+   ]
+  },
+  "way/145394373": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "owner"
+   ],
+   "name": "三菱商事ビル",
+   "relations": [],
+   "memo": "東京都の環境資料（https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_mitsubishishojibuilding）に記載がある可能性。PDFの本文を自動で読めず未確認"
+  },
+  "relation/14140800": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "Roppongi Hills North Tower",
+   "relations": [],
+   "memo": "運営は建物名から森ビルと推定済み。施工者は検索1回で確認できず"
   }
  }
 }

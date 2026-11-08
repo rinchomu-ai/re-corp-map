@@ -1,17 +1,17 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-08T10:01:43.032Z",
+ "measured_at": "2026-11-08T10:22:55.834Z",
  "all": {
   "buildings": 857,
   "any": 153,
-  "operator_or_owner": 140,
+  "operator_or_owner": 141,
   "general_contractor": 99,
   "checked_unknown": 10
  },
  "major": {
   "buildings": 194,
   "any": 85,
-  "operator_or_owner": 78,
+  "operator_or_owner": 79,
   "general_contractor": 65,
   "checked_unknown": 10
  },
@@ -802,7 +802,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず。東京都の環境資料（https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_mitsubishishojibuilding）に記載がある可能性。PDFの本文を自動で読めず未確認"
   },
   {
    "cid": "way/145394375",
@@ -5791,10 +5791,13 @@
    "roles": {
     "general_contractor": [
      "大林組"
+    ],
+    "developer": [
+     "日本橋二丁目地区市街地再開発組合"
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず。所有者・太陽生命との関係は検索2回で確認できず"
   },
   {
    "cid": "way/187643717",

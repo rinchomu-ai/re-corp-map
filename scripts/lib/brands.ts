@@ -39,11 +39,13 @@ export const BRAND_RULES: BrandRule[] = [
   { re: r("アルファ(?:ステイツ|スマート|グランデ)"), brand: "アルファステイツ", company: "あなぶき興産", role: "developer", kind: "分譲マンション" },
   { re: r("オーベル"), brand: "オーベル", company: "大成有楽不動産", role: "developer", kind: "分譲マンション" },
   { re: r("ローレル(?:コート|タワー|スクエア)"), brand: "ローレルコート・ローレルタワー", company: "近鉄不動産", role: "developer", kind: "分譲マンション" },
-  { re: r("リビオ"), brand: "リビオ", company: "日鉄興和不動産", role: "developer", kind: "分譲マンション" },
+  { re: r("(?:グラン)?リビオ"), brand: "リビオ", company: "日鉄興和不動産", role: "developer", kind: "分譲マンション" },
   { re: r("エスリード"), brand: "エスリード", company: "日本エスリード", role: "developer", kind: "分譲マンション" },
   { re: r("ディアナコート"), brand: "ディアナコート", company: "モリモト", role: "developer", kind: "分譲マンション" },
   { re: r("ガーラ(?!便利|ンド)(?=[・･ ]|シティ|レジデンス|ステーション|ステージ|[一-龯])"), brand: "ガーラ", company: "FJネクスト", role: "developer", kind: "分譲マンション" },
+  { re: r("グランスイート"), brand: "グランスイート", company: "丸紅", role: "developer", kind: "分譲マンション" },
   // ---- 賃貸マンション（運営）----
+  { re: r("プライムメゾン"), brand: "プライムメゾン", company: "積水ハウス", role: "developer", kind: "賃貸マンション" },
   // 「ラトゥール」（中黒なし）や地方の同名物件は別会社が多い。中黒あり・東京23区と札幌の物件に限る
   { re: /^ラ[・･]トゥール(?![・･])\S/, brand: "ラ・トゥール", company: "住友不動産", role: "operator", kind: "賃貸マンション", area: [TOKYO_23, SAPPORO] },
   { re: r("パークアクシス"), brand: "パークアクシス", company: "三井不動産レジデンシャル", role: "developer", kind: "賃貸マンション" },
@@ -57,7 +59,7 @@ export const BRAND_RULES: BrandRule[] = [
   { re: /^JRE/, brand: "JRE", company: "ジャパンリアルエステイト投資法人", role: "owner", kind: "オフィス" },
   { re: /^PMO/, brand: "PMO", company: "野村不動産", role: "developer", kind: "オフィス" },
   // ---- 公式の一覧が読めない大手の、名前で確実に分かるビル（2026-11-08 追加）----
-  { re: /^(六本木|虎ノ門|アーク|麻布台|表参道|愛宕グリーン|元麻布|オランダ)ヒルズ|(森|MORI)(JP)?タワー|^アーク森ビル|^アークヒルズ|^ARK HILLS/i, brand: "○○ヒルズ・森タワー", company: "森ビル", role: "operator", kind: "オフィス", area: [TOKYO_23] },
+  { re: /^(六本木|虎ノ門|アーク|麻布台|表参道|愛宕グリーン|元麻布|オランダ)ヒルズ|(森|MORI)(JP)?タワー|^アーク森ビル|^アークヒルズ|^(ARK|ROPPONGI|TORANOMON|AZABUDAI) HILLS/i, brand: "○○ヒルズ・森タワー", company: "森ビル", role: "operator", kind: "オフィス", area: [TOKYO_23] },
   { re: /^(第\d+|\d+|虎ノ門\d*|西新橋\d*|新橋\d*|赤坂\d*|六本木\d*|愛宕|愛宕山|日本橋|後楽|恵比寿|神谷町|飯倉|芝公園|田町|元赤坂)森ビル$/, brand: "○○森ビル", company: "森ビル", role: "operator", kind: "オフィス", area: [TOKYO_23] },
   { re: /^東京ミッドタウン|三井タワー|^(COREDO|コレド)/i, brand: "東京ミッドタウン・三井タワー・COREDO", company: "三井不動産", role: "operator", kind: "オフィス" },
   { re: /^東急プラザ|^渋谷(ソラスタ|フクラス)|^(Shibuya Sakura Stage|渋谷サクラステージ)/i, brand: "東急プラザ・渋谷ソラスタ等", company: "東急不動産", role: "operator", kind: "オフィス" },
@@ -77,6 +79,8 @@ export const BRAND_RULES: BrandRule[] = [
   { re: /^ダイワロイネットホテル/, brand: "ダイワロイネットホテル", company: "大和ハウスリアルティマネジメント", role: "operator", kind: "ホテル" },
   { re: /^ホテルマイステイズ/, brand: "ホテルマイステイズ", company: "マイステイズ・ホテル・マネジメント", role: "operator", kind: "ホテル" },
   { re: /^相鉄フレッサイン/, brand: "相鉄フレッサイン", company: "相鉄ホテルマネジメント", role: "operator", kind: "ホテル" },
+  { re: /^カンデオホテルズ/, brand: "カンデオホテルズ", company: "カンデオ・ホスピタリティ・マネジメント", role: "operator", kind: "ホテル" },
+  { re: /^(ホテル)?ヴィアイン/, brand: "ヴィアイン", company: "JR西日本ヴィアイン", role: "operator", kind: "ホテル" },
   { re: /^コンフォートホテル/, brand: "コンフォートホテル", company: "グリーンズ", role: "operator", kind: "ホテル" },
   // ---- 物流施設（開発）----
   { re: /^プロロジスパーク/, brand: "プロロジスパーク", company: "プロロジス", role: "developer", kind: "物流施設" },

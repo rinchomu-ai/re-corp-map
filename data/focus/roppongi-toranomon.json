@@ -1,18 +1,18 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-08T10:01:45.922Z",
+ "measured_at": "2026-11-08T10:22:57.844Z",
  "all": {
   "buildings": 1362,
-  "any": 136,
-  "operator_or_owner": 121,
-  "general_contractor": 53,
+  "any": 142,
+  "operator_or_owner": 129,
+  "general_contractor": 54,
   "checked_unknown": 6
  },
  "major": {
   "buildings": 218,
-  "any": 70,
-  "operator_or_owner": 61,
-  "general_contractor": 34,
+  "any": 75,
+  "operator_or_owner": 68,
+  "general_contractor": 35,
   "checked_unknown": 6
  },
  "rows": [
@@ -239,9 +239,13 @@
    "major": true,
    "lng": 139.72993075847626,
    "lat": 35.661811720603744,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "森ビル"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。運営は建物名から森ビルと推定済み。施工者は検索1回で確認できず"
   },
   {
    "cid": "way/92672975",
@@ -4271,7 +4275,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。2011〜2012年竣工（資料により異なる）。施工者は検索1回で確認できず"
   },
   {
    "cid": "way/148441481",
@@ -5022,6 +5026,12 @@
     ],
     "operator": [
      "森ビル"
+    ],
+    "developer": [
+     "森ビル"
+    ],
+    "general_contractor": [
+     "清水建設"
     ]
    },
    "share": null,
@@ -7514,7 +7524,11 @@
    "major": true,
    "lng": 139.73255395889282,
    "lat": 35.66212552773658,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "カンデオ・ホスピタリティ・マネジメント"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8742,6 +8756,9 @@
    "roles": {
     "general_contractor": [
      "大林組"
+    ],
+    "developer": [
+     "丸紅"
     ]
    },
    "share": null,
@@ -9073,6 +9090,9 @@
    "roles": {
     "general_contractor": [
      "大成建設"
+    ],
+    "developer": [
+     "住友不動産"
     ]
    },
    "share": null,
@@ -9968,7 +9988,11 @@
    "major": true,
    "lng": 139.73917365074158,
    "lat": 35.67261120686464,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "JR西日本ヴィアイン"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -11640,7 +11664,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。検索1回で施工者を確認できず"
   },
   {
    "cid": "way/139085599",
@@ -11825,7 +11849,11 @@
    "major": true,
    "lng": 139.752938747406,
    "lat": 35.65830745717691,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "日鉄興和不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -13612,7 +13640,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。2001年10月竣工の住宅棟（森ビル開発）。施工者は検索1回で確認できず"
   },
   {
    "cid": "way/149718491",
@@ -16178,7 +16206,11 @@
    "major": false,
    "lng": 139.75498795509338,
    "lat": 35.66590855000363,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "カンデオ・ホスピタリティ・マネジメント"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -16854,7 +16886,11 @@
    "major": true,
    "lng": 139.75469291210175,
    "lat": 35.661728910182475,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "積水ハウス"
+    ]
+   },
    "share": null,
    "note": null
   },
