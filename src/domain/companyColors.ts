@@ -22,13 +22,14 @@ export const MAJOR_COMPANIES: MajorCompany[] = [
   { key: "sumitomo", name: "住友不動産", match: /^住友不動産/, color: "#1a9a55" },
   { key: "tokyu", name: "東急不動産", match: /^東急不動産/, color: "#7b3fbf" },
   { key: "nomura", name: "野村不動産", match: /^野村不動産/, color: "#0e9aa7" },
+  { key: "mori", name: "森ビル", match: /^森ビル/, color: "#55585f" },
   // 準大手3社（東京駅周辺に建物が多い。2026-11-08 ユーザー決定で追加）
   { key: "tatemono", name: "東京建物", match: /^東京建物/, color: "#8b5a2b" },
   { key: "moritrust", name: "森トラスト", match: /^森トラスト/, color: "#1c2a55" },
   { key: "hulic", name: "ヒューリック", match: /^ヒューリック/, color: "#b8962e" },
 ];
-/** 大手5社以外の会社が関わる建物 */
-export const OTHER_COMPANY_COLOR = "#8f99a6";
+/** 色を決めた会社以外の会社が関わる建物（森ビルの濃いグレーと区別できる明るさ） */
+export const OTHER_COMPANY_COLOR = "#b4bbc5";
 
 const ROLE_ORDER = ["owner", "developer", "operator"] as const;
 

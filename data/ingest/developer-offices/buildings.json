@@ -1,0 +1,5449 @@
+{
+ "fetched_at": "2026-11-08T09:04:34.271Z",
+ "per_company": [
+  {
+   "company": "三菱地所",
+   "pages": 111,
+   "buildings": 109,
+   "matched": 78
+  },
+  {
+   "company": "住友不動産",
+   "pages": 224,
+   "buildings": 224,
+   "matched": 132
+  },
+  {
+   "company": "野村不動産",
+   "pages": 194,
+   "buildings": 68,
+   "matched": 16
+  }
+ ],
+ "buildings": [
+  {
+   "title": "丸の内ビルディング",
+   "url": "https://office.mec.co.jp/search/detail/011401",
+   "wikidata_item": null,
+   "lng": 139.76385634004,
+   "lat": 35.681205853276,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145394394",
+   "osm_name": "丸の内ビルディング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内二丁目4番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "新丸の内ビルディング",
+   "url": "https://office.mec.co.jp/search/detail/011402",
+   "wikidata_item": null,
+   "lng": 139.76421140936,
+   "lat": 35.682786749994,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "relation/3816171",
+   "osm_name": "新丸の内ビルディング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内一丁目5番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "三菱ビル",
+   "url": "https://office.mec.co.jp/search/detail/011407",
+   "wikidata_item": null,
+   "lng": 139.76384321121,
+   "lat": 35.680122889665,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145394372",
+   "osm_name": "三菱ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内二丁目5番2号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "丸の内二丁目ビル",
+   "url": "https://office.mec.co.jp/search/detail/011408",
+   "wikidata_item": null,
+   "lng": 139.76316001457,
+   "lat": 35.680229888865,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145394389",
+   "osm_name": "丸の内二丁目ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内二丁目5番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "丸の内仲通りビル",
+   "url": "https://office.mec.co.jp/search/detail/011409",
+   "wikidata_item": null,
+   "lng": 139.76250959401,
+   "lat": 35.680341569946,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145394369",
+   "osm_name": "丸の内仲通りビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内二丁目2番3号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "岸本ビル",
+   "url": "https://office.mec.co.jp/search/detail/011410",
+   "wikidata_item": null,
+   "lng": 139.76197641121,
+   "lat": 35.680253355253,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145394375",
+   "osm_name": "岸本ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内二丁目2番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "三菱UFJ信託銀行本店ビル",
+   "url": "https://office.mec.co.jp/search/detail/011411",
+   "wikidata_item": null,
+   "lng": 139.76459979923,
+   "lat": 35.683892705994,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "relation/3816148",
+   "osm_name": "三菱UFJ信託銀行本店ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内一丁目4番5）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "丸の内永楽ビルディング",
+   "url": "https://office.mec.co.jp/search/detail/011415",
+   "wikidata_item": null,
+   "lng": 139.76506965353,
+   "lat": 35.684486818596,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/287723219",
+   "osm_name": "丸の内永楽ビルディング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内一丁目4番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "丸の内北口ビルディング",
+   "url": "https://office.mec.co.jp/search/detail/011416",
+   "wikidata_item": null,
+   "lng": 139.76684228052,
+   "lat": 35.684042546105,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "relation/3817813",
+   "osm_name": "丸の内北口ビルディング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内一丁目6番5号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "東京ビルディング",
+   "url": "https://office.mec.co.jp/search/detail/011417",
+   "wikidata_item": null,
+   "lng": 139.76500928237,
+   "lat": 35.678695718718,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145394396",
+   "osm_name": "東京ビルディング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内二丁目7番3号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "丸の内パークビルディング",
+   "url": "https://office.mec.co.jp/search/detail/011418",
+   "wikidata_item": null,
+   "lng": 139.76298435168,
+   "lat": 35.679208232435,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/363563886",
+   "osm_name": "丸の内パークビルディング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内二丁目6番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "明治安田生命ビル",
+   "url": "https://office.mec.co.jp/search/detail/011420",
+   "wikidata_item": null,
+   "lng": 139.76213018052,
+   "lat": 35.67931683215,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145394365",
+   "osm_name": "明治安田生命ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内二丁目1番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "UUR東陽町ビル",
+   "url": "https://office.mec.co.jp/search/detail/011428",
+   "wikidata_item": null,
+   "lng": 139.81747969923,
+   "lat": 35.668766318326,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/201365775",
+   "osm_name": "UUR東陽町ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都江東区東陽二丁目4番18号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "新東京ビル",
+   "url": "https://office.mec.co.jp/search/detail/011461",
+   "wikidata_item": null,
+   "lng": 139.76262134189,
+   "lat": 35.677688275743,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "relation/3816427",
+   "osm_name": "新東京ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内三丁目3番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "新日石ビル",
+   "url": "https://office.mec.co.jp/search/detail/011463",
+   "wikidata_item": null,
+   "lng": 139.76256166703,
+   "lat": 35.67678767771,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/91264839",
+   "osm_name": "新日石ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内三丁目4番2号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "新国際ビル",
+   "url": "https://office.mec.co.jp/search/detail/011464",
+   "wikidata_item": null,
+   "lng": 139.76224938237,
+   "lat": 35.676443693765,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145394393",
+   "osm_name": "新国際ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内三丁目4番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "有楽町電気ビル",
+   "url": "https://office.mec.co.jp/search/detail/011468",
+   "wikidata_item": null,
+   "lng": 139.76159506328,
+   "lat": 35.674332484122,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145394364",
+   "osm_name": "有楽町電気ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区有楽町一丁目7番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "丸の内二重橋ビル",
+   "url": "https://office.mec.co.jp/search/detail/011473",
+   "wikidata_item": null,
+   "lng": 139.76148811457,
+   "lat": 35.678038855635,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/563543972",
+   "osm_name": "丸の内二重橋ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内三丁目2番3号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "西新橋スクエア",
+   "url": "https://office.mec.co.jp/search/detail/011474",
+   "wikidata_item": null,
+   "lng": 139.75442394575,
+   "lat": 35.669052612216,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145660872",
+   "osm_name": "西新橋スクエア",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区西新橋一丁目3番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "新大手町ビル",
+   "url": "https://office.mec.co.jp/search/detail/011505",
+   "wikidata_item": null,
+   "lng": 139.7669698704,
+   "lat": 35.68526773194,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/23874629",
+   "osm_name": "新大手町ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区大手町二丁目2番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "三菱ケミカル日本橋ビル",
+   "url": "https://office.mec.co.jp/search/detail/011508",
+   "wikidata_item": null,
+   "lng": 139.7724719862,
+   "lat": 35.684893245831,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/229035530",
+   "osm_name": "三菱ケミカル日本橋ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都中央区日本橋本石町一丁目2番2号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "JAビル",
+   "url": "https://office.mec.co.jp/search/detail/011511",
+   "wikidata_item": null,
+   "lng": 139.76272613819,
+   "lat": 35.688815279338,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "relation/4251456",
+   "osm_name": "JAビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区大手町一丁目3番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "経団連会館",
+   "url": "https://office.mec.co.jp/search/detail/011512",
+   "wikidata_item": null,
+   "lng": 139.76362861458,
+   "lat": 35.688896578191,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/315961564",
+   "osm_name": "経団連会館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区大手町一丁目3番2号）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "大手町フィナンシャルシティ ノースタワー",
+   "url": "https://office.mec.co.jp/search/detail/011514",
+   "wikidata_item": null,
+   "lng": 139.76615839586,
+   "lat": 35.688433066261,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145397153",
+   "osm_name": "大手町フィナンシャルシティ ノースタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区大手町一丁目9番5号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "大手町フィナンシャルシティ サウスタワー",
+   "url": "https://office.mec.co.jp/search/detail/011515",
+   "wikidata_item": null,
+   "lng": 139.76577299586,
+   "lat": 35.687745825633,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145397133",
+   "osm_name": "大手町フィナンシャルシティ サウスタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区大手町一丁目9番7号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "大手門タワー・ENEOSビル",
+   "url": "https://office.mec.co.jp/search/detail/011520",
+   "wikidata_item": null,
+   "lng": 139.76201642655,
+   "lat": 35.686309985359,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "relation/4250796",
+   "osm_name": "大手門タワー・ENEOSビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区大手町一丁目1番2号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "大手町パークビルディング",
+   "url": "https://office.mec.co.jp/search/detail/011521",
+   "wikidata_item": null,
+   "lng": 139.76290449771,
+   "lat": 35.686956168765,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "relation/4250815",
+   "osm_name": "大手町パークビルディング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区大手町一丁目1番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "大手町フィナンシャルシティ グランキューブ",
+   "url": "https://office.mec.co.jp/search/detail/011523",
+   "wikidata_item": null,
+   "lng": 139.76470628052,
+   "lat": 35.688631735682,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145397107",
+   "osm_name": "大手町フィナンシャルシティ グランキューブ",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区大手町一丁目9番2号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "TOKYO TORCH 常盤橋タワー",
+   "url": "https://office.mec.co.jp/search/detail/011526",
+   "wikidata_item": null,
+   "lng": 139.77042596703,
+   "lat": 35.684541203104,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/859375772",
+   "osm_name": "TOKYO TORCH 常盤橋タワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区大手町二丁目6番4号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "青山ビル",
+   "url": "https://office.mec.co.jp/search/detail/011601",
+   "wikidata_item": null,
+   "lng": 139.72311073377,
+   "lat": 35.673082805729,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/109684615",
+   "osm_name": "青山ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区北青山一丁目2番3号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "三田国際ビル",
+   "url": "https://office.mec.co.jp/search/detail/011602",
+   "wikidata_item": null,
+   "lng": 139.74436962285,
+   "lat": 35.652704594516,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/119996952",
+   "osm_name": "三田国際ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区三田一丁目4番28号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "新青山ビル",
+   "url": "https://office.mec.co.jp/search/detail/011603",
+   "wikidata_item": null,
+   "lng": 139.72509600538,
+   "lat": 35.672834009075,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/109684614",
+   "osm_name": "新青山ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区南青山一丁目1番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "JPタワー",
+   "url": "https://office.mec.co.jp/search/detail/011611",
+   "wikidata_item": null,
+   "lng": 139.76472877225,
+   "lat": 35.68000207018,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145394391",
+   "osm_name": "JPタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内二丁目7番2号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "パレスビル",
+   "url": "https://office.mec.co.jp/search/detail/011612",
+   "wikidata_item": null,
+   "lng": 139.76160336703,
+   "lat": 35.685307673432,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "relation/5823720",
+   "osm_name": "パレスビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区丸の内一丁目1番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "田町フロントビル",
+   "url": "https://office.mec.co.jp/search/detail/011614",
+   "wikidata_item": null,
+   "lng": 139.74959929522,
+   "lat": 35.647651699226,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/120232759",
+   "osm_name": "田町フロントビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝四丁目13番2号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "フロントプレイス南新宿",
+   "url": "https://office.mec.co.jp/search/detail/011630",
+   "wikidata_item": null,
+   "lng": 139.7032208931,
+   "lat": 35.687144286895,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/138522682",
+   "osm_name": "フロントプレイス南新宿",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都渋谷区千駄ヶ谷五丁目33番6号）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "msb Tamachi 田町ステーションタワーN",
+   "url": "https://office.mec.co.jp/search/detail/011634",
+   "wikidata_item": null,
+   "lng": 139.74971972704,
+   "lat": 35.646033714421,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/333413426",
+   "osm_name": "msb Tamachi 田町ステーションタワーN",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝浦三丁目1番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "山王パークタワー",
+   "url": "https://office.mec.co.jp/search/detail/011635",
+   "wikidata_item": null,
+   "lng": 139.74036848237,
+   "lat": 35.673547516029,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/140005220",
+   "osm_name": "山王パークタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区永田町二丁目11番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "山王グランドビル",
+   "url": "https://office.mec.co.jp/search/detail/011636",
+   "wikidata_item": null,
+   "lng": 139.73836316888,
+   "lat": 35.676734700027,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/135733585",
+   "osm_name": "山王グランドビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区永田町二丁目14番2号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "二番町ガーデン",
+   "url": "https://office.mec.co.jp/search/detail/011640",
+   "wikidata_item": null,
+   "lng": 139.73402758052,
+   "lat": 35.685894814851,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/144848296",
+   "osm_name": "二番町ガーデン",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "大崎フロントタワー",
+   "url": "https://office.mec.co.jp/search/detail/011644",
+   "wikidata_item": null,
+   "lng": 139.72824315353,
+   "lat": 35.622052403407,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/161163426",
+   "osm_name": "大崎フロントタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都品川区大崎一丁目2番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "アイケイビルディング",
+   "url": "https://office.mec.co.jp/search/detail/011647",
+   "wikidata_item": null,
+   "lng": 139.71381927647,
+   "lat": 35.635522980969,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/165455252",
+   "osm_name": "アイケイビルディング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都品川区上大崎二丁目24番9号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "新宿イーストサイドスクエア",
+   "url": "https://office.mec.co.jp/search/detail/011648",
+   "wikidata_item": null,
+   "lng": 139.70890448237,
+   "lat": 35.696794086324,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/439496855",
+   "osm_name": "新宿イーストサイドスクエア",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都新宿区新宿六丁目27番30号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "豊洲フロント",
+   "url": "https://office.mec.co.jp/search/detail/011650",
+   "wikidata_item": null,
+   "lng": 139.79560360921,
+   "lat": 35.657071385828,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/187753924",
+   "osm_name": "豊洲フロント",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都江東区豊洲三丁目2番20号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "豊洲フォレシア",
+   "url": "https://office.mec.co.jp/search/detail/011651",
+   "wikidata_item": null,
+   "lng": 139.79484766688,
+   "lat": 35.657547702257,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/310317375",
+   "osm_name": "豊洲フォレシア",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都江東区豊洲三丁目2番24号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "the ARGYLE aoyama",
+   "url": "https://office.mec.co.jp/search/detail/011661",
+   "wikidata_item": null,
+   "lng": 139.71582815339,
+   "lat": 35.669777108948,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/475458674",
+   "osm_name": "the ARGYLE aoyama",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区北青山二丁目14番4号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "菱進御成門ビル",
+   "url": "https://office.mec.co.jp/search/detail/011664",
+   "wikidata_item": null,
+   "lng": 139.75191920246,
+   "lat": 35.661160667737,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/139086702",
+   "osm_name": "菱進御成門ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区新橋六丁目17番15号）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "msb Tamachi 田町ステーションタワーS",
+   "url": "https://office.mec.co.jp/search/detail/011665",
+   "wikidata_item": null,
+   "lng": 139.74930768222,
+   "lat": 35.645186553044,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/631442240",
+   "osm_name": "msb Tamachi 田町ステーションタワーS",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝浦三丁目1番21号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "豊洲セイルパークビル",
+   "url": "https://office.mec.co.jp/search/detail/011672",
+   "wikidata_item": null,
+   "lng": 139.7934244165,
+   "lat": 35.656891593015,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/1567087504",
+   "osm_name": "豊洲セイルパークビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都江東区豊洲二丁目1番9号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "横浜ランドマークタワー",
+   "url": "https://office.mec.co.jp/search/detail/011701",
+   "wikidata_item": null,
+   "lng": 139.63137516687,
+   "lat": 35.455163718056,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/45537790",
+   "osm_name": "横浜ランドマークタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：神奈川県横浜市西区みなとみらい二丁目2番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "クイーンズタワーA",
+   "url": "https://office.mec.co.jp/search/detail/011702",
+   "wikidata_item": null,
+   "lng": 139.63294890666,
+   "lat": 35.456280287263,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/85646025",
+   "osm_name": "クイーンズタワーA",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：神奈川県横浜市西区みなとみらい二丁目3番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "MMパークビル",
+   "url": "https://office.mec.co.jp/search/detail/011703",
+   "wikidata_item": null,
+   "lng": 139.63236975338,
+   "lat": 35.458597135887,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/45537789",
+   "osm_name": "MMパークビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：神奈川県横浜市西区みなとみらい三丁目6番3号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "新北海道ビル",
+   "url": "https://office.mec.co.jp/search/detail/011718",
+   "wikidata_item": null,
+   "lng": 141.34883025193,
+   "lat": 43.069362449964,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/189782618",
+   "osm_name": "新北海道ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：北海道札幌市北区北七条西四丁目3番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "札幌北ビル",
+   "url": "https://office.mec.co.jp/search/detail/011720",
+   "wikidata_item": null,
+   "lng": 141.35183213574,
+   "lat": 43.069768500778,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/189781267",
+   "osm_name": "札幌北ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：北海道札幌市北区北七条西二丁目8番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "定禅寺パークビル",
+   "url": "https://office.mec.co.jp/search/detail/011731",
+   "wikidata_item": null,
+   "lng": 140.8680468139,
+   "lat": 38.265193977145,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/307097595",
+   "osm_name": "定禅寺パークビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：宮城県仙台市青葉区国分町二丁目14番18号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "仙台パークビル",
+   "url": "https://office.mec.co.jp/search/detail/011732",
+   "wikidata_item": null,
+   "lng": 140.86951620934,
+   "lat": 38.266899667086,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/225094635",
+   "osm_name": "仙台パークビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：宮城県仙台市青葉区国分町三丁目6番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "花京院スクエア",
+   "url": "https://office.mec.co.jp/search/detail/011733",
+   "wikidata_item": null,
+   "lng": 140.88047729683,
+   "lat": 38.265620543103,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/109687417",
+   "osm_name": "花京院スクエア",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：宮城県仙台市青葉区花京院一丁目1番20号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "ザ・ランドマーク名古屋栄",
+   "url": "https://office.mec.co.jp/search/detail/011744",
+   "wikidata_item": null,
+   "lng": 136.90753750993,
+   "lat": 35.169553873037,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/600139968",
+   "osm_name": "ザ・ランドマーク名古屋栄",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：愛知県名古屋市中区錦三丁目25番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "CIRCLES名古屋錦",
+   "url": "https://office.mec.co.jp/search/detail/011745",
+   "wikidata_item": null,
+   "lng": 136.89317903558,
+   "lat": 35.172018735621,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/1131154533",
+   "osm_name": "CIRCLES名古屋錦",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：愛知県名古屋市中区錦一丁目2番34号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "錦パークビル",
+   "url": "https://office.mec.co.jp/search/detail/011746",
+   "wikidata_item": null,
+   "lng": 136.90096703987,
+   "lat": 35.173003651157,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/46945428",
+   "osm_name": "錦パークビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：愛知県名古屋市中区錦二丁目4番3号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "金沢パークビル",
+   "url": "https://office.mec.co.jp/search/detail/011751",
+   "wikidata_item": null,
+   "lng": 136.645562,
+   "lat": 36.579678,
+   "located_by": "建物名と所在地で照合",
+   "osm_cid": "way/220730225",
+   "osm_name": "金沢パークビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：石川県金沢市広岡三丁目1番1号）。所有者とは限らない",
+    "建物名と所在地で照合"
+   ]
+  },
+  {
+   "title": "大名古屋ビルヂング",
+   "url": "https://office.mec.co.jp/search/detail/011752",
+   "wikidata_item": null,
+   "lng": 136.88448538035,
+   "lat": 35.172135393092,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/445879758",
+   "osm_name": "大名古屋ビルヂング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：愛知県名古屋市中村区名駅三丁目28番12号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "大阪堂島浜タワー",
+   "url": "https://office.mec.co.jp/search/detail/011758",
+   "wikidata_item": null,
+   "lng": 135.50044757952,
+   "lat": 34.695577086647,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/1270372195",
+   "osm_name": "大阪堂島浜タワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：大阪府大阪市北区堂島浜一丁目1番27号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "新大阪フロントビル",
+   "url": "https://office.mec.co.jp/search/detail/011762",
+   "wikidata_item": null,
+   "lng": 135.49708075626,
+   "lat": 34.734874126783,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/288137073",
+   "osm_name": "新大阪フロントビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：大阪府大阪市淀川区宮原四丁目1番9号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "淀屋橋スクエア",
+   "url": "https://office.mec.co.jp/search/detail/011763",
+   "wikidata_item": null,
+   "lng": 135.5040254899,
+   "lat": 34.691889877571,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/232656953",
+   "osm_name": "淀屋橋スクエア",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：大阪府大阪市中央区北浜二丁目6番18号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "大阪富国生命ビル",
+   "url": "https://office.mec.co.jp/search/detail/011766",
+   "wikidata_item": null,
+   "lng": 135.50025292209,
+   "lat": 34.702449697731,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/162157849",
+   "osm_name": "大阪富国生命ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "広島鉄砲町ビルディング",
+   "url": "https://office.mec.co.jp/search/detail/011781",
+   "wikidata_item": null,
+   "lng": 132.46410090915,
+   "lat": 34.394053598046,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/100393312",
+   "osm_name": "広島鉄砲町ビルディング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "NHK広島放送センタービル",
+   "url": "https://office.mec.co.jp/search/detail/011783",
+   "wikidata_item": null,
+   "lng": 132.45524133743,
+   "lat": 34.390694796774,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/101311553",
+   "osm_name": "NHK広島放送センタービル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：広島県広島市中区大手町二丁目11番10号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "新広島ビルディング",
+   "url": "https://office.mec.co.jp/search/detail/011786",
+   "wikidata_item": null,
+   "lng": 132.465120911,
+   "lat": 34.393866402121,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/94056959",
+   "osm_name": "新広島ビルディング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "博多深見パークビルディング",
+   "url": "https://office.mec.co.jp/search/detail/011793",
+   "wikidata_item": null,
+   "lng": 130.41937730814,
+   "lat": 33.587327901564,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/149584854",
+   "osm_name": "博多深見パークビルディング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：福岡県福岡市博多区博多駅前四丁目14番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "渋谷クロスタワー",
+   "url": "https://office.mec.co.jp/search/detail/011846",
+   "wikidata_item": null,
+   "lng": 139.70525799572,
+   "lat": 35.658946199356,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/55441047",
+   "osm_name": "渋谷クロスタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都渋谷区渋谷二丁目15番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "フロントプレイス日本橋",
+   "url": "https://office.mec.co.jp/search/detail/011847",
+   "wikidata_item": null,
+   "lng": 139.77583699919,
+   "lat": 35.680945999634,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/187600869",
+   "osm_name": "フロントプレイス日本橋",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都中央区日本橋二丁目14番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "3rd MINAMI AOYAMA",
+   "url": "https://office.mec.co.jp/search/detail/011850",
+   "wikidata_item": null,
+   "lng": 139.71589219325,
+   "lat": 35.668660384044,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/140013175",
+   "osm_name": "3rd MINAMI AOYAMA",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区南青山三丁目1番34号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "CIRCLES西新宿",
+   "url": "https://office.mec.co.jp/search/detail/013957",
+   "wikidata_item": null,
+   "lng": 139.6913816069,
+   "lat": 35.686305700072,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/153156144",
+   "osm_name": "CIRCLES西新宿",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都新宿区西新宿3丁目6番4号）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "CIRCLES+市ヶ谷駅前",
+   "url": "https://office.mec.co.jp/search/detail/011479",
+   "wikidata_item": null,
+   "lng": 139.73665648683,
+   "lat": 35.691026784812,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/139488460",
+   "osm_name": "CIRCLES+市ヶ谷駅前",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区九段南四丁目8番19号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "榊󠄀原記念ビルディング",
+   "url": "https://office.mec.co.jp/search/detail/011683",
+   "wikidata_item": null,
+   "lng": 139.69754378676,
+   "lat": 35.687214420295,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/138522512",
+   "osm_name": "榊󠄀原記念ビルディング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都渋谷区代々木二丁目5番2）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "関内駅前港町地区市街地再開発事業（Ｂ街区）",
+   "url": "https://office.mec.co.jp/search/detail/011705",
+   "wikidata_item": null,
+   "lng": 139.6364423,
+   "lat": 35.4440077,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/88444020",
+   "osm_name": "関内駅前港町地区市街地再開発事業（Ｂ街区）",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "関内駅前北口地区市街地再開発事業（Ｃ街区）",
+   "url": "https://office.mec.co.jp/search/detail/011708",
+   "wikidata_item": null,
+   "lng": 139.6364423,
+   "lat": 35.4440077,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/88444020",
+   "osm_name": "関内駅前北口地区市街地再開発事業（Ｃ街区）",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "三菱地所",
+     "company_id": "Q304962",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "三菱地所の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産芝ビル3号館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/sumitomoshiba3",
+   "wikidata_item": null,
+   "lng": 139.7553935,
+   "lat": 35.6520161,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/154877509",
+   "osm_name": "住友不動産芝ビル3号館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝1-7-17）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産芝園ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/shibazono",
+   "wikidata_item": null,
+   "lng": 139.7523576,
+   "lat": 35.6547879,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/146744506",
+   "osm_name": "住友不動産芝園ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝公園2-10-1）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友東新橋ビル5号館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/higashishinbashi5",
+   "wikidata_item": null,
+   "lng": 139.7559571,
+   "lat": 35.6608623,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/151474627",
+   "osm_name": "住友東新橋ビル5号館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区東新橋2-11-7）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友五反田ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinagawa/gotannda",
+   "wikidata_item": null,
+   "lng": 139.7184782,
+   "lat": 35.6247211,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/292034341",
+   "osm_name": "住友五反田ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都品川区西五反田七丁目1番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産西五反田ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinagawa/nishigotannda",
+   "wikidata_item": null,
+   "lng": 139.7188447,
+   "lat": 35.6277152,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/391138121",
+   "osm_name": "住友不動産西五反田ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都品川区西五反田3-6-21）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友池袋駅前ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/toshima/ikebukuroekimae",
+   "wikidata_item": null,
+   "lng": 139.7144272,
+   "lat": 35.7303812,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/99293028",
+   "osm_name": "住友池袋駅前ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都豊島区東池袋1-10-1）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産新横浜ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/syutoken/sumitomoshinyokohama",
+   "wikidata_item": null,
+   "lng": 139.6151432,
+   "lat": 35.509189,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/161966891",
+   "osm_name": "住友不動産新横浜ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：神奈川県横浜市港北区新横浜2-5-5）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "サザンスカイタワー八王子オフィス",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/syutoken/hachioji_southern",
+   "wikidata_item": null,
+   "lng": 139.3375485,
+   "lat": 35.6546136,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/90190585",
+   "osm_name": "サザンスカイタワー八王子オフィス",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都八王子市子安町4-7-1）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友中之島ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/sonota/nakanoshima",
+   "wikidata_item": null,
+   "lng": 135.4946852,
+   "lat": 34.6933182,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/178643252",
+   "osm_name": "住友中之島ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：大阪府大阪市北区中之島3丁目2番18号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産西梅田ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/sonota/nishiumeda",
+   "wikidata_item": null,
+   "lng": 135.4891773,
+   "lat": 34.6967316,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/220747837",
+   "osm_name": "住友不動産西梅田ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：大阪府大阪市福島区福島5-1-7）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "東陽駅前ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/koutou/toyouekimae",
+   "wikidata_item": null,
+   "lng": 139.81603608648936,
+   "lat": 35.666369417895154,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/1572470180",
+   "osm_name": "東陽駅前ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都江東区東陽二丁目2番20号）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産第2東陽ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/koutou/dai2toyo",
+   "wikidata_item": null,
+   "lng": 139.812688,
+   "lat": 35.672623,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/860007824",
+   "osm_name": "住友不動産第2東陽ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都江東区東陽5-29-3）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産亀戸ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/koutou/kameido",
+   "wikidata_item": null,
+   "lng": 139.8228508,
+   "lat": 35.6967979,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/172655273",
+   "osm_name": "住友不動産亀戸ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都江東区亀戸1-42-20）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産豊洲ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/koutou/toyosu",
+   "wikidata_item": null,
+   "lng": 139.8018536,
+   "lat": 35.6568858,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/1572448740",
+   "osm_name": "住友不動産豊洲ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都江東区枝川一丁目9番6号）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産豊洲TKビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/koutou/toyosu_tk",
+   "wikidata_item": null,
+   "lng": 139.8013704,
+   "lat": 35.6573746,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/557035960",
+   "osm_name": "住友不動産豊洲TKビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都江東区枝川一丁目9番4号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "東京日本橋タワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chuou/nihonbashi_project",
+   "wikidata_item": null,
+   "lng": 139.774249,
+   "lat": 35.681917,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/690082401",
+   "osm_name": "東京日本橋タワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都中央区日本橋2丁目7番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産八丁堀ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chuou/hacchobori",
+   "wikidata_item": null,
+   "lng": 139.773679,
+   "lat": 35.674915,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/297862742",
+   "osm_name": "住友不動産八丁堀ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都中央区八丁堀3丁目3番5号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "東京日本橋タワーアネックス",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chuou/nihombashi_an",
+   "wikidata_item": null,
+   "lng": 139.775001,
+   "lat": 35.681662,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/968386301",
+   "osm_name": "東京日本橋タワーアネックス",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都中央区日本橋二丁目8-1）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "ニチレイ東銀座ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chuou/nichireihigashiginza",
+   "wikidata_item": null,
+   "lng": 139.7744948,
+   "lat": 35.663718,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/309532166",
+   "osm_name": "ニチレイ東銀座ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都中央区築地六丁目19番20号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産勝どきビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chuou/kachidoki_pj",
+   "wikidata_item": null,
+   "lng": 139.7746561,
+   "lat": 35.6576881,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/198113158",
+   "osm_name": "住友不動産勝どきビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都中央区勝どき3-8-9）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産日本橋ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chuou/nihonnbashi",
+   "wikidata_item": null,
+   "lng": 139.7758107,
+   "lat": 35.686632,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/187748963",
+   "osm_name": "住友不動産日本橋ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都中央区日本橋本町1丁目5番4号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産箱崎ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chuou/hakozaki",
+   "wikidata_item": null,
+   "lng": 139.7847353,
+   "lat": 35.6802914,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/450524418",
+   "osm_name": "住友不動産箱崎ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都中央区日本橋箱崎町16-9）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産上野御徒町ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/taitou/ueno-okachimachi",
+   "wikidata_item": null,
+   "lng": 139.78512,
+   "lat": 35.707347,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/555586289",
+   "osm_name": "住友不動産上野御徒町ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都台東区元浅草三丁目7番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産上野ビル3号館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/taitou/ueno3",
+   "wikidata_item": null,
+   "lng": 139.7822146,
+   "lat": 35.7170817,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/175363156",
+   "osm_name": "住友不動産上野ビル3号館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都台東区北上野1-8-1）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産上野ビル7号館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/taitou/ueno7",
+   "wikidata_item": null,
+   "lng": 139.7799451,
+   "lat": 35.7215812,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/526495331",
+   "osm_name": "住友不動産上野ビル7号館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都台東区根岸一丁目2番17号）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産上野ビル8号館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/taitou/ueno8",
+   "wikidata_item": null,
+   "lng": 139.7832537,
+   "lat": 35.7126155,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145344057",
+   "osm_name": "住友不動産上野ビル8号館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都台東区東上野6丁目9番3号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産上野ビル9号館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/taitou/ueno9",
+   "wikidata_item": null,
+   "lng": 139.783364,
+   "lat": 35.71701,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/175363147",
+   "osm_name": "住友不動産上野ビル9号館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都台東区北上野二丁目8番7号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産秋葉原ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/akihabara",
+   "wikidata_item": null,
+   "lng": 139.7708272,
+   "lat": 35.7000386,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/47072151",
+   "osm_name": "住友不動産秋葉原ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区外神田三丁目12-8）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産秋葉原駅前ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/akihabara_ekimae",
+   "wikidata_item": null,
+   "lng": 139.774694,
+   "lat": 35.699877,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/686026872",
+   "osm_name": "住友不動産秋葉原駅前ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産神田ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/kanda",
+   "wikidata_item": null,
+   "lng": 139.765341,
+   "lat": 35.693339,
+   "located_by": "建物名と所在地で照合",
+   "osm_cid": "way/187756658",
+   "osm_name": "住友不動産神田ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名と所在地で照合"
+   ]
+  },
+  {
+   "title": "住友不動産神田ビル2号館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/kanda2",
+   "wikidata_item": null,
+   "lng": 139.7692108,
+   "lat": 35.6970806,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/208431972",
+   "osm_name": "住友不動産神田ビル2号館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区神田須田町1-23-1）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産秋葉原ファーストビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/akihabara_manseibashi",
+   "wikidata_item": null,
+   "lng": 139.769349,
+   "lat": 35.69897,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/89218720",
+   "osm_name": "住友不動産秋葉原ファーストビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区外神田一丁目5-1）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産秋葉原東ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/taitou/akihabarahigashi",
+   "wikidata_item": null,
+   "lng": 139.7812250941354,
+   "lat": 35.70195489782421,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/161966823",
+   "osm_name": "住友不動産秋葉原東ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都台東区浅草橋五丁目21番1号）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産秋葉原北ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/taitou/akihabara_kita",
+   "wikidata_item": null,
+   "lng": 139.774995,
+   "lat": 35.703023,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/175536070",
+   "osm_name": "住友不動産秋葉原北ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都台東区上野五丁目2番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産御茶ノ水ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/ochanomizu_2",
+   "wikidata_item": null,
+   "lng": 139.767727,
+   "lat": 35.700058,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/46240404",
+   "osm_name": "住友不動産御茶ノ水ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区外神田2丁目2-3）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産猿楽町ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/sarugakuchou",
+   "wikidata_item": null,
+   "lng": 139.7577919,
+   "lat": 35.7008159,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/171480366",
+   "osm_name": "住友不動産猿楽町ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区神田猿楽町2-8-8）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産水道橋西口ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/suidoubashiekimae",
+   "wikidata_item": null,
+   "lng": 139.753041,
+   "lat": 35.701748,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/427170013",
+   "osm_name": "住友不動産水道橋西口ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区神田三崎町2丁目20番5）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "ニチレイ水道橋ビルアネックス",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/suidoubashiannex",
+   "wikidata_item": null,
+   "lng": 139.7523672,
+   "lat": 35.7006186,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/210907058",
+   "osm_name": "ニチレイ水道橋ビルアネックス",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区神田三崎町三丁目3番23号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "御茶ノ水ファーストビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/ochanomizu_project",
+   "wikidata_item": null,
+   "lng": 139.7613251,
+   "lat": 35.6996523,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/171480313",
+   "osm_name": "御茶ノ水ファーストビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区神田駿河台2丁目5-1）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産後楽園ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/bunkyou/sumitomokourakuen",
+   "wikidata_item": null,
+   "lng": 139.7520336,
+   "lat": 35.7103563,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/174756248",
+   "osm_name": "住友不動産後楽園ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都文京区小石川一丁目4番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産本郷ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/bunkyou/hongou",
+   "wikidata_item": null,
+   "lng": 139.7640858,
+   "lat": 35.7052489,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/171941895",
+   "osm_name": "住友不動産本郷ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都文京区本郷三丁目22-5）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産飯田橋駅前ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/iidabashiekimae",
+   "wikidata_item": null,
+   "lng": 139.747161,
+   "lat": 35.702069,
+   "located_by": "建物名と所在地で照合",
+   "osm_cid": "way/144480556",
+   "osm_name": "住友不動産飯田橋駅前ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区飯田橋三丁目8番5号）。所有者とは限らない",
+    "建物名と所在地で照合"
+   ]
+  },
+  {
+   "title": "住友不動産千代田富士見ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/chiyodafujimi",
+   "wikidata_item": null,
+   "lng": 139.7455581862639,
+   "lat": 35.69845388163849,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/144351377",
+   "osm_name": "住友不動産千代田富士見ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区富士見一丁目8番19号）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産飯田橋ビル3号館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/iidabashi_pj",
+   "wikidata_item": null,
+   "lng": 139.7376373,
+   "lat": 35.7082673,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/161136731",
+   "osm_name": "住友不動産飯田橋ビル3号館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産飯田橋ファーストタワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/bunkyou/iidabashi_kouraku",
+   "wikidata_item": null,
+   "lng": 139.7450536,
+   "lat": 35.7052261,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "relation/13279664",
+   "osm_name": "住友不動産飯田橋ファーストタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都文京区後楽二丁目6番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産飯田橋ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/bunkyou/sumitomoiidabashi",
+   "wikidata_item": null,
+   "lng": 139.74576,
+   "lat": 35.70465,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/210907482",
+   "osm_name": "住友不動産飯田橋ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都文京区後楽2-3-21）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産九段ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/kudan",
+   "wikidata_item": null,
+   "lng": 139.7516979,
+   "lat": 35.6977383,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/144510599",
+   "osm_name": "住友不動産九段ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区九段北一丁目8番10号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "千代田ファーストビル東館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/chiyoda_east",
+   "wikidata_item": null,
+   "lng": 139.7536478,
+   "lat": 35.6983439,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/175993981",
+   "osm_name": "千代田ファーストビル東館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区西神田三丁目8番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産千代田ファーストビル南館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/chiyoda1st",
+   "wikidata_item": null,
+   "lng": 139.7533117,
+   "lat": 35.697444,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/175994126",
+   "osm_name": "住友不動産千代田ファーストビル南館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区西神田3-2-1）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "千代田ファーストビル西館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/chiyoda",
+   "wikidata_item": null,
+   "lng": 139.7530117,
+   "lat": 35.6982661,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "relation/9323173",
+   "osm_name": "千代田ファーストビル西館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区西神田3丁目5番2）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産一ツ橋ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/hitotsubashi",
+   "wikidata_item": null,
+   "lng": 139.7554172,
+   "lat": 35.6942861,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/144481836",
+   "osm_name": "住友不動産一ツ橋ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区神田神保町三丁目29番1号）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産九段下ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/kudanshita",
+   "wikidata_item": null,
+   "lng": 139.753561,
+   "lat": 35.69536,
+   "located_by": "建物名と所在地で照合",
+   "osm_cid": "way/231779250",
+   "osm_name": "住友不動産九段下ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区神田神保町3-5）。所有者とは限らない",
+    "建物名と所在地で照合"
+   ]
+  },
+  {
+   "title": "住友不動産千代田ファーストウイング",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/chiyoda1stwing",
+   "wikidata_item": null,
+   "lng": 139.754995,
+   "lat": 35.697249,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/374395797",
+   "osm_name": "住友不動産千代田ファーストウイング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区神田神保町2-36-1）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友神保町ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/jinbouchou",
+   "wikidata_item": null,
+   "lng": 139.754033,
+   "lat": 35.69475,
+   "located_by": "建物名と所在地で照合",
+   "osm_cid": "way/1189403648",
+   "osm_name": "住友神保町ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区神田神保町3-25）。所有者とは限らない",
+    "建物名と所在地で照合"
+   ]
+  },
+  {
+   "title": "住友不動産池袋東ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/toshima/higashi_ikebukuro",
+   "wikidata_item": null,
+   "lng": 139.717445,
+   "lat": 35.727944,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/1244775958",
+   "osm_name": "住友不動産池袋東ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都豊島区東池袋四丁目7番7号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産池袋西口ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/toshima/ikebukuronishiguchi",
+   "wikidata_item": null,
+   "lng": 139.7088082,
+   "lat": 35.7318474,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/159135064",
+   "osm_name": "住友不動産池袋西口ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都豊島区西池袋1-21-7）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産麹町ガーデンタワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/koujimachigt",
+   "wikidata_item": null,
+   "lng": 139.734769,
+   "lat": 35.683284,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/1150949172",
+   "osm_name": "住友不動産麹町ガーデンタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区麹町5丁目1-1）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産半蔵門駅前ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/hanzoumon_ekimae",
+   "wikidata_item": null,
+   "lng": 139.7419658,
+   "lat": 35.6845063,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/144967551",
+   "osm_name": "住友不動産半蔵門駅前ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区麹町1-6-4）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "半蔵門ファーストビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/hanzomon_pares",
+   "wikidata_item": null,
+   "lng": 139.743716,
+   "lat": 35.684362,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/144970099",
+   "osm_name": "半蔵門ファーストビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都千代田区麹町1-4）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友半蔵門ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/hanzoumon",
+   "wikidata_item": null,
+   "lng": 139.7420214,
+   "lat": 35.6818705,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145227844",
+   "osm_name": "住友半蔵門ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産汐留浜離宮ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/chuou/shiodomehamarikyu",
+   "wikidata_item": null,
+   "lng": 139.7640315,
+   "lat": 35.6642677,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/261651835",
+   "osm_name": "住友不動産汐留浜離宮ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都中央区銀座八丁目21番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "東京汐留ビルディング",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/shiodome",
+   "wikidata_item": null,
+   "lng": 139.7612039,
+   "lat": 35.6631622,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/151481753",
+   "osm_name": "東京汐留ビルディング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区東新橋1-9-1）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "汐留住友ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/shiodome_bld",
+   "wikidata_item": null,
+   "lng": 139.7602401,
+   "lat": 35.6623122,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/151481808",
+   "osm_name": "汐留住友ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区東新橋1-9-2）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産大門ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/sumitomodaimon",
+   "wikidata_item": null,
+   "lng": 139.7528076,
+   "lat": 35.6539353,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/154285894",
+   "osm_name": "住友不動産大門ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝大門2-9-9）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "ランドマークプラザ",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/landmarkplaza",
+   "wikidata_item": null,
+   "lng": 139.630131,
+   "lat": 35.455103,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/45537790",
+   "osm_name": "ランドマークプラザ",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝公園一丁目6番7号）。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "住友不動産新橋ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/shinbashi_6chome",
+   "wikidata_item": null,
+   "lng": 139.755562,
+   "lat": 35.66135,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/151354419",
+   "osm_name": "住友不動産新橋ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区新橋六丁目9番8号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産汐留ウイング",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/shimbashishiodome",
+   "wikidata_item": null,
+   "lng": 139.759281,
+   "lat": 35.664812,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/151481823",
+   "osm_name": "住友不動産汐留ウイング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区東新橋一丁目2番17号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産芝大門二丁目ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/shibadaimonp",
+   "wikidata_item": null,
+   "lng": 139.7536290763338,
+   "lat": 35.653885580417985,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/1212961270",
+   "osm_name": "住友不動産芝大門二丁目ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝大門二丁目11番8号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友東新橋ビル2号館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/higashishinbashi2",
+   "wikidata_item": null,
+   "lng": 139.755671,
+   "lat": 35.6604485,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/151474617",
+   "osm_name": "住友東新橋ビル2号館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区東新橋2-12-7）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友東新橋ビル3号館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/higashishinbashi3",
+   "wikidata_item": null,
+   "lng": 139.75531,
+   "lat": 35.659343,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/151479265",
+   "osm_name": "住友東新橋ビル3号館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区浜松町1-10-14）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友芝大門ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/sumitomoshibadaimon",
+   "wikidata_item": null,
+   "lng": 139.7540935,
+   "lat": 35.6552046,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/395699278",
+   "osm_name": "住友芝大門ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝大門2-5-5）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "新橋山根ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/shinbashi_yamane",
+   "wikidata_item": null,
+   "lng": 139.757724,
+   "lat": 35.662893,
+   "located_by": "建物名と所在地で照合",
+   "osm_cid": "way/151354256",
+   "osm_name": "新橋山根ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区東新橋二丁目5番14号）。所有者とは限らない",
+    "建物名と所在地で照合"
+   ]
+  },
+  {
+   "title": "留園ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/ryuuen",
+   "wikidata_item": null,
+   "lng": 139.7515103,
+   "lat": 35.6598595,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/154329531",
+   "osm_name": "留園ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝公園1-3-1）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産六本木グランドタワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/roppongi_3",
+   "wikidata_item": null,
+   "lng": 139.737909,
+   "lat": 35.664372,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/407879270",
+   "osm_name": "住友不動産六本木グランドタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区六本木3-2-1）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "泉ガーデンタワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/izumigardentower",
+   "wikidata_item": null,
+   "lng": 139.7394723,
+   "lat": 35.6646308,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/148788622",
+   "osm_name": "泉ガーデンタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区六本木一丁目6番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産麻布十番ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/azabujuban",
+   "wikidata_item": null,
+   "lng": 139.741744,
+   "lat": 35.654214,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/1057899285",
+   "osm_name": "住友不動産麻布十番ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区三田一丁目4番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産青山ビル南館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/aoyama_minami",
+   "wikidata_item": null,
+   "lng": 139.7268538,
+   "lat": 35.670552,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/146431378",
+   "osm_name": "住友不動産青山ビル南館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区赤坂8-10-24）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産六本木通ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/roppongi_doori",
+   "wikidata_item": null,
+   "lng": 139.7284512,
+   "lat": 35.6620558,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/501043658",
+   "osm_name": "住友不動産六本木通ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区六本木7-18-18）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産新赤坂ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/mitsuke",
+   "wikidata_item": null,
+   "lng": 139.7354528,
+   "lat": 35.6754627,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/145665239",
+   "osm_name": "住友不動産新赤坂ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区赤坂4-2-6）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "六本木ファーストビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/roppongi_first",
+   "wikidata_item": null,
+   "lng": 139.7410944,
+   "lat": 35.6633449,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/148788610",
+   "osm_name": "六本木ファーストビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区六本木1-9-9）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "泉ガーデンアネックス",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/roppongip",
+   "wikidata_item": null,
+   "lng": 139.740547,
+   "lat": 35.664283,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/854529400",
+   "osm_name": "泉ガーデンアネックス",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区六本木一丁目5-17）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "泉ガーデンウイング",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/izumigardenwing",
+   "wikidata_item": null,
+   "lng": 139.7390446,
+   "lat": 35.6642142,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/148788521",
+   "osm_name": "泉ガーデンウイング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区六本木1-6-3）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産御成門タワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/onarimon_project2",
+   "wikidata_item": null,
+   "lng": 139.751783,
+   "lat": 35.660574,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/139085564",
+   "osm_name": "住友不動産御成門タワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝公園一丁目1番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産御成門駅前ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/onarimon_project",
+   "wikidata_item": null,
+   "lng": 139.752201,
+   "lat": 35.661819,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/139086534",
+   "osm_name": "住友不動産御成門駅前ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区新橋六丁目17番21号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産芝公園タワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/shibakouen_project2",
+   "wikidata_item": null,
+   "lng": 139.7516077,
+   "lat": 35.6542047,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/147812562",
+   "osm_name": "住友不動産芝公園タワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝公園2丁目11番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産芝公園ファーストビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/shibakouen_first",
+   "wikidata_item": null,
+   "lng": 139.7472609,
+   "lat": 35.6523964,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/119996958",
+   "osm_name": "住友不動産芝公園ファーストビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝三丁目8番2号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友新虎ノ門ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/shintoranomon",
+   "wikidata_item": null,
+   "lng": 139.7439025,
+   "lat": 35.6644171,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/148781462",
+   "osm_name": "住友新虎ノ門ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区虎ノ門四丁目3番9号）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "東京虎ノ門グローバルスクエア",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/toranomonekima",
+   "wikidata_item": null,
+   "lng": 139.749586,
+   "lat": 35.670077,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/511180293",
+   "osm_name": "東京虎ノ門グローバルスクエア",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区虎ノ門一丁目3番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産品川港南ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/shinagawakonan",
+   "wikidata_item": null,
+   "lng": 139.7500836,
+   "lat": 35.6320239,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/155012533",
+   "osm_name": "住友不動産品川港南ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区港南三丁目8番1号）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産大崎ツインビル東館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinagawa/osaki_higashi",
+   "wikidata_item": null,
+   "lng": 139.731888,
+   "lat": 35.624138,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/620756764",
+   "osm_name": "住友不動産大崎ツインビル東館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都品川区北品川5丁目1番18号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産大崎ガーデンタワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinagawa/ohsaki",
+   "wikidata_item": null,
+   "lng": 139.731062,
+   "lat": 35.615145,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/566237490",
+   "osm_name": "住友不動産大崎ガーデンタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都品川区西品川一丁目1番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産高輪パークタワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinagawa/takanawa_park",
+   "wikidata_item": null,
+   "lng": 139.7305883,
+   "lat": 35.6253853,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/162656845",
+   "osm_name": "住友不動産高輪パークタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都品川区東五反田3丁目20番14）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産大井町駅前ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinagawa/oimachi_pj",
+   "wikidata_item": null,
+   "lng": 139.7308223,
+   "lat": 35.6061431,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/383601039",
+   "osm_name": "住友不動産大井町駅前ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都品川区大井一丁目28番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友大井町ビル北館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinagawa/oimachi_north",
+   "wikidata_item": null,
+   "lng": 139.7310306,
+   "lat": 35.6075402,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/383585373",
+   "osm_name": "住友大井町ビル北館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都品川区大井1-20-6）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友大井町ビル南館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinagawa/oimachi_south",
+   "wikidata_item": null,
+   "lng": 139.7307529,
+   "lat": 35.6069653,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/383585376",
+   "osm_name": "住友大井町ビル南館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都品川区大井1-20-10）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産品川ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinagawa/shinagawa",
+   "wikidata_item": null,
+   "lng": 139.7458491,
+   "lat": 35.6070657,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/222771609",
+   "osm_name": "住友不動産品川ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都品川区東品川4-10-27）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産品川シーサイドビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinagawa/seaside",
+   "wikidata_item": null,
+   "lng": 139.750115,
+   "lat": 35.607892,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/155144025",
+   "osm_name": "住友不動産品川シーサイドビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都品川区東品川4-13-9）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "大崎ウエストシティビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinagawa/osaki_west",
+   "wikidata_item": null,
+   "lng": 139.7272388,
+   "lat": 35.6173306,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/187653602",
+   "osm_name": "大崎ウエストシティビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都品川区大崎2-9-3）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産新宿ファーストタワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/nishishinjuku_5",
+   "wikidata_item": null,
+   "lng": 139.687117,
+   "lat": 35.696036,
+   "located_by": "建物名と所在地で照合",
+   "osm_cid": "way/1228173990",
+   "osm_name": "住友不動産新宿ファーストタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都新宿区西新宿五丁目1番1）。所有者とは限らない",
+    "建物名と所在地で照合"
+   ]
+  },
+  {
+   "title": "新宿住友ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/shinjukusumitomo",
+   "wikidata_item": null,
+   "lng": 139.6925951,
+   "lat": 35.6914206,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "relation/2266005",
+   "osm_name": "新宿住友ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都新宿区西新宿2丁目6番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "新宿NSビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/shinjuku_ns",
+   "wikidata_item": null,
+   "lng": 139.6937618,
+   "lat": 35.6881905,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/45763022",
+   "osm_name": "新宿NSビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都新宿区西新宿2-4-1）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産新宿オークタワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/nishishinjuku6_pj",
+   "wikidata_item": null,
+   "lng": 139.6905425,
+   "lat": 35.6939314,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/569341996",
+   "osm_name": "住友不動産新宿オークタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都新宿区西新宿六丁目8番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産新宿グランドタワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/nishishinjuku8_pj",
+   "wikidata_item": null,
+   "lng": 139.69045405945946,
+   "lat": 35.69624163471909,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/306095927",
+   "osm_name": "住友不動産新宿グランドタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都新宿区西新宿八丁目17番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産新宿ガーデンタワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/skyforest",
+   "wikidata_item": null,
+   "lng": 139.703806,
+   "lat": 35.707793,
+   "located_by": "建物名と所在地で照合",
+   "osm_cid": "way/522930487",
+   "osm_name": "住友不動産新宿ガーデンタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都新宿区大久保3丁目8番2号）。所有者とは限らない",
+    "建物名と所在地で照合"
+   ]
+  },
+  {
+   "title": "住友不動産新宿セントラルパークタワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/nishishinjuku6",
+   "wikidata_item": null,
+   "lng": 139.688153,
+   "lat": 35.692767,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/571960032",
+   "osm_name": "住友不動産新宿セントラルパークタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都新宿区西新宿六丁目18番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産新宿セントラルパークビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/nishishinjuku6_pj2",
+   "wikidata_item": null,
+   "lng": 139.6887427,
+   "lat": 35.692912,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/199584168",
+   "osm_name": "住友不動産新宿セントラルパークビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都新宿区西新宿六丁目13番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産西新宿ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/nishishinjuku",
+   "wikidata_item": null,
+   "lng": 139.6958669,
+   "lat": 35.6943176,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/486802179",
+   "osm_name": "住友不動産西新宿ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都新宿区西新宿7丁目20番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産西新宿ビル4号館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/chuoukouen",
+   "wikidata_item": null,
+   "lng": 139.6889762,
+   "lat": 35.6866072,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/157958490",
+   "osm_name": "住友不動産西新宿ビル4号館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都新宿区西新宿4-33-4）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "新宿アイランド･ウイング",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/shinjukuislandwing",
+   "wikidata_item": null,
+   "lng": 139.6935199,
+   "lat": 35.6937537,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/137626208",
+   "osm_name": "新宿アイランド･ウイング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都新宿区西新宿六丁目3番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "新宿文化クイントビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/yoyogi3chome_pj",
+   "wikidata_item": null,
+   "lng": 139.6949145,
+   "lat": 35.6862352,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/153156066",
+   "osm_name": "新宿文化クイントビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都渋谷区代々木3丁目22番7号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産新宿南口ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/shinjuku-minamiguchi",
+   "wikidata_item": null,
+   "lng": 139.70390301590058,
+   "lat": 35.68684894335435,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/1302384376",
+   "osm_name": "住友不動産新宿南口ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都渋谷区千駄ヶ谷五丁目31番11号）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産笹塚太陽ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/sumitomosasazuka",
+   "wikidata_item": null,
+   "lng": 139.6695699,
+   "lat": 35.6737526,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/183101587",
+   "osm_name": "住友不動産笹塚太陽ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都渋谷区笹塚1-48-3）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産西新宿ビル6号館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/nishishinjuku6bild",
+   "wikidata_item": null,
+   "lng": 139.6823461,
+   "lat": 35.6893234,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/1557731963",
+   "osm_name": "住友不動産西新宿ビル6号館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都渋谷区本町3-12-1）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "泉西新宿ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/izumi_nishishinjuku",
+   "wikidata_item": null,
+   "lng": 139.6807184,
+   "lat": 35.6881457,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/201879594",
+   "osm_name": "泉西新宿ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都渋谷区本町4-12-7）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産中野駅前ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/nakano/nakanoekimae",
+   "wikidata_item": null,
+   "lng": 139.666626,
+   "lat": 35.705216,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/1096451581",
+   "osm_name": "住友不動産中野駅前ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都中野区中野二丁目24番11号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友中野坂上ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/nakano/nakanosakaue",
+   "wikidata_item": null,
+   "lng": 139.6835763,
+   "lat": 35.6975474,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/160441304",
+   "osm_name": "住友中野坂上ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都中野区中央一丁目38番1号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産東京三田ガーデンタワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/tokyomita",
+   "wikidata_item": null,
+   "lng": 139.743271,
+   "lat": 35.645125,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/1159024397",
+   "osm_name": "住友不動産東京三田ガーデンタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区三田三丁目5番19号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産東京三田サウスタワー（旧･三田ツインビル西館）",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/mita_nishi",
+   "wikidata_item": null,
+   "lng": 139.7421172,
+   "lat": 35.6436251,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/191041470",
+   "osm_name": "住友不動産東京三田サウスタワー（旧･三田ツインビル西館）",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区三田三丁目5番27号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産三田ファーストビル（旧･三田ツインビル東館）",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/mita_higashi",
+   "wikidata_item": null,
+   "lng": 139.744903,
+   "lat": 35.6428225,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/157568947",
+   "osm_name": "住友不動産三田ファーストビル（旧･三田ツインビル東館）",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝浦4丁目2番8号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産田町ビル東館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/tamachi_east",
+   "wikidata_item": null,
+   "lng": 139.749004,
+   "lat": 35.641905,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/103272499",
+   "osm_name": "住友不動産田町ビル東館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝浦三丁目16番16号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "ヨコソーレインボータワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/yokoso",
+   "wikidata_item": null,
+   "lng": 139.756566,
+   "lat": 35.640037,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/172368552",
+   "osm_name": "ヨコソーレインボータワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区海岸三丁目20番20号）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "住友不動産芝ビル4号館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/sumitomoshiba4",
+   "wikidata_item": null,
+   "lng": 139.7534854,
+   "lat": 35.6513273,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/206612049",
+   "osm_name": "住友不動産芝ビル4号館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝2-13-4）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産芝三丁目ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/minato/siba3",
+   "wikidata_item": null,
+   "lng": 139.7467665,
+   "lat": 35.6503578,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/191192992",
+   "osm_name": "住友不動産芝三丁目ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都港区芝3-39-9）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産渋谷ガーデンタワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/shibuya_garden",
+   "wikidata_item": null,
+   "lng": 139.694177,
+   "lat": 35.654341,
+   "located_by": "建物名と所在地で照合",
+   "osm_cid": "way/449312281",
+   "osm_name": "住友不動産渋谷ガーデンタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都渋谷区南平台町16-17）。所有者とは限らない",
+    "建物名と所在地で照合"
+   ]
+  },
+  {
+   "title": "住友不動産渋谷ファーストタワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/shibuya_first",
+   "wikidata_item": null,
+   "lng": 139.7088642,
+   "lat": 35.6580307,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/232972172",
+   "osm_name": "住友不動産渋谷ファーストタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都渋谷区東一丁目2番20号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "渋谷インフォスタワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/sibuyainfostower",
+   "wikidata_item": null,
+   "lng": 139.7009955,
+   "lat": 35.6553141,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/140493157",
+   "osm_name": "渋谷インフォスタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産原宿ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/harajuku",
+   "wikidata_item": null,
+   "lng": 139.7078137,
+   "lat": 35.6740176,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/28009908",
+   "osm_name": "住友不動産原宿ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都渋谷区神宮前二丁目34番17号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "渋谷インフォスウイング",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/infosswing",
+   "wikidata_item": null,
+   "lng": 139.70069,
+   "lat": 35.6548225,
+   "located_by": "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）",
+   "osm_cid": "way/60901093",
+   "osm_name": "渋谷インフォスウイング",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都渋谷区桜丘町20-4）。所有者とは限らない",
+    "公式サイトの所在地の位置にある建物（地図の建物に名前がなく、名前で確認できず。隣の建物の可能性あり）"
+   ]
+  },
+  {
+   "title": "恵比寿SSビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/ebisu_ss",
+   "wikidata_item": null,
+   "lng": 139.7113393,
+   "lat": 35.6458433,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/218023480",
+   "osm_name": "恵比寿SSビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都渋谷区恵比寿4-3-14）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "三富ビル新館",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/mitomishinkan",
+   "wikidata_item": null,
+   "lng": 139.7127253,
+   "lat": 35.6465933,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/123684707",
+   "osm_name": "三富ビル新館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都渋谷区恵比寿1-20-18）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産青山通ビル",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/shibuya/aoyama",
+   "wikidata_item": null,
+   "lng": 139.7059449,
+   "lat": 35.6605359,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/96368993",
+   "osm_name": "住友不動産青山通ビル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都渋谷区渋谷一丁目7番7号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "住友不動産青葉台タワー",
+   "url": "https://office.sumitomo-rd.co.jp/building/detail/meguro/aobadaitower",
+   "wikidata_item": null,
+   "lng": 139.6904493,
+   "lat": 35.6526836,
+   "located_by": "公式サイトの所在地・地図の位置と建物名で照合",
+   "osm_cid": "way/196464867",
+   "osm_name": "住友不動産青葉台タワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "住友不動産",
+     "company_id": "Q4050347",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "住友不動産の公式サイトの賃貸オフィス一覧に掲載（所在地：東京都目黒区青葉台三丁目6番28号）。所有者とは限らない",
+    "公式サイトの所在地・地図の位置と建物名で照合"
+   ]
+  },
+  {
+   "title": "PMO秋葉原",
+   "url": "https://www.pmo-web.com/akihabara/",
+   "wikidata_item": null,
+   "lng": 139.777202,
+   "lat": 35.696706,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/427333187",
+   "osm_name": "PMO秋葉原",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "野村不動産",
+     "company_id": "Q11645548",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "野村不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "PMO秋葉原Ⅱ",
+   "url": "https://www.pmo-web.com/akihabara2/",
+   "wikidata_item": null,
+   "lng": 139.77865,
+   "lat": 35.696628,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/515185642",
+   "osm_name": "PMO秋葉原Ⅱ",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "野村不動産",
+     "company_id": "Q11645548",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "野村不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "PMO秋葉原Ⅲ",
+   "url": "https://www.pmo-web.com/akihabara3/",
+   "wikidata_item": null,
+   "lng": 139.778393,
+   "lat": 35.696397,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/679205019",
+   "osm_name": "PMO秋葉原Ⅲ",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "野村不動産",
+     "company_id": "Q11645548",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "野村不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "PMO浜松町",
+   "url": "https://www.pmo-web.com/hamamatsucho/",
+   "wikidata_item": null,
+   "lng": 139.752536,
+   "lat": 35.65669,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/134192265",
+   "osm_name": "PMO浜松町",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "野村不動産",
+     "company_id": "Q11645548",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "野村不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "PMO半蔵門",
+   "url": "https://www.pmo-web.com/hanzomon/",
+   "wikidata_item": null,
+   "lng": 139.740976,
+   "lat": 35.68395,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/144970858",
+   "osm_name": "PMO半蔵門",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "野村不動産",
+     "company_id": "Q11645548",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "野村不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "PMO平河町",
+   "url": "https://www.pmo-web.com/hirakawacho/",
+   "wikidata_item": null,
+   "lng": 139.740112,
+   "lat": 35.679117,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/145233407",
+   "osm_name": "PMO平河町",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "野村不動産",
+     "company_id": "Q11645548",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "野村不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "PMO神田万世橋",
+   "url": "https://www.pmo-web.com/kandamanseibashi/",
+   "wikidata_item": null,
+   "lng": 139.769483,
+   "lat": 35.696258,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/231665585",
+   "osm_name": "PMO神田万世橋",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "野村不動産",
+     "company_id": "Q11645548",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "野村不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "PMO神田司町",
+   "url": "https://www.pmo-web.com/kandatsukasamachi/",
+   "wikidata_item": null,
+   "lng": 139.767594,
+   "lat": 35.69418,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/798174566",
+   "osm_name": "PMO神田司町",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "野村不動産",
+     "company_id": "Q11645548",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "野村不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "PMO麹町",
+   "url": "https://www.pmo-web.com/kojimachi/",
+   "wikidata_item": null,
+   "lng": 139.732951,
+   "lat": 35.685396,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/662397595",
+   "osm_name": "PMO麹町",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "野村不動産",
+     "company_id": "Q11645548",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "野村不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "PMO日本橋二丁目",
+   "url": "https://www.pmo-web.com/nihonbashi2/",
+   "wikidata_item": null,
+   "lng": 139.776188,
+   "lat": 35.681191,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/693666242",
+   "osm_name": "PMO日本橋二丁目",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "野村不動産",
+     "company_id": "Q11645548",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "野村不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "PMO西新宿",
+   "url": "https://www.pmo-web.com/nishishinjuku/",
+   "wikidata_item": null,
+   "lng": 139.693769,
+   "lat": 35.694276,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/230610532",
+   "osm_name": "PMO西新宿",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "野村不動産",
+     "company_id": "Q11645548",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "野村不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "PMO渋谷",
+   "url": "https://www.pmo-web.com/shibuya/",
+   "wikidata_item": null,
+   "lng": 139.703484,
+   "lat": 35.661324,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/750988134",
+   "osm_name": "PMO渋谷",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "野村不動産",
+     "company_id": "Q11645548",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "野村不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "PMO渋谷Ⅱ",
+   "url": "https://www.pmo-web.com/shibuya2/",
+   "wikidata_item": null,
+   "lng": 139.70725,
+   "lat": 35.657946,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/141294014",
+   "osm_name": "PMO渋谷Ⅱ",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "野村不動産",
+     "company_id": "Q11645548",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "野村不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "PMO EX 新大阪",
+   "url": "https://www.pmo-web.com/shinosaka/",
+   "wikidata_item": null,
+   "lng": 135.49491,
+   "lat": 34.734396,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1145210839",
+   "osm_name": "PMO EX 新大阪",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "野村不動産",
+     "company_id": "Q11645548",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "野村不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "PMO高輪ゲートウェイ",
+   "url": "https://www.pmo-web.com/takanawagateway/",
+   "wikidata_item": null,
+   "lng": 139.741067,
+   "lat": 35.639432,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/172281419",
+   "osm_name": "PMO高輪ゲートウェイ",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "野村不動産",
+     "company_id": "Q11645548",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "野村不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "PMO田町Ⅱ",
+   "url": "https://www.pmo-web.com/tamachi2/",
+   "wikidata_item": null,
+   "lng": 139.750063,
+   "lat": 35.647741,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1238016167",
+   "osm_name": "PMO田町Ⅱ",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営（自社オフィス一覧）",
+     "company": "野村不動産",
+     "company_id": "Q11645548",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "野村不動産の公式サイトの賃貸オフィス一覧に掲載。所有者とは限らない",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  }
+ ]
+}

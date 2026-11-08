@@ -31,3 +31,13 @@ describe("建物名のブランドからの推定", () => {
     expect(brandOf("住友不動産新宿グランドタワー")?.role).toBe("owner");
   });
 });
+
+describe("公式一覧が読めない大手の補い", () => {
+  it("森ビル・三井不動産・東急不動産の名前で確実なもの", () => {
+    expect(brandOf("六本木ヒルズ森タワー", 139.729, 35.660)?.company).toBe("森ビル");
+    expect(brandOf("虎ノ門35森ビル", 139.745, 35.666)?.company).toBe("森ビル");
+    expect(brandOf("小森ビル", 139.77, 35.68)).toBeNull();
+    expect(brandOf("東京ミッドタウン日比谷")?.company).toBe("三井不動産");
+    expect(brandOf("渋谷ソラスタ")?.company).toBe("東急不動産");
+  });
+});

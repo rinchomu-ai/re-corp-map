@@ -56,6 +56,11 @@ export const BRAND_RULES: BrandRule[] = [
   { re: /^KDX/, brand: "KDX", company: "KDX不動産投資法人", role: "owner", kind: "オフィス" },
   { re: /^JRE/, brand: "JRE", company: "ジャパンリアルエステイト投資法人", role: "owner", kind: "オフィス" },
   { re: /^PMO/, brand: "PMO", company: "野村不動産", role: "developer", kind: "オフィス" },
+  // ---- 公式の一覧が読めない大手の、名前で確実に分かるビル（2026-11-08 追加）----
+  { re: /^(六本木|虎ノ門|アーク|麻布台|表参道|愛宕グリーン|元麻布|オランダ)ヒルズ|森(JP)?タワー|^アーク森ビル|^アークヒルズ/, brand: "○○ヒルズ・森タワー", company: "森ビル", role: "operator", kind: "オフィス", area: [TOKYO_23] },
+  { re: /^(第\d+|\d+|虎ノ門\d*|西新橋\d*|新橋\d*|赤坂\d*|六本木\d*|愛宕|愛宕山|日本橋|後楽|恵比寿|神谷町|飯倉|芝公園|田町|元赤坂)森ビル$/, brand: "○○森ビル", company: "森ビル", role: "operator", kind: "オフィス", area: [TOKYO_23] },
+  { re: /^東京ミッドタウン|三井タワー|^(COREDO|コレド)/i, brand: "東京ミッドタウン・三井タワー・COREDO", company: "三井不動産", role: "operator", kind: "オフィス" },
+  { re: /^東急プラザ|^渋谷(ソラスタ|フクラス)|^(Shibuya Sakura Stage|渋谷サクラステージ)/i, brand: "東急プラザ・渋谷ソラスタ等", company: "東急不動産", role: "operator", kind: "オフィス" },
   // ---- 商業施設（運営）----
   { re: /^イオンモール/, brand: "イオンモール", company: "イオンモール", role: "operator", kind: "商業施設" },
   { re: /^(?:三井ショッピングパーク)?\s*ららぽーと|^ラゾーナ川崎/, brand: "ららぽーと", company: "三井不動産", role: "operator", kind: "商業施設" },

@@ -19,6 +19,8 @@ const ROOT = join(import.meta.dirname, "..", "..");
 const TILES = process.env.NATIONAL_TILES_FILE ?? join(ROOT, "../re-corp-map-work/out/japan-buildings.pmtiles");
 export const AREAS: Record<string, { label: string; center: [number, number]; radiusKm: number }> = {
   "tokyo-station": { label: "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）", center: [139.7671, 35.6812], radiusKm: 1.0 },
+  "roppongi-toranomon": { label: "六本木・虎ノ門（半径1.2km）", center: [139.7425, 35.6640], radiusKm: 1.2 },
+  shibuya: { label: "渋谷駅周辺（半径1km）", center: [139.7016, 35.658], radiusKm: 1.0 },
 };
 const areaKey = process.argv.find((a) => a.startsWith("--area="))?.split("=")[1] ?? "tokyo-station";
 const area = AREAS[areaKey];

@@ -1,19 +1,19 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-07T15:37:25.001Z",
+ "measured_at": "2026-11-08T09:07:43.785Z",
  "all": {
   "buildings": 857,
-  "any": 148,
-  "operator_or_owner": 129,
+  "any": 153,
+  "operator_or_owner": 138,
   "general_contractor": 99,
-  "checked_unknown": 11
+  "checked_unknown": 10
  },
  "major": {
   "buildings": 194,
-  "any": 84,
-  "operator_or_owner": 74,
+  "any": 85,
+  "operator_or_owner": 77,
   "general_contractor": 65,
-  "checked_unknown": 11
+  "checked_unknown": 10
  },
  "rows": [
   {
@@ -39,6 +39,9 @@
    "roles": {
     "owner": [
      "ジャパンリアルエステイト投資法人"
+    ],
+    "operator": [
+     "三菱地所"
     ]
    },
    "share": "ジャパンリアルエステイト投資法人 19.38402%",
@@ -84,6 +87,9 @@
      "大成建設"
     ],
     "developer": [
+     "三菱地所"
+    ],
+    "operator": [
      "三菱地所"
     ]
    },
@@ -132,6 +138,9 @@
    "roles": {
     "general_contractor": [
      "戸田建設"
+    ],
+    "operator": [
+     "三菱地所"
     ]
    },
    "share": null,
@@ -179,6 +188,9 @@
    "lng": 139.76169347763062,
    "lat": 35.68601483208991,
    "roles": {
+    "operator": [
+     "三菱地所"
+    ],
     "developer": [
      "三菱地所",
      "JXホールディングス"
@@ -202,6 +214,9 @@
    "roles": {
     "owner": [
      "ジャパンリアルエステイト投資法人"
+    ],
+    "operator": [
+     "三菱地所"
     ]
    },
    "share": "ジャパンリアルエステイト投資法人 2.91%",
@@ -215,7 +230,11 @@
    "major": true,
    "lng": 139.76298093795776,
    "lat": 35.688363284913066,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "三菱地所"
+    ]
+   },
    "share": null,
    "note": "調査済み（2026-11-08）：所有・施工は公開資料で確認できず。大手町一丁目第1地区第一種市街地再開発事業（2009年4月竣工）。検索2回で建築主・施工者を確認できず"
   },
@@ -266,6 +285,9 @@
    "roles": {
     "general_contractor": [
      "大林組"
+    ],
+    "operator": [
+     "三菱地所"
     ]
    },
    "share": null,
@@ -308,6 +330,9 @@
      "清水建設"
     ],
     "developer": [
+     "三菱地所"
+    ],
+    "operator": [
      "三菱地所"
     ]
    },
@@ -368,6 +393,9 @@
     "developer": [
      "三菱地所",
      "新日本石油"
+    ],
+    "operator": [
+     "三菱地所"
     ]
    },
    "share": null,
@@ -694,6 +722,9 @@
     "general_contractor": [
      "竹中工務店",
      "大成建設"
+    ],
+    "operator": [
+     "三菱地所"
     ]
    },
    "share": null,
@@ -725,6 +756,9 @@
     ],
     "developer": [
      "三菱地所"
+    ],
+    "operator": [
+     "三菱地所"
     ]
    },
    "share": null,
@@ -745,6 +779,9 @@
     ],
     "developer": [
      "三菱合資会社",
+     "三菱地所"
+    ],
+    "operator": [
      "三菱地所"
     ]
    },
@@ -782,6 +819,9 @@
     "developer": [
      "三菱地所",
      "泉吉株式会社"
+    ],
+    "operator": [
+     "三菱地所"
     ]
    },
    "share": null,
@@ -910,6 +950,9 @@
    "roles": {
     "developer": [
      "三菱地所"
+    ],
+    "operator": [
+     "三菱地所"
     ]
    },
    "share": null,
@@ -929,6 +972,9 @@
     ],
     "owner": [
      "日本郵便"
+    ],
+    "operator": [
+     "三菱地所"
     ]
    },
    "share": null,
@@ -969,6 +1015,9 @@
      "清水建設"
     ],
     "developer": [
+     "三菱地所"
+    ],
+    "operator": [
      "三菱地所"
     ]
    },
@@ -1073,6 +1122,9 @@
     ],
     "owner": [
      "NTT都市開発リート投資法人"
+    ],
+    "operator": [
+     "三菱地所"
     ]
    },
    "share": null,
@@ -1184,6 +1236,9 @@
    "roles": {
     "general_contractor": [
      "戸田建設"
+    ],
+    "operator": [
+     "三菱地所"
     ],
     "owner": [
      "日本政策投資銀行",
@@ -1314,6 +1369,9 @@
    "roles": {
     "general_contractor": [
      "清水建設"
+    ],
+    "operator": [
+     "三菱地所"
     ],
     "owner": [
      "ジャパンリアルエステイト投資法人",
@@ -2043,6 +2101,9 @@
    "roles": {
     "general_contractor": [
      "清水建設"
+    ],
+    "operator": [
+     "三菱地所"
     ]
    },
    "share": null,
@@ -2088,13 +2149,16 @@
   },
   {
    "cid": "way/315961564",
-   "name": "JAビル・経団連会館",
+   "name": "経団連会館",
    "levels": null,
    "height": 122,
    "major": true,
    "lng": 139.7633135318756,
    "lat": 35.688406854813145,
    "roles": {
+    "operator": [
+     "三菱地所"
+    ],
     "owner": [
      "日本プライムリアルティ投資法人"
     ]
@@ -2189,6 +2253,9 @@
     ],
     "developer": [
      "三菱地所"
+    ],
+    "operator": [
+     "三菱地所"
     ]
    },
    "share": null,
@@ -2236,6 +2303,9 @@
    "roles": {
     "general_contractor": [
      "大成建設"
+    ],
+    "operator": [
+     "三菱地所"
     ],
     "developer": [
      "三菱地所",
@@ -2705,7 +2775,11 @@
    "major": false,
    "lng": 139.76115703582764,
    "lat": 35.67437611716973,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "三菱地所"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3569,7 +3643,11 @@
    "major": false,
    "lng": 139.77549612522125,
    "lat": 35.68252906036897,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "三井不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5036,6 +5114,9 @@
    "lng": 139.77552831172943,
    "lat": 35.68087326545031,
    "roles": {
+    "operator": [
+     "三菱地所"
+    ],
     "owner": [
      "ジャパンリアルエステイト投資法人"
     ]
@@ -6144,6 +6225,9 @@
     "developer": [
      "三井不動産",
      "千疋屋"
+    ],
+    "operator": [
+     "三井不動産"
     ]
    },
    "share": null,
@@ -6220,6 +6304,9 @@
    "lng": 139.77560341358185,
    "lat": 35.686563827253394,
    "roles": {
+    "operator": [
+     "住友不動産"
+    ],
     "owner": [
      "住友不動産"
     ]
@@ -8472,7 +8559,11 @@
    "major": false,
    "lng": 139.772030711174,
    "lat": 35.68500833114454,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "三菱地所"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8955,6 +9046,9 @@
    "roles": {
     "general_contractor": [
      "大成建設"
+    ],
+    "operator": [
+     "住友不動産"
     ],
     "owner": [
      "住友不動産"
@@ -9540,6 +9634,9 @@
      "佐藤工業",
      "鹿島建設"
     ],
+    "operator": [
+     "三井不動産"
+    ],
     "developer": [
      "日本橋室町三丁目地区市街地再開発組合",
      "三井不動産"
@@ -9690,6 +9787,9 @@
    "roles": {
     "general_contractor": [
      "大林組"
+    ],
+    "operator": [
+     "住友不動産"
     ],
     "developer": [
      "住友不動産",
@@ -10140,6 +10240,9 @@
    "lng": 139.7761881351471,
    "lat": 35.68119135503533,
    "roles": {
+    "operator": [
+     "野村不動産"
+    ],
     "developer": [
      "野村不動産"
     ]
@@ -10394,6 +10497,9 @@
    "lng": 139.7702980041504,
    "lat": 35.6840584614631,
    "roles": {
+    "operator": [
+     "三菱地所"
+    ],
     "developer": [
      "三菱地所"
     ],
@@ -10412,7 +10518,11 @@
    "major": false,
    "lng": 139.77504014968872,
    "lat": 35.68175781280032,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "住友不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -10492,6 +10602,9 @@
     ],
     "developer": [
      "八重洲二丁目北地区市街地再開発組合",
+     "三井不動産"
+    ],
+    "operator": [
      "三井不動産"
     ]
    },

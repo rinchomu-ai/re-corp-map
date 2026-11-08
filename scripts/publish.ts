@@ -167,6 +167,7 @@ const jwAll = [
   ...read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/company-lists.json", { buildings: [] }).buildings,
   ...read<{ buildings: JwBuilding[] }>("data/ingest/gc-official/works.json", { buildings: [] }).buildings,
   ...read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/focus-by-name.json", { buildings: [] }).buildings,
+  ...read<{ buildings: JwBuilding[] }>("data/ingest/developer-offices/buildings.json", { buildings: [] }).buildings,
 ];
 for (const b of jwAll) {
   if (!b.osm_cid || b.review_flags.some((f) => /一致しない|建物の外/.test(f))) continue;
@@ -180,7 +181,7 @@ for (const b of jwAll) {
     const existing = items.find((x) => x.key === key);
     if (existing) {
       if (!existing.reference_urls.includes(b.url)) existing.reference_urls.push(b.url);
-      const also = b.source === "official_site" ? "公式サイトの施工実績にも掲載" : "ウィキペディアにも記載";
+      const also = b.source === "official_site" ? "公式サイトにも掲載" : "ウィキペディアにも記載";
       if (existing.source !== (b.source ?? "jawiki") && !existing.flags.includes(also)) existing.flags.push(also);
       continue;
     }
