@@ -1,18 +1,18 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-08T10:39:22.768Z",
+ "measured_at": "2026-11-08T11:49:08.247Z",
  "all": {
   "buildings": 857,
-  "any": 162,
-  "operator_or_owner": 152,
-  "general_contractor": 117,
+  "any": 178,
+  "operator_or_owner": 168,
+  "general_contractor": 131,
   "checked_unknown": 1
  },
  "major": {
   "buildings": 194,
-  "any": 94,
-  "operator_or_owner": 90,
-  "general_contractor": 83,
+  "any": 110,
+  "operator_or_owner": 106,
+  "general_contractor": 97,
   "checked_unknown": 1
  },
  "rows": [
@@ -876,7 +876,14 @@
    "major": true,
    "lng": 139.7601753473282,
    "lat": 35.67545683310263,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "owner": [
+     "東京都"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3503,7 +3510,17 @@
    "major": true,
    "lng": 139.7684097290039,
    "lat": 35.67349584579719,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "developer": [
+     "三井不動産"
+    ],
+    "owner": [
+     "大成建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4060,10 +4077,13 @@
    "roles": {
     "general_contractor": [
      "戸田建設"
+    ],
+    "developer": [
+     "日本土地建物"
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず"
   },
   {
    "cid": "way/149142979",
@@ -4085,9 +4105,13 @@
    "major": true,
    "lng": 139.77050721645355,
    "lat": 35.67622814157293,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "アスコットジャパン"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/149142986",
@@ -4377,7 +4401,14 @@
    "major": true,
    "lng": 139.77099537849426,
    "lat": 35.678925483760885,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "戸田建設"
+    ],
+    "owner": [
+     "大栄不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4571,9 +4602,16 @@
    "major": true,
    "lng": 139.7698473930359,
    "lat": 35.687931941618444,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "京王電鉄"
+    ],
+    "operator": [
+     "京王プレッソイン"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/174758247",
@@ -4870,6 +4908,9 @@
    "roles": {
     "owner": [
      "東京建物"
+    ],
+    "general_contractor": [
+     "竹中工務店"
     ]
    },
    "share": null,
@@ -5544,7 +5585,14 @@
    "major": true,
    "lng": 139.77225065231323,
    "lat": 35.67991463163435,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "operator": [
+     "東急不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6122,9 +6170,13 @@
    "major": true,
    "lng": 139.77204144001007,
    "lat": 35.6795921794896,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "鹿島建設"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず"
   },
   {
    "cid": "way/187643809",
@@ -6383,7 +6435,14 @@
    "major": true,
    "lng": 139.77350056171417,
    "lat": 35.687775088933016,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "三井住友建設"
+    ],
+    "developer": [
+     "ゲン・インターナショナル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6730,7 +6789,14 @@
    "major": true,
    "lng": 139.77153718471527,
    "lat": 35.679871057096335,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "owner": [
+     "中央土地"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8269,6 +8335,9 @@
    "roles": {
     "general_contractor": [
      "大成建設"
+    ],
+    "owner": [
+     "関電不動産開発"
     ]
    },
    "share": null,
@@ -8730,9 +8799,13 @@
    "major": true,
    "lng": 139.7703731060028,
    "lat": 35.68757902264253,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "東急建設"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず"
   },
   {
    "cid": "way/229035563",
@@ -9220,7 +9293,14 @@
    "major": true,
    "lng": 139.77096319198608,
    "lat": 35.67598847024769,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "鹿島建設"
+    ],
+    "owner": [
+     "東洋熱工業"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9660,7 +9740,15 @@
    "major": true,
    "lng": 139.77002441883087,
    "lat": 35.676358871083316,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "鹿島建設",
+     "日本建設"
+    ],
+    "owner": [
+     "第一生命保険"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9696,7 +9784,14 @@
    "major": true,
    "lng": 139.77254033088684,
    "lat": 35.68185803183237,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "owner": [
+     "損害保険ジャパン"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -10600,7 +10695,14 @@
    "major": true,
    "lng": 139.76920902729034,
    "lat": 35.67486854197017,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "三井住友建設"
+    ],
+    "owner": [
+     "コナミホールディングス"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -10681,7 +10783,14 @@
    "major": true,
    "lng": 139.77396190166473,
    "lat": 35.67988848691439,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "フジタ"
+    ],
+    "developer": [
+     "東神開発"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -10693,9 +10802,13 @@
    "major": true,
    "lng": 139.77472364902496,
    "lat": 35.681300289533226,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "タカラレーベン"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/1051198005",

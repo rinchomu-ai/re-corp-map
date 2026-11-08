@@ -1,19 +1,19 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-08T10:39:24.720Z",
+ "measured_at": "2026-11-08T11:49:10.665Z",
  "all": {
   "buildings": 1362,
-  "any": 148,
-  "operator_or_owner": 135,
-  "general_contractor": 66,
-  "checked_unknown": 0
+  "any": 165,
+  "operator_or_owner": 149,
+  "general_contractor": 85,
+  "checked_unknown": 1
  },
  "major": {
   "buildings": 218,
-  "any": 81,
-  "operator_or_owner": 74,
-  "general_contractor": 47,
-  "checked_unknown": 0
+  "any": 98,
+  "operator_or_owner": 88,
+  "general_contractor": 66,
+  "checked_unknown": 1
  },
  "rows": [
   {
@@ -4116,7 +4116,14 @@
    "major": true,
    "lng": 139.7413194179535,
    "lat": 35.66914663980946,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "operator": [
+     "森トラスト"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4250,7 +4257,7 @@
    "lat": 35.66885465055812,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工・所有は公開資料で確認できず"
   },
   {
    "cid": "way/148441409",
@@ -5136,7 +5143,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/148781456",
@@ -5667,9 +5674,16 @@
    "major": true,
    "lng": 139.74320769309998,
    "lat": 35.65935352206193,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "日本メイスン財団"
+    ],
+    "operator": [
+     "森トラスト"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/148817946",
@@ -7061,7 +7075,14 @@
    "major": true,
    "lng": 139.73661482334137,
    "lat": 35.66221705458467,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "operator": [
+     "第一ビルディング"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9155,7 +9176,14 @@
    "major": true,
    "lng": 139.7425639629364,
    "lat": 35.67443712571698,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "owner": [
+     "衆議院"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9388,7 +9416,11 @@
    "major": true,
    "lng": 139.74563777446747,
    "lat": 35.66611774416144,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9699,7 +9731,14 @@
    "major": true,
    "lng": 139.74374413490295,
    "lat": 35.66780435203273,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "operator": [
+     "ホテルオークラ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9748,7 +9787,14 @@
    "major": true,
    "lng": 139.74446296691895,
    "lat": 35.67160889474837,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "owner": [
+     "損害保険ジャパン"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -10381,7 +10427,14 @@
    "major": true,
    "lng": 139.74433958530426,
    "lat": 35.65390075841189,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "鹿島建設"
+    ],
+    "owner": [
+     "済生会"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -11957,7 +12010,11 @@
    "major": true,
    "lng": 139.75041210651398,
    "lat": 35.67173963182515,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -12161,7 +12218,16 @@
    "major": true,
    "lng": 139.75015461444855,
    "lat": 35.67108594429985,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設",
+     "竹中工務店",
+     "佐藤工業"
+    ],
+    "owner": [
+     "中央日本土地建物"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -12577,7 +12643,11 @@
    "major": true,
    "lng": 139.75148499011993,
    "lat": 35.66990929326376,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -12662,7 +12732,12 @@
    "lat": 35.67006618107072,
    "roles": {
     "owner": [
-     "三井不動産"
+     "三井不動産",
+     "ダイビル"
+    ],
+    "general_contractor": [
+     "鹿島建設",
+     "三井建設"
     ]
    },
    "share": null,
@@ -12887,6 +12962,9 @@
    "roles": {
     "owner": [
      "東急リアル・エステート投資法人"
+    ],
+    "general_contractor": [
+     "東急建設"
     ]
    },
    "share": null,
@@ -13008,7 +13086,14 @@
    "major": true,
    "lng": 139.74907100200653,
    "lat": 35.669565010606604,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "owner": [
+     "笹川平和財団"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -13164,7 +13249,14 @@
    "major": true,
    "lng": 139.74835753440857,
    "lat": 35.66807455463334,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "日本生命保険"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -13364,7 +13456,14 @@
    "major": true,
    "lng": 139.74676966667175,
    "lat": 35.66474053921502,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "鹿島建設"
+    ],
+    "owner": [
+     "日本生命保険"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14435,7 +14534,14 @@
    "major": true,
    "lng": 139.7515171766281,
    "lat": 35.66926430681779,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "三井住友建設"
+    ],
+    "owner": [
+     "京阪神ビルディング"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14894,6 +15000,9 @@
    "roles": {
     "owner": [
      "ジャパンエクセレント投資法人"
+    ],
+    "general_contractor": [
+     "間組"
     ]
    },
    "share": null,
@@ -16403,7 +16512,14 @@
    "major": true,
    "lng": 139.75505232810974,
    "lat": 35.660499819096245,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "owner": [
+     "芝信用金庫"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -16687,7 +16803,14 @@
    "major": true,
    "lng": 139.74895298480988,
    "lat": 35.671626326370976,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "developer": [
+     "霞が関7号館PFI"
+    ]
+   },
    "share": null,
    "note": null
   },
