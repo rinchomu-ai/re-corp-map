@@ -1,18 +1,18 @@
 {
  "area": "品川駅周辺（半径1km：港南・高輪）",
- "measured_at": "2026-11-08T15:16:39.812Z",
+ "measured_at": "2026-11-08T15:29:27.883Z",
  "all": {
   "buildings": 507,
-  "any": 75,
-  "operator_or_owner": 68,
-  "general_contractor": 49,
+  "any": 83,
+  "operator_or_owner": 73,
+  "general_contractor": 52,
   "checked_unknown": 2
  },
  "major": {
   "buildings": 90,
-  "any": 52,
-  "operator_or_owner": 47,
-  "general_contractor": 45,
+  "any": 60,
+  "operator_or_owner": 52,
+  "general_contractor": 48,
   "checked_unknown": 2
  },
  "rows": [
@@ -948,9 +948,13 @@
    "major": true,
    "lng": 139.73982274532318,
    "lat": 35.623984573794225,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "東京都"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/157321201",
@@ -1500,9 +1504,13 @@
    "major": true,
    "lng": 139.74149644374847,
    "lat": 35.6243813787452,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "東京都"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/163562816",
@@ -1578,9 +1586,13 @@
    "major": true,
    "lng": 139.74115312099457,
    "lat": 35.62429852952248,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "東京都"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/163562840",
@@ -1917,9 +1929,13 @@
    "major": true,
    "lng": 139.73708152770996,
    "lat": 35.63189849829178,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "タマホーム"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/166682670",
@@ -2567,7 +2583,11 @@
    "major": true,
    "lng": 139.73880350589752,
    "lat": 35.63524260445584,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "三楽建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4468,9 +4488,13 @@
    "major": true,
    "lng": 139.73807394504547,
    "lat": 35.6326571474225,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "京急ビルマネジメント"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/217850974",
@@ -5099,7 +5123,11 @@
    "major": true,
    "lng": 139.737086892128,
    "lat": 35.63414826438465,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "戸田建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5111,7 +5139,11 @@
    "major": true,
    "lng": 139.74493503570557,
    "lat": 35.622920603547655,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ]
+   },
    "share": null,
    "note": null
   },

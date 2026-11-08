@@ -9197,6 +9197,279 @@
      "note": "2010年に取得"
     }
    ]
+  },
+  "way/607516260": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アソルティ渋谷ビル",
+   "relations": []
+  },
+  "way/198521346": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ジュール渋谷（JouLe SHIBUYA）",
+   "relations": []
+  },
+  "way/138594064": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "宮益坂STビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/543466/",
+     "note": "1984年竣工。分譲は昭和地所"
+    }
+   ]
+  },
+  "way/138594066": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "CR-VITE（旧 三和渋谷ビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://www.hulic.co.jp/business/rent/commercial/290",
+     "note": "設計 名古路建築設計事務所"
+    },
+    {
+     "role": "owner",
+     "company": "ヒューリック",
+     "source_url": "https://www.hulic.co.jp/business/rent/commercial/290",
+     "note": "自社の商業施設一覧に掲載"
+    }
+   ]
+  },
+  "way/138911083": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "マトリクス・ワン ビル",
+   "relations": []
+  },
+  "way/138910792": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "郁文堂ビル",
+   "relations": []
+  },
+  "way/138589807": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "渋谷東口マイアミビル",
+   "relations": []
+  },
+  "way/138594046": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新栄宮益ビル",
+   "relations": []
+  },
+  "way/138876427": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "大幸第二ビル",
+   "relations": [],
+   "memo": "同じ住所に大幸建設の東京支店がある（施工の裏付けはなし）"
+  },
+  "way/138910963": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "青山台ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "辰村組",
+     "source_url": "https://mansion-market.com/mansions/detail/14271",
+     "note": "1970年竣工。分譲は浅妻呉服店"
+    }
+   ]
+  },
+  "way/140484005": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "渋谷S.野口Bldg.",
+   "relations": []
+  },
+  "way/157656395": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新宿幸容ビル",
+   "relations": []
+  },
+  "way/153156150": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新和ビルディング（現 JRE西新宿テラス）",
+   "relations": [],
+   "memo": "名称変更後の所有はジャパンリアルエステイト投資法人とみられる（施工会社は見つからず）"
+  },
+  "way/138524337": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "NKビル",
+   "relations": []
+  },
+  "way/153155899": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "西新宿水間ビル",
+   "relations": []
+  },
+  "way/153148384": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "北村ハイツ",
+   "relations": []
+  },
+  "relation/16478612": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "セノビル",
+   "relations": []
+  },
+  "way/166682668": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "タマホーム本社ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "タマホーム",
+     "source_url": "https://www.fukuoka-keizai.co.jp/news/%EF%BC%96%E6%9C%88%EF%BC%91%E6%97%A5%E4%BB%98%E3%81%A7%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E9%AB%98%E8%BC%AA%EF%BC%93%E4%B8%81%E7%9B%AE%E3%81%AB%E6%9C%AC%E7%A4%BE%E7%A7%BB%E8%BB%A2%E3%80%80/",
+     "note": "本社ビル（遊技機メーカーの旧本社ビルを取得）"
+    }
+   ]
+  },
+  "way/163562810": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "都営北品川第2アパート2号棟",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東京都",
+     "source_url": "https://www.juutakuseisaku.metro.tokyo.lg.jp/juutaku_keiei/toei/264-09.pdf",
+     "note": "都営住宅（管理は東京都住宅供給公社）"
+    }
+   ]
+  },
+  "way/163562837": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "都営北品川第2アパート1号棟",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東京都",
+     "source_url": "https://www.juutakuseisaku.metro.tokyo.lg.jp/juutaku_keiei/toei/264-09.pdf",
+     "note": "都営住宅（管理は東京都住宅供給公社）"
+    }
+   ]
+  },
+  "way/157321185": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "都営北品川アパート",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東京都",
+     "source_url": "https://www.juutakuseisaku.metro.tokyo.lg.jp/juutaku_keiei/toei/264-09.pdf",
+     "note": "都営住宅"
+    }
+   ]
+  },
+  "way/216963122": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "高輪エンパイヤビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "京急ビルマネジメント",
+     "source_url": "https://www.tatemono-rec.com/2017/03/blog-post_57.html",
+     "note": "管理"
+    }
+   ]
+  },
+  "way/377141061": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "メゾン高輪",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://www.meiwajisyo.co.jp/library/mansion/767883.html",
+     "note": "1969年竣工。分譲は協栄生命不動産"
+    }
+   ]
+  },
+  "way/172281574": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "高輪SYマンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三楽建設",
+     "source_url": "https://www.stepon.co.jp/mansion/library-detail/11813484/",
+     "note": "1978年竣工。分譲は三楽開発"
+    }
+   ]
+  },
+  "way/379936135": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "リバーサイド品川港南ビル（旧 品川NFビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "http://www.tatemonokiroku.com/2017/01/nfnof.html",
+     "note": "1987年竣工時の施工者（仲介サイトでは東信地所と記載。食い違いあり）"
+    }
+   ]
   }
  }
 }

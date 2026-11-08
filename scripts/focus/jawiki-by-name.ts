@@ -1,21 +1,29 @@
 /**
  * 重点エリアの未入力の建物を、建物名でウィキペディアの記事を引いて情報欄（施工・所有者・運営・デベロッパー）を読む
- *   npx tsx scripts/focus/jawiki-by-name.ts [--area=tokyo-station]
+ *   npx tsx scripts/focus/jawiki-by-name.ts [--area=tokyo-station|all]（既定は all：5つの重点エリアをまとめて照合）
  *
  * 記事に座標があれば、地図の建物から1.5km以内であることを確認する（同名の別の建物を避ける）。
  * 出力: data/ingest/jawiki/focus-by-name.json（jawiki-buildings.ts と同じ形。publish.ts が読む。すべて未検証）
  */
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { companiesFromField, FIELD_ROLE, infoboxFields } from "../lib/infobox";
 
 const ROOT = join(import.meta.dirname, "..", "..");
 const UA = `${process.env.INGEST_USER_AGENT ?? "re-corp-map-ingest/0.1"} (low-volume infobox read)`;
-const areaKey = process.argv.find((a) => a.startsWith("--area="))?.split("=")[1] ?? "tokyo-station";
+const areaArg = process.argv.find((a) => a.startsWith("--area="))?.split("=")[1] ?? "all";
+const AREA_KEYS = ["tokyo-station", "roppongi-toranomon", "shibuya", "shinjuku", "shinagawa"];
+const areaKeys = areaArg === "all" ? AREA_KEYS : [areaArg];
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 type Row = { cid: string; name: string | null; major: boolean; lng: number; lat: number; roles: Record<string, string[]> };
-const { rows } = JSON.parse(readFileSync(join(ROOT, `data/focus/${areaKey}.json`), "utf8")) as { rows: Row[] };
+// 以前はエリアごとに出力を上書きしていたため、最後に実行したエリアの結果しか残らなかった。全エリアをまとめて照合する
+const rows: Row[] = [];
+for (const k of areaKeys) {
+  const p = join(ROOT, `data/focus/${k}.json`);
+  if (!existsSync(p)) continue;
+  for (const r of (JSON.parse(readFileSync(p, "utf8")) as { rows: Row[] }).rows) if (!rows.some((x) => x.cid === r.cid)) rows.push(r);
+}
 
 /** 「日本橋室町三井タワー [COREDO室町テラス]」「COREDO室町2 (室町古河三井ビルディング)」→ 候補名の一覧 */
 export function nameVariants(name: string): string[] {
@@ -98,7 +106,7 @@ async function main() {
       review_flags: flags,
     });
   }
-  writeFileSync(join(ROOT, "data/ingest/jawiki/focus-by-name.json"), JSON.stringify({ fetched_at: new Date().toISOString(), area: areaKey, buildings: out }, null, 1) + "\n");
+  writeFileSync(join(ROOT, "data/ingest/jawiki/focus-by-name.json"), JSON.stringify({ fetched_at: new Date().toISOString(), areas: areaKeys, buildings: out }, null, 1) + "\n");
   console.log({ targets: targets.length, articles_found: new Set([...pages.values()].map((p) => p.title)).size, buildings_with_companies: out.length });
 }
 

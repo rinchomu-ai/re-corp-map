@@ -1,19 +1,19 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-08T15:16:35.653Z",
+ "measured_at": "2026-11-08T15:29:23.868Z",
  "all": {
   "buildings": 1742,
-  "any": 137,
-  "operator_or_owner": 126,
-  "general_contractor": 89,
-  "checked_unknown": 9
+  "any": 140,
+  "operator_or_owner": 127,
+  "general_contractor": 92,
+  "checked_unknown": 17
  },
  "major": {
   "buildings": 316,
-  "any": 101,
-  "operator_or_owner": 94,
-  "general_contractor": 81,
-  "checked_unknown": 9
+  "any": 104,
+  "operator_or_owner": 95,
+  "general_contractor": 84,
+  "checked_unknown": 17
  },
  "rows": [
   {
@@ -7807,7 +7807,7 @@
    "lat": 35.66167225037107,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/258429228",
@@ -7998,7 +7998,7 @@
    "lat": 35.661118725483114,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/607516262",
@@ -13661,7 +13661,7 @@
    "lat": 35.65853410573149,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/138589809",
@@ -13961,7 +13961,7 @@
    "lat": 35.660290610218674,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/138594047",
@@ -14019,7 +14019,11 @@
    "major": true,
    "lng": 139.70523834228516,
    "lat": 35.66045623395861,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "東急建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14031,7 +14035,14 @@
    "major": true,
    "lng": 139.70376312732697,
    "lat": 35.6601467787974,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "フジタ"
+    ],
+    "owner": [
+     "ヒューリック"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14969,7 +14980,7 @@
    "lat": 35.659562733394594,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。同じ住所に大幸建設の東京支店がある（施工の裏付けはなし）"
   },
   {
    "cid": "way/138876434",
@@ -15293,7 +15304,7 @@
    "lat": 35.661035914343145,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/138910805",
@@ -15451,7 +15462,11 @@
    "major": true,
    "lng": 139.70728754997253,
    "lat": 35.660783121910924,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "辰村組"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -15537,7 +15552,7 @@
    "lat": 35.66055647973959,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/138911098",
@@ -20003,7 +20018,7 @@
    "lat": 35.65642450585336,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/140484010",
