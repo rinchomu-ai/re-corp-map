@@ -9620,6 +9620,70 @@
      "note": "自社のビル一覧に掲載"
     }
    ]
+  },
+  "way/617557942": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "渋谷ストリーム（地図上は名前なしの部分）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://shibuyastream.jp/about/",
+     "note": "渋谷駅南街区プロジェクト新築工事共同企業体（東急建設・大林組）。2018年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://shibuyastream.jp/about/",
+     "note": "JV"
+    }
+   ],
+   "memo": "OSMの周辺情報で渋谷ストリームの建物と判断"
+  },
+  "way/136379414": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "KDDI Telehouse 渋谷データセンター（地図上は名前なし）",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "KDDI",
+     "source_url": "https://newsroom.kddi.com/news/detail/kddi_nr-596_3924.html",
+     "note": "データセンター運営"
+    }
+   ],
+   "memo": "OSMの周辺情報でTELEHOUSE東京 渋谷と判断"
+  },
+  "way/153156117": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "キンプトン新宿東京（別の部分）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/construction/202119.html",
+     "note": "設計施工。2019年竣工"
+    }
+   ],
+   "memo": "OSMの周辺情報でキンプトン新宿東京の建物と判断"
+  },
+  "way/1528064872": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ノア渋谷（別の部分）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大日本土木",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000015960/",
+     "note": "1978年竣工"
+    }
+   ],
+   "memo": "OSMの周辺情報でノア渋谷と判断"
   }
  }
 }

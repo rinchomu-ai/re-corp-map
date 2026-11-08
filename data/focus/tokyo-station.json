@@ -1,18 +1,18 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-08T15:30:57.302Z",
+ "measured_at": "2026-11-08T15:36:47.463Z",
  "all": {
   "buildings": 857,
-  "any": 199,
-  "operator_or_owner": 187,
-  "general_contractor": 154,
+  "any": 193,
+  "operator_or_owner": 181,
+  "general_contractor": 145,
   "checked_unknown": 21
  },
  "major": {
   "buildings": 194,
-  "any": 131,
-  "operator_or_owner": 125,
-  "general_contractor": 120,
+  "any": 128,
+  "operator_or_owner": 122,
+  "general_contractor": 116,
   "checked_unknown": 21
  },
  "rows": [
@@ -565,19 +565,6 @@
     "owner": [
      "日本ビルファンド投資法人",
      "JR東日本プライベートリート投資法人"
-    ],
-    "general_contractor": [
-     "鹿島建設",
-     "清水建設",
-     "大林組",
-     "竹中工務店",
-     "大成建設",
-     "鉄建建設",
-     "三井住友建設"
-    ],
-    "developer": [
-     "東日本旅客鉄道",
-     "三井不動産"
     ]
    },
    "share": null,
@@ -1074,9 +1061,6 @@
     "general_contractor": [
      "清水建設"
     ],
-    "developer": [
-     "三菱地所"
-    ],
     "operator": [
      "三菱地所"
     ]
@@ -1347,15 +1331,7 @@
    "major": true,
    "lng": 139.76307213306427,
    "lat": 35.688158506064,
-   "roles": {
-    "general_contractor": [
-     "鹿島建設"
-    ],
-    "developer": [
-     "三井物産",
-     "三井不動産"
-    ]
-   },
+   "roles": {},
    "share": null,
    "note": null
   },
@@ -1386,17 +1362,7 @@
    "major": true,
    "lng": 139.7626268863678,
    "lat": 35.686250116194024,
-   "roles": {
-    "general_contractor": [
-     "竹中工務店"
-    ],
-    "developer": [
-     "TAKリアルティ"
-    ],
-    "operator": [
-     "TAKリアルティ"
-    ]
-   },
+   "roles": {},
    "share": null,
    "note": null
   },
@@ -3620,12 +3586,6 @@
    "lng": 139.7684097290039,
    "lat": 35.67272886876582,
    "roles": {
-    "general_contractor": [
-     "熊谷組"
-    ],
-    "developer": [
-     "ヒューリック"
-    ],
     "owner": [
      "ヒューリック"
     ]
@@ -3768,19 +3728,6 @@
    "roles": {
     "operator": [
      "JR東日本クロスステーション"
-    ],
-    "general_contractor": [
-     "鹿島建設",
-     "清水建設",
-     "大林組",
-     "竹中工務店",
-     "大成建設",
-     "鉄建建設",
-     "三井住友建設"
-    ],
-    "developer": [
-     "東日本旅客鉄道",
-     "三井不動産"
     ]
    },
    "share": null,
@@ -3888,14 +3835,7 @@
    "major": true,
    "lng": 139.76958453655243,
    "lat": 35.67960525189919,
-   "roles": {
-    "general_contractor": [
-     "竹中工務店"
-    ],
-    "developer": [
-     "セイレイ興産"
-    ]
-   },
+   "roles": {},
    "share": null,
    "note": null
   },
@@ -4439,15 +4379,7 @@
    "major": false,
    "lng": 139.77037847042084,
    "lat": 35.679609609368576,
-   "roles": {
-    "general_contractor": [
-     "鹿島建設"
-    ],
-    "developer": [
-     "大阪建物",
-     "ダイビル"
-    ]
-   },
+   "roles": {},
    "share": null,
    "note": null
   },
@@ -10696,18 +10628,7 @@
    "major": false,
    "lng": 139.77106511592865,
    "lat": 35.68054645976147,
-   "roles": {
-    "general_contractor": [
-     "大林組"
-    ],
-    "developer": [
-     "三菱合資会社",
-     "三菱地所"
-    ],
-    "operator": [
-     "三菱地所"
-    ]
-   },
+   "roles": {},
    "share": null,
    "note": null
   },
@@ -11031,14 +10952,7 @@
    "major": false,
    "lng": 139.7700136899948,
    "lat": 35.68023272504093,
-   "roles": {
-    "general_contractor": [
-     "大成建設"
-    ],
-    "developer": [
-     "東京駅前八重洲一丁目東A地区市街地再開発組合"
-    ]
-   },
+   "roles": {},
    "share": null,
    "note": null
   },

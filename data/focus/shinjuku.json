@@ -1,18 +1,18 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-08T15:31:03.623Z",
+ "measured_at": "2026-11-08T15:36:53.720Z",
  "all": {
   "buildings": 2878,
-  "any": 203,
-  "operator_or_owner": 182,
-  "general_contractor": 139,
+  "any": 206,
+  "operator_or_owner": 184,
+  "general_contractor": 142,
   "checked_unknown": 22
  },
  "major": {
   "buildings": 494,
-  "any": 172,
+  "any": 173,
   "operator_or_owner": 152,
-  "general_contractor": 134,
+  "general_contractor": 135,
   "checked_unknown": 22
  },
  "rows": [
@@ -3512,7 +3512,14 @@
    "major": false,
    "lng": 139.68861937522888,
    "lat": 35.69441927277251,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "佐藤工業"
+    ],
+    "developer": [
+     "西新宿六丁目西第1地区市街地再開発組合"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -15869,15 +15876,19 @@
   },
   {
    "cid": "way/153156117",
-   "name": null,
+   "name": "キンプトン新宿東京（別の部分）",
    "levels": 11,
    "height": null,
    "major": true,
    "lng": 139.6921008825302,
    "lat": 35.685783904424085,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。OSMの周辺情報でキンプトン新宿東京の建物と判断"
   },
   {
    "cid": "way/153156144",
@@ -16956,7 +16967,14 @@
    "major": false,
    "lng": 139.68835651874542,
    "lat": 35.68668146858261,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "developer": [
+     "住友不動産"
+    ]
+   },
    "share": null,
    "note": null
   },

@@ -1,11 +1,11 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-08T15:30:59.400Z",
+ "measured_at": "2026-11-08T15:36:49.533Z",
  "all": {
   "buildings": 1362,
-  "any": 202,
-  "operator_or_owner": 186,
-  "general_contractor": 140,
+  "any": 205,
+  "operator_or_owner": 189,
+  "general_contractor": 144,
   "checked_unknown": 12
  },
  "major": {
@@ -159,7 +159,16 @@
    "major": false,
    "lng": 139.73443686962128,
    "lat": 35.672053399935756,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組",
+     "鹿島建設",
+     "大成建設"
+    ],
+    "developer": [
+     "TBSホールディングス"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5108,7 +5117,14 @@
    "major": false,
    "lng": 139.74331498146057,
    "lat": 35.664313426525595,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "developer": [
+     "日本経済新聞社"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -7969,6 +7985,15 @@
    "lng": 139.73670601844788,
    "lat": 35.673661442143334,
    "roles": {
+    "general_contractor": [
+     "大林組",
+     "鹿島建設",
+     "前田建設",
+     "清水建設"
+    ],
+    "developer": [
+     "TBSホールディングス"
+    ],
     "operator": [
      "Akasaka Biz Tower"
     ]
@@ -7985,6 +8010,15 @@
    "lng": 139.7365128993988,
    "lat": 35.672454324059906,
    "roles": {
+    "general_contractor": [
+     "大林組",
+     "鹿島建設",
+     "前田建設",
+     "清水建設"
+    ],
+    "developer": [
+     "TBSホールディングス"
+    ],
     "operator": [
      "Akasaka Biz Tower"
     ]
@@ -16425,7 +16459,11 @@
    "major": false,
    "lng": 139.7540706396103,
    "lat": 35.66760387854451,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "東電不動産"
+    ]
+   },
    "share": null,
    "note": null
   },

@@ -1,18 +1,18 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-08T15:31:01.488Z",
+ "measured_at": "2026-11-08T15:36:51.575Z",
  "all": {
   "buildings": 1742,
-  "any": 140,
-  "operator_or_owner": 127,
-  "general_contractor": 92,
+  "any": 144,
+  "operator_or_owner": 129,
+  "general_contractor": 95,
   "checked_unknown": 17
  },
  "major": {
   "buildings": 316,
-  "any": 104,
-  "operator_or_owner": 95,
-  "general_contractor": 84,
+  "any": 107,
+  "operator_or_owner": 96,
+  "general_contractor": 86,
   "checked_unknown": 17
  },
  "rows": [
@@ -8689,15 +8689,19 @@
   },
   {
    "cid": "way/1528064872",
-   "name": null,
+   "name": "ノア渋谷（別の部分）",
    "levels": 12,
    "height": 35.3,
    "major": true,
    "lng": 139.6969985961914,
    "lat": 35.662047076068994,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大日本土木"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。OSMの周辺情報でノア渋谷と判断"
   },
   {
    "cid": "way/1528064874",
@@ -9408,15 +9412,19 @@
   },
   {
    "cid": "way/136379414",
-   "name": null,
+   "name": "KDDI Telehouse 渋谷データセンター（地図上は名前なし）",
    "levels": null,
    "height": 39.2,
    "major": true,
    "lng": 139.6925836801529,
    "lat": 35.65438459182039,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "KDDI"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。OSMの周辺情報でTELEHOUSE東京 渋谷と判断"
   },
   {
    "cid": "way/136379433",
@@ -18203,7 +18211,14 @@
    "major": false,
    "lng": 139.70913290977478,
    "lat": 35.65820720857259,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "developer": [
+     "住友不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -21455,15 +21470,20 @@
   },
   {
    "cid": "way/617557942",
-   "name": null,
+   "name": "渋谷ストリーム（地図上は名前なしの部分）",
    "levels": 9,
    "height": 38.2,
    "major": true,
    "lng": 139.70365583896637,
    "lat": 35.656899606555555,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "東急建設",
+     "大林組"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。OSMの周辺情報で渋谷ストリームの建物と判断"
   },
   {
    "cid": "way/623681572",
