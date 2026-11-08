@@ -1,0 +1,47 @@
+/**
+ * 建物全体を会社の色で塗る（参考情報＝未検証の企業関係から）
+ *
+ * - 大手5社（三菱地所・三井不動産・住友不動産・東急不動産・野村不動産）とそのグループは会社ごとの色、
+ *   それ以外の会社が関わる建物はグレーに統一する（2026-11-08 ユーザー決定）
+ * - 色はアプリで割り当てた識別用の色で、各社の公式ブランド色として確認したものではない
+ * - どの会社で塗るかは「所有者 → 開発・建築主 → 運営」の順に見る（施工会社では塗らない）
+ */
+import type { HintBuilding } from "./hints";
+
+export interface MajorCompany {
+  key: string;
+  name: string;
+  /** 会社名（グループ会社・REIT 等を含む）の判定 */
+  match: RegExp;
+  color: string;
+}
+
+export const MAJOR_COMPANIES: MajorCompany[] = [
+  { key: "mec", name: "三菱地所", match: /^三菱地所/, color: "#d7263d" },
+  { key: "mitsui", name: "三井不動産", match: /^三井不動産/, color: "#1f5fbf" },
+  { key: "sumitomo", name: "住友不動産", match: /^住友不動産/, color: "#1a9a55" },
+  { key: "tokyu", name: "東急不動産", match: /^東急不動産/, color: "#7b3fbf" },
+  { key: "nomura", name: "野村不動産", match: /^野村不動産/, color: "#0e9aa7" },
+];
+/** 大手5社以外の会社が関わる建物 */
+export const OTHER_COMPANY_COLOR = "#8f99a6";
+
+const ROLE_ORDER = ["owner", "developer", "operator"] as const;
+
+const norm = (s: string) => s.normalize("NFKC").replace(/^株式会社|株式会社$|\s/g, "");
+
+export function majorOf(company: string): MajorCompany | null {
+  const n = norm(company);
+  return MAJOR_COMPANIES.find((m) => m.match.test(n)) ?? null;
+}
+
+/** 建物の色（大手5社の色／その他の会社はグレー／所有・開発・運営の情報がなければ null） */
+export function buildingCompanyColor(b: HintBuilding): { color: string; company: string; major: MajorCompany | null } | null {
+  for (const role of ROLE_ORDER) {
+    const items = b.items.filter((i) => i.role === role);
+    const major = items.map((i) => majorOf(i.company)).find((m) => m);
+    if (major) return { color: major.color, company: major.name, major };
+  }
+  const any = b.items.find((i) => (ROLE_ORDER as readonly string[]).includes(i.role));
+  return any ? { color: OTHER_COMPANY_COLOR, company: any.company, major: null } : null;
+}

@@ -20,6 +20,7 @@ import { NationalCard, NationalDetailPage } from "./components/National";
 import { HINTS_INDEX_URL, useHintIndex } from "./components/Hints";
 import { hintCompaniesAsCompanies, hintCounts, hintMatches, isHintCompanyId, pinLabel } from "./domain/hints";
 import { generalContractorBuildings } from "./domain/logic";
+import { buildingCompanyColor, MAJOR_COMPANIES, OTHER_COMPANY_COLOR } from "./domain/companyColors";
 import { isGeneralContractorCompany } from "./domain/roleGroups";
 import { SearchBox } from "./components/SearchBox";
 import { FilterBar } from "./components/FilterBar";
@@ -145,6 +146,16 @@ export default function App() {
     return ids;
   }, [vm, hintsActive, hintIndex, gcCounts]);
   const hintMatched = useMemo(() => (hintsActive ? hintMatches(hintIndex, mapMode, today) : null), [hintsActive, hintIndex, mapMode, today]);
+  // 建物全体を会社の色で塗る（通常表示のときだけ。フィルター中は該当の強調を優先）
+  const companyColorByCid = useMemo(() => {
+    const m = new Map<string, string>();
+    if (!hintsActive || mapMode.kind !== "normal") return m;
+    for (const [cid, b] of hintIndex.byCid) {
+      const c = buildingCompanyColor(b);
+      if (c) m.set(cid, c.color);
+    }
+    return m;
+  }, [hintsActive, hintIndex, mapMode.kind]);
   const hintPins = useMemo(() => {
     const features: unknown[] = [];
     if (hintsActive)
@@ -300,6 +311,7 @@ export default function App() {
           excludeCids={excludeCids}
           selectedNationalCid={national?.cid ?? null}
           hintMatchedCids={hintMatched}
+          companyColorByCid={companyColorByCid}
           hintPins={hintPins}
           onHintPinClick={openHintBuilding}
           onNationalSelect={(b) => {
@@ -417,6 +429,19 @@ export default function App() {
           <ul className="legend__list">
             {mapMode.kind === "normal" ? (
               <>
+                {hintsActive && (
+                  <>
+                    {MAJOR_COMPANIES.map((m) => (
+                      <li key={m.key}>
+                        <span className="swatch" style={{ background: m.color }} /> {m.name}（グループ含む）
+                      </li>
+                    ))}
+                    <li>
+                      <span className="swatch" style={{ background: OTHER_COMPANY_COLOR }} /> その他の会社
+                    </li>
+                    <li className="legend__note">所有→開発→運営の順で判定（未検証の参考情報。色はアプリで割り当てた識別色）</li>
+                  </>
+                )}
                 <li>
                   <span className="swatch swatch--brand" /> 主たる運営会社の識別色
                 </li>
@@ -442,7 +467,7 @@ export default function App() {
             )}
             {hintsActive && (
               <li>
-                <span className="swatch" style={{ background: HINT_MATCH_COLOR }} /> 未検証の参考情報（Wikidata）で該当／会社名ピン
+                <span className="swatch" style={{ background: HINT_MATCH_COLOR }} /> 未検証の参考情報で該当（企業で絞り込み中）
               </li>
             )}
             <li>

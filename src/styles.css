@@ -460,6 +460,11 @@ button {
   display: grid;
   gap: 6px;
 }
+.legend__note {
+  font-size: 11px;
+  color: var(--muted);
+  max-width: 240px;
+}
 .swatch {
   display: inline-block;
   width: 14px;

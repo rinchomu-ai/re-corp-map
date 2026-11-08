@@ -34,11 +34,14 @@ function localColor(defaultColor: string, nonTarget: string) {
     HINT_MATCH_COLOR,
     ["to-boolean", ["feature-state", "color"]],
     ["feature-state", "color"],
+    ["to-boolean", ["feature-state", "company"]],
+    ["feature-state", "company"],
     LOCAL_TAPPABLE,
     defaultColor,
     nonTarget,
   ];
 }
+/** 全国タイル：選択中 > フィルター該当 > 会社の色（参考情報）> 候補（対象）> 対象外 */
 function nationalColor(defaultColor: string, nonTarget: string) {
   return [
     "case",
@@ -46,6 +49,8 @@ function nationalColor(defaultColor: string, nonTarget: string) {
     SELECTED_COLOR,
     ["boolean", ["feature-state", "hint"], false],
     HINT_MATCH_COLOR,
+    ["to-boolean", ["feature-state", "company"]],
+    ["feature-state", "company"],
     NATIONAL_TAPPABLE,
     defaultColor,
     nonTarget,
@@ -96,6 +101,8 @@ interface Props {
   onNationalSelect?: (b: NationalBuilding) => void;
   /** 未検証の参考情報でフィルターに該当した建物（cid "way/123"）。通常時 null */
   hintMatchedCids?: Set<string> | null;
+  /** 建物全体を塗る会社の色（cid → 色）。フィルター中は空にする */
+  companyColorByCid?: Map<string, string> | null;
   /** 参考情報の会社名ピン（GeoJSON Point、properties: cid, label, match） */
   hintPins?: { type: "FeatureCollection"; features: unknown[] };
   onHintPinClick?: (cid: string, lng: number, lat: number) => void;
@@ -271,6 +278,8 @@ export function MapView(p: Props) {
         type: "circle",
         source: SRC_PINS,
         minzoom: 10,
+        // 丸印は使わない（建物全体を会社の色で塗る）。レイヤーは残し、表示だけ止める
+        layout: { visibility: "none" },
         paint: {
           "circle-radius": ["interpolate", ["linear"], ["zoom"], 10, 3, 15, 7],
           "circle-color": ["case", ["boolean", ["get", "match"], false], HINT_MATCH_COLOR, "#ffffff"],
@@ -282,17 +291,16 @@ export function MapView(p: Props) {
         id: L_PIN_LABEL,
         type: "symbol",
         source: SRC_PINS,
-        minzoom: 14,
+        minzoom: 15,
         layout: {
           "text-field": ["get", "label"],
           "text-font": textFont as never,
-          "text-size": 12,
-          "text-offset": [0, 1.1],
-          "text-anchor": "top",
+          "text-size": 11,
+          "text-anchor": "center",
           "text-max-width": 9,
           "text-optional": true,
         },
-        paint: { "text-color": "#7a3d00", "text-halo-color": "#ffffff", "text-halo-width": 1.6 },
+        paint: { "text-color": "#2b2f36", "text-halo-color": "#ffffff", "text-halo-width": 1.6 },
       });
       map.on("click", L_PIN_DOT, (e) => {
         const f = e.features?.[0];
@@ -475,6 +483,24 @@ export function MapView(p: Props) {
     for (const cid of next) if (!appliedHint.current.has(cid)) set(cid, true);
     appliedHint.current = new Set(next);
   }, [p.hintMatchedCids, p.candidates]);
+
+  // 会社の色で建物全体を塗る（feature-state "company"）。差分だけ更新する
+  const appliedCompany = useRef(new Map<string, string>());
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !readyRef.current) return;
+    if (!localFidByCid.current)
+      localFidByCid.current = new Map(p.candidates.features.map((f) => [f.properties.candidate_id.replace(/^osm:/, ""), f.properties.fid]));
+    const next = p.companyColorByCid ?? new Map<string, string>();
+    const set = (cid: string, v: string | null) => {
+      const fid = localFidByCid.current!.get(cid);
+      if (fid !== undefined) map.setFeatureState({ source: SRC, id: fid }, { company: v });
+      else if (map.getSource(SRC_NATIONAL)) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { company: v });
+    };
+    for (const cid of appliedCompany.current.keys()) if (!next.has(cid)) set(cid, null);
+    for (const [cid, c] of next) if (appliedCompany.current.get(cid) !== c) set(cid, c);
+    appliedCompany.current = new Map(next);
+  }, [p.companyColorByCid, p.candidates]);
 
   useEffect(() => {
     const map = mapRef.current;
