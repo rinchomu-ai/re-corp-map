@@ -1,18 +1,18 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-08T12:15:17.834Z",
+ "measured_at": "2026-11-08T12:18:24.153Z",
  "all": {
   "buildings": 2878,
-  "any": 134,
-  "operator_or_owner": 124,
-  "general_contractor": 73,
+  "any": 157,
+  "operator_or_owner": 140,
+  "general_contractor": 93,
   "checked_unknown": 1
  },
  "major": {
   "buildings": 494,
-  "any": 103,
-  "operator_or_owner": 94,
-  "general_contractor": 68,
+  "any": 126,
+  "operator_or_owner": 110,
+  "general_contractor": 88,
   "checked_unknown": 1
  },
  "rows": [
@@ -1058,7 +1058,14 @@
    "major": true,
    "lng": 139.6921008825302,
    "lat": 35.69524267733665,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "間組"
+    ],
+    "developer": [
+     "東晃"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2919,7 +2926,14 @@
    "major": true,
    "lng": 139.6981519460678,
    "lat": 35.69659321667952,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "佐藤工業"
+    ],
+    "developer": [
+     "ダイカンホーム"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3572,7 +3586,11 @@
    "major": true,
    "lng": 139.68946158885956,
    "lat": 35.69391825525321,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3644,7 +3662,11 @@
    "major": true,
    "lng": 139.6921169757843,
    "lat": 35.69566962450446,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "前田建設工業"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -12377,7 +12399,14 @@
    "major": true,
    "lng": 139.69188630580902,
    "lat": 35.68645489994203,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "青木建設"
+    ],
+    "developer": [
+     "丸善建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -12389,7 +12418,14 @@
    "major": true,
    "lng": 139.68846917152405,
    "lat": 35.68842863975424,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "間組"
+    ],
+    "developer": [
+     "永谷商事"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14099,7 +14135,14 @@
    "major": true,
    "lng": 139.6956467628479,
    "lat": 35.68852449342444,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "owner": [
+     "ヤマタネ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -15263,6 +15306,9 @@
    "roles": {
     "developer": [
      "三井不動産レジデンシャル"
+    ],
+    "general_contractor": [
+     "西松建設"
     ]
    },
    "share": null,
@@ -15531,7 +15577,14 @@
    "major": true,
    "lng": 139.6919023990631,
    "lat": 35.68644182865467,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "福田組"
+    ],
+    "developer": [
+     "トーシンパートナーズ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -15666,9 +15719,13 @@
    "major": true,
    "lng": 139.69246566295624,
    "lat": 35.68580133295048,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "京王プレッソイン"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/153156161",
@@ -15678,7 +15735,14 @@
    "major": true,
    "lng": 139.69196677207947,
    "lat": 35.686860108787826,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "developer": [
+     "丸紅"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -16666,9 +16730,13 @@
    "major": true,
    "lng": 139.6883511543274,
    "lat": 35.68867698766236,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "池田創業"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。1979年の新築時の施工会社は不明（2018年の全面改修は清水建設）"
   },
   {
    "cid": "way/157958433",
@@ -16834,7 +16902,11 @@
    "major": true,
    "lng": 139.68879640102386,
    "lat": 35.687653092186686,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "日信建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -18544,7 +18616,11 @@
    "major": true,
    "lng": 139.68320667743683,
    "lat": 35.68830664400741,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "若築建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -21327,9 +21403,13 @@
    "major": true,
    "lng": 139.68588888645172,
    "lat": 35.68387981498431,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "ロッテ"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。1978年の新築時の施工会社は不明（2014年の耐震改修は戸田建設）"
   },
   {
    "cid": "way/202054591",
@@ -21792,7 +21872,11 @@
    "major": true,
    "lng": 139.68324422836304,
    "lat": 35.68957451926967,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "植木組"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -24856,7 +24940,11 @@
    "major": true,
    "lng": 139.68612492084503,
    "lat": 35.69077266465647,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "馬淵建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -24868,7 +24956,11 @@
    "major": true,
    "lng": 139.68604445457458,
    "lat": 35.69065502936072,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "馬淵建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -24904,7 +24996,14 @@
    "major": true,
    "lng": 139.68521296977997,
    "lat": 35.69048075452958,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "developer": [
+     "ジョイント・コーポレーション"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -24988,7 +25087,14 @@
    "major": true,
    "lng": 139.6852719783783,
    "lat": 35.690746523494624,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "developer": [
+     "ジョイント・コーポレーション"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -25000,9 +25106,13 @@
    "major": true,
    "lng": 139.6864628791809,
    "lat": 35.690829303811064,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "プロパスト"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/851688847",
@@ -27364,7 +27474,14 @@
    "major": true,
    "lng": 139.68371629714966,
    "lat": 35.68806265195403,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "三菱建設"
+    ],
+    "developer": [
+     "ユニホー"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -31697,7 +31814,16 @@
    "major": true,
    "lng": 139.70338761806488,
    "lat": 35.69271580036534,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設",
+     "西松建設",
+     "東急建設"
+    ],
+    "owner": [
+     "松竹"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -35203,7 +35329,14 @@
    "major": true,
    "lng": 139.70292627811432,
    "lat": 35.6922626967194,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "owner": [
+     "ヒューリック"
+    ]
+   },
    "share": null,
    "note": null
   },

@@ -4386,6 +4386,412 @@
      "note": "ホテル運営"
     }
    ]
+  },
+  "way/153149924": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "パークホームズ初台ザレジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://www.31mansion.com/parkhomes_hatsudai_the_residence/mansion/outline/",
+     "note": "三井不動産レジデンシャルの物件概要"
+    }
+   ]
+  },
+  "relation/2067241": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "西新宿ダイヤモンドパレス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "青木建設",
+     "source_url": "https://www.daikyo-anabuki.co.jp/building/TO00073604",
+     "note": "分譲は丸善建設"
+    },
+    {
+     "role": "developer",
+     "company": "丸善建設",
+     "source_url": "https://www.daikyo-anabuki.co.jp/building/TO00073604",
+     "note": "分譲時の事業主"
+    }
+   ]
+  },
+  "way/153156024": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ZOOM都庁前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "福田組",
+     "source_url": "https://www.homes.co.jp/archive/b-41253078/",
+     "note": "2017年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "トーシンパートナーズ",
+     "source_url": "https://tohshinpartners.com/tochomae/",
+     "note": "分譲（公式サイト）"
+    }
+   ]
+  },
+  "way/153156155": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "京王プレッソイン新宿",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "京王プレッソイン",
+     "source_url": "https://www.presso-inn.com/shinjuku/news/20260829-01/",
+     "note": "ホテル運営"
+    }
+   ]
+  },
+  "way/153156161": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ファミール西新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://library.smtrc.jp/mansion/545276.html",
+     "note": "1980年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "丸紅",
+     "source_url": "https://ebisu-sales.com/mansion/%E5%A3%B2%E8%B2%B7/5731/",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/289492064": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ステージファースト西新宿2",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "植木組",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000805085/",
+     "note": "2006年竣工"
+    }
+   ]
+  },
+  "way/851686862": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "フィールM西新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://library.smtrc.jp/mansion/12260.html",
+     "note": "2003年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "ジョイント・コーポレーション",
+     "source_url": "https://library.smtrc.jp/mansion/12260.html",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/851686870": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "フィールM西新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://library.smtrc.jp/mansion/12260.html",
+     "note": "2003年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "ジョイント・コーポレーション",
+     "source_url": "https://library.smtrc.jp/mansion/12260.html",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/140910276": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿サンエービル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.yamatane.co.jp/real-estate/list/shinjuku-sane-bldg/",
+     "note": "設計 日建設計。1979年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "ヤマタネ",
+     "source_url": "https://www.yamatane.co.jp/real-estate/list/shinjuku-sane-bldg/",
+     "note": "自社の物件一覧に掲載"
+    }
+   ]
+  },
+  "way/157958473": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "パークグレース新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日信建設",
+     "source_url": "https://www.kencorp.co.jp/housing/properties/106485/",
+     "note": "1979年竣工"
+    }
+   ]
+  },
+  "way/164420144": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "パレ・ソレイユ西新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "若築建設",
+     "source_url": "https://www.daikyo-anabuki.co.jp/building/TO00049966",
+     "note": "事業主も若築建設・パートナーズ21"
+    }
+   ]
+  },
+  "way/851942963": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ユニーブル新宿西",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三菱建設",
+     "source_url": "https://ebisu-sales.com/mansion/%E5%A3%B2%E8%B2%B7/10970/",
+     "note": "現 ピーエス三菱と表記する資料もあり"
+    },
+    {
+     "role": "developer",
+     "company": "ユニホー",
+     "source_url": "https://ebisu-sales.com/mansion/%E5%A3%B2%E8%B2%B7/10970/",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/158191411": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "パークウエスト（旧 西新宿パークウエスト）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "http://www.tatemonokiroku.com/2017/04/blog-post_56.html",
+     "note": "設計 黒川紀章建築都市設計事務所。1996年竣工"
+    }
+   ]
+  },
+  "way/157958432": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "THE KNOT TOKYO Shinjuku",
+   "memo": "1979年の新築時の施工会社は不明（2018年の全面改修は清水建設）",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "池田創業",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000013.000036834.html",
+     "note": "ホテル運営"
+    }
+   ]
+  },
+  "way/851686856": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "グランド・ガーラ西新宿 East",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "馬淵建設",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000080151/",
+     "note": "分譲はFJネクスト"
+    }
+   ]
+  },
+  "way/851686857": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "グランド・ガーラ西新宿 West",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "馬淵建設",
+     "source_url": "https://www.athome.co.jp/bldg-library/tokyo/shinjuku/46675/",
+     "note": "施主 エフ・ジェー・ネクスト。2002年竣工"
+    }
+   ]
+  },
+  "way/851686871": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "プラティーク新宿WEST",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "プロパスト",
+     "source_url": "https://www.properst.co.jp/works/pratiqueshinjuku.html",
+     "note": "自社の作品として紹介。2007年竣工"
+    }
+   ]
+  },
+  "way/202054590": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ロッテ本社ビル",
+   "memo": "1978年の新築時の施工会社は不明（2014年の耐震改修は戸田建設）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ロッテ",
+     "source_url": "https://www.lotte.co.jp/corporate/about/outline/list.html",
+     "note": "本社ビル"
+    }
+   ]
+  },
+  "relation/16518772": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿ピカデリー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E3%83%94%E3%82%AB%E3%83%87%E3%83%AA%E3%83%BC",
+     "note": "大成・西松・東急建設JV。設計 松田平田設計。2008年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://archiclue.com/archives/95203",
+     "note": "JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://archiclue.com/archives/95203",
+     "note": "JV"
+    },
+    {
+     "role": "owner",
+     "company": "松竹",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E3%83%94%E3%82%AB%E3%83%87%E3%83%AA%E3%83%BC",
+     "note": "再開発の事業者"
+    }
+   ]
+  },
+  "way/137626381": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "サンパレス新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "間組",
+     "source_url": "https://www.athome.co.jp/bldg-library/tokyo/shinjuku/14837/",
+     "note": "現 安藤ハザマ。1981年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "東晃",
+     "source_url": "https://www.mec-h.com/selection/detail/B07141",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/155277859": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "新宿ダイカンプラザ756",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://library.smtrc.jp/mansion/192676.html",
+     "note": "1981年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "ダイカンホーム",
+     "source_url": "https://library.smtrc.jp/mansion/192676.html",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/158204752": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "アルテール新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://mansionlibrary.jp/mansions/detail/2509405/",
+     "note": "分譲はアサヒ都市開発"
+    }
+   ]
+  },
+  "relation/2114145": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "永谷リヴュール新宿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "間組",
+     "source_url": "https://library.smtrc.jp/mansion/58134.html",
+     "note": "現 安藤ハザマ"
+    },
+    {
+     "role": "developer",
+     "company": "永谷商事",
+     "source_url": "https://library.smtrc.jp/mansion/58134.html",
+     "note": "分譲時の売主"
+    }
+   ]
+  },
+  "way/180069986": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "HULIC &New SHINJUKU",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.taisei.co.jp/works/32200.html",
+     "note": "設計 ETHNOS。2021年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "ヒューリック",
+     "source_url": "https://www.hulic.co.jp/business/rent/commercial/296",
+     "note": "自社の商業施設一覧に掲載"
+    }
+   ]
   }
  }
 }
