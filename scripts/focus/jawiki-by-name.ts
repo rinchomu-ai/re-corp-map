@@ -106,7 +106,12 @@ async function main() {
       review_flags: flags,
     });
   }
-  writeFileSync(join(ROOT, "data/ingest/jawiki/focus-by-name.json"), JSON.stringify({ fetched_at: new Date().toISOString(), areas: areaKeys, buildings: out }, null, 1) + "\n");
+  // 前回までに見つかった建物は残す（照合対象は「まだ欠けている建物」だけなので、上書きすると前回の結果が消える）
+  const outPath = join(ROOT, "data/ingest/jawiki/focus-by-name.json");
+  const prev = existsSync(outPath) ? (JSON.parse(readFileSync(outPath, "utf8")).buildings as { osm_cid: string }[]) : [];
+  const have = new Set((out as { osm_cid: string }[]).map((b) => b.osm_cid));
+  for (const b of prev) if (!have.has(b.osm_cid)) out.push(b);
+  writeFileSync(outPath, JSON.stringify({ fetched_at: new Date().toISOString(), areas: areaKeys, buildings: out }, null, 1) + "\n");
   console.log({ targets: targets.length, articles_found: new Set([...pages.values()].map((p) => p.title)).size, buildings_with_companies: out.length });
 }
 
