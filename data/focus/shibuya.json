@@ -1,18 +1,18 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-08T12:59:57.879Z",
+ "measured_at": "2026-11-08T14:52:23.116Z",
  "all": {
   "buildings": 1742,
-  "any": 118,
-  "operator_or_owner": 113,
-  "general_contractor": 71,
+  "any": 119,
+  "operator_or_owner": 114,
+  "general_contractor": 72,
   "checked_unknown": 3
  },
  "major": {
   "buildings": 316,
-  "any": 82,
-  "operator_or_owner": 81,
-  "general_contractor": 63,
+  "any": 83,
+  "operator_or_owner": 82,
+  "general_contractor": 64,
   "checked_unknown": 3
  },
  "rows": [
@@ -17938,15 +17938,22 @@
   },
   {
    "cid": "way/626082656",
-   "name": null,
+   "name": "実践女子大学 渋谷キャンパス（地図上は名前なし）",
    "levels": 17,
    "height": 78.9,
    "major": true,
    "lng": 139.7097873687744,
    "lat": 35.658194132658394,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "owner": [
+     "実践女子学園"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（実践女子学園の敷地）と17階から判断"
   },
   {
    "cid": "way/626082657",

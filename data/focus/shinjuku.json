@@ -1,18 +1,18 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-08T12:59:59.901Z",
+ "measured_at": "2026-11-08T14:52:25.000Z",
  "all": {
   "buildings": 2878,
-  "any": 181,
-  "operator_or_owner": 169,
-  "general_contractor": 121,
+  "any": 183,
+  "operator_or_owner": 171,
+  "general_contractor": 122,
   "checked_unknown": 6
  },
  "major": {
   "buildings": 494,
-  "any": 150,
-  "operator_or_owner": 139,
-  "general_contractor": 116,
+  "any": 152,
+  "operator_or_owner": 141,
+  "general_contractor": 117,
   "checked_unknown": 6
  },
  "rows": [
@@ -2345,15 +2345,19 @@
   },
   {
    "cid": "way/155224434",
-   "name": null,
+   "name": "新宿プリンスホテル（地図上は名前なし）",
    "levels": 25,
    "height": 75,
    "major": true,
    "lng": 139.69993829727173,
    "lat": 35.695264460410755,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "西武・プリンスホテルズワールドワイド"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず。位置（西武新宿駅の上）と25階から判断。新築時の施工会社は見つからず"
   },
   {
    "cid": "way/155224439",
@@ -31326,15 +31330,25 @@
   },
   {
    "cid": "way/1557731643",
-   "name": null,
+   "name": "アパホテル＆リゾート〈西新宿五丁目駅タワー〉（地図上は名前なし）",
    "levels": 20,
    "height": 65.8,
    "major": true,
    "lng": 139.68355536460876,
    "lat": 35.689853361984724,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "りんかい日産建設"
+    ],
+    "owner": [
+     "アパホーム"
+    ],
+    "operator": [
+     "アパホテル"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（OSMの周辺情報でこのホテル）と20階から判断"
   },
   {
    "cid": "way/1557731644",

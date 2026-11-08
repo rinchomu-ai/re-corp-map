@@ -1,18 +1,18 @@
 {
  "area": "品川駅周辺（半径1km：港南・高輪）",
- "measured_at": "2026-11-08T13:00:01.899Z",
+ "measured_at": "2026-11-08T14:52:26.865Z",
  "all": {
   "buildings": 507,
-  "any": 64,
-  "operator_or_owner": 60,
-  "general_contractor": 41,
+  "any": 65,
+  "operator_or_owner": 61,
+  "general_contractor": 42,
   "checked_unknown": 1
  },
  "major": {
   "buildings": 90,
-  "any": 41,
-  "operator_or_owner": 39,
-  "general_contractor": 37,
+  "any": 42,
+  "operator_or_owner": 40,
+  "general_contractor": 38,
   "checked_unknown": 1
  },
  "rows": [
@@ -1401,15 +1401,22 @@
   },
   {
    "cid": "way/162656844",
-   "name": null,
+   "name": "品川プリンスホテル アネックスタワー（地図上は名前なし）",
    "levels": 31,
    "height": 109,
    "major": true,
    "lng": 139.7357028722763,
    "lat": 35.62845396628062,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "owner": [
+     "西武鉄道"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（高輪4丁目、プリンスホテル敷地）と高さ109m・31階から判断"
   },
   {
    "cid": "way/162656845",

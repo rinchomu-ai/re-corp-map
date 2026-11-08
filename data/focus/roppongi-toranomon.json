@@ -1,18 +1,18 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-08T12:59:55.796Z",
+ "measured_at": "2026-11-08T14:52:21.233Z",
  "all": {
   "buildings": 1362,
-  "any": 176,
-  "operator_or_owner": 167,
-  "general_contractor": 97,
+  "any": 187,
+  "operator_or_owner": 175,
+  "general_contractor": 120,
   "checked_unknown": 1
  },
  "major": {
   "buildings": 218,
-  "any": 109,
-  "operator_or_owner": 106,
-  "general_contractor": 78,
+  "any": 120,
+  "operator_or_owner": 114,
+  "general_contractor": 101,
   "checked_unknown": 1
  },
  "rows": [
@@ -437,9 +437,14 @@
    "major": true,
    "lng": 139.73960280418396,
    "lat": 35.66342432747623,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "森ビル",
+     "八木通商"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/92676032",
@@ -1500,15 +1505,25 @@
   },
   {
    "cid": "way/145497932",
-   "name": null,
+   "name": "アパホテルプライド〈国会議事堂前〉（地図上は名前なし）",
    "levels": 16,
    "height": null,
    "major": true,
    "lng": 139.7409439086914,
    "lat": 35.67438919043377,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "イチケン"
+    ],
+    "owner": [
+     "アパマンション"
+    ],
+    "operator": [
+     "アパホテル"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（OSMの周辺情報でこのホテル、永田町2丁目）と16階前後から判断"
   },
   {
    "cid": "way/145660817",
@@ -4373,7 +4388,11 @@
    "major": true,
    "lng": 139.73796665668488,
    "lat": 35.666531772649385,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4385,7 +4404,11 @@
    "major": true,
    "lng": 139.73810613155365,
    "lat": 35.66662765262462,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4397,7 +4420,11 @@
    "major": true,
    "lng": 139.73822951316833,
    "lat": 35.66671481613852,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4457,7 +4484,14 @@
    "major": true,
    "lng": 139.73911464214325,
    "lat": 35.667773845230045,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "植木組"
+    ],
+    "developer": [
+     "サンケイビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5100,6 +5134,10 @@
    "roles": {
     "developer": [
      "住友不動産"
+    ],
+    "general_contractor": [
+     "住友建設",
+     "淺沼組"
     ]
    },
    "share": null,
@@ -5507,6 +5545,9 @@
    "roles": {
     "developer": [
      "野村不動産"
+    ],
+    "general_contractor": [
+     "前田建設工業"
     ]
    },
    "share": null,
@@ -7497,6 +7538,9 @@
    "roles": {
     "operator": [
      "アパホテル"
+    ],
+    "general_contractor": [
+     "奥村組"
     ]
    },
    "share": null,
@@ -7585,6 +7629,12 @@
    "roles": {
     "operator": [
      "カンデオ・ホスピタリティ・マネジメント"
+    ],
+    "general_contractor": [
+     "東急建設"
+    ],
+    "developer": [
+     "東京建物"
     ]
    },
    "share": null,
@@ -7787,15 +7837,22 @@
   },
   {
    "cid": "way/194099064",
-   "name": null,
+   "name": "ノアビル（地図上は名前なし）",
    "levels": 15,
    "height": null,
    "major": true,
    "lng": 139.7428697347641,
    "lat": 35.6591922546189,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "ノアビルディング"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（OSMの周辺情報でNOA、麻布台）から判断"
   },
   {
    "cid": "way/194099066",
@@ -9834,6 +9891,9 @@
    "roles": {
     "developer": [
      "東急不動産"
+    ],
+    "general_contractor": [
+     "西松建設"
     ]
    },
    "share": null,
@@ -9970,6 +10030,9 @@
    "roles": {
     "operator": [
      "森ビル"
+    ],
+    "general_contractor": [
+     "鹿島建設"
     ]
    },
    "share": null,
@@ -10003,7 +10066,14 @@
    "major": true,
    "lng": 139.74026799201965,
    "lat": 35.66317154260554,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "developer": [
+     "森トラスト"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -10092,6 +10162,12 @@
    "roles": {
     "operator": [
      "JR西日本ヴィアイン"
+    ],
+    "general_contractor": [
+     "大和ハウス工業"
+    ],
+    "owner": [
+     "JR西日本不動産開発"
     ]
    },
    "share": null,
@@ -10301,6 +10377,12 @@
    "roles": {
     "owner": [
      "KDX不動産投資法人"
+    ],
+    "general_contractor": [
+     "フジタ"
+    ],
+    "operator": [
+     "阪急阪神ホテルズ"
     ]
    },
    "share": null,
@@ -10485,15 +10567,23 @@
   },
   {
    "cid": "relation/2775139",
-   "name": null,
+   "name": "シティタワー麻布十番（地図上は名前なし）",
    "levels": 38,
    "height": null,
    "major": true,
    "lng": 139.74019825458527,
    "lat": 35.65409254858212,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設",
+     "奥村組"
+    ],
+    "developer": [
+     "住友不動産"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（三田1丁目）と38階から判断"
   },
   {
    "cid": "way/119996956",
@@ -10788,15 +10878,22 @@
   },
   {
    "cid": "way/206475060",
-   "name": null,
+   "name": "パークコート麻布十番ザ タワー（地図上は名前なし）",
    "levels": 36,
    "height": null,
    "major": true,
    "lng": 139.73916828632355,
    "lat": 35.65486842229794,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "developer": [
+     "三井不動産レジデンシャル"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-08）。位置（三田1丁目、三田小山町地区再開発）と36階から判断"
   },
   {
    "cid": "way/206612241",
@@ -12040,6 +12137,9 @@
    "roles": {
     "developer": [
      "日鉄興和不動産"
+    ],
+    "general_contractor": [
+     "淺沼組"
     ]
    },
    "share": null,
@@ -12056,6 +12156,9 @@
    "roles": {
     "owner": [
      "日本国の内閣"
+    ],
+    "general_contractor": [
+     "鹿島建設"
     ]
    },
    "share": null,
@@ -14076,6 +14179,9 @@
    "roles": {
     "developer": [
      "三井不動産レジデンシャル"
+    ],
+    "general_contractor": [
+     "熊谷組"
     ]
    },
    "share": null,
@@ -16025,7 +16131,14 @@
    "major": true,
    "lng": 139.7532445192337,
    "lat": 35.667874081823676,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大成建設"
+    ],
+    "operator": [
+     "オリックス"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -17190,6 +17303,9 @@
    "roles": {
     "developer": [
      "積水ハウス"
+    ],
+    "general_contractor": [
+     "竹中工務店"
     ]
    },
    "share": null,
@@ -17238,6 +17354,9 @@
    "roles": {
     "developer": [
      "野村不動産"
+    ],
+    "general_contractor": [
+     "奥村組"
     ]
    },
    "share": null,

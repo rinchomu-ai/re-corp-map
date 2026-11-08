@@ -6677,6 +6677,490 @@
      "note": "JV"
     }
    ]
+  },
+  "way/162656844": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "品川プリンスホテル アネックスタワー（地図上は名前なし）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.taisei.co.jp/works/01244.html",
+     "note": "設計施工。2002年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "西武鉄道",
+     "source_url": "https://www.taisei.co.jp/works/01244.html",
+     "note": "発注者"
+    }
+   ],
+   "memo": "位置（高輪4丁目、プリンスホテル敷地）と高さ109m・31階から判断"
+  },
+  "way/1557731643": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "アパホテル＆リゾート〈西新宿五丁目駅タワー〉（地図上は名前なし）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "りんかい日産建設",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000046.000018265.html",
+     "note": "設計 IAO竹田設計。2018年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "アパホーム",
+     "source_url": "https://skyskysky.net/construction/201853.html",
+     "note": "建築主"
+    },
+    {
+     "role": "operator",
+     "company": "アパホテル",
+     "source_url": "https://www.apa.co.jp/newsrelease/7002",
+     "note": "ホテル運営"
+    }
+   ],
+   "memo": "位置（OSMの周辺情報でこのホテル）と20階から判断"
+  },
+  "way/626082656": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "実践女子大学 渋谷キャンパス（地図上は名前なし）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%9F%E8%B7%B5%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6",
+     "note": "創立120周年記念館（2014年）。公式資料での確認はできず"
+    },
+    {
+     "role": "owner",
+     "company": "実践女子学園",
+     "source_url": "https://www.jissen.ac.jp/school/about/measure/shibuya_seibi.html",
+     "note": "学校法人"
+    }
+   ],
+   "memo": "位置（実践女子学園の敷地）と17階から判断"
+  },
+  "way/155224434": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新宿プリンスホテル（地図上は名前なし）",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "西武・プリンスホテルズワールドワイド",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000002097.000024668.html",
+     "note": "ホテル運営"
+    }
+   ],
+   "memo": "位置（西武新宿駅の上）と25階から判断。新築時の施工会社は見つからず"
+  },
+  "relation/2775139": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "シティタワー麻布十番（地図上は名前なし）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://cttw-azabu10ban.mansion-press.com/outline/",
+     "note": "清水建設・奥村組の共同企業体。2009年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://cttw-azabu10ban.mansion-press.com/outline/",
+     "note": "JV"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://residence.sumitomo-latour.jp/buildlist/minato/citytower-azabujuban/",
+     "note": "分譲時の売主"
+    }
+   ],
+   "memo": "位置（三田1丁目）と38階から判断"
+  },
+  "way/206475060": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "パークコート麻布十番ザ タワー（地図上は名前なし）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.31mansion.com/parkcourt_azabujuban_thetower/mansion/outline/",
+     "note": "三田小山町地区再開発"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.31mansion.com/parkcourt_azabujuban_thetower/mansion/outline/",
+     "note": "分譲（新日鉄都市開発・藤和不動産と共同）"
+    }
+   ],
+   "memo": "位置（三田1丁目、三田小山町地区再開発）と36階から判断"
+  },
+  "way/145497932": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "アパホテルプライド〈国会議事堂前〉（地図上は名前なし）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "イチケン",
+     "source_url": "https://www.ichiken.co.jp/works/detail/3343/",
+     "note": "2019年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "アパマンション",
+     "source_url": "https://skyskysky.net/construction/201900-20.html",
+     "note": "建築主"
+    },
+    {
+     "role": "operator",
+     "company": "アパホテル",
+     "source_url": "https://skyskysky.net/construction/201900-20.html",
+     "note": "管理・運営"
+    }
+   ],
+   "memo": "位置（OSMの周辺情報でこのホテル、永田町2丁目）と16階前後から判断"
+  },
+  "way/194099064": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ノアビル（地図上は名前なし）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "http://www.noa-building.co.jp/history.html",
+     "note": "1974年竣工。設計 白井晟一"
+    },
+    {
+     "role": "owner",
+     "company": "ノアビルディング",
+     "source_url": "http://www.noa-building.co.jp/azabudaifloor.html",
+     "note": "自社ビル"
+    }
+   ],
+   "memo": "位置（OSMの周辺情報でNOA、麻布台）から判断"
+  },
+  "way/1031626385": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "プライムメゾン新橋タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyskysky.net/construction/202185.html",
+     "note": "設計施工。建築主 積水ハウス。2021年竣工"
+    }
+   ]
+  },
+  "way/148781445": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "泉ガーデンレジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "住友建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/tokyo/tokyo-116izumi.htm",
+     "note": "住友建設・淺沼組JV（現 三井住友建設）。2002年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/tokyo/tokyo-116izumi.htm",
+     "note": "JV"
+    }
+   ]
+  },
+  "way/1158739443": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "THE RESIDENCE ROPPONGI",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.livable.co.jp/kounyu/s/detail/TRESIDRP/outline/",
+     "note": "2019年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "森トラスト",
+     "source_url": "https://www.livable.co.jp/kounyu/s/detail/TRESIDRP/outline/",
+     "note": "売主"
+    }
+   ]
+  },
+  "way/148443972": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "グランドコンシェルジュ六本木",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "植木組",
+     "source_url": "https://www.uekigumi.co.jp/works/2032/",
+     "note": "2017年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "サンケイビル",
+     "source_url": "https://www.uekigumi.co.jp/works/2032/",
+     "note": "発注者・分譲"
+    }
+   ]
+  },
+  "way/1245143714": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "レム六本木",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://skyskysky.net/construction/201758.html",
+     "note": "設計施工。2017年竣工"
+    },
+    {
+     "role": "operator",
+     "company": "阪急阪神ホテルズ",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000001705.000002504.html",
+     "note": "ホテル運営"
+    }
+   ]
+  },
+  "way/148788614": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "プラウド虎ノ門",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0034387/",
+     "note": "2019年竣工"
+    }
+   ]
+  },
+  "way/150861240": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "パークリュクス虎ノ門",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://ebisu-sales.com/mansion/%E5%A3%B2%E8%B2%B7/1790/",
+     "note": "2019年竣工"
+    }
+   ]
+  },
+  "way/1237942126": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "プラウド新虎通り",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://www.kencorp.co.jp/housing/properties/199991/",
+     "note": "2022年竣工"
+    }
+   ]
+  },
+  "way/1031580216": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ブランズ愛宕虎ノ門",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://skyskysky.net/construction/202160.html",
+     "note": "2021年竣工。建築主 東急不動産・リストデベロップメント"
+    }
+   ]
+  },
+  "way/144481542": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "グランリビオ芝大門",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0036222/",
+     "note": "2021年竣工"
+    }
+   ]
+  },
+  "way/161726589": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "アパホテル＆リゾート〈六本木駅東〉",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000382.000018265.html",
+     "note": "設計 四季建築設計事務所。2022年開業"
+    }
+   ]
+  },
+  "way/161727790": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "カンデオホテルズ東京六本木",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://pdf.irpocket.com/C8804/HJXQ/KtbC/HsK2.pdf",
+     "note": "設計施工。2017年開業"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://pdf.irpocket.com/C8804/HJXQ/KtbC/HsK2.pdf",
+     "note": "建築主（六本木6丁目プロジェクト）"
+    }
+   ]
+  },
+  "way/1211025395": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "ヴィアインプライム赤坂（東京赤坂NKビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大和ハウス工業",
+     "source_url": "https://www.westjr.co.jp/press/article/items/220930_00_press_tokyoakasaka.pdf",
+     "note": "設計施工。2022年開業"
+    },
+    {
+     "role": "owner",
+     "company": "JR西日本不動産開発",
+     "source_url": "https://www.jrwd.co.jp/news/2022/nw_0930.html",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/148441879": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "セントラルクリブ六本木Ⅲ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/invest/achievement/roppongis.html",
+     "note": "清水建設が自社開発・施工（3棟。現在は譲渡済み）。2006年竣工"
+    }
+   ]
+  },
+  "way/148441880": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "セントラルクリブ六本木Ⅱ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/invest/achievement/roppongis.html",
+     "note": "清水建設が自社開発・施工（3棟。現在は譲渡済み）。2006年竣工"
+    }
+   ]
+  },
+  "way/148441881": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "セントラルクリブ六本木Ⅰ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/invest/achievement/roppongis.html",
+     "note": "清水建設が自社開発・施工（3棟。現在は譲渡済み）。2006年竣工"
+    }
+   ]
+  },
+  "way/151312133": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "クロスオフィス内幸町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.axel-home.com/006023.html",
+     "note": "2013年竣工（出典はこの1件のみ）"
+    },
+    {
+     "role": "operator",
+     "company": "オリックス",
+     "source_url": "https://rentaloffice-search.jp/pickup-page/13586/",
+     "note": "レンタルオフィス運営"
+    }
+   ]
+  },
+  "way/92676031": {
+   "checked_at": "2026-11-08",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アーク八木ヒルズ（現 MFPR六本木麻布台ビル）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://www.re-port.net/article/news/0000000300/",
+     "note": "八木通商と共同開発。2001年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "八木通商",
+     "source_url": "https://www.re-port.net/article/news/0000000300/",
+     "note": "共同開発"
+    }
+   ]
+  },
+  "way/1158726593": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "虎ノ門ヒルズ 江戸見坂テラス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyskysky.net/construction/202206-2.html",
+     "note": "設計 森ビル。2023年竣工"
+    }
+   ]
+  },
+  "way/145404011": {
+   "checked_at": "2026-11-08",
+   "unknown": [],
+   "name": "中央合同庁舎第4号館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/tokyo/deta/473.html",
+     "note": "1971年竣工。建築主 建設省（出典はこの1件のみ）"
+    }
+   ]
   }
  }
 }
