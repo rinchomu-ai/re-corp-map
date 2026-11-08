@@ -5,7 +5,7 @@
  *       promoteId=fid で feature-state を使い、建物ごとに色・選択状態を切り替える。
  *       （= 地図SDK標準の3D建物IDに依存しないため、ID安定性・独自形状・着色の要件を満たす）
  */
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import * as maplibregl from "maplibre-gl";
 import type { Map as MLMap, GeoJSONSource } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
@@ -133,6 +133,8 @@ export function MapView(p: Props) {
   const ref = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
   const readyRef = useRef(false);
+  /** 地図の準備完了（feature-state を使う効果を、準備完了後にもう一度走らせるため） */
+  const [ready, setReady] = useState(false);
   const appliedColors = useRef(new Map<number, string>());
   const appliedSel = useRef<number | null>(null);
   const appliedMatch = useRef(new Set<number>());
@@ -311,6 +313,7 @@ export function MapView(p: Props) {
       map.on("mouseenter", L_PIN_DOT, () => (map.getCanvas().style.cursor = "pointer"));
       map.on("mouseleave", L_PIN_DOT, () => (map.getCanvas().style.cursor = ""));
       readyRef.current = true;
+      setReady(true);
       map.once("idle", () => latest.current.onReady?.());
       applyStates();
       applyPoi();
@@ -482,7 +485,7 @@ export function MapView(p: Props) {
     for (const cid of appliedHint.current) if (!next.has(cid)) set(cid, false);
     for (const cid of next) if (!appliedHint.current.has(cid)) set(cid, true);
     appliedHint.current = new Set(next);
-  }, [p.hintMatchedCids, p.candidates]);
+  }, [p.hintMatchedCids, p.candidates, ready]);
 
   // 会社の色で建物全体を塗る（feature-state "company"）。差分だけ更新する
   const appliedCompany = useRef(new Map<string, string>());
@@ -500,13 +503,13 @@ export function MapView(p: Props) {
     for (const cid of appliedCompany.current.keys()) if (!next.has(cid)) set(cid, null);
     for (const [cid, c] of next) if (appliedCompany.current.get(cid) !== c) set(cid, c);
     appliedCompany.current = new Map(next);
-  }, [p.companyColorByCid, p.candidates]);
+  }, [p.companyColorByCid, p.candidates, ready]);
 
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !readyRef.current) return;
     (map.getSource(SRC_PINS) as GeoJSONSource | undefined)?.setData((p.hintPins ?? EMPTY_FC) as never);
-  }, [p.hintPins]);
+  }, [p.hintPins, ready]);
 
   const appliedNatSel = useRef<string | null>(null);
   useEffect(() => {

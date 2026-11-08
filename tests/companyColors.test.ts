@@ -28,12 +28,15 @@ describe("建物を会社の色で塗る", () => {
     expect(buildingCompanyColor(b(item("operator", "三井不動産"), item("owner", "住友不動産")))?.color).toBe(color("sumitomo"));
     expect(buildingCompanyColor(b(item("general_contractor", "大成建設")))).toBeNull();
   });
-  it("大手5社以外の会社はグレー、情報がなければ塗らない", () => {
-    expect(buildingCompanyColor(b(item("owner", "森トラスト")))?.color).toBe(OTHER_COMPANY_COLOR);
+  it("色を決めた8社以外の会社はグレー、情報がなければ塗らない", () => {
+    expect(buildingCompanyColor(b(item("owner", "NTT都市開発")))?.color).toBe(OTHER_COMPANY_COLOR);
     expect(buildingCompanyColor(b())).toBeNull();
   });
-  it("大手5社の色はそれぞれ違い、グレーとも違う", () => {
+  it("各社の色はそれぞれ違い、グレーとも違う", () => {
     const cs = MAJOR_COMPANIES.map((m) => m.color);
-    expect(new Set([...cs, OTHER_COMPANY_COLOR]).size).toBe(6);
+    expect(new Set([...cs, OTHER_COMPANY_COLOR]).size).toBe(MAJOR_COMPANIES.length + 1);
+    expect(majorOf("森トラストリート投資法人")?.key).toBe("moritrust");
+    expect(majorOf("東京建物")?.key).toBe("tatemono");
+    expect(majorOf("ヒューリック")?.key).toBe("hulic");
   });
 });
