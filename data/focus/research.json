@@ -12803,6 +12803,114 @@
    "name": "レキシントンスクエア白金高輪",
    "relations": [],
    "memo": "「レキシントンスクエア白金高輪 施工会社」で検索したが確認できず（賃貸情報のみ）"
+  },
+  "way/1107823503": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "レーベン清瀬THETOWER",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "埼玉建興",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM2062512/",
+     "note": "清瀬市元町1丁目、20階、2020年5月築"
+    },
+    {
+     "role": "developer",
+     "company": "タカラレーベン",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM2062512/",
+     "note": "分譲会社"
+    }
+   ]
+  },
+  "way/119745274": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "クラッシィハウス芝浦",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "安藤・間",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0027941/",
+     "note": "芝浦4丁目、20階、2017年1月築"
+    },
+    {
+     "role": "developer",
+     "company": "住友商事",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0027941/",
+     "note": "分譲会社（住友商事・大和ハウス工業）"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0027941/",
+     "note": "分譲会社"
+    }
+   ]
+  },
+  "way/210907192": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "コートレジデントタワー",
+   "relations": [],
+   "memo": "「コートレジデントタワー 施工会社」で検索。鹿島建設とする情報サイトがあったが、そのページは開けず（410）確認できないため未登録"
+  },
+  "way/563978689": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グランシティレイディアントタワー",
+   "relations": [],
+   "memo": "「グランシティレイディアントタワー 施工会社」で検索したが確認できず"
+  },
+  "relation/3068079": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "日本橋浜町Fタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://www.land-create.co.jp/mansion_guide/detail.php?id=11683",
+     "note": "施工会社「五洋建設｜大成建設」（日本橋浜町3丁目、20階、1997年10月築）。出典はこの1件のみ"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.land-create.co.jp/mansion_guide/detail.php?id=11683",
+     "note": "同上の1社。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/1456606121": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グランジオ武蔵野",
+   "relations": [],
+   "memo": "「グランジオ武蔵野 施工会社」で検索。施主は住友不動産・大京他とする情報はあるが、施工会社欄は空欄で確認できず"
+  },
+  "way/196464946": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ソプラタワー",
+   "relations": [],
+   "memo": "「ソプラタワー 施工会社」で検索したが該当物件が見つからず"
+  },
+  "way/131706846": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ビュータワー本駒込B棟",
+   "relations": [],
+   "memo": "「ビュータワー本駒込 施工会社」で検索したが確認できず"
   }
  }
 }
