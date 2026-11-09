@@ -1,40 +1,474 @@
 {
- "fetched_at": "2026-11-08T15:35:09.640Z",
+ "fetched_at": "2026-11-09T13:27:20.293Z",
  "areas": [
-  "tokyo-station",
-  "roppongi-toranomon",
-  "shibuya",
-  "shinjuku",
-  "shinagawa"
+  "tokyo"
  ],
  "buildings": [
   {
-   "title": "三菱仲8号館",
-   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E4%BB%B28%E5%8F%B7%E9%A4%A8",
+   "title": "サンリオピューロランド",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA%E3%83%94%E3%83%A5%E3%83%BC%E3%83%AD%E3%83%A9%E3%83%B3%E3%83%89",
    "wikidata_item": null,
-   "lng": 139.76548612117767,
-   "lat": 35.67658982602832,
+   "lng": 139.42914247512817,
+   "lat": 35.6237055010009,
    "located_by": "建物名",
-   "osm_cid": "way/149371741",
-   "osm_name": "三菱仲8号館",
+   "osm_cid": "way/28328111",
+   "osm_name": "サンリオピューロランド",
    "relations": [
     {
      "role": "developer",
      "label": "開発・事業主",
-     "company": "三菱合資会社",
-     "company_id": "jw:三菱合資会社",
+     "company": "株式会社サンリオエンターテイメント",
+     "company_id": "jw:株式会社サンリオエンターテイメント",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "スイングビル",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%93%E3%83%AB",
+   "wikidata_item": null,
+   "lng": 139.54298079013824,
+   "lat": 35.70233493183246,
+   "located_by": "建物名",
+   "osm_cid": "way/158186937",
+   "osm_name": "スイングビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "野村ビルマネジメント",
+     "company_id": "jw:野村ビルマネジメント",
+     "jv": null
+    },
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "武蔵野市開発公社",
+     "company_id": "jw:武蔵野市開発公社",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "草屋",
+   "url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E5%B1%8B",
+   "wikidata_item": null,
+   "lng": 139.566530585289,
+   "lat": 35.70157694456773,
+   "located_by": "建物名",
+   "osm_cid": "way/1557869002",
+   "osm_name": "草屋",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "スタジオジブリ",
+     "company_id": "jw:スタジオジブリ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "秀和幡ヶ谷レジデンス",
+   "url": "https://ja.wikipedia.org/wiki/%E7%A7%80%E5%92%8C%E5%B9%A1%E3%83%B6%E8%B0%B7%E3%83%AC%E3%82%B8%E3%83%87%E3%83%B3%E3%82%B9",
+   "wikidata_item": null,
+   "lng": 139.67522978782654,
+   "lat": 35.675278167365356,
+   "located_by": "建物名",
+   "osm_cid": "way/179722413",
+   "osm_name": "秀和幡ヶ谷レジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "松井建設",
+     "company_id": "jw:松井建設",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "笹塚NAビル",
+   "url": "https://ja.wikipedia.org/wiki/Daiwa%E7%AC%B9%E5%A1%9A%E3%82%BF%E3%83%AF%E3%83%BC",
+   "wikidata_item": null,
+   "lng": 139.6712225675583,
+   "lat": 35.6748031760211,
+   "located_by": "建物名",
+   "osm_cid": "way/183101600",
+   "osm_name": "笹塚NAビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大成建設",
+     "company_id": "jw:大成建設",
      "jv": null
     },
     {
      "role": "developer",
      "label": "開発・事業主",
-     "company": "三菱地所",
-     "company_id": "jw:三菱地所",
+     "company": "株式会社エヌエーシー",
+     "company_id": "jw:株式会社エヌエーシー",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大和証券オフィス投資法人",
+     "company_id": "jw:大和証券オフィス投資法人",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "新宿オークタワー",
+   "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E3%82%AA%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%86%E3%82%A3",
+   "wikidata_item": null,
+   "lng": 139.69044864177704,
+   "lat": 35.69427114618147,
+   "located_by": "建物名",
+   "osm_cid": "way/569341996",
+   "osm_name": "新宿オークタワー",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "住友不動産",
+     "company_id": "jw:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "代々木会館",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BB%A3%E3%80%85%E6%9C%A8%E4%BC%9A%E9%A4%A8",
+   "wikidata_item": null,
+   "lng": 139.70172464847565,
+   "lat": 35.68344409018765,
+   "located_by": "建物名",
+   "osm_cid": "way/1511213628",
+   "osm_name": "代々木会館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "株式会社代々木会館",
+     "company_id": "jw:株式会社代々木会館",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "シビック・クリエイティブ・ベース東京",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%93%E3%83%83%E3%82%AF%E3%83%BB%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%83%BB%E3%83%99%E3%83%BC%E3%82%B9%E6%9D%B1%E4%BA%AC",
+   "wikidata_item": null,
+   "lng": 139.69855427742004,
+   "lat": 35.66299720774567,
+   "located_by": "建物名",
+   "osm_cid": "way/138557630",
+   "osm_name": "シビック・クリエイティブ・ベース東京",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "株式会社乃村工藝社",
+     "company_id": "jw:株式会社乃村工藝社",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "サンシャインシティ アネックス",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A0%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B9",
+   "wikidata_item": null,
+   "lng": 139.71708834171295,
+   "lat": 35.72991379509744,
+   "located_by": "建物名",
+   "osm_cid": "way/155532570",
+   "osm_name": "サンシャインシティ アネックス",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "トヨタ自動車",
+     "company_id": "jw:トヨタ自動車",
      "jv": null
     }
    ],
    "review_flags": [
     "建物名で記事を引いた（記事に座標がなく位置は未確認）"
+   ]
+  },
+  {
+   "title": "BIG BOX",
+   "url": "https://ja.wikipedia.org/wiki/BIG%20BOX",
+   "wikidata_item": null,
+   "lng": 139.7042030096054,
+   "lat": 35.712928574266215,
+   "located_by": "建物名",
+   "osm_cid": "way/94064871",
+   "osm_name": "BIG BOX",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "西武鉄道",
+     "company_id": "jw:西武鉄道",
+     "jv": null
+    },
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "西武リアルティソリューションズ",
+     "company_id": "jw:西武リアルティソリューションズ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "住友不動産原宿ビル",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%8F%8B%E4%B8%8D%E5%8B%95%E7%94%A3%E5%8E%9F%E5%AE%BF%E3%83%93%E3%83%AB",
+   "wikidata_item": null,
+   "lng": 139.7075879573822,
+   "lat": 35.674062358190085,
+   "located_by": "建物名",
+   "osm_cid": "way/28009908",
+   "osm_name": "住友不動産原宿ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "jw:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "フロム・ファーストビル",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AD%E3%83%A0%E3%83%BB%E3%83%95%E3%82%A1%E3%83%BC%E3%82%B9%E3%83%88%E3%83%93%E3%83%AB",
+   "wikidata_item": null,
+   "lng": 139.71561312675476,
+   "lat": 35.662962340728015,
+   "located_by": "建物名",
+   "osm_cid": "way/140349415",
+   "osm_name": "フロム・ファーストビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "竹中工務店",
+     "company_id": "jw:竹中工務店",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "塔の家",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A1%94%E3%81%AE%E5%AE%B6",
+   "wikidata_item": null,
+   "lng": 139.71323132514954,
+   "lat": 35.67126461942174,
+   "located_by": "建物名",
+   "osm_cid": "way/220339997",
+   "osm_name": "塔の家",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "長野建設",
+     "company_id": "jw:長野建設",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引いた（記事に座標がなく位置は未確認）"
+   ]
+  },
+  {
+   "title": "恵比寿ガーデンプレイス",
+   "url": "https://ja.wikipedia.org/wiki/%E6%81%B5%E6%AF%94%E5%AF%BF%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B9",
+   "wikidata_item": null,
+   "lng": 139.71371412277222,
+   "lat": 35.641394173556996,
+   "located_by": "建物名",
+   "osm_cid": "way/93182025",
+   "osm_name": "恵比寿ガーデンプレイス",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "サッポロビール",
+     "company_id": "jw:サッポロビール",
+     "jv": null
+    },
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "サッポロ不動産開発",
+     "company_id": "jw:サッポロ不動産開発",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "大田区産業プラザPiO",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E5%8C%BA%E7%94%A3%E6%A5%AD%E3%83%97%E3%83%A9%E3%82%B6",
+   "wikidata_item": null,
+   "lng": 139.7236704826355,
+   "lat": 35.55931396549905,
+   "located_by": "建物名",
+   "osm_cid": "way/157394572",
+   "osm_name": "大田区産業プラザPiO",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大田区産業振興協会",
+     "company_id": "jw:大田区産業振興協会",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "サンスクエア",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+   "wikidata_item": null,
+   "lng": 139.73870158195496,
+   "lat": 35.75316896143491,
+   "located_by": "建物名",
+   "osm_cid": "way/172293091",
+   "osm_name": "サンスクエア",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "十条開発",
+     "company_id": "jw:十条開発",
+     "jv": null
+    },
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "日本製紙総合開発",
+     "company_id": "jw:日本製紙総合開発",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "ボアソナード・タワー",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%82%A2%E3%82%BD%E3%83%8A%E3%83%BC%E3%83%89%E3%83%BB%E3%82%BF%E3%83%AF%E3%83%BC",
+   "wikidata_item": null,
+   "lng": 139.74040746688843,
+   "lat": 35.69544308139395,
+   "located_by": "建物名",
+   "osm_cid": "way/883980828",
+   "osm_name": "ボアソナード・タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大成建設",
+     "company_id": "jw:大成建設",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "法政大学",
+     "company_id": "jw:法政大学",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引いた（記事に座標がなく位置は未確認）"
+   ]
+  },
+  {
+   "title": "最高裁判所庁舎",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9C%80%E9%AB%98%E8%A3%81%E5%88%A4%E6%89%80%20(%E6%97%A5%E6%9C%AC)",
+   "wikidata_item": null,
+   "lng": 139.7425478696823,
+   "lat": 35.6805769616824,
+   "located_by": "建物名",
+   "osm_cid": "relation/19290024",
+   "osm_name": "最高裁判所庁舎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "鹿島建設",
+     "company_id": "jw:鹿島建設",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "三宅坂ビル",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%AE%85%E5%9D%82%E3%83%93%E3%83%AB",
+   "wikidata_item": null,
+   "lng": 139.74307894706726,
+   "lat": 35.67908671134317,
+   "located_by": "建物名",
+   "osm_cid": "way/140096058",
+   "osm_name": "三宅坂ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "三宅坂産業株式会社",
+     "company_id": "jw:三宅坂産業株式会社",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
    ]
   },
   {
@@ -59,49 +493,6 @@
      "label": "運営・管理",
      "company": "内閣総務官室",
      "company_id": "jw:内閣総務官室",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "建物名で記事を引き、記事の座標が近いことを確認"
-   ]
-  },
-  {
-   "title": "TBS放送センター",
-   "url": "https://ja.wikipedia.org/wiki/TBS%E6%94%BE%E9%80%81%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
-   "wikidata_item": null,
-   "lng": 139.73443686962128,
-   "lat": 35.672053399935756,
-   "located_by": "建物名",
-   "osm_cid": "relation/10331907",
-   "osm_name": "TBS放送センター",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "大林組",
-     "company_id": "jw:大林組",
-     "jv": null
-    },
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "鹿島建設",
-     "company_id": "jw:鹿島建設",
-     "jv": null
-    },
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "大成建設",
-     "company_id": "jw:大成建設",
-     "jv": null
-    },
-    {
-     "role": "developer",
-     "label": "開発・事業主",
-     "company": "TBSホールディングス",
-     "company_id": "jw:TBSホールディングス",
      "jv": null
     }
    ],
@@ -168,6 +559,35 @@
    ]
   },
   {
+   "title": "EXタワー",
+   "url": "https://ja.wikipedia.org/wiki/EX%E3%82%BF%E3%83%AF%E3%83%BC",
+   "wikidata_item": null,
+   "lng": 139.72707152366638,
+   "lat": 35.66107514068331,
+   "located_by": "建物名",
+   "osm_cid": "way/143368158",
+   "osm_name": "EXタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "竹中工務店",
+     "company_id": "jw:竹中工務店",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "テレビ朝日",
+     "company_id": "jw:テレビ朝日",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
    "title": "国会記者会館",
    "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E4%BC%9A%E8%A8%98%E8%80%85%E4%BC%9A%E9%A4%A8",
    "wikidata_item": null,
@@ -189,6 +609,922 @@
      "label": "運営・管理",
      "company": "国会記者会",
      "company_id": "jw:国会記者会",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "三田演説館",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%94%B0%E6%BC%94%E8%AA%AC%E9%A4%A8",
+   "wikidata_item": null,
+   "lng": 139.74240839481354,
+   "lat": 35.64833428396985,
+   "located_by": "建物名",
+   "osm_cid": "way/95224995",
+   "osm_name": "三田演説館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "慶應義塾",
+     "company_id": "jw:慶應義塾",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "三田国際ビル",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%94%B0%E5%9B%BD%E9%9A%9B%E3%83%93%E3%83%AB",
+   "wikidata_item": null,
+   "lng": 139.74395871162415,
+   "lat": 35.653020261265524,
+   "located_by": "建物名",
+   "osm_cid": "way/119996952",
+   "osm_name": "三田国際ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大成建設",
+     "company_id": "jw:大成建設",
+     "jv": "大成建設・間組　共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "間組",
+     "company_id": "jw:間組",
+     "jv": "大成建設・間組　共同企業体"
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三菱地所",
+     "company_id": "jw:三菱地所",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "恩賜財団済生会",
+     "company_id": "jw:恩賜財団済生会",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "センチュリー三田ビル",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%B3%E3%83%81%E3%83%A5%E3%83%AA%E3%83%BC%E4%B8%89%E7%94%B0%E3%83%93%E3%83%AB",
+   "wikidata_item": null,
+   "lng": 139.74194169044495,
+   "lat": 35.64181704928929,
+   "located_by": "建物名",
+   "osm_cid": "way/191041465",
+   "osm_name": "センチュリー三田ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京トヨタ自動車",
+     "company_id": "jw:東京トヨタ自動車",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "トヨタモビリティ東京",
+     "company_id": "jw:トヨタモビリティ東京",
+     "jv": null
+    },
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "東和不動産",
+     "company_id": "jw:東和不動産",
+     "jv": null
+    },
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "トヨタ不動産",
+     "company_id": "jw:トヨタ不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "バンダイナムコ未来研究所",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%B3%E3%83%80%E3%82%A4%E3%83%8A%E3%83%A0%E3%82%B3%E6%9C%AA%E6%9D%A5%E7%A0%94%E7%A9%B6%E6%89%80",
+   "wikidata_item": null,
+   "lng": 139.74442541599274,
+   "lat": 35.644942772664415,
+   "located_by": "建物名",
+   "osm_cid": "way/219167871",
+   "osm_name": "バンダイナムコ未来研究所",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "鹿島建設",
+     "company_id": "jw:鹿島建設",
+     "jv": "鹿島建設・竹中工務店・戸田建設・奥村組共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "竹中工務店",
+     "company_id": "jw:竹中工務店",
+     "jv": "鹿島建設・竹中工務店・戸田建設・奥村組共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "jw:戸田建設",
+     "jv": "鹿島建設・竹中工務店・戸田建設・奥村組共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "奥村組",
+     "company_id": "jw:奥村組",
+     "jv": "鹿島建設・竹中工務店・戸田建設・奥村組共同企業体"
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "パナソニックホールディングス",
+     "company_id": "jw:パナソニックホールディングス",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引いた（記事に座標がなく位置は未確認）"
+   ]
+  },
+  {
+   "title": "TERRADA ART COMPLEX",
+   "url": "https://ja.wikipedia.org/wiki/TERRADA%20ART%20COMPLEX",
+   "wikidata_item": null,
+   "lng": 139.74606692790985,
+   "lat": 35.61986815132316,
+   "located_by": "建物名",
+   "osm_cid": "way/379730888",
+   "osm_name": "TERRADA ART COMPLEX",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "寺田倉庫",
+     "company_id": "jw:寺田倉庫",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "品川サウナ",
+   "url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E3%82%B5%E3%82%A6%E3%83%8A",
+   "wikidata_item": null,
+   "lng": 139.73344445228577,
+   "lat": 35.60692009816982,
+   "located_by": "建物名",
+   "osm_cid": "way/603955178",
+   "osm_name": "品川サウナ",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "株式会社オン",
+     "company_id": "jw:株式会社オン",
+     "jv": null
+    },
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "プラネット",
+     "company_id": "jw:プラネット",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "清水門",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E9%96%80",
+   "wikidata_item": null,
+   "lng": 139.7526490688324,
+   "lat": 35.692911854029674,
+   "located_by": "建物名",
+   "osm_cid": "way/43935790",
+   "osm_name": "清水門",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "日本国",
+     "company_id": "jw:日本国",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "九段会館",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E6%AE%B5%E4%BC%9A%E9%A4%A8",
+   "wikidata_item": null,
+   "lng": 139.75172102451324,
+   "lat": 35.69429728618812,
+   "located_by": "建物名",
+   "osm_cid": "way/144384681",
+   "osm_name": "九段会館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水組",
+     "company_id": "jw:清水組",
+     "jv": null
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "jw:清水建設",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "財団法人軍人会館",
+     "company_id": "jw:財団法人軍人会館",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "在郷軍人会",
+     "company_id": "jw:在郷軍人会",
+     "jv": null
+    },
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "財団法人軍人会館",
+     "company_id": "jw:財団法人軍人会館",
+     "jv": null
+    },
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "戦中",
+     "company_id": "jw:戦中",
+     "jv": null
+    },
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "日本遺族会",
+     "company_id": "jw:日本遺族会",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引いた（記事に座標がなく位置は未確認）"
+   ]
+  },
+  {
+   "title": "アイガーデンエア",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%82%A8%E3%82%A2",
+   "wikidata_item": null,
+   "lng": 139.75046038627625,
+   "lat": 35.70079716854004,
+   "located_by": "建物名",
+   "osm_cid": "way/144480550",
+   "osm_name": "アイガーデンエア",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大塚商会",
+     "company_id": "jw:大塚商会",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "田安門",
+   "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%AE%89%E9%96%80",
+   "wikidata_item": null,
+   "lng": 139.749156832695,
+   "lat": 35.694210152799315,
+   "located_by": "建物名",
+   "osm_cid": "way/176046390",
+   "osm_name": "田安門",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "日本国",
+     "company_id": "jw:日本国",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "三菱仲8号館",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E4%BB%B28%E5%8F%B7%E9%A4%A8",
+   "wikidata_item": null,
+   "lng": 139.76548612117767,
+   "lat": 35.67658982602832,
+   "located_by": "建物名",
+   "osm_cid": "way/149371741",
+   "osm_name": "三菱仲8号館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三菱合資会社",
+     "company_id": "jw:三菱合資会社",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三菱地所",
+     "company_id": "jw:三菱地所",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引いた（記事に座標がなく位置は未確認）"
+   ]
+  },
+  {
+   "title": "電通銀座ビル",
+   "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E9%80%9A%E9%8A%80%E5%BA%A7%E3%83%93%E3%83%AB",
+   "wikidata_item": null,
+   "lng": 139.76137697696686,
+   "lat": 35.67054120060603,
+   "located_by": "建物名",
+   "osm_cid": "way/149379830",
+   "osm_name": "電通銀座ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大林組",
+     "company_id": "jw:大林組",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "電通",
+     "company_id": "jw:電通",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "東新ビル",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%96%B0%E3%83%93%E3%83%AB",
+   "wikidata_item": null,
+   "lng": 139.7540706396103,
+   "lat": 35.66760387854451,
+   "located_by": "建物名",
+   "osm_cid": "way/151312167",
+   "osm_name": "東新ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "東電不動産",
+     "company_id": "jw:東電不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "アクティ汐留",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E6%B1%90%E7%95%99",
+   "wikidata_item": null,
+   "lng": 139.75890934467316,
+   "lat": 35.65842949878623,
+   "located_by": "建物名",
+   "osm_cid": "way/151480064",
+   "osm_name": "アクティ汐留",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "竹中工務店",
+     "company_id": "jw:竹中工務店",
+     "jv": "安藤建設JV"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "三井建設",
+     "company_id": "jw:三井建設",
+     "jv": "安藤建設JV"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "駐車場棟建築",
+     "company_id": "jw:駐車場棟建築",
+     "jv": "安藤建設JV"
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "都市基盤整備公団東京支社",
+     "company_id": "jw:都市基盤整備公団東京支社",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引いた（記事に座標がなく位置は未確認）"
+   ]
+  },
+  {
+   "title": "グローバルフロントタワー",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%BF%E3%83%AF%E3%83%BC",
+   "wikidata_item": null,
+   "lng": 139.75499868392944,
+   "lat": 35.64774579297456,
+   "located_by": "建物名",
+   "osm_cid": "relation/5765933",
+   "osm_name": "グローバルフロントタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "jw:清水建設",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三井不動産レジデンシャル",
+     "company_id": "jw:三井不動産レジデンシャル",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "日本土地建物",
+     "company_id": "jw:日本土地建物",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "伊藤忠商事",
+     "company_id": "jw:伊藤忠商事",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "伊藤忠都市開発",
+     "company_id": "jw:伊藤忠都市開発",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "清水建設",
+     "company_id": "jw:清水建設",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "サウナ&カプセルホテル北欧",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%A6%E3%83%8A%26%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB%E5%8C%97%E6%AC%A7",
+   "wikidata_item": null,
+   "lng": 139.77794229984283,
+   "lat": 35.71315942333146,
+   "located_by": "建物名",
+   "osm_cid": "way/175217684",
+   "osm_name": "サウナ&カプセルホテル北欧",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "北欧商事株式会社",
+     "company_id": "jw:北欧商事株式会社",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "住友不動産秋葉原ファーストビル",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%9E%E3%82%AE%E3%83%AF%E3%83%93%E3%83%AB",
+   "wikidata_item": null,
+   "lng": 139.76923048496246,
+   "lat": 35.69919402962275,
+   "located_by": "建物名",
+   "osm_cid": "way/89218720",
+   "osm_name": "住友不動産秋葉原ファーストビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "YAMAGIWA",
+     "company_id": "jw:YAMAGIWA",
+     "jv": null
+    },
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "ヤマギワ",
+     "company_id": "jw:ヤマギワ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "JPライオンビルディング",
+   "url": "https://ja.wikipedia.org/wiki/%E8%94%B5%E5%89%8DJP%E3%83%86%E3%83%A9%E3%82%B9",
+   "wikidata_item": null,
+   "lng": 139.79025900363922,
+   "lat": 35.701184879361804,
+   "located_by": "建物名",
+   "osm_cid": "way/1246204414",
+   "osm_name": "JPライオンビルディング",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大成建設",
+     "company_id": "jw:大成建設",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "日本郵政不動産",
+     "company_id": "jw:日本郵政不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "センチュリーパークタワー",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B7%9D%E7%AB%AF%E3%83%AA%E3%83%90%E3%83%BC%E3%82%B7%E3%83%86%E3%82%A321",
+   "wikidata_item": null,
+   "lng": 139.78553295135498,
+   "lat": 35.67076345648207,
+   "located_by": "建物名",
+   "osm_cid": "relation/9150245",
+   "osm_name": "センチュリーパークタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住宅",
+     "company_id": "jw:住宅",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "都市整備公団",
+     "company_id": "jw:都市整備公団",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都住宅供給公社",
+     "company_id": "jw:東京都住宅供給公社",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都住宅局",
+     "company_id": "jw:東京都住宅局",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三井不動産",
+     "company_id": "jw:三井不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引いた（記事に座標がなく位置は未確認）"
+   ]
+  },
+  {
+   "title": "コーシャタワー佃",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B7%9D%E7%AB%AF%E3%83%AA%E3%83%90%E3%83%BC%E3%82%B7%E3%83%86%E3%82%A321",
+   "wikidata_item": null,
+   "lng": 139.78646636009216,
+   "lat": 35.66819222322194,
+   "located_by": "建物名",
+   "osm_cid": "way/467699845",
+   "osm_name": "コーシャタワー佃",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住宅",
+     "company_id": "jw:住宅",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "都市整備公団",
+     "company_id": "jw:都市整備公団",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都住宅供給公社",
+     "company_id": "jw:東京都住宅供給公社",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都住宅局",
+     "company_id": "jw:東京都住宅局",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三井不動産",
+     "company_id": "jw:三井不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引いた（記事に座標がなく位置は未確認）"
+   ]
+  },
+  {
+   "title": "新豊洲変電所",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%97%E3%82%B3%E8%B1%8A%E6%B4%B2%E3%83%93%E3%83%AB",
+   "wikidata_item": null,
+   "lng": 139.7903823852539,
+   "lat": 35.64734038554486,
+   "located_by": "建物名",
+   "osm_cid": "relation/2269992",
+   "osm_name": "新豊洲変電所",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "jw:清水建設",
+     "jv": "清水建設・間組・前田建設工業・戸田建設・三井住友建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "間組",
+     "company_id": "jw:間組",
+     "jv": "清水建設・間組・前田建設工業・戸田建設・三井住友建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "前田建設工業",
+     "company_id": "jw:前田建設工業",
+     "jv": "清水建設・間組・前田建設工業・戸田建設・三井住友建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "jw:戸田建設",
+     "jv": "清水建設・間組・前田建設工業・戸田建設・三井住友建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "三井住友建設",
+     "company_id": "jw:三井住友建設",
+     "jv": "清水建設・間組・前田建設工業・戸田建設・三井住友建設共同企業体"
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京電力",
+     "company_id": "jw:東京電力",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "コナミクリエイティブフロント東京ベイ",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%8A%E3%83%9F%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E6%9D%B1%E4%BA%AC%E3%83%99%E3%82%A4",
+   "wikidata_item": null,
+   "lng": 139.78870332241058,
+   "lat": 35.63056430476896,
+   "located_by": "建物名",
+   "osm_cid": "way/184604586",
+   "osm_name": "コナミクリエイティブフロント東京ベイ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大成建設",
+     "company_id": "jw:大成建設",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "有明センタービル",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E6%98%8E%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%93%E3%83%AB",
+   "wikidata_item": null,
+   "lng": 139.78810250759125,
+   "lat": 35.631227044204245,
+   "located_by": "建物名",
+   "osm_cid": "way/184604665",
+   "osm_name": "有明センタービル",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "NTT都市開発ビルサービス",
+     "company_id": "jw:NTT都市開発ビルサービス",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "千住郵便局電話事務室",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E9%83%B5%E4%BE%BF%E5%B1%80%E9%9B%BB%E8%A9%B1%E4%BA%8B%E5%8B%99%E5%AE%A4",
+   "wikidata_item": null,
+   "lng": 139.79872941970825,
+   "lat": 35.749307358709096,
+   "located_by": "建物名",
+   "osm_cid": "way/243878548",
+   "osm_name": "千住郵便局電話事務室",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大成建設",
+     "company_id": "jw:大成建設",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "東京都慰霊堂",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%85%B0%E9%9C%8A%E5%A0%82",
+   "wikidata_item": null,
+   "lng": 139.7956395149231,
+   "lat": 35.69913739640853,
+   "located_by": "建物名",
+   "osm_cid": "way/157050772",
+   "osm_name": "東京都慰霊堂",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都",
+     "company_id": "jw:東京都",
+     "jv": null
+    },
+    {
+     "role": "operator",
+     "label": "運営・管理",
+     "company": "公益財団法人東京都慰霊協会",
+     "company_id": "jw:公益財団法人東京都慰霊協会",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "東京楽天地",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%A5%BD%E5%A4%A9%E5%9C%B0",
+   "wikidata_item": null,
+   "lng": 139.81520354747772,
+   "lat": 35.69657579051106,
+   "located_by": "建物名",
+   "osm_cid": "relation/17519208",
+   "osm_name": "東京楽天地",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "竹中工務店",
+     "company_id": "jw:竹中工務店",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名で記事を引き、記事の座標が近いことを確認"
+   ]
+  },
+  {
+   "title": "TBS放送センター",
+   "url": "https://ja.wikipedia.org/wiki/TBS%E6%94%BE%E9%80%81%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+   "wikidata_item": null,
+   "lng": 139.73443686962128,
+   "lat": 35.672053399935756,
+   "located_by": "建物名",
+   "osm_cid": "relation/10331907",
+   "osm_name": "TBS放送センター",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大林組",
+     "company_id": "jw:大林組",
+     "jv": null
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "鹿島建設",
+     "company_id": "jw:鹿島建設",
+     "jv": null
+    },
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大成建設",
+     "company_id": "jw:大成建設",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "TBSホールディングス",
+     "company_id": "jw:TBSホールディングス",
      "jv": null
     }
    ],
@@ -326,50 +1662,6 @@
    ]
   },
   {
-   "title": "東新ビル",
-   "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%96%B0%E3%83%93%E3%83%AB",
-   "wikidata_item": null,
-   "lng": 139.7540706396103,
-   "lat": 35.66760387854451,
-   "located_by": "建物名",
-   "osm_cid": "way/151312167",
-   "osm_name": "東新ビル",
-   "relations": [
-    {
-     "role": "operator",
-     "label": "運営・管理",
-     "company": "東電不動産",
-     "company_id": "jw:東電不動産",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "建物名で記事を引き、記事の座標が近いことを確認"
-   ]
-  },
-  {
-   "title": "シビック・クリエイティブ・ベース東京",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%93%E3%83%83%E3%82%AF%E3%83%BB%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%83%BB%E3%83%99%E3%83%BC%E3%82%B9%E6%9D%B1%E4%BA%AC",
-   "wikidata_item": null,
-   "lng": 139.69855427742004,
-   "lat": 35.66299720774567,
-   "located_by": "建物名",
-   "osm_cid": "way/138557630",
-   "osm_name": "シビック・クリエイティブ・ベース東京",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "株式会社乃村工藝社",
-     "company_id": "jw:株式会社乃村工藝社",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "建物名で記事を引き、記事の座標が近いことを確認"
-   ]
-  },
-  {
    "title": "渋谷ファーストタワー",
    "url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%8F%8B%E4%B8%8D%E5%8B%95%E7%94%A3%E6%B8%8B%E8%B0%B7%E3%83%95%E3%82%A1%E3%83%BC%E3%82%B9%E3%83%88%E3%82%BF%E3%83%AF%E3%83%BC",
    "wikidata_item": null,
@@ -428,28 +1720,6 @@
    ]
   },
   {
-   "title": "新宿オークタワー",
-   "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E3%82%AA%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%86%E3%82%A3",
-   "wikidata_item": null,
-   "lng": 139.69044864177704,
-   "lat": 35.69427114618147,
-   "located_by": "建物名",
-   "osm_cid": "way/569341996",
-   "osm_name": "新宿オークタワー",
-   "relations": [
-    {
-     "role": "operator",
-     "label": "運営・管理",
-     "company": "住友不動産",
-     "company_id": "jw:住友不動産",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "建物名で記事を引き、記事の座標が近いことを確認"
-   ]
-  },
-  {
    "title": "プラティーヌ新宿新都心",
    "url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%8F%8B%E4%B8%8D%E5%8B%95%E7%94%A3%E8%A5%BF%E6%96%B0%E5%AE%BF%E3%83%93%E3%83%AB",
    "wikidata_item": null,
@@ -471,28 +1741,6 @@
      "label": "開発・事業主",
      "company": "住友不動産",
      "company_id": "jw:住友不動産",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "建物名で記事を引き、記事の座標が近いことを確認"
-   ]
-  },
-  {
-   "title": "代々木会館",
-   "url": "https://ja.wikipedia.org/wiki/%E4%BB%A3%E3%80%85%E6%9C%A8%E4%BC%9A%E9%A4%A8",
-   "wikidata_item": null,
-   "lng": 139.70172464847565,
-   "lat": 35.68344409018765,
-   "located_by": "建物名",
-   "osm_cid": "way/1511213628",
-   "osm_name": "代々木会館",
-   "relations": [
-    {
-     "role": "developer",
-     "label": "開発・事業主",
-     "company": "株式会社代々木会館",
-     "company_id": "jw:株式会社代々木会館",
      "jv": null
     }
    ],
