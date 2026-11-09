@@ -40,6 +40,42 @@ describe("未検証の参考情報", () => {
     expect(fetchMock.mock.calls.map((c) => String(c[0]).replace(/^.*data\//, ""))).toEqual(["hints/index.json", `hints/r/${region}.json`]);
   });
 
+  it("所有者がREITなら資産運用会社の株主と比率を会社ごとに出す（出典のまま、合計を補完しない）", async () => {
+    const reitFile = {
+      generated_at: "x",
+      buildings: { "way/2": { ...file.buildings["way/1"], items: [{ ...file.buildings["way/1"].items[0], company: "テスト投資法人" }] } },
+    };
+    const { index, regions } = splitHints(reitFile as HintsFile);
+    const [[region, detail]] = [...regions];
+    const sponsors = {
+      reits: {
+        "テスト投資法人": {
+          asset_manager: "テスト運用株式会社",
+          shareholders: [
+            { name: "B社", pct: 35 },
+            { name: "A社", pct: 46 },
+          ],
+          source_url: "https://example.com/am",
+          checked_at: "2026-11-10",
+        },
+      },
+    };
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async (url: string) => ({ ok: true, json: async () => (url.endsWith("hints/index.json") ? index : url.endsWith(`hints/r/${region}.json`) ? detail : url.endsWith("reit-sponsors.json") ? sponsors : null) })),
+    );
+    render(
+      <HintsProvider>
+        <HintsSection cid="way/2" />
+      </HintsProvider>,
+    );
+    await waitFor(() => expect(screen.getByText("46%")).toBeTruthy());
+    expect(screen.getByText("35%")).toBeTruthy();
+    expect(screen.getByText(/合計は81%で、補完はしていません/)).toBeTruthy();
+    expect(screen.getByText(/建物やREITそのものへの出資比率ではありません/)).toBeTruthy();
+    expect(screen.getByRole("link", { name: /テスト運用株式会社 会社概要/ }).getAttribute("href")).toBe("https://example.com/am");
+  });
+
   it("情報がない建物・読み込み失敗時は何も出さない", async () => {
     vi.stubGlobal("fetch", vi.fn(async () => ({ ok: false })));
     const { container } = render(

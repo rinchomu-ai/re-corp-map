@@ -8,6 +8,8 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { buildHintIndex, expandHintsIndex, hintRegion, type HintBuilding, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
 
+import { isPublishableSponsor, sortedShareholders, totalPct, type ReitSponsor, type ReitSponsorsFile } from "../domain/reitSponsors";
+
 export type { HintItem, HintsFile } from "../domain/hints";
 const Ctx = createContext<HintsFile | null>(null);
 /** 地域ごとの詳細（出典URL・注意書き）。読み込み済みの地域だけ入る */
@@ -115,10 +117,68 @@ export function HintsSection({ cid, compact = false }: { cid: string | null | un
         ))}
         {compact && h.items.length > items.length && <li className="muted">ほか{h.items.length - items.length}件</li>}
       </ul>
+      {!compact && <ReitSponsors reits={[...new Set(h.items.filter((i) => i.role === "owner" && i.company.includes("投資法人")).map((i) => i.company))]} />}
       <p className="hints__note">
         Wikidata・ウィキペディア（誰でも編集できる百科事典・データベース）や各社公式サイトの物件一覧から自動取得した情報です。建物との対応付けを含め人の確認を行っていないため、事実と異なる場合があります。
       </p>
     </section>
+  );
+}
+
+let sponsorsPromise: Promise<ReitSponsorsFile | null> | null = null;
+function loadSponsors() {
+  sponsorsPromise ??= fetch(`${import.meta.env.BASE_URL}data/reit-sponsors.json`)
+    .then((r) => (r.ok ? (r.json() as Promise<ReitSponsorsFile>) : null))
+    .catch(() => null);
+  return sponsorsPromise;
+}
+
+/** 所有者のREITについて、資産運用会社の株主と比率を会社ごとに表示する（詳細ページ用） */
+export function ReitSponsors({ reits }: { reits: string[] }) {
+  const [file, setFile] = useState<ReitSponsorsFile | null>(null);
+  useEffect(() => {
+    let alive = true;
+    if (reits.length) loadSponsors().then((f) => alive && setFile(f));
+    return () => {
+      alive = false;
+    };
+  }, [reits.length]);
+  const list = reits.map((r) => [r, file?.reits[r]] as const).filter((x): x is readonly [string, ReitSponsor] => isPublishableSponsor(x[1]));
+  if (!list.length) return null;
+  return (
+    <div className="sponsors">
+      {list.map(([reit, s]) => {
+        const total = totalPct(s);
+        return (
+          <section key={reit} className="sponsors__item" aria-label={`${reit} の資産運用会社の株主`}>
+            <h3 className="sponsors__title">
+              {reit}の資産運用会社の株主
+              <span className="muted">（{s.asset_manager}）</span>
+            </h3>
+            <ul className="sponsors__list">
+              {sortedShareholders(s).map((h) => (
+                <li key={h.name}>
+                  <span className="sponsors__name">{h.name}</span>
+                  <span className="sponsors__bar" aria-hidden="true">
+                    <span style={{ width: `${h.pct}%` }} />
+                  </span>
+                  <strong className="sponsors__pct">{h.pct}%</strong>
+                </li>
+              ))}
+            </ul>
+            <p className="hints__note">
+              資産運用会社（このREITの運用を任されている会社）への出資比率です。建物やREITそのものへの出資比率ではありません。
+              {Math.abs(total - 100) > 0.01 && ` 出典の比率の合計は${total}%で、補完はしていません。`}
+              出典：
+              <a href={s.source_url} target="_blank" rel="noreferrer noopener">
+                {s.asset_manager} 会社概要
+              </a>
+              （{s.checked_at}確認）
+            </p>
+          </section>
+        );
+      })}
+    </div>
   );
 }
 

@@ -12,6 +12,7 @@ import type { BuildingCandidate } from "./lib/candidate";
 import { nameSimilarity } from "./lib/locate";
 import { splitHints, type HintsFile } from "../src/domain/hints";
 import { applyPublishGate, type BundleMode } from "../src/domain/publish";
+import { isPublishableSponsor, type ReitSponsorsFile } from "../src/domain/reitSponsors";
 import type { Building, BuildingImage, Company, Evidence, Facility, PublicBundle, Relationship } from "../src/domain/types";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -398,6 +399,12 @@ rmSync(join(ROOT, "public/data/hints.json"), { force: true });
 const split = splitHints(hintsFile as HintsFile);
 write("public/data/hints/index.json", split.index);
 for (const [key, reg] of split.regions) write(`public/data/hints/r/${key}.json`, reg);
+
+// REIT の資産運用会社の株主構成（公式サイトの記載のまま。出典なし・範囲外の比率は配信しない）
+const sponsorsSrc = read<ReitSponsorsFile>("data/curated/reit-sponsors.json", { reits: {} });
+const sponsorsOut = Object.fromEntries(Object.entries(sponsorsSrc.reits).filter(([, s]) => isPublishableSponsor(s)));
+write("public/data/reit-sponsors.json", { note: sponsorsSrc.note, reits: sponsorsOut });
+console.log({ reit_sponsors: Object.keys(sponsorsOut).length, withheld: Object.keys(sponsorsSrc.reits).length - Object.keys(sponsorsOut).length });
 
 const real = bundle("real", "data/curated");
 const demo = bundle("demo", "data/demo");

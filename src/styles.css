@@ -865,3 +865,49 @@ button {
   margin-top: 4px;
   font-weight: 600;
 }
+
+/* REIT の資産運用会社の株主構成 */
+.sponsors {
+  margin-top: 10px;
+  display: grid;
+  gap: 10px;
+}
+.sponsors__item {
+  border: 1px solid var(--line, #ddd);
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+.sponsors__title {
+  font-size: 0.95rem;
+  margin: 0 0 6px;
+}
+.sponsors__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+.sponsors__list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 80px 4.5em;
+  align-items: center;
+  gap: 8px;
+}
+.sponsors__name {
+  overflow-wrap: anywhere;
+}
+.sponsors__bar {
+  height: 8px;
+  border-radius: 4px;
+  background: rgba(127, 127, 127, 0.2);
+  overflow: hidden;
+}
+.sponsors__bar span {
+  display: block;
+  height: 100%;
+  background: #e8833a;
+}
+.sponsors__pct {
+  text-align: right;
+}
