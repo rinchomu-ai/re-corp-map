@@ -1,19 +1,19 @@
 {
  "area": "長崎駅周辺（半径1.2km：大黒町・出島・浜町の一部）",
- "measured_at": "2026-11-09T11:40:05.905Z",
+ "measured_at": "2026-11-09T12:25:23.976Z",
  "all": {
   "buildings": 262,
-  "any": 25,
-  "operator_or_owner": 22,
+  "any": 28,
+  "operator_or_owner": 25,
   "general_contractor": 8,
-  "checked_unknown": 3
+  "checked_unknown": 8
  },
  "major": {
   "buildings": 36,
-  "any": 7,
-  "operator_or_owner": 7,
+  "any": 8,
+  "operator_or_owner": 8,
   "general_contractor": 3,
-  "checked_unknown": 1
+  "checked_unknown": 2
  },
  "rows": [
   {
@@ -153,7 +153,7 @@
   },
   {
    "cid": "way/376033176",
-   "name": null,
+   "name": "長崎交通産業ビル（長崎駅前バスターミナル）",
    "levels": 8,
    "height": null,
    "major": false,
@@ -161,7 +161,7 @@
    "lat": 32.75340402409741,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）：所有は公開資料で確認できず。地図の建物（大黒町、8階）の中にバスターミナル「長崎駅前」と県の消費生活センターの地点がある。国の資料では昭和38年竣工の区分所有ビルで、敷地は県有1,510㎡・民有730㎡（https://www1.mlit.go.jp:8088/sogoseisaku/kanminrenkei/content/001410982.pdf）。区分所有のため単独の所有者としては登録しない。建替え（組合施行の市街地再開発）が計画中"
   },
   {
    "cid": "way/489449542",
@@ -381,7 +381,7 @@
    "lat": 32.75491085650016,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）：所有は公開資料で確認できず。「長崎第一生命ビル 長崎市 所有」で検索したが確認できず"
   },
   {
    "cid": "way/523562703",
@@ -677,7 +677,7 @@
    "lat": 32.751599400845684,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）：所有は公開資料で確認できず。「KoKoRoビル 長崎市大黒町10-10」で検索。入居者の情報のみで所有・施工は確認できず"
   },
   {
    "cid": "way/604782781",
@@ -1031,19 +1031,23 @@
   },
   {
    "cid": "way/786477983",
-   "name": null,
+   "name": "長崎警察署",
    "levels": 7,
    "height": null,
    "major": false,
    "lng": 129.86815094947815,
    "lat": 32.754383016912854,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "長崎県"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）：施工は公開資料で確認できず。施工は「長崎警察署 新庁舎 大黒町 施工」で検索したが確認できず"
   },
   {
    "cid": "way/787401248",
-   "name": null,
+   "name": "THE GLOBAL VIEW 長崎",
    "levels": 14,
    "height": null,
    "major": true,
@@ -1051,7 +1055,7 @@
    "lat": 32.757437224878856,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）：運営は公開資料で確認できず。地図の建物（宝町、14階）の中にOSMの「GLOBAL VIEW 長崎」の地点がある。運営は「GLOBAL VIEW 長崎 ホテル 運営会社」「THE GLOBAL VIEW 長崎 宝町 会社概要 株式会社」で検索したが確認できず"
   },
   {
    "cid": "way/788068041",
@@ -1335,15 +1339,19 @@
   },
   {
    "cid": "way/255540494",
-   "name": null,
+   "name": "長崎県美術館",
    "levels": 3,
    "height": 22.209,
    "major": false,
    "lng": 129.87027525901794,
    "lat": 32.741939533306876,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "長崎県"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）：施工は公開資料で確認できず。施工は「長崎県美術館 施工会社」で検索したが確認できず"
   },
   {
    "cid": "way/376033142",
@@ -2383,15 +2391,19 @@
   },
   {
    "cid": "way/528426382",
-   "name": null,
+   "name": "アパホテル〈長崎駅南〉",
    "levels": 10,
    "height": null,
    "major": true,
    "lng": 129.87160563468933,
    "lat": 32.747398998641806,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "アパホテル"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）：施工は公開資料で確認できず。施工は「アパホテル長崎駅南 元船町 施工」で検索したが確認できず"
   },
   {
    "cid": "way/528426524",
@@ -2499,7 +2511,7 @@
    "lat": 32.745752170368824,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）：所有は公開資料で確認できず。「長崎県大波止ビル 所有 長崎県」で検索したが確認できず。建物内に県の長崎南バイパス建設事務所・長崎県住宅供給公社・交番の地点がある"
   },
   {
    "cid": "way/528429677",

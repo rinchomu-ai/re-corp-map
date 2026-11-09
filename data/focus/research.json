@@ -10645,6 +10645,99 @@
    "name": "日本放送協会 長崎放送局",
    "relations": [],
    "memo": "「NHK長崎放送局 新会館 施工」で検索したが確認できず"
+  },
+  "way/528426382": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アパホテル〈長崎駅南〉",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "アパホテル",
+     "source_url": "https://yado.knt.co.jp/st/S420101/",
+     "note": "地図の建物（元船町、10階）の中にOSMの「APA Nagasaki-Ekiminami」の地点がある。ホテルの所在地は元船町9-2"
+    }
+   ],
+   "memo": "施工は「アパホテル長崎駅南 元船町 施工」で検索したが確認できず"
+  },
+  "way/787401248": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "operator"
+   ],
+   "name": "THE GLOBAL VIEW 長崎",
+   "relations": [],
+   "memo": "地図の建物（宝町、14階）の中にOSMの「GLOBAL VIEW 長崎」の地点がある。運営は「GLOBAL VIEW 長崎 ホテル 運営会社」「THE GLOBAL VIEW 長崎 宝町 会社概要 株式会社」で検索したが確認できず"
+  },
+  "way/376033176": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "owner"
+   ],
+   "name": "長崎交通産業ビル（長崎駅前バスターミナル）",
+   "relations": [],
+   "memo": "地図の建物（大黒町、8階）の中にバスターミナル「長崎駅前」と県の消費生活センターの地点がある。国の資料では昭和38年竣工の区分所有ビルで、敷地は県有1,510㎡・民有730㎡（https://www1.mlit.go.jp:8088/sogoseisaku/kanminrenkei/content/001410982.pdf）。区分所有のため単独の所有者としては登録しない。建替え（組合施行の市街地再開発）が計画中"
+  },
+  "way/786477983": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "長崎警察署",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "長崎県",
+     "source_url": "https://www.city.nagasaki.lg.jp/uploaded/attachment/28159.pdf",
+     "note": "長崎県警察の警察署（令和2年3月竣工、長崎市の資料に記載）。地図の建物の中にOSMの「長崎警察署」の地点がある"
+    }
+   ],
+   "memo": "施工は「長崎警察署 新庁舎 大黒町 施工」で検索したが確認できず"
+  },
+  "way/255540494": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "長崎県美術館",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "長崎県",
+     "source_url": "https://www.museum.or.jp/museum/7204",
+     "note": "県立美術館（出島町2-1）。設計は日本設計・隈研吾"
+    }
+   ],
+   "memo": "施工は「長崎県美術館 施工会社」で検索したが確認できず"
+  },
+  "way/528429078": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "owner"
+   ],
+   "name": "長崎県大波止ビル",
+   "relations": [],
+   "memo": "「長崎県大波止ビル 所有 長崎県」で検索したが確認できず。建物内に県の長崎南バイパス建設事務所・長崎県住宅供給公社・交番の地点がある"
+  },
+  "way/523562700": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "owner"
+   ],
+   "name": "第一生命ビル",
+   "relations": [],
+   "memo": "「長崎第一生命ビル 長崎市 所有」で検索したが確認できず"
+  },
+  "way/603383824": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "owner"
+   ],
+   "name": "KoKoRoビル",
+   "relations": [],
+   "memo": "「KoKoRoビル 長崎市大黒町10-10」で検索。入居者の情報のみで所有・施工は確認できず"
   }
  }
 }
