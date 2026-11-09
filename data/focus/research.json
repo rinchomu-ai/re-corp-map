@@ -10493,6 +10493,158 @@
      "note": "地図の建物（大黒町、10階）の中にOSMの「APA Hotel Nagasaki Eki-mae」の地点がある。ホテルの所在地は大黒町2-1。施工は「アパホテル長崎駅前 施工」で検索したが確認できず"
     }
    ]
+  },
+  "way/786150261": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "Hilton Nagasaki",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "グラバーヒル",
+     "source_url": "https://www.careermap.jp/corporations/108888",
+     "note": "株式会社グラバーヒル（長崎市五島町3-25）、事業内容「ヒルトン長崎の運営」"
+    }
+   ],
+   "memo": "施工は「ヒルトン長崎 施工会社」で検索したが確認できず"
+  },
+  "way/194531599": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アミュプラザ長崎 本館",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "JR長崎シティ",
+     "source_url": "https://www.amu-n.co.jp/uploads/pdfs/amunagasaki/000002/000002/768b4144.pdf",
+     "note": "株式会社JR長崎シティ（アミュプラザ長崎）名義の2023年度営業概況報告。本館・新館を含む"
+    }
+   ],
+   "memo": "施工は「アミュプラザ長崎 施工 竣工 2000年」で検索したが確認できず"
+  },
+  "way/1419914451": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "AMU 長崎駅",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "JR長崎シティ",
+     "source_url": "https://forbesjapan.com/articles/detail/67678",
+     "note": "「アミュプラザ長崎 新館」の運営会社としてJR長崎シティを紹介"
+    }
+   ]
+  },
+  "way/999078939": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "出島メッセ長崎",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "長崎市",
+     "source_url": "https://www.congre.com/wp-content/uploads/2021/04/dejimanewsrelease0413.pdf",
+     "note": "長崎市のPFI事業として整備された施設"
+    },
+    {
+     "role": "operator",
+     "company": "ながさきMICE",
+     "source_url": "https://www.congre.com/wp-content/uploads/2021/04/dejimanewsrelease0413.pdf",
+     "note": "特別目的会社・指定管理者。施設整備から運営まで担う。運営担当はコングレ"
+    }
+   ]
+  },
+  "way/1205521638": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "スタジアムシティサウス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
+     "note": "長崎スタジアムシティ全体の施工者（竹中工務店・戸田建設・松尾建設）。商業施設（地上7階）は同施設の一棟。棟ごとの分担は不明"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
+     "note": "長崎スタジアムシティ全体の施工者の一社。棟ごとの分担は不明"
+    },
+    {
+     "role": "general_contractor",
+     "company": "松尾建設",
+     "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
+     "note": "長崎スタジアムシティ全体の施工者の一社。棟ごとの分担は不明"
+    },
+    {
+     "role": "developer",
+     "company": "ジャパネットホールディングス",
+     "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
+     "note": "建築主。開発はグループ会社のリージョナルクリエーション長崎"
+    },
+    {
+     "role": "operator",
+     "company": "リージョナルクリエーション長崎",
+     "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
+     "note": "長崎スタジアムシティを開発したジャパネットグループの会社（同誌の記述）"
+    }
+   ]
+  },
+  "relation/13487473": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor",
+    "owner"
+   ],
+   "name": "十八親和銀行 本店",
+   "relations": [],
+   "memo": "「十八親和銀行 本店 長崎 建物 施工」で検索したが確認できず。本店所在地（銅座町1-11）は確認できたが、建物の所有者を示す資料はない"
+  },
+  "way/561130215": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "長崎県庁",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "長崎県",
+     "source_url": "https://www.pref.nagasaki.lg.jp/shared/uploads/2014/03/1395981674.pdf",
+     "note": "長崎県の本庁舎（行政棟、地上8階、2017年11月竣工）。県が設計・工事を発注"
+    }
+   ],
+   "memo": "施工は「長崎県庁舎 新庁舎 施工 共同企業体」「長崎県庁舎 行政棟 建設工事 落札 JV」で検索。行政棟は1工区・2工区に分けて発注されたが、受注者名は確認できず"
+  },
+  "way/561130219": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "長崎県警察本部",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "長崎県",
+     "source_url": "https://www.pref.nagasaki.jp/shared/uploads/2013/05/1369101993.pdf",
+     "note": "県庁舎整備事業の一部として県が設計・工事を発注した警察本部庁舎"
+    }
+   ],
+   "memo": "施工は「長崎県警察本部庁舎 施工 建設工事」で検索したが確認できず。設計は山下設計・建友社設計・有馬建築設計事務所の共同企業体"
+  },
+  "way/253792428": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "日本放送協会 長崎放送局",
+   "relations": [],
+   "memo": "「NHK長崎放送局 新会館 施工」で検索したが確認できず"
   }
  }
 }
