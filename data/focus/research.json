@@ -2346,7 +2346,7 @@
    ]
   },
   "relation/2102189": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "owner"
    ],
@@ -2369,6 +2369,18 @@
      "company": "不動テトラ",
      "source_url": "https://www.kencorp.co.jp/housing/properties/127464/",
      "note": "共同企業体（当時は不動建設）"
+    },
+    {
+     "role": "developer",
+     "company": "三菱商事",
+     "source_url": "https://www.livable.co.jp/mansion/library/0000045893/",
+     "note": "分譲時の施主（三菱商事・東京建物）。現在の所有者（区分所有者）ではない"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://www.livable.co.jp/mansion/library/0000045893/",
+     "note": "分譲時の施主（三菱商事・東京建物）。現在の所有者（区分所有者）ではない"
     }
    ]
   },
@@ -5829,7 +5841,7 @@
    ]
   },
   "way/215700214": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [],
    "name": "御殿山トラストコート",
    "relations": [
@@ -5850,6 +5862,18 @@
      "company": "大成建設",
      "source_url": "https://www.toshi-estate.com/towerlist/gotenyama_trust_court_2483",
      "note": "JV"
+    },
+    {
+     "role": "owner",
+     "company": "森トラスト",
+     "source_url": "https://www.mori-trust.co.jp/assets/media/20131024.pdf",
+     "note": "森トラストが所有する御殿山トラストシティ（自社開発、1990年竣工）の高級賃貸住宅棟（地上25階、北品川4-7-37）"
+    },
+    {
+     "role": "developer",
+     "company": "森トラスト",
+     "source_url": "https://www.mori-trust.co.jp/assets/media/20131024.pdf",
+     "note": "自社開発の複合施設として1990年に誕生"
     }
    ]
   },
@@ -5875,11 +5899,12 @@
   "way/166682671": {
    "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "品川センタービルディング",
    "relations": [],
-   "memo": "再調査（2026-11-09）：「品川センタービル 港南 施工」で検索したが確認できず"
+   "memo": "再調査（2026-11-09）：「品川センタービル 港南 施工」で検索したが確認できず。「品川センタービル 港区高輪 所有者」でも検索したが確認できず"
   },
   "way/162656845": {
    "checked_at": "2026-11-08",
@@ -8255,7 +8280,7 @@
    "memo": "京急線の連続立体交差事業に伴い解体済み（2025年）"
   },
   "way/567610333": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [],
    "name": "AXAS品川",
    "relations": [
@@ -8264,11 +8289,17 @@
      "company": "冨士工",
      "source_url": "https://mansion-investment.jp/case/%E3%82%A2%E3%82%AF%E3%82%B5%E3%82%B9%E5%93%81%E5%B7%9D/",
      "note": "北品川1丁目の12階建て（出典はこの1件のみ）"
+    },
+    {
+     "role": "developer",
+     "company": "アセットリード",
+     "source_url": "https://www.e-mansion.co.jp/bbs/thread/459090/",
+     "note": "売主（北品川1-24-13、2007年1月竣工、11階）。現在の所有者ではない"
     }
    ]
   },
   "way/567614917": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [],
    "name": "ガリシア品川",
    "relations": [
@@ -8277,6 +8308,12 @@
      "company": "伊佐建設",
      "source_url": "https://isa-const.jp/performance/105/",
      "note": "伊佐建設の施工実績。2014年竣工（多田建設とする資料もあり）"
+    },
+    {
+     "role": "developer",
+     "company": "BRI",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0188702/",
+     "note": "分譲会社（北品川1丁目、2014年2月築、10階）。現在の所有者ではない"
     }
    ]
   },
@@ -10249,6 +10286,213 @@
     }
    ],
    "memo": "「東急ステイ西新宿 施工」で検索"
+  },
+  "way/1205521639": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "スタジアムシティホテル長崎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
+     "note": "長崎スタジアムシティ全体の施工者（竹中工務店・戸田建設・松尾建設）。ホテル（地上14階）は同施設の一棟。棟ごとの分担は不明"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
+     "note": "長崎スタジアムシティ全体の施工者の一社。棟ごとの分担は不明"
+    },
+    {
+     "role": "general_contractor",
+     "company": "松尾建設",
+     "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
+     "note": "長崎スタジアムシティ全体の施工者の一社。棟ごとの分担は不明"
+    },
+    {
+     "role": "developer",
+     "company": "ジャパネットホールディングス",
+     "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
+     "note": "建築主。開発はグループ会社のリージョナルクリエーション長崎"
+    },
+    {
+     "role": "operator",
+     "company": "リージョナルクリエーション長崎",
+     "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
+     "note": "長崎スタジアムシティを開発したジャパネットグループの会社（同誌の記述）"
+    }
+   ]
+  },
+  "way/1205521637": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "スタジアムシティノース",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
+     "note": "長崎スタジアムシティ全体の施工者（竹中工務店・戸田建設・松尾建設）。オフィス棟（地上12階）は同施設の一棟。棟ごとの分担は不明"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
+     "note": "長崎スタジアムシティ全体の施工者の一社。棟ごとの分担は不明"
+    },
+    {
+     "role": "general_contractor",
+     "company": "松尾建設",
+     "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
+     "note": "長崎スタジアムシティ全体の施工者の一社。棟ごとの分担は不明"
+    },
+    {
+     "role": "developer",
+     "company": "ジャパネットホールディングス",
+     "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
+     "note": "建築主。開発はグループ会社のリージョナルクリエーション長崎"
+    },
+    {
+     "role": "operator",
+     "company": "リージョナルクリエーション長崎",
+     "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
+     "note": "長崎スタジアムシティを開発したジャパネットグループの会社（同誌の記述）"
+    }
+   ]
+  },
+  "way/1246744282": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "長崎マリオット・ホテル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/news/detail/news20241114_2.html",
+     "note": "JR長崎駅ビル（地上13階）を大林組が設計施工。ホテルは同駅ビルの1階と7〜13階"
+    },
+    {
+     "role": "developer",
+     "company": "九州旅客鉄道",
+     "source_url": "https://www.sbbit.jp/article/refers/76137",
+     "note": "JR九州が新長崎駅ビル（JR長崎駅ビル）にホテルを開業すると発表（2021年12月）"
+    },
+    {
+     "role": "operator",
+     "company": "JR九州ホテルズアンドリゾーツ",
+     "source_url": "https://www.jrkyushu.co.jp/news/__icsFiles/afieldfile/2025/12/16/20251216_Nagasaki_Marriott_Hotel_2nd_Anniversary_Thanksgiving_Festival.pdf",
+     "note": "開業2周年の発表元。ブランドはマリオット"
+    }
+   ]
+  },
+  "way/194531598": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "ホテルニュー長崎",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "プレミア・ニュー長崎",
+     "source_url": "https://www.pref.nagasaki.jp/shared/uploads/2025/03/1742896111.pdf",
+     "note": "長崎県のインターンシップ資料に企業名「株式会社プレミア・ニュー長崎」、所在地 大黒町14番5号として掲載。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/717612132": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ダイアパレス長崎ステーションプラザ",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ダイア建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/392593",
+     "note": "分譲時の分譲会社（御船蔵町16-43、1993年7月築、16階）。現在の所有者・管理会社ではない"
+    }
+   ],
+   "memo": "施工は「ダイアパレス長崎ステーションプラザ 施工会社」で検索、物件ページにも記載なし"
+  },
+  "way/528438810": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "ドエル五島町",
+   "relations": [],
+   "memo": "「ドエル五島町 施工会社」「長崎 五島町 ドエル マンション 施工」で検索したが確認できず"
+  },
+  "way/549397906": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "長崎市役所",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "長崎市",
+     "source_url": "https://www.city.nagasaki.lg.jp/uploaded/attachment/67518.pdf",
+     "note": "長崎市の本庁舎（新市庁舎、地上19階）"
+    }
+   ],
+   "memo": "施工は「長崎市役所 新庁舎 施工会社」「長崎市新庁舎建設工事 共同企業体 落札」「長崎市新庁舎 竣工 施工者 設計者 建築概要」「長崎市新市庁舎建設工事 請負契約の締結 議案」「長崎市役所 新庁舎 ゼネコン JV 着工」で検索したが確認できず"
+  },
+  "way/216963115": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor",
+    "owner"
+   ],
+   "name": "前川ビル",
+   "relations": [],
+   "memo": "旧「アベニュー高輪前川ビル」（高輪三丁目）は東京建物が建て替え、2026年に地上10階の「Ave.Takanawa」として開業（https://www.watch.impress.co.jp/docs/news/2088878.html）。地図の建物（14階）は建替え前のものとみられ、建物の範囲が違うため関係は登録していない。施工は「前川ビル 高輪 港区 施工」で検索"
+  },
+  "way/215743252": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor",
+    "owner"
+   ],
+   "name": "グレイス高輪ビル",
+   "relations": [],
+   "memo": "「グレイス高輪ビル 施工」「グレイス高輪 港区高輪2-14-17 所有 会社」で検索したが確認できず（賃貸募集ページのみ）"
+  },
+  "way/215743295": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "owner"
+   ],
+   "name": "高輪明光ビル",
+   "relations": [],
+   "memo": "「高輪明光ビル 所有」で検索したが確認できず（高輪2-15-19、1987年竣工、賃貸募集ページのみ）"
+  },
+  "way/481660999": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "owner"
+   ],
+   "name": "都公社東品川一丁目アパート７号棟",
+   "relations": [],
+   "memo": "「公社東品川一丁目アパート 7号棟」で検索。都営東品川一丁目アパート（東品川1-8、1979年）の資料はあるが、公社住宅か都営住宅かを確かめられず未登録"
+  },
+  "way/489449542": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アパホテル〈長崎駅前〉",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "アパホテル",
+     "source_url": "https://yado.knt.co.jp/st/S420102/",
+     "note": "地図の建物（大黒町、10階）の中にOSMの「APA Hotel Nagasaki Eki-mae」の地点がある。ホテルの所在地は大黒町2-1。施工は「アパホテル長崎駅前 施工」で検索したが確認できず"
+    }
+   ]
   }
  }
 }

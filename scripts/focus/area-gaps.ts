@@ -23,6 +23,7 @@ export const AREAS: Record<string, { label: string; center: [number, number]; ra
   shibuya: { label: "渋谷駅周辺（半径1km）", center: [139.7016, 35.658], radiusKm: 1.0 },
   shinjuku: { label: "西新宿・新宿駅周辺（半径1.2km）", center: [139.6935, 35.6905], radiusKm: 1.2 },
   shinagawa: { label: "品川駅周辺（半径1km：港南・高輪）", center: [139.7395, 35.6290], radiusKm: 1.0 },
+  nagasaki: { label: "長崎駅周辺（半径1.2km：大黒町・出島・浜町の一部）", center: [129.8697, 32.7503], radiusKm: 1.2 },
 };
 const areaKey = process.argv.find((a) => a.startsWith("--area="))?.split("=")[1] ?? "tokyo-station";
 const area = AREAS[areaKey];
