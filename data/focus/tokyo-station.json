@@ -1,19 +1,19 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-09T09:21:50.637Z",
+ "measured_at": "2026-11-09T09:27:17.691Z",
  "all": {
   "buildings": 857,
-  "any": 200,
-  "operator_or_owner": 188,
-  "general_contractor": 155,
-  "checked_unknown": 20
+  "any": 202,
+  "operator_or_owner": 190,
+  "general_contractor": 156,
+  "checked_unknown": 21
  },
  "major": {
   "buildings": 194,
-  "any": 132,
-  "operator_or_owner": 126,
-  "general_contractor": 121,
-  "checked_unknown": 20
+  "any": 134,
+  "operator_or_owner": 128,
+  "general_contractor": 122,
+  "checked_unknown": 21
  },
  "rows": [
   {
@@ -1200,7 +1200,7 @@
    "lat": 35.687792517024405,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）：施工は公開資料で確認できず。「NTTコミュニケーションズ大手町ビル 別館 施工」で検索。施工を大林組とする資料と鹿島建設とする資料があり食い違うため記録しない"
   },
   {
    "cid": "way/145397121",
@@ -6111,9 +6111,16 @@
    "major": true,
    "lng": 139.77304458618164,
    "lat": 35.679709831098805,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "owner": [
+     "日誠不動産"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）。「ディーアイシービル 日本橋 DIC 所有 施工」で検索。地図の位置（日本橋三丁目20）とDIC本社の住所（日本橋3-7-20）が一致"
   },
   {
    "cid": "way/187643743",
@@ -8433,9 +8440,13 @@
    "major": true,
    "lng": 139.77268517017365,
    "lat": 35.68219790413415,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "加藤ビルディング"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）：施工は公開資料で確認できず。「日本橋加藤ビルディング 施工者」で検索。位置（日本橋二丁目14）が日本橋2-1-14と一致。2025年1〜3月の工事の看板に施工者 大成建設とあるが、工期2か月で改修とみられるため新築時の施工会社としては採用しない"
   },
   {
    "cid": "way/187797913",

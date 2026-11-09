@@ -1,19 +1,19 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-09T09:21:54.667Z",
+ "measured_at": "2026-11-09T09:27:21.631Z",
  "all": {
   "buildings": 1742,
-  "any": 145,
-  "operator_or_owner": 130,
-  "general_contractor": 96,
-  "checked_unknown": 16
+  "any": 147,
+  "operator_or_owner": 131,
+  "general_contractor": 97,
+  "checked_unknown": 17
  },
  "major": {
   "buildings": 316,
-  "any": 108,
-  "operator_or_owner": 97,
-  "general_contractor": 87,
-  "checked_unknown": 16
+  "any": 110,
+  "operator_or_owner": 98,
+  "general_contractor": 88,
+  "checked_unknown": 17
  },
  "rows": [
   {
@@ -8042,9 +8042,14 @@
    "major": true,
    "lng": 139.7024917602539,
    "lat": 35.6573747044314,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "東急建設",
+     "大林組"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）。「渋谷ストリームホール 施工」で検索"
   },
   {
    "cid": "way/627697957",
@@ -17229,7 +17234,7 @@
    "lat": 35.658050297460996,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）：施工・所有は公開資料で確認できず。「HAKKA BLD 渋谷 施工」で検索。2003年にアパレル会社HAKKAの本社へ改修（改修の施工は前田建設、ms4dの実績ページ）。新築時の施工会社と所有者は確認できず"
   },
   {
    "cid": "way/141293621",
@@ -18987,9 +18992,16 @@
    "major": true,
    "lng": 139.70368802547455,
    "lat": 35.65473765759304,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "リアルゲイト"
+    ],
+    "developer": [
+     "東急"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）：施工は公開資料で確認できず。「PORTAL Apartment & Art POINT 渋谷 施工」で検索。1981年8月竣工時の施工会社は確認できず"
   },
   {
    "cid": "way/121680672",

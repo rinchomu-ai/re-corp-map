@@ -9956,6 +9956,299 @@
    "name": "ミツワバイナリー",
    "relations": [],
    "memo": "再調査（2026-11-09）：「ミツワバイナリー 西新宿 施工」で検索したが確認できず"
+  },
+  "way/89877420": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "東京都庁舎 第二本庁舎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E8%88%8E",
+     "note": "JV（鹿島建設・大林組・西松建設・住友建設・巴組鐵工所・石原建設・白石建設・新建設工業・京王建設・工新建設）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E8%88%8E",
+     "note": "第二本庁舎のJV構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E8%88%8E",
+     "note": "第二本庁舎のJV構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "住友建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E8%88%8E",
+     "note": "第二本庁舎のJV構成会社（現・三井住友建設）"
+    },
+    {
+     "role": "owner",
+     "company": "東京都",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E8%88%8E",
+     "note": "建築主・管理運営は東京都"
+    }
+   ],
+   "memo": "「東京都庁 第二本庁舎 施工」で検索。地上34階・地下3階、1991年竣工"
+  },
+  "way/89878322": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "東京都議会議事堂",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E8%88%8E",
+     "note": "JV（熊谷組・戸田建設・東急建設・錢高組・藤木工務店・日東建設・四谷建工・大和建設）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E8%88%8E",
+     "note": "議事堂のJV構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E8%88%8E",
+     "note": "議事堂のJV構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/01-07.html",
+     "note": "錢高組の施工実績。SRC造・地下1階地上7階、1991年3月完成"
+    },
+    {
+     "role": "owner",
+     "company": "東京都",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E8%88%8E",
+     "note": "建築主・管理運営は東京都"
+    }
+   ],
+   "memo": "「東京都議会議事堂 施工」で検索"
+  },
+  "way/137189965": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "小田急明治安田生命ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "明治安田生命保険",
+     "source_url": "https://www.kensetsu-databank.co.jp/kaitai-tokyo/osirase/detail.php?id=70020953",
+     "note": "地上部解体工事（2024年6月〜2025年7月、施工は竹中工務店）の発注者。跡地は「(仮称)明治安田西新宿ビル建替工事」"
+    }
+   ],
+   "memo": "「小田急明治安田生命ビル 施工」で検索。1975年竣工時の施工会社は確認できず。地上部は解体済みの可能性あり"
+  },
+  "way/153133394": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新宿テアトルビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京テアトル",
+     "source_url": "https://www.theatres.co.jp/company/history/",
+     "note": "東京テアトルの沿革に1968年「新宿テアトルビル」竣工・不動産賃貸事業を開始とある（現在の所有は未確認）"
+    }
+   ],
+   "memo": "「新宿テアトルビル 東京テアトル 所有 竣工」で検索"
+  },
+  "way/623977152": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "渋谷ストリームホール",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%A0",
+     "note": "渋谷駅南街区プロジェクト新築工事共同企業体（東急建設・大林組）。ホールは渋谷ストリームのA棟（地上7階）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%A0",
+     "note": "同上のJV構成会社"
+    }
+   ],
+   "memo": "「渋谷ストリームホール 施工」で検索"
+  },
+  "way/313815246": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "大展望台",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/20900151959.html",
+     "note": "東京タワーの一部（大展望台、高さ130m）。1958年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "TOKYO TOWER",
+     "source_url": "https://www.takenaka.co.jp/solution/asset/project/07/",
+     "note": "旧 日本電波塔"
+    }
+   ],
+   "memo": "東京タワー本体と同じ位置（芝公園4丁目）にある展望台部分"
+  },
+  "way/313815247": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "特別展望台",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/20900151959.html",
+     "note": "東京タワーの一部（特別展望台、高さ246m）。1958年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "TOKYO TOWER",
+     "source_url": "https://www.takenaka.co.jp/solution/asset/project/07/",
+     "note": "旧 日本電波塔"
+    }
+   ],
+   "memo": "東京タワー本体と同じ位置（芝公園4丁目）にある展望台部分"
+  },
+  "way/147835636": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ATT EAST",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=13010",
+     "note": "旧ATT新館。1992年7月竣工・地上13階。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://skyscraperclub.com/?p=13010",
+     "note": "建築主（設計は森ビル設計研究所）"
+    }
+   ],
+   "memo": "「ATT EAST 赤坂 施工」で検索。2024年に東京ワールドゲート赤坂の一部としてATT新館から改称"
+  },
+  "way/120105801": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "PORTAL Aparmetment & Art POINT",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "リアルゲイト",
+     "source_url": "https://realgate.jp/works/portalpoint-and-artpoint/",
+     "note": "貸主（マスターリース・プロパティマネジメント）。2017年11月にリノベーション"
+    },
+    {
+     "role": "developer",
+     "company": "東急",
+     "source_url": "https://realgate.jp/works/portalpoint-and-artpoint/",
+     "note": "リノベーションのクライアント（所有の明記はない）"
+    }
+   ],
+   "memo": "「PORTAL Apartment & Art POINT 渋谷 施工」で検索。1981年8月竣工時の施工会社は確認できず"
+  },
+  "way/141293584": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor",
+    "owner"
+   ],
+   "name": "HAKKABLD.",
+   "relations": [],
+   "memo": "「HAKKA BLD 渋谷 施工」で検索。2003年にアパレル会社HAKKAの本社へ改修（改修の施工は前田建設、ms4dの実績ページ）。新築時の施工会社と所有者は確認できず"
+  },
+  "way/187643740": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "ディーアイシービル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.nikkenren.com/kenchiku/sb/pdf/332/03-040.pdf",
+     "note": "日建連のサステナブル建築事例。2015年竣工、地下4階・地上12階（地図の階数10とは違う）"
+    },
+    {
+     "role": "owner",
+     "company": "日誠不動産",
+     "source_url": "https://www.dic-global.com/ja/news/2015/other/20190809162556.html",
+     "note": "DIC本社移転のお知らせに「ディーアイシービル、所有者：日誠不動産株式会社」"
+    }
+   ],
+   "memo": "「ディーアイシービル 日本橋 DIC 所有 施工」で検索。地図の位置（日本橋三丁目20）とDIC本社の住所（日本橋3-7-20）が一致"
+  },
+  "way/187797910": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "加藤ビルディング",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "加藤ビルディング",
+     "source_url": "http://www.tatemonokiroku.com/2016/09/blog-post_680.html",
+     "note": "建築主。1994年12月竣工・地上10階、設計・管理は野村不動産"
+    }
+   ],
+   "memo": "「日本橋加藤ビルディング 施工者」で検索。位置（日本橋二丁目14）が日本橋2-1-14と一致。2025年1〜3月の工事の看板に施工者 大成建設とあるが、工期2か月で改修とみられるため新築時の施工会社としては採用しない"
+  },
+  "way/145397120": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "NTTコミュニケーションズ大手町ビル別館",
+   "relations": [],
+   "memo": "「NTTコミュニケーションズ大手町ビル 別館 施工」で検索。施工を大林組とする資料と鹿島建設とする資料があり食い違うため記録しない"
+  },
+  "way/151690947": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor",
+    "owner"
+   ],
+   "name": "全理連ビル",
+   "relations": [],
+   "memo": "「全理連ビル 代々木 施工」で検索。全国理容生活衛生同業組合連合会がビル案内を公開し建て替えを協議しているが、所有の明記はない"
+  },
+  "way/199584126": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "東急ステイ西新宿",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東急リゾーツ&ステイ",
+     "source_url": "https://travel.watch.impress.co.jp/docs/news/1546567.html",
+     "note": "2024年3月の全面リニューアルを運営会社として発表"
+    }
+   ],
+   "memo": "「東急ステイ西新宿 施工」で検索"
   }
  }
 }

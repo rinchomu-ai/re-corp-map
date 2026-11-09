@@ -1,18 +1,18 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-09T09:21:52.641Z",
+ "measured_at": "2026-11-09T09:27:19.642Z",
  "all": {
   "buildings": 1362,
-  "any": 208,
-  "operator_or_owner": 191,
-  "general_contractor": 147,
+  "any": 211,
+  "operator_or_owner": 194,
+  "general_contractor": 150,
   "checked_unknown": 9
  },
  "major": {
   "buildings": 218,
-  "any": 138,
-  "operator_or_owner": 127,
-  "general_contractor": 124,
+  "any": 141,
+  "operator_or_owner": 130,
+  "general_contractor": 127,
   "checked_unknown": 9
  },
  "rows": [
@@ -3417,9 +3417,16 @@
    "major": true,
    "lng": 139.74097073078156,
    "lat": 35.670044391115965,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "鹿島建設"
+    ],
+    "developer": [
+     "森ビル"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）：所有は公開資料で確認できず。「ATT EAST 赤坂 施工」で検索。2024年に東京ワールドゲート赤坂の一部としてATT新館から改称"
   },
   {
    "cid": "way/147835640",
@@ -9135,9 +9142,16 @@
    "major": true,
    "lng": 139.74545001983643,
    "lat": 35.65842949878623,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "TOKYO TOWER"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）。東京タワー本体と同じ位置（芝公園4丁目）にある展望台部分"
   },
   {
    "cid": "way/313815247",
@@ -9147,9 +9161,16 @@
    "major": true,
    "lng": 139.74546611309052,
    "lat": 35.65853410573149,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "owner": [
+     "TOKYO TOWER"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-09）。東京タワー本体と同じ位置（芝公園4丁目）にある展望台部分"
   },
   {
    "cid": "way/350095250",
