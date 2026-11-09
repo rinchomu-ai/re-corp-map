@@ -17,13 +17,14 @@ import type { HintsFile } from "../../src/domain/hints";
 
 const ROOT = join(import.meta.dirname, "..", "..");
 const TILES = process.env.NATIONAL_TILES_FILE ?? join(ROOT, "../re-corp-map-work/out/japan-buildings.pmtiles");
-export const AREAS: Record<string, { label: string; center: [number, number]; radiusKm: number; boundary?: string }> = {
+export const AREAS: Record<string, { label: string; center: [number, number]; radiusKm: number; boundary?: string; rowsMinLevels?: number }> = {
   "tokyo-station": { label: "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）", center: [139.7671, 35.6812], radiusKm: 1.0 },
   "roppongi-toranomon": { label: "六本木・虎ノ門（半径1.2km）", center: [139.7425, 35.6640], radiusKm: 1.2 },
   shibuya: { label: "渋谷駅周辺（半径1km）", center: [139.7016, 35.658], radiusKm: 1.0 },
   shinjuku: { label: "西新宿・新宿駅周辺（半径1.2km）", center: [139.6935, 35.6905], radiusKm: 1.2 },
   shinagawa: { label: "品川駅周辺（半径1km：港南・高輪）", center: [139.7395, 35.6290], radiusKm: 1.0 },
   // 市全域：data/focus/boundaries/<name>.geojson（OSMの行政界）の内側だけを数える。radiusKm は境界を覆う範囲の目安
+  tokyo: { label: "東京都全域（島しょ部を除く、OSMの行政界）", center: [139.42, 35.69], radiusKm: 48, boundary: "tokyo", rowsMinLevels: 5 },
   numazu: { label: "沼津市全域（OSMの行政界）", center: [138.7797, 35.0712], radiusKm: 17, boundary: "numazu" },
   nagasaki: { label: "長崎駅周辺（半径1.2km：大黒町・出島・浜町の一部）", center: [129.8697, 32.7503], radiusKm: 1.2 },
 };
@@ -114,7 +115,10 @@ const stat = (list: Row[]) => ({
 });
 const summary = { area: area.label, measured_at: new Date().toISOString(), all: stat(rows), major: stat(major) };
 mkdirSync(join(ROOT, "data/focus"), { recursive: true });
-writeFileSync(join(ROOT, `data/focus/${areaKey}.json`), JSON.stringify({ ...summary, rows }, null, 1) + "\n");
+// 広域（東京都全域など）は件数が多くファイルが大きくなるため、保存する行を一定の階数以上に絞る（集計は全件）
+const minL = area.rowsMinLevels;
+const savedRows = minL ? rows.filter((r) => (r.levels ?? 0) >= minL || r.major || Object.keys(r.roles).length > 0 || r.note) : rows;
+writeFileSync(join(ROOT, `data/focus/${areaKey}.json`), (minL ? JSON.stringify({ ...summary, rows_saved: savedRows.length, rows: savedRows }) : JSON.stringify({ ...summary, rows }, null, 1)) + "\n");
 
 const pct = (a: number, b: number) => (b ? `${Math.round((a / b) * 1000) / 10}%` : "-");
 const L: string[] = [];
