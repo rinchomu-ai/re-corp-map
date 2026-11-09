@@ -1,19 +1,19 @@
 {
  "area": "品川駅周辺（半径1km：港南・高輪）",
- "measured_at": "2026-11-08T15:38:50.380Z",
+ "measured_at": "2026-11-09T09:21:58.688Z",
  "all": {
   "buildings": 507,
-  "any": 83,
-  "operator_or_owner": 73,
-  "general_contractor": 52,
-  "checked_unknown": 2
+  "any": 84,
+  "operator_or_owner": 74,
+  "general_contractor": 53,
+  "checked_unknown": 1
  },
  "major": {
   "buildings": 90,
-  "any": 60,
-  "operator_or_owner": 52,
-  "general_contractor": 48,
-  "checked_unknown": 2
+  "any": 61,
+  "operator_or_owner": 53,
+  "general_contractor": 49,
+  "checked_unknown": 1
  },
  "rows": [
   {
@@ -1959,7 +1959,7 @@
    "lat": 35.63069074890115,
    "roles": {},
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
+   "note": "調査済み（2026-11-09）：施工は公開資料で確認できず。再調査（2026-11-09）：「品川センタービル 港南 施工」で検索したが確認できず"
   },
   {
    "cid": "way/166682673",
@@ -3803,9 +3803,17 @@
    "major": true,
    "lng": 139.73825633525848,
    "lat": 35.635268763796084,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "新日本建設"
+    ],
+    "developer": [
+     "メトリス",
+     "アパホーム"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
+   "note": "調査済み（2026-11-09）。再調査（2026-11-09）：「レグノプレミア高輪 施工」で検索"
   },
   {
    "cid": "way/215743291",

@@ -937,14 +937,30 @@
    ]
   },
   "way/149142986": {
-   "checked_at": "2026-11-08",
-   "unknown": [
-    "owner",
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-09",
+   "unknown": [],
    "name": "パイロット阪急阪神グリーンビル",
-   "relations": [],
-   "memo": "検索1回で確認できず"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://arch.toda.co.jp/works/works.php?seq=63",
+     "note": "戸田建設の作品紹介。設計も同社"
+    },
+    {
+     "role": "owner",
+     "company": "パイロットコーポレーション",
+     "source_url": "https://www.pilot.co.jp/press_release/2019/05/07/post_52.html",
+     "note": "本社移転のお知らせ。当社持分はB1・1階エントランス・2〜6階（区分所有）"
+    },
+    {
+     "role": "developer",
+     "company": "阪神電気鉄道",
+     "source_url": "https://www.hanshin.co.jp/company/press/detail/1755",
+     "note": "京橋2丁目6番地街区の再開発（共同事業）"
+    }
+   ],
+   "memo": "再調査（2026-11-09）：「建物名 施工」「建物名 所有者」で検索"
   },
   "way/187797427": {
    "checked_at": "2026-11-08",
@@ -3168,13 +3184,14 @@
    ]
   },
   "way/148441387": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor",
     "owner"
    ],
    "name": "FORUM赤坂",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「FORUM赤坂 施工」で検索したが確認できず"
   },
   "way/148817937": {
    "checked_at": "2026-11-08",
@@ -3502,13 +3519,14 @@
    ]
   },
   "way/136609018": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor",
     "owner"
    ],
    "name": "スクエア渋谷",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「スクエア渋谷 ビル 道玄坂 施工」（道玄坂1丁目の渋谷スクエアA・Bは位置が違う）で検索したが確認できず"
   },
   "way/136396070": {
    "checked_at": "2026-11-08",
@@ -3732,14 +3750,36 @@
    ]
   },
   "way/140483962": {
-   "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor",
-    "owner"
-   ],
+   "checked_at": "2026-11-09",
+   "unknown": [],
    "name": "トランス・コスモス（地図上の名前）",
-   "memo": "住友不動産渋谷ファーストタワー（25階）とは階数・位置が違うため別の建物",
-   "relations": []
+   "memo": "住友不動産渋谷ファーストタワー（25階）とは階数・位置が違うため別の建物。再調査（2026-11-09）：地図の名前「トランス・コスモス」は旧入居社（2021年に退去）。渋谷3-25-18・地上14階で位置と階数が合うため、NBF渋谷ガーデンフロントと判断（位置から判断）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_27.html",
+     "note": "大林組の施工実績「渋谷ガーデンフロント」。三井不動産の竣工発表でも施工は大林組、設計は日建設計"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2003/0919/",
+     "note": "竣工発表。プロジェクトマネジメントを担当（住友生命との共同事業）"
+    },
+    {
+     "role": "developer",
+     "company": "住友生命保険",
+     "source_url": "https://bb-building.net/tokyo/deta/572.html",
+     "note": "建築主「住友生命保険・三井不動産」"
+    },
+    {
+     "role": "owner",
+     "company": "日本ビルファンド投資法人",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2003/1211/",
+     "note": "共有持分の売却合意（持分を段階的に取得）。現名称はNBF渋谷ガーデンフロント"
+    }
+   ]
   },
   "way/96373166": {
    "checked_at": "2026-11-08",
@@ -4273,13 +4313,14 @@
    ]
   },
   "way/157671402": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor",
     "owner"
    ],
    "name": "ウエストゲート新宿ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「ウエストゲート新宿ビル 施工」で検索したが確認できず"
   },
   "way/158204756": {
    "checked_at": "2026-11-08",
@@ -4987,12 +5028,20 @@
    ]
   },
   "way/584176441": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "ドミール北新宿Ⅱ",
-   "relations": []
+   "relations": [
+    {
+     "role": "operator",
+     "company": "共立メンテナンス",
+     "source_url": "https://www.domeal.jp/build-3308191/",
+     "note": "共立メンテナンスの賃貸マンション「ドミール」のサイト。北新宿1丁目6-1・12階建・2008年9月で一致"
+    }
+   ],
+   "memo": "再調査（2026-11-09）：「ドミール北新宿Ⅱ 施工会社」で検索。施工会社は掲載なし"
   },
   "relation/2114146": {
    "checked_at": "2026-11-08",
@@ -5296,13 +5345,14 @@
    "relations": []
   },
   "way/138524343": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor",
     "owner"
    ],
    "name": "新宿東京海上日動ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「新宿東京海上日動ビル 西新宿 竣工 施工」で検索したが確認できず"
   },
   "way/151690854": {
    "checked_at": "2026-11-08",
@@ -5356,29 +5406,36 @@
    ]
   },
   "way/851686865": {
-   "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-09",
+   "unknown": [],
    "name": "ラ・ヴィスタ西新宿",
-   "memo": "白石建設の施工例一覧に掲載があるが、施工の記載は確認できず",
-   "relations": []
+   "memo": "白石建設の施工例一覧に掲載があるが、施工の記載は確認できず。再調査（2026-11-09）：「ラ・ヴィスタ西新宿 施工 白石建設」で検索",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "白石建設",
+     "source_url": "https://www.shiraishi-ken.co.jp/work_30.html",
+     "note": "白石建設の建築作品（実績）一覧に掲載。2008年1月竣工・S造12階で一致。ページに「施工」の語の明記はなく、設計監理はアールアンドディ新建築都市研究所"
+    }
+   ]
   },
   "way/851946623": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "ビルトモア西新宿",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「ビルトモア西新宿 施工会社」で検索したが確認できず"
   },
   "way/851946626": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "ハイム三共西新宿",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「ハイム三共西新宿 施工会社」で検索したが確認できず"
   },
   "way/141103466": {
    "checked_at": "2026-11-08",
@@ -5816,12 +5873,13 @@
    ]
   },
   "way/166682671": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "品川センタービルディング",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「品川センタービル 港南 施工」で検索したが確認できず"
   },
   "way/162656845": {
    "checked_at": "2026-11-08",
@@ -6605,12 +6663,13 @@
    ]
   },
   "way/120105796": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "渋谷東京海上日動ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「渋谷東京海上日動ビル 施工」で検索したが確認できず"
   },
   "way/140641774": {
    "checked_at": "2026-11-08",
@@ -7208,12 +7267,13 @@
    ]
   },
   "way/187797516": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "モーニングサイド銀座",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「モーニングサイドギンザ 施工」で検索したが確認できず"
   },
   "way/1234173067": {
    "checked_at": "2026-11-08",
@@ -7254,12 +7314,14 @@
    ]
   },
   "way/187643675": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer"
    ],
    "name": "エグゼトゥール日本橋",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「エグゼトゥール日本橋 施工会社」「エグゼトゥール日本橋 分譲 売主」、建物記録サイトに絞った検索で検索したが確認できず"
   },
   "way/1178732426": {
    "checked_at": "2026-11-08",
@@ -7350,12 +7412,14 @@
    ]
   },
   "way/187600863": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "日本橋HYビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「日本橋HYビル 所有」、建物記録サイトに絞った検索（旧称 和孝江戸橋ビル）で検索したが確認できず"
   },
   "way/690916392": {
    "checked_at": "2026-11-08",
@@ -7402,12 +7466,14 @@
    ]
   },
   "way/297862804": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "カクトビル宝町",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「カクトビル宝町 所有」、旧名で「TODA BUILDING 宝町 戸田建設 竣工」（京橋の別のTODA BUILDINGしか出ない）で検索したが確認できず"
   },
   "way/103509438": {
    "checked_at": "2026-11-08",
@@ -7430,68 +7496,80 @@
    "memo": "地図上の「伊東屋」2棟のうち中央通り側をG.Itoyaと判断"
   },
   "way/187598526": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "画廊ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「画廊ビル 京橋 竣工 施工」、工事看板サイトに絞った「画廊ビル 日本橋 新築」で検索したが確認できず"
   },
   "way/187643697": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "第二SKビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「第二SKビル 八重洲 所有」で検索したが確認できず"
   },
   "way/187643701": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "鹿児島ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「鹿児島ビル 八重洲 所有者」で検索したが確認できず"
   },
   "way/187643707": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "アサヒビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「アサヒビル 八重洲 竣工 施工」で検索したが確認できず"
   },
   "way/231540895": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "ステイト大手町",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「ステイト大手町 施工会社」「ステイト大手町 所有者」で検索したが確認できず"
   },
   "way/149144211": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "モリイチビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「モリイチビル 京橋 所有」、建物記録サイトに絞った「モリイチビル 施工」で検索したが確認できず"
   },
   "way/140483998": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "ラフォンテ渋谷3丁目",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「ラフォンテ渋谷3丁目 施工会社」、工事看板サイトに絞った「ラフォンテ渋谷 新築工事 施工」で検索したが確認できず"
   },
   "way/142757260": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "レジーナエビス",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「レジーナエビス 施工会社」で検索したが確認できず"
   },
   "way/136587667": {
    "checked_at": "2026-11-08",
@@ -7636,12 +7714,13 @@
    ]
   },
   "way/141015956": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "VORT渋谷桜丘",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「VORT渋谷桜丘 ボルテックス」「\"VORT渋谷桜丘\"」（ボルテックスの資料PDFは文字が読み取れず、採用しない）で検索したが確認できず"
   },
   "way/136396069": {
    "checked_at": "2026-11-08",
@@ -7776,12 +7855,24 @@
    ]
   },
   "way/150885132": {
-   "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-09",
+   "unknown": [],
    "name": "Million Tower Toranomon",
-   "relations": []
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "福田組",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0080350/",
+     "note": "マンションライブラリーの施工欄（恵比寿不動産の掲載とも一致）"
+    },
+    {
+     "role": "developer",
+     "company": "京和建物",
+     "source_url": "https://www.athome.co.jp/bldg-library/tokyo/minato/37335/",
+     "note": "分譲時の売主"
+    }
+   ],
+   "memo": "再調査（2026-11-09）：「ミリオンタワー虎ノ門 施工」で検索"
   },
   "way/148653681": {
    "checked_at": "2026-11-08",
@@ -7983,12 +8074,13 @@
    ]
   },
   "way/148693452": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "虎の門センタービルディング",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「虎の門センタービルディング 施工」で検索したが確認できず"
   },
   "way/134192214": {
    "checked_at": "2026-11-08",
@@ -8049,20 +8141,24 @@
    ]
   },
   "way/148812612": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "ナビールコート麻布台",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「ナビールコート麻布台 施工」「ナビールコート麻布台 オーナー 賃貸 運営」で検索したが確認できず"
   },
   "way/161725056": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "陽光セントラル六本木ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「陽光セントラル六本木ビル 所有」「陽光セントラル六本木ビル 施工」、建物記録サイトに絞った検索で検索したが確認できず"
   },
   "way/148435269": {
    "checked_at": "2026-11-08",
@@ -8246,12 +8342,30 @@
    ]
   },
   "way/215743287": {
-   "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-09",
+   "unknown": [],
    "name": "REGNO PREMIERE TAKANAWA",
-   "relations": []
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新日本建設",
+     "source_url": "https://www.athome.co.jp/bldg-library/tokyo/minato/44683/",
+     "note": "建物ライブラリーの施工会社欄（三井のリハウス等の掲載とも一致）"
+    },
+    {
+     "role": "developer",
+     "company": "メトリス",
+     "source_url": "https://www.athome.co.jp/bldg-library/tokyo/minato/44683/",
+     "note": "施主欄「メトリス、アパホーム」"
+    },
+    {
+     "role": "developer",
+     "company": "アパホーム",
+     "source_url": "https://www.athome.co.jp/bldg-library/tokyo/minato/44683/",
+     "note": "施主欄「メトリス、アパホーム」"
+    }
+   ],
+   "memo": "再調査（2026-11-09）：「レグノプレミア高輪 施工」で検索"
   },
   "way/216782239": {
    "checked_at": "2026-11-08",
@@ -8267,12 +8381,20 @@
    ]
   },
   "way/584176330": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "ドミール北新宿",
-   "relations": []
+   "relations": [
+    {
+     "role": "operator",
+     "company": "共立メンテナンス",
+     "source_url": "https://www.domeal.jp/build-3326091/",
+     "note": "共立メンテナンスの賃貸マンション「ドミール」のサイト。北新宿1丁目6-22・11階建・1997年4月で一致"
+    }
+   ],
+   "memo": "再調査（2026-11-09）：「ドミール北新宿 施工会社」で検索。施工会社は掲載なし"
   },
   "way/844536693": {
    "checked_at": "2026-11-08",
@@ -8364,12 +8486,13 @@
    ]
   },
   "way/170231976": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "新宿プラザ",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「新宿プラザ ビル 西新宿 竣工 施工」で検索したが確認できず"
   },
   "way/155260779": {
    "checked_at": "2026-11-08",
@@ -8385,20 +8508,22 @@
    ]
   },
   "way/155278406": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "GOWA西新宿",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「GOWA西新宿 施工」で検索したが確認できず"
   },
   "way/136938191": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "西新宿ユニオンビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「西新宿ユニオンビル 施工」で検索したが確認できず"
   },
   "way/151690990": {
    "checked_at": "2026-11-08",
@@ -8452,21 +8577,22 @@
    ]
   },
   "way/138522698": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "ミヤコ新宿ビル",
    "relations": [],
-   "memo": "新宿駅西南口地区開発のため解体中（解体はフジタ）。新築時の施工会社は不明"
+   "memo": "新宿駅西南口地区開発のため解体中（解体はフジタ）。新築時の施工会社は不明。再調査（2026-11-09）：「ミヤコ新宿ビル 竣工 施工」で検索。2018年の改修はデザインアーク。新築時の施工会社は確認できず"
   },
   "way/157660748": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "HAP西新宿ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「HAP西新宿ビル 施工」で検索したが確認できず"
   },
   "way/153156173": {
    "checked_at": "2026-11-08",
@@ -8510,12 +8636,13 @@
    ]
   },
   "way/138389323": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "ワールド宇田川ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「ワールド宇田川ビル 所有 ワールド」（所有者・売却の情報は個人のSNS投稿と出典の不確かな記事のみで、採用しない）で検索したが確認できず"
   },
   "way/138913858": {
    "checked_at": "2026-11-08",
@@ -8552,12 +8679,14 @@
    ]
   },
   "way/136396917": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "SNT渋谷ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「SNT渋谷ビル 所有」で検索したが確認できず"
   },
   "way/141478773": {
    "checked_at": "2026-11-08",
@@ -8581,12 +8710,13 @@
    ]
   },
   "way/60739635": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "渋谷駅前ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「渋谷駅前ビル 道玄坂 施工 竣工」で検索したが確認できず"
   },
   "way/136397699": {
    "checked_at": "2026-11-08",
@@ -8718,12 +8848,13 @@
    "memo": "OSMの周辺情報でリンクスクエア新宿の建物内と判断（地図では名前のない部分）"
   },
   "way/151312155": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "西新橋エクセルアネックス",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「西新橋エクセルアネックス 施工」で検索したが確認できず"
   },
   "way/158475597": {
    "checked_at": "2026-11-08",
@@ -8833,20 +8964,23 @@
    ]
   },
   "way/187797925": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "GINZA ONE BUILDING（旧 ホーメスト木箱銀座ビル）",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「GINZA ONE BUILDING 銀座一丁目 施工」、旧名で「ホーメスト木箱銀座ビル 施工」、建物記録サイトに絞った検索で検索したが確認できず"
   },
   "way/187797901": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "京橋第二有楽ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「京橋第二有楽ビル 所有」（近くの東京有楽ビルは大成有楽不動産の所有だが別の建物）で検索したが確認できず"
   },
   "way/187797924": {
    "checked_at": "2026-11-08",
@@ -8959,60 +9093,73 @@
    ]
   },
   "way/187797802": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "井門銀座一丁目ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「井門銀座一丁目ビル 所有」で検索したが確認できず"
   },
   "way/297862816": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "京橋彌生ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「京橋彌生ビル 所有」（管理は東京不動産管理のPM物件として掲載。所有者の記載はなし）で検索したが確認できず"
   },
   "way/187797908": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "京橋中央ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「京橋中央ビル 京橋 施工」で検索したが確認できず"
   },
   "way/187598451": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "国分ビルディング",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「国分ビルディング 日本橋 施工」「国分ビルディング 日本橋1-1-1 所有者」（国分グループ本社の所在地だが、所有の記載はなし）で検索したが確認できず"
   },
   "way/229035611": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "日本橋優和ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「日本橋優和ビル 所有」で検索したが確認できず"
   },
   "way/187643852": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "パーカービル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「パーカービル 日本橋 所有」（日本パーカライジングが入居していたが、所有の記載はなし）で検索したが確認できず"
   },
   "way/187643828": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "ニュー八重洲ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「ニュー八重洲ビル 所有」、建物記録サイトに絞った検索で検索したが確認できず"
   },
   "way/187797243": {
    "checked_at": "2026-11-08",
@@ -9028,12 +9175,14 @@
    ]
   },
   "way/187797269": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "JS銀座ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「JS銀座ビル 所有」で検索したが確認できず"
   },
   "way/91264855": {
    "checked_at": "2026-11-08",
@@ -9087,13 +9236,13 @@
    "memo": "OSMの周辺情報で判断（代々木）"
   },
   "way/575505287": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "スペース２１（文化学園）",
    "relations": [],
-   "memo": "文化学園の施設名（新都心キャンパスC館20階のスペース名）。建物はA・B・C館の一部の可能性"
+   "memo": "文化学園の施設名（新都心キャンパスC館20階のスペース名）。建物はA・B・C館の一部の可能性。再調査（2026-11-09）：「文化学園 新都心キャンパス C館 20階 施工」「文化学園 新都心キャンパス 竣工 施工会社」で検索したが確認できず"
   },
   "way/851686868": {
    "checked_at": "2026-11-08",
@@ -9122,12 +9271,13 @@
    ]
   },
   "way/851945005": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "田澤BL西新宿",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「田澤BL西新宿 施工」で検索したが確認できず"
   },
   "way/55798484": {
    "checked_at": "2026-11-08",
@@ -9145,20 +9295,22 @@
    ]
   },
   "way/144093508": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "NISHI-SHINJUKU KYOWA BUILDING",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「西新宿協和ビル 施工」で検索したが確認できず"
   },
   "way/170231962": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "フジタ新宿ウエストビルディング（旧 ACN新宿ウエストビルディング）",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「FUJITA SHINJUKU WEST BLDG フジタ 西新宿 ビル」（旧称ACN新宿ウエストビルディング。フジタの施工・所有の記載はなし）で検索したが確認できず"
   },
   "way/155260661": {
    "checked_at": "2026-11-08",
@@ -9199,20 +9351,22 @@
    ]
   },
   "way/607516260": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "アソルティ渋谷ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「アソルティ渋谷ビル 施工」、建物記録サイトに絞った検索で検索したが確認できず"
   },
   "way/198521346": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "ジュール渋谷（JouLe SHIBUYA）",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「ジュール渋谷 施工」（設計は浅井謙建築研究所。施工の記載なし）で検索したが確認できず"
   },
   "way/138594064": {
    "checked_at": "2026-11-08",
@@ -9247,45 +9401,51 @@
    ]
   },
   "way/138911083": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "マトリクス・ワン ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「マトリクス・ワン ビル 渋谷 施工」で検索したが確認できず"
   },
   "way/138910792": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "郁文堂ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「郁文堂ビル 渋谷 所有」で検索したが確認できず"
   },
   "way/138589807": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "渋谷東口マイアミビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「渋谷東口マイアミビル 施工」で検索したが確認できず"
   },
   "way/138594046": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "新栄宮益ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「新栄宮益ビル 所有」で検索したが確認できず"
   },
   "way/138876427": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "大幸第二ビル",
    "relations": [],
-   "memo": "同じ住所に大幸建設の東京支店がある（施工の裏付けはなし）"
+   "memo": "同じ住所に大幸建設の東京支店がある（施工の裏付けはなし）。再調査（2026-11-09）：「大幸第二ビル 渋谷 施工 大幸建設」（大幸建設の沿革にある1980年の大幸第2ビルとは築年が違う）で検索したが確認できず"
   },
   "way/138910963": {
    "checked_at": "2026-11-08",
@@ -9301,61 +9461,75 @@
    ]
   },
   "way/140484005": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "渋谷S.野口Bldg.",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「渋谷S野口ビル 所有」、工事看板サイトに絞った検索で検索したが確認できず"
   },
   "way/157656395": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "新宿幸容ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「新宿幸容ビル 施工」で検索。建物記録のページにも施工の記載なし（10階に株式会社幸容が入居。所有の記載はない）"
   },
   "way/153156150": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "新和ビルディング（現 JRE西新宿テラス）",
-   "relations": [],
-   "memo": "名称変更後の所有はジャパンリアルエステイト投資法人とみられる（施工会社は見つからず）"
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ジャパンリアルエステイト投資法人",
+     "source_url": "https://shinjukunews.com/39591",
+     "note": "2022年2月に「JRE西新宿テラス」へ名称変更。土地・建物の所有権を持つ物件に付けた名称と記事に記載"
+    }
+   ],
+   "memo": "名称変更後の所有はジャパンリアルエステイト投資法人とみられる（施工会社は見つからず）。再調査（2026-11-09）：「新和ビルディング 西新宿 ジャパンリアルエステイト」で検索"
   },
   "way/138524337": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "NKビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「NKビル 西新宿 施工」で検索したが確認できず"
   },
   "way/153155899": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "西新宿水間ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「西新宿水間ビル 施工」で検索したが確認できず"
   },
   "way/153148384": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "北村ハイツ",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「北村ハイツ 西新宿 施工」で検索したが確認できず"
   },
   "relation/16478612": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "セノビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「セノビル 新宿 施工」で検索したが確認できず"
   },
   "way/166682668": {
    "checked_at": "2026-11-08",
@@ -9472,12 +9646,14 @@
    ]
   },
   "way/149707145": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "ランディック虎ノ門ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「ランディック虎ノ門ビル 所有」「ランディック虎ノ門ビル 施工」で検索したが確認できず"
   },
   "way/150885214": {
    "checked_at": "2026-11-08",
@@ -9499,12 +9675,13 @@
    ]
   },
   "way/148812652": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "パレス麻布",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「パレス麻布 施工」で検索したが確認できず"
   },
   "way/206474919": {
    "checked_at": "2026-11-08",
@@ -9523,12 +9700,14 @@
    "memo": "施工は佐藤工業とする資料と東京都住宅供給公社（分譲元）とする資料があり確定できず"
   },
   "way/150885141": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "メゾンアンリツ虎ノ門",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「メゾンアンリツ虎ノ門 施工」「メゾンアンリツ虎ノ門 所有 アンリツ」で検索したが確認できず"
   },
   "way/146708441": {
    "checked_at": "2026-11-08",
@@ -9547,28 +9726,50 @@
    "memo": "新築時の施工会社は不明（外装・耐震改修は幸成ハウジング）"
   },
   "way/146193808": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "owner"
    ],
    "name": "Beltempo Akasaka",
-   "relations": []
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "高松建設",
+     "source_url": "https://www.axel-home.com/007594.html",
+     "note": "賃貸仲介サイトの物件概要の施工欄。出典はこの1件のみ"
+    }
+   ],
+   "memo": "再調査（2026-11-09）：「ベルテンポ赤坂 施工」で検索"
   },
   "way/151179573": {
-   "checked_at": "2026-11-08",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-09",
+   "unknown": [],
    "name": "マストライフ虎ノ門",
-   "relations": []
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "積水ハウス",
+     "source_url": "http://www.tatemonokiroku.com/2016/01/blog-post_78.html",
+     "note": "建築計画の掲示の記録（東京特建支店）"
+    },
+    {
+     "role": "developer",
+     "company": "積和不動産",
+     "source_url": "http://www.tatemonokiroku.com/2016/01/blog-post_78.html",
+     "note": "建築主"
+    }
+   ],
+   "memo": "再調査（2026-11-09）：「マストライフ虎ノ門 施工」で検索"
   },
   "way/1378292574": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "NOIR AKASAKA BLDG",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「ノワール赤坂 施工」「ノワール赤坂ビルディング 建築主 新築」、工事看板サイトに絞った検索（2025年4月竣工）で検索したが確認できず"
   },
   "way/148817931": {
    "checked_at": "2026-11-08",
@@ -9705,20 +9906,23 @@
    ]
   },
   "way/158191353": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "コイトビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「KOITO BLDG 西新宿 小糸ビル 施工」で検索したが確認できず"
   },
   "way/157660752": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "廣川ビル",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「廣川ビルディング 西新宿 所有」で検索したが確認できず"
   },
   "way/140910270": {
    "checked_at": "2026-11-08",
@@ -9736,20 +9940,22 @@
    ]
   },
   "way/152815113": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "114BLDG.",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「114ビル 西新宿 114BLDG 施工」で検索したが確認できず"
   },
   "way/153147913": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-09",
    "unknown": [
     "general_contractor"
    ],
    "name": "ミツワバイナリー",
-   "relations": []
+   "relations": [],
+   "memo": "再調査（2026-11-09）：「ミツワバイナリー 西新宿 施工」で検索したが確認できず"
   }
  }
 }
