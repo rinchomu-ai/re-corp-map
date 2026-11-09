@@ -5,6 +5,8 @@ import { href } from "../router";
 import type { ViewModel } from "../viewModel";
 import { companyNames, latestCheckedDate, operatorSummary, relationshipStatusLabel, UNKNOWN } from "./info";
 import { HintFields } from "./Hints";
+import { AddressText } from "./Address";
+import { ringCenter } from "../domain/address";
 
 interface Props {
   vm: ViewModel;
@@ -32,6 +34,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
   const name = b?.name ?? f.properties.name ?? "名称未登録の建物";
   const detailHref = b ? href.building(b.building_id) : href.candidate(fid);
   const others = nearby.filter((x) => x !== fid);
+  const center = ringCenter(f.geometry);
 
   return (
     <section className="card" aria-label={`${name} の概要`}>
@@ -68,7 +71,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
               <FragmentKV key={r} k={r === "general_contractor" ? "施工会社" : r === "developer" ? "開発会社" : "所有者"} v={companyNames(byRole.get(r)!, vm.companyById)} />
             ))}
             <dt>所在地</dt>
-            <dd>{b?.address ?? f.properties.address ?? UNKNOWN}</dd>
+            <dd>{b?.address ?? f.properties.address ?? (center ? <AddressText lng={center[0]} lat={center[1]} /> : UNKNOWN)}</dd>
             {checked && (
               <>
                 <dt>確認日</dt>

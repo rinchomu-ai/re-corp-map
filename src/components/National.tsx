@@ -7,6 +7,7 @@ import { href } from "../router";
 import { BuildingGlyph } from "./BuildingCard";
 import { UNKNOWN } from "./info";
 import { HintFields, HintsSection } from "./Hints";
+import { AddressText } from "./Address";
 
 const osmUrl = (cid: string) => `https://www.openstreetmap.org/${cid}`;
 
@@ -31,6 +32,10 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
             <span className="badge badge--status badge--warn">企業関係未確認</span>
           </div>
           <dl className="kv">
+            <dt>所在地</dt>
+            <dd>
+              <AddressText lng={b.lng} lat={b.lat} />
+            </dd>
             <dt>高さ</dt>
             <dd>{b.height !== null ? `${b.height} m（OSMのタグ）` : UNKNOWN}</dd>
             <dt>階数</dt>

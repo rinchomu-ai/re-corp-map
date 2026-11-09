@@ -42,6 +42,7 @@ npm run dev
 | `VITE_BASEMAP_STYLE_URL` | OpenFreeMap positron | ベースマップのスタイルURL |
 | `VITE_DEFAULT_MODE` | `auto` | `auto`（公開済みの実データ関係が0件ならデモ）/ `demo` / `real` |
 | `VITE_ENABLE_GSI_GEOCODER` | `false` | `true` にすると国土地理院の住所検索を使う（入力した語が外部へ送信される） |
+| `VITE_ENABLE_GSI_REVERSE_GEOCODER` | `true` | 建物をタップしたとき国土地理院の逆ジオコーダで住所（町丁目まで）を表示する（タップ地点の緯度経度が外部へ送信される）。`false` で停止 |
 | `VITE_NATIONAL_TILES_URL` | （空） | 全国の建物候補タイルのURL。例 `/tiles/japan-buildings.pmtiles`。空なら全国は「表示のみ」 |
 | `NATIONAL_TILES_DIR` | （空） | 開発・プレビューサーバーで `/tiles/` として配信するフォルダ（Range対応） |
 | `OVERPASS_URL` | overpass-api.de | 取込スクリプト用 |

@@ -90,9 +90,9 @@ interface Props {
   onSelect: (fid: number | null, nearby: number[]) => void;
   onReady?: () => void;
   /** 全国表示（個別識別なし）の建物がタップされた */
-  onNationalClick?: () => void;
+  onNationalClick?: (at: { lng: number; lat: number }) => void;
   /** 案内メッセージ（対象外の建物をタップした等） */
-  onNotice?: (msg: string) => void;
+  onNotice?: (msg: string, at?: { lng: number; lat: number }) => void;
   /** 全国の建物候補タイル（PMTiles）のURL。未設定ならベースマップの建物を表示のみ */
   nationalTilesUrl?: string;
   /** 全国タイルから除外するソースID（独自GeoJSON側で描画している建物） */
@@ -341,7 +341,7 @@ export function MapView(p: Props) {
       const topF = e.features?.[0];
       if (topF && !ok(topF)) {
         onSelectRef.current(null, []);
-        latest.current.onNotice?.(NOT_TARGET_MSG);
+        latest.current.onNotice?.(NOT_TARGET_MSG, { lng: e.lngLat.lng, lat: e.lngLat.lat });
         return;
       }
       const top = topF?.id;
@@ -357,7 +357,7 @@ export function MapView(p: Props) {
       onSelectRef.current(null, []);
       const natHits = map.getLayer(L_NATIONAL) ? map.queryRenderedFeatures(e.point, { layers: [L_NATIONAL] }) : [];
       if (!natHits.length) return;
-      if (!map.getSource(SRC_NATIONAL)) return latest.current.onNationalClick?.();
+      if (!map.getSource(SRC_NATIONAL)) return latest.current.onNationalClick?.({ lng: e.lngLat.lng, lat: e.lngLat.lat });
       const f = natHits[0];
       const pr = f.properties as Record<string, unknown>;
       const tags = {
@@ -366,7 +366,7 @@ export function MapView(p: Props) {
         height: typeof pr.height === "number" ? pr.height : null,
         levels: typeof pr.levels === "number" ? pr.levels : null,
       };
-      if (!isTappableCandidate(tags)) return latest.current.onNotice?.(NOT_TARGET_MSG);
+      if (!isTappableCandidate(tags)) return latest.current.onNotice?.(NOT_TARGET_MSG, { lng: e.lngLat.lng, lat: e.lngLat.lat });
       if (map.getContainer().clientWidth < 900)
         map.easeTo({ center: e.lngLat, offset: [0, -map.getContainer().clientHeight * 0.22], duration: 400 });
       latest.current.onNationalSelect?.({

@@ -858,3 +858,10 @@ button {
     scroll-behavior: auto !important;
   }
 }
+
+/* 対象外の建物をタップしたときの住所（目安） */
+.notice__addr {
+  display: block;
+  margin-top: 4px;
+  font-weight: 600;
+}

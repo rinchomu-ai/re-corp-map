@@ -28,6 +28,7 @@ import { BuildingCard } from "./components/BuildingCard";
 import { AboutPage, BuildingDetailPage, CandidateDetailPage, CompanyDetailPage } from "./pages/Pages";
 import { href, useRoute } from "./router";
 import { useViewModel } from "./viewModel";
+import { AddressText } from "./components/Address";
 
 const STYLE_URL = import.meta.env.VITE_BASEMAP_STYLE_URL || "https://tiles.openfreemap.org/styles/positron";
 const DEFAULT_MODE = (import.meta.env.VITE_DEFAULT_MODE || "auto") as "auto" | DataMode;
@@ -51,6 +52,8 @@ export default function App() {
   const [legendOpen, setLegendOpen] = useState(false);
   const [mapReady, setMapReady] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
+  /** 案内を出した地点（対象外の建物をタップしたとき）。住所の目安を表示する */
+  const [noticeAt, setNoticeAt] = useState<{ lng: number; lat: number } | null>(null);
   const [national, setNational] = useState<NationalBuilding | null>(null);
   // 未検証の参考情報（Wikidata）も地図・フィルターに使うか。既定はオン（ユーザー決定 2026-11-04）
   const [showHints, setShowHints] = useState(() => {
@@ -294,10 +297,11 @@ export default function App() {
           colorByFid={vm.colorByFid}
           defaultColor={vm.defaultColor}
           nonTargetColor={vm.matchedFids ? DIMMED_COLOR : NON_TARGET_COLOR}
-          onNotice={(msg) => {
+          onNotice={(msg, at) => {
             setSelected(null);
             setNational(null);
             setNotice(msg);
+            setNoticeAt(at ?? null);
           }}
           matchedFids={vm.matchedFids}
           selectedFid={selected?.fid ?? null}
@@ -319,9 +323,10 @@ export default function App() {
             setNotice(null);
             setNational(b);
           }}
-          onNationalClick={() =>
-            setNotice("この地域の建物は形状の表示のみです（地図タイル由来で1棟ずつ識別できません）。建物ごとの情報は、建物候補データの整備後に表示します。")
-          }
+          onNationalClick={(at) => {
+            setNoticeAt(at);
+            setNotice("この地域の建物は形状の表示のみです（地図タイル由来で1棟ずつ識別できません）。建物ごとの情報は、建物候補データの整備後に表示します。");
+          }}
         />
       )}
       {!mapReady && (
@@ -485,7 +490,14 @@ export default function App() {
       )}
       {notice && !selected && route.page === "map" && (
         <div className="notice" role="status">
-          <span>{notice}</span>
+          <span>
+            {notice}
+            {noticeAt && (
+              <span className="notice__addr">
+                所在地：<AddressText lng={noticeAt.lng} lat={noticeAt.lat} />
+              </span>
+            )}
+          </span>
           <button className="card__close notice__close" aria-label="閉じる" onClick={() => setNotice(null)}>
             ×
           </button>
