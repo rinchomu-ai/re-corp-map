@@ -1,19 +1,19 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-09T14:24:10.844Z",
+ "measured_at": "2026-11-09T14:55:15.148Z",
  "all": {
   "buildings": 1742,
-  "any": 147,
-  "operator_or_owner": 131,
+  "any": 152,
+  "operator_or_owner": 136,
   "general_contractor": 97,
-  "checked_unknown": 17
+  "checked_unknown": 16
  },
  "major": {
   "buildings": 316,
-  "any": 110,
-  "operator_or_owner": 98,
+  "any": 112,
+  "operator_or_owner": 100,
   "general_contractor": 88,
-  "checked_unknown": 17
+  "checked_unknown": 16
  },
  "rows": [
   {
@@ -132,7 +132,11 @@
    "major": true,
    "lng": 139.69979882240295,
    "lat": 35.65941454209057,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "渋谷駅前ビル"
+    ]
+   },
    "share": null,
    "note": "調査済み（2026-11-09）：施工は公開資料で確認できず。再調査（2026-11-09）：「渋谷駅前ビル 道玄坂 施工 竣工」で検索したが確認できず"
   },
@@ -976,7 +980,11 @@
    "major": false,
    "lng": 139.69707906246185,
    "lat": 35.65743136729217,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "ノナカビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2301,7 +2309,11 @@
    "major": true,
    "lng": 139.69828605651855,
    "lat": 35.65905277981094,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "ホマレヤビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2856,7 +2868,11 @@
    "major": false,
    "lng": 139.6975189447403,
    "lat": 35.659279426250166,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "椎津ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8915,7 +8931,11 @@
    "major": false,
    "lng": 139.69507813453674,
    "lat": 35.66290132341048,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "茂木ビル"
+    ]
+   },
    "share": null,
    "note": null
   },

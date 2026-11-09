@@ -16,7 +16,7 @@ export interface HintItem {
   reference_urls: string[];
   flags: string[];
   /** 情報源：wikidata / official_site（公式サイトの物件一覧） */
-  source?: "wikidata" | "official_site" | "jawiki" | "osm" | "brand" | "research";
+  source?: "wikidata" | "official_site" | "jawiki" | "osm" | "brand" | "research" | "houjin";
   /**
    * 所有形態と建物の持分（REIT の公式サイトの記載のまま）。
    * 「建物の所有割合」であり、SPC・ファンドへの出資比率ではない。補完・100%への調整はしない

@@ -1,17 +1,17 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-09T14:24:12.786Z",
+ "measured_at": "2026-11-09T14:55:17.226Z",
  "all": {
   "buildings": 2878,
-  "any": 216,
-  "operator_or_owner": 193,
+  "any": 223,
+  "operator_or_owner": 200,
   "general_contractor": 146,
   "checked_unknown": 23
  },
  "major": {
   "buildings": 494,
-  "any": 183,
-  "operator_or_owner": 161,
+  "any": 184,
+  "operator_or_owner": 162,
   "general_contractor": 139,
   "checked_unknown": 23
  },
@@ -1977,7 +1977,11 @@
    "major": false,
    "lng": 139.70074832439423,
    "lat": 35.69281164888367,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "都里一ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3381,7 +3385,11 @@
    "major": false,
    "lng": 139.69777643680573,
    "lat": 35.6941709427433,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "ミヤコビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -11541,7 +11549,11 @@
    "major": false,
    "lng": 139.70124185085297,
    "lat": 35.693804981290874,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "戸谷ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -16695,7 +16707,11 @@
    "major": true,
    "lng": 139.69685912132263,
    "lat": 35.68811493602829,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "新東京ビルディング"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -16839,7 +16855,11 @@
    "major": false,
    "lng": 139.69653189182281,
    "lat": 35.68718688861586,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "新宿松本ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -16983,7 +17003,11 @@
    "major": false,
    "lng": 139.69670355319977,
    "lat": 35.686786038507385,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "新宿松本ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -32216,7 +32240,11 @@
    "major": false,
    "lng": 139.7027975320816,
    "lat": 35.69383983483488,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "東通ビル"
+    ]
+   },
    "share": null,
    "note": null
   },

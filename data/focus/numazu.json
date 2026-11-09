@@ -1,10 +1,10 @@
 {
  "area": "沼津市全域（OSMの行政界）",
- "measured_at": "2026-11-09T14:24:05.048Z",
+ "measured_at": "2026-11-09T14:55:23.681Z",
  "all": {
   "buildings": 611,
-  "any": 14,
-  "operator_or_owner": 14,
+  "any": 15,
+  "operator_or_owner": 15,
   "general_contractor": 3,
   "checked_unknown": 77
  },
@@ -3750,7 +3750,11 @@
    "major": false,
    "lng": 138.85803043842316,
    "lat": 35.09866872988013,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "うるわしビル"
+    ]
+   },
    "share": null,
    "note": null
   },

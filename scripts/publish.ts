@@ -266,6 +266,32 @@ for (const t of read<{ buildings: BrandHit[] }>("data/ingest/brands/relations.js
   hintCount++;
 }
 
+// ---- 建物名と同名の法人がその場所に登記（houjin-buildings.mjs。国税庁法人番号データ。推定・未検証）----
+type HoujinHit = { cid: string; name: string; company: string; corporate_number: string; role: string; role_label: string; note: string; source_url: string; lng: number; lat: number };
+for (const t of read<{ buildings: HoujinHit[] }>("data/ingest/houjin/relations.json", { buildings: [] }).buildings) {
+  const lc = localCentroid.get(t.cid);
+  const h = (hints[t.cid] ??= { building_label: t.name, wikidata_item: "", lng: lc?.[0] ?? t.lng, lat: lc?.[1] ?? t.lat, items: [] });
+  const items = h.items as { key: string; company: string; flags: string[]; source: string }[];
+  const same = items.find((x) => x.company === t.company);
+  if (same) {
+    if (!same.flags.includes("同名の法人がこの場所に登記")) same.flags.push("同名の法人がこの場所に登記");
+    continue;
+  }
+  items.push({
+    key: `${t.role}|houjin:${t.corporate_number}`,
+    role: t.role,
+    role_label: t.role_label,
+    company: t.company,
+    company_wikidata: `houjin:${t.corporate_number}`,
+    valid_from: null,
+    valid_to: null,
+    reference_urls: [t.source_url],
+    flags: [t.note],
+    source: "houjin",
+  } as never);
+  hintCount++;
+}
+
 // ---- 公式サイトの物件一覧（crawl-portfolios.ts で自動取得・未検証）----
 // 地図の建物と照合できたものだけ。REIT は「所有」、それ以外の会社は「公式物件一覧に掲載」として載せる。
 // 同じ建物・同じ会社が Wikidata にもあれば「Wikidataと一致」を付ける（相互確認の目安）。

@@ -1,17 +1,17 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-09T14:24:06.991Z",
+ "measured_at": "2026-11-09T14:55:11.081Z",
  "all": {
   "buildings": 857,
-  "any": 202,
-  "operator_or_owner": 190,
+  "any": 206,
+  "operator_or_owner": 194,
   "general_contractor": 156,
   "checked_unknown": 21
  },
  "major": {
   "buildings": 194,
-  "any": 134,
-  "operator_or_owner": 128,
+  "any": 135,
+  "operator_or_owner": 129,
   "general_contractor": 122,
   "checked_unknown": 21
  },
@@ -3393,7 +3393,11 @@
    "major": false,
    "lng": 139.7660118341446,
    "lat": 35.67259377545712,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "マツザワビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4120,7 +4124,11 @@
    "major": false,
    "lng": 139.77124750614166,
    "lat": 35.676703124436216,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "藤木ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6930,7 +6938,11 @@
    "major": false,
    "lng": 139.7713977098465,
    "lat": 35.68027194194846,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "永沢ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -10054,7 +10066,11 @@
    "major": true,
    "lng": 139.76961135864258,
    "lat": 35.678067050338186,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "第二荒川ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
