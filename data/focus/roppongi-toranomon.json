@@ -1,10 +1,10 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-09T14:55:13.093Z",
+ "measured_at": "2026-11-09T15:30:43.772Z",
  "all": {
   "buildings": 1362,
-  "any": 216,
-  "operator_or_owner": 199,
+  "any": 217,
+  "operator_or_owner": 200,
   "general_contractor": 150,
   "checked_unknown": 9
  },
@@ -2937,7 +2937,11 @@
    "major": false,
    "lng": 139.7321730852127,
    "lat": 35.663794786616684,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "小田切ビル"
+    ]
+   },
    "share": null,
    "note": null
   },

@@ -1,17 +1,17 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-09T14:55:15.148Z",
+ "measured_at": "2026-11-09T15:30:45.960Z",
  "all": {
   "buildings": 1742,
-  "any": 152,
-  "operator_or_owner": 136,
+  "any": 155,
+  "operator_or_owner": 139,
   "general_contractor": 97,
   "checked_unknown": 16
  },
  "major": {
   "buildings": 316,
-  "any": 112,
-  "operator_or_owner": 100,
+  "any": 114,
+  "operator_or_owner": 102,
   "general_contractor": 88,
   "checked_unknown": 16
  },
@@ -4685,7 +4685,11 @@
    "major": true,
    "lng": 139.70094680786133,
    "lat": 35.66110129156605,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "岩本ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6698,7 +6702,11 @@
    "major": false,
    "lng": 139.70152616500854,
    "lat": 35.6648930789075,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "番匠ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -10661,7 +10669,11 @@
    "major": true,
    "lng": 139.70026552677155,
    "lat": 35.65688217171737,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "富士ビル"
+    ]
+   },
    "share": null,
    "note": null
   },

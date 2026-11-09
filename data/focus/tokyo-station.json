@@ -1,10 +1,10 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-09T14:55:11.081Z",
+ "measured_at": "2026-11-09T15:30:41.637Z",
  "all": {
   "buildings": 857,
-  "any": 206,
-  "operator_or_owner": 194,
+  "any": 209,
+  "operator_or_owner": 197,
   "general_contractor": 156,
   "checked_unknown": 21
  },
@@ -7691,7 +7691,11 @@
    "major": false,
    "lng": 139.77360785007477,
    "lat": 35.67999742319101,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "島崎ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -7874,7 +7878,11 @@
    "major": false,
    "lng": 139.77272272109985,
    "lat": 35.682102042862276,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "冨田ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8246,7 +8254,11 @@
    "major": false,
    "lng": 139.77056086063385,
    "lat": 35.68170552455972,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "香川ビルディング"
+    ]
+   },
    "share": null,
    "note": null
   },

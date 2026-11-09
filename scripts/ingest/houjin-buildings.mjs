@@ -72,8 +72,12 @@ console.error("法人", lines, "名前の一致", pairs.length);
 const MAX_SAME = 3;
 const corpsPer = new Map();
 for (const p of pairs) for (const h of p.hits) corpsPer.set(h.name, (corpsPer.get(h.name) ?? 0) + 1);
+// ただし同名が多い名前でも、法人の登記住所が建物から 25m 以内なら使う（取り違えにくい距離に限る）
+const MAX_M_COMMON = 25;
+for (const p of pairs) for (const h of p.hits) h.common = !(h.list.length <= MAX_SAME && corpsPer.get(h.name) <= MAX_SAME);
+const MAX_COMMON = Number(process.env.HOUJIN_MAX_COMMON ?? Infinity); // 件数での除外はしない（距離 25m で絞る）。必要なら環境変数で上限を付ける
 for (let i = pairs.length - 1; i >= 0; i--) {
-  pairs[i].hits = pairs[i].hits.filter((h) => h.list.length <= MAX_SAME && corpsPer.get(h.name) <= MAX_SAME);
+  pairs[i].hits = pairs[i].hits.filter((h) => h.list.length <= MAX_COMMON && corpsPer.get(h.name) <= MAX_COMMON);
   if (!pairs[i].hits.length) pairs.splice(i, 1);
 }
 console.error("ありふれた名前を除いた一致", pairs.length);
@@ -99,7 +103,7 @@ for (const p of pairs) {
   for (const h of p.hits)
     for (const b of h.list) {
       const d = dist(pt, [b.lng, b.lat]);
-      if (d > MAX_M) continue;
+      if (d > (h.common ? MAX_M_COMMON : MAX_M)) continue;
       const own = !/ホテル$/.test(norm(h.name)); // ホテルは運営者、それ以外（ビル・マンション等）は所有者として推定
       out.push({
         cid: b.cid,
