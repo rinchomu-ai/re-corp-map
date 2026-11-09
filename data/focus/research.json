@@ -10738,6 +10738,178 @@
    "name": "KoKoRoビル",
    "relations": [],
    "memo": "「KoKoRoビル 長崎市大黒町10-10」で検索。入居者の情報のみで所有・施工は確認できず"
+  },
+  "way/283285569": {
+   "checked_at": "2026-11-09",
+   "unknown": [],
+   "name": "プレミスト沼津駅前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4199941",
+     "note": "高島町8-13、2009年10月築、13階、46戸。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4199941",
+     "note": "分譲時の分譲主。現在の所有者ではない"
+    }
+   ]
+  },
+  "way/282945863": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "東横INN富士山沼津駅北口1",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東横イン",
+     "source_url": "https://www.toyoko-inn.com/search/detail/00136",
+     "note": "地図の建物（高島町、8階）の中にOSMの「東横INN富士山沼津駅北口1」の地点がある。所在地は高島町21-4"
+    }
+   ],
+   "memo": "施工は「東横イン富士山沼津駅北口1 施工」で検索したが確認できず"
+  },
+  "way/281091531": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": null,
+   "relations": [],
+   "memo": "名前なし（14階）。国土地理院の住所検索で「ルシェモア大手町」（大手町1-4-10、2007年3月築、14階）の位置から35mの最寄りの14階建てだが、推定のため関係は登録しない。施工は「ルシェモア大手町 沼津 施工会社」で検索したが確認できず"
+  },
+  "way/405098164": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": null,
+   "relations": [],
+   "memo": "名前なし（8階、通横町）。建物内にOSMの「スルガ銀行本店営業部」の地点がある。「スルガ銀行 本店 沼津 通横町 建物 竣工 施工」で検索したが、建物の所有・施工は確認できず（本店所在地は通横町23）"
+  },
+  "way/1393991951": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "operator"
+   ],
+   "name": null,
+   "relations": [],
+   "memo": "名前なし（11階）。建物内にOSMの「沼津リバーサイドホテル」の地点がある。運営は「沼津リバーサイドホテル 運営会社」で検索したが確認できず"
+  },
+  "way/278795670": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "operator"
+   ],
+   "name": null,
+   "relations": [],
+   "memo": "名前なし（7階）。建物内にOSMの「沼津グランドホテル」の地点がある（大手町3-6-12）。運営は「沼津グランドホテル 運営会社」で検索したが確認できず"
+  },
+  "way/282729778": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "operator"
+   ],
+   "name": null,
+   "relations": [],
+   "memo": "名前なし（8階）。建物内にOSMの「KOKO HOTEL 沼津駅前」の地点がある（高島町7-2）。運営は「KOKO HOTEL 沼津駅前 運営会社」で検索したが確認できず"
+  },
+  "way/496656023": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "operator"
+   ],
+   "name": null,
+   "relations": [],
+   "memo": "名前なし（5階）。建物内にOSMの「セレクトイン沼津」の地点がある（岡宮1289-1）。運営は「セレクトイン沼津 運営会社」で検索したが確認できず"
+  },
+  "way/463400341": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "コルディエラ",
+   "relations": [],
+   "memo": "「コルディエラ 沼津 マンション 施工」で検索したが確認できず"
+  },
+  "way/282606565": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "サンジュラス",
+   "relations": [],
+   "memo": "「サンジュラス 沼津 マンション 施工」で検索したが確認できず。近くに「サンジュネス沼津大手町」（11階）があるが、名前が違うため同じ建物とはしていない"
+  },
+  "way/281091497": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ベルボヌール",
+   "relations": [],
+   "memo": "「ベルボヌール 沼津 マンション 施工」で検索したが確認できず（ベルボヌール大手町、2001年8月築、8階建の賃貸情報のみ）"
+  },
+  "way/281091537": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "owner"
+   ],
+   "name": "沼津産業ビル",
+   "relations": [],
+   "memo": "「沼津産業ビル 所有」で検索したが確認できず"
+  },
+  "way/281091495": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "owner"
+   ],
+   "name": "FDIビルディング",
+   "relations": [],
+   "memo": "「FDIビルディング 沼津 大手町」で検索したが確認できず"
+  },
+  "way/280228019": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "owner"
+   ],
+   "name": "沼津トラストビル",
+   "relations": [],
+   "memo": "「沼津トラストビル 所有」で検索したが確認できず（建物内にOSMの沼津信用金庫営業統括部の地点あり）"
+  },
+  "way/458420777": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "owner",
+    "operator"
+   ],
+   "name": "翔峰寮",
+   "relations": [],
+   "memo": "「翔峰寮 沼津」「沼津工業高等専門学校 寮 翔峰寮」で検索したが確認できず。位置は沼津高専の近くだが、高専の寮である根拠はない"
+  },
+  "way/280228028": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "owner"
+   ],
+   "name": "明治安田生命ビル",
+   "relations": [],
+   "memo": "「明治安田生命 沼津ビル 所有」で検索したが確認できず"
+  },
+  "way/282945854": {
+   "checked_at": "2026-11-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ヴィラ若林",
+   "relations": [],
+   "memo": "「ヴィラ若林 沼津 施工」で検索したが確認できず（賃貸情報のみ）"
   }
  }
 }

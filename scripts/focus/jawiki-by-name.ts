@@ -12,7 +12,7 @@ import { companiesFromField, FIELD_ROLE, infoboxFields } from "../lib/infobox";
 const ROOT = join(import.meta.dirname, "..", "..");
 const UA = `${process.env.INGEST_USER_AGENT ?? "re-corp-map-ingest/0.1"} (low-volume infobox read)`;
 const areaArg = process.argv.find((a) => a.startsWith("--area="))?.split("=")[1] ?? "all";
-const AREA_KEYS = ["tokyo-station", "roppongi-toranomon", "shibuya", "shinjuku", "shinagawa", "nagasaki"];
+const AREA_KEYS = ["tokyo-station", "roppongi-toranomon", "shibuya", "shinjuku", "shinagawa", "nagasaki", "numazu"];
 const areaKeys = areaArg === "all" ? AREA_KEYS : [areaArg];
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 

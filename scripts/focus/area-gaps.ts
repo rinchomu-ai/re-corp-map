@@ -17,12 +17,14 @@ import type { HintsFile } from "../../src/domain/hints";
 
 const ROOT = join(import.meta.dirname, "..", "..");
 const TILES = process.env.NATIONAL_TILES_FILE ?? join(ROOT, "../re-corp-map-work/out/japan-buildings.pmtiles");
-export const AREAS: Record<string, { label: string; center: [number, number]; radiusKm: number }> = {
+export const AREAS: Record<string, { label: string; center: [number, number]; radiusKm: number; boundary?: string }> = {
   "tokyo-station": { label: "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）", center: [139.7671, 35.6812], radiusKm: 1.0 },
   "roppongi-toranomon": { label: "六本木・虎ノ門（半径1.2km）", center: [139.7425, 35.6640], radiusKm: 1.2 },
   shibuya: { label: "渋谷駅周辺（半径1km）", center: [139.7016, 35.658], radiusKm: 1.0 },
   shinjuku: { label: "西新宿・新宿駅周辺（半径1.2km）", center: [139.6935, 35.6905], radiusKm: 1.2 },
   shinagawa: { label: "品川駅周辺（半径1km：港南・高輪）", center: [139.7395, 35.6290], radiusKm: 1.0 },
+  // 市全域：data/focus/boundaries/<name>.geojson（OSMの行政界）の内側だけを数える。radiusKm は境界を覆う範囲の目安
+  numazu: { label: "沼津市全域（OSMの行政界）", center: [138.7797, 35.0712], radiusKm: 17, boundary: "numazu" },
   nagasaki: { label: "長崎駅周辺（半径1.2km：大黒町・出島・浜町の一部）", center: [129.8697, 32.7503], radiusKm: 1.2 },
 };
 const areaKey = process.argv.find((a) => a.startsWith("--area="))?.split("=")[1] ?? "tokyo-station";
@@ -55,6 +57,19 @@ const lat2y = (y: number) => Math.floor(((1 - Math.asinh(Math.tan((y * Math.PI) 
 const [cx, cy] = area.center;
 const dLng = area.radiusKm / (111 * Math.cos((cy * Math.PI) / 180));
 const dLat = area.radiusKm / 111;
+type Ring = [number, number][];
+const polys: Ring[][] = [];
+if (area.boundary) {
+  const g = JSON.parse(readFileSync(join(ROOT, `data/focus/boundaries/${area.boundary}.geojson`), "utf8")).geometry;
+  for (const poly of g.type === "Polygon" ? [g.coordinates] : g.coordinates) polys.push(poly);
+}
+const inRing = (x: number, y: number, r: Ring) => {
+  let c = false;
+  for (let i = 0, k = r.length - 1; i < r.length; k = i++) if (r[i][1] > y !== r[k][1] > y && x < ((r[k][0] - r[i][0]) * (y - r[i][1])) / (r[k][1] - r[i][1]) + r[i][0]) c = !c;
+  return c;
+};
+const inArea = (x: number, y: number) =>
+  polys.length ? polys.some((poly) => inRing(x, y, poly[0]) && !poly.slice(1).some((h) => inRing(x, y, h))) : Math.hypot((x - cx) * Math.cos((cy * Math.PI) / 180), y - cy) * 111 <= area.radiusKm;
 
 type Row = { cid: string; name: string | null; levels: number | null; height: number | null; major: boolean; lng: number; lat: number; roles: Record<string, string[]>; share: string | null; note: string | null };
 const rows: Row[] = [];
@@ -74,7 +89,7 @@ for (let x = lon2x(cx - dLng); x <= lon2x(cx + dLng); x++)
       const g = f.loadGeometry()[0][0];
       const lng = ((x + g.x / L.extent) / n) * 360 - 180;
       const lat = (Math.atan(Math.sinh(Math.PI * (1 - (2 * (y + g.y / L.extent)) / n))) * 180) / Math.PI;
-      if (Math.hypot((lng - cx) * Math.cos((cy * Math.PI) / 180), lat - cy) * 111 > area.radiusKm) continue;
+      if (!inArea(lng, lat)) continue;
       seen.add(cid);
       const h = hints.buildings[cid];
       const roles: Record<string, string[]> = {};
