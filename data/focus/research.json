@@ -5779,8 +5779,10 @@
    ]
   },
   "relation/1411924": {
-   "checked_at": "2026-11-08",
-   "unknown": [],
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "owner"
+   ],
    "name": "NTT品川TWINS オフィス棟",
    "relations": [
     {
@@ -5897,7 +5899,7 @@
    ]
   },
   "way/166682671": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-10",
    "unknown": [
     "general_contractor",
     "owner"
@@ -5978,8 +5980,10 @@
    ]
   },
   "way/1302871658": {
-   "checked_at": "2026-11-08",
-   "unknown": [],
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "owner"
+   ],
    "name": "アパホテル〈品川 泉岳寺駅前〉",
    "relations": [
     {
@@ -9670,8 +9674,10 @@
    ]
   },
   "way/379936135": {
-   "checked_at": "2026-11-08",
-   "unknown": [],
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "owner"
+   ],
    "name": "リバーサイド品川港南ビル（旧 品川NFビル）",
    "relations": [
     {
@@ -10288,7 +10294,7 @@
    "memo": "「東急ステイ西新宿 施工」で検索"
   },
   "way/1205521639": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-10",
    "unknown": [],
    "name": "スタジアムシティホテル長崎",
    "relations": [
@@ -10321,11 +10327,17 @@
      "company": "リージョナルクリエーション長崎",
      "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
      "note": "長崎スタジアムシティを開発したジャパネットグループの会社（同誌の記述）"
+    },
+    {
+     "role": "owner",
+     "company": "ジャパネットホールディングス",
+     "source_url": "https://www.mext.go.jp/sports/content/20210916-spt_sposeisy-000014230_11.pdf",
+     "note": "長崎スタジアムシティの事業スキーム「土地建物を所有する」（文部科学省資料、2021年時点）。施設全体の記載で、この棟単独の記載ではない"
     }
    ]
   },
   "way/1205521637": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-10",
    "unknown": [],
    "name": "スタジアムシティノース",
    "relations": [
@@ -10358,12 +10370,20 @@
      "company": "リージョナルクリエーション長崎",
      "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
      "note": "長崎スタジアムシティを開発したジャパネットグループの会社（同誌の記述）"
+    },
+    {
+     "role": "owner",
+     "company": "ジャパネットホールディングス",
+     "source_url": "https://www.mext.go.jp/sports/content/20210916-spt_sposeisy-000014230_11.pdf",
+     "note": "長崎スタジアムシティの事業スキーム「土地建物を所有する」（文部科学省資料、2021年時点）。施設全体の記載で、この棟単独の記載ではない"
     }
    ]
   },
   "way/1246744282": {
-   "checked_at": "2026-11-09",
-   "unknown": [],
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "owner"
+   ],
    "name": "長崎マリオット・ホテル",
    "relations": [
     {
@@ -10387,8 +10407,10 @@
    ]
   },
   "way/194531598": {
-   "checked_at": "2026-11-09",
-   "unknown": [],
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
    "name": "ホテルニュー長崎",
    "relations": [
     {
@@ -10400,7 +10422,7 @@
    ]
   },
   "way/717612132": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-10",
    "unknown": [
     "general_contractor"
    ],
@@ -10416,10 +10438,11 @@
    "memo": "施工は「ダイアパレス長崎ステーションプラザ 施工会社」で検索、物件ページにも記載なし"
   },
   "way/528438810": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-10",
    "unknown": [
     "general_contractor",
-    "developer"
+    "developer",
+    "owner"
    ],
    "name": "ドエル五島町",
    "relations": [],
@@ -10462,9 +10485,10 @@
    "memo": "「グレイス高輪ビル 施工」「グレイス高輪 港区高輪2-14-17 所有 会社」で検索したが確認できず（賃貸募集ページのみ）"
   },
   "way/215743295": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-10",
    "unknown": [
-    "owner"
+    "owner",
+    "general_contractor"
    ],
    "name": "高輪明光ビル",
    "relations": [],
@@ -10480,9 +10504,10 @@
    "memo": "「公社東品川一丁目アパート 7号棟」で検索。都営東品川一丁目アパート（東品川1-8、1979年）の資料はあるが、公社住宅か都営住宅かを確かめられず未登録"
   },
   "way/489449542": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-10",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "アパホテル〈長崎駅前〉",
    "relations": [
@@ -10511,9 +10536,10 @@
    "memo": "施工は「ヒルトン長崎 施工会社」で検索したが確認できず"
   },
   "way/194531599": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-10",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "owner"
    ],
    "name": "アミュプラザ長崎 本館",
    "relations": [
@@ -10559,7 +10585,7 @@
    ]
   },
   "way/1205521638": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-10",
    "unknown": [],
    "name": "スタジアムシティサウス",
    "relations": [
@@ -10592,6 +10618,12 @@
      "company": "リージョナルクリエーション長崎",
      "source_url": "https://n-elekyo.or.jp/about/elevatorjournal/pdf/Journal52_03.pdf",
      "note": "長崎スタジアムシティを開発したジャパネットグループの会社（同誌の記述）"
+    },
+    {
+     "role": "owner",
+     "company": "ジャパネットホールディングス",
+     "source_url": "https://www.mext.go.jp/sports/content/20210916-spt_sposeisy-000014230_11.pdf",
+     "note": "長崎スタジアムシティの事業スキーム「土地建物を所有する」（文部科学省資料、2021年時点）。施設全体の記載で、この棟単独の記載ではない"
     }
    ]
   },
@@ -10663,18 +10695,20 @@
    "memo": "施工は「アパホテル長崎駅南 元船町 施工」で検索したが確認できず"
   },
   "way/787401248": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-10",
    "unknown": [
-    "operator"
+    "operator",
+    "general_contractor"
    ],
    "name": "THE GLOBAL VIEW 長崎",
    "relations": [],
    "memo": "地図の建物（宝町、14階）の中にOSMの「GLOBAL VIEW 長崎」の地点がある。運営は「GLOBAL VIEW 長崎 ホテル 運営会社」「THE GLOBAL VIEW 長崎 宝町 会社概要 株式会社」で検索したが確認できず"
   },
   "way/376033176": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-10",
    "unknown": [
-    "owner"
+    "owner",
+    "general_contractor"
    ],
    "name": "長崎交通産業ビル（長崎駅前バスターミナル）",
    "relations": [],
@@ -10713,18 +10747,20 @@
    "memo": "施工は「長崎県美術館 施工会社」で検索したが確認できず"
   },
   "way/528429078": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-10",
    "unknown": [
-    "owner"
+    "owner",
+    "general_contractor"
    ],
    "name": "長崎県大波止ビル",
    "relations": [],
    "memo": "「長崎県大波止ビル 所有 長崎県」で検索したが確認できず。建物内に県の長崎南バイパス建設事務所・長崎県住宅供給公社・交番の地点がある"
   },
   "way/523562700": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-10",
    "unknown": [
-    "owner"
+    "owner",
+    "general_contractor"
    ],
    "name": "第一生命ビル",
    "relations": [],
@@ -13401,6 +13437,1462 @@
    "name": null,
    "relations": [],
    "memo": "名前なし。OSMの地図データで建物内に企業・施設名なし。マンション情報サイト（t23m-navi.jp）の沼津市内18町の一覧64物件と、住所の位置（国土地理院の住所検索）・階数で照合したが一致する物件なし（2026-11-09）"
+  },
+  "way/215700226": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "御殿山トラストタワー",
+   "relations": []
+  },
+  "way/157084808": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "オリックス品川ビル",
+   "relations": []
+  },
+  "way/163562820": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "Ｄａｉｗａ品川Northビル",
+   "relations": []
+  },
+  "way/34288649": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ソニーシティ",
+   "relations": []
+  },
+  "way/92643664": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "owner"
+   ],
+   "name": "グランドプリンスホテル新高輪",
+   "relations": []
+  },
+  "relation/16291453": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "PEACE STADIUM Connected by SoftBank",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://en.wikipedia.org/wiki/Peace_Stadium_Connected_by_SoftBank",
+     "note": "英語版ウィキペディアの「Main contractor」欄。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/172281373": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "owner"
+   ],
+   "name": "太陽生命品川ビル",
+   "relations": []
+  },
+  "way/159487186": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "owner"
+   ],
+   "name": "品川インターシティ",
+   "relations": [],
+   "memo": "建築概要PDF（office.nskre.co.jp）に事業主として日鉄興和不動産・住友生命の記載があるとの検索要約があったが、PDFの文字を取り出せず自分で確認できなかったため未登録"
+  },
+  "way/825001593": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "プラウドタワー立川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0027006/",
+     "note": "2016年7月築・32階。設計は松田平田設計・清水設計"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0027006/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/356937100": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "ライオンズステージ立川ラフィナタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0002615/",
+     "note": "2006年築・21階。t23m-navi.jp でも施工会社フジタ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0002615/",
+     "note": "分譲時会社（東京電力と共同）"
+    },
+    {
+     "role": "developer",
+     "company": "東京電力",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0002615/",
+     "note": "分譲時会社（大京と共同）"
+    }
+   ]
+  },
+  "way/1245121991": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "シティタワー八王子フレシア",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0032154/",
+     "note": "分譲（日本貨物鉄道と共同）"
+    }
+   ]
+  },
+  "way/186873086": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "帝京大学八王子キャンパス　SORATIOSQUARE",
+   "relations": []
+  },
+  "way/131174931": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ベネッセホールディングス東京本部",
+   "relations": []
+  },
+  "way/118576623": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ヴィータ聖蹟桜ヶ丘",
+   "relations": []
+  },
+  "way/475113381": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "シティタワー国分寺ザ・ツインウエスト",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0030598/",
+     "note": "2018年2月築・36階"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0030598/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/848840746": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "シティタワー国分寺　ザ・ツインイースト",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0030600/",
+     "note": "2018年1月築・35階"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0030600/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/412019517": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "プラウドタワー府中寿町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0034986/",
+     "note": "2019年11月築・21階"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0034986/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/172009920": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "ライオンズステージ府中シティタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://t23m-navi.jp/indexes/d/158073",
+     "note": "2003年8月築"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/158073",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/1149825289": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "ブリリアタワー聖蹟桜ヶ丘ブルーミングレジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0040457/",
+     "note": "2022年9月築・33階"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0040457/",
+     "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "東栄住宅",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0040457/",
+     "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "京王電鉄",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0040457/",
+     "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠都市開発",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0040457/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/839793362": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "パークハウスワンズタワー",
+   "relations": []
+  },
+  "way/1096451581": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "住友不動産中野駅前ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal51_02.pdf",
+     "note": "ナカノサウステラ（オフィス棟 地上20階）。設計監理はアール・アイ・エー。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "中野二丁目地区市街地再開発組合",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal51_02.pdf",
+     "note": "建築主"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal51_02.pdf",
+     "note": "再開発組合の参加組合員"
+    }
+   ]
+  },
+  "way/1093730126": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "パークシティ中野 ザ タワー エアーズ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://smtrc.jp/detail/printPage?propertyId=937604",
+     "note": "2026年2月築・総戸数545戸。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://smtrc.jp/detail/printPage?propertyId=937604",
+     "note": "分譲"
+    }
+   ]
+  },
+  "way/700373904": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "プラウドタワー大泉学園",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0123518/",
+     "note": "「清水建設 他」と記載（共同施工の他社名は不明）。2015年2月築・27階"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0123518/",
+     "note": "分譲会社"
+    }
+   ]
+  },
+  "way/176604399": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ライズ・タワー&レジデンス",
+   "relations": []
+  },
+  "way/371854839": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "楽天クリムゾンハウス",
+   "relations": []
+  },
+  "way/170536026": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "キャロットタワー",
+   "relations": []
+  },
+  "way/1158774321": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "シティタワーズ板橋大山サウスタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0043412/",
+     "note": "「シティタワーズ板橋大山」として掲載（2024年10月築・26階）"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0043412/",
+     "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "フージャースコーポレーション",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0043412/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/248653347": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "ライオンズタワー赤羽",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0013202/",
+     "note": "1999年築・20階。竣工時の社名は三井建設（t23m-navi.jp の記載）"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0013202/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/155532626": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "シティタワー池袋",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0003015",
+     "note": "2003年9月築・26階"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0003015",
+     "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "大成建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0003015",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/1243870484": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "プラウドタワー武蔵小金井クロスイースト",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/1609773/",
+     "note": "設計は佐藤総合計画"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/1609773/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/1094652842": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "シティタワー駒沢大学ステーションコート　タワー棟",
+   "relations": [],
+   "memo": "ノムコムの物件広告に大豊建設との記載があったとの検索要約があったが、掲載終了で自分で確認できず未登録"
+  },
+  "way/1093730127": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "パークシティ中野 ザ タワー ブリーズ",
+   "relations": [],
+   "memo": "口コミ掲示板に東急建設との記載あり（隣棟エアーズは東急建設を確認済み）。掲示板のみのため未登録"
+  },
+  "way/1158755356": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "ブリリアタワー 池袋ウエスト",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0041907/",
+     "note": "2024年1月築・30階"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0041907/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/698066279": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "プラウドタワー東池袋ステーションアリーナ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.mec-h.com/selection/detail/B06720",
+     "note": "2022年1月築・地上36階"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.mec-h.com/selection/detail/B06720",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/708836276": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "プラウドタワー東池袋",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.mec-h.com/selection/detail/B06719",
+     "note": "2019年2月築・地上20階"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.mec-h.com/selection/detail/B06719",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/522930487": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "住友不動産 新宿ガーデンタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal13_04.pdf",
+     "note": "2016年3月竣工・地上37階。設計・監理は日建設計"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal13_04.pdf",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/156732670": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ルネ新宿御苑タワー",
+   "relations": []
+  },
+  "way/852000384": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アパホテル東新宿歌舞伎町タワー",
+   "relations": []
+  },
+  "way/220340061": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "THECOURT神宮外苑",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0035007/",
+     "note": "2020年4月築・23階"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0035007/",
+     "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0035007/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/109684612": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新青山ビルウェストマンション",
+   "relations": []
+  },
+  "way/140349482": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "AOYAMA M’s TOWER",
+   "relations": [],
+   "memo": "東京メトロの不動産事業ページに開発実績として載っているとの検索要約があったが、サイトが自動取得を拒否しており自分で確認できないため未登録"
+  },
+  "way/475458674": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "theARGYLEaoyama",
+   "relations": []
+  },
+  "way/521431350": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "神宮前タワービルディング",
+   "relations": []
+  },
+  "way/158345890": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "恵比寿プライムスクエア",
+   "relations": []
+  },
+  "way/591371371": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "ブリリアタワーズ目黒ノースレジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0029871/",
+     "note": "「ブリリアタワーズ目黒」（2017年12月築・40階）として掲載。大成・竹中の共同施工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0029871/",
+     "note": "「ブリリアタワーズ目黒」（2017年12月築・40階）として掲載。大成・竹中の共同施工"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0029871/",
+     "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "首都圏不燃建築公社",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0029871/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/591371373": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "ブリリアタワーズ目黒サウスレジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0029871/",
+     "note": "「ブリリアタワーズ目黒」として一括掲載（棟別の記載ではない）。大成・竹中の共同施工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0029871/",
+     "note": "「ブリリアタワーズ目黒」として一括掲載（棟別の記載ではない）。大成・竹中の共同施工"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0029871/",
+     "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "首都圏不燃建築公社",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0029871/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/807689208": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "シティタワー目黒",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0028711/",
+     "note": "2017年2月築・25階"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0028711/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/691576780": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "シティタワー恵比寿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0033757/",
+     "note": "現名称「グランドヒルズ恵比寿」（旧シティタワー恵比寿）として掲載。2019年2月築・23階"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0033757/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "relation/5989643": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ファミーユ西五反田東館",
+   "relations": []
+  },
+  "way/163566460": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "五反田JPビルディング",
+   "relations": []
+  },
+  "way/382705189": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "レジディアタワー目黒不動前",
+   "relations": []
+  },
+  "way/754309187": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "パークシティ武蔵小山 ザ タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0034380/",
+     "note": "2020年1月築・41階"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0034380/",
+     "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "旭化成不動産レジデンス",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0034380/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/979980274": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "シティタワー武蔵小山・タワー棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0188564",
+     "note": "2021年4月築・地上41階"
+    }
+   ]
+  },
+  "way/566236077": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "パークタワー滝野川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0025926/",
+     "note": "2014年1月築・28階"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0025926/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/230292040": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "プラウドタワー千代田富士見",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0010294/",
+     "note": "2009年2月築・38階。設計は山下設計"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0010294/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/344414569": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "パークコート千代田富士見ザ タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000072667/",
+     "note": "2014年3月"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000072667/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/431879208": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "東京ガーデンテラス紀尾井町紀尾井タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal12_01.pdf",
+     "note": "鹿島・鉄建・熊谷建設共同企業体。設計監理は日建設計"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal12_01.pdf",
+     "note": "鹿島・鉄建・熊谷建設共同企業体。設計監理は日建設計"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal12_01.pdf",
+     "note": "鹿島・鉄建・熊谷建設共同企業体。設計監理は日建設計"
+    },
+    {
+     "role": "developer",
+     "company": "西武プロパティーズ",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal12_01.pdf",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/428004851": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "東京ガーデンテラス紀尾井町紀尾井レジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西武建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal12_01.pdf",
+     "note": "西武・大林・前田建設共同企業体。設計監理は日建設計"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal12_01.pdf",
+     "note": "西武・大林・前田建設共同企業体。設計監理は日建設計"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal12_01.pdf",
+     "note": "西武・大林・前田建設共同企業体。設計監理は日建設計"
+    },
+    {
+     "role": "developer",
+     "company": "西武プロパティーズ",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal12_01.pdf",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/344414575": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "飯田橋グラン・ブルーム",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/journal_201407_02.pdf",
+     "note": "前田・鹿島建設共同企業体。2014年竣工・地上30階"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/journal_201407_02.pdf",
+     "note": "前田・鹿島建設共同企業体"
+    },
+    {
+     "role": "developer",
+     "company": "飯田橋駅西口地区市街地再開発組合",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/journal_201407_02.pdf",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/371543821": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "赤坂Kタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_akasaka-k-tower",
+     "note": "東京都の建物諸元（2021年9月現在）。2012年1月竣工・地上30階"
+    },
+    {
+     "role": "owner",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_akasaka-k-tower",
+     "note": "事業者・所有者（2021年9月現在）"
+    },
+    {
+     "role": "developer",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_akasaka-k-tower",
+     "note": "事業者"
+    }
+   ]
+  },
+  "way/146010995": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "パークアクシス青山一丁目タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/パークアクシス青山一丁目タワー",
+     "note": "ウィキペディアの情報欄。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "南青山アパートメント",
+     "source_url": "https://ja.wikipedia.org/wiki/パークアクシス青山一丁目タワー",
+     "note": "ウィキペディアの情報欄「デベロッパー」"
+    }
+   ]
+  },
+  "way/146689255": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "パークコート乃木坂ザタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0032899/",
+     "note": "2019年2月築・25階"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0032899/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/1150949172": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "住友不動産麹町ガーデンタワー",
+   "relations": []
+  },
+  "way/161136729": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ラ・トゥール神楽坂",
+   "relations": [],
+   "memo": "不動産サイトに浅沼組・住友建設共同企業体との記載があるとの検索要約があったが、ページから自分で確認できず未登録"
+  },
+  "way/382705190": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "学研ホールディングス本社",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.nikkenren.com/kenchiku/sb/pdf/53/10-002.pdf",
+     "note": "日建連サステナブル建築事例集「学研本社ビル」。設計・監理も清水建設"
+    },
+    {
+     "role": "developer",
+     "company": "学研ホールディングス",
+     "source_url": "https://www.nikkenren.com/kenchiku/sb/pdf/53/10-002.pdf",
+     "note": "発注者"
+    }
+   ]
+  },
+  "way/1246725350": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "プラウドタワー目黒MARC",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://smtrc.jp/detail/printPage?propertyId=935055",
+     "note": "2023年8月築・32階。t23m-navi.jp でも竹中工務店"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://smtrc.jp/detail/printPage?propertyId=935055",
+     "note": "分譲会社"
+    },
+    {
+     "role": "developer",
+     "company": "ジェイアール東日本都市開発",
+     "source_url": "https://smtrc.jp/detail/printPage?propertyId=935055",
+     "note": "分譲会社"
+    }
+   ]
+  },
+  "way/136050249": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ホテルニューオータニ ガーデンタワー",
+   "relations": []
+  },
+  "way/146166973": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "赤坂ガーデンシティ",
+   "relations": []
+  },
+  "way/329610779": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "目黒ヒルトップウォーク",
+   "relations": []
+  },
+  "way/783348069": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "パークアクシス大塚ステーションゲートタワー",
+   "relations": []
+  },
+  "way/157524437": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "ザ・パークハウス高輪タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0038301/",
+     "note": "2021年11月築・26階"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0038301/",
+     "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "三菱倉庫",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0038301/",
+     "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "大栄不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0038301/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/157514197": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "CITYTOWER高輪",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0004446/",
+     "note": "2004年3月築・35階"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0004446/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/187653339": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "プラウドタワー東五反田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0010460/",
+     "note": "2008年12月築・25階"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0010460/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/187653511": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "パークタワーグランスカイ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0010072/",
+     "note": "2010年6月築・44階。鹿島・奥村の共同施工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0010072/",
+     "note": "2010年6月築・44階。鹿島・奥村の共同施工"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0010072/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/187653056": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ツヂィタワー大崎ステーションフロント",
+   "relations": []
+  },
+  "way/215728063": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ゲートシティ大崎・イーストタワー",
+   "relations": []
+  },
+  "way/606439146": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ゲートシティ大崎・ウエストタワー",
+   "relations": []
+  },
+  "way/201749097": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "パークタワー東京サウス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0004321/",
+     "note": "「ザ・パークタワー東京サウス」2001年6月築・30階。施工欄は「フジタ・大成建設」（他サイトでは前田建設工業も記載）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0004321/",
+     "note": "「ザ・パークタワー東京サウス」2001年6月築・30階。施工欄は「フジタ・大成建設」（他サイトでは前田建設工業も記載）"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0004321/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/218677493": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "ブリリアタワー大崎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0006210/",
+     "note": "2007年9月築・地上29階"
+    }
+   ]
+  },
+  "way/604003987": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "シティタワー大井町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/764084/",
+     "note": "令和元年7月築・29階"
+    }
+   ]
+  },
+  "way/157387190": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "シティタワー品川パークフロント",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0032155/",
+     "note": "2018年9月築・23階"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0032155/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/187653009": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "ThinkPark",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/ThinkPark",
+     "note": "ウィキペディアの情報欄（鹿島・大林組・三井住友建設・鴻池組・熊谷組建設共同体）。英語版では鴻池組なし"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://ja.wikipedia.org/wiki/ThinkPark",
+     "note": "ウィキペディアの情報欄（鹿島・大林組・三井住友建設・鴻池組・熊谷組建設共同体）。英語版では鴻池組なし"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://ja.wikipedia.org/wiki/ThinkPark",
+     "note": "ウィキペディアの情報欄（鹿島・大林組・三井住友建設・鴻池組・熊谷組建設共同体）。英語版では鴻池組なし"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://ja.wikipedia.org/wiki/ThinkPark",
+     "note": "ウィキペディアの情報欄（鹿島・大林組・三井住友建設・鴻池組・熊谷組建設共同体）。英語版では鴻池組なし"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://ja.wikipedia.org/wiki/ThinkPark",
+     "note": "ウィキペディアの情報欄（鹿島・大林組・三井住友建設・鴻池組・熊谷組建設共同体）。英語版では鴻池組なし"
+    },
+    {
+     "role": "developer",
+     "company": "世界貿易センタービルディング",
+     "source_url": "https://ja.wikipedia.org/wiki/ThinkPark",
+     "note": "ウィキペディアの情報欄「デベロッパー」"
+    },
+    {
+     "role": "developer",
+     "company": "明電舎",
+     "source_url": "https://ja.wikipedia.org/wiki/ThinkPark",
+     "note": "ウィキペディアの情報欄「デベロッパー」"
+    }
+   ]
+  },
+  "way/380070697": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "タワーコート北品川",
+   "relations": []
+  },
+  "way/367468133": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "Brillia Oimachi La Vie En Tower",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0024265/",
+     "note": "2012年8月築・28階"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0024265/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/384186073": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "シティテラス大井仙台坂ヒルトップガーデン",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0025336/",
+     "note": "2012年12月築・23階"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0025336/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/207543028": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "オーベルグランディオ品川勝島",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0028706/",
+     "note": "2017年1月築・20階"
+    },
+    {
+     "role": "developer",
+     "company": "大成有楽不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0028706/",
+     "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0028706/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/1385290697": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "オーベルグランディオ品川勝島",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0028706/",
+     "note": "2017年1月築・20階"
+    },
+    {
+     "role": "developer",
+     "company": "大成有楽不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0028706/",
+     "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0028706/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/380817791": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "大崎フォレストビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://ja.wikipedia.org/wiki/大崎フォレストビルディング",
+     "note": "ウィキペディアの情報欄（設計も竹中工務店）"
+    },
+    {
+     "role": "owner",
+     "company": "東洋製罐",
+     "source_url": "https://ja.wikipedia.org/wiki/大崎フォレストビルディング",
+     "note": "ウィキペディアの情報欄「所有者」。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/367464151": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "大崎ウィズタワー",
+   "relations": []
+  },
+  "way/1050215129": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "クレヴィアタワー大井町THERESIDENCE",
+   "relations": []
   }
  }
 }
