@@ -8,6 +8,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { buildHintIndex, expandHintsIndex, hintRegion, type HintBuilding, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
 
+import { useCompanyLabel } from "./CompanyNotes";
 import { isPublishableSponsor, sortedShareholders, totalPct, type ReitSponsor, type ReitSponsorsFile } from "../domain/reitSponsors";
 
 export type { HintItem, HintsFile } from "../domain/hints";
@@ -71,6 +72,7 @@ export function useHints(cid: string | null | undefined) {
 
 export function HintsSection({ cid, compact = false }: { cid: string | null | undefined; compact?: boolean }) {
   const h = useHints(cid);
+  const label = useCompanyLabel();
   if (!h) return null;
   const items = compact ? h.items.slice(0, 4) : h.items;
   return (
@@ -81,7 +83,7 @@ export function HintsSection({ cid, compact = false }: { cid: string | null | un
       <ul className="hints__list">
         {items.map((i) => (
           <li key={i.key}>
-            <span className="hints__role">{i.role_label}</span> {i.company}
+            <span className="hints__role">{i.role_label}</span> {label(i.company)}
             <span className="muted"> ・{i.source === "official_site" ? "公式サイト" : i.source === "jawiki" ? "ウィキペディア" : i.source === "osm" ? "OSM" : i.source === "brand" ? "建物名から推定" : i.source === "research" ? "個別調査" : i.source === "houjin" ? "同名法人から推定" : "Wikidata"}</span>
             {i.flags.some((f) => f === "Wikidataと一致" || f === "公式サイトの物件一覧にも掲載" || f === "ウィキペディアにも記載" || f === "OSMのタグにも記載" || f === "建物名のブランドとも一致" || f === "公式サイトにも掲載" || f === "個別調査でも確認") ? <span className="badge badge--ok">2つの情報源で一致</span> : null}
             {i.valid_to && <span className="muted">（〜{i.valid_to}）</span>}
@@ -143,6 +145,7 @@ function loadSponsors() {
  */
 export function ReitSponsors({ reits, compact = false }: { reits: string[]; compact?: boolean }) {
   const [file, setFile] = useState<ReitSponsorsFile | null>(null);
+  const label = useCompanyLabel();
   useEffect(() => {
     let alive = true;
     if (reits.length) loadSponsors().then((f) => alive && setFile(f));
@@ -159,13 +162,13 @@ export function ReitSponsors({ reits, compact = false }: { reits: string[]; comp
         return (
           <section key={reit} className="sponsors__item" aria-label={`${reit} の資産運用会社の株主`}>
             <h3 className="sponsors__title">
-              {compact ? `${reit}の運用会社の株主` : `${reit}の資産運用会社の株主`}
+              {compact ? `${label(reit)}の運用会社の株主` : `${label(reit)}の資産運用会社の株主`}
               <span className="muted">（{s.asset_manager}）</span>
             </h3>
             <ul className="sponsors__list">
               {sortedShareholders(s).map((h) => (
                 <li key={h.name}>
-                  <span className="sponsors__name">{h.name}</span>
+                  <span className="sponsors__name">{label(h.name)}</span>
                   <span className="sponsors__bar" aria-hidden="true">
                     <span style={{ width: `${h.pct}%` }} />
                   </span>
@@ -204,6 +207,7 @@ const FIELD_ROLES: { role: string; label: string }[] = [
  */
 export function HintFields({ cid, skipRoles = [] }: { cid: string | null | undefined; skipRoles?: string[] }) {
   const h = useHints(cid);
+  const label = useCompanyLabel();
   if (!h) return null;
   const rows = FIELD_ROLES.filter((r) => !skipRoles.includes(r.role))
     .map((r) => ({ ...r, names: [...new Set(h.items.filter((i) => i.role === r.role).map((i) => i.company))] }))
@@ -223,7 +227,7 @@ export function HintFields({ cid, skipRoles = [] }: { cid: string | null | undef
           <div key={r.role} style={{ display: "contents" }}>
             <dt>{r.label}</dt>
             <dd>
-              {r.names.join("、")}
+              {r.names.map(label).join("、")}
               <span className="tag-unverified">未検証</span>
             </dd>
           </div>

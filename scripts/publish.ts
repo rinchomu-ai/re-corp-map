@@ -427,6 +427,14 @@ const sponsorsOut = Object.fromEntries(Object.entries(sponsorsSrc.reits).filter(
 write("public/data/reit-sponsors.json", { note: sponsorsSrc.note, reits: sponsorsOut });
 console.log({ reit_sponsors: Object.keys(sponsorsOut).length, withheld: Object.keys(sponsorsSrc.reits).length - Object.keys(sponsorsOut).length });
 
+// 会社名の補足（海外は国名、系列はグループ名）。出典のあるものだけ配信する
+{
+  const notes = read<{ companies: Record<string, { sources?: string[] }> }>("data/curated/company-notes.json", { companies: {} });
+  const ok = Object.fromEntries(Object.entries(notes.companies).filter(([, n]) => (n.sources ?? []).some((u) => /^https?:\/\//.test(u))));
+  write("public/data/company-notes.json", { companies: ok });
+  console.log({ company_notes: Object.keys(ok).length });
+}
+
 const real = bundle("real", "data/curated");
 const demo = bundle("demo", "data/demo");
 write("public/data/real/bundle.json", real);

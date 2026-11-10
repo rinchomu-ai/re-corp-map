@@ -1041,3 +1041,10 @@ a.iconbtn {
   flex-wrap: wrap;
   gap: 4px 10px;
 }
+
+/* 会社名の補足（国名・系列）をチップでは小さく */
+.chip__note {
+  font-size: 0.78em;
+  color: var(--muted);
+  margin-left: 1px;
+}

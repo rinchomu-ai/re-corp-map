@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { isReitName, type MapMode } from "../domain/logic";
 import { type Company } from "../domain/types";
+import { useCompanyLabel } from "./CompanyNotes";
 import { availableGroups, isGroupOn, toggleGroup } from "../domain/roleGroups";
 
 type ChipCompany = Company & { is_unverified?: boolean; revenue?: number | null; is_real_estate?: boolean };
@@ -46,6 +47,7 @@ export function FilterBar({
   onChange,
 }: Props) {
   const [tabState, setTab] = useState<Tab>("estate");
+  const label = useCompanyLabel();
   const reitIds = new Set(companies.filter((c) => isReitName(c.name)).map((c) => c.company_id));
   const tab: Tab =
     mode.kind === "gc" ? "gc" : mode.kind === "reit" ? "reit" : mode.kind === "company" ? (reitIds.has(mode.companyId) ? "reit" : "estate") : tabState;
@@ -129,6 +131,7 @@ export function FilterBar({
           >
             <span className="chip__dot" style={{ background: c.display_color?.value ?? "#9aa3ae" }} aria-hidden="true" />
             {c.name}
+            {label(c.name) !== c.name && <span className="chip__note">{label(c.name).slice(c.name.length)}</span>}
             <span className="chip__count">{counts.get(c.company_id)}</span>
           </button>
         ))}
@@ -138,7 +141,7 @@ export function FilterBar({
       {mode.kind === "company" && (
         <div className="filterbar" aria-live="polite">
           <div className="filterbar__head">
-            <strong>{nameOf(mode.companyId)}</strong> が関係する建物
+            <strong>{label(nameOf(mode.companyId))}</strong> が関係する建物
             <span className="filterbar__count">
               該当 {matchedCount ?? 0}棟{matchedUnverified > 0 && <small>（うち未検証 {matchedUnverified}）</small>}
             </span>
@@ -181,7 +184,7 @@ export function FilterBar({
       {mode.kind === "gc" && (
         <div className="filterbar" aria-live="polite">
           <div className="filterbar__head">
-            <strong>{nameOf(mode.companyId)}</strong> が建てた建物
+            <strong>{label(nameOf(mode.companyId))}</strong> が建てた建物
             <span className="filterbar__count">
               {matchedCount ?? 0}棟{matchedUnverified > 0 && <small>（うち未検証 {matchedUnverified}）</small>}
             </span>

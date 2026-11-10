@@ -1,11 +1,13 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { cleanup, render, screen, waitFor } from "@testing-library/react";
 import { HintFields, HintsProvider, HintsSection, resetSponsorsCacheForTest } from "../src/components/Hints";
+import { resetCompanyNotesForTest } from "../src/components/CompanyNotes";
 import { splitHints, type HintsFile } from "../src/domain/hints";
 
 afterEach(() => {
   cleanup();
   resetSponsorsCacheForTest();
+  resetCompanyNotesForTest();
   vi.unstubAllGlobals();
 });
 
@@ -38,7 +40,8 @@ describe("未検証の参考情報", () => {
     expect(screen.getByText("未検証")).toBeTruthy();
     expect(screen.getByText(/人の確認を行っていない/)).toBeTruthy();
     await waitFor(() => expect(screen.getByRole("link", { name: /出典1/ }).getAttribute("href")).toBe("https://example.com/a"));
-    expect(fetchMock.mock.calls.map((c) => String(c[0]).replace(/^.*data\//, ""))).toEqual(["hints/index.json", `hints/r/${region}.json`]);
+    // 参考情報の索引 → その地域の詳細、の順で読む（会社名の補足データなど他のファイルは対象外）
+    expect(fetchMock.mock.calls.map((c) => String(c[0]).replace(/^.*data\//, "")).filter((u) => u.startsWith("hints/"))).toEqual(["hints/index.json", `hints/r/${region}.json`]);
   });
 
   it("所有者がREITなら資産運用会社の株主と比率を会社ごとに出す（出典のまま、合計を補完しない）", async () => {
