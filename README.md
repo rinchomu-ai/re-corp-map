@@ -166,3 +166,7 @@ schtasks /Delete /TN re-corp-map-update /F
 - service_role キーはブラウザに置かない（サーバー側の環境変数でのみ扱う）
 - 保存されるのはメールアドレスとパスワード（Supabase 側でハッシュ化）のみ
 - 退会（アカウント削除）は秘密鍵が必要なため、現状は Supabase の管理画面から行う
+
+## 公開しない出典
+
+`data/sources/withheld-domains.json` に挙げたサイト（利用規約で転載・第三者提供・無断の商用利用を禁じている、または規約を確認できていない不動産ポータル・仲介サイト）を出典とする関係を、公開データ（`public/data`）から除外する仕組みです（`npm run publish:data` のときに除外）。現在は `domains` が空で、何も除外していません。除外の候補（規約で転載・第三者提供を禁じる不動産ポータル等）は `candidates` に記録してあります。

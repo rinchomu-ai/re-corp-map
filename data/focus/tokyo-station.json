@@ -1,18 +1,18 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-10T03:29:50.849Z",
+ "measured_at": "2026-11-10T10:47:02.309Z",
  "all": {
   "buildings": 857,
   "any": 209,
   "operator_or_owner": 197,
-  "general_contractor": 156,
+  "general_contractor": 155,
   "checked_unknown": 21
  },
  "major": {
   "buildings": 194,
   "any": 135,
   "operator_or_owner": 129,
-  "general_contractor": 122,
+  "general_contractor": 121,
   "checked_unknown": 21
  },
  "rows": [
@@ -6120,15 +6120,12 @@
    "lng": 139.77304458618164,
    "lat": 35.679709831098805,
    "roles": {
-    "general_contractor": [
-     "大林組"
-    ],
     "owner": [
      "日誠不動産"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-09）。「ディーアイシービル 日本橋 DIC 所有 施工」で検索。地図の位置（日本橋三丁目20）とDIC本社の住所（日本橋3-7-20）が一致"
+   "note": "調査済み（2026-11-09）。「ディーアイシービル 日本橋 DIC 所有 施工」で検索。地図の位置（日本橋三丁目20）とDIC本社の住所（日本橋3-7-20）が一致。日建連サステナブル建築事例集に記載があったが、資料が「記載内容の二次利用を禁止」としているため出典に使わず未登録"
   },
   {
    "cid": "way/187643743",

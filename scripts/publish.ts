@@ -13,6 +13,7 @@ import { nameSimilarity } from "./lib/locate";
 import { splitHints, type HintsFile } from "../src/domain/hints";
 import { applyPublishGate, type BundleMode } from "../src/domain/publish";
 import { isPublishableSponsor, type ReitSponsorsFile } from "../src/domain/reitSponsors";
+import { isWithheldUrl } from "../src/domain/withheld";
 import type { Building, BuildingImage, Company, Evidence, Facility, PublicBundle, Relationship } from "../src/domain/types";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -385,6 +386,26 @@ for (const [cid, r] of Object.entries(read<{ buildings: Record<string, Research>
     } as never);
     hintCount++;
   }
+}
+
+// 利用規約上公開できない（または未確認の）サイトを出典とする関係は配信しない（調査記録には残す）
+{
+  const withheld = Object.keys(read<{ domains: Record<string, string> }>("data/sources/withheld-domains.json", { domains: {} }).domains);
+  let dropped = 0, stripped = 0;
+  for (const [cid, h] of Object.entries(hints)) {
+    const items = h.items as { reference_urls: string[]; ownership?: { source_url: string } }[];
+    h.items = items.filter((i) => {
+      const before = i.reference_urls.length;
+      i.reference_urls = i.reference_urls.filter((u) => !isWithheldUrl(u, withheld));
+      if (before && !i.reference_urls.length) return dropped++, false;
+      stripped += before - i.reference_urls.length;
+      if (i.ownership && isWithheldUrl(i.ownership.source_url, withheld)) i.ownership.source_url = i.reference_urls[0];
+      return true;
+    }) as never;
+    if (!h.items.length) delete hints[cid];
+  }
+  hintCount -= dropped;
+  console.log({ withheld_relations: dropped, withheld_urls_on_kept: stripped });
 }
 
 // 会社の売上高（並び順専用の概算。jawiki-revenue.ts で取得）
