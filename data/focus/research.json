@@ -5572,7 +5572,7 @@
    ]
   },
   "way/382838698": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-10",
    "unknown": [],
    "name": "パークシティ大崎 ザ タワー",
    "relations": [
@@ -8302,7 +8302,7 @@
    "memo": "京急線の連続立体交差事業に伴い解体済み（2025年）"
   },
   "way/567610333": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-10",
    "unknown": [],
    "name": "AXAS品川",
    "relations": [
@@ -8321,7 +8321,7 @@
    ]
   },
   "way/567614917": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-10",
    "unknown": [],
    "name": "ガリシア品川",
    "relations": [
@@ -8336,6 +8336,12 @@
      "company": "BRI",
      "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0188702/",
      "note": "分譲会社（北品川1丁目、2014年2月築、10階）。現在の所有者ではない"
+    },
+    {
+     "role": "general_contractor",
+     "company": "多田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193605",
+     "note": "2014年2月築・10階（t23m-navi.jp「ガリシア品川」）。出典はこの1件のみ"
     }
    ]
   },
@@ -10800,7 +10806,7 @@
    "memo": "「KoKoRoビル 長崎市大黒町10-10」で検索。入居者の情報のみで所有・施工は確認できず"
   },
   "way/283285569": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-10",
    "unknown": [],
    "name": "プレミスト沼津駅前",
    "relations": [
@@ -16323,6 +16329,43 @@
      "note": "分譲時会社"
     }
    ]
+  },
+  "way/621972901": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "トップルーム品川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「トップルーム品川」（東京都品川区北品川１丁目９－７、12階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/14574）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
+  },
+  "way/621972882": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "ガーラプレシャス品川イースト",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ガーラプレシャス品川イースト」（東京都品川区北品川１丁目１７－１、13階、旧分譲主 エフ・ジェー・ネクスト・施工 福田組、https://t23m-navi.jp/indexes/d/222614）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/567605729": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "品川コーポ",
+   "relations": []
+  },
+  "way/567614915": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "三石ビル",
+   "relations": []
+  },
+  "way/849736391": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "ミテッツァ品川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ミテッツァ品川」（東京都品川区北品川１丁目２３－２２、9階、旧分譲主 不明・施工 ファーストカルデア、https://t23m-navi.jp/indexes/d/3554331）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
   }
  }
 }

@@ -1,19 +1,19 @@
 {
  "area": "品川駅周辺（半径1km：港南・高輪）",
- "measured_at": "2026-11-10T03:44:53.753Z",
+ "measured_at": "2026-11-10T03:54:39.917Z",
  "all": {
   "buildings": 507,
   "any": 84,
   "operator_or_owner": 80,
   "general_contractor": 53,
-  "checked_unknown": 12
+  "checked_unknown": 17
  },
  "major": {
   "buildings": 90,
   "any": 61,
   "operator_or_owner": 59,
   "general_contractor": 49,
-  "checked_unknown": 10
+  "checked_unknown": 12
  },
  "rows": [
   {
@@ -5385,7 +5385,7 @@
   },
   {
    "cid": "way/621972882",
-   "name": null,
+   "name": "ガーラプレシャス品川イースト",
    "levels": 13,
    "height": null,
    "major": true,
@@ -5393,7 +5393,7 @@
    "lat": 35.6239540502549,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-10）。位置と階数が近い物件「ガーラプレシャス品川イースト」（東京都品川区北品川１丁目１７－１、13階、旧分譲主 エフ・ジェー・ネクスト・施工 福田組、https://t23m-navi.jp/indexes/d/222614）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
   },
   {
    "cid": "way/621972886",
@@ -5421,7 +5421,7 @@
   },
   {
    "cid": "way/621972901",
-   "name": null,
+   "name": "トップルーム品川",
    "levels": 11,
    "height": null,
    "major": true,
@@ -5429,7 +5429,7 @@
    "lat": 35.62358776687408,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-10）。位置と階数が近い物件「トップルーム品川」（東京都品川区北品川１丁目９－７、12階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/14574）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
   },
   {
    "cid": "way/762267356",
@@ -5471,7 +5471,7 @@
   },
   {
    "cid": "way/849736391",
-   "name": null,
+   "name": "ミテッツァ品川",
    "levels": 9,
    "height": null,
    "major": false,
@@ -5479,7 +5479,7 @@
    "lat": 35.621337703581446,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-10）。位置と階数が近い物件「ミテッツァ品川」（東京都品川区北品川１丁目２３－２２、9階、旧分譲主 不明・施工 ファーストカルデア、https://t23m-navi.jp/indexes/d/3554331）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
   },
   {
    "cid": "way/851353171",
@@ -5708,7 +5708,7 @@
    "lat": 35.62080134194014,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-10）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/567606391",
@@ -5871,7 +5871,7 @@
    "lat": 35.621167638084664,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-10）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/567614917",
@@ -5883,7 +5883,8 @@
    "lat": 35.621263572511936,
    "roles": {
     "general_contractor": [
-     "伊佐建設"
+     "伊佐建設",
+     "多田建設"
     ],
     "developer": [
      "BRI"
