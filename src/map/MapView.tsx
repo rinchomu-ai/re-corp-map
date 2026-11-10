@@ -61,6 +61,21 @@ function nationalColor(defaultColor: string, nonTarget: string) {
   ];
 }
 
+/**
+ * モバイルで、タップした地点が下部の概要カードに隠れる場合だけ、隠れない位置まで最小限ずらす。
+ * 見えている建物をタップしたときは地図を動かさない（タップのたびに位置がずれないように）
+ */
+export function cardShift(width: number, height: number, tapY: number): number {
+  if (width >= 900) return 0; // PC はカードが左側に出るので動かさない
+  const visibleBottom = height * 0.4; // 概要カードは画面下部（最大58%）を覆う
+  return tapY > visibleBottom ? tapY - visibleBottom * 0.8 : 0;
+}
+function keepAboveCard(map: MLMap, tapY: number) {
+  const c = map.getContainer();
+  const dy = cardShift(c.clientWidth, c.clientHeight, tapY);
+  if (dy > 0) map.panBy([0, dy], { duration: 300 });
+}
+
 export interface Pin {
   fid: number;
   lng: number;
@@ -176,7 +191,9 @@ export function MapView(p: Props) {
       "bottom-right",
     );
 
-    map.on("load", () => {
+    // 地図の見た目（スタイル）が読めた時点で独自レイヤーを足す。"load" は最初の画面の描画完了まで待つため、
+    // そこまで待つと建物データの読み込み開始が遅れ、スマホで数十秒かかっていた
+    map.once("style.load", () => {
       // ベースマップ側の建物（2D/3D）を隠し、独自レイヤーに一本化
       for (const layer of map.getStyle().layers ?? []) {
         const sl = (layer as { "source-layer"?: string })["source-layer"];
@@ -320,7 +337,8 @@ export function MapView(p: Props) {
       map.on("mouseleave", L_PIN_DOT, () => (map.getCanvas().style.cursor = ""));
       readyRef.current = true;
       setReady(true);
-      map.once("idle", () => latest.current.onReady?.());
+      // 「読み込み中」は地図が描ける時点で消す（idle まで待つと周辺タイルを全部読むまで消えず、スマホで数十秒かかる）
+      latest.current.onReady?.();
       applyStates();
       applyPoi();
       applyPins();
@@ -351,9 +369,7 @@ export function MapView(p: Props) {
         return;
       }
       const top = topF?.id;
-      // モバイルでは下部の概要カードに隠れないよう、選択地点を画面上側へ寄せる
-      if (map.getContainer().clientWidth < 900)
-        map.easeTo({ center: e.lngLat, offset: [0, -map.getContainer().clientHeight * 0.22], duration: 400 });
+      keepAboveCard(map, e.point.y);
       onSelectRef.current(top !== undefined ? Number(top) : fids[0] ?? null, fids.slice(0, 6));
     });
     map.on("click", (e) => {
@@ -373,8 +389,7 @@ export function MapView(p: Props) {
         levels: typeof pr.levels === "number" ? pr.levels : null,
       };
       if (!isTappableCandidate(tags)) return latest.current.onNotice?.(NOT_TARGET_MSG, { lng: e.lngLat.lng, lat: e.lngLat.lat });
-      if (map.getContainer().clientWidth < 900)
-        map.easeTo({ center: e.lngLat, offset: [0, -map.getContainer().clientHeight * 0.22], duration: 400 });
+      keepAboveCard(map, e.point.y);
       latest.current.onNationalSelect?.({
         cid: String(pr.cid),
         name: (pr.name as string) ?? null,
