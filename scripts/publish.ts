@@ -244,7 +244,11 @@ for (const t of read<{ buildings: OsmTag[] }>("data/ingest/osm-tags/relations.js
 // ---- 建物名のブランドからの推定（brand-buildings.ts。未検証）----
 // 分譲マンションのブランドは「分譲時の開発会社」。同じ会社・役割が他の情報源にあれば、そちらに一致の印を付けるだけ
 type BrandHit = { cid: string; name: string; company: string; company_id: string; role: string; role_label: string; note: string; lng: number; lat: number };
-for (const t of read<{ buildings: BrandHit[] }>("data/ingest/brands/relations.json", { buildings: [] }).buildings) {
+for (const t of [
+  ...read<{ buildings: BrandHit[] }>("data/ingest/brands/relations.json", { buildings: [] }).buildings,
+  // 建物名がなく、中の施設名（ホテル名など）から当てたもの（brand-poi.ts）
+  ...read<{ buildings: BrandHit[] }>("data/ingest/brands/relations-poi.json", { buildings: [] }).buildings,
+]) {
   const lc = localCentroid.get(t.cid);
   const h = (hints[t.cid] ??= { building_label: t.name, wikidata_item: "", lng: lc?.[0] ?? t.lng, lat: lc?.[1] ?? t.lat, items: [] });
   const items = h.items as { key: string; company_wikidata: string; role: string; flags: string[]; source: string }[];

@@ -16366,6 +16366,27 @@
    "name": "ミテッツァ品川",
    "relations": [],
    "memo": "位置と階数が近い物件「ミテッツァ品川」（東京都品川区北品川１丁目２３－２２、9階、旧分譲主 不明・施工 ファーストカルデア、https://t23m-navi.jp/indexes/d/3554331）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/567609336": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "河野臨牀医学研究所附属北品川病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "河野臨牀医学研究所",
+     "source_url": "https://kcmi.or.jp/media/zigyouhoukoku25.pdf",
+     "note": "公益財団法人。第三北品川病院（北品川3-3-7）などを運営（2025年度事業報告）。建物名はOSMの施設名から"
+    }
+   ]
+  },
+  "way/92643668": {
+   "checked_at": "2026-11-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ザ・プリンス さくらタワー東京",
+   "relations": []
   }
  }
 }

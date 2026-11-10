@@ -1,5 +1,5 @@
 {
- "extracted_at": "2026-11-09T15:30:19.421Z",
+ "extracted_at": "2026-11-10T15:43:03.635Z",
  "license": "法人情報は国税庁法人番号公表サイトのデータを加工して作成。建物名は ODbL 1.0 (© OpenStreetMap contributors)",
  "buildings": [
   {
@@ -73,6 +73,20 @@
    "lat": 42.919243
   },
   {
+   "cid": "way/429226854",
+   "name": "定山渓ホテル",
+   "company": "定山渓ホテル",
+   "company_full": "定山渓ホテル株式会社",
+   "corporate_number": "3430001007873",
+   "role": "operator",
+   "role_label": "運営者",
+   "distance_m": 29,
+   "note": "推定。建物名と同名の法人「定山渓ホテル株式会社」（法人番号3430001007873）が建物の場所（北海道札幌市南区定山渓温泉西４丁目３４０番地１、建物から約29m）に登記されている。運営者であることを直接示す資料はない",
+   "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3430001007873",
+   "lng": 141.161305,
+   "lat": 42.964926
+  },
+  {
    "cid": "way/237891861",
    "name": "菊良ビル",
    "company": "菊良ビル",
@@ -127,6 +141,20 @@
    "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6460001003157",
    "lng": 144.439386,
    "lat": 43.636595
+  },
+  {
+   "cid": "relation/8186311",
+   "name": "花びしホテル",
+   "company": "花びしホテル",
+   "company_full": "株式会社花びしホテル",
+   "corporate_number": "7440001001830",
+   "role": "operator",
+   "role_label": "運営者",
+   "distance_m": 43,
+   "note": "推定。建物名と同名の法人「株式会社花びしホテル」（法人番号7440001001830）が建物の場所（北海道函館市湯川町１丁目１６番１８号、建物から約43m）に登記されている。運営者であることを直接示す資料はない",
+   "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7440001001830",
+   "lng": 140.785162,
+   "lat": 41.778795
   },
   {
    "cid": "way/248954314",
@@ -1375,6 +1403,20 @@
    "lat": 35.638674
   },
   {
+   "cid": "way/182855162",
+   "name": "船橋シティホテル",
+   "company": "船橋シティホテル",
+   "company_full": "有限会社船橋シティホテル",
+   "corporate_number": "4040002027091",
+   "role": "operator",
+   "role_label": "運営者",
+   "distance_m": 49,
+   "note": "推定。建物名と同名の法人「有限会社船橋シティホテル」（法人番号4040002027091）が建物の場所（千葉県船橋市本町１丁目２０番１３号、建物から約49m）に登記されている。運営者であることを直接示す資料はない",
+   "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4040002027091",
+   "lng": 139.981866,
+   "lat": 35.699274
+  },
+  {
    "cid": "way/1215683331",
    "name": "島田ビル",
    "company": "島田ビル",
@@ -2227,6 +2269,20 @@
    "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010401031952",
    "lng": 139.743492,
    "lat": 35.658033
+  },
+  {
+   "cid": "way/146151481",
+   "name": "アパホテル",
+   "company": "アパホテル",
+   "company_full": "アパホテル株式会社",
+   "corporate_number": "4010401043403",
+   "role": "operator",
+   "role_label": "運営者",
+   "distance_m": 9,
+   "note": "推定。建物名と同名の法人「アパホテル株式会社」（法人番号4010401043403）が建物の場所（東京都港区赤坂３丁目２番３号、建物から約9m）に登記されている。運営者であることを直接示す資料はない",
+   "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010401043403",
+   "lng": 139.737421,
+   "lat": 35.675962
   },
   {
    "cid": "way/148693420",
@@ -3461,6 +3517,20 @@
    "lat": 35.705214
   },
   {
+   "cid": "way/270427702",
+   "name": "千代田ホテル",
+   "company": "千代田ホテル",
+   "company_full": "株式会社千代田ホテル",
+   "corporate_number": "8010101002424",
+   "role": "operator",
+   "role_label": "運営者",
+   "distance_m": 12,
+   "note": "推定。建物名と同名の法人「株式会社千代田ホテル」（法人番号8010101002424）が建物の場所（東京都八王子市旭町４番１号、建物から約12m）に登記されている。運営者であることを直接示す資料はない",
+   "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8010101002424",
+   "lng": 139.33727,
+   "lat": 35.656366
+  },
+  {
    "cid": "way/175403652",
    "name": "松田ビル",
    "company": "松田ビル",
@@ -4217,6 +4287,20 @@
    "lat": 37.913935
   },
   {
+   "cid": "way/1560434208",
+   "name": "越前屋ホテル",
+   "company": "越前屋ホテル",
+   "company_full": "合資会社越前屋ホテル",
+   "corporate_number": "5110003000915",
+   "role": "operator",
+   "role_label": "運営者",
+   "distance_m": 17,
+   "note": "推定。建物名と同名の法人「合資会社越前屋ホテル」（法人番号5110003000915）が建物の場所（新潟県三条市元町２番１６号、建物から約17m）に登記されている。運営者であることを直接示す資料はない",
+   "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5110003000915",
+   "lng": 138.955441,
+   "lat": 37.630796
+  },
+  {
    "cid": "way/321507937",
    "name": "井越商事ビル",
    "company": "井越商事ビル",
@@ -4495,6 +4579,20 @@
    "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7080101012541",
    "lng": 139.074479,
    "lat": 35.092375
+  },
+  {
+   "cid": "way/1344553801",
+   "name": "富士山三島東急ホテル",
+   "company": "富士山三島東急ホテル",
+   "company_full": "株式会社富士山三島東急ホテル",
+   "corporate_number": "7080101021237",
+   "role": "operator",
+   "role_label": "運営者",
+   "distance_m": 29,
+   "note": "推定。建物名と同名の法人「株式会社富士山三島東急ホテル」（法人番号7080101021237）が建物の場所（静岡県三島市一番町１７番１号、建物から約29m）に登記されている。運営者であることを直接示す資料はない",
+   "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7080101021237",
+   "lng": 138.911139,
+   "lat": 35.125679
   },
   {
    "cid": "way/278795573",
@@ -4943,6 +5041,20 @@
    "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8190001000691",
    "lng": 136.510191,
    "lat": 34.732002
+  },
+  {
+   "cid": "way/1472116162",
+   "name": "草津第一ホテル",
+   "company": "草津第一ホテル",
+   "company_full": "株式会社草津第一ホテル",
+   "corporate_number": "4160001012784",
+   "role": "operator",
+   "role_label": "運営者",
+   "distance_m": 32,
+   "note": "推定。建物名と同名の法人「株式会社草津第一ホテル」（法人番号4160001012784）が建物の場所（滋賀県草津市若竹町５番５号、建物から約32m）に登記されている。運営者であることを直接示す資料はない",
+   "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4160001012784",
+   "lng": 135.969364,
+   "lat": 35.024293
   },
   {
    "cid": "way/584852440",
@@ -6513,6 +6625,20 @@
    "lat": 34.235732
   },
   {
+   "cid": "way/310948282",
+   "name": "松江プラザホテル",
+   "company": "松江プラザホテル",
+   "company_full": "有限会社松江プラザホテル",
+   "corporate_number": "9280002002140",
+   "role": "operator",
+   "role_label": "運営者",
+   "distance_m": 2,
+   "note": "推定。建物名と同名の法人「有限会社松江プラザホテル」（法人番号9280002002140）が建物の場所（島根県松江市朝日町４６９番地１、建物から約2m）に登記されている。運営者であることを直接示す資料はない",
+   "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9280002002140",
+   "lng": 133.0634,
+   "lat": 35.46321
+  },
+  {
    "cid": "way/361818259",
    "name": "高梁国際ホテル",
    "company": "高梁国際ホテル",
@@ -6553,6 +6679,20 @@
    "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8260001002053",
    "lng": 133.90193,
    "lat": 34.653628
+  },
+  {
+   "cid": "way/511692523",
+   "name": "西大寺グランドホテル",
+   "company": "西大寺グランドホテル",
+   "company_full": "株式会社西大寺グランドホテル",
+   "corporate_number": "8260001010221",
+   "role": "operator",
+   "role_label": "運営者",
+   "distance_m": 9,
+   "note": "推定。建物名と同名の法人「株式会社西大寺グランドホテル」（法人番号8260001010221）が建物の場所（岡山県岡山市東区西大寺中２丁目１２番９号、建物から約9m）に登記されている。運営者であることを直接示す資料はない",
+   "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8260001010221",
+   "lng": 134.033853,
+   "lat": 34.656024
   },
   {
    "cid": "way/306333696",
@@ -7199,6 +7339,20 @@
    "lat": 32.959719
   },
   {
+   "cid": "way/1308551394",
+   "name": "宇和島第一ホテル",
+   "company": "宇和島第一ホテル",
+   "company_full": "有限会社宇和島第一ホテル",
+   "corporate_number": "4500002022525",
+   "role": "operator",
+   "role_label": "運営者",
+   "distance_m": 36,
+   "note": "推定。建物名と同名の法人「有限会社宇和島第一ホテル」（法人番号4500002022525）が建物の場所（愛媛県宇和島市中央町１丁目３番９号、建物から約36m）に登記されている。運営者であることを直接示す資料はない",
+   "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4500002022525",
+   "lng": 132.568809,
+   "lat": 33.220855
+  },
+  {
    "cid": "way/881814971",
    "name": "今治プラザホテル",
    "company": "今治プラザホテル",
@@ -7267,6 +7421,20 @@
    "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2290001015116",
    "lng": 130.410177,
    "lat": 33.595595
+  },
+  {
+   "cid": "way/315989260",
+   "name": "ハカタビジネスホテル",
+   "company": "ハカタビジネスホテル",
+   "company_full": "株式会社ハカタビジネスホテル",
+   "corporate_number": "5290001015781",
+   "role": "operator",
+   "role_label": "運営者",
+   "distance_m": 8,
+   "note": "推定。建物名と同名の法人「株式会社ハカタビジネスホテル」（法人番号5290001015781）が建物の場所（福岡県福岡市博多区博多駅前２丁目１６番３号、建物から約8m）に登記されている。運営者であることを直接示す資料はない",
+   "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5290001015781",
+   "lng": 130.417783,
+   "lat": 33.590429
   },
   {
    "cid": "way/295758328",
@@ -7393,6 +7561,34 @@
    "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1350001014871",
    "lng": 131.466061,
    "lat": 31.803741
+  },
+  {
+   "cid": "way/1365868159",
+   "name": "メインホテル",
+   "company": "メインホテル",
+   "company_full": "メインホテル株式会社",
+   "corporate_number": "6350001008943",
+   "role": "operator",
+   "role_label": "運営者",
+   "distance_m": 14,
+   "note": "推定。建物名と同名の法人「メインホテル株式会社」（法人番号6350001008943）が建物の場所（宮崎県都城市上町８街区９号、建物から約14m）に登記されている。運営者であることを直接示す資料はない",
+   "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6350001008943",
+   "lng": 131.063039,
+   "lat": 31.724862
+  },
+  {
+   "cid": "way/287804856",
+   "name": "エアラインホテル",
+   "company": "エアラインホテル",
+   "company_full": "株式会社エアラインホテル",
+   "corporate_number": "9350001002019",
+   "role": "operator",
+   "role_label": "運営者",
+   "distance_m": 9,
+   "note": "推定。建物名と同名の法人「株式会社エアラインホテル」（法人番号9350001002019）が建物の場所（宮崎県宮崎市橘通西３丁目１０番１９号、建物から約9m）に登記されている。運営者であることを直接示す資料はない",
+   "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9350001002019",
+   "lng": 131.422665,
+   "lat": 31.916474
   },
   {
    "cid": "way/304386135",

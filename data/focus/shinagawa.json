@@ -1,19 +1,19 @@
 {
  "area": "品川駅周辺（半径1km：港南・高輪）",
- "measured_at": "2026-11-10T14:00:02.727Z",
+ "measured_at": "2026-11-10T16:22:54.829Z",
  "all": {
   "buildings": 507,
-  "any": 84,
-  "operator_or_owner": 80,
+  "any": 85,
+  "operator_or_owner": 81,
   "general_contractor": 53,
-  "checked_unknown": 17
+  "checked_unknown": 18
  },
  "major": {
   "buildings": 90,
   "any": 61,
   "operator_or_owner": 59,
   "general_contractor": 49,
-  "checked_unknown": 12
+  "checked_unknown": 13
  },
  "rows": [
   {
@@ -232,7 +232,7 @@
    "lat": 35.63092183593631,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-10）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/93172729",
@@ -1490,7 +1490,7 @@
   },
   {
    "cid": "way/163562798",
-   "name": "ams Japan Co. Ltd.",
+   "name": "ams Japan Co. Ltd.が入る建物",
    "levels": null,
    "height": null,
    "major": false,
@@ -3942,7 +3942,7 @@
   },
   {
    "cid": "way/215743313",
-   "name": "ツバキ山久チエイン",
+   "name": "ツバキ山久チエインが入る建物",
    "levels": 9,
    "height": null,
    "major": false,
@@ -5754,7 +5754,11 @@
    "major": false,
    "lng": 139.74140524864197,
    "lat": 35.62121996596836,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "河野臨牀医学研究所"
+    ]
+   },
    "share": null,
    "note": null
   },

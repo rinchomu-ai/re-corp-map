@@ -1,17 +1,17 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-10T14:00:10.578Z",
+ "measured_at": "2026-11-10T16:23:01.020Z",
  "all": {
   "buildings": 857,
-  "any": 209,
-  "operator_or_owner": 197,
+  "any": 210,
+  "operator_or_owner": 198,
   "general_contractor": 155,
   "checked_unknown": 21
  },
  "major": {
   "buildings": 194,
-  "any": 135,
-  "operator_or_owner": 129,
+  "any": 136,
+  "operator_or_owner": 130,
   "general_contractor": 121,
   "checked_unknown": 21
  },
@@ -3351,7 +3351,7 @@
   },
   {
    "cid": "way/149158111",
-   "name": "大和証券",
+   "name": "大和証券が入る建物",
    "levels": 9,
    "height": null,
    "major": false,
@@ -3880,7 +3880,11 @@
    "major": true,
    "lng": 139.770045876503,
    "lat": 35.67932201587864,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "スーパーホテル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4569,7 +4573,7 @@
   },
   {
    "cid": "way/171848757",
-   "name": "高瀬物産",
+   "name": "高瀬物産が入る建物",
    "levels": 9,
    "height": null,
    "major": false,

@@ -1,17 +1,17 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-10T14:00:12.991Z",
+ "measured_at": "2026-11-10T16:23:02.950Z",
  "all": {
   "buildings": 1362,
-  "any": 217,
-  "operator_or_owner": 200,
+  "any": 218,
+  "operator_or_owner": 201,
   "general_contractor": 150,
   "checked_unknown": 9
  },
  "major": {
   "buildings": 218,
-  "any": 142,
-  "operator_or_owner": 131,
+  "any": 143,
+  "operator_or_owner": 132,
   "general_contractor": 127,
   "checked_unknown": 9
  },
@@ -1867,7 +1867,7 @@
   },
   {
    "cid": "way/146193811",
-   "name": "赤坂熱供給株式会社・島崎眼科など5件が入る建物",
+   "name": "島崎眼科・赤坂熱供給株式会社など5件が入る建物",
    "levels": 9,
    "height": null,
    "major": false,
@@ -2099,7 +2099,7 @@
   },
   {
    "cid": "way/146193865",
-   "name": "MAIL BOXES ETC.",
+   "name": "MAIL BOXES ETC.が入る建物",
    "levels": 7,
    "height": null,
    "major": false,
@@ -2919,7 +2919,7 @@
   },
   {
    "cid": "way/147398797",
-   "name": "アーバンホームズ",
+   "name": "アーバンホームズ・ファミリーマートなど3件が入る建物",
    "levels": null,
    "height": null,
    "major": false,
@@ -3438,21 +3438,21 @@
   },
   {
    "cid": "way/147835640",
-   "name": "ホテルマイステイズプレミア赤坂",
+   "name": "ホテルマイステイズ",
    "levels": 11,
    "height": null,
    "major": true,
    "lng": 139.73863184452057,
    "lat": 35.670305870180385,
    "roles": {
+    "operator": [
+     "マイステイズ・ホテル・マネジメント"
+    ],
     "owner": [
      "インヴィンシブル投資法人"
     ],
     "general_contractor": [
      "東急建設"
-    ],
-    "operator": [
-     "マイステイズ・ホテル・マネジメント"
     ]
    },
    "share": null,
@@ -4348,7 +4348,7 @@
   },
   {
    "cid": "way/148441436",
-   "name": "KABA",
+   "name": "KABAが入る建物",
    "levels": null,
    "height": null,
    "major": false,
@@ -4963,7 +4963,7 @@
   },
   {
    "cid": "way/148781180",
-   "name": "LiNKX",
+   "name": "LiNKXが入る建物",
    "levels": 8,
    "height": null,
    "major": false,
@@ -5687,7 +5687,7 @@
   },
   {
    "cid": "way/148789333",
-   "name": "サウジアラビア大使館",
+   "name": "サウジアラビア大使館が入る建物",
    "levels": 11,
    "height": null,
    "major": true,
@@ -8297,7 +8297,7 @@
   },
   {
    "cid": "way/209578643",
-   "name": "アオイスタジオ",
+   "name": "アオイスタジオが入る建物",
    "levels": 6,
    "height": 21.9,
    "major": false,
@@ -8645,7 +8645,7 @@
   },
   {
    "cid": "way/218873612",
-   "name": "港区立麻布図書館",
+   "name": "港区立麻布図書館・あっぴぃ麻布が入る建物",
    "levels": 5,
    "height": 16,
    "major": false,
@@ -10941,7 +10941,7 @@
   },
   {
    "cid": "way/206474954",
-   "name": "想像社",
+   "name": "想像社が入る建物",
    "levels": null,
    "height": null,
    "major": false,
@@ -11005,7 +11005,7 @@
   },
   {
    "cid": "way/206475058",
-   "name": "IMAGICA Lab",
+   "name": "IMAGICA Labが入る建物",
    "levels": 10,
    "height": null,
    "major": true,
@@ -11942,7 +11942,7 @@
   },
   {
    "cid": "way/134192251",
-   "name": "東京電力 銀座支社",
+   "name": "東京電力 銀座支社が入る建物",
    "levels": 11,
    "height": null,
    "major": true,
@@ -13202,7 +13202,7 @@
   },
   {
    "cid": "way/148688532",
-   "name": "中国国際航空公司 日本支店/東京支店",
+   "name": "中国国際航空公司 日本支店/東京支店が入る建物",
    "levels": 9,
    "height": null,
    "major": false,
@@ -17750,7 +17750,11 @@
    "major": true,
    "lng": 139.7521984577179,
    "lat": 35.656943193634405,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "アールエヌティーホテルズ"
+    ]
+   },
    "share": null,
    "note": null
   },
