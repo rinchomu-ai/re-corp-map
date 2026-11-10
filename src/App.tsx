@@ -488,7 +488,7 @@ export default function App() {
             ) : (
               <>
                 <li>
-                  <span className="swatch" style={{ background: FILTER_HIGHLIGHT_COLOR }} /> {mapMode.kind === "gc" ? "施工会社として確認" : "選択企業が関係"}（✓ピン）
+                  <span className="swatch" style={{ background: FILTER_HIGHLIGHT_COLOR }} /> {mapMode.kind === "gc" ? "施工会社として確認" : mapMode.kind === "reit" ? "REITが所有" : "選択企業が関係"}（✓ピン）
                 </li>
                 <li>
                   <span className="swatch" style={{ background: UNVERIFIED_COLOR }} /> 対象外・未確認

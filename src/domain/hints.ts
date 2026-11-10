@@ -2,7 +2,7 @@
  * 未検証の参考情報（Wikidata 由来）の索引と、フィルター判定。
  * 確認済み関係（Relationship）とは別系統で扱い、結果も別集合として返す。
  */
-import type { MapMode } from "./logic";
+import { isReitName, type MapMode } from "./logic";
 import type { Company, Role } from "./types";
 
 export interface HintItem {
@@ -87,6 +87,10 @@ function current(i: HintItem, today: string) {
 export function hintMatches(index: HintIndex, mode: MapMode, today: string): Set<string> | null {
   if (mode.kind === "normal") return null;
   const out = new Set<string>();
+  if (mode.kind === "reit") {
+    for (const [cid, b] of index.byCid) if (b.items.some((i) => i.role === "owner" && isReitName(i.company) && current(i, today))) out.add(cid);
+    return out;
+  }
   if (!isHintCompanyId(mode.companyId)) return out;
   const roles: readonly Role[] | null = mode.kind === "gc" ? ["general_contractor"] : mode.roles;
   for (const [cid, b] of index.byCid)

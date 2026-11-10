@@ -132,7 +132,14 @@ export function companyBuildingCounts(rels: Relationship[], today: string): Map<
 export type MapMode =
   | { kind: "normal" }
   | { kind: "company"; companyId: string; roles: Role[] | null }
-  | { kind: "gc"; companyId: string };
+  | { kind: "gc"; companyId: string }
+  /** REIT（投資法人）が所有する建物だけを強調 */
+  | { kind: "reit" };
+
+/** REIT（不動産投資法人）の名前か */
+export function isReitName(name: string | null | undefined): boolean {
+  return !!name && name.includes("投資法人");
+}
 
 export interface ColorPlan {
   /** building_id -> 色 */
@@ -156,6 +163,8 @@ export function buildColorPlan(
   let matched: Set<string> | null = null;
   if (mode.kind === "company") matched = companyFilterBuildings(mode.companyId, rels, today, mode.roles);
   if (mode.kind === "gc") matched = generalContractorBuildings(mode.companyId, rels);
+  if (mode.kind === "reit")
+    matched = new Set(rels.filter((r) => r.role === "owner" && isActive(r, today) && isReitName(companiesById.get(r.company_id)?.name)).map((r) => r.building_id));
 
   for (const b of buildings) {
     if (matched) colors.set(b.building_id, matched.has(b.building_id) ? FILTER_HIGHLIGHT_COLOR : DIMMED_COLOR);

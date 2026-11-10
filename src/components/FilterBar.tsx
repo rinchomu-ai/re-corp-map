@@ -1,10 +1,10 @@
 import { useState } from "react";
-import { type MapMode } from "../domain/logic";
+import { isReitName, type MapMode } from "../domain/logic";
 import { type Company } from "../domain/types";
 import { availableGroups, isGroupOn, toggleGroup } from "../domain/roleGroups";
 
 type ChipCompany = Company & { is_unverified?: boolean; revenue?: number | null; is_real_estate?: boolean };
-type Tab = "estate" | "gc";
+type Tab = "estate" | "reit" | "gc";
 const MAX_CHIPS = 40;
 /** 未検証の会社は、関係建物がこの数以上のときだけボタンに出す（それ以外は検索から選べる） */
 const MIN_BUILDINGS_UNVERIFIED = 3;
@@ -31,6 +31,7 @@ interface Props {
  * 企業フィルター。不動産会社（開発・所有・運営・投資）とゼネコン（施工）を別の列に分ける。
  *  - 不動産会社を選ぶ → 企業別フィルター（関係する建物）
  *  - ゼネコンを選ぶ   → ゼネコン絞り込み（施工した建物だけ）
+ *  - REIT のタブ     → REIT（投資法人）が所有する建物だけを強調。REIT 名を選ぶとその REIT の建物だけ
  */
 export function FilterBar({
   companies,
@@ -45,7 +46,9 @@ export function FilterBar({
   onChange,
 }: Props) {
   const [tabState, setTab] = useState<Tab>("estate");
-  const tab: Tab = mode.kind === "gc" ? "gc" : mode.kind === "company" ? "estate" : tabState;
+  const reitIds = new Set(companies.filter((c) => isReitName(c.name)).map((c) => c.company_id));
+  const tab: Tab =
+    mode.kind === "gc" ? "gc" : mode.kind === "reit" ? "reit" : mode.kind === "company" ? (reitIds.has(mode.companyId) ? "reit" : "estate") : tabState;
 
   const isGc = (c: ChipCompany) => gcCompanyIds?.has(c.company_id) ?? false;
   // 大きい会社（売上高の大きい順）から左に。売上高が不明な会社は後ろに回し、その中では建物数順
@@ -57,12 +60,19 @@ export function FilterBar({
     (counts.get(b.company_id) ?? 0) - (counts.get(a.company_id) ?? 0);
 
   const enough = (c: ChipCompany, counts: Map<string, number>) => (counts.get(c.company_id) ?? 0) >= (c.is_unverified ? MIN_BUILDINGS_UNVERIFIED : 1);
-  const estate = companies.filter((c) => !isGc(c) && enough(c, companyCounts)).sort(sortBy(companyCounts, true));
+  const estate = companies.filter((c) => !isGc(c) && !reitIds.has(c.company_id) && enough(c, companyCounts)).sort(sortBy(companyCounts, true));
+  // REIT は所有している棟数の多い順
+  const reits = companies
+    .filter((c) => reitIds.has(c.company_id) && (companyCounts.get(c.company_id) ?? 0) >= 1)
+    .sort((a, b) => (companyCounts.get(b.company_id) ?? 0) - (companyCounts.get(a.company_id) ?? 0));
   const gcs = gcCompanies.filter((c) => enough(c, gcCounts)).sort(sortBy(gcCounts));
-  const list = (tab === "estate" ? estate : gcs).slice(0, MAX_CHIPS);
-  const counts = tab === "estate" ? companyCounts : gcCounts;
+  const list = (tab === "estate" ? estate : tab === "reit" ? reits : gcs).slice(0, tab === "reit" ? 80 : MAX_CHIPS);
+  const counts = tab === "gc" ? gcCounts : companyCounts;
 
-  const selectedId = mode.kind === "normal" ? null : mode.companyId;
+  const selectedId = mode.kind === "company" || mode.kind === "gc" ? mode.companyId : null;
+  // 「すべて」：REIT タブでは REIT の建物全部を強調、ほかのタブでは絞り込みなし
+  const allMode: MapMode = tab === "reit" ? { kind: "reit" } : { kind: "normal" };
+  const allOn = mode.kind === allMode.kind;
   if (selectedId && !list.some((c) => c.company_id === selectedId)) {
     const extra = (tab === "estate" ? companies : gcCompanies).find((c) => c.company_id === selectedId);
     if (extra) list.unshift(extra);
@@ -73,7 +83,7 @@ export function FilterBar({
   const groups = mode.kind === "company" ? availableGroups(companyRoles?.get(mode.companyId)).filter((g) => g.id !== "build") : [];
 
   function pick(c: ChipCompany) {
-    if (selectedId === c.company_id) return onChange({ kind: "normal" });
+    if (selectedId === c.company_id) return onChange(allMode);
     onChange(tab === "gc" ? { kind: "gc", companyId: c.company_id } : { kind: "company", companyId: c.company_id, roles: null });
   }
 
@@ -83,6 +93,7 @@ export function FilterBar({
         {(
           [
             ["estate", "不動産会社", estate.length],
+            ["reit", "REIT", reits.length],
             ["gc", "ゼネコン", gcs.length],
           ] as const
         ).map(([id, label, n]) => (
@@ -93,7 +104,9 @@ export function FilterBar({
             className={`tab ${tab === id ? "tab--on" : ""}`}
             onClick={() => {
               setTab(id);
-              if (mode.kind !== "normal") onChange({ kind: "normal" });
+              // REIT タブを開いたら、すぐに REIT の建物だけを強調する
+              if (id === "reit") onChange({ kind: "reit" });
+              else if (mode.kind !== "normal") onChange({ kind: "normal" });
             }}
           >
             {label}
@@ -102,13 +115,9 @@ export function FilterBar({
         ))}
       </div>
 
-      <div className="chips" role="toolbar" aria-label={tab === "estate" ? "不動産会社で絞り込む" : "ゼネコンで絞り込む"}>
-        <button
-          className={`chip chip--all ${mode.kind === "normal" ? "chip--on" : ""}`}
-          aria-pressed={mode.kind === "normal"}
-          onClick={() => onChange({ kind: "normal" })}
-        >
-          すべて
+      <div className="chips" role="toolbar" aria-label={tab === "estate" ? "不動産会社で絞り込む" : tab === "reit" ? "REITで絞り込む" : "ゼネコンで絞り込む"}>
+        <button className={`chip chip--all ${allOn ? "chip--on" : ""}`} aria-pressed={allOn} onClick={() => onChange(allMode)}>
+          {tab === "reit" ? "REITすべて" : "すべて"}
         </button>
         {list.map((c) => (
           <button
@@ -154,6 +163,19 @@ export function FilterBar({
               })}
             </div>
           )}
+        </div>
+      )}
+      {mode.kind === "reit" && (
+        <div className="filterbar" aria-live="polite">
+          <div className="filterbar__head">
+            <strong>REIT（投資法人）</strong> が所有する建物
+            <span className="filterbar__count">
+              該当 {matchedCount ?? 0}棟{matchedUnverified > 0 && <small>（うち未検証 {matchedUnverified}）</small>}
+            </span>
+            <button className="btn btn--small" onClick={() => onChange({ kind: "normal" })}>
+              解除
+            </button>
+          </div>
         </div>
       )}
       {mode.kind === "gc" && (
