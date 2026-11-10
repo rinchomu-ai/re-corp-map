@@ -16,7 +16,8 @@ maplibregl.setWorkerUrl(workerUrl);
 import { Protocol } from "pmtiles";
 let pmtilesRegistered = false;
 import type { CandidateCollection } from "../data/load";
-import { INITIAL_VIEW } from "../domain/area";
+import { INITIAL_VIEW, isInJapan } from "../domain/area";
+import { LocateControl, PitchToggleControl } from "./viewControls";
 import { HINT_MATCH_COLOR, INFO_COLOR, SELECTED_COLOR } from "../domain/logic";
 import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
 
@@ -97,6 +98,8 @@ interface Props {
   onNationalClick?: (at: { lng: number; lat: number }) => void;
   /** 案内メッセージ（対象外の建物をタップした等） */
   onNotice?: (msg: string, at?: { lng: number; lat: number }) => void;
+  /** 起動時に現在地を尋ね、許可されたら（日本国内なら）現在地周辺へ移動して青い丸を出す */
+  autoLocate?: boolean;
   /** 全国の建物候補タイル（PMTiles）のURL。未設定ならベースマップの建物を表示のみ */
   nationalTilesUrl?: string;
   /** 全国タイルから除外するソースID（独自GeoJSON側で描画している建物） */
@@ -149,6 +152,7 @@ export function MapView(p: Props) {
   onSelectRef.current = p.onSelect;
   const latest = useRef(p);
   latest.current = p;
+  const locateRef = useRef<LocateControl | null>(null);
 
   // ---- 初期化 ----
   useEffect(() => {
@@ -167,14 +171,23 @@ export function MapView(p: Props) {
       bearing: INITIAL_VIEW.bearing,
       maxPitch: 70,
       attributionControl: { compact: true, customAttribution: p.extraAttribution },
+      // 標準ボタンの説明文を日本語に
+      locale: {
+        "NavigationControl.ZoomIn": "拡大",
+        "NavigationControl.ZoomOut": "縮小",
+        "NavigationControl.ResetBearing": "北を上に戻す（指でドラッグすると回転）",
+        "AttributionControl.ToggleAttribution": "地図の出典を表示",
+        "AttributionControl.MapFeedback": "地図の誤りを報告",
+      },
     });
     mapRef.current = map;
     if (import.meta.env.DEV) (window as unknown as { __map: MLMap }).__map = map;
-    map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "bottom-right");
-    map.addControl(
-      new maplibregl.GeolocateControl({ positionOptions: { enableHighAccuracy: true }, trackUserLocation: false }),
-      "bottom-right",
-    );
+    // 右下：現在地（青い丸）・3D/2D 切り替え・ズーム・方位（北に戻す）。どれも何度でも押せる
+    const locate = new LocateControl((msg) => latest.current.onNotice?.(msg));
+    locateRef.current = locate;
+    map.addControl(locate, "bottom-right");
+    map.addControl(new PitchToggleControl(), "bottom-right");
+    map.addControl(new maplibregl.NavigationControl({ visualizePitch: false }), "bottom-right");
 
     // 地図の見た目（スタイル）が読めた時点で独自レイヤーを足す。"load" は最初の画面の描画完了まで待つため、
     // そこまで待つと建物データの読み込み開始が遅れ、スマホで数十秒かかっていた
@@ -322,6 +335,7 @@ export function MapView(p: Props) {
       map.on("mouseleave", L_PIN_DOT, () => (map.getCanvas().style.cursor = ""));
       readyRef.current = true;
       setReady(true);
+      if (latest.current.autoLocate) locate.locate({ silent: true, accept: isInJapan });
       // 「読み込み中」は地図が描ける時点で消す（idle まで待つと周辺タイルを全部読むまで消えず、スマホで数十秒かかる）
       latest.current.onReady?.();
       applyStates();
@@ -554,7 +568,7 @@ export function MapView(p: Props) {
 
   useEffect(() => {
     if (!p.fly || !mapRef.current) return;
-    mapRef.current.flyTo({ center: [p.fly.lng, p.fly.lat], zoom: p.fly.zoom ?? 17, pitch: 55, essential: true });
+    mapRef.current.flyTo({ center: [p.fly.lng, p.fly.lat], zoom: p.fly.zoom ?? 17, essential: true }); // 傾き（3D/2D）は今のまま
   }, [p.fly]);
 
   return <div ref={ref} className="map" role="application" aria-label="3D建物マップ" />;

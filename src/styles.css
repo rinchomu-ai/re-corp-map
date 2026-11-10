@@ -974,3 +974,33 @@ a.iconbtn {
   font-weight: 600;
   text-align: center;
 }
+
+/* 右下の地図操作ボタン（自作分） */
+.rcm-ctrl {
+  display: grid;
+  place-items: center;
+  font: 700 13px/1 system-ui, sans-serif;
+  color: #2b2f36;
+}
+.rcm-ctrl-locate {
+  color: #2f6bff;
+}
+.rcm-ctrl--waiting svg {
+  animation: rcm-pulse 1s ease-in-out infinite;
+}
+@keyframes rcm-pulse {
+  50% {
+    opacity: 0.3;
+  }
+}
+/* 現在地の青い丸（地図アプリでおなじみの表示） */
+.rcm-user-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #1a73e8;
+  border: 3px solid #fff;
+  box-shadow:
+    0 0 0 8px rgba(26, 115, 232, 0.2),
+    0 1px 4px rgba(0, 0, 0, 0.35);
+}
