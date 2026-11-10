@@ -61,21 +61,6 @@ function nationalColor(defaultColor: string, nonTarget: string) {
   ];
 }
 
-/**
- * モバイルで、タップした地点が下部の概要カードに隠れる場合だけ、隠れない位置まで最小限ずらす。
- * 見えている建物をタップしたときは地図を動かさない（タップのたびに位置がずれないように）
- */
-export function cardShift(width: number, height: number, tapY: number): number {
-  if (width >= 900) return 0; // PC はカードが左側に出るので動かさない
-  const visibleBottom = height * 0.4; // 概要カードは画面下部（最大58%）を覆う
-  return tapY > visibleBottom ? tapY - visibleBottom * 0.8 : 0;
-}
-function keepAboveCard(map: MLMap, tapY: number) {
-  const c = map.getContainer();
-  const dy = cardShift(c.clientWidth, c.clientHeight, tapY);
-  if (dy > 0) map.panBy([0, dy], { duration: 300 });
-}
-
 export interface Pin {
   fid: number;
   lng: number;
@@ -369,7 +354,6 @@ export function MapView(p: Props) {
         return;
       }
       const top = topF?.id;
-      keepAboveCard(map, e.point.y);
       onSelectRef.current(top !== undefined ? Number(top) : fids[0] ?? null, fids.slice(0, 6));
     });
     map.on("click", (e) => {
@@ -389,7 +373,6 @@ export function MapView(p: Props) {
         levels: typeof pr.levels === "number" ? pr.levels : null,
       };
       if (!isTappableCandidate(tags)) return latest.current.onNotice?.(NOT_TARGET_MSG, { lng: e.lngLat.lng, lat: e.lngLat.lat });
-      keepAboveCard(map, e.point.y);
       latest.current.onNationalSelect?.({
         cid: String(pr.cid),
         name: (pr.name as string) ?? null,
