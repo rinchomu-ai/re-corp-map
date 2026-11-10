@@ -16304,6 +16304,25 @@
    ],
    "name": "Office Tower Y",
    "relations": []
+  },
+  "relation/21279251": {
+   "checked_at": "2026-11-10",
+   "unknown": [],
+   "name": "シティタワー金町タワー棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0027910/",
+     "note": "2015年3月築・37階"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0027910/",
+     "note": "分譲時会社"
+    }
+   ]
   }
  }
 }
