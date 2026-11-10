@@ -1015,3 +1015,29 @@ a.iconbtn {
     0 0 0 8px rgba(26, 115, 232, 0.2),
     0 1px 4px rgba(0, 0, 0, 0.35);
 }
+
+/* 概要カードの REIT の比率（コンパクト表示） */
+.sponsors--compact {
+  margin-top: 6px;
+}
+.sponsors--compact .sponsors__item {
+  padding: 6px 8px;
+}
+.sponsors--compact .sponsors__title {
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+}
+.sponsors--compact .sponsors__list {
+  font-size: 0.85rem;
+  gap: 2px;
+}
+.sponsors--compact .sponsors__list li {
+  grid-template-columns: minmax(0, 1fr) 56px 3.8em;
+}
+.hintfields__share {
+  margin: 6px 0 0;
+  font-size: 0.85rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+}

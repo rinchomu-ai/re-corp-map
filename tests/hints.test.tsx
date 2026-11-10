@@ -1,10 +1,11 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { cleanup, render, screen, waitFor } from "@testing-library/react";
-import { HintsProvider, HintsSection } from "../src/components/Hints";
+import { HintFields, HintsProvider, HintsSection, resetSponsorsCacheForTest } from "../src/components/Hints";
 import { splitHints, type HintsFile } from "../src/domain/hints";
 
 afterEach(() => {
   cleanup();
+  resetSponsorsCacheForTest();
   vi.unstubAllGlobals();
 });
 
@@ -74,6 +75,32 @@ describe("未検証の参考情報", () => {
     expect(screen.getByText(/合計は81%で、補完はしていません/)).toBeTruthy();
     expect(screen.getByText(/建物やREITそのものへの出資比率ではありません/)).toBeTruthy();
     expect(screen.getByRole("link", { name: /テスト運用株式会社 会社概要/ }).getAttribute("href")).toBe("https://example.com/am");
+  });
+
+  it("概要カードでも、所有者がREITなら運用会社の株主と比率を出す（詳細を開かなくても分かる）", async () => {
+    const reitFile = {
+      generated_at: "x",
+      buildings: { "way/3": { ...file.buildings["way/1"], items: [{ ...file.buildings["way/1"].items[0], company: "カード投資法人" }] } },
+    };
+    const { index, regions } = splitHints(reitFile as HintsFile);
+    const [[region, detail]] = [...regions];
+    const sponsors = {
+      reits: {
+        "カード投資法人": { asset_manager: "カード運用株式会社", shareholders: [{ name: "C社", pct: 100 }], source_url: "https://example.com/c", checked_at: "2026-11-10" },
+      },
+    };
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async (url: string) => ({ ok: true, json: async () => (url.endsWith("hints/index.json") ? index : url.endsWith(`hints/r/${region}.json`) ? detail : url.endsWith("reit-sponsors.json") ? sponsors : null) })),
+    );
+    render(
+      <HintsProvider>
+        <HintFields cid="way/3" />
+      </HintsProvider>,
+    );
+    await waitFor(() => expect(screen.getByText("100%")).toBeTruthy());
+    expect(screen.getByText("C社")).toBeTruthy();
+    expect(screen.getByText(/運用会社への出資比率/)).toBeTruthy();
   });
 
   it("情報がない建物・読み込み失敗時は何も出さない", async () => {

@@ -126,6 +126,10 @@ export function HintsSection({ cid, compact = false }: { cid: string | null | un
 }
 
 let sponsorsPromise: Promise<ReitSponsorsFile | null> | null = null;
+/** テスト用：読み込み済みの株主データを捨てる */
+export function resetSponsorsCacheForTest() {
+  sponsorsPromise = null;
+}
 function loadSponsors() {
   sponsorsPromise ??= fetch(`${import.meta.env.BASE_URL}data/reit-sponsors.json`)
     .then((r) => (r.ok ? (r.json() as Promise<ReitSponsorsFile>) : null))
@@ -133,8 +137,11 @@ function loadSponsors() {
   return sponsorsPromise;
 }
 
-/** 所有者のREITについて、資産運用会社の株主と比率を会社ごとに表示する（詳細ページ用） */
-export function ReitSponsors({ reits }: { reits: string[] }) {
+/**
+ * 所有者のREITについて、資産運用会社の株主と比率を会社ごとに表示する。
+ * compact は概要カード用（タップしてすぐ比率が分かるように。注記は短く）
+ */
+export function ReitSponsors({ reits, compact = false }: { reits: string[]; compact?: boolean }) {
   const [file, setFile] = useState<ReitSponsorsFile | null>(null);
   useEffect(() => {
     let alive = true;
@@ -146,13 +153,13 @@ export function ReitSponsors({ reits }: { reits: string[] }) {
   const list = reits.map((r) => [r, file?.reits[r]] as const).filter((x): x is readonly [string, ReitSponsor] => isPublishableSponsor(x[1]));
   if (!list.length) return null;
   return (
-    <div className="sponsors">
+    <div className={`sponsors ${compact ? "sponsors--compact" : ""}`}>
       {list.map(([reit, s]) => {
         const total = totalPct(s);
         return (
           <section key={reit} className="sponsors__item" aria-label={`${reit} の資産運用会社の株主`}>
             <h3 className="sponsors__title">
-              {reit}の資産運用会社の株主
+              {compact ? `${reit}の運用会社の株主` : `${reit}の資産運用会社の株主`}
               <span className="muted">（{s.asset_manager}）</span>
             </h3>
             <ul className="sponsors__list">
@@ -167,7 +174,9 @@ export function ReitSponsors({ reits }: { reits: string[] }) {
               ))}
             </ul>
             <p className="hints__note">
-              資産運用会社（このREITの運用を任されている会社）への出資比率です。建物やREITそのものへの出資比率ではありません。
+              {compact
+                ? "運用会社への出資比率（建物・REIT本体への出資ではありません）。"
+                : "資産運用会社（このREITの運用を任されている会社）への出資比率です。建物やREITそのものへの出資比率ではありません。"}
               {Math.abs(total - 100) > 0.01 && ` 出典の比率の合計は${total}%で、補完はしていません。`}
               出典：
               <a href={s.source_url} target="_blank" rel="noreferrer noopener">
@@ -200,6 +209,13 @@ export function HintFields({ cid, skipRoles = [] }: { cid: string | null | undef
     .map((r) => ({ ...r, names: [...new Set(h.items.filter((i) => i.role === r.role).map((i) => i.company))] }))
     .filter((r) => r.names.length);
   if (!rows.length) return null;
+  // REIT が所有者のとき：建物の持分と、運用会社の株主・比率をカードの中で見せる（詳細を開かなくても分かるように）
+  const owners = skipRoles.includes("owner") ? [] : h.items.filter((i) => i.role === "owner");
+  const reits = [...new Set(owners.filter((i) => i.company.includes("投資法人")).map((i) => i.company))];
+  const shares = owners
+    .filter((i) => i.ownership?.building_share_pct != null)
+    .map((i) => ({ company: i.company, pct: i.ownership!.building_share_pct as number }))
+    .filter((x, n, a) => a.findIndex((y) => y.company === x.company) === n);
   return (
     <div className="hintfields">
       <dl className="kv">
@@ -213,6 +229,17 @@ export function HintFields({ cid, skipRoles = [] }: { cid: string | null | undef
           </div>
         ))}
       </dl>
+      {shares.length > 0 && (
+        <p className="hintfields__share">
+          {shares.map((x) => (
+            <span key={x.company}>
+              {x.company}の建物の持分 <strong>{x.pct}%</strong>
+            </span>
+          ))}
+          <span className="muted">（出典の記載のまま。建物の所有割合）</span>
+        </p>
+      )}
+      <ReitSponsors reits={reits} compact />
       <p className="hints__note">「未検証」はWikidata・ウィキペディア・各社公式サイトから自動取得した、人の確認前の情報です。</p>
     </div>
   );
