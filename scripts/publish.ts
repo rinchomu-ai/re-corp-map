@@ -435,6 +435,21 @@ console.log({ reit_sponsors: Object.keys(sponsorsOut).length, withheld: Object.k
   console.log({ company_notes: Object.keys(ok).length });
 }
 
+// 名前のない建物に、中にある施設（OSM の点）の名前を地域ごとに配信する（scripts/ingest/poi-names.ts の出力）
+{
+  const pn = read<{ buildings: Record<string, { lng: number; lat: number; pois: [string, string][] }> }>("data/ingest/osm/poi-names.json", { buildings: {} });
+  rmSync(join(ROOT, "public/data/names"), { recursive: true, force: true });
+  const byRegion = new Map<string, Record<string, [string, string][]>>();
+  for (const [cid, b] of Object.entries(pn.buildings)) {
+    const key = `${Math.floor(b.lat * 4)}_${Math.floor(b.lng * 4)}`;
+    let m = byRegion.get(key);
+    if (!m) byRegion.set(key, (m = {}));
+    m[cid] = b.pois.slice(0, 5);
+  }
+  for (const [key, m] of byRegion) write(`public/data/names/r/${key}.json`, m);
+  console.log({ poi_named_buildings: Object.keys(pn.buildings).length, poi_regions: byRegion.size });
+}
+
 const real = bundle("real", "data/curated");
 const demo = bundle("demo", "data/demo");
 write("public/data/real/bundle.json", real);

@@ -7,6 +7,7 @@ import { companyNames, latestCheckedDate, operatorSummary, relationshipStatusLab
 import { HintFields } from "./Hints";
 import { AddressText } from "./Address";
 import { ringCenter } from "../domain/address";
+import { PoiNote, usePoiLabel } from "./PoiName";
 
 interface Props {
   vm: ViewModel;
@@ -31,10 +32,12 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
   const status = relationshipStatusLabel(b, rels.length);
   const op = operatorSummary(rels, vm.companyById, today);
   const checked = latestCheckedDate(rels, vm.evidenceById);
-  const name = b?.name ?? f.properties.name ?? "名称未登録の建物";
+  const center = ringCenter(f.geometry);
+  const hasName = !!(b?.name ?? f.properties.name);
+  const poi = usePoiLabel(f.properties.candidate_id, center?.[0], center?.[1], !hasName);
+  const name = b?.name ?? f.properties.name ?? poi?.label ?? "名称未登録の建物";
   const detailHref = b ? href.building(b.building_id) : href.candidate(fid);
   const others = nearby.filter((x) => x !== fid);
-  const center = ringCenter(f.geometry);
 
   return (
     <section className="card" aria-label={`${name} の概要`}>
@@ -51,6 +54,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
           <h2 className="card__title">
             <a href={detailHref}>{name}</a>
           </h2>
+          {!hasName && poi && <PoiNote label={poi} />}
           <div className="badges">
             {isDemo && b?.is_fictional && <span className="badge badge--demo">架空データ</span>}
             {[...byRole.keys()].map((r) => (
@@ -103,10 +107,10 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
           <div className="nearby__title">この付近の別の建物</div>
           {others.map((o) => {
             const ob = vm.buildingByFid.get(o);
-            const on = ob?.name ?? vm.featureByFid.get(o)?.properties.name ?? `名称未登録の建物 #${o}`;
+            const of = vm.featureByFid.get(o);
             return (
               <button key={o} className="nearby__item" onClick={() => onPick(o)}>
-                {on}
+                <NearbyName name={ob?.name ?? of?.properties.name ?? null} cid={of?.properties.candidate_id} geometry={of?.geometry} fallback={`名称未登録の建物 #${o}`} />
               </button>
             );
           })}
@@ -114,6 +118,13 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
       )}
     </section>
   );
+}
+
+/** 「この付近の別の建物」の名前（名前がなければ中の施設名から） */
+function NearbyName({ name, cid, geometry, fallback }: { name: string | null; cid?: string; geometry?: CandidateFeature["geometry"]; fallback: string }) {
+  const c = geometry ? ringCenter(geometry) : null;
+  const poi = usePoiLabel(cid, c?.[0], c?.[1], !name);
+  return <>{name ?? poi?.label ?? fallback}</>;
 }
 
 function FragmentKV({ k, v }: { k: string; v: string }) {

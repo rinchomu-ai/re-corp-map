@@ -10,6 +10,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { open } from "node:fs/promises";
 import { join } from "node:path";
 import { PMTiles, type Source } from "pmtiles";
+import { poiLabel, type Poi } from "../../src/domain/poiNames";
 import { VectorTile } from "@mapbox/vector-tile";
 import Pbf from "pbf";
 import { isTappableCandidate } from "../../src/domain/candidateRules";
@@ -41,6 +42,10 @@ if (existsSync(researchPath))
   for (const [cid, r] of Object.entries(JSON.parse(readFileSync(researchPath, "utf8")).buildings as Record<string, { checked_at: string; unknown?: string[]; memo?: string }>))
     if (r.unknown?.length || r.memo)
       notes[cid] ??= { checked_at: r.checked_at, result: `調査済み（${r.checked_at}）${r.unknown?.length ? `：${r.unknown.map((u) => ({ owner: "所有", general_contractor: "施工", operator: "運営", developer: "開発" })[u] ?? u).join("・")}は公開資料で確認できず` : ""}${r.memo ? `。${r.memo}` : ""}` };
+
+// 名前のない建物は、中にある施設（OSM の点）の名前で呼ぶ（scripts/ingest/poi-names.ts の出力）
+const poiPath = join(ROOT, "data/ingest/osm/poi-names.json");
+const poiNames: Record<string, { pois: Poi[] }> = existsSync(poiPath) ? JSON.parse(readFileSync(poiPath, "utf8")).buildings : {};
 
 const fh = await open(TILES, "r");
 const src: Source = {
@@ -99,7 +104,7 @@ for (let x = lon2x(cx - dLng); x <= lon2x(cx + dLng); x++)
         (roles[it.role] ??= []).includes(it.company) || roles[it.role].push(it.company);
         if (it.ownership?.building_share_pct != null) share = `${it.company} ${it.ownership.building_share_pct}%`;
       }
-      rows.push({ cid, name: t.name ?? h?.building_label ?? null, levels: t.levels, height: t.height, major: (t.levels ?? 0) >= 10 || (t.height ?? 0) >= 35, lng, lat, roles, share, note: notes[cid]?.result ?? null });
+      rows.push({ cid, name: t.name ?? h?.building_label ?? poiLabel(poiNames[cid]?.pois)?.label ?? null, levels: t.levels, height: t.height, major: (t.levels ?? 0) >= 10 || (t.height ?? 0) >= 35, lng, lat, roles, share, note: notes[cid]?.result ?? null });
     }
   }
 await fh.close();

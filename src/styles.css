@@ -1048,3 +1048,10 @@ a.iconbtn {
   color: var(--muted);
   margin-left: 1px;
 }
+
+/* 名前のない建物に施設名から付けた呼び名の注記 */
+.poi-note {
+  display: block;
+  font-size: 0.75rem;
+  margin: -2px 0 4px;
+}
