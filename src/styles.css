@@ -962,3 +962,15 @@ a.iconbtn {
 .account__err {
   color: #c62828;
 }
+
+/* 会員限定モードの案内 */
+.gate__note {
+  position: relative;
+  z-index: 31;
+  margin: 0;
+  padding: 10px 16px;
+  background: #fff4e5;
+  color: #7a4b00;
+  font-weight: 600;
+  text-align: center;
+}

@@ -35,3 +35,29 @@ describe("会員ページ", () => {
     expect(screen.queryByLabelText(/パスワード/)).toBeNull();
   });
 });
+
+import { LoginGate } from "../src/auth/LoginGate";
+
+describe("会員限定モード", () => {
+  it("オフなら誰でも中身が見える", () => {
+    render(
+      <AuthProvider>
+        <LoginGate required={false}>
+          <p>地図</p>
+        </LoginGate>
+      </AuthProvider>,
+    );
+    expect(screen.getByText("地図")).toBeTruthy();
+  });
+  it("オンで会員機能が未設定なら、中身を見せず案内を出す", () => {
+    render(
+      <AuthProvider>
+        <LoginGate required>
+          <p>地図</p>
+        </LoginGate>
+      </AuthProvider>,
+    );
+    expect(screen.queryByText("地図")).toBeNull();
+    expect(screen.getByText(/会員限定です/)).toBeTruthy();
+  });
+});
