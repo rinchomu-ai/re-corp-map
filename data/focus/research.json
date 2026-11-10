@@ -2352,7 +2352,7 @@
    ]
   },
   "relation/2102189": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [
     "owner"
    ],
@@ -5572,7 +5572,7 @@
    ]
   },
   "way/382838698": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "パークシティ大崎 ザ タワー",
    "relations": [
@@ -8321,7 +8321,7 @@
    ]
   },
   "way/567614917": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "ガリシア品川",
    "relations": [
@@ -8342,6 +8342,12 @@
      "company": "多田建設",
      "source_url": "https://t23m-navi.jp/indexes/d/4193605",
      "note": "2014年2月築・10階（t23m-navi.jp「ガリシア品川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ＢＲＩ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193605",
+     "note": "旧分譲主"
     }
    ]
   },
@@ -11755,7 +11761,7 @@
    ]
   },
   "way/187653365": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "大崎ウエストシティタワーズW棟",
    "relations": [
@@ -11798,7 +11804,7 @@
    ]
   },
   "way/187653414": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "大崎ウエストシティタワーズE棟",
    "relations": [
@@ -11897,7 +11903,7 @@
    "memo": "「ヴァンガードタワー 東池袋 施工会社」で検索したが確認できず"
   },
   "way/169297943": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "ラグナタワー",
    "relations": [
@@ -12162,7 +12168,7 @@
    ]
   },
   "relation/19217419": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "プライムパークス品川シーサイド ザ・タワー",
    "relations": [
@@ -12255,7 +12261,7 @@
    ]
   },
   "way/1044655289": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "アトラスタワー五反田",
    "relations": [
@@ -12352,7 +12358,7 @@
    ]
   },
   "way/161162875": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "ミッドサザンレジデンス御殿山",
    "relations": [
@@ -12621,7 +12627,7 @@
    "memo": "「天王洲郵船ビル 施工 所有」で検索したが確認できず"
   },
   "way/292033388": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "ドレッセ目黒インプレスタワー",
    "relations": [
@@ -12636,6 +12642,12 @@
      "company": "東急",
      "source_url": "https://www.nomu.com/mansion/library/id/P0004143/",
      "note": "分譲時会社「東京急行電鉄(株)」（現・東急）"
+    },
+    {
+     "role": "developer",
+     "company": "東京急行電鉄",
+     "source_url": "https://t23m-navi.jp/indexes/d/17100",
+     "note": "旧分譲主"
     }
    ]
   },
@@ -12659,7 +12671,7 @@
    ]
   },
   "way/158015650": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "クレヴィアタワー池田山",
    "relations": [
@@ -12734,7 +12746,7 @@
    ]
   },
   "way/584360928": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "大崎ガーデンレジデンス",
    "relations": [
@@ -12778,7 +12790,7 @@
    "memo": "「モメント汐留 施工会社」で検索したが確認できず（2011年竣工、地上23階の賃貸オフィス、設計は山下設計）"
   },
   "way/162947713": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "サンウッド品川天王洲タワー",
    "relations": [
@@ -14071,7 +14083,7 @@
    "relations": []
   },
   "way/591371371": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "ブリリアタワーズ目黒ノースレジデンス",
    "relations": [
@@ -14098,11 +14110,17 @@
      "company": "首都圏不燃建築公社",
      "source_url": "https://www.nomu.com/mansion/library/id/P0029871/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設、竹中工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189630",
+     "note": "2017年12月築・40階（マンションナビ「ブリリアタワーズ目黒ノースレジデンス」）。出典はこの1件のみ"
     }
    ]
   },
   "way/591371373": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "ブリリアタワーズ目黒サウスレジデンス",
    "relations": [
@@ -14129,11 +14147,17 @@
      "company": "首都圏不燃建築公社",
      "source_url": "https://www.nomu.com/mansion/library/id/P0029871/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成・竹中建設共同企業体",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189624",
+     "note": "2017年12月築・38階（マンションナビ「ブリリアタワーズ目黒サウスレジデンス」）。出典はこの1件のみ"
     }
    ]
   },
   "way/807689208": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "シティタワー目黒",
    "relations": [
@@ -14195,7 +14219,7 @@
    "relations": []
   },
   "way/754309187": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "パークシティ武蔵小山 ザ タワー",
    "relations": [
@@ -14464,7 +14488,7 @@
    "memo": "日建連サステナブル建築事例集に記載があったが、資料が「記載内容の二次利用を禁止」としているため出典に使わず未登録"
   },
   "way/1246725350": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "プラウドタワー目黒MARC",
    "relations": [
@@ -14571,7 +14595,7 @@
    ]
   },
   "way/187653339": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "プラウドタワー東五反田",
    "relations": [
@@ -14590,7 +14614,7 @@
    ]
   },
   "way/187653511": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "パークタワーグランスカイ",
    "relations": [
@@ -14639,7 +14663,7 @@
    "relations": []
   },
   "way/201749097": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "パークタワー東京サウス",
    "relations": [
@@ -14664,7 +14688,7 @@
    ]
   },
   "way/218677493": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "ブリリアタワー大崎",
    "relations": [
@@ -14673,11 +14697,17 @@
      "company": "大林組",
      "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0006210/",
      "note": "2007年9月築・地上29階"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/544",
+     "note": "旧分譲主"
     }
    ]
   },
   "way/604003987": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "シティタワー大井町",
    "relations": [
@@ -14686,11 +14716,17 @@
      "company": "西松建設",
      "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/764084/",
      "note": "令和元年7月築・29階"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204140",
+     "note": "旧分譲主"
     }
    ]
   },
   "way/157387190": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "シティタワー品川パークフロント",
    "relations": [
@@ -14758,12 +14794,17 @@
    ]
   },
   "way/380070697": {
-   "checked_at": "2026-11-10",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-11",
+   "unknown": [],
    "name": "タワーコート北品川",
-   "relations": []
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4215759",
+     "note": "2009年1月築・36階（マンションナビ「タワーコート北品川」）。出典はこの1件のみ"
+    }
+   ]
   },
   "way/367468133": {
    "checked_at": "2026-11-10",
@@ -14785,7 +14826,7 @@
    ]
   },
   "way/384186073": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "シティテラス大井仙台坂ヒルトップガーデン",
    "relations": [
@@ -14804,7 +14845,7 @@
    ]
   },
   "way/207543028": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "オーベルグランディオ品川勝島",
    "relations": [
@@ -14873,12 +14914,23 @@
    ]
   },
   "way/367464151": {
-   "checked_at": "2026-11-10",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-11",
+   "unknown": [],
    "name": "大崎ウィズタワー",
-   "relations": []
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/1879139",
+     "note": "2013年11月築・25階（マンションナビ「ルサンク大崎ウィズタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ＮＩＰＰＯ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1879139",
+     "note": "旧分譲主"
+    }
+   ]
   },
   "way/1050215129": {
    "checked_at": "2026-11-10",
@@ -14932,12 +14984,23 @@
    "relations": []
   },
   "way/155510028": {
-   "checked_at": "2026-11-10",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-11",
+   "unknown": [],
    "name": "品川イーストシティタワー",
-   "relations": []
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204391",
+     "note": "2018年10月築・26階（マンションナビ「品川イーストシティタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204391",
+     "note": "旧分譲主"
+    }
+   ]
   },
   "way/161163413": {
    "checked_at": "2026-11-10",
@@ -16331,21 +16394,21 @@
    ]
   },
   "way/621972901": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "トップルーム品川",
    "relations": [],
    "memo": "位置と階数が近い物件「トップルーム品川」（東京都品川区北品川１丁目９－７、12階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/14574）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
   },
   "way/621972882": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "ガーラプレシャス品川イースト",
    "relations": [],
    "memo": "位置と階数が近い物件「ガーラプレシャス品川イースト」（東京都品川区北品川１丁目１７－１、13階、旧分譲主 エフ・ジェー・ネクスト・施工 福田組、https://t23m-navi.jp/indexes/d/222614）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
   },
   "way/567605729": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [
     "general_contractor"
    ],
@@ -16353,7 +16416,7 @@
    "relations": []
   },
   "way/567614915": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [
     "general_contractor"
    ],
@@ -16361,7 +16424,7 @@
    "relations": []
   },
   "way/849736391": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "ミテッツァ品川",
    "relations": [],
@@ -16387,6 +16450,3024 @@
    ],
    "name": "ザ・プリンス さくらタワー東京",
    "relations": []
+  },
+  "way/605792954": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "コア・スターレ西大井",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/105290",
+     "note": "1986年3月築・18階（マンションナビ「コアスターレ西大井」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/105290",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/215728059": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "北品川ホームズ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/2890",
+     "note": "1981年8月築・15階（マンションナビ「北品川ホームズ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "第一ホテルエンタープライズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/2890",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/379581504": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "北品川サンハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4158",
+     "note": "1979年7月築・14階（マンションナビ「北品川サンハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三建不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4158",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "relation/2526094": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "アクス御殿山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/607",
+     "note": "1996年11月築・14階（マンションナビ「アクス御殿山」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/607",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/591101912": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "プレミスト北品川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189693",
+     "note": "2016年2月築・14階（マンションナビ「プレミスト北品川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189693",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/570317081": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "パークシティ大崎ザレジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/2900171",
+     "note": "2015年5月築・18階（マンションナビ「パークシティ大崎ザレジデンス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/2900171",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/207159628": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "東亜サウスキャッスル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://t23m-navi.jp/indexes/d/7169",
+     "note": "1970年12月築・11階（マンションナビ「東亜サウスキャッスル」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東亜土地建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/7169",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/379029554": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ナイスアーバン北品川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://t23m-navi.jp/indexes/d/25892",
+     "note": "1997年2月築・13階（マンションナビ「ナイスアーバン北品川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日栄不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/25892",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/621967177": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "メゾンドヴィレ品川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メゾンドヴィレ品川」（東京都品川区北品川３丁目７－１９、13階、旧分譲主 マルコー・施工 大本組、https://t23m-navi.jp/indexes/d/9851）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/215728034": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "御殿山南パークハウス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/20488",
+     "note": "1997年7月築・11階（マンションナビ「御殿山南パークハウス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/20488",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/379374077": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "北品川フラワーホーム",
+   "relations": [],
+   "memo": "位置と階数が近い物件「北品川フラワーホーム」（東京都品川区北品川２丁目２６－２０、9階、旧分譲主 長谷部建設・施工 不明、https://t23m-navi.jp/indexes/d/5138）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/227715730": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "エスバイエルマンション御殿山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エスバイエルマンション御殿山」（東京都品川区北品川４丁目１０－１０、11階、旧分譲主 エス・バイ・エル・施工 エス・バイ・エル、https://t23m-navi.jp/indexes/d/25861）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/379374078": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "エスバイエルマンション北品川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "明成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/2390",
+     "note": "2001年1月築・12階（マンションナビ「エスバイエルマンション北品川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "エス・バイ・エル",
+     "source_url": "https://t23m-navi.jp/indexes/d/2390",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/379029556": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "リビオ北品川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "ナカノフドー建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/222596",
+     "note": "2011年11月築・11階（マンションナビ「リビオ北品川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日鉄興和不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/222596",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "general_contractor",
+     "company": "山田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213871",
+     "note": "2023年6月築・14階（マンションナビ「リビオ北品川リバーサイドテラス」）。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/380584331": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "北品川ダイヤモンドパレス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "植木組",
+     "source_url": "https://t23m-navi.jp/indexes/d/7147",
+     "note": "1981年1月築・9階（マンションナビ「北品川ダイヤモンドパレス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "丸善建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/7147",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/155144014": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クレストタワー品川シーサイド",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クレストタワー品川シーサイド」（東京都品川区東大井１丁目１１－２５、26階、旧分譲主 ゴールドクレスト・施工 五洋建設、https://t23m-navi.jp/indexes/d/17573）と対応する可能性（推定・距離49m）。名前で確認できないため未登録"
+  },
+  "way/623967359": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "プライムパークス品川シーサイド　ザ・レジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206301",
+     "note": "2018年9月築・15階（マンションナビ「プライムパークス品川シーサイドザ・レジデンス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206301",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/638501638": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "東大井スカイハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「東大井スカイハイツ」（東京都品川区東大井２丁目１３－１０、11階、旧分譲主 ファミリー・施工 長谷川工務店、https://t23m-navi.jp/indexes/d/105237）と対応する可能性（推定・距離46m）。名前で確認できないため未登録"
+  },
+  "way/638501626": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "テラッサエスト",
+   "relations": [],
+   "memo": "位置と階数が近い物件「テラッサエスト」（東京都品川区東大井２丁目１２－２２、14階、旧分譲主 イズム・施工 JT不動産、https://t23m-navi.jp/indexes/d/4161）と対応する可能性（推定・距離30m）。名前で確認できないため未登録"
+  },
+  "way/638466319": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "テラス大井町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「テラス大井町」（東京都品川区東大井３丁目２２－３、5階、旧分譲主 野村不動産・施工 竹中工務店、https://t23m-navi.jp/indexes/d/2971）と対応する可能性（推定・距離61m）。名前で確認できないため未登録"
+  },
+  "way/126806817": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ミサワホームズ東大井",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ミサワホームズ東大井」（東京都品川区東大井１丁目９－２７、9階、旧分譲主 ミサワバン・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/4710）と対応する可能性（推定・距離66m）。名前で確認できないため未登録"
+  },
+  "way/607831802": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "カーサ大井町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "中野組",
+     "source_url": "https://t23m-navi.jp/indexes/d/26625",
+     "note": "1998年6月築・12階（マンションナビ「カーサ大井町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "中野組",
+     "source_url": "https://t23m-navi.jp/indexes/d/26625",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/638611756": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "シティハウス東大井",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シティハウス東大井」（東京都品川区東大井３丁目２７－７、15階、旧分譲主 住友不動産・施工 東海興業、https://t23m-navi.jp/indexes/d/55414）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/607831794": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ザ・パークハウス大井町ウエストコート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/193052",
+     "note": "2012年3月築・15階（マンションナビ「ザ・パークハウス大井町ウエストコート」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/193052",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/607831809": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "マンション仙台坂カトレア",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/17571",
+     "note": "1971年8月築・11階（マンションナビ「マンション仙台坂カトレア」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "トーメン",
+     "source_url": "https://t23m-navi.jp/indexes/d/17571",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/626354009": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "プライム東大井",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プライム東大井」（東京都品川区東大井１丁目８－５、10階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/25601）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+  },
+  "way/384186074": {
+   "checked_at": "2026-11-11",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "スカイコート品川仙台坂",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "スカイコート",
+     "source_url": "https://t23m-navi.jp/indexes/d/40084",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/174323670": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "大井町駅",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/20464",
+     "note": "1997年5月築・14階（マンションナビ「藤和シティホームズ大井町駅前」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "神鋼商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/31368",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "developer",
+     "company": "エフ・ジェー・ネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/22163",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/384314163": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ラ・コピエ大井町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://t23m-navi.jp/indexes/d/25918",
+     "note": "2001年10月築・12階（マンションナビ「ラコピエ大井町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "神鋼商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/25918",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/607831789": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "センチュリープラチナマンション大井町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/106574",
+     "note": "2004年1月築・14階（マンションナビ「センチュリープラチナマンション大井町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ハウジングプラザ",
+     "source_url": "https://t23m-navi.jp/indexes/d/106574",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/621654241": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ルネス大井町ゼームス坂",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルネス大井町ゼームス坂」（東京都品川区東大井５丁目４、14階、旧分譲主 平和奥田・施工 松尾建設、https://t23m-navi.jp/indexes/d/175596）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+  },
+  "way/607831786": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "リシェ大井アネックス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "川田工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4214094",
+     "note": "2002年9月築・11階（マンションナビ「リシェ大井アネックス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "マツヤハウジング",
+     "source_url": "https://t23m-navi.jp/indexes/d/4214094",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/607831787": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "大井町ハウス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/20463",
+     "note": "1983年12月築・9階（マンションナビ「大井町ハウス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/20463",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/123095989": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ニックハイム大井町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "黒川建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/20480",
+     "note": "1982年7月築・10階（マンションナビ「ニックハイム大井町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日栄住宅資材",
+     "source_url": "https://t23m-navi.jp/indexes/d/20480",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/621674258": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ザ・パークハウス大井町イーストコート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ザ・パークハウス大井町イーストコート」（東京都品川区東大井５丁目１２－１、15階、旧分譲主 三菱地所レジデンス・施工 熊谷組、https://t23m-navi.jp/indexes/d/355227）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/638501592": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "モリス大井町南",
+   "relations": [],
+   "memo": "位置と階数が近い物件「モリス大井町南」（東京都品川区東大井３丁目１６－１０、13階、旧分譲主 駿河建設・施工 駿河建設、https://t23m-navi.jp/indexes/d/30270）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/638611733": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "エクセルダイア東大井",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクセルダイア東大井」（東京都品川区東大井３丁目１８－１４、13階、旧分譲主 東邦ハウジング・施工 大日本土木、https://t23m-navi.jp/indexes/d/273829）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/621691474": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "グリーンキャピタル大井ゼームス坂",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グリーンキャピタル大井ゼームス坂」（東京都品川区東大井５丁目５－１１、8階、旧分譲主 力建住販・施工 田中建設、https://t23m-navi.jp/indexes/d/108091）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/621654231": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "シティオ東大井",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シティオ東大井」（東京都品川区東大井５丁目１－１０、9階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1278220）と対応する可能性（推定・距離34m）。名前で確認できないため未登録"
+  },
+  "way/607831729": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "東大井アーバンハイム",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "今西組",
+     "source_url": "https://t23m-navi.jp/indexes/d/118943",
+     "note": "1978年11月築・8階（マンションナビ「東大井アーバンハイム」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "平和開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/118943",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/621674257": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ユニーブル大井町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ユニーブル大井町」（東京都品川区東大井５丁目１２－２、9階、旧分譲主 ユニホー・施工 不明、https://t23m-navi.jp/indexes/d/25929）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/607831728": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "東大井第2アーバンハイム",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "今西組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4214441",
+     "note": "1982年3月築・8階（マンションナビ「東大井第2アーバンハイム」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "平和開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/4214441",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/607831730": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "鈴の家ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "山田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4197235",
+     "note": "1981年8月築・8階（マンションナビ「鈴の家ビル」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "山田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4197235",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/616021948": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "アトラス品川中延",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204951",
+     "note": "2019年3月築・13階（マンションナビ「アトラス品川中延」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "旭化成不動産レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204951",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/525272697": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ルネ品川中延",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルネ品川中延」（東京都品川区中延５丁目１１－２７、7階、旧分譲主 総合地所・施工 飛島建設、https://t23m-navi.jp/indexes/d/17586）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/265378425": {
+   "checked_at": "2026-11-11",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ザ・パークハウス品川荏原町",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204638",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/534392216": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "コンシェリア品川中延",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コンシェリア品川中延」（東京都品川区中延６丁目３－７、15階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/441819）と対応する可能性（推定・距離50m）。名前で確認できないため未登録"
+  },
+  "way/567008332": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "レジデンシャル品川中延グランクラス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4190848",
+     "note": "2015年8月築・14階（マンションナビ「レジデンシャル品川中延グランクラス」）。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/607992203": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ニュー荏原マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ニュー荏原マンション」（東京都品川区中延１丁目６－１７、7階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/31367）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/607992213": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ライオンズマンション荏原中延",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "晟智建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/7150",
+     "note": "1988年9月築・5階（マンションナビ「ライオンズマンション荏原中延」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/7150",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/607992206": {
+   "checked_at": "2026-11-11",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "レジデンシャル品川中延",
+   "relations": []
+  },
+  "way/611249268": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "パークホームズ品川中延",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "本間組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4216349",
+     "note": "2023年12月築・14階（マンションナビ「パークホームズ品川中延」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4216349",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/607992212": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "パシフィック西戸越マンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷川工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/26593",
+     "note": "1974年6月築・7階（マンションナビ「パシフィック西戸越マンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "太平洋興発",
+     "source_url": "https://t23m-navi.jp/indexes/d/26593",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/607992185": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ライオンズマンション中延",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日産建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/9751",
+     "note": "1975年5月築・6階（マンションナビ「ライオンズマンション中延」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/9751",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/607989907": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "パレホームズ武蔵小山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "北野建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/150753",
+     "note": "2002年5月築・10階（マンションナビ「パレホームズ武蔵小山」）。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/607992209": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "アールヴェール中延",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/1405",
+     "note": "1996年1月築・5階（マンションナビ「アールヴェール中延」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/1405",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/607991231": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ライオンズヴィアーレ荏原中延",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "モリタ建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/33430",
+     "note": "1998年3月築・8階（マンションナビ「ライオンズヴィアーレ荏原中延」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/33430",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/499991215": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "パークホームズ武蔵小山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://t23m-navi.jp/indexes/d/1327",
+     "note": "2008年6月築・19階（マンションナビ「パークホームズ武蔵小山」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/1327",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/608173930": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "コルム目黒不動前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "安藤・間",
+     "source_url": "https://t23m-navi.jp/indexes/d/17309",
+     "note": "1995年2月築・8階（マンションナビ「コルム目黒不動前」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ハザマ環境開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/17309",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/609883858": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "イニシアイオ武蔵小山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「イニシアイオ武蔵小山」（東京都品川区小山１丁目１－９、5階、旧分譲主 コスモスイニシア・施工 穴吹工務店、https://t23m-navi.jp/indexes/d/1855464）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/608246959": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "藤和シティホームズ武蔵小山駅前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「藤和シティホームズ武蔵小山駅前」（東京都品川区小山４丁目１－７、14階、旧分譲主 藤和不動産・施工 大末建設、https://t23m-navi.jp/indexes/d/13953）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/608173929": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "マンション目黒不動前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "国栄建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/30585",
+     "note": "1979年4月築・7階（マンションナビ「マンション目黒不動前」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "国分建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/30585",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/18291",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/608173928": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "グランドメゾン不動前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/16496",
+     "note": "2000年1月築・6階（マンションナビ「グランドメゾン不動前」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "積水ハウス",
+     "source_url": "https://t23m-navi.jp/indexes/d/16496",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/609888965": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クラルテ武蔵小山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "青木建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/12379",
+     "note": "2002年9月築・14階（マンションナビ「クラルテ武蔵小山」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "昭和地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/12379",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/609858322": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "カーサフェリス武蔵小山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「カーサフェリス武蔵小山」（東京都品川区小山２丁目４－１８、6階、旧分譲主 スミカ・施工 馬渕建設、https://t23m-navi.jp/indexes/d/20475）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/609922228": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クリオ西小山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "中山組",
+     "source_url": "https://t23m-navi.jp/indexes/d/2424611",
+     "note": "2013年2月築・11階（マンションナビ「クリオ西小山」）。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/609826462": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "エトワール武蔵小山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エトワール武蔵小山」（東京都品川区小山２丁目９－３、4階、旧分譲主 宝栄商事・施工 東鉄工業、https://t23m-navi.jp/indexes/d/10923）と対応する可能性（推定・距離34m）。名前で確認できないため未登録"
+  },
+  "way/204336841": {
+   "checked_at": "2026-11-11",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ハイツ旗の台",
+   "relations": []
+  },
+  "way/204336793": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "シャンボール旗の台",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://t23m-navi.jp/indexes/d/108190",
+     "note": "1970年1月築・11階（マンションナビ「シャンボール旗の台」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大蔵屋",
+     "source_url": "https://t23m-navi.jp/indexes/d/108190",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/617794930": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "コープ野村旗の台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コープ野村旗の台」（東京都品川区旗の台５丁目１５－１５、12階、旧分譲主 野村不動産・施工 清水建設、https://t23m-navi.jp/indexes/d/22349）と対応する可能性（推定・距離37m）。名前で確認できないため未登録"
+  },
+  "way/617810414": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "藤和旗の台コープ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「藤和旗の台コープ」（東京都品川区旗の台５丁目２３－２、5階、旧分譲主 藤和不動産・施工 不明、https://t23m-navi.jp/indexes/d/25904）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+  },
+  "way/617769671": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "サンテミリオン旗の台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンテミリオン旗の台」（東京都品川区旗の台６丁目２３－１２、10階、旧分譲主 京和建物・施工 アタラシ、https://t23m-navi.jp/indexes/d/112705）と対応する可能性（推定・距離65m）。名前で確認できないため未登録"
+  },
+  "way/617769670": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ロイヤルタワー旗の台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ロイヤルタワー旗の台」（東京都品川区旗の台６丁目２３－１０、14階、旧分譲主 ミトモ建設・施工 ミトモ建設、https://t23m-navi.jp/indexes/d/25587）と対応する可能性（推定・距離49m）。名前で確認できないため未登録"
+  },
+  "way/616218017": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ハイタウン旗の台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハイタウン旗の台」（東京都品川区旗の台２丁目１３－２、4階、旧分譲主 マツヤハウジング・施工 不明、https://t23m-navi.jp/indexes/d/4221515）と対応する可能性（推定・距離68m）。名前で確認できないため未登録"
+  },
+  "way/204336480": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "旗の台ガーデンタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/17620",
+     "note": "1983年9月築・12階（マンションナビ「旗の台ガーデンタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/17620",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/617781470": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ミツトシ旗の台ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ミツトシ旗の台ハイツ」（東京都品川区旗の台５丁目１－１０、8階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/34030）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+  },
+  "way/617769666": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "旗の台グリーンハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「旗の台グリーンハイツ」（東京都品川区旗の台２丁目１１－６、8階、旧分譲主 不明・施工 茂呂工務店、https://t23m-navi.jp/indexes/d/39957）と対応する可能性（推定・距離1m）。名前で確認できないため未登録"
+  },
+  "way/161271966": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "スカイコート・ヴィーダ五反田ウエスト",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "未来図建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/22178",
+     "note": "2006年8月築・14階（マンションナビ「スカイコートヴィーダ五反田ウエスト」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "スカイコート",
+     "source_url": "https://t23m-navi.jp/indexes/d/22178",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/163566466": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "マンション五反田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "国分建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/8063",
+     "note": "1979年7月築・14階（マンションナビ「マンション五反田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "国分建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/8063",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4197022",
+     "note": "1979年5月築・13階（マンションナビ「ライオンズマンション五反田西」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/4197022",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://t23m-navi.jp/indexes/d/29209",
+     "note": "1982年6月築・11階（マンションナビ「トーカンマンション五反田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "地産トーカン",
+     "source_url": "https://t23m-navi.jp/indexes/d/29209",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/560000281": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "プラウド五反田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213385",
+     "note": "2024年4月築・18階（マンションナビ「プラウド五反田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213385",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/694419349": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "レジダンスイン目黒",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レジダンスイン目黒」（東京都品川区西五反田３丁目１３－２１、5階、旧分譲主 不明・施工 真柄建設、https://t23m-navi.jp/indexes/d/18331）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/207664267": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クレヴィアタワー目黒不動前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クレヴィアタワー目黒不動前」（東京都品川区西五反田３丁目９－１７、21階、旧分譲主 伊藤忠都市開発・施工 三井住友建設、https://t23m-navi.jp/indexes/d/2937746）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/383636462": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ラ・プラースウエスト",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/7487",
+     "note": "2004年9月築・20階（マンションナビ「ラプラースウエスト」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "プロパスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/7487",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/292033396": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "パークホームズ目黒リバーサウス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/9027",
+     "note": "2005年9月築・14階（マンションナビ「パークホームズ目黒リバーサウスアーバンレジデンス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/9027",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/161271963": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "イトーピア五反田マンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/18924",
+     "note": "1974年12月築・14階（マンションナビ「イトーピア五反田マンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/18924",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/204531814": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "リビオ五反田プラグマGタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "飛鳥建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/14968",
+     "note": "2005年7月築・17階（マンションナビ「リビオ五反田プラグマGタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日鉄興和不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/14968",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/207662852": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ザ・ガーデンテラス目黒",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "木内建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4199419",
+     "note": "2018年1月築・19階（マンションナビ「ザ・ガーデンテラス目黒」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4199419",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/161271960": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "五反田コーポビアネーズ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/29157",
+     "note": "1974年10月築・13階（マンションナビ「五反田コーポビアネーズ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "榮家興業",
+     "source_url": "https://t23m-navi.jp/indexes/d/29157",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/601171158": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "グランスイート不動前シティテラス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大日本土木",
+     "source_url": "https://t23m-navi.jp/indexes/d/2814561",
+     "note": "2014年1月築・7階（マンションナビ「グランスイート不動前シティテラス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "丸紅",
+     "source_url": "https://t23m-navi.jp/indexes/d/2814561",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/391134832": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "東急ドエルアルス目黒不動前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「東急ドエルアルス目黒不動前」（東京都品川区西五反田５丁目１－１、14階、旧分譲主 東急不動産・施工 戸田建設、https://t23m-navi.jp/indexes/d/5919）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/292034343": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ガラ・シティ五反田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "北野建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/16945",
+     "note": "2004年11月築・13階（マンションナビ「ガラシティ五反田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "エフ・ジェー・ネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/16945",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/694419343": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "マイキャッスル目黒不動前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「マイキャッスル目黒不動前」（東京都品川区西五反田３丁目１６－１１、12階、旧分譲主 山田建設・施工 新井組、https://t23m-navi.jp/indexes/d/20513）と対応する可能性（推定・距離35m）。名前で確認できないため未登録"
+  },
+  "way/236990906": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "目黒不動前マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「目黒不動前マンション」（東京都品川区西五反田４丁目３１－２、12階、旧分譲主 三菱商事・施工 清水建設、https://t23m-navi.jp/indexes/d/20479）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/210681180": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "エティア目黒ウエストタワー",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エティア目黒ウエストタワー」（東京都品川区西五反田３丁目１２－１、18階、旧分譲主 東急不動産・東京電力・施工 東急建設、https://t23m-navi.jp/indexes/d/30584）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/292034330": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ライオンズマンション西五反田第2",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "銭高組",
+     "source_url": "https://t23m-navi.jp/indexes/d/39107",
+     "note": "1982年10月築・11階（マンションナビ「ライオンズマンション西五反田第2」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/39107",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/207663214": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ベリスタ目黒不動前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ベリスタ目黒不動前」（東京都品川区西五反田３丁目９－４、11階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/157827）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/694419345": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "メゾンドオルジュ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メゾンドオルジュ」（東京都品川区西五反田３丁目１３ー２３、5階、旧分譲主 マルコー・施工 栗本建設興業、https://t23m-navi.jp/indexes/d/4198931）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/575163087": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "セザール大崎広小路",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/1328",
+     "note": "1998年6月築・7階（マンションナビ「セザール大崎広小路」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "セザール",
+     "source_url": "https://t23m-navi.jp/indexes/d/1328",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/270081642": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "セブンスターマンション西五反田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "地崎工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/17390",
+     "note": "1982年6月築・13階（マンションナビ「セブンスターマンション西五反田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "北斗建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/17390",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/608160005": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "スマータス不動前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "サンケイビルテクノ",
+     "source_url": "https://t23m-navi.jp/indexes/d/307777",
+     "note": "1991年4月築・5階（マンションナビ「スマータス不動前」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "サンケイビル",
+     "source_url": "https://t23m-navi.jp/indexes/d/307777",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/694419307": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "イトーピア目黒ブランニュー",
+   "relations": [],
+   "memo": "位置と階数が近い物件「イトーピア目黒ブランニュー」（東京都品川区西五反田３丁目１６－３、12階、旧分譲主 伊藤忠都市開発・施工 五洋建設、https://t23m-navi.jp/indexes/d/17334）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+  },
+  "way/575171964": {
+   "checked_at": "2026-11-11",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "菱和パレス五反田西",
+   "relations": []
+  },
+  "way/292034344": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ハマイハイライズ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハマイハイライズ」（東京都品川区西五反田５丁目５－２、8階、旧分譲主 興和不動産・施工 フジタ、https://t23m-navi.jp/indexes/d/26563）と対応する可能性（推定・距離70m）。名前で確認できないため未登録"
+  },
+  "way/578982988": {
+   "checked_at": "2026-11-11",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ヴェルト五反田西",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ジー・ゲート",
+     "source_url": "https://t23m-navi.jp/indexes/d/7193",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/655294435": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クレアシオン目黒不動前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クレアシオン目黒不動前」（東京都品川区西五反田３丁目１３－８、10階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/128322）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/383045655": {
+   "checked_at": "2026-11-11",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "セブンスターマンション第７五反田",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "北斗建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/30548",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/207663963": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "プリヴィレージュ目黒南",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プリヴィレージュ目黒南」（東京都品川区西五反田３丁目９－１５、8階、旧分譲主 ウインドコーポレーション・施工 藤栄建設、https://t23m-navi.jp/indexes/d/5401）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/236990903": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ガーデンコーポ不動前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ガーデンコーポ不動前」（東京都品川区西五反田４丁目３１－２１、8階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/25903）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/210681182": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "エティア目黒イーストコート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エティア目黒イーストコート」（東京都品川区西五反田３丁目１２－６、14階、旧分譲主 東急不動産・施工 東急建設、https://t23m-navi.jp/indexes/d/120919）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/292034342": {
+   "checked_at": "2026-11-11",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "パレステュディオ五反田",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "菱和ライフクリエイト",
+     "source_url": "https://t23m-navi.jp/indexes/d/127996",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/298233364": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ハーモニーレジデンス五反田",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハーモニーレジデンス五反田」（東京都品川区西五反田２丁目１６－１２、14階、旧分譲主 シノケンハーモニー・施工 池田建設、https://t23m-navi.jp/indexes/d/4215042）と対応する可能性（推定・距離44m）。名前で確認できないため未登録"
+  },
+  "way/163566494": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "五反田永谷タウンプラザ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「五反田永谷タウンプラザ」（東京都品川区西五反田２丁目３１－１１、11階、旧分譲主 永谷・施工 松村組、https://t23m-navi.jp/indexes/d/11397）と対応する可能性（推定・距離50m）。名前で確認できないため未登録"
+  },
+  "way/499424614": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "マイキャッスル不動前3",
+   "relations": [],
+   "memo": "位置と階数が近い物件「マイキャッスル不動前3」（東京都品川区西五反田４丁目８－１２、7階、旧分譲主 山田建設・施工 山田建設、https://t23m-navi.jp/indexes/d/710）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/499424659": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "目黒不動前ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「目黒不動前ハイツ」（東京都品川区西五反田４丁目３０－１４、7階、旧分譲主 日綿実業・施工 大木建設、https://t23m-navi.jp/indexes/d/25506）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/655294468": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ルーブル目黒",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルーブル目黒」（東京都品川区西五反田３丁目１３－１９、7階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/109349）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/655294451": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "メインステージ不動前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メインステージ不動前」（東京都品川区西五反田３丁目１４－１、9階、旧分譲主 青山メインランド・施工 小川建設、https://t23m-navi.jp/indexes/d/268887）と対応する可能性（推定・距離45m）。名前で確認できないため未登録"
+  },
+  "way/608184385": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "アデニウム武蔵小山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/645",
+     "note": "2001年5月築・10階（マンションナビ「アデニウム武蔵小山」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ジョイント・コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/645",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/608195044": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "サンクタス武蔵小山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/7447",
+     "note": "2004年8月築・14階（マンションナビ「サンクタス武蔵小山」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "オリックス・リアルエステート",
+     "source_url": "https://t23m-navi.jp/indexes/d/7447",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/607996845": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ライオンズプラザ武蔵小山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "安藤・間",
+     "source_url": "https://t23m-navi.jp/indexes/d/893",
+     "note": "1992年2月築・14階（マンションナビ「ライオンズプラザ武蔵小山」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/893",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/608195045": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ユニーブル武蔵小山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ユニーブル武蔵小山」（東京都品川区荏原３丁目８－１７、10階、旧分譲主 ユニホー・施工 飛鳥建設、https://t23m-navi.jp/indexes/d/3843）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/640485256": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クレヴィスタ武蔵小山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クレヴィスタ武蔵小山」（東京都品川区荏原６丁目１０－６、10階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4189674）と対応する可能性（推定・距離42m）。名前で確認できないため未登録"
+  },
+  "way/640487911": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "シーネクス品川荏原",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シーネクス品川荏原」（東京都品川区荏原６丁目１９ー１７、11階、旧分譲主 シーラ・施工 三平建設、https://t23m-navi.jp/indexes/d/4203435）と対応する可能性（推定・距離4m）。名前で確認できないため未登録"
+  },
+  "way/609892917": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ブリリア武蔵小山id",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ブリリア武蔵小山id」（東京都品川区荏原４丁目１－１、11階、旧分譲主 東京建物・施工 西武建設、https://t23m-navi.jp/indexes/d/2984）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/245440814": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "フェニックス 武蔵小山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "第一ヒューテック",
+     "source_url": "https://t23m-navi.jp/indexes/d/4196060",
+     "note": "2012年2月築・9階（マンションナビ「フェニックス武蔵小山」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "トーシンパートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4196060",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/1556799380": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "スカーラ品川戸越スカイタワー",
+   "relations": [],
+   "memo": "位置と階数が近い物件「スカーラ品川戸越スカイタワー」（東京都品川区荏原１丁目１７－２、14階、旧分譲主 不明・施工 北野建設、https://t23m-navi.jp/indexes/d/25681）と対応する可能性（推定・距離69m）。名前で確認できないため未登録"
+  },
+  "way/640485253": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "マイキャッスル武蔵小山2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「マイキャッスル武蔵小山2」（東京都品川区荏原６丁目９－６、12階、旧分譲主 山田建設・施工 山田建設、https://t23m-navi.jp/indexes/d/18896）と対応する可能性（推定・距離2m）。名前で確認できないため未登録"
+  },
+  "way/609896884": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ジェイパーク武蔵小山2番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ジェイパーク武蔵小山2番館」（東京都品川区荏原４丁目９－４、7階、旧分譲主 ジョイント・コーポレーション・施工 不明、https://t23m-navi.jp/indexes/d/25890）と対応する可能性（推定・距離69m）。名前で確認できないため未登録"
+  },
+  "way/187653023": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ル・サンク大崎シティタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/10651",
+     "note": "2007年1月築・27階（マンションナビ「ル・サンク大崎シティタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/10651",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/187652980": {
+   "checked_at": "2026-11-11",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ウエストレジデンス大崎",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井物産",
+     "source_url": "https://t23m-navi.jp/indexes/d/13896",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/163563434": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "パークハウスオータワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東亜建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/38713",
+     "note": "2006年1月築・20階（マンションナビ「パークハウスオータワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/38713",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/187652949": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "エステージ大崎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/108098",
+     "note": "1988年1月築・13階（マンションナビ「エステージ大崎」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "丸紅不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/108098",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/187652939": {
+   "checked_at": "2026-11-11",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ニュー大崎マンション",
+   "relations": []
+  },
+  "way/187653601": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ルミネ五反田第2",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/26621",
+     "note": "1984年7月築・14階（マンションナビ「ルミネ五反田第2」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "環境開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/26621",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/499559270": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ザ・パークハウス大崎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://t23m-navi.jp/indexes/d/296628",
+     "note": "2012年2月築・5階（マンションナビ「ザ・パークハウス大崎」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/296628",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/381249786": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "菱和パレス大崎駅前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/34029",
+     "note": "2000年5月築・12階（マンションナビ「菱和パレス大崎駅前」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "菱和ライフクリエイト",
+     "source_url": "https://t23m-navi.jp/indexes/d/34029",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/187652936": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "五反田南ハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/26565",
+     "note": "1982年7月築・14階（マンションナビ「東建五反田南ハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/26565",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/381188017": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "コスモ大崎ツインフォルムエクセルコート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新井組",
+     "source_url": "https://t23m-navi.jp/indexes/d/749",
+     "note": "2000年8月築・11階（マンションナビ「コスモ大崎ツインフォルムエクセルコート」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "リクルートコスモス",
+     "source_url": "https://t23m-navi.jp/indexes/d/749",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/218677449": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "コスモ大崎ツインフォルムマーベルコート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新井組",
+     "source_url": "https://t23m-navi.jp/indexes/d/20504",
+     "note": "2000年8月築・11階（マンションナビ「コスモ大崎ツインフォルムマーベルコート」）。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/566382223": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クレッセント大崎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "イチケン",
+     "source_url": "https://t23m-navi.jp/indexes/d/14952",
+     "note": "2001年3月築・5階（マンションナビ「クレッセント大崎」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "モリモト",
+     "source_url": "https://t23m-navi.jp/indexes/d/14952",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/163566479": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "パークホームズ大崎サウスレジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204797",
+     "note": "2015年12月築・6階（マンションナビ「パークホームズ大崎サウスレジデンス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204797",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/566370626": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "朝日マンション大崎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "多田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/34044",
+     "note": "1996年3月築・6階（マンションナビ「朝日マンション大崎」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "朝日建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/34044",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/248396902": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "フィールU旗の台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フィールU旗の台」（東京都品川区西中延２丁目１－１８、13階、旧分譲主 ジョイント・コーポレーション・施工 松村組、https://t23m-navi.jp/indexes/d/4249）と対応する可能性（推定・距離34m）。名前で確認できないため未登録"
+  },
+  "way/616214349": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ヴェルコート旗の台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヴェルコート旗の台」（東京都品川区西中延３丁目５－１８、7階、旧分譲主 宏和・施工 大成プレハブ、https://t23m-navi.jp/indexes/d/25886）と対応する可能性（推定・距離34m）。名前で確認できないため未登録"
+  },
+  "way/1256034994": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "Bcityアパートメント品川ウエスト",
+   "relations": [],
+   "memo": "位置と階数が近い物件「Bcityアパートメント品川ウエスト」（東京都品川区西中延２丁目４－７、7階、旧分譲主 バンズシティ・施工 不明、https://t23m-navi.jp/indexes/d/4215637）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/616208074": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "モナージュ旗の台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「モナージュ旗の台」（東京都品川区西中延２丁目１６－１０、7階、旧分譲主 三翔開発・施工 竹中工務店、https://t23m-navi.jp/indexes/d/598）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/616187687": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "プレール・ドゥーク品川旗の台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プレール・ドゥーク品川旗の台」（東京都品川区西中延１丁目８－１５、9階、旧分譲主 木下不動産・施工 共立建設、https://t23m-navi.jp/indexes/d/4217050）と対応する可能性（推定・距離53m）。名前で確認できないため未登録"
+  },
+  "way/607996824": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "プレールミホカテリーナ武蔵小山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://t23m-navi.jp/indexes/d/34040",
+     "note": "1998年3月築・11階（マンションナビ「プレールミホカテリーナ武蔵小山」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "エム・シー・コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/34040",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/1256800230": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "アクサス旗の台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アクサス旗の台」（東京都品川区西中延２丁目１５ー１、11階、旧分譲主 ステラホーム・施工 リンク・トラスト、https://t23m-navi.jp/indexes/d/4208323）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/1256601311": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クレヴィア品川中延",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クレヴィア品川中延」（東京都品川区西中延２丁目３－１２、6階、旧分譲主 伊藤忠都市開発・施工 日本国土開発、https://t23m-navi.jp/indexes/d/1298436）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+  },
+  "way/616198389": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "グリーンクロス西中延",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グリーンクロス西中延」（東京都品川区西中延２丁目５－５、5階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/25634）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/616023754": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "日神パレス中延",
+   "relations": [],
+   "memo": "位置と階数が近い物件「日神パレス中延」（東京都品川区西中延１丁目５－２１、5階、旧分譲主 日神不動産・施工 不明、https://t23m-navi.jp/indexes/d/34048）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/1256573611": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "チサンマンション中延",
+   "relations": [],
+   "memo": "位置と階数が近い物件「チサンマンション中延」（東京都品川区西中延２丁目２－５、5階、旧分譲主 地産・施工 不明、https://t23m-navi.jp/indexes/d/143363）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+  },
+  "way/616205952": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ハイツ中延",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハイツ中延」（東京都品川区西中延２丁目１１－１２、5階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/276805）と対応する可能性（推定・距離3m）。名前で確認できないため未登録"
+  },
+  "way/616187680": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ライオンズマンション荏原第2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション荏原第2」（東京都品川区西中延１丁目８－２２、7階、旧分譲主 大京・施工 不明、https://t23m-navi.jp/indexes/d/30530）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/600927970": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ドレッセ戸越公園プレヴィ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新井組",
+     "source_url": "https://t23m-navi.jp/indexes/d/131778",
+     "note": "2010年3月築・13階（マンションナビ「ドレッセ戸越公園プレヴィ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急電鉄",
+     "source_url": "https://t23m-navi.jp/indexes/d/131778",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/606106703": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "品川戸越パークホームズ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/20465",
+     "note": "2000年2月築・13階（マンションナビ「品川戸越パークホームズ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/20465",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/499732667": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "マイキャッスル五反田南",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "山田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/19236",
+     "note": "1997年4月築・11階（マンションナビ「マイキャッスル五反田南」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "山田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/19236",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/612701806": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ヴィルヌーブ品川中延",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヴィルヌーブ品川中延」（東京都品川区戸越６丁目１－１４、14階、旧分譲主 西洋環境開発・施工 鉄建建設、https://t23m-navi.jp/indexes/d/25843）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/612701827": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "戸越パレス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「戸越パレス」（東京都品川区戸越６丁目２－１５、11階、旧分譲主 日印貿易開発・施工 西松建設、https://t23m-navi.jp/indexes/d/7363）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/612701807": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クオス戸越",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クオス戸越」（東京都品川区戸越６丁目１－１６、12階、旧分譲主 ビッグヴァン・施工 日成工事、https://t23m-navi.jp/indexes/d/30553）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/606106711": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ナイスシティアリーナ戸越公園",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "ピーエス三菱",
+     "source_url": "https://t23m-navi.jp/indexes/d/19248",
+     "note": "2008年1月築・15階（マンションナビ「ナイスシティアリーナ戸越公園」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ナイス",
+     "source_url": "https://t23m-navi.jp/indexes/d/19248",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/612701828": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "シーズガーデン戸越公園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シーズガーデン戸越公園」（東京都品川区戸越６丁目２－１６、14階、旧分譲主 シーズクリエイト・施工 今井産業、https://t23m-navi.jp/indexes/d/109871）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/610916968": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "Log戸越",
+   "relations": [],
+   "memo": "位置と階数が近い物件「Log戸越」（東京都品川区東中延１丁目５－７、12階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4220403）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/611249310": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "藤和シティホームズ荏原中延駅前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東洋建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/14992",
+     "note": "2007年5月築・14階（マンションナビ「藤和シティホームズ荏原中延駅前」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "藤和不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/14992",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/610570256": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クレアシティ品川戸越",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クレアシティ品川戸越」（東京都品川区東中延１丁目４－６、13階、旧分譲主 セントラル総合開発・施工 大末建設、https://t23m-navi.jp/indexes/d/25896）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/607992204": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "センチュリーハイツ品川戸越",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/114672",
+     "note": "2002年3月築・14階（マンションナビ「センチュリーハイツ品川戸越」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ニチメン",
+     "source_url": "https://t23m-navi.jp/indexes/d/114672",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/613465063": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ブライズ荏原中延",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ブライズ荏原中延」（東京都品川区東中延２丁目１ー１７、13階、旧分譲主 日本ワークス・施工 合田工務店、https://t23m-navi.jp/indexes/d/4191851）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/613061248": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ヴェローナ品川中延",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヴェローナ品川中延」（東京都品川区東中延２丁目４－４、12階、旧分譲主 エフアールエム・施工 堀松建設工業、https://t23m-navi.jp/indexes/d/105514）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+  },
+  "way/610916967": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "デュオスカーラ品川中延2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「デュオスカーラ品川中延2」（東京都品川区東中延１丁目５－９、10階、旧分譲主 ダイナシティ・施工 合田工務店、https://t23m-navi.jp/indexes/d/17979）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/613061263": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "デュオスカーラ品川中延",
+   "relations": [],
+   "memo": "位置と階数が近い物件「デュオスカーラ品川中延」（東京都品川区東中延２丁目４－９、11階、旧分譲主 ダイナシティ・施工 日広建設、https://t23m-navi.jp/indexes/d/16968）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/603955214": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "リシェ大井",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "青木あすなろ建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/30526",
+     "note": "2003年10月築・8階（マンションナビ「リシェ大井プリーマ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "general_contractor",
+     "company": "新井組",
+     "source_url": "https://t23m-navi.jp/indexes/d/16995",
+     "note": "2000年11月築・12階（マンションナビ「リシェ大井」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "マツヤハウジング",
+     "source_url": "https://t23m-navi.jp/indexes/d/16995",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/614070625": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "プレール中延",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プレール中延」（東京都品川区二葉４丁目２６－１０、5階、旧分譲主 エム・シー・コーポレーション・施工 沢木組、https://t23m-navi.jp/indexes/d/33883）と対応する可能性（推定・距離35m）。名前で確認できないため未登録"
+  },
+  "way/628986469": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ウェルフェアステージ大井二葉",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ウェルフェアステージ大井二葉」（東京都品川区二葉２丁目６－１、8階、旧分譲主 創建ホームズ・施工 大豊建設、https://t23m-navi.jp/indexes/d/17277）と対応する可能性（推定・距離30m）。名前で確認できないため未登録"
+  },
+  "way/383636461": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ライオンズタワー五反田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/6276",
+     "note": "2003年4月築・18階（マンションナビ「ライオンズタワー五反田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/6276",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/320333759": {
+   "checked_at": "2026-11-11",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グローリオ戸越銀座",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "セコムホームライフ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1224112",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/607985540": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クレヴィスタ戸越銀座",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "共立建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/2996706",
+     "note": "2014年12月築・11階（マンションナビ「クレヴィスタ戸越銀座」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "インヴァランス",
+     "source_url": "https://t23m-navi.jp/indexes/d/2996706",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/607990755": {
+   "checked_at": "2026-11-11",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ヴェローナ戸越銀座",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "エフアールエム",
+     "source_url": "https://t23m-navi.jp/indexes/d/41888",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/604010742": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クレッセント戸越公園",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/25930",
+     "note": "1998年3月築・5階（マンションナビ「クレッセント戸越公園」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "モリモト",
+     "source_url": "https://t23m-navi.jp/indexes/d/25930",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/603918326": {
+   "checked_at": "2026-11-11",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "戸越パークサイドハイツ",
+   "relations": []
+  },
+  "way/155144013": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ブリリアタワー品川シーサイド",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ブリリアタワー品川シーサイド」（東京都品川区東品川４丁目１３－２４、22階、旧分譲主 東京建物・施工 大成建設、https://t23m-navi.jp/indexes/d/17102）と対応する可能性（推定・距離53m）。名前で確認できないため未登録"
+  },
+  "way/168966371": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "シャルマン東品川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シャルマン東品川」（東京都品川区東品川４丁目６－７、9階、旧分譲主 ニューハウジング産業・施工 大成建設、https://t23m-navi.jp/indexes/d/697）と対応する可能性（推定・距離42m）。名前で確認できないため未登録"
+  },
+  "way/621969346": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "サンライフ東品川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンライフ東品川」（東京都品川区東品川１丁目２８－１１、10階、旧分譲主 財団法人日本労栄協会・施工 アイサワ工業、https://t23m-navi.jp/indexes/d/2557）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/375069538": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ニューライフ品川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "飛島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/8981",
+     "note": "1980年5月築・10階（マンションナビ「ニューライフ品川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "飛栄産業",
+     "source_url": "https://t23m-navi.jp/indexes/d/8981",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/155144012": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "レグノカリテ品川シーサイド",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レグノカリテ品川シーサイド」（東京都品川区東品川４丁目１３－１０、16階、旧分譲主 アルファビオス・施工 東急建設、https://t23m-navi.jp/indexes/d/16734）と対応する可能性（推定・距離44m）。名前で確認できないため未登録"
+  },
+  "way/376241702": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "シティハウス品川サウス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "住友不動産シスコン",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210099",
+     "note": "2020年3月築・18階（マンションナビ「シティハウス品川サウス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210099",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/162947705": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ミサワホームズ天王洲",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ミサワホームズ天王洲」（東京都品川区東品川２丁目６－１７、12階、旧分譲主 ミサワバン・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/16273）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+  },
+  "way/603955213": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "メガロン大井町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷川工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/9023",
+     "note": "1979年6月築・11階（マンションナビ「メガロン大井町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "京浜急行電鉄",
+     "source_url": "https://t23m-navi.jp/indexes/d/9023",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/603950127": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "アールブラン大井町ミュゼ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アールブラン大井町ミュゼ」（東京都品川区大井３丁目９－９、13階、旧分譲主 モリモト・施工 東急建設、https://t23m-navi.jp/indexes/d/8935）と対応する可能性（推定・距離67m）。名前で確認できないため未登録"
+  },
+  "way/219654845": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "イオシスガーデン",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://t23m-navi.jp/indexes/d/8926",
+     "note": "2002年1月築・10階（マンションナビ「イオシスガーデン」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/8926",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/384167265": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "リシェ大井スカイビュー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "川田工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4347",
+     "note": "2004年12月築・15階（マンションナビ「リシェ大井スカイビュー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "マツヤハウジング",
+     "source_url": "https://t23m-navi.jp/indexes/d/4347",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/638434410": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クラーク大井町エターナルコート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クラーク大井町エターナルコート」（東京都品川区大井４丁目２８－１３、7階、旧分譲主 カドヤ不動産・施工 大林組、https://t23m-navi.jp/indexes/d/19711）と対応する可能性（推定・距離48m）。名前で確認できないため未登録"
+  },
+  "way/628930729": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "藤和シティホームズ大井町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「藤和シティホームズ大井町」（東京都品川区大井２丁目３－２０、6階、旧分譲主 藤和不動産・施工 石原建設、https://t23m-navi.jp/indexes/d/25865）と対応する可能性（推定・距離40m）。名前で確認できないため未登録"
+  },
+  "way/638414492": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "グリフィン品川大井",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グリフィン品川大井」（東京都品川区大井４丁目２４－１９、13階、旧分譲主 陽光都市開発・施工 生研建設、https://t23m-navi.jp/indexes/d/107114）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/604004023": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "グランヴァン大井町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランヴァン大井町」（東京都品川区大井４丁目１３、9階、旧分譲主 ヴァン都市開発・施工 冨士工、https://t23m-navi.jp/indexes/d/135273）と対応する可能性（推定・距離41m）。名前で確認できないため未登録"
+  },
+  "way/383743816": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "シティオ大井スカイビュー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "川田工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/108185",
+     "note": "2005年1月築・12階（マンションナビ「シティオ大井スカイビュー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "マツヤハウジング",
+     "source_url": "https://t23m-navi.jp/indexes/d/108185",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/632582949": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "エテルノ大井町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エテルノ大井町」（東京都品川区大井４丁目７－４、8階、旧分譲主 大和住販・施工 共立建設、https://t23m-navi.jp/indexes/d/183015）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/617901990": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ミオカステーロ大井町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ミオカステーロ大井町」（東京都品川区南品川４丁目６－１、11階、旧分譲主 山田建設・施工 山田建設、https://t23m-navi.jp/indexes/d/20467）と対応する可能性（推定・距離5m）。名前で確認できないため未登録"
+  },
+  "way/621891429": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "メインステージ南品川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メインステージ南品川」（東京都品川区南品川２丁目１－１３、12階、旧分譲主 グローバルシティ・施工 内野建設、https://t23m-navi.jp/indexes/d/277579）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/621869420": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "パラスト大井",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パラスト大井」（東京都品川区南品川５丁目１１－２２、8階、旧分譲主 大賀興業・施工 新建設、https://t23m-navi.jp/indexes/d/25900）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+  },
+  "way/621639522": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "浅間台マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「浅間台マンション」（東京都品川区南品川６丁目１２－２３、5階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/26329）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/545711606": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "シティハウス南品川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://t23m-navi.jp/indexes/d/1698487",
+     "note": "2011年3月築・12階（マンションナビ「シティハウス南品川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/1698487",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/617894895": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ハイタウン南品川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハイタウン南品川」（東京都品川区南品川４丁目４－４、9階、旧分譲主 マツヤハウジング・施工 戸田建設、https://t23m-navi.jp/indexes/d/32489）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/618049123": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "メイクスデザイン大井町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メイクスデザイン大井町」（東京都品川区南品川４丁目１６－１７、6階、旧分譲主 メイクス・施工 住協建設、https://t23m-navi.jp/indexes/d/4217381）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/621865358": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "大井ゼームス坂ヒルズ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「大井ゼームス坂ヒルズ」（東京都品川区南品川５丁目１０－３１、6階、旧分譲主 野村不動産・施工 淺沼組、https://t23m-navi.jp/indexes/d/22980）と対応する可能性（推定・距離47m）。名前で確認できないため未登録"
+  },
+  "way/617892587": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クレア品川サウスシティ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クレア品川サウスシティ」（東京都品川区南品川４丁目２－１２、14階、旧分譲主 クレアキャピタル・施工 西武建設、https://t23m-navi.jp/indexes/d/4194569）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/618892564": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "センチュリー大井町ゼームス坂",
+   "relations": [],
+   "memo": "位置と階数が近い物件「センチュリー大井町ゼームス坂」（東京都品川区南品川６丁目７ー２５、5階、旧分譲主 飯田産業・施工 松村組、https://t23m-navi.jp/indexes/d/4199781）と対応する可能性（推定・距離34m）。名前で確認できないため未登録"
+  },
+  "way/617892571": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "迦葉南品川マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「迦葉南品川マンション」（東京都品川区南品川４丁目２－１０、8階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/7180）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/617898600": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "サンライズ南品川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンライズ南品川」（東京都品川区南品川４丁目５－２９、6階、旧分譲主 不明・施工 藤田建設、https://t23m-navi.jp/indexes/d/26561）と対応する可能性（推定・距離4m）。名前で確認できないため未登録"
+  },
+  "way/621719833": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ラビゼームス坂",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ラビゼームス坂」（東京都品川区南品川５丁目３－２７、7階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/128018）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/621738113": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "シティゼームス坂",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シティゼームス坂」（東京都品川区南品川５丁目９－２３、7階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/25576）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/589648605": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "大崎南パークハウス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/14649",
+     "note": "2004年7月築・8階（マンションナビ「大崎南パークハウス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/14649",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/207541075": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ブランズシティ品川勝島",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大豊建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4190580",
+     "note": "2015年7月築・18階（マンションナビ「ブランズシティ品川勝島」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4190580",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/157387179": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ライオンズマンション大森",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/1614",
+     "note": "1978年7月築・14階（マンションナビ「ライオンズマンション大森」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/1614",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三恵建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/25641",
+     "note": "1983年4月築・7階（マンションナビ「ライオンズマンション大森第7」）。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/157387176": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "大森海岸ハウス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/20620",
+     "note": "1980年3月築・14階（マンションナビ「大森海岸ハウス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/20620",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/157387163": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "大森パークハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東海興業",
+     "source_url": "https://t23m-navi.jp/indexes/d/6225",
+     "note": "1980年8月築・14階（マンションナビ「大森パークハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東和土地建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/6225",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/849767385": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "コンシェリア品川南",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "松下産業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4208506",
+     "note": "2019年1月築・5階（マンションナビ「コンシェリア品川南ザグランドレジデンス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "クレアスライフ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4208506",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/663056021": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ブライズ品川南ル・リオン",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "多田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/19880",
+     "note": "2008年7月築・15階（マンションナビ「ブライズ品川南ルリオン」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日本ワークス",
+     "source_url": "https://t23m-navi.jp/indexes/d/19880",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/219654843": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クリオ南大井1番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クリオ南大井1番館」（東京都品川区南大井１丁目２－２、15階、旧分譲主 明和地所・施工 竹中工務店、https://t23m-navi.jp/indexes/d/20468）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/660925538": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "Zoom品川南",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大旺新洋",
+     "source_url": "https://t23m-navi.jp/indexes/d/2906291",
+     "note": "2014年7月築・15階（マンションナビ「zoom品川南」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "トーシンパートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/2906291",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/1557637569": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ニックハイム大森第1",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ニックハイム大森第1」（東京都品川区南大井４丁目１９－１９、6階、旧分譲主 不明・施工 武田工務店、https://t23m-navi.jp/indexes/d/26628）と対応する可能性（推定・距離67m）。名前で確認できないため未登録"
+  },
+  "way/660911439": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "京急シティ立会川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/18890",
+     "note": "1999年10月築・14階（マンションナビ「京急シティ立会川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "京浜急行電鉄",
+     "source_url": "https://t23m-navi.jp/indexes/d/18890",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/638624885": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "グランドガーラ南大井",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランドガーラ南大井」（東京都品川区南大井４丁目５－４、15階、旧分譲主 エフ・ジェー・ネクスト・施工 大和建設、https://t23m-navi.jp/indexes/d/29178）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/660925491": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "グランイーグル大森",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/25854",
+     "note": "2001年1月築・12階（マンションナビ「グランイーグル大森」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "グランイーグル",
+     "source_url": "https://t23m-navi.jp/indexes/d/25854",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/663055970": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クレストフォルム南大井",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://t23m-navi.jp/indexes/d/1336988",
+     "note": "2012年2月築・15階（マンションナビ「クレストフォルム南大井」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ゴールドクレスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/1336988",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/660925482": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "スターロワイヤル南大井",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "川田工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/31356",
+     "note": "2004年3月築・7階（マンションナビ「スターロワイヤル南大井」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "歩路運",
+     "source_url": "https://t23m-navi.jp/indexes/d/31356",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/660925542": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "アイルカナーレ品川南",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大木建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4214541",
+     "note": "2016年9月築・15階（マンションナビ「アイルカナーレ品川南」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "NST",
+     "source_url": "https://t23m-navi.jp/indexes/d/4214541",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/663056030": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "デュオ・スカーラ品川大井",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "名工建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/34038",
+     "note": "2002年12月築・13階（マンションナビ「デュオスカーラ品川大井」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ダイナシティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/34038",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/157387252": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "グランイーグル南大井",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "相互建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/30556",
+     "note": "1995年1月築・11階（マンションナビ「グランイーグル南大井」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "京浜リアルエステート",
+     "source_url": "https://t23m-navi.jp/indexes/d/30556",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/849750819": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ルジェンテ品川南大井フレクシス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "ライト工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4205347",
+     "note": "2018年8月築・12階（マンションナビ「ルジェンテ品川南大井フレクシス」）。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/660925524": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "グランドヒルズ大森",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大和建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/108155",
+     "note": "1996年9月築・13階（マンションナビ「グランドヒルズ大森」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/108155",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/157387242": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ベルフォレスト南大井",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "松村組",
+     "source_url": "https://t23m-navi.jp/indexes/d/32200",
+     "note": "1996年9月築・13階（マンションナビ「ベルフォレスト南大井」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ハウジングセンター",
+     "source_url": "https://t23m-navi.jp/indexes/d/32200",
+     "note": "旧分譲主"
+    }
+   ]
   }
  }
 }
