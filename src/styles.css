@@ -911,3 +911,54 @@ button {
 .sponsors__pct {
   text-align: right;
 }
+
+/* 会員（ログイン・会員登録） */
+a.iconbtn {
+  color: inherit;
+}
+.iconbtn--on {
+  color: #2f6bff;
+}
+.account {
+  max-width: 420px;
+}
+.account__tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+.account__tabs button {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 8px;
+  font: inherit;
+  cursor: pointer;
+}
+.account__tabs button.is-on {
+  border-color: #2f6bff;
+  color: #2f6bff;
+  font-weight: 700;
+}
+.account__form {
+  display: grid;
+  gap: 12px;
+}
+.account__form label {
+  display: grid;
+  gap: 4px;
+  font-weight: 600;
+}
+.account__form input {
+  font: inherit;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.account__ok {
+  color: #1a7f37;
+}
+.account__err {
+  color: #c62828;
+}

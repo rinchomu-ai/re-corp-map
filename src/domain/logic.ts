@@ -5,7 +5,8 @@ import type { Building, Company, Relationship, Role } from "./types";
 
 export const FILTER_HIGHLIGHT_COLOR = "#e5243b"; // 企業フィルター状態色（ブランド色ではない）
 export const GC_HIGHLIGHT_COLOR = "#e5243b"; // ゼネコン絞り込みも同じ「該当」状態色（凡例で区別）
-export const NEUTRAL_VERIFIED_COLOR = "#9aa3ae"; // 確認済みだが主たる運営会社が不明
+export const NEUTRAL_VERIFIED_COLOR = "#5b8fd6"; // 確認済みだが主たる運営会社が不明（情報なしのグレーと区別する青）
+export const INFO_COLOR = "#8db3ea"; // 参考情報（未検証）の企業情報がある建物。会社の色が決まらないもの
 export const UNVERIFIED_COLOR = "#e4e7ec"; // 企業関係未確認（建物候補）
 export const DIMMED_COLOR = "#eef0f3"; // フィルター時の対象外
 export const HINT_MATCH_COLOR = "#ff8a00"; // 未検証の参考情報でフィルターに該当（確認済みの赤と区別）

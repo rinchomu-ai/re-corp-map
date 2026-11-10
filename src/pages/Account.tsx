@@ -1,0 +1,124 @@
+import { useState } from "react";
+import { authErrorMessage, supabase, useAuth, validateCredentials } from "../auth/auth";
+import { href } from "../router";
+
+type Mode = "login" | "signup" | "reset";
+
+export function AccountPage() {
+  const auth = useAuth();
+  const [mode, setMode] = useState<Mode>("login");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState<{ tone: "ok" | "err"; text: string } | null>(null);
+  const redirect = `${location.origin}${location.pathname}#/account`;
+
+  async function submit(e: React.FormEvent) {
+    e.preventDefault();
+    const sb = supabase();
+    if (!sb) return;
+    const bad = mode === "reset" ? validateCredentials(email, "x", "login") : validateCredentials(email, password, mode);
+    if (bad) return setMsg({ tone: "err", text: bad });
+    setBusy(true);
+    setMsg(null);
+    try {
+      if (mode === "signup") {
+        const { data, error } = await sb.auth.signUp({ email: email.trim(), password, options: { emailRedirectTo: redirect } });
+        if (error) throw error;
+        setMsg({ tone: "ok", text: data.session ? "登録しました。ログインしています。" : "確認メールを送りました。メールのリンクを開くと登録が完了します。" });
+      } else if (mode === "login") {
+        const { error } = await sb.auth.signInWithPassword({ email: email.trim(), password });
+        if (error) throw error;
+        setMsg({ tone: "ok", text: "ログインしました。" });
+      } else {
+        const { error } = await sb.auth.resetPasswordForEmail(email.trim(), { redirectTo: redirect });
+        if (error) throw error;
+        setMsg({ tone: "ok", text: "パスワード再設定のメールを送りました（登録済みのアドレスの場合）。" });
+      }
+      setPassword("");
+    } catch (err) {
+      setMsg({ tone: "err", text: authErrorMessage(err instanceof Error ? err.message : String(err)) });
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className="page" role="dialog" aria-modal="true" aria-label="会員">
+      <header className="page__head">
+        <a className="page__back" href={href.map()} aria-label="地図に戻る">
+          ← 地図
+        </a>
+        <h1 className="page__title">{auth.email ? "マイページ" : mode === "signup" ? "会員登録" : mode === "reset" ? "パスワード再設定" : "ログイン"}</h1>
+      </header>
+      <div className="page__body account">
+        {!auth.configured ? (
+          <p className="muted">会員機能は準備中です（接続先が未設定のため、登録・ログインはまだできません）。</p>
+        ) : auth.loading ? (
+          <p className="muted">読み込み中…</p>
+        ) : auth.email ? (
+          <>
+            <dl className="kv kv--wide">
+              <dt>メールアドレス</dt>
+              <dd>{auth.email}</dd>
+            </dl>
+            <button className="btn" onClick={() => supabase()?.auth.signOut()}>
+              ログアウト
+            </button>
+          </>
+        ) : (
+          <>
+            {mode !== "reset" && (
+              <div className="account__tabs" role="tablist">
+                <button role="tab" aria-selected={mode === "login"} className={mode === "login" ? "is-on" : ""} onClick={() => (setMode("login"), setMsg(null))}>
+                  ログイン
+                </button>
+                <button role="tab" aria-selected={mode === "signup"} className={mode === "signup" ? "is-on" : ""} onClick={() => (setMode("signup"), setMsg(null))}>
+                  会員登録
+                </button>
+              </div>
+            )}
+            <form className="account__form" onSubmit={submit} noValidate>
+              <label>
+                メールアドレス
+                <input type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} required />
+              </label>
+              {mode !== "reset" && (
+                <label>
+                  パスワード{mode === "signup" && <span className="muted">（8文字以上）</span>}
+                  <input
+                    type="password"
+                    autoComplete={mode === "signup" ? "new-password" : "current-password"}
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                    required
+                  />
+                </label>
+              )}
+              <button className="btn btn--primary" type="submit" disabled={busy}>
+                {busy ? "送信中…" : mode === "signup" ? "登録する" : mode === "reset" ? "再設定メールを送る" : "ログイン"}
+              </button>
+            </form>
+            {msg && (
+              <p className={msg.tone === "ok" ? "account__ok" : "account__err"} role={msg.tone === "err" ? "alert" : "status"}>
+                {msg.text}
+              </p>
+            )}
+            <p className="small">
+              {mode === "reset" ? (
+                <button className="linkbtn" onClick={() => (setMode("login"), setMsg(null))}>
+                  ログインに戻る
+                </button>
+              ) : (
+                <button className="linkbtn" onClick={() => (setMode("reset"), setMsg(null))}>
+                  パスワードを忘れた場合
+                </button>
+              )}
+            </p>
+            <p className="muted small">登録で保存するのはメールアドレスとパスワード（暗号化して保存）だけです。</p>
+          </>
+        )}
+      </div>
+    </div>
+  );
+}

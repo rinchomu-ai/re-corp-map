@@ -43,6 +43,7 @@ npm run dev
 | `VITE_DEFAULT_MODE` | `auto` | `auto`（公開済みの実データ関係が0件ならデモ）/ `demo` / `real` |
 | `VITE_ENABLE_GSI_GEOCODER` | `false` | `true` にすると国土地理院の住所検索を使う（入力した語が外部へ送信される） |
 | `VITE_ENABLE_GSI_REVERSE_GEOCODER` | `true` | 建物をタップしたとき国土地理院の逆ジオコーダで住所（町丁目まで）を表示する（タップ地点の緯度経度が外部へ送信される）。`false` で停止 |
+| `VITE_SUPABASE_URL` / `VITE_SUPABASE_ANON_KEY` | （空） | 会員登録・ログイン（Supabase Auth）の接続先。anon（公開用）キーのみ。未設定なら会員機能は「準備中」表示で外部送信なし |
 | `VITE_NATIONAL_TILES_URL` | （空） | 全国の建物候補タイルのURL。例 `/tiles/japan-buildings.pmtiles`。空なら全国は「表示のみ」 |
 | `NATIONAL_TILES_DIR` | （空） | 開発・プレビューサーバーで `/tiles/` として配信するフォルダ（Range対応） |
 | `OVERPASS_URL` | overpass-api.de | 取込スクリプト用 |
@@ -152,3 +153,16 @@ schtasks /Delete /TN re-corp-map-update /F
 ## 実装状況
 
 `docs/` と最終報告を参照してください。
+
+## 会員登録・ログイン
+
+右上の人のアイコン（`#/account`）から、メールアドレスとパスワードで会員登録・ログイン・パスワード再設定ができます。認証は Supabase Auth（無料枠あり）を使います。
+
+1. https://supabase.com でプロジェクトを作成する（アカウント作成は利用者自身で行う）
+2. Project Settings → API の「Project URL」と「anon public」キーを `.env.local` の `VITE_SUPABASE_URL` / `VITE_SUPABASE_ANON_KEY` に設定する
+3. Authentication → URL Configuration の Site URL / Redirect URLs に公開URL（例: `https://example.com/`）を追加する（確認メール・再設定メールの戻り先）
+4. `npm run build` し直す
+
+- service_role キーはブラウザに置かない（サーバー側の環境変数でのみ扱う）
+- 保存されるのはメールアドレスとパスワード（Supabase 側でハッシュ化）のみ
+- 退会（アカウント削除）は秘密鍵が必要なため、現状は Supabase の管理画面から行う

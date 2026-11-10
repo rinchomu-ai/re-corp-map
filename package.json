@@ -21,6 +21,7 @@
     "update:full": "tsx scripts/update-all.ts --full"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.119.0",
     "maplibre-gl": "^6.16.0",
     "pmtiles": "^4.5.0",
     "react": "^19.3.1",

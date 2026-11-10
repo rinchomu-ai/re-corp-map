@@ -17,7 +17,7 @@ import { Protocol } from "pmtiles";
 let pmtilesRegistered = false;
 import type { CandidateCollection } from "../data/load";
 import { INITIAL_VIEW } from "../domain/area";
-import { HINT_MATCH_COLOR, SELECTED_COLOR } from "../domain/logic";
+import { HINT_MATCH_COLOR, INFO_COLOR, SELECTED_COLOR } from "../domain/logic";
 import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
 
 const LOCAL_TAPPABLE = tappableExpression({ building: "building", name: "name", height: "height_m", levels: "levels" });
@@ -36,6 +36,8 @@ function localColor(defaultColor: string, nonTarget: string) {
     ["feature-state", "color"],
     ["to-boolean", ["feature-state", "company"]],
     ["feature-state", "company"],
+    ["boolean", ["feature-state", "info"], false],
+    INFO_COLOR,
     LOCAL_TAPPABLE,
     defaultColor,
     nonTarget,
@@ -51,6 +53,8 @@ function nationalColor(defaultColor: string, nonTarget: string) {
     HINT_MATCH_COLOR,
     ["to-boolean", ["feature-state", "company"]],
     ["feature-state", "company"],
+    ["boolean", ["feature-state", "info"], false],
+    INFO_COLOR,
     NATIONAL_TAPPABLE,
     defaultColor,
     nonTarget,
@@ -103,6 +107,8 @@ interface Props {
   hintMatchedCids?: Set<string> | null;
   /** 建物全体を塗る会社の色（cid → 色）。フィルター中は空にする */
   companyColorByCid?: Map<string, string> | null;
+  /** 企業情報（参考情報）がある建物（cid）。会社の色が付かない建物も「情報あり」の色で塗る。フィルター中は空にする */
+  infoCids?: Set<string> | null;
   /** 参考情報の会社名ピン（GeoJSON Point、properties: cid, label, match） */
   hintPins?: { type: "FeatureCollection"; features: unknown[] };
   onHintPinClick?: (cid: string, lng: number, lat: number) => void;
@@ -504,6 +510,24 @@ export function MapView(p: Props) {
     for (const [cid, c] of next) if (appliedCompany.current.get(cid) !== c) set(cid, c);
     appliedCompany.current = new Map(next);
   }, [p.companyColorByCid, p.candidates, ready]);
+
+  // 企業情報がある建物（feature-state "info"）。差分だけ更新する
+  const appliedInfo = useRef(new Set<string>());
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !readyRef.current) return;
+    if (!localFidByCid.current)
+      localFidByCid.current = new Map(p.candidates.features.map((f) => [f.properties.candidate_id.replace(/^osm:/, ""), f.properties.fid]));
+    const next = p.infoCids ?? new Set<string>();
+    const set = (cid: string, v: boolean) => {
+      const fid = localFidByCid.current!.get(cid);
+      if (fid !== undefined) map.setFeatureState({ source: SRC, id: fid }, { info: v });
+      else if (map.getSource(SRC_NATIONAL)) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { info: v });
+    };
+    for (const cid of appliedInfo.current) if (!next.has(cid)) set(cid, false);
+    for (const cid of next) if (!appliedInfo.current.has(cid)) set(cid, true);
+    appliedInfo.current = new Set(next);
+  }, [p.infoCids, p.candidates, ready]);
 
   useEffect(() => {
     const map = mapRef.current;

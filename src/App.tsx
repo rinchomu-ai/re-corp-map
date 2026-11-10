@@ -6,6 +6,7 @@ import {
   HINT_MATCH_COLOR,
   NEUTRAL_VERIFIED_COLOR,
   NON_TARGET_COLOR,
+  INFO_COLOR,
   SELECTED_COLOR,
   todayISO,
   UNVERIFIED_COLOR,
@@ -25,6 +26,8 @@ import { isGeneralContractorCompany } from "./domain/roleGroups";
 import { SearchBox } from "./components/SearchBox";
 import { FilterBar } from "./components/FilterBar";
 import { BuildingCard } from "./components/BuildingCard";
+import { AccountPage } from "./pages/Account";
+import { useAuth } from "./auth/auth";
 import { AboutPage, BuildingDetailPage, CandidateDetailPage, CompanyDetailPage } from "./pages/Pages";
 import { href, useRoute } from "./router";
 import { useViewModel } from "./viewModel";
@@ -64,6 +67,7 @@ export default function App() {
     }
   });
   const hintIndex = useHintIndex();
+  const auth = useAuth();
   const route = useRoute();
   const today = useMemo(() => todayISO(), []);
 
@@ -159,6 +163,8 @@ export default function App() {
     }
     return m;
   }, [hintsActive, hintIndex, mapMode.kind]);
+  // 企業情報（参考情報）がある建物。通常表示のときだけ「情報あり」の色で塗る
+  const infoCids = useMemo(() => (hintsActive && mapMode.kind === "normal" ? new Set(hintIndex.byCid.keys()) : null), [hintsActive, hintIndex, mapMode.kind]);
   const hintPins = useMemo(() => {
     const features: unknown[] = [];
     if (hintsActive)
@@ -261,7 +267,9 @@ export default function App() {
     );
 
   const page =
-    vm && route.page !== "map" ? (
+    route.page === "account" ? (
+      <AccountPage />
+    ) : vm && route.page !== "map" ? (
       route.page === "building" ? (
         <BuildingDetailPage vm={vm} id={route.id} today={today} isDemo={isDemo} />
       ) : route.page === "candidate" ? (
@@ -316,6 +324,7 @@ export default function App() {
           selectedNationalCid={national?.cid ?? null}
           hintMatchedCids={hintMatched}
           companyColorByCid={companyColorByCid}
+          infoCids={infoCids}
           hintPins={hintPins}
           onHintPinClick={openHintBuilding}
           onNationalSelect={(b) => {
@@ -378,6 +387,16 @@ export default function App() {
               <path fill="currentColor" d="M21 3 3 10.5l7.2 2.3L12.5 20z" />
             </svg>
           </button>
+          <a
+            className={`iconbtn ${auth.email ? "iconbtn--on" : ""}`}
+            href={href.account()}
+            aria-label={auth.email ? `マイページ（${auth.email}）` : "ログイン・会員登録"}
+            title={auth.email ? "マイページ" : "ログイン・会員登録"}
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <path fill="currentColor" d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm0 2c-4.4 0-8 2.2-8 5v2h16v-2c0-2.8-3.6-5-8-5Z" />
+            </svg>
+          </a>
         </div>
         {vm && (
           <FilterBar
@@ -453,8 +472,13 @@ export default function App() {
                 <li>
                   <span className="swatch" style={{ background: NEUTRAL_VERIFIED_COLOR }} /> 確認済み・主たる運営会社不明
                 </li>
+                {hintsActive && (
+                  <li>
+                    <span className="swatch" style={{ background: INFO_COLOR }} /> 企業情報あり（未検証の参考情報。会社の色が決まらないもの）
+                  </li>
+                )}
                 <li>
-                  <span className="swatch" style={{ background: UNVERIFIED_COLOR }} /> 企業関係未確認（建物候補）
+                  <span className="swatch" style={{ background: UNVERIFIED_COLOR }} /> 企業情報なし（建物候補）
                 </li>
                 <li>
                   <span className="swatch" style={{ background: NON_TARGET_COLOR }} /> 候補対象外（住宅・小規模等、表示のみ）
