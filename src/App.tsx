@@ -448,7 +448,7 @@ export default function App() {
 
       <div className={`legend ${legendOpen ? "legend--open" : ""}`}>
         <button className="legend__toggle" aria-expanded={legendOpen} onClick={() => setLegendOpen((v) => !v)}>
-          凡例
+          {legendOpen ? "凡例を閉じる ×" : "凡例"}
         </button>
         {legendOpen && (
           <ul className="legend__list">
