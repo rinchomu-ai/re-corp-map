@@ -11,6 +11,7 @@
  */
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
+import { createHash } from "node:crypto";
 
 const [area, minLArg, cityArg] = process.argv.slice(2);
 const minL = Number(minLArg ?? 5);
@@ -22,7 +23,9 @@ mkdirSync(CACHE, { recursive: true });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function get(url, wait = 1500) {
-  const f = join(CACHE, encodeURIComponent(url).slice(0, 180));
+  // 長いURL（日本語の住所を含む住所検索）は先頭180字で切ると別の住所と衝突するため、ハッシュで名前を付ける
+  const enc = encodeURIComponent(url);
+  const f = join(CACHE, enc.length <= 180 ? enc : "h_" + createHash("sha1").update(url).digest("hex"));
   if (existsSync(f)) return readFileSync(f, "utf8");
   await sleep(wait);
   const res = await fetch(url, { headers: { "User-Agent": UA } });
