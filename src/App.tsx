@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { loadBundle, loadCandidates, centroidOfFeature, type CandidateCollection, type DataMode } from "./data/load";
 import {
   DIMMED_COLOR,
@@ -15,7 +15,7 @@ import {
 import type { CandidateLite } from "./domain/search";
 import { isTappableCandidate } from "./domain/candidateRules";
 import type { PublicBundle } from "./domain/types";
-import { INITIAL_VIEW } from "./domain/area";
+import { INITIAL_VIEW, isInJapan } from "./domain/area";
 import { MapView, type FlyRequest, type NationalBuilding } from "./map/MapView";
 import { NationalCard, NationalDetailPage } from "./components/National";
 import { HINTS_INDEX_URL, useHintIndex } from "./components/Hints";
@@ -251,6 +251,22 @@ export default function App() {
     [vm],
   );
 
+  // 起動時に現在地を尋ね、許可されたら現在地周辺を表示する（断られた・取れないときは東京駅周辺のまま）。
+  // 位置はこの端末の中だけで使い、どこにも送らない
+  const askedLocation = useRef(false);
+  useEffect(() => {
+    if (!mapReady || askedLocation.current || !("geolocation" in navigator)) return;
+    askedLocation.current = true;
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        const { longitude: lng, latitude: lat } = pos.coords;
+        if (isInJapan(lng, lat)) setFly({ lng, lat, zoom: 16, key: Date.now() });
+      },
+      () => {},
+      { enableHighAccuracy: false, timeout: 10000, maximumAge: 5 * 60 * 1000 },
+    );
+  }, [mapReady]);
+
   const changeMapMode = useCallback((m: MapMode) => {
     setMapMode(m);
   }, []);
@@ -379,8 +395,8 @@ export default function App() {
           )}
           <button
             className="iconbtn"
-            aria-label="初期エリアに戻る"
-            title="初期エリアに戻る"
+            aria-label="東京駅周辺に戻る"
+            title="東京駅周辺に戻る"
             onClick={() => setFly({ lng: INITIAL_VIEW.center[0], lat: INITIAL_VIEW.center[1], zoom: INITIAL_VIEW.zoom, key: Date.now() })}
           >
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
