@@ -357,7 +357,7 @@ type Research = {
   /** share_pct は出典に書かれた建物の所有割合（区分所有・共有持分）。出資比率ではない。補完・調整はしない */
   relations: { role: string; company: string; source_url: string; note?: string; share_pct?: number; ownership?: string }[];
 };
-const RESEARCH_LABEL: Record<string, string> = { developer: "開発・建築主", owner: "所有者", operator: "運営・管理", general_contractor: "施工" };
+const RESEARCH_LABEL: Record<string, string> = { developer: "開発・建築主", owner: "所有者", operator: "運営", property_manager: "管理会社", general_contractor: "施工" };
 // 位置は重点エリアの一覧（data/focus/<area>.json）から
 const focusPos = new Map<string, [number, number]>();
 for (const f of ["tokyo-station", "roppongi-toranomon", "shibuya", "shinjuku", "shinagawa", "nagasaki", "numazu"]) for (const r of read<{ rows: { cid: string; lng: number; lat: number }[] }>(`data/focus/${f}.json`, { rows: [] }).rows) focusPos.set(r.cid, [r.lng, r.lat]);

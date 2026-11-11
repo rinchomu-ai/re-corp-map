@@ -989,7 +989,7 @@
    ]
   },
   "way/187643877": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "日本橋八重洲デュープレックスポーション",
    "relations": [
@@ -1004,6 +1004,12 @@
      "company": "大豊建設",
      "source_url": "https://www.nomu.com/mansion/library/id/P0014836/",
      "note": ""
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/154254",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -7324,7 +7330,7 @@
    ]
   },
   "way/187797207": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "ファミール東京グランリッツ",
    "relations": [
@@ -7339,6 +7345,18 @@
      "company": "丸紅",
      "source_url": "https://www.mec-h.com/selection/detail/B03506?type_roma=selection",
      "note": "分譲時の売主"
+    },
+    {
+     "role": "developer",
+     "company": "丸紅不動産販売",
+     "source_url": "https://t23m-navi.jp/indexes/d/20881",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/20881",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -11032,7 +11050,7 @@
    "memo": "「ヴィラ若林 沼津 施工」で検索したが確認できず（賃貸情報のみ）"
   },
   "relation/9150245": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "センチュリーパークタワー",
    "relations": [
@@ -11053,11 +11071,23 @@
      "company": "三井不動産",
      "source_url": "https://www.mec-h.com/selection/detail/B04900",
      "note": "分譲会社。現在の所有者（区分所有者）ではない"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/836",
+     "note": "1999年3月築・54階（マンションナビ「センチュリーパークタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/836",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
   "way/463203575": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "キャピタルゲートプレイスザ・タワー",
    "relations": [
@@ -11072,6 +11102,12 @@
      "company": "三井不動産レジデンシャル",
      "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0021166/",
      "note": "分譲会社「三井不動産レジデンシャル（株）他」。現在の所有者ではない"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/1885388",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -11223,7 +11259,7 @@
    "memo": "施工は「富久クロスコンフォートタワー 施工会社」で検索。戸田建設・五洋建設共同体とする掲載が検索結果に出たが、そのページは開けず（404）確認できないため未登録"
   },
   "way/381147497": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "クロノレジデンス",
    "relations": [
@@ -11244,6 +11280,12 @@
      "company": "鹿島建設",
      "source_url": "https://www.nomu.com/mansion/library/id/P0025744/",
      "note": "分譲時会社（三菱地所レジデンス・鹿島建設）"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1868223",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -11512,7 +11554,7 @@
    ]
   },
   "way/1416539686": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "HARUMI FLAG SUN VILLAGE T棟",
    "relations": [
@@ -11527,11 +11569,23 @@
      "company": "三井不動産レジデンシャル",
      "source_url": "https://www.decn.co.jp/inc/jigyo_data/HARUMI%20FLAG%20SKY%20DUO%EF%BC%882025%E5%B9%B412%E6%9C%8822%E6%97%A5%EF%BC%89.pdf",
      "note": "特定建築者の代表企業。東京都施行の晴海五丁目西地区第一種市街地再開発事業"
+    },
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4219508",
+     "note": "2025年1月築・50階（マンションナビ「HARUMI FLAG SUN VILLAGE T棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4219508",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
   "way/1535489171": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "HARUMI FLAG PARK VILLAGE T棟",
    "relations": [
@@ -11546,6 +11600,18 @@
      "company": "三井不動産レジデンシャル",
      "source_url": "https://www.decn.co.jp/inc/jigyo_data/HARUMI%20FLAG%20SKY%20DUO%EF%BC%882025%E5%B9%B412%E6%9C%8822%E6%97%A5%EF%BC%89.pdf",
      "note": "特定建築者の代表企業。東京都施行の晴海五丁目西地区第一種市街地再開発事業"
+    },
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4219510",
+     "note": "2025年10月築・50階（マンションナビ「HARUMI FLAG PARK VILLAGE T棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4219510",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -11559,7 +11625,7 @@
    "memo": "「リバーポイントタワー 佃 施工会社」で検索したが確認できず（賃貸情報のみ）"
   },
   "way/467706905": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "スカイライトタワー",
    "relations": [
@@ -11574,6 +11640,12 @@
      "company": "三井建設",
      "source_url": "https://www.nomu.com/mansion/library/id/P0005990/",
      "note": "施工会社「三井建設株式会社」（現・三井住友建設）"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/2461",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ],
    "memo": "施工は「スカイライトタワー 佃 施工会社」で検索したが確認できず"
@@ -11895,7 +11967,7 @@
    ]
   },
   "way/454866541": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "ベイサイドタワー晴海",
    "relations": [
@@ -11910,6 +11982,18 @@
      "company": "住友不動産",
      "source_url": "https://www.livable.co.jp/mansion/C13267E39/",
      "note": "分譲会社。現在の所有者ではない"
+    },
+    {
+     "role": "developer",
+     "company": "前田建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210073",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "住友不動産建物サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210073",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -12135,7 +12219,7 @@
    "memo": "「グランドミレーニアタワー&スイート 施工会社」で検索したが確認できず"
   },
   "way/467706903": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "シティフロントタワー",
    "relations": [
@@ -12168,6 +12252,12 @@
      "company": "三井不動産",
      "source_url": "https://www.nomu.com/mansion/library/id/P0001438/",
      "note": "分譲会社"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/7420",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -12857,10 +12947,8 @@
    ]
   },
   "way/198113216": {
-   "checked_at": "2026-11-10",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-11",
+   "unknown": [],
    "name": "ソフィアタワー勝どき",
    "relations": [
     {
@@ -12874,6 +12962,24 @@
      "company": "双日都市開発",
      "source_url": "https://www.nomu.com/mansion/library/id/P0001451/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://t23m-navi.jp/indexes/d/629",
+     "note": "2000年2月築・23階（マンションナビ「ソフィアタワー勝どき」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日商岩井",
+     "source_url": "https://t23m-navi.jp/indexes/d/629",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "双日ライフワン",
+     "source_url": "https://t23m-navi.jp/indexes/d/629",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ],
    "memo": "施工は「ソフィアタワー勝どき 施工会社」で検索。野村の物件ライブラリーは長谷工コーポレーション、検索結果の他サイトは淺沼組東京本店としており食い違うため未登録。施工会社は出典で食い違い（t23m-navi.jp・三井のリハウス：淺沼組／ノムコム：長谷工コーポレーション）のため未登録"
@@ -12969,7 +13075,7 @@
    "memo": "「グランシティレイディアントタワー 施工会社」で検索したが確認できず"
   },
   "relation/3068079": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "日本橋浜町Fタワー",
    "relations": [
@@ -12984,6 +13090,12 @@
      "company": "大成建設",
      "source_url": "https://www.land-create.co.jp/mansion_guide/detail.php?id=11683",
      "note": "同上の1社。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "安田不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/29013",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -15762,7 +15874,7 @@
    "relations": []
   },
   "way/228940110": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "トルナーレ日本橋",
    "relations": [
@@ -15783,11 +15895,17 @@
      "company": "日本橋浜町三丁目西部地区市街地再開発組合",
      "source_url": "https://www.nomu.com/mansion/library/id/P0001458/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "property_manager",
+     "company": "大成有楽不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/1229",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
   "way/171730184": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "ブリリア・ザ・タワー東京・八重洲アベニュー",
    "relations": [
@@ -15808,6 +15926,12 @@
      "company": "三菱地所レジデンス",
      "source_url": "https://www.nomu.com/mansion/library/id/P0030096/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京建物アメニティサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193208",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -15913,7 +16037,7 @@
    "memo": "日建連サステナブル建築事例集に施工者の記載があったが、資料が「記載内容の二次利用を禁止」としているため出典に使わず未登録"
   },
   "way/1028684458": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "パークタワー勝どきミッド",
    "relations": [
@@ -15934,11 +16058,17 @@
      "company": "清水建設",
      "source_url": "https://www.nomu.com/mansion/library/id/P0041574/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210923",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
   "way/1223973142": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "シティタワー銀座東",
    "relations": [
@@ -15953,11 +16083,17 @@
      "company": "住友不動産",
      "source_url": "https://www.nomu.com/mansion/library/id/P0032897/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "property_manager",
+     "company": "住友不動産建物サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204174",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
   "way/381147498": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-11",
    "unknown": [],
    "name": "ザ・パークハウス晴海タワーズ・ティアロレジデンス",
    "relations": [
@@ -15972,6 +16108,12 @@
      "company": "三菱地所レジデンス",
      "source_url": "https://www.mec-h.com/selection/detail/M00909",
      "note": "分譲時会社"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/3210876",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -21651,6 +21793,393 @@
    "name": "桜ハウス",
    "relations": [],
    "memo": "位置と階数が近い物件「桜ハウス」（東京都千代田区神田東松下町１９、10階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1691782）と対応する可能性（推定・距離52m）。名前で確認できないため未登録"
+  },
+  "way/171730183": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クレヴィア東京八丁堀新川ザ・レジデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クレヴィア東京八丁堀新川ザ・レジデンス」（東京都中央区新川２丁目７ー５、12階、管理会社 伊藤忠アーバンコミュニティ・旧分譲主 不明・施工 イチケン、https://t23m-navi.jp/indexes/d/4205304）と対応する可能性（推定・距離63m）。名前で確認できないため未登録"
+  },
+  "way/654378716": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "中銀 新川マンシオン",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/20910",
+     "note": "1980年6月築・9階（マンションナビ「中銀新川マンシオン」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京建物アメニティサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/20910",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1082476241": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "プレミスト日本橋浜町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日本国土開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/3577091",
+     "note": "2016年1月築・16階（マンションナビ「プレミスト日本橋浜町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/3577091",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/3577091",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1082480486": {
+   "checked_at": "2026-11-11",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ローズハイツ日本橋浜町",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/16173",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/297865818": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "リビオ東京日本橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「リビオ東京日本橋」（東京都中央区日本橋茅場町２丁目２－１２、13階、管理会社 日鉄興和不動産コミュニティ・旧分譲主 日鉄興和不動産・施工 イチケン、https://t23m-navi.jp/indexes/d/1904419）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/187797890": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "日本橋ロイヤルプラザ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「日本橋ロイヤルプラザ」（東京都中央区日本橋兜町１７－１、9階、管理会社 ニチビルコミュニティ・旧分譲主 川鉄物産・施工 熊谷組、https://t23m-navi.jp/indexes/d/34785）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/187797230": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "トーシンフェニックス日本橋兜町1番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「トーシンフェニックス日本橋兜町1番館」（東京都中央区日本橋兜町１９－２、7階、管理会社 ＬＥＮＺ ＤＸ・旧分譲主 トーシン・施工 不明、https://t23m-navi.jp/indexes/d/36074）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/297864231": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ベレール日本橋兜町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ベレール日本橋兜町」（東京都中央区日本橋兜町１１－１２、11階、管理会社 トラストアドバイザーズ・旧分譲主 不明・施工 共立建設、https://t23m-navi.jp/indexes/d/121285）と対応する可能性（推定・距離58m）。名前で確認できないため未登録"
+  },
+  "way/1315693455": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "東京アムフラット",
+   "relations": [],
+   "memo": "位置と階数が近い物件「東京アムフラット」（東京都中央区日本橋兜町１９－７、10階、管理会社 プロスビルメンテ・旧分譲主 鈴木企画・施工 栗本建設工業、https://t23m-navi.jp/indexes/d/283453）と対応する可能性（推定・距離45m）。名前で確認できないため未登録"
+  },
+  "way/691238165": {
+   "checked_at": "2026-11-11",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "紅葉川ビル",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "土地権利",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189136",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/412173771": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "日本橋小網町ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「日本橋小網町ハイツ」（東京都中央区日本橋小網町１－５、10階、管理会社 自主管理・旧分譲主 三井倉庫・施工 三井建設、https://t23m-navi.jp/indexes/d/108454）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/229033169": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "日本橋センチュリープラザ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "司建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/11218",
+     "note": "1984年4月築・12階（マンションナビ「日本橋センチュリープラザ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "サンエイト",
+     "source_url": "https://t23m-navi.jp/indexes/d/11218",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/11218",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1087643941": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "人形町TNビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「人形町TNビル」（東京都中央区日本橋人形町１丁目１６－７、9階、管理会社 土地権利・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4216180）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
+  },
+  "way/229034513": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "東海日本橋ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「東海日本橋ハイツ」（東京都中央区日本橋小舟町７、7階、管理会社 自主管理・旧分譲主 東海興業・施工 三和建物、https://t23m-navi.jp/indexes/d/4196804）と対応する可能性（推定・距離47m）。名前で確認できないため未登録"
+  },
+  "way/1081113192": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ハイツ日本橋中洲",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東海興業",
+     "source_url": "https://t23m-navi.jp/indexes/d/109137",
+     "note": "1979年11月築・8階（マンションナビ「ハイツ日本橋中洲」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "西武都市開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/109137",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "興和ビルメンテ",
+     "source_url": "https://t23m-navi.jp/indexes/d/109137",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/956558501": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "パークタワー勝どきサウス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210924",
+     "note": "2023年8月築・58階（マンションナビ「パークタワー勝どきサウス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210924",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210924",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/198113194": {
+   "checked_at": "2026-11-11",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アペニンハイム",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "日鉄興和不動産コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/16135",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/197996218": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "プラネ勝どき",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プラネ勝どき」（東京都中央区勝どき５丁目１－２０、13階、管理会社 東急コミュニティー・旧分譲主 新星和不動産・施工 佐伯建設工業、https://t23m-navi.jp/indexes/d/108481）と対応する可能性（推定・距離28m）。名前で確認できないため未登録"
+  },
+  "way/1416532485": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "スタジオデン勝どき",
+   "relations": [],
+   "memo": "位置と階数が近い物件「スタジオデン勝どき」（東京都中央区勝どき３丁目３－５、9階、管理会社 エム・シー・サービス・旧分譲主 山田建設・施工 山田建設、https://t23m-navi.jp/indexes/d/17592）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/197996259": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "勝どきザ・リバーフロント",
+   "relations": [],
+   "memo": "位置と階数が近い物件「勝どきザ・リバーフロント」（東京都中央区勝どき５丁目１－１７、6階、管理会社 土地権利・旧分譲主 鹿島建設・施工 鹿島建設、https://t23m-navi.jp/indexes/d/4192989）と対応する可能性（推定・距離37m）。名前で確認できないため未登録"
+  },
+  "way/556629929": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "クレストフォルム月島サウススクエア",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "安藤・間",
+     "source_url": "https://t23m-navi.jp/indexes/d/16701",
+     "note": "2004年6月築・15階（マンションナビ「クレストフォルム月島サウススクエア」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ゴールドクレスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/16701",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ゴールドクレストコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/16701",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1223973143": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "パークシティ中央湊ザタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193236",
+     "note": "2017年11月築・36階（マンションナビ「パークシティ中央湊ザタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193236",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193236",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/454866538": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ザ・晴海レジデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ザ・晴海レジデンス」（東京都中央区晴海５丁目１－１７、20階、管理会社 大和ライフネクスト・旧分譲主 コスモスイニシア・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/7529）と対応する可能性（推定・距離46m）。名前で確認できないため未登録"
+  },
+  "way/454866520": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "晴海テラス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「晴海テラス」（東京都中央区晴海５丁目１－９、20階、管理会社 大和ライフネクスト・旧分譲主 コスモスイニシア・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/6986）と対応する可能性（推定・距離54m）。名前で確認できないため未登録"
+  },
+  "way/381147494": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "ソフトタウン晴海",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷川工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/4282",
+     "note": "1983年8月築・11階（マンションナビ「ソフトタウン晴海」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日交開発・鈴江陸運",
+     "source_url": "https://t23m-navi.jp/indexes/d/4282",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4282",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/717183342": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "HARUMI FLAG SEA VILLAGE E棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4217133",
+     "note": "2023年11月築・18階（マンションナビ「HARUMI FLAG SEA VILLAGE E棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4217133",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4217133",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/463203576": {
+   "checked_at": "2026-11-11",
+   "unknown": [],
+   "name": "キャピタルゲートプレイス　ザ・レジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/1795907",
+     "note": "2013年9月築・11階（マンションナビ「キャピタルゲートプレイスザレジデンス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/1795907",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/1795907",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
   }
  }
 }

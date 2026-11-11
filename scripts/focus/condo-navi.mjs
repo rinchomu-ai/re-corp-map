@@ -1,11 +1,11 @@
 /**
- * 重点エリアの建物を、マンション情報サイト（t23m-navi.jp）の町別一覧と照合し、分譲会社・施工会社の「候補」を作る
+ * 重点エリアの建物を、マンション情報サイト（t23m-navi.jp）の町別一覧と照合し、分譲会社・施工会社・管理会社の「候補」を作る
  *   node scripts/focus/condo-navi.mjs <area> [最小階数=5] [都道府県市区町村=静岡県沼津市]
  *
  * 手順（0.3秒間隔。robots.txt で許可された /list/ と /indexes/d/ だけを読む）
  *  1. 対象の建物（area の行、最小階数以上）の位置から、国土地理院の逆ジオコーダで町名を得る
  *  2. 町ごとの一覧ページから物件（名前・住所・リンク）を集める
- *  3. 物件ページの物件概要から 階数・旧分譲主・施工会社 を読む
+ *  3. 物件ページの物件概要から 階数・旧分譲主・施工会社・管理会社 を読む
  *  4. 物件の住所を国土地理院の住所検索で座標にし、近く（70m以内）で階数が合う（±1）建物、または名前が一致する建物に対応づける
  * 出力: 一時ファイル（標準出力に TSV）。人（Claude）が確認してから data/focus/research.json に記録する。自動では記録しない
  */
@@ -69,7 +69,7 @@ for (const it of items.values()) {
   const o = s.slice(s.indexOf("物件概要|マンション名"));
   const field = (k) => (o.match(new RegExp(`\\|${k}\\|\\s*([^|]+)`)) ?? [])[1]?.trim() ?? "";
   const floors = Number((field("階数").match(/(\d+)階/) ?? [])[1] ?? 0);
-  const seller = field("旧分譲主"), gc = field("施工会社"), built = field("築年数");
+  const seller = field("旧分譲主"), gc = field("施工会社"), manager = field("管理会社"), built = field("築年数");
   const g = JSON.parse((await get(`https://msearch.gsi.go.jp/address-search/AddressSearch?q=${encodeURIComponent(it.addr)}`, 300)) || "[]")[0];
   const pt = g?.geometry?.coordinates;
   let best = null;
@@ -81,7 +81,8 @@ for (const it of items.values()) {
     if (score !== null && (!best || score < best.score)) best = { r, d, score, how: nameHit ? "名前" : "位置・階数" };
   }
   if (!best) continue;
-  out.push([best.r.cid, best.r.name ?? "", best.r.levels, it.name, it.addr, floors, built, seller, gc, best.how, Math.round(best.d), `https://t23m-navi.jp/indexes/d/${it.id}`].join("\t"));
+  const url = "https://t23m-navi.jp/indexes/d/" + it.id;
+  out.push([best.r.cid, best.r.name ?? "", best.r.levels, it.name, it.addr, floors, built, seller, gc, manager, best.how, Math.round(best.d), url].join("\t"));
 }
-console.log(["cid", "地図の名前", "地図の階", "物件名", "住所", "階数", "築", "旧分譲主", "施工会社", "対応", "距離m", "url"].join("\t"));
+console.log(["cid", "地図の名前", "地図の階", "物件名", "住所", "階数", "築", "旧分譲主", "施工会社", "管理会社", "対応", "距離m", "url"].join("\t"));
 console.log(out.join("\n"));

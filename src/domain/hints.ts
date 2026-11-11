@@ -130,9 +130,9 @@ export function hintCounts(index: HintIndex) {
   return { all, gc };
 }
 
-/** ピンに出す会社名（運営 > 施工 > 所有 > 開発の順で1社） */
+/** ピンに出す会社名（運営 > 管理 > 施工 > 所有 > 開発の順で1社） */
 export function pinLabel(b: HintBuilding): { company: string; role_label: string } | null {
-  for (const role of ["operator", "general_contractor", "owner", "developer"]) {
+  for (const role of ["operator", "property_manager", "general_contractor", "owner", "developer"]) {
     const i = b.items.find((x) => x.role === role);
     if (i) return { company: i.company, role_label: i.role_label };
   }
