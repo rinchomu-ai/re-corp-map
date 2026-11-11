@@ -2,7 +2,7 @@
  * 重点エリアの建物を、マンション情報サイト（t23m-navi.jp）の町別一覧と照合し、分譲会社・施工会社の「候補」を作る
  *   node scripts/focus/condo-navi.mjs <area> [最小階数=5] [都道府県市区町村=静岡県沼津市]
  *
- * 手順（すべて低頻度・1.5秒間隔。robots.txt で許可された /list/ と /indexes/d/ だけを読む）
+ * 手順（0.3秒間隔。robots.txt で許可された /list/ と /indexes/d/ だけを読む）
  *  1. 対象の建物（area の行、最小階数以上）の位置から、国土地理院の逆ジオコーダで町名を得る
  *  2. 町ごとの一覧ページから物件（名前・住所・リンク）を集める
  *  3. 物件ページの物件概要から 階数・旧分譲主・施工会社 を読む
@@ -22,7 +22,7 @@ const CACHE = join(process.env.TEMP ?? "/tmp", "condo-navi-cache");
 mkdirSync(CACHE, { recursive: true });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function get(url, wait = 1500) {
+async function get(url, wait = 300) {
   // 長いURL（日本語の住所を含む住所検索）は先頭180字で切ると別の住所と衝突するため、ハッシュで名前を付ける
   const enc = encodeURIComponent(url);
   const f = join(CACHE, enc.length <= 180 ? enc : "h_" + createHash("sha1").update(url).digest("hex"));
