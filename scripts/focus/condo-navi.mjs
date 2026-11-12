@@ -20,6 +20,8 @@ const ROOT = join(import.meta.dirname, "..", "..");
 const UA = "re-corp-map-research/0.1";
 const CACHE = join(process.env.TEMP ?? "/tmp", "condo-navi-cache");
 mkdirSync(CACHE, { recursive: true });
+const STATUS = join(process.env.TEMP ?? "/tmp", "condo-navi-status-" + encodeURIComponent(city) + ".json");
+const writeStatus = (data) => writeFileSync(STATUS, JSON.stringify({ ...data, updatedAt: new Date().toISOString() }, null, 2));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function get(url, wait = 300) {
@@ -28,7 +30,7 @@ async function get(url, wait = 300) {
   const f = join(CACHE, enc.length <= 180 ? enc : "h_" + createHash("sha1").update(url).digest("hex"));
   if (existsSync(f)) return readFileSync(f, "utf8");
   await sleep(wait);
-  const res = await fetch(url, { headers: { "User-Agent": UA } });
+  const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(10_000) });
   const t = res.ok ? await res.text() : "";
   writeFileSync(f, t);
   return t;
@@ -39,10 +41,28 @@ const dist = (a, b) => Math.hypot((a[0] - b[0]) * Math.cos((a[1] * Math.PI) / 18
 
 const rows = JSON.parse(readFileSync(join(ROOT, `data/focus/${area}.json`), "utf8")).rows.filter((r) => (r.levels ?? 0) >= minL);
 
+// 東京都の自治体コード。東京都内の処理では、町名検索前に対象自治体だけへ絞る。
+const tokyoMuniCodes = {
+  東京都千代田区: "13101", 東京都中央区: "13102", 東京都港区: "13103", 東京都新宿区: "13104",
+  東京都文京区: "13105", 東京都台東区: "13106", 東京都墨田区: "13107", 東京都江東区: "13108",
+  東京都品川区: "13109", 東京都目黒区: "13110", 東京都大田区: "13111", 東京都世田谷区: "13112",
+  東京都渋谷区: "13113", 東京都中野区: "13114", 東京都杉並区: "13115", 東京都豊島区: "13116",
+  東京都北区: "13117", 東京都荒川区: "13118", 東京都板橋区: "13119", 東京都練馬区: "13120",
+  東京都足立区: "13121", 東京都葛飾区: "13122", 東京都江戸川区: "13123",
+  東京都八王子市: "13201", 東京都立川市: "13202", 東京都武蔵野市: "13203", 東京都三鷹市: "13204",
+  東京都府中市: "13206", 東京都調布市: "13208", 東京都町田市: "13209", 東京都小金井市: "13210",
+  東京都国分寺市: "13214", 東京都多摩市: "13224",
+};
+const targetMuniCode = tokyoMuniCodes[city];
+
 // 1. 町名
 const towns = new Set();
-for (const r of rows) {
+writeStatus({ city, stage: "reverse-geocoding", processed: 0, total: rows.length });
+for (let i = 0; i < rows.length; i++) {
+  const r = rows[i];
+  if (i % 100 === 0) writeStatus({ city, stage: "reverse-geocoding", processed: i, total: rows.length });
   const j = JSON.parse((await get(`https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=${r.lat}&lon=${r.lng}`, 300)) || "{}");
+  if (targetMuniCode && j.results?.muniCd !== targetMuniCode) continue;
   const t = j.results?.lv01Nm;
   if (t) towns.add(t.replace(/[一二三四五六七八九十]+丁目$/, ""));
 }
@@ -51,6 +71,7 @@ console.error("町", [...towns].join(" "));
 // 2. 一覧
 const items = new Map();
 for (const t of towns) {
+  writeStatus({ city, stage: "listing", town: t, processed: items.size, totalTowns: towns.size });
   for (let p = 1; p <= 10; p++) {
     const html = await get(`https://t23m-navi.jp/list/${encodeURIComponent(city + t)}${p > 1 ? `?page=${p}` : ""}`);
     const re = /<h4 class="apartment-name"><a href="\/indexes\/d\/(\d+)">([^<]+)<\/a>[\s\S]*?<p class="apartment-address">([^<]+)<\/p>/g;
@@ -63,14 +84,34 @@ console.error("物件", items.size);
 
 // 3, 4
 const out = [];
-for (const it of items.values()) {
-  const html = await get(`https://t23m-navi.jp/indexes/d/${it.id}`);
+const errors = [];
+const itemList = [...items.values()];
+for (let i = 0; i < itemList.length; i++) {
+  const it = itemList[i];
+  writeStatus({ city, stage: "details-and-matching", processed: i, total: itemList.length, matched: out.length, errors: errors.length, current: { id: it.id, name: it.name } });
+  let html;
+  try {
+    html = await get(`https://t23m-navi.jp/indexes/d/${it.id}`);
+  } catch (e) {
+    errors.push({ id: it.id, name: it.name, step: "detail", error: e.message });
+    continue;
+  }
   const s = html.replace(/<[^>]+>/g, "|").replace(/\s+/g, " ").replace(/\|( ?\|)+/g, "|");
   const o = s.slice(s.indexOf("物件概要|マンション名"));
   const field = (k) => (o.match(new RegExp(`\\|${k}\\|\\s*([^|]+)`)) ?? [])[1]?.trim() ?? "";
   const floors = Number((field("階数").match(/(\d+)階/) ?? [])[1] ?? 0);
-  const seller = field("旧分譲主"), gc = field("施工会社"), manager = field("管理会社"), built = field("築年数");
-  const g = JSON.parse((await get(`https://msearch.gsi.go.jp/address-search/AddressSearch?q=${encodeURIComponent(it.addr)}`, 300)) || "[]")[0];
+  const seller = field("旧分譲主"), gc = field("施工会社"), built = field("築年数");
+  const managerRow = html.match(/<tr\b[^>]*>\s*<th\b[^>]*>\s*管理会社\s*<\/th>\s*<td\b[^>]*>([\s\S]*?)<\/td>\s*<\/tr>/i);
+  const manager = managerRow
+    ? managerRow[1].replace(/<[^>]+>/g, " ").replace(/&nbsp;|&#160;/gi, " ").replace(/&amp;/gi, "&").replace(/\s+/g, " ").trim()
+    : field("管理会社");
+  let g;
+  try {
+    g = JSON.parse((await get(`https://msearch.gsi.go.jp/address-search/AddressSearch?q=${encodeURIComponent(it.addr)}`, 300)) || "[]")[0];
+  } catch (e) {
+    errors.push({ id: it.id, name: it.name, address: it.addr, step: "address", error: e.message });
+    continue;
+  }
   const pt = g?.geometry?.coordinates;
   let best = null;
   for (const r of rows) {
@@ -86,3 +127,5 @@ for (const it of items.values()) {
 }
 console.log(["cid", "地図の名前", "地図の階", "物件名", "住所", "階数", "築", "旧分譲主", "施工会社", "管理会社", "対応", "距離m", "url"].join("\t"));
 console.log(out.join("\n"));
+console.error("取得失敗", errors.length, JSON.stringify(errors));
+writeStatus({ city, stage: "complete", processed: itemList.length, total: itemList.length, matched: out.length, errors: errors.length });
