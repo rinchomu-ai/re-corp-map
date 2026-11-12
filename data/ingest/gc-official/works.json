@@ -1,33 +1,33 @@
 {
- "fetched_at": "2026-11-08T09:50:48.908Z",
+ "fetched_at": "2026-11-12T14:02:47.584Z",
  "per_company": [
   {
    "company": "大林組",
    "status": "ok",
-   "works": 2418,
-   "buildings": 1701,
-   "matched": 269
+   "works": 2420,
+   "buildings": 1703,
+   "matched": 278
   },
   {
    "company": "大成建設",
    "status": "ok",
-   "works": 1233,
+   "works": 1234,
    "buildings": 690,
-   "matched": 148
+   "matched": 151
   },
   {
    "company": "戸田建設",
    "status": "ok",
    "works": 783,
    "buildings": 581,
-   "matched": 77
+   "matched": 91
   },
   {
    "company": "清水建設",
    "status": "ok",
-   "works": 1986,
-   "buildings": 1648,
-   "matched": 240
+   "works": 1993,
+   "buildings": 1654,
+   "matched": 249
   },
   {
    "company": "長谷工コーポレーション",
@@ -203,6 +203,30 @@
    ],
    "review_flags": [
     "大林組の公式サイトの施工実績から（2025年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "加古川中央市民病院",
+   "url": "https://www.obayashi.co.jp/works/detail/work_2865.html",
+   "wikidata_item": null,
+   "lng": 134.832252,
+   "lat": 34.771339,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/436234025",
+   "osm_name": "加古川中央市民病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大林組",
+     "company_id": "Q384730",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "大林組の公式サイトの施工実績から（2024年竣工。JV・一部工事の可能性あり）",
     "建物名だけで照合（同名の建物は全国に1棟）"
    ]
   },
@@ -1719,6 +1743,30 @@
    ]
   },
   {
+   "title": "藤田医科大学ばんたね病院",
+   "url": "https://www.obayashi.co.jp/works/detail/work_2209.html",
+   "wikidata_item": null,
+   "lng": 136.890877,
+   "lat": 35.144568,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/305933783",
+   "osm_name": "藤田医科大学ばんたね病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大林組",
+     "company_id": "Q384730",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "大林組の公式サイトの施工実績から（2017年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "イオンモール神戸南",
    "url": "https://www.obayashi.co.jp/works/detail/work_2205.html",
    "wikidata_item": null,
@@ -2031,6 +2079,30 @@
    ]
   },
   {
+   "title": "加古川中央市民病院",
+   "url": "https://www.obayashi.co.jp/works/detail/work_2077.html",
+   "wikidata_item": null,
+   "lng": 134.832252,
+   "lat": 34.771339,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/436234025",
+   "osm_name": "加古川中央市民病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大林組",
+     "company_id": "Q384730",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "大林組の公式サイトの施工実績から（2016年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "京都岡本記念病院",
    "url": "https://www.obayashi.co.jp/works/detail/work_2071.html",
    "wikidata_item": null,
@@ -2319,6 +2391,30 @@
    ]
   },
   {
+   "title": "都城市郡医師会病院",
+   "url": "https://www.obayashi.co.jp/works/detail/work_1952.html",
+   "wikidata_item": null,
+   "lng": 131.086677,
+   "lat": 31.780434,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/749664623",
+   "osm_name": "都城市郡医師会病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大林組",
+     "company_id": "Q384730",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "大林組の公式サイトの施工実績から（2015年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "開明中学校・高等学校",
    "url": "https://www.obayashi.co.jp/works/detail/work_1927.html",
    "wikidata_item": null,
@@ -2567,30 +2663,6 @@
    "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
    "osm_cid": "way/217927154",
    "osm_name": "イオンモール和歌山",
-   "source": "official_site",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "大林組",
-     "company_id": "Q384730",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "大林組の公式サイトの施工実績から（2014年竣工。JV・一部工事の可能性あり）",
-    "建物名だけで照合（同名の建物は全国に1棟）"
-   ]
-  },
-  {
-   "title": "アワーズイン阪急/阪急大井町ガーデン",
-   "url": "https://www.obayashi.co.jp/works/detail/work_1817.html",
-   "wikidata_item": null,
-   "lng": 139.734045,
-   "lat": 35.605106,
-   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
-   "osm_cid": "way/383997249",
-   "osm_name": "アワーズイン阪急/阪急大井町ガーデン",
    "source": "official_site",
    "relations": [
     {
@@ -3111,6 +3183,30 @@
    ]
   },
   {
+   "title": "イオンモール春日部",
+   "url": "https://www.obayashi.co.jp/works/detail/work_1690.html",
+   "wikidata_item": null,
+   "lng": 139.789215,
+   "lat": 35.988276,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/783220916",
+   "osm_name": "イオンモール春日部",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大林組",
+     "company_id": "Q384730",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "大林組の公式サイトの施工実績から（2013年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "神戸ハーバータワー",
    "url": "https://www.obayashi.co.jp/works/detail/work_1689.html",
    "wikidata_item": null,
@@ -3311,6 +3407,30 @@
    "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
    "osm_cid": "way/228400662",
    "osm_name": "竹田綜合病院 総合医療センター",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大林組",
+     "company_id": "Q384730",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "大林組の公式サイトの施工実績から（2012年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "宇城総合病院",
+   "url": "https://www.obayashi.co.jp/works/detail/1579.html",
+   "wikidata_item": null,
+   "lng": 130.696444,
+   "lat": 32.650801,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/791595058",
+   "osm_name": "宇城総合病院",
    "source": "official_site",
    "relations": [
     {
@@ -4623,6 +4743,30 @@
    ]
   },
   {
+   "title": "国際医療福祉大学附属 熱海病院",
+   "url": "https://www.obayashi.co.jp/works/detail/work_1221.html",
+   "wikidata_item": null,
+   "lng": 139.083553,
+   "lat": 35.103694,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/565423076",
+   "osm_name": "国際医療福祉大学附属 熱海病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大林組",
+     "company_id": "Q384730",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "大林組の公式サイトの施工実績から（2006年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "ライオンズタワー仙台大手町",
    "url": "https://www.obayashi.co.jp/works/detail/work_1216.html",
    "wikidata_item": null,
@@ -4799,6 +4943,30 @@
    "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
    "osm_cid": "way/205863197",
    "osm_name": "MOVIX京都",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大林組",
+     "company_id": "Q384730",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "大林組の公式サイトの施工実績から（2005年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "ダイワロイネットホテル和歌山",
+   "url": "https://www.obayashi.co.jp/works/detail/work_1294.html",
+   "wikidata_item": null,
+   "lng": 135.173216,
+   "lat": 34.23047,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1288246784",
+   "osm_name": "ダイワロイネットホテル和歌山",
    "source": "official_site",
    "relations": [
     {
@@ -5775,6 +5943,30 @@
    ]
   },
   {
+   "title": "志賀高原プリンスホテル 西館",
+   "url": "https://www.obayashi.co.jp/works/detail/work_189.html",
+   "wikidata_item": null,
+   "lng": 138.516908,
+   "lat": 36.74541,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/886446270",
+   "osm_name": "志賀高原プリンスホテル 西館",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大林組",
+     "company_id": "Q384730",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "大林組の公式サイトの施工実績から（1996年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "シーパル須磨",
    "url": "https://www.obayashi.co.jp/works/detail/work_162.html",
    "wikidata_item": null,
@@ -5903,6 +6095,30 @@
    "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
    "osm_cid": "way/45537795",
    "osm_name": "けいゆう病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大林組",
+     "company_id": "Q384730",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "大林組の公式サイトの施工実績から（1995年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "市立岸和田市民病院",
+   "url": "https://www.obayashi.co.jp/works/detail/work_83.html",
+   "wikidata_item": null,
+   "lng": 135.395773,
+   "lat": 34.461507,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/568697554",
+   "osm_name": "市立岸和田市民病院",
    "source": "official_site",
    "relations": [
     {
@@ -8175,6 +8391,30 @@
    ]
   },
   {
+   "title": "ラ・ジェント・ステイ札幌大通",
+   "url": "https://www.taisei.co.jp/works/31719.html",
+   "wikidata_item": null,
+   "lng": 141.350645,
+   "lat": 43.057886,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/502236073",
+   "osm_name": "ラ・ジェント・ステイ札幌大通",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大成建設",
+     "company_id": "Q3178370",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "大成建設の公式サイトの施工実績から（2016年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "ネクストサイト渋谷ビル",
    "url": "https://www.taisei.co.jp/works/31713.html",
    "wikidata_item": null,
@@ -8519,6 +8759,30 @@
    "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
    "osm_cid": "way/145397129",
    "osm_name": "大手町タワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大成建設",
+     "company_id": "Q3178370",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "大成建設の公式サイトの施工実績から（2014年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "稲沢市民病院",
+   "url": "https://www.taisei.co.jp/works/31605.html",
+   "wikidata_item": null,
+   "lng": 136.808581,
+   "lat": 35.243309,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/501736514",
+   "osm_name": "稲沢市民病院",
    "source": "official_site",
    "relations": [
     {
@@ -8927,6 +9191,30 @@
    "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
    "osm_cid": "way/1303645187",
    "osm_name": "仙台トラストタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大成建設",
+     "company_id": "Q3178370",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "大成建設の公式サイトの施工実績から（2010年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "会津中央病院",
+   "url": "https://www.taisei.co.jp/works/01729.html",
+   "wikidata_item": null,
+   "lng": 139.945269,
+   "lat": 37.522257,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/227080126",
+   "osm_name": "会津中央病院",
    "source": "official_site",
    "relations": [
     {
@@ -10047,6 +10335,30 @@
    ]
   },
   {
+   "title": "高根台病院・あさひの郷",
+   "url": "https://www.toda.co.jp/works/takanedai-asahinosato.html",
+   "wikidata_item": null,
+   "lng": 140.035374,
+   "lat": 35.731379,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/430070503",
+   "osm_name": "高根台病院・あさひの郷",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "Q11496515",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "戸田建設の公式サイトの施工実績から（2025年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "千葉県文化会館",
    "url": "https://www.toda.co.jp/works/chiba-cultural-hall.html",
    "wikidata_item": null,
@@ -10335,6 +10647,30 @@
    ]
   },
   {
+   "title": "札幌清田整形外科病院",
+   "url": "https://medical.toda.co.jp/works/index.php?id=35",
+   "wikidata_item": null,
+   "lng": 141.440264,
+   "lat": 42.999446,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/160362990",
+   "osm_name": "札幌清田整形外科病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "Q11496515",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "戸田建設の公式サイトの施工実績から（2022年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "出島メッセ長崎",
    "url": "https://www.toda.co.jp/works/dejima-messe-nagasaki.html",
    "wikidata_item": null,
@@ -10575,6 +10911,30 @@
    ]
   },
   {
+   "title": "東海眼科",
+   "url": "https://medical.toda.co.jp/works/index.php?id=356",
+   "wikidata_item": null,
+   "lng": 136.511462,
+   "lat": 34.734921,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/439433685",
+   "osm_name": "東海眼科",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "Q11496515",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "戸田建設の公式サイトの施工実績から（2018年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "NALブラジル",
    "url": "https://www.toda.co.jp/works/nal-brazil-koito-factory.html",
    "wikidata_item": null,
@@ -10695,6 +11055,30 @@
    ]
   },
   {
+   "title": "大手町フィナンシャルシティ宿泊施設棟",
+   "url": "https://www.toda.co.jp/works/hoshinoya-tokyo.html",
+   "wikidata_item": null,
+   "lng": 139.765002,
+   "lat": 35.687786,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/145397139",
+   "osm_name": "大手町フィナンシャルシティ宿泊施設棟",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "Q11496515",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "戸田建設の公式サイトの施工実績から（2016年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "名城病院",
    "url": "https://medical.toda.co.jp/works/index.php?id=549",
    "wikidata_item": null,
@@ -10727,6 +11111,30 @@
    "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
    "osm_cid": "way/856896099",
    "osm_name": "正風病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "Q11496515",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "戸田建設の公式サイトの施工実績から（2015年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "九段坂病院",
+   "url": "https://medical.toda.co.jp/works/index.php?id=236",
+   "wikidata_item": null,
+   "lng": 139.752076,
+   "lat": 35.693869,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/144481828",
+   "osm_name": "九段坂病院",
    "source": "official_site",
    "relations": [
     {
@@ -10959,6 +11367,30 @@
    ]
   },
   {
+   "title": "岩国医療センター",
+   "url": "https://medical.toda.co.jp/works/index.php?id=439",
+   "wikidata_item": null,
+   "lng": 132.203342,
+   "lat": 34.143297,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/769375729",
+   "osm_name": "岩国医療センター",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "Q11496515",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "戸田建設の公式サイトの施工実績から（2013年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "多治見市民病院",
    "url": "https://medical.toda.co.jp/works/index.php?id=317",
    "wikidata_item": null,
@@ -10967,6 +11399,30 @@
    "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
    "osm_cid": "way/625071406",
    "osm_name": "多治見市民病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "Q11496515",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "戸田建設の公式サイトの施工実績から（2013年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "愛光病院",
+   "url": "https://medical.toda.co.jp/works/index.php?id=195",
+   "wikidata_item": null,
+   "lng": 139.356702,
+   "lat": 35.451424,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "relation/19169247",
+   "osm_name": "愛光病院",
    "source": "official_site",
    "relations": [
     {
@@ -11223,6 +11679,30 @@
    ]
   },
   {
+   "title": "牧病院",
+   "url": "https://medical.toda.co.jp/works/index.php?id=463",
+   "wikidata_item": null,
+   "lng": 135.56255,
+   "lat": 34.719677,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/482005365",
+   "osm_name": "牧病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "Q11496515",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "戸田建設の公式サイトの施工実績から（2010年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "ザ・レジデンス一番町",
    "url": "https://www.toda.co.jp/works/the-residence-ichibancho.html",
    "wikidata_item": null,
@@ -11243,6 +11723,30 @@
    ],
    "review_flags": [
     "戸田建設の公式サイトの施工実績から（2010年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "聖霊病院",
+   "url": "https://medical.toda.co.jp/works/index.php?id=339",
+   "wikidata_item": null,
+   "lng": 136.955744,
+   "lat": 35.144814,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1305662982",
+   "osm_name": "聖霊病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "Q11496515",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "戸田建設の公式サイトの施工実績から（2009年竣工。JV・一部工事の可能性あり）",
     "建物名だけで照合（同名の建物は全国に1棟）"
    ]
   },
@@ -11291,6 +11795,30 @@
    ],
    "review_flags": [
     "戸田建設の公式サイトの施工実績から（2009年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "つつじメンタルホスピタル",
+   "url": "https://medical.toda.co.jp/works/index.php?id=90",
+   "wikidata_item": null,
+   "lng": 139.517469,
+   "lat": 36.232656,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/507018754",
+   "osm_name": "つつじメンタルホスピタル",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "Q11496515",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "戸田建設の公式サイトの施工実績から（2008年竣工。JV・一部工事の可能性あり）",
     "建物名だけで照合（同名の建物は全国に1棟）"
    ]
   },
@@ -11351,6 +11879,30 @@
    "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
    "osm_cid": "way/246416006",
    "osm_name": "都島放射線科クリニック",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "Q11496515",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "戸田建設の公式サイトの施工実績から（2007年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "湘陽かしわ台病院",
+   "url": "https://medical.toda.co.jp/works/index.php?id=188",
+   "wikidata_item": null,
+   "lng": 139.41528,
+   "lat": 35.464493,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/591078767",
+   "osm_name": "湘陽かしわ台病院",
    "source": "official_site",
    "relations": [
     {
@@ -11703,6 +12255,30 @@
    ]
   },
   {
+   "title": "大滝病院",
+   "url": "https://medical.toda.co.jp/works/index.php?id=309",
+   "wikidata_item": null,
+   "lng": 136.203446,
+   "lat": 36.071321,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1339026671",
+   "osm_name": "大滝病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "Q11496515",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "戸田建設の公式サイトの施工実績から（2003年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "横浜税関本関",
    "url": "https://www.toda.co.jp/works/yokohama-customs-head-office.html",
    "wikidata_item": null,
@@ -11747,6 +12323,30 @@
    ],
    "review_flags": [
     "戸田建設の公式サイトの施工実績から（2003年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "松原病院",
+   "url": "https://medical.toda.co.jp/works/index.php?id=307",
+   "wikidata_item": null,
+   "lng": 136.219162,
+   "lat": 36.078138,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1339001414",
+   "osm_name": "松原病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "Q11496515",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "戸田建設の公式サイトの施工実績から（2002年竣工。JV・一部工事の可能性あり）",
     "建物名だけで照合（同名の建物は全国に1棟）"
    ]
   },
@@ -11819,6 +12419,30 @@
    ],
    "review_flags": [
     "戸田建設の公式サイトの施工実績から（1996年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "川口市立医療センター",
+   "url": "https://medical.toda.co.jp/works/index.php?id=93",
+   "wikidata_item": null,
+   "lng": 139.730572,
+   "lat": 35.843539,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/127193452",
+   "osm_name": "川口市立医療センター",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "Q11496515",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "戸田建設の公式サイトの施工実績から（1994年竣工。JV・一部工事の可能性あり）",
     "建物名だけで照合（同名の建物は全国に1棟）"
    ]
   },
@@ -12375,6 +12999,30 @@
    ]
   },
   {
+   "title": "伊奈病院",
+   "url": "https://www.shimz.co.jp/works/jp_med_202306_inahp.html",
+   "wikidata_item": null,
+   "lng": 139.626443,
+   "lat": 35.999418,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/795604031",
+   "osm_name": "伊奈病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "清水建設の公式サイトの施工実績から（2023年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "四条烏丸セントラルビル",
    "url": "https://www.shimz.co.jp/works/jp_off_202305_raysum.html",
    "wikidata_item": null,
@@ -12539,6 +13187,30 @@
    ],
    "review_flags": [
     "清水建設の公式サイトの施工実績から（2023年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "浜松医科大学医学部附属病院",
+   "url": "https://www.shimz.co.jp/works/jp_med_202212_hama-med.html",
+   "wikidata_item": null,
+   "lng": 137.744157,
+   "lat": 34.769893,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/543018379",
+   "osm_name": "浜松医科大学医学部附属病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "清水建設の公式サイトの施工実績から（2022年竣工。JV・一部工事の可能性あり）",
     "建物名だけで照合（同名の建物は全国に1棟）"
    ]
   },
@@ -13047,6 +13719,30 @@
    ]
   },
   {
+   "title": "習志野市 消防本部・中央消防署",
+   "url": "https://www.shimz.co.jp/works/jp_off_202103_narashino.html",
+   "wikidata_item": null,
+   "lng": 140.120913,
+   "lat": 35.603761,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/196615107",
+   "osm_name": "習志野市 消防本部・中央消防署",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "清水建設の公式サイトの施工実績から（2021年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "HIYORIチャプター京都トリビュートポートフォリオホテル",
    "url": "https://www.shimz.co.jp/works/jp_com_202103_hiyori.html",
    "wikidata_item": null,
@@ -13287,6 +13983,30 @@
    ]
   },
   {
+   "title": "安仁会 水沢病院",
+   "url": "https://www.shimz.co.jp/works/jp_med_202001_suizawa.html",
+   "wikidata_item": null,
+   "lng": 136.464088,
+   "lat": 34.978521,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1451646226",
+   "osm_name": "安仁会 水沢病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "清水建設の公式サイトの施工実績から（2020年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "エフピコアリーナふくやま",
    "url": "https://www.shimz.co.jp/works/jp_lei_201912_fpco.html",
    "wikidata_item": null,
@@ -13295,6 +14015,30 @@
    "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
    "osm_cid": "way/993828536",
    "osm_name": "エフピコアリーナふくやま",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "清水建設の公式サイトの施工実績から（2019年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "三愛記念病院",
+   "url": "https://www.shimz.co.jp/works/jp_med_201912_3ai-hosp.html",
+   "wikidata_item": null,
+   "lng": 140.11084,
+   "lat": 35.612959,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1499923736",
+   "osm_name": "三愛記念病院",
    "source": "official_site",
    "relations": [
     {
@@ -14151,6 +14895,30 @@
    ]
   },
   {
+   "title": "埼友草加病院",
+   "url": "https://www.shimz.co.jp/works/jp_med_201601_saiyusoka.html",
+   "wikidata_item": null,
+   "lng": 139.800789,
+   "lat": 35.841547,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/710981051",
+   "osm_name": "埼友草加病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "清水建設の公式サイトの施工実績から（2016年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "マークライト虎ノ門",
    "url": "https://www.shimz.co.jp/works/jp_off_201601_marklight.html",
    "wikidata_item": null,
@@ -14967,6 +15735,30 @@
    ]
   },
   {
+   "title": "古稀庵",
+   "url": "https://www.shimz.co.jp/works/jp_com_201105_kokian.html",
+   "wikidata_item": null,
+   "lng": 131.455444,
+   "lat": 34.162734,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/404862306",
+   "osm_name": "古稀庵",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "清水建設の公式サイトの施工実績から（2011年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "豊洲キュービックガーデン",
    "url": "https://www.shimz.co.jp/works/jp_off_201101_toyosu_cuebic_garden.html",
    "wikidata_item": null,
@@ -15543,6 +16335,30 @@
    ]
   },
   {
+   "title": "江南厚生病院",
+   "url": "https://www.shimz.co.jp/works/jp_med_200712_konan.html",
+   "wikidata_item": null,
+   "lng": 136.878275,
+   "lat": 35.355122,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/241199901",
+   "osm_name": "江南厚生病院",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "清水建設の公式サイトの施工実績から（2007年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "ゆめタウン別府",
    "url": "https://www.shimz.co.jp/works/jp_com_200711_youmebeppu.html",
    "wikidata_item": null,
@@ -16031,6 +16847,30 @@
    "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
    "osm_cid": "way/151481850",
    "osm_name": "日本テレビタワー",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "清水建設の公式サイトの施工実績から（2003年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "茅ヶ崎市立病院",
+   "url": "https://www.shimz.co.jp/works/jp_med_200303_chigasaki.html",
+   "wikidata_item": null,
+   "lng": 139.415699,
+   "lat": 35.340262,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1361156618",
+   "osm_name": "茅ヶ崎市立病院",
    "source": "official_site",
    "relations": [
     {
@@ -18491,6 +19331,30 @@
    ],
    "review_flags": [
     "長谷工コーポレーションの公式サイトの施工実績から（2013年竣工。JV・一部工事の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "アワーズイン阪急/阪急大井町ガーデン",
+   "url": "https://www.obayashi.co.jp/works/detail/work_1817.html",
+   "wikidata_item": null,
+   "lng": 139.734045,
+   "lat": 35.605106,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/383997249",
+   "osm_name": "アワーズイン阪急/阪急大井町ガーデン",
+   "source": "official_site",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "大林組",
+     "company_id": "Q384730",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "大林組の公式サイトの施工実績から（2014年竣工。JV・一部工事の可能性あり）",
     "建物名だけで照合（同名の建物は全国に1棟）"
    ]
   }

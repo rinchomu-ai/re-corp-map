@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-05T03:33:16.841Z",
+ "fetched_at": "2026-11-12T14:06:12.654Z",
  "source": "日本語版ウィキペディア（J-REIT・ゼネコンの記事の一覧。CC BY-SA 4.0 の記事から事実情報のみ抽出）",
  "per_article": [
   {
@@ -57,7 +57,7 @@
     "ポートフォリオ一覧"
    ],
    "entries": 20,
-   "matched": 6
+   "matched": 8
   },
   {
    "title": "星野リゾート・リート投資法人",
@@ -208,7 +208,7 @@
     "ポートフォリオ"
    ],
    "entries": 18,
-   "matched": 8
+   "matched": 7
   },
   {
    "title": "森トラスト・ホテルリート投資法人",
@@ -217,7 +217,7 @@
     "ポートフォリオ"
    ],
    "entries": 5,
-   "matched": 2
+   "matched": 1
   },
   {
    "title": "NTT都市開発リート投資法人",
@@ -706,6 +706,16 @@
    "matched": 0
   },
   {
+   "title": "清水建設",
+   "kind": "gc",
+   "sections": [
+    "施工物件",
+    "宅地開発実績"
+   ],
+   "entries": 58,
+   "matched": 27
+  },
+  {
    "title": "鹿島建設",
    "kind": "gc",
    "sections": [
@@ -722,7 +732,7 @@
     "主な施工実績"
    ],
    "entries": 65,
-   "matched": 35
+   "matched": 37
   },
   {
    "title": "竹中工務店",
@@ -731,7 +741,7 @@
     "建築作品"
    ],
    "entries": 206,
-   "matched": 114
+   "matched": 117
   },
   {
    "title": "東急建設",
@@ -759,16 +769,6 @@
    ],
    "entries": 335,
    "matched": 127
-  },
-  {
-   "title": "清水建設",
-   "kind": "gc",
-   "sections": [
-    "施工物件",
-    "宅地開発実績"
-   ],
-   "entries": 58,
-   "matched": 27
   },
   {
    "title": "大林組",
@@ -818,7 +818,7 @@
     "主な施工実績"
    ],
    "entries": 44,
-   "matched": 16
+   "matched": 18
   },
   {
    "title": "佐藤工業",
@@ -994,6 +994,15 @@
    "matched": 0
   },
   {
+   "title": "淺沼組",
+   "kind": "gc",
+   "sections": [
+    "主な施工実績"
+   ],
+   "entries": 23,
+   "matched": 11
+  },
+  {
    "title": "井上工業",
    "kind": "gc",
    "sections": [],
@@ -1017,15 +1026,6 @@
    ],
    "entries": 0,
    "matched": 0
-  },
-  {
-   "title": "淺沼組",
-   "kind": "gc",
-   "sections": [
-    "主な施工実績"
-   ],
-   "entries": 23,
-   "matched": 11
   },
   {
    "title": "徳倉建設",
@@ -1596,6 +1596,29 @@
    ]
   },
   {
+   "title": "メルキュールホテル札幌",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%83%BB%E3%83%9B%E3%83%86%E3%83%AB%E3%83%BB%E3%83%AA%E3%83%BC%E3%83%88%E6%8A%95%E8%B3%87%E6%B3%95%E4%BA%BA#%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA%E4%B8%80%E8%A6%A7",
+   "wikidata_item": "Q41723235",
+   "lng": 141.355741,
+   "lat": 43.055618,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/271909002",
+   "osm_name": "メルキュールホテル札幌",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "ジャパン・ホテル・リート投資法人",
+     "company_id": "Q18337039",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "J-REITの記事の保有物件一覧から（記事の更新時点。売却済み・共有持分の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "ヒルトン東京ベイ",
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%83%BB%E3%83%9B%E3%83%86%E3%83%AB%E3%83%BB%E3%83%AA%E3%83%BC%E3%83%88%E6%8A%95%E8%B3%87%E6%B3%95%E4%BA%BA#%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA%E4%B8%80%E8%A6%A7",
    "wikidata_item": "Q11330335",
@@ -1627,6 +1650,29 @@
    "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
    "osm_cid": "way/117262868",
    "osm_name": "オリエンタルホテル東京ベイ",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "ジャパン・ホテル・リート投資法人",
+     "company_id": "Q18337039",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "J-REITの記事の保有物件一覧から（記事の更新時点。売却済み・共有持分の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "コンフォートホテル東京東日本橋",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%83%BB%E3%83%9B%E3%83%86%E3%83%AB%E3%83%BB%E3%83%AA%E3%83%BC%E3%83%88%E6%8A%95%E8%B3%87%E6%B3%95%E4%BA%BA#%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA%E4%B8%80%E8%A6%A7",
+   "wikidata_item": null,
+   "lng": 139.782975,
+   "lat": 35.694153,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/562244763",
+   "osm_name": "コンフォートホテル東京東日本橋",
    "relations": [
     {
      "role": "owner",
@@ -4448,29 +4494,6 @@
    ]
   },
   {
-   "title": "ホテルサンルート",
-   "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E6%8A%95%E8%B3%87%E6%B3%95%E4%BA%BA#%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA",
-   "wikidata_item": "Q11306081",
-   "lng": 135.116102,
-   "lat": 35.297855,
-   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
-   "osm_cid": "way/489597948",
-   "osm_name": "ホテルサンルート",
-   "relations": [
-    {
-     "role": "owner",
-     "label": "所有者",
-     "company": "森トラストリート投資法人",
-     "company_id": "Q11117225",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "J-REITの記事の保有物件一覧から（記事の更新時点。売却済み・共有持分の可能性あり）",
-    "建物名だけで照合（同名の建物は全国に1棟）"
-   ]
-  },
-  {
    "title": "コートヤード・バイ・マリオット 新大阪ステーション",
    "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88%E3%83%BB%E3%83%9B%E3%83%86%E3%83%AB%E3%83%AA%E3%83%BC%E3%83%88%E6%8A%95%E8%B3%87%E6%B3%95%E4%BA%BA#%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA",
    "wikidata_item": null,
@@ -4479,29 +4502,6 @@
    "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
    "osm_cid": "way/273734314",
    "osm_name": "コートヤード・バイ・マリオット 新大阪ステーション",
-   "relations": [
-    {
-     "role": "owner",
-     "label": "所有者",
-     "company": "森トラスト・ホテルリート投資法人",
-     "company_id": "Q105481468",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "J-REITの記事の保有物件一覧から（記事の更新時点。売却済み・共有持分の可能性あり）",
-    "建物名だけで照合（同名の建物は全国に1棟）"
-   ]
-  },
-  {
-   "title": "ホテルサンルート",
-   "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88%E3%83%BB%E3%83%9B%E3%83%86%E3%83%AB%E3%83%AA%E3%83%BC%E3%83%88%E6%8A%95%E8%B3%87%E6%B3%95%E4%BA%BA#%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA",
-   "wikidata_item": "Q11306081",
-   "lng": 135.116102,
-   "lat": 35.297855,
-   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
-   "osm_cid": "way/489597948",
-   "osm_name": "ホテルサンルート",
    "relations": [
     {
      "role": "owner",
@@ -4704,9 +4704,9 @@
    "title": "東京スクエアガーデン",
    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%A9%E3%82%A4%E3%83%A0%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%86%E3%82%A3%E6%8A%95%E8%B3%87%E6%B3%95%E4%BA%BA#%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA",
    "wikidata_item": "Q17229282",
-   "lng": 139.76888889,
-   "lat": 35.67611111,
-   "located_by": "地図の建物のWikidataタグと一致",
+   "lng": 139.768576,
+   "lat": 35.67649,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
    "osm_cid": "way/406737276",
    "osm_name": "東京スクエアガーデン",
    "relations": [
@@ -4720,7 +4720,7 @@
    ],
    "review_flags": [
     "J-REITの記事の保有物件一覧から（記事の更新時点。売却済み・共有持分の可能性あり）",
-    "地図の建物のWikidataタグと一致"
+    "建物名だけで照合（同名の建物は全国に1棟）"
    ]
   },
   {
@@ -5302,8 +5302,8 @@
    "title": "六本木ヒルズ森タワー",
    "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E3%83%92%E3%83%AB%E3%82%BA%E3%83%AA%E3%83%BC%E3%83%88%E6%8A%95%E8%B3%87%E6%B3%95%E4%BA%BA#%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA",
    "wikidata_item": "Q1771772",
-   "lng": 139.72923611,
-   "lat": 35.66039722,
+   "lng": 139.72916667,
+   "lat": 35.66055556,
    "located_by": "地図の建物のWikidataタグと一致",
    "osm_cid": "way/153924771",
    "osm_name": "六本木ヒルズ森タワー",
@@ -6219,6 +6219,627 @@
    ]
   },
   {
+   "title": "伊勢丹",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q3155239",
+   "lng": 139.412631,
+   "lat": 35.700096,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/93417200",
+   "osm_name": "伊勢丹",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "日本水準原点標庫",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q11508443",
+   "lng": 139.747832,
+   "lat": 35.677226,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/290526380",
+   "osm_name": "日本水準原点標庫",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "安田講堂",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q8191484",
+   "lng": 139.76194444,
+   "lat": 35.71333333,
+   "located_by": "地図の建物のWikidataタグと一致",
+   "osm_cid": "way/134668789",
+   "osm_name": "安田講堂",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "地図の建物のWikidataタグと一致"
+   ]
+  },
+  {
+   "title": "DNタワー21",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q3011415",
+   "lng": 139.76083333,
+   "lat": 35.67583333,
+   "located_by": "地図の建物のWikidataタグと一致",
+   "osm_cid": "way/145394384",
+   "osm_name": "DNタワー21",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "地図の建物のWikidataタグと一致"
+   ]
+  },
+  {
+   "title": "大阪富国生命ビル",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q11440183",
+   "lng": 135.499883,
+   "lat": 34.702115,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/162157849",
+   "osm_name": "大阪富国生命ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "横浜市開港記念会館",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q11121599",
+   "lng": 139.640914,
+   "lat": 35.447342,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "relation/12430576",
+   "osm_name": "横浜市開港記念会館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "サンシャインシティ",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q602942",
+   "lng": 139.71805556,
+   "lat": 35.72916667,
+   "located_by": "記事の座標と建物名で照合",
+   "osm_cid": "way/250938764",
+   "osm_name": "サンシャインシティ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "記事の座標と建物名で照合"
+   ]
+  },
+  {
+   "title": "警視庁本部庁舎",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q55538132",
+   "lng": 139.752671,
+   "lat": 35.677156,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/135739164",
+   "osm_name": "警視庁本部庁舎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "大石寺",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q654134",
+   "lng": 138.58363,
+   "lat": 35.279661,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/739707431",
+   "osm_name": "大石寺",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "岡崎城",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q1013445",
+   "lng": 137.158862,
+   "lat": 34.956272,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/231295714",
+   "osm_name": "岡崎城",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "ヒルトン東京ベイ",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q11330335",
+   "lng": 139.873751,
+   "lat": 35.626483,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/169959967",
+   "osm_name": "ヒルトン東京ベイ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "がん研有明病院",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q11264699",
+   "lng": 139.795,
+   "lat": 35.63430556,
+   "located_by": "地図の建物のWikidataタグと一致",
+   "osm_cid": "way/149133451",
+   "osm_name": "がん研有明病院",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "地図の建物のWikidataタグと一致"
+   ]
+  },
+  {
+   "title": "奈良国立博物館",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q147312",
+   "lng": 135.837573,
+   "lat": 34.683229,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/921353198",
+   "osm_name": "奈良国立博物館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "日本テレビタワー",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q864910",
+   "lng": 139.75991111,
+   "lat": 35.66441944,
+   "located_by": "記事の座標と建物名で照合",
+   "osm_cid": "way/151481850",
+   "osm_name": "日本テレビタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "記事の座標と建物名で照合"
+   ]
+  },
+  {
+   "title": "渋沢史料館",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q11254595",
+   "lng": 139.73922222,
+   "lat": 35.74913889,
+   "located_by": "地図の建物のWikidataタグと一致",
+   "osm_cid": "way/334122306",
+   "osm_name": "渋沢史料館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "地図の建物のWikidataタグと一致"
+   ]
+  },
+  {
+   "title": "御堂筋グランタワー",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q109357071",
+   "lng": 135.50111111,
+   "lat": 34.67861111,
+   "located_by": "地図の建物のWikidataタグと一致",
+   "osm_cid": "way/161869420",
+   "osm_name": "御堂筋グランタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "地図の建物のWikidataタグと一致"
+   ]
+  },
+  {
+   "title": "川西市立総合医療センター",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q115051594",
+   "lng": 135.41638889,
+   "lat": 34.83444444,
+   "located_by": "記事の座標と建物名で照合",
+   "osm_cid": "way/1105692197",
+   "osm_name": "川西市立総合医療センター",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "記事の座標と建物名で照合"
+   ]
+  },
+  {
+   "title": "麻布台ヒルズ森JPタワー",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q109703244",
+   "lng": 139.740606,
+   "lat": 35.66085483,
+   "located_by": "地図の建物のWikidataタグと一致",
+   "osm_cid": "way/1158739441",
+   "osm_name": "麻布台ヒルズ森JPタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "地図の建物のWikidataタグと一致"
+   ]
+  },
+  {
+   "title": "大名古屋ビルヂング",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q11433352",
+   "lng": 136.88442222,
+   "lat": 35.17194722,
+   "located_by": "地図の建物のWikidataタグと一致",
+   "osm_cid": "way/445879758",
+   "osm_name": "大名古屋ビルヂング",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "地図の建物のWikidataタグと一致"
+   ]
+  },
+  {
+   "title": "清和梅田ビル",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q30930275",
+   "lng": 135.49977778,
+   "lat": 34.70125,
+   "located_by": "地図の建物のWikidataタグと一致",
+   "osm_cid": "way/220230138",
+   "osm_name": "清和梅田ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "地図の建物のWikidataタグと一致"
+   ]
+  },
+  {
+   "title": "綿業会館",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q11607435",
+   "lng": 135.50386111,
+   "lat": 34.68541667,
+   "located_by": "地図の建物のWikidataタグと一致",
+   "osm_cid": "way/238069493",
+   "osm_name": "綿業会館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "地図の建物のWikidataタグと一致"
+   ]
+  },
+  {
+   "title": "大阪産業創造館",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": null,
+   "lng": 135.509287,
+   "lat": 34.683674,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/171990510",
+   "osm_name": "大阪産業創造館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "山梨県庁",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q11469675",
+   "lng": 138.56838889,
+   "lat": 35.66413889,
+   "located_by": "記事の座標と建物名で照合",
+   "osm_cid": "way/170122747",
+   "osm_name": "山梨県庁",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "記事の座標と建物名で照合"
+   ]
+  },
+  {
+   "title": "和歌山県庁本館",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q11417410",
+   "lng": 135.1675,
+   "lat": 34.22597222,
+   "located_by": "記事の座標と建物名で照合",
+   "osm_cid": "relation/4433262",
+   "osm_name": "和歌山県庁本館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "記事の座標と建物名で照合"
+   ]
+  },
+  {
+   "title": "福岡県庁舎",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q11592476",
+   "lng": 130.41794444,
+   "lat": 33.60605556,
+   "located_by": "地図の建物に名前がなく、記事の座標だけで照合",
+   "osm_cid": "relation/19357310",
+   "osm_name": null,
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "地図の建物に名前がなく、記事の座標だけで照合"
+   ]
+  },
+  {
+   "title": "宇治電ビルディング",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
+   "wikidata_item": "Q11449522",
+   "lng": 135.504159,
+   "lat": 34.697775,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/164041057",
+   "osm_name": "宇治電ビルディング",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "三菱商事ビル",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E5%AE%85%E5%9C%B0%E9%96%8B%E7%99%BA%E5%AE%9F%E7%B8%BE",
+   "wikidata_item": "Q650745",
+   "lng": 139.76252778,
+   "lat": 35.68108333,
+   "located_by": "記事の座標と建物名で照合",
+   "osm_cid": "way/145394373",
+   "osm_name": "三菱商事ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "清水建設",
+     "company_id": "Q7496874",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "記事の座標と建物名で照合"
+   ]
+  },
+  {
    "title": "神戸クリスタルタワー",
    "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%B3%B6%E5%BB%BA%E8%A8%AD#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
    "wikidata_item": "Q11589737",
@@ -6978,6 +7599,29 @@
    ]
   },
   {
+   "title": "北里研究所病院",
+   "url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E7%94%B0%E5%BB%BA%E8%A8%AD#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
+   "wikidata_item": "Q11404247",
+   "lng": 139.726573,
+   "lat": 35.645445,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/123698195",
+   "osm_name": "北里研究所病院",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "Q11496515",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "日本共産党本部ビル",
    "url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E7%94%B0%E5%BB%BA%E8%A8%AD#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
    "wikidata_item": "Q11507314",
@@ -7504,6 +8148,29 @@
    "review_flags": [
     "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
     "地図の建物のWikidataタグと一致"
+   ]
+  },
+  {
+   "title": "国立病院機構九州がんセンター",
+   "url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E7%94%B0%E5%BB%BA%E8%A8%AD#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
+   "wikidata_item": "Q11571568",
+   "lng": 130.420994,
+   "lat": 33.54276,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "relation/19350402",
+   "osm_name": "国立病院機構九州がんセンター",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "戸田建設",
+     "company_id": "Q11496515",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
    ]
   },
   {
@@ -9002,6 +9669,29 @@
    ]
   },
   {
+   "title": "大丸",
+   "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E4%B8%AD%E5%B7%A5%E5%8B%99%E5%BA%97#%E5%BB%BA%E7%AF%89%E4%BD%9C%E5%93%81",
+   "wikidata_item": "Q3012112",
+   "lng": 130.401133,
+   "lat": 33.588729,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/210425400",
+   "osm_name": "大丸",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "竹中工務店",
+     "company_id": "Q3116531",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "JR横浜タワー",
    "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E4%B8%AD%E5%B7%A5%E5%8B%99%E5%BA%97#%E5%BB%BA%E7%AF%89%E4%BD%9C%E5%93%81",
    "wikidata_item": "Q98463334",
@@ -9577,6 +10267,29 @@
    ]
   },
   {
+   "title": "北里大学病院",
+   "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E4%B8%AD%E5%B7%A5%E5%8B%99%E5%BA%97#%E5%BB%BA%E7%AF%89%E4%BD%9C%E5%93%81",
+   "wikidata_item": "Q11404240",
+   "lng": 139.392873,
+   "lat": 35.538219,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/819697865",
+   "osm_name": "北里大学病院",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "竹中工務店",
+     "company_id": "Q3116531",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
    "title": "麹町聖イグナチオ教会",
    "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E4%B8%AD%E5%B7%A5%E5%8B%99%E5%BA%97#%E5%BB%BA%E7%AF%89%E4%BD%9C%E5%93%81",
    "wikidata_item": "Q11610869",
@@ -9723,6 +10436,29 @@
    "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
    "osm_cid": "way/327016293",
    "osm_name": "リッチモンドホテル帯広駅前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "竹中工務店",
+     "company_id": "Q3116531",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "三井ガーデンホテル札幌",
+   "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E4%B8%AD%E5%B7%A5%E5%8B%99%E5%BA%97#%E5%BB%BA%E7%AF%89%E4%BD%9C%E5%93%81",
+   "wikidata_item": "Q41723388",
+   "lng": 141.346955,
+   "lat": 43.06659,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/496469161",
+   "osm_name": "三井ガーデンホテル札幌",
    "relations": [
     {
      "role": "general_contractor",
@@ -12570,8 +13306,8 @@
    "title": "ワテラスタワー",
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%88%90%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E6%A1%88%E4%BB%B6",
    "wikidata_item": "Q15727066",
-   "lng": 139.76736111,
-   "lat": 35.69752778,
+   "lng": 139.767361,
+   "lat": 35.697528,
    "located_by": "地図の建物のWikidataタグと一致",
    "osm_cid": "way/232718232",
    "osm_name": "ワテラスタワー",
@@ -13947,627 +14683,6 @@
    ]
   },
   {
-   "title": "伊勢丹",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q3155239",
-   "lng": 139.412631,
-   "lat": 35.700096,
-   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
-   "osm_cid": "way/93417200",
-   "osm_name": "伊勢丹",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "建物名だけで照合（同名の建物は全国に1棟）"
-   ]
-  },
-  {
-   "title": "日本水準原点標庫",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q11508443",
-   "lng": 139.747832,
-   "lat": 35.677226,
-   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
-   "osm_cid": "way/290526380",
-   "osm_name": "日本水準原点標庫",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "建物名だけで照合（同名の建物は全国に1棟）"
-   ]
-  },
-  {
-   "title": "安田講堂",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q8191484",
-   "lng": 139.76194444,
-   "lat": 35.71333333,
-   "located_by": "地図の建物のWikidataタグと一致",
-   "osm_cid": "way/134668789",
-   "osm_name": "安田講堂",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "地図の建物のWikidataタグと一致"
-   ]
-  },
-  {
-   "title": "DNタワー21",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q3011415",
-   "lng": 139.76083333,
-   "lat": 35.67583333,
-   "located_by": "地図の建物のWikidataタグと一致",
-   "osm_cid": "way/145394384",
-   "osm_name": "DNタワー21",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "地図の建物のWikidataタグと一致"
-   ]
-  },
-  {
-   "title": "大阪富国生命ビル",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q11440183",
-   "lng": 135.499883,
-   "lat": 34.702115,
-   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
-   "osm_cid": "way/162157849",
-   "osm_name": "大阪富国生命ビル",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "建物名だけで照合（同名の建物は全国に1棟）"
-   ]
-  },
-  {
-   "title": "横浜市開港記念会館",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q11121599",
-   "lng": 139.640914,
-   "lat": 35.447342,
-   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
-   "osm_cid": "relation/12430576",
-   "osm_name": "横浜市開港記念会館",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "建物名だけで照合（同名の建物は全国に1棟）"
-   ]
-  },
-  {
-   "title": "サンシャインシティ",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q602942",
-   "lng": 139.71805556,
-   "lat": 35.72916667,
-   "located_by": "記事の座標と建物名で照合",
-   "osm_cid": "way/250938764",
-   "osm_name": "サンシャインシティ",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "記事の座標と建物名で照合"
-   ]
-  },
-  {
-   "title": "警視庁本部庁舎",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q55538132",
-   "lng": 139.752671,
-   "lat": 35.677156,
-   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
-   "osm_cid": "way/135739164",
-   "osm_name": "警視庁本部庁舎",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "建物名だけで照合（同名の建物は全国に1棟）"
-   ]
-  },
-  {
-   "title": "大石寺",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q654134",
-   "lng": 138.58363,
-   "lat": 35.279661,
-   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
-   "osm_cid": "way/739707431",
-   "osm_name": "大石寺",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "建物名だけで照合（同名の建物は全国に1棟）"
-   ]
-  },
-  {
-   "title": "岡崎城",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q1013445",
-   "lng": 137.158862,
-   "lat": 34.956272,
-   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
-   "osm_cid": "way/231295714",
-   "osm_name": "岡崎城",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "建物名だけで照合（同名の建物は全国に1棟）"
-   ]
-  },
-  {
-   "title": "ヒルトン東京ベイ",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q11330335",
-   "lng": 139.873751,
-   "lat": 35.626483,
-   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
-   "osm_cid": "way/169959967",
-   "osm_name": "ヒルトン東京ベイ",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "建物名だけで照合（同名の建物は全国に1棟）"
-   ]
-  },
-  {
-   "title": "がん研有明病院",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q11264699",
-   "lng": 139.795,
-   "lat": 35.63430556,
-   "located_by": "地図の建物のWikidataタグと一致",
-   "osm_cid": "way/149133451",
-   "osm_name": "がん研有明病院",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "地図の建物のWikidataタグと一致"
-   ]
-  },
-  {
-   "title": "奈良国立博物館",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q147312",
-   "lng": 135.837573,
-   "lat": 34.683229,
-   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
-   "osm_cid": "way/921353198",
-   "osm_name": "奈良国立博物館",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "建物名だけで照合（同名の建物は全国に1棟）"
-   ]
-  },
-  {
-   "title": "日本テレビタワー",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q864910",
-   "lng": 139.75991111,
-   "lat": 35.66441944,
-   "located_by": "記事の座標と建物名で照合",
-   "osm_cid": "way/151481850",
-   "osm_name": "日本テレビタワー",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "記事の座標と建物名で照合"
-   ]
-  },
-  {
-   "title": "渋沢史料館",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q11254595",
-   "lng": 139.73922222,
-   "lat": 35.74913889,
-   "located_by": "地図の建物のWikidataタグと一致",
-   "osm_cid": "way/334122306",
-   "osm_name": "渋沢史料館",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "地図の建物のWikidataタグと一致"
-   ]
-  },
-  {
-   "title": "御堂筋グランタワー",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q109357071",
-   "lng": 135.50111111,
-   "lat": 34.67861111,
-   "located_by": "地図の建物のWikidataタグと一致",
-   "osm_cid": "way/161869420",
-   "osm_name": "御堂筋グランタワー",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "地図の建物のWikidataタグと一致"
-   ]
-  },
-  {
-   "title": "川西市立総合医療センター",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q115051594",
-   "lng": 135.41638889,
-   "lat": 34.83444444,
-   "located_by": "記事の座標と建物名で照合",
-   "osm_cid": "way/1105692197",
-   "osm_name": "川西市立総合医療センター",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "記事の座標と建物名で照合"
-   ]
-  },
-  {
-   "title": "麻布台ヒルズ森JPタワー",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q109703244",
-   "lng": 139.740606,
-   "lat": 35.66085483,
-   "located_by": "地図の建物のWikidataタグと一致",
-   "osm_cid": "way/1158739441",
-   "osm_name": "麻布台ヒルズ森JPタワー",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "地図の建物のWikidataタグと一致"
-   ]
-  },
-  {
-   "title": "大名古屋ビルヂング",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q11433352",
-   "lng": 136.88442222,
-   "lat": 35.17194722,
-   "located_by": "地図の建物のWikidataタグと一致",
-   "osm_cid": "way/445879758",
-   "osm_name": "大名古屋ビルヂング",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "地図の建物のWikidataタグと一致"
-   ]
-  },
-  {
-   "title": "清和梅田ビル",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q30930275",
-   "lng": 135.49977778,
-   "lat": 34.70125,
-   "located_by": "地図の建物のWikidataタグと一致",
-   "osm_cid": "way/220230138",
-   "osm_name": "清和梅田ビル",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "地図の建物のWikidataタグと一致"
-   ]
-  },
-  {
-   "title": "綿業会館",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q11607435",
-   "lng": 135.50386111,
-   "lat": 34.68541667,
-   "located_by": "地図の建物のWikidataタグと一致",
-   "osm_cid": "way/238069493",
-   "osm_name": "綿業会館",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "地図の建物のWikidataタグと一致"
-   ]
-  },
-  {
-   "title": "大阪産業創造館",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": null,
-   "lng": 135.509287,
-   "lat": 34.683674,
-   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
-   "osm_cid": "way/171990510",
-   "osm_name": "大阪産業創造館",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "建物名だけで照合（同名の建物は全国に1棟）"
-   ]
-  },
-  {
-   "title": "山梨県庁",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q11469675",
-   "lng": 138.56838889,
-   "lat": 35.66413889,
-   "located_by": "記事の座標と建物名で照合",
-   "osm_cid": "way/170122747",
-   "osm_name": "山梨県庁",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "記事の座標と建物名で照合"
-   ]
-  },
-  {
-   "title": "和歌山県庁本館",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q11417410",
-   "lng": 135.1675,
-   "lat": 34.22597222,
-   "located_by": "記事の座標と建物名で照合",
-   "osm_cid": "relation/4433262",
-   "osm_name": "和歌山県庁本館",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "記事の座標と建物名で照合"
-   ]
-  },
-  {
-   "title": "福岡県庁舎",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q11592476",
-   "lng": 130.41794444,
-   "lat": 33.60605556,
-   "located_by": "地図の建物に名前がなく、記事の座標だけで照合",
-   "osm_cid": "relation/19357310",
-   "osm_name": null,
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "地図の建物に名前がなく、記事の座標だけで照合"
-   ]
-  },
-  {
-   "title": "宇治電ビルディング",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
-   "wikidata_item": "Q11449522",
-   "lng": 135.504159,
-   "lat": 34.697775,
-   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
-   "osm_cid": "way/164041057",
-   "osm_name": "宇治電ビルディング",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "建物名だけで照合（同名の建物は全国に1棟）"
-   ]
-  },
-  {
-   "title": "三菱商事ビル",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD#%E5%AE%85%E5%9C%B0%E9%96%8B%E7%99%BA%E5%AE%9F%E7%B8%BE",
-   "wikidata_item": "Q650745",
-   "lng": 139.76252778,
-   "lat": 35.68108333,
-   "located_by": "記事の座標と建物名で照合",
-   "osm_cid": "way/145394373",
-   "osm_name": "三菱商事ビル",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "清水建設",
-     "company_id": "Q7496874",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "記事の座標と建物名で照合"
-   ]
-  },
-  {
    "title": "青森県庁",
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9E%97%E7%B5%84#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
    "wikidata_item": "Q11662190",
@@ -15376,8 +15491,8 @@
    "title": "東京日本橋タワー",
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9E%97%E7%B5%84#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
    "wikidata_item": "Q21653703",
-   "lng": 139.77416667,
-   "lat": 35.68194444,
+   "lng": 139.774167,
+   "lat": 35.681944,
    "located_by": "地図の建物のWikidataタグと一致",
    "osm_cid": "way/690082401",
    "osm_name": "東京日本橋タワー",
@@ -15813,8 +15928,8 @@
    "title": "六本木ヒルズ森タワー",
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9E%97%E7%B5%84#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E7%89%A9%E4%BB%B6",
    "wikidata_item": "Q1771772",
-   "lng": 139.72923611,
-   "lat": 35.66039722,
+   "lng": 139.72916667,
+   "lat": 35.66055556,
    "located_by": "地図の建物のWikidataタグと一致",
    "osm_cid": "way/153924771",
    "osm_name": "六本木ヒルズ森タワー",
@@ -16152,6 +16267,52 @@
    "review_flags": [
     "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
     "地図の建物のWikidataタグと一致"
+   ]
+  },
+  {
+   "title": "THE BASICS FUKUOKA",
+   "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E7%94%B0%E5%BB%BA%E8%A8%AD%E5%B7%A5%E6%A5%AD#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
+   "wikidata_item": "Q11325964",
+   "lng": 130.426679,
+   "lat": 33.588964,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/1395617531",
+   "osm_name": "THE BASICS FUKUOKA",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "前田建設工業",
+     "company_id": "Q6729092",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "Jヴィレッジ",
+   "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E7%94%B0%E5%BB%BA%E8%A8%AD%E5%B7%A5%E6%A5%AD#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
+   "wikidata_item": "Q1676236",
+   "lng": 141.002779,
+   "lat": 37.245105,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/686983666",
+   "osm_name": "Jヴィレッジ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "前田建設工業",
+     "company_id": "Q6729092",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
    ]
   },
   {
@@ -18570,144 +18731,6 @@
    ]
   },
   {
-   "title": "道の駅美ヶ原高原美術館",
-   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%BB%BA%E8%A8%AD%20(%E9%95%B7%E9%87%8E%E7%9C%8C)#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
-   "wikidata_item": "Q11608719",
-   "lng": 138.14036111,
-   "lat": 36.23055556,
-   "located_by": "記事の座標と建物名で照合",
-   "osm_cid": "way/117369484",
-   "osm_name": "道の駅美ヶ原高原美術館",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "北野建設",
-     "company_id": "Q11404287",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "記事の座標と建物名で照合"
-   ]
-  },
-  {
-   "title": "軽井沢高原文庫",
-   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%BB%BA%E8%A8%AD%20(%E9%95%B7%E9%87%8E%E7%9C%8C)#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
-   "wikidata_item": "Q11637576",
-   "lng": 138.59713889,
-   "lat": 36.32730556,
-   "located_by": "地図の建物のWikidataタグと一致",
-   "osm_cid": "way/1254833374",
-   "osm_name": "軽井沢高原文庫",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "北野建設",
-     "company_id": "Q11404287",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "地図の建物のWikidataタグと一致"
-   ]
-  },
-  {
-   "title": "軽井沢絵本の森美術館",
-   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%BB%BA%E8%A8%AD%20(%E9%95%B7%E9%87%8E%E7%9C%8C)#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
-   "wikidata_item": "Q11637569",
-   "lng": 138.59741667,
-   "lat": 36.32675,
-   "located_by": "地図の建物のWikidataタグと一致",
-   "osm_cid": "way/1254833375",
-   "osm_name": "軽井沢絵本の森美術館",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "北野建設",
-     "company_id": "Q11404287",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "地図の建物のWikidataタグと一致"
-   ]
-  },
-  {
-   "title": "ながの東急百貨店",
-   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%BB%BA%E8%A8%AD%20(%E9%95%B7%E9%87%8E%E7%9C%8C)#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
-   "wikidata_item": "Q11274189",
-   "lng": 138.18861111,
-   "lat": 36.645,
-   "located_by": "地図の建物のWikidataタグと一致",
-   "osm_cid": "way/160892905",
-   "osm_name": "ながの東急百貨店",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "北野建設",
-     "company_id": "Q11404287",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "地図の建物のWikidataタグと一致"
-   ]
-  },
-  {
-   "title": "富士通株式会社",
-   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%BB%BA%E8%A8%AD%20(%E9%95%B7%E9%87%8E%E7%9C%8C)#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
-   "wikidata_item": "Q186394",
-   "lng": 139.64005556,
-   "lat": 35.58333333,
-   "located_by": "記事の座標と建物名で照合",
-   "osm_cid": "way/87368124",
-   "osm_name": "富士通株式会社",
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "北野建設",
-     "company_id": "Q11404287",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "記事の座標と建物名で照合"
-   ]
-  },
-  {
-   "title": "イオンモール松本",
-   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%BB%BA%E8%A8%AD%20(%E9%95%B7%E9%87%8E%E7%9C%8C)#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
-   "wikidata_item": "Q38266975",
-   "lng": 137.97805556,
-   "lat": 36.23444444,
-   "located_by": "地図の建物に名前がなく、記事の座標だけで照合",
-   "osm_cid": "way/563969576",
-   "osm_name": null,
-   "relations": [
-    {
-     "role": "general_contractor",
-     "label": "施工",
-     "company": "北野建設",
-     "company_id": "Q11404287",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
-    "地図の建物に名前がなく、記事の座標だけで照合"
-   ]
-  },
-  {
    "title": "京都府警察本部庁舎",
    "url": "https://ja.wikipedia.org/wiki/%E6%B7%BA%E6%B2%BC%E7%B5%84#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
    "wikidata_item": "Q11375295",
@@ -18958,6 +18981,190 @@
    "review_flags": [
     "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
     "地図の建物のWikidataタグと一致"
+   ]
+  },
+  {
+   "title": "道の駅美ヶ原高原美術館",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%BB%BA%E8%A8%AD%20(%E9%95%B7%E9%87%8E%E7%9C%8C)#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
+   "wikidata_item": "Q11608719",
+   "lng": 138.14036111,
+   "lat": 36.23055556,
+   "located_by": "記事の座標と建物名で照合",
+   "osm_cid": "way/117369484",
+   "osm_name": "道の駅美ヶ原高原美術館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "北野建設",
+     "company_id": "Q11404287",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "記事の座標と建物名で照合"
+   ]
+  },
+  {
+   "title": "軽井沢高原文庫",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%BB%BA%E8%A8%AD%20(%E9%95%B7%E9%87%8E%E7%9C%8C)#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
+   "wikidata_item": "Q11637576",
+   "lng": 138.59713889,
+   "lat": 36.32730556,
+   "located_by": "地図の建物のWikidataタグと一致",
+   "osm_cid": "way/1254833374",
+   "osm_name": "軽井沢高原文庫",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "北野建設",
+     "company_id": "Q11404287",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "地図の建物のWikidataタグと一致"
+   ]
+  },
+  {
+   "title": "軽井沢絵本の森美術館",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%BB%BA%E8%A8%AD%20(%E9%95%B7%E9%87%8E%E7%9C%8C)#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
+   "wikidata_item": "Q11637569",
+   "lng": 138.59741667,
+   "lat": 36.32675,
+   "located_by": "地図の建物のWikidataタグと一致",
+   "osm_cid": "way/1254833375",
+   "osm_name": "軽井沢絵本の森美術館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "北野建設",
+     "company_id": "Q11404287",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "地図の建物のWikidataタグと一致"
+   ]
+  },
+  {
+   "title": "ながの東急百貨店",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%BB%BA%E8%A8%AD%20(%E9%95%B7%E9%87%8E%E7%9C%8C)#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
+   "wikidata_item": "Q11274189",
+   "lng": 138.18861111,
+   "lat": 36.645,
+   "located_by": "地図の建物のWikidataタグと一致",
+   "osm_cid": "way/160892905",
+   "osm_name": "ながの東急百貨店",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "北野建設",
+     "company_id": "Q11404287",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "地図の建物のWikidataタグと一致"
+   ]
+  },
+  {
+   "title": "富士通株式会社",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%BB%BA%E8%A8%AD%20(%E9%95%B7%E9%87%8E%E7%9C%8C)#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
+   "wikidata_item": "Q186394",
+   "lng": 139.64005556,
+   "lat": 35.58333333,
+   "located_by": "記事の座標と建物名で照合",
+   "osm_cid": "way/87368124",
+   "osm_name": "富士通株式会社",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "北野建設",
+     "company_id": "Q11404287",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "記事の座標と建物名で照合"
+   ]
+  },
+  {
+   "title": "イオンモール松本",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%BB%BA%E8%A8%AD%20(%E9%95%B7%E9%87%8E%E7%9C%8C)#%E4%B8%BB%E3%81%AA%E6%96%BD%E5%B7%A5%E5%AE%9F%E7%B8%BE",
+   "wikidata_item": "Q38266975",
+   "lng": 137.97805556,
+   "lat": 36.23444444,
+   "located_by": "地図の建物に名前がなく、記事の座標だけで照合",
+   "osm_cid": "way/563969576",
+   "osm_name": null,
+   "relations": [
+    {
+     "role": "general_contractor",
+     "label": "施工",
+     "company": "北野建設",
+     "company_id": "Q11404287",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
+    "地図の建物に名前がなく、記事の座標だけで照合"
+   ]
+  },
+  {
+   "title": "ホテルサンルート",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E6%8A%95%E8%B3%87%E6%B3%95%E4%BA%BA#%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA",
+   "wikidata_item": "Q11306081",
+   "lng": 135.116102,
+   "lat": 35.297855,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/489597948",
+   "osm_name": "ホテルサンルート",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "森トラストリート投資法人",
+     "company_id": "Q11117225",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "J-REITの記事の保有物件一覧から（記事の更新時点。売却済み・共有持分の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
+   ]
+  },
+  {
+   "title": "ホテルサンルート",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88%E3%83%BB%E3%83%9B%E3%83%86%E3%83%AB%E3%83%AA%E3%83%BC%E3%83%88%E6%8A%95%E8%B3%87%E6%B3%95%E4%BA%BA#%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA",
+   "wikidata_item": "Q11306081",
+   "lng": 135.116102,
+   "lat": 35.297855,
+   "located_by": "建物名だけで照合（同名の建物は全国に1棟）",
+   "osm_cid": "way/489597948",
+   "osm_name": "ホテルサンルート",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "森トラスト・ホテルリート投資法人",
+     "company_id": "Q105481468",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "J-REITの記事の保有物件一覧から（記事の更新時点。売却済み・共有持分の可能性あり）",
+    "建物名だけで照合（同名の建物は全国に1棟）"
    ]
   }
  ]
