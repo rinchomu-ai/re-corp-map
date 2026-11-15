@@ -12293,7 +12293,7 @@
    ]
   },
   "way/196470339": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-15",
    "unknown": [],
    "name": "中目黒アトラスタワー",
    "relations": [
@@ -12320,6 +12320,12 @@
      "company": "旭化成ホームズ",
      "source_url": "https://www.nomu.com/mansion/library/id/P0010506/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/17361",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -13718,12 +13724,29 @@
    "memo": "「グランジオ武蔵野 施工会社」で検索。施主は住友不動産・大京他とする情報はあるが、施工会社欄は空欄で確認できず"
   },
   "way/196464946": {
-   "checked_at": "2026-11-09",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-15",
+   "unknown": [],
    "name": "ソプラタワー",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/15146",
+     "note": "1999年3月築・20階（マンションナビ「ソプラタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠商事・オリックス",
+     "source_url": "https://t23m-navi.jp/indexes/d/15146",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/15146",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ],
    "memo": "「ソプラタワー 施工会社」で検索したが該当物件が見つからず"
   },
   "way/131706846": {
@@ -41518,6 +41541,313 @@
    "name": "巣鴨コーポラス",
    "relations": [],
    "memo": "位置と階数が近い物件「巣鴨コーポラス」（東京都豊島区南大塚１丁目３２－３、5階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1137760）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/133755311": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "リシェ駒場東大前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "本間組",
+     "source_url": "https://t23m-navi.jp/indexes/d/20835",
+     "note": "2006年2月築・6階（マンションナビ「リシェ駒場東大前」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "マツヤハウジング",
+     "source_url": "https://t23m-navi.jp/indexes/d/20835",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京ディフェンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/20835",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/133341240": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ライオンズマンション駒場",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/21287",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/21287",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1560210343": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランフォルム駒沢公園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランフォルム駒沢公園」（東京都目黒区東が丘２丁目１５－１、4階、管理会社 大和ライフネクスト・旧分譲主 リクルートコスモス・施工 不明、https://t23m-navi.jp/indexes/d/34063）と対応する可能性（推定・距離29m）。名前で確認できないため未登録"
+  },
+  "way/222840106": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "自由が丘第7コーポ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「自由が丘第7コーポ」（東京都目黒区緑が丘２丁目６－７、5階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/43164）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/222840009": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "自由が丘コーポラス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「自由が丘コーポラス」（東京都目黒区緑が丘２丁目６－５、5階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/23599）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/136373612": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "松見坂武蔵野マンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "安藤・間",
+     "source_url": "https://t23m-navi.jp/indexes/d/5905",
+     "note": "1968年11月築・17階（マンションナビ「松見坂武蔵野マンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "永谷商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/5905",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "秀栄興産",
+     "source_url": "https://t23m-navi.jp/indexes/d/5905",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/136373609": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "イトーピア目黒青葉台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「イトーピア目黒青葉台」（東京都目黒区青葉台４丁目７－１９、8階、管理会社 伊藤忠アーバンコミュニティ・旧分譲主 伊藤忠商事・施工 三井建設、https://t23m-navi.jp/indexes/d/15279）と対応する可能性（推定・距離28m）。名前で確認できないため未登録"
+  },
+  "way/1560807754": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "オパス青葉台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「オパス青葉台」（東京都目黒区青葉台３丁目５－６、6階、管理会社 朝日管理・旧分譲主 朝日ロイヤル・施工 竹中工務店、https://t23m-navi.jp/indexes/d/17400）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
+  },
+  "way/136394043": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "総和ビラ青葉台",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/36826",
+     "note": "1973年3月築・7階（マンションナビ「総和ビラ青葉台」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "総和建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/36826",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/36826",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1344507695": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ニュー青葉台マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ニュー青葉台マンション」（東京都目黒区青葉台３丁目１－８、7階、管理会社 菱サ･ビルウェア・旧分譲主 東海土地建物・施工 大日本土木、https://t23m-navi.jp/indexes/d/23572）と対応する可能性（推定・距離58m）。名前で確認できないため未登録"
+  },
+  "way/196464952": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "パラスト上目黒",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パラスト上目黒」（東京都目黒区大橋１丁目１－１１、13階、管理会社 東急コミュニティー・旧分譲主 大賀興業・施工 片山組、https://t23m-navi.jp/indexes/d/4292）と対応する可能性（推定・距離28m）。名前で確認できないため未登録"
+  },
+  "relation/2639933": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "目黒ハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "不二建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/19881",
+     "note": "1969年12月築・6階（マンションナビ「目黒ハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/19881",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/680842218": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "アトラス目黒本町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/37669",
+     "note": "2007年8月築・10階（マンションナビ「アトラス目黒本町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "旭化成不動産レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/37669",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "旭化成不動産コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/37669",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "relation/5857994": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "パークホームズ目黒ザレジデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークホームズ目黒ザレジデンス」（東京都目黒区下目黒２丁目９－２、10階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産レジデンシャル・施工 大成建設、https://t23m-navi.jp/indexes/d/439729）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/391138942": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ハイネス目黒",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハイネス目黒」（東京都目黒区下目黒２丁目８－２、9階、管理会社 ハイネス管理・旧分譲主 ハイネス恒産・施工 日本国土開発、https://t23m-navi.jp/indexes/d/15189）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/391138118": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "マンション雅叙苑",
+   "relations": [],
+   "memo": "位置と階数が近い物件「マンション雅叙苑」（東京都目黒区下目黒１丁目８－３９、15階、管理会社 三菱地所コミュニティ・旧分譲主 朝日建物・施工 東海興業、https://t23m-navi.jp/indexes/d/15139）と対応する可能性（推定・距離61m）。名前で確認できないため未登録"
+  },
+  "way/1169230619": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ジオ目黒",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ジオ目黒」（東京都目黒区下目黒２丁目２３－５、6階、管理会社 阪急阪神ハウジングサポート・旧分譲主 阪急不動産・施工 奥村組、https://t23m-navi.jp/indexes/d/1737013）と対応する可能性（推定・距離37m）。名前で確認できないため未登録"
+  },
+  "way/560962149": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "セザール目黒",
+   "relations": [],
+   "memo": "位置と階数が近い物件「セザール目黒」（東京都目黒区下目黒１丁目２－２２、11階、管理会社 ハリマビステム・旧分譲主 ジャパンプラン・施工 小田急建設、https://t23m-navi.jp/indexes/d/15147）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
+  },
+  "way/561694072": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "エル・アルカサル 目黒",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/10664",
+     "note": "1979年9月築・7階（マンションナビ「エルアルカサル目黒」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ナダヤ建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/10664",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "友隣サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/10664",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/692685734": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "サンライズ目黒",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鐘紡建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/15184",
+     "note": "1981年7月築・10階（マンションナビ「サンライズ目黒」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日昇不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/15184",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/561694069": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "サンウッド目黒",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "古久根建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/7514",
+     "note": "1982年8月築・12階（マンションナビ「サンウッド目黒」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "古久根商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/7514",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/7514",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/692167740": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランリビオ恵比寿",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランリビオ恵比寿」（東京都目黒区三田２丁目１、5階、管理会社 日鉄興和不動産コミュニティ・旧分譲主 日鉄興和不動産・施工 松井建設、https://t23m-navi.jp/indexes/d/4219251）と対応する可能性（推定・距離69m）。名前で確認できないため未登録"
+  },
+  "way/243034736": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "イニシアイオ目黒",
+   "relations": [],
+   "memo": "位置と階数が近い物件「イニシアイオ目黒」（東京都目黒区目黒１丁目２４－３、6階、管理会社 大和ライフネクスト・旧分譲主 コスモスイニシア・施工 ライト工業、https://t23m-navi.jp/indexes/d/131733）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
   }
  }
 }
