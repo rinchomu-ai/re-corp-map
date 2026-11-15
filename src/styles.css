@@ -1055,3 +1055,40 @@ a.iconbtn {
   font-size: 0.75rem;
   margin: -2px 0 4px;
 }
+
+/* ゼネコンタブで常に出す、施工会社の色の見本（画面右端） */
+.colorkey {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 8px 10px;
+  font-size: 12px;
+  line-height: 1.5;
+  pointer-events: none;
+}
+.colorkey__title {
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+.colorkey ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.colorkey .swatch {
+  margin-right: 4px;
+}
+@media (max-width: 600px) {
+  .colorkey {
+    font-size: 11px;
+    padding: 6px 8px;
+    top: auto;
+    bottom: calc(70px + env(safe-area-inset-bottom));
+    transform: none;
+  }
+}

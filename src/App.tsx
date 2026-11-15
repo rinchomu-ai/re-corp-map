@@ -450,6 +450,21 @@ export default function App() {
         </div>
       </div>
 
+      {colorByGc && hintsActive && mapMode.kind === "normal" && (
+        <aside className="colorkey" aria-label="ゼネコンの色">
+          <div className="colorkey__title">施工会社の色</div>
+          <ul>
+            {MAJOR_GCS.map((m) => (
+              <li key={m.key}>
+                <span className="swatch" style={{ background: m.color }} /> {m.name.replace("コーポレーション", "")}
+              </li>
+            ))}
+            <li>
+              <span className="swatch" style={{ background: OTHER_COMPANY_COLOR }} /> その他
+            </li>
+          </ul>
+        </aside>
+      )}
       <div className={`legend ${legendOpen ? "legend--open" : ""}`}>
         <button className="legend__toggle" aria-expanded={legendOpen} onClick={() => setLegendOpen((v) => !v)}>
           {legendOpen ? "凡例を閉じる ×" : "凡例"}
