@@ -13701,12 +13701,29 @@
    ]
   },
   "way/210907192": {
-   "checked_at": "2026-11-09",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-15",
+   "unknown": [],
    "name": "コートレジデントタワー",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/924",
+     "note": "2007年1月築・21階（マンションナビ「コートレジデントタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/924",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/924",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ],
    "memo": "「コートレジデントタワー 施工会社」で検索。鹿島建設とする情報サイトがあったが、そのページは開けず（410）確認できないため未登録"
   },
   "way/563978689": {
@@ -16242,7 +16259,7 @@
    ]
   },
   "way/1064807205": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-15",
    "unknown": [],
    "name": "パークコート文京小石川ザタワー",
    "relations": [
@@ -16269,6 +16286,12 @@
      "company": "新日鉄興和不動産",
      "source_url": "https://www.nomu.com/mansion/library/id/P0034561/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211157",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -16323,7 +16346,7 @@
    ]
   },
   "way/169670039": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-15",
    "unknown": [],
    "name": "文京ガーデン ザ サウス",
    "relations": [
@@ -16332,6 +16355,18 @@
      "company": "大成建設",
      "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0188528",
      "note": "2021年5月築・地上21階"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211153",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211153",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -29980,6 +30015,18 @@
      "company": "戸田建設",
      "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0005538/",
      "note": "2008年2月築・地上19階（三井のリハウス）"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/8846",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/8846",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -30415,6 +30462,12 @@
      "company": "野村不動産",
      "source_url": "https://www.nomu.com/mansion/library/id/P0025958/",
      "note": "分譲"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193698",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -43182,6 +43235,1899 @@
    "name": "駒形茜日伸ハイツ",
    "relations": [],
    "memo": "位置と階数が近い物件「駒形茜日伸ハイツ」（東京都台東区駒形１丁目１２－１０、11階、管理会社 合人社計画研究所・旧分譲主 不明・施工 多田建設、https://t23m-navi.jp/indexes/d/29447）と対応する可能性（推定・距離69m）。名前で確認できないため未登録"
+  },
+  "way/176755903": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "プレサンス本駒込アカデミア",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大豊建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/117217",
+     "note": "2008年3月築・15階（マンションナビ「プレサンス本駒込アカデミア」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "プレサンスコーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/117217",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "プレサンスコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/117217",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/176606683": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "メゾン・ド・ヴィレ本駒込",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/113354",
+     "note": "1999年2月築・10階（マンションナビ「メゾンドヴィレ本駒込」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "マルコー",
+     "source_url": "https://t23m-navi.jp/indexes/d/113354",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "マイムコミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/113354",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/176605305": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "プレール・ドゥーク文京本駒込",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プレール・ドゥーク文京本駒込」（東京都文京区本駒込１丁目２８ー１７、11階、管理会社 木下グループ・旧分譲主 株式会社キノシタ・マネージメント・施工 松井建設株式会社、https://t23m-navi.jp/indexes/d/525）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/250935624": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランスイート文京千石",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "クボタ建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/8707",
+     "note": "2005年10月築・15階（マンションナビ「グランスイート文京千石」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "丸紅",
+     "source_url": "https://t23m-navi.jp/indexes/d/8707",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/8707",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/176640817": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アヴァンツァーレ文京本駒込",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "サンシティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/8755",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "シュエイコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/8755",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/176605462": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ナイスステージ本駒込六義園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ナイスステージ本駒込六義園」（東京都文京区本駒込２丁目２０－８、14階、管理会社 東急コミュニティー・旧分譲主 ナイス・施工 フジタ、https://t23m-navi.jp/indexes/d/14600）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/176609609": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "エクセレント文京動坂",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新日本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/9414",
+     "note": "2005年3月築・13階（マンションナビ「エクセレント文京動坂」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "新日本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/9414",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "新日本コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/9414",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/176609610": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "フロントシティ文京",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新日本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/9408",
+     "note": "2004年3月築・12階（マンションナビ「フロントシティ文京」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "新日本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/9408",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "新日本コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/9408",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/176640612": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライオンズマンション駒込",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション駒込」（東京都文京区本駒込２丁目２８－２９、10階、管理会社 自主管理・旧分譲主 大京・施工 不明、https://t23m-navi.jp/indexes/d/20174）と対応する可能性（推定・距離65m）。名前で確認できないため未登録"
+  },
+  "way/176756234": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "オープンレジデンシア文京本駒込",
+   "relations": [],
+   "memo": "位置と階数が近い物件「オープンレジデンシア文京本駒込」（東京都文京区本駒込３丁目１−５、14階、管理会社 日本ハウズイング・旧分譲主 オープンハウス・ディベロップメント・施工 古久根建設、https://t23m-navi.jp/indexes/d/4189690）と対応する可能性（推定・距離60m）。名前で確認できないため未登録"
+  },
+  "way/250935612": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "チサンマンション文京千石",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "地産",
+     "source_url": "https://t23m-navi.jp/indexes/d/3772",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/3772",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/176605292": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "シティハウス文京本駒込",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シティハウス文京本駒込」（東京都文京区本駒込２丁目１８－１３、14階、管理会社 住友不動産建物サービス・旧分譲主 住友不動産・施工 東海興業、https://t23m-navi.jp/indexes/d/2714126）と対応する可能性（推定・距離42m）。名前で確認できないため未登録"
+  },
+  "way/176607682": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "サンサーラ駒込",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東洋建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/2362",
+     "note": "1983年4月築・12階（マンションナビ「サンサーラ駒込」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "トダカ産業",
+     "source_url": "https://t23m-navi.jp/indexes/d/2362",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "レッカ企画",
+     "source_url": "https://t23m-navi.jp/indexes/d/2362",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/176605469": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "エクレーヌ本駒込",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクレーヌ本駒込」（東京都文京区本駒込２丁目２０－７、13階、管理会社 東急コミュニティー・旧分譲主 京神エンタープライズ・施工 東海興業、https://t23m-navi.jp/indexes/d/3016）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/176605465": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ルクラス本駒込",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルクラス本駒込」（東京都文京区本駒込２丁目２０ー５、13階、管理会社 大和ライフネクスト・旧分譲主 不明・施工 鹿島建設、https://t23m-navi.jp/indexes/d/4202363）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/1339044207": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ハイツ駒込",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハイツ駒込」（東京都文京区本駒込６丁目１４－８、7階、管理会社 太平洋興発・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/131631）と対応する可能性（推定・距離65m）。名前で確認できないため未登録"
+  },
+  "way/162376673": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "六義園第2コーポ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "花山工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/139505",
+     "note": "1972年1月築・9階（マンションナビ「六義園第2コーポ」）。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/176756271": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グリーンヒル文京",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グリーンヒル文京」（東京都文京区本駒込５丁目２－１、10階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4220495）と対応する可能性（推定・距離3m）。名前で確認できないため未登録"
+  },
+  "way/250935670": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "オリンポスコマキ",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/123069",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/162356979": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "property_manager"
+   ],
+   "name": "六義園コーポ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "帝都商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/4197714",
+     "note": "1971年2月築・9階（マンションナビ「六義園コーポ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "巡回",
+     "source_url": "https://t23m-navi.jp/indexes/d/4197714",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/162356980": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "六義園パークサイド",
+   "relations": []
+  },
+  "way/256788240": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "六義園ヒミコマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「六義園ヒミコマンション」（東京都文京区本駒込３丁目２２－３、10階、管理会社 ミナミハウジングサービス・旧分譲主 日栄開発・施工 辰村組、https://t23m-navi.jp/indexes/d/329911）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
+  },
+  "way/176756304": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "あづまマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「あづまマンション」（東京都文京区本駒込５丁目１－３、9階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1908710）と対応する可能性（推定・距離47m）。名前で確認できないため未登録"
+  },
+  "way/176756063": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "コバレヂデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コバレヂデンス」（東京都文京区本駒込２丁目２８－３５、5階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/114326）と対応する可能性（推定・距離28m）。名前で確認できないため未登録"
+  },
+  "way/215167703": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "音羽パーク・ホームズ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/20162",
+     "note": "2000年12月築・10階（マンションナビ「音羽パークホームズ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/20162",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/20162",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/225914713": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "小石川ハイム",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/14886",
+     "note": "1978年10月築・11階（マンションナビ「小石川ハイム」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/14886",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大成有楽不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/14886",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/174756415": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "アルシオン文京小石川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アルシオン文京小石川」（東京都文京区小石川１丁目８－６、12階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 岡部マイカ工業所・施工 前田建設工業、https://t23m-navi.jp/indexes/d/8890）と対応する可能性（推定・距離3m）。名前で確認できないため未登録"
+  },
+  "way/995756239": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "文京ガーデン ザ ウエスト",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東洋建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4203870",
+     "note": "2018年9月築・13階（マンションナビ「文京ガーデンザ・ウエスト」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4203870",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/208019833": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "昭栄マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「昭栄マンション」（東京都文京区小石川１丁目２６－１６、6階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/27205）と対応する可能性（推定・距離29m）。名前で確認できないため未登録"
+  },
+  "way/200388209": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライオンズマンション小石川台",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/8761",
+     "note": "1980年12月築・11階（マンションナビ「ライオンズマンション小石川台」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/8761",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "菱サ･ビルウェア",
+     "source_url": "https://t23m-navi.jp/indexes/d/8761",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/174623598": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "朝日 白山 マンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://t23m-navi.jp/indexes/d/8717",
+     "note": "1985年5月築・13階（マンションナビ「朝日白山マンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "朝日建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/8717",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "朝日管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/8717",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/176600610": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ブランズ文京白山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ブランズ文京白山」（東京都文京区白山５丁目３５ー２、6階、管理会社 東急コミュニティー・旧分譲主 東急不動産・施工 熊谷組、https://t23m-navi.jp/indexes/d/4204945）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/592310702": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "レジオス文京白山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "合田工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/210358",
+     "note": "2004年3月築・8階（マンションナビ「レジオス文京白山」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ブロードブレインズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/210358",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/210358",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/200387969": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライオンズスクエア小石川後楽園",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/8753",
+     "note": "2003年11月築・10階（マンションナビ「ライオンズスクエア小石川後楽園」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/8753",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/8753",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/195271574": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ブリリア文京江戸川橋",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "木内建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189840",
+     "note": "2016年10月築・10階（マンションナビ「ブリリア文京江戸川橋」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189840",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京建物アメニティサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189840",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "relation/12464294": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "エクセルシオール文京南",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "片山組",
+     "source_url": "https://t23m-navi.jp/indexes/d/8871",
+     "note": "1997年9月築・8階（マンションナビ「エクセルシオール文京南」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "新日本ハウス",
+     "source_url": "https://t23m-navi.jp/indexes/d/8871",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "建物最適管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/8871",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "relation/13279661": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "東海文京マンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大日本土木",
+     "source_url": "https://t23m-navi.jp/indexes/d/9473",
+     "note": "1983年3月築・7階（マンションナビ「東海文京マンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東海土地建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/9473",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/9473",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/826794973": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クレヴィア文京関口",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4205306",
+     "note": "2019年2月築・9階（マンションナビ「クレヴィア文京関口」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4205306",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/209320954": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "プラウド文京千駄木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プラウド文京千駄木」（東京都文京区千駄木２丁目１ー１２、14階、管理会社 野村不動産パートナーズ・旧分譲主 野村不動産・施工 大豊建設、https://t23m-navi.jp/indexes/d/4199607）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
+  },
+  "way/170590455": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "湯島武蔵野マンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "安藤・間",
+     "source_url": "https://t23m-navi.jp/indexes/d/8842",
+     "note": "1971年11月築・10階（マンションナビ「湯島武蔵野マンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "永谷商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/8842",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "永谷建物管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/8842",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/564850641": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ザ・パークハウス本郷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ザ・パークハウス本郷」（東京都文京区本郷１丁目２８ー８、14階、管理会社 三菱地所コミュニティ・旧分譲主 三菱地所レジデンス・施工 木内建設、https://t23m-navi.jp/indexes/d/4208554）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/170598691": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ブランズ本郷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ブランズ本郷」（東京都文京区本郷１丁目２８－２９、14階、管理会社 東急コミュニティー・旧分譲主 東急不動産・施工 淺沼組、https://t23m-navi.jp/indexes/d/4217248）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
+  },
+  "relation/2294390": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ヴェルビュ本郷壱岐坂2番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヴェルビュ本郷壱岐坂2番館」（東京都文京区本郷２丁目３２－２、14階、管理会社 大和ライフネクスト・旧分譲主 大和ハウス工業・施工 飛島建設、https://t23m-navi.jp/indexes/d/8661）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/174756417": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "リビオレゾン本郷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/6246",
+     "note": "2006年10月築・13階（マンションナビ「リビオレゾン本郷」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日鉄興和不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/6246",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日鉄興和不動産コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/6246",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170598677": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "東急アルス本郷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/23315",
+     "note": "1970年1月築・10階（マンションナビ「東急アルス本郷」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/23315",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/23315",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/172011531": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "アクシルコート御茶の水",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アクシルコート御茶の水」（東京都文京区本郷３丁目４－７、12階、管理会社 住友不動産建物サービス・旧分譲主 住友不動産・施工 不明、https://t23m-navi.jp/indexes/d/6230）と対応する可能性（推定・距離0m）。名前で確認できないため未登録"
+  },
+  "way/170598668": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "パークハウス楠郷臺",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/9390",
+     "note": "1999年7月築・14階（マンションナビ「パークハウス楠郷臺」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/9390",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/9390",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170590565": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "藤和シティホームズ本郷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「藤和シティホームズ本郷」（東京都文京区本郷３丁目４４－１１、13階、管理会社 三菱地所コミュニティ・旧分譲主 藤和不動産・施工 清水建設、https://t23m-navi.jp/indexes/d/8725）と対応する可能性（推定・距離49m）。名前で確認できないため未登録"
+  },
+  "way/172028861": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ラグジュアリーアパートメント本郷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ラグジュアリーアパートメント本郷」（東京都文京区本郷２丁目２５－４、10階、管理会社 トラストアドバイザーズ・旧分譲主 エスグラントコーポレーション・施工 河野建設、https://t23m-navi.jp/indexes/d/108203）と対応する可能性（推定・距離48m）。名前で確認できないため未登録"
+  },
+  "way/170407140": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "シティハウス本郷三丁目",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4195874",
+     "note": "2012年10月築・15階（マンションナビ「シティハウス本郷三丁目」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4195874",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "住友不動産建物サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4195874",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/171941977": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "フローレンスパレス御茶ノ水フィアンコ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フローレンスパレス御茶ノ水フィアンコ」（東京都文京区本郷３丁目２２－２、13階、管理会社 サンビルド・旧分譲主 工藤建設・施工 東急建設、https://t23m-navi.jp/indexes/d/27206）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/174479518": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ハイシティ 本郷菊坂",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "砂原組",
+     "source_url": "https://t23m-navi.jp/indexes/d/8727",
+     "note": "1994年8月築・8階（マンションナビ「ハイシティ本郷菊坂」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "常陸興業",
+     "source_url": "https://t23m-navi.jp/indexes/d/8727",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/8727",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170598658": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "プラウド本郷壱岐坂",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/9405",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/9405",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/172028726": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ヴェラハイツ本郷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/8891",
+     "note": "1999年6月築・11階（マンションナビ「ヴェラハイツ本郷」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ヨートー開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/8891",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/8891",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/190849370": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "東急ドエルアルス本郷南",
+   "relations": [],
+   "memo": "位置と階数が近い物件「東急ドエルアルス本郷南」（東京都文京区本郷２丁目１５－１６、13階、管理会社 東急コミュニティー・旧分譲主 東急不動産・施工 日産建設、https://t23m-navi.jp/indexes/d/24180）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/174756145": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "チュリス本郷菊坂",
+   "relations": [],
+   "memo": "位置と階数が近い物件「チュリス本郷菊坂」（東京都文京区本郷５丁目３３ー１１、7階、管理会社 大和ライフネクスト株式会社・旧分譲主 住建不動産・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/559）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/170590511": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "パークハウス本郷3丁目",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークハウス本郷3丁目」（東京都文京区本郷３丁目４３－３、14階、管理会社 三菱地所コミュニティ・旧分譲主 三菱地所レジデンス・施工 西松建設、https://t23m-navi.jp/indexes/d/6210）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/176090939": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "リヴシティ文京本郷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「リヴシティ文京本郷」（東京都文京区本郷３丁目２６－１、14階、管理会社 リヴビルディング・旧分譲主 リヴトラスト・施工 オカダ、https://t23m-navi.jp/indexes/d/1123327）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/172028990": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "本郷コンドミニアム",
+   "relations": []
+  },
+  "way/170598609": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "シティハウス本郷弓町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シティハウス本郷弓町」（東京都文京区本郷１丁目３２－３、13階、管理会社 長谷工コミュニティ・旧分譲主 住友不動産・施工 不明、https://t23m-navi.jp/indexes/d/42092）と対応する可能性（推定・距離53m）。名前で確認できないため未登録"
+  },
+  "way/172028903": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "藤和本郷壱岐坂ホームズ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://t23m-navi.jp/indexes/d/9441",
+     "note": "1998年2月築・12階（マンションナビ「藤和本郷壱岐坂ホームズ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "藤和不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/9441",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/9441",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170598652": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "プラウド本郷弓町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "野村建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/1329810",
+     "note": "2010年8月築・12階（マンションナビ「プラウド本郷弓町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/1329810",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1329810",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/172028893": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "シンシア御茶ノ水",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シンシア御茶ノ水」（東京都文京区本郷２丁目２６－１２、11階、管理会社 エレマックス・旧分譲主 フレッグインターナショナル・施工 東鉄工業、https://t23m-navi.jp/indexes/d/5871）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/770259776": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "パークホームズ本郷ザレジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "青木あすなろ建設,みらい建設工業特定建設工事共同企業体",
+     "source_url": "https://t23m-navi.jp/indexes/d/4208581",
+     "note": "2018年10月築・7階（マンションナビ「パークホームズ本郷ザレジデンス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4208581",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4208581",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/190849341": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クレール本郷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/7177",
+     "note": "1982年1月築・6階（マンションナビ「クレール本郷」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "アサヒ都市開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/7177",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ケントク",
+     "source_url": "https://t23m-navi.jp/indexes/d/7177",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/241193717": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ダイアパレス真砂",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/22760",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/241193849": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "サンファミリー本郷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "住環境",
+     "source_url": "https://t23m-navi.jp/indexes/d/27192",
+     "note": "1979年10月築・8階（マンションナビ「サンファミリー本郷」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "坂田不動産商会",
+     "source_url": "https://t23m-navi.jp/indexes/d/27192",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "イオンディライト",
+     "source_url": "https://t23m-navi.jp/indexes/d/27192",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/172028972": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ハッピー本郷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハッピー本郷」（東京都文京区本郷３丁目４－８、8階、管理会社 パシフィックエンジニアリング・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/131628）と対応する可能性（推定・距離48m）。名前で確認できないため未登録"
+  },
+  "way/190849336": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "パティオ本郷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "白石建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/8810",
+     "note": "1982年11月築・6階（マンションナビ「パティオ本郷」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "白石建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/8810",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/8810",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/172028845": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランドメゾン本郷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランドメゾン本郷」（東京都文京区本郷２丁目２２－５、7階、管理会社 東急コミュニティー・旧分譲主 積水ハウス・施工 不明、https://t23m-navi.jp/indexes/d/116715）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/190849355": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "本郷マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「本郷マンション」（東京都文京区本郷２丁目６－１２、5階、管理会社 グローリア・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4210532）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/170407781": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ネオマイム本郷",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "和興通商",
+     "source_url": "https://t23m-navi.jp/indexes/d/27218",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170407150": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "本郷4丁目アトラスビル",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "増工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/4218326",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/209321161": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "プレジデントハイツ根津",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プレジデントハイツ根津」（東京都文京区根津１丁目２３－９、9階、管理会社 太平洋興発・旧分譲主 三井鉱産土地建物・施工 フジタ、https://t23m-navi.jp/indexes/d/8673）と対応する可能性（推定・距離47m）。名前で確認できないため未登録"
+  },
+  "way/474293589": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "タウンシップ文京根津",
+   "relations": [],
+   "memo": "位置と階数が近い物件「タウンシップ文京根津」（東京都文京区根津１丁目１６－９、12階、管理会社 クラシテ・旧分譲主 石川建設工業・施工 戸田建設、https://t23m-navi.jp/indexes/d/116697）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/209321467": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ライオンズマンション文京根津",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/34234",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ユニオン・シティサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/34234",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/474293594": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "イトーピア根津",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "伊藤忠都市開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/8782",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/8782",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/209320886": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "スカイコート文京根津",
+   "relations": [],
+   "memo": "位置と階数が近い物件「スカイコート文京根津」（東京都文京区根津２丁目２０－２、11階、管理会社 不明・旧分譲主 スカイコート・施工 不明、https://t23m-navi.jp/indexes/d/9758）と対応する可能性（推定・距離4m）。名前で確認できないため未登録"
+  },
+  "way/217312187": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クレストホーム根津",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/23451",
+     "note": "1995年4月築・10階（マンションナビ「クレストホーム根津」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/23451",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/209321194": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ラグジュアリーアパートメント文京根津",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ラグジュアリーアパートメント文京根津」（東京都文京区根津１丁目１－１６、11階、管理会社 グローシップ・旧分譲主 エスグラントコーポレーション・施工 不明、https://t23m-navi.jp/indexes/d/116210）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/174315943": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "秀和弥生町レジデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「秀和弥生町レジデンス」（東京都文京区弥生２丁目４－８、7階、管理会社 レジデンス・ビルディングマネジメント・旧分譲主 秀和・施工 松井建設、https://t23m-navi.jp/indexes/d/8113）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/164586308": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "フェアロージュ文京弥生坂",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フェアロージュ文京弥生坂」（東京都文京区弥生２丁目１４－２、7階、管理会社 日鉄興和不動産コミュニティ・旧分譲主 新日本製鐵・施工 フジタ、https://t23m-navi.jp/indexes/d/196464）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/217298526": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "武ビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「武ビル」（東京都文京区弥生２丁目１２ー２、5階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4205058）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/1383436984": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ディアナコート文京本郷台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ディアナコート文京本郷台」（東京都文京区湯島３丁目２８ー１２、16階、管理会社 モリモトクオリティ・旧分譲主 モリモト・施工 フジタ、https://t23m-navi.jp/indexes/d/4193325）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+  },
+  "way/170407763": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "湯島永谷マンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "安藤・間",
+     "source_url": "https://t23m-navi.jp/indexes/d/8773",
+     "note": "1973年9月築・12階（マンションナビ「湯島永谷マンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "永谷商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/8773",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "永谷建物管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/8773",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/160438852": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライオンズプラザお茶の水",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大末建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/9376",
+     "note": "1983年6月築・13階（マンションナビ「ライオンズプラザお茶の水」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/9376",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/9376",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170415719": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クレヴィア文京湯島",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "第一建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206965",
+     "note": "2019年10月築・14階（マンションナビ「クレヴィア文京湯島」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠都市開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206965",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206965",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/137625461": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "秀和湯島レジデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「秀和湯島レジデンス」（東京都文京区湯島４丁目１１－１６、8階、管理会社 レジデンス・ビルディングマネジメント・旧分譲主 秀和・施工 住友建設、https://t23m-navi.jp/indexes/d/23278）と対応する可能性（推定・距離34m）。名前で確認できないため未登録"
+  },
+  "way/170407760": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "菱和パレス御茶ノ水",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "オリエンタル建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/9512",
+     "note": "1999年6月築・11階（マンションナビ「菱和パレス御茶ノ水湯島天神町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "菱和ライフクリエイト",
+     "source_url": "https://t23m-navi.jp/indexes/d/9512",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/9512",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170407891": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "藤和湯島コープ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://t23m-navi.jp/indexes/d/9389",
+     "note": "1980年8月築・8階（マンションナビ「藤和湯島コープ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "藤和不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/9389",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/9389",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/172011327": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クオリア御茶ノ水パークフロント",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "ピーエス三菱",
+     "source_url": "https://t23m-navi.jp/indexes/d/7382",
+     "note": "2005年4月築・13階（マンションナビ「クオリア御茶ノ水パークフロント」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/7382",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/7382",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170407879": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "メインステージ御茶ノ水",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://t23m-navi.jp/indexes/d/24157",
+     "note": "2001年1月築・9階（マンションナビ「メインステージ御茶ノ水」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "青山メインランド",
+     "source_url": "https://t23m-navi.jp/indexes/d/24157",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "青山メイン企画",
+     "source_url": "https://t23m-navi.jp/indexes/d/24157",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/172011524": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランシティ御茶ノ水エクセランヒルズ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "第一建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/85307",
+     "note": "2001年2月築・8階（マンションナビ「グランシティ御茶ノ水エクセランヒルズ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日本綜合地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/85307",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ナイスコミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/85307",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/160438853": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "サンライン御茶ノ水",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンライン御茶ノ水」（東京都文京区湯島１丁目２－１０、11階、管理会社 東急コミュニティー・旧分譲主 三條商事江南ハウジング・施工 多田建設、https://t23m-navi.jp/indexes/d/8706）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/172011491": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "セントラルレジデンス御茶ノ水ヒルトップ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「セントラルレジデンス御茶ノ水ヒルトップ」（東京都文京区湯島２丁目２２－６、14階、管理会社 住友不動産建物サービス・旧分譲主 住友不動産・施工 三井住友建設、https://t23m-navi.jp/indexes/d/4193635）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/137625459": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "湯島サマリヤマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「湯島サマリヤマンション」（東京都文京区湯島４丁目１２－１２、6階、管理会社 ジーエムシー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/20160）と対応する可能性（推定・距離52m）。名前で確認できないため未登録"
+  },
+  "way/171941879": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ブリリア本郷三丁目",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大末建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4215179",
+     "note": "2014年1月築・14階（マンションナビ「ブリリア本郷三丁目」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/4215179",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京建物アメニティサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/4215179",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/161968226": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "トーカン湯島キャステール",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "地産トーカン",
+     "source_url": "https://t23m-navi.jp/indexes/d/18857",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "穴吹コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/18857",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170590629": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "バウス本郷三丁目",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "ファーストコーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206369",
+     "note": "2018年9月築・10階（マンションナビ「バウス本郷三丁目」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日本土地建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206369",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京建物アメニティサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206369",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170407843": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "アンソレイユ湯島三組坂",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/8876",
+     "note": "2000年12月築・13階（マンションナビ「アンソレイユ湯島三組坂」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "イトイ",
+     "source_url": "https://t23m-navi.jp/indexes/d/8876",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/8876",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/514073830": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "コンシェリア御茶ノ水",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "多田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/398387",
+     "note": "2008年1月築・11階（マンションナビ「コンシェリア御茶ノ水」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "クレアスライフ",
+     "source_url": "https://t23m-navi.jp/indexes/d/398387",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "クレアスコミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/398387",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/190730283": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ルシエル湯島",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "千代田土地",
+     "source_url": "https://t23m-navi.jp/indexes/d/139465",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ビルワーク",
+     "source_url": "https://t23m-navi.jp/indexes/d/139465",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/174456983": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "スカイコート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "福子工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/915",
+     "note": "2004年3月築・9階（マンションナビ「スカイコート文京湯島」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "スカイサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/915",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170590530": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クレアシオン御茶ノ水",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "北野建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/7132",
+     "note": "2003年2月築・11階（マンションナビ「クレアシオン御茶ノ水」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日本フェルテ",
+     "source_url": "https://t23m-navi.jp/indexes/d/7132",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ライフポート西洋",
+     "source_url": "https://t23m-navi.jp/indexes/d/7132",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/89800489": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "サンハイム湯島",
+   "relations": []
+  },
+  "way/511920332": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "カテリーナ文京湯島",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/33818",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/33818",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/172011418": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "プチモンドお茶の水",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "墨水不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/7569",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/7569",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170407782": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クレス・パリオ湯島",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/18889",
+     "note": "1997年10月築・7階（マンションナビ「朝日クレスパリオ湯島」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "朝日建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/18889",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "朝日管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/18889",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170407788": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "フドウ山本ハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "不動建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/114320",
+     "note": "1981年2月築・7階（マンションナビ「フドウ山本ハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "不動土地建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/114320",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/114320",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170590456": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "パラッシオ湯島",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/8784",
+     "note": "2001年2月築・9階（マンションナビ「パラッシオ湯島」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "松栄不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/8784",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/8784",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170590555": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ハイシティ湯島恩田ビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハイシティ湯島恩田ビル」（東京都文京区湯島３丁目３２－２、8階、管理会社 日本ハウズイング・旧分譲主 不明・施工 大和建設、https://t23m-navi.jp/indexes/d/210660）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/171941874": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ナビウス御茶ノ水",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ナビウス御茶ノ水」（東京都文京区湯島２丁目６ー３、5階、管理会社 旭化成不動産コミュニティ・旧分譲主 旭化成・施工 松尾建設、https://t23m-navi.jp/indexes/d/4203186）と対応する可能性（推定・距離41m）。名前で確認できないため未登録"
+  },
+  "way/172011301": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "窪田光建ハイム湯島",
+   "relations": []
+  },
+  "way/170407831": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "セレニティ湯島",
+   "relations": []
+  },
+  "way/170415752": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ストークマンション湯島",
+   "relations": []
+  },
+  "way/172011438": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ストーク湯島横見坂",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三和ビル建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/158835",
+     "note": "1982年3月築・5階（マンションナビ「ストーク湯島横見坂」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三和建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/158835",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/172011216": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "湯島三組坂ビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「湯島三組坂ビル」（東京都文京区湯島３丁目１９－５、6階、管理会社 日本ハウズイング・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/2378081）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/173873498": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "フォルトゥナ文京後楽園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フォルトゥナ文京後楽園」（東京都文京区西片１丁目１７－５、11階、管理会社 日本管理・旧分譲主 不明・施工 シノハラ建設システム、https://t23m-navi.jp/indexes/d/8765）と対応する可能性（推定・距離2m）。名前で確認できないため未登録"
+  },
+  "way/174624329": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "コスモ文京向丘",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コスモ文京向丘」（東京都文京区向丘１丁目１０－６、13階、管理会社 大和ライフネクスト・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/23292）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+  },
+  "way/222274891": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "サンウッド文京東大前エストライフ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンウッド文京東大前エストライフ」（東京都文京区向丘１丁目１２－１、14階、管理会社 森ビルエステートサービス・旧分譲主 サンウッド・施工 東急建設、https://t23m-navi.jp/indexes/d/8841）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/174623932": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "エスコート東大前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エスコート東大前」（東京都文京区向丘１丁目１０－９、11階、管理会社 日本ハウズイング・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/8662）と対応する可能性（推定・距離48m）。名前で確認できないため未登録"
+  },
+  "way/174624332": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "藤和シティホームズ文京向丘",
+   "relations": [],
+   "memo": "位置と階数が近い物件「藤和シティホームズ文京向丘」（東京都文京区向丘２丁目２８－１３、14階、管理会社 三菱地所コミュニティ・旧分譲主 藤和不動産・施工 フジタ、https://t23m-navi.jp/indexes/d/8763）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
   }
  }
 }
