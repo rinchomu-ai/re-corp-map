@@ -21,6 +21,8 @@ export interface MajorCompany {
  * ロゴに複数の色がある会社は、ほかの会社と見分けやすい色を選んでいる（三井不動産は青、野村不動産は紫）。
  * 森ビルのロゴは灰色だが、情報なしの薄い灰色と見分けられるよう濃くしている。
  * JRグループは各社でロゴの色が違い、グループ共通の色がないため、ほかと重ならない茶色にしている（ロゴの色ではない）。
+ * ロゴの色がほかの会社と近い場合は、知名度の高い会社にロゴの色を残し、もう一方は空いている見分けやすい色にした
+ * （森トラスト→橙、東京建物→赤紫。2026-11-15 ユーザー決定）。
  */
 export const MAJOR_COMPANIES: MajorCompany[] = [
   { key: "mec", name: "三菱地所", match: /^三菱地所/, color: "#d80008" },
@@ -30,8 +32,8 @@ export const MAJOR_COMPANIES: MajorCompany[] = [
   { key: "nomura", name: "野村不動産", match: /^野村不動産/, color: "#610f7a" },
   { key: "mori", name: "森ビル", match: /^森ビル/, color: "#6b6d6e" },
   // 準大手3社（東京駅周辺に建物が多い。2026-11-08 ユーザー決定で追加）
-  { key: "tatemono", name: "東京建物", match: /^東京建物/, color: "#009348" },
-  { key: "moritrust", name: "森トラスト", match: /^森トラスト/, color: "#006ebb" },
+  { key: "tatemono", name: "東京建物", match: /^東京建物/, color: "#c71585" },
+  { key: "moritrust", name: "森トラスト", match: /^森トラスト/, color: "#f39800" },
   { key: "hulic", name: "ヒューリック", match: /^ヒューリック/, color: "#01b4cd" },
   // JRグループ（JR各社とそのグループ会社を1色にまとめる。2026-11-15 ユーザー決定）
   { key: "jr", name: "JRグループ", match: /^(JR|ジェイアール)|旅客鉄道$/, color: "#8b5a2b" },
@@ -53,16 +55,18 @@ export function majorOf(company: string): MajorCompany | null {
  * 各社の公式サイトのロゴ画像（2026-11-15 取得）に使われている色から選んだ。ロゴに複数の色がある会社は、
  * ほかの会社と見分けやすい色を選んでいる（例：大成建設はロゴの橙、戸田建設はロゴの水色）。
  * 前田建設工業だけは公式サイトでロゴの色を確認できなかったため、仮の色（黄）にしている。
+ * 大林組は清水建設の青と近いため、自社ロゴのもう1色の緑にした。ロゴの色がほかと近い長谷工・三井住友建設は、
+ * 知名度の高い会社を優先し、空いている見分けやすい色（紫・茶）にした（2026-11-15 ユーザー決定）。
  */
 export const MAJOR_GCS: MajorCompany[] = [
   { key: "kajima", name: "鹿島建設", match: /^鹿島建設/, color: "#e6002d" },
-  { key: "obayashi", name: "大林組", match: /^大林組/, color: "#3a81c4" },
+  { key: "obayashi", name: "大林組", match: /^大林組/, color: "#009e41" },
   { key: "taisei", name: "大成建設", match: /^大成建設/, color: "#ed6d46" },
   { key: "shimizu", name: "清水建設", match: /^清水建設/, color: "#005eac" },
   { key: "takenaka", name: "竹中工務店", match: /^竹中工務店/, color: "#861c3c" },
-  { key: "haseko", name: "長谷工コーポレーション", match: /^長谷工コーポレーション/, color: "#009850" },
+  { key: "haseko", name: "長谷工コーポレーション", match: /^長谷工コーポレーション/, color: "#7b3fbf" },
   { key: "toda", name: "戸田建設", match: /^戸田建設/, color: "#1bb8ce" },
-  { key: "smcon", name: "三井住友建設", match: /^三井住友建設/, color: "#19258a" },
+  { key: "smcon", name: "三井住友建設", match: /^三井住友建設/, color: "#8b5a2b" },
   { key: "maeda", name: "前田建設工業", match: /^前田建設工業/, color: "#f2b800" },
 ];
 
