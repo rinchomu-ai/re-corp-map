@@ -12417,7 +12417,7 @@
    ]
   },
   "way/174248737": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-15",
    "unknown": [],
    "name": "浅草タワー",
    "relations": [
@@ -12438,6 +12438,18 @@
      "company": "三菱地所",
      "source_url": "https://www.nomu.com/mansion/library/id/P0023765/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/193285",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/193285",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -13237,12 +13249,29 @@
    ]
   },
   "way/200681433": {
-   "checked_at": "2026-11-09",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-15",
+   "unknown": [],
    "name": "大江戸タワーレジデンス",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4190439",
+     "note": "2015年1月築・26階（マンションナビ「大江戸タワーレジデンス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4190439",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "住友不動産建物サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4190439",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ],
    "memo": "「大江戸タワーレジデンス 施工会社」で検索したが確認できず"
   },
   "way/367833820": {
@@ -16188,7 +16217,7 @@
    "relations": []
   },
   "way/174315631": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-15",
    "unknown": [],
    "name": "ブリリアタワー上野池之端",
    "relations": [
@@ -16203,6 +16232,12 @@
      "company": "東京建物",
      "source_url": "https://www.nomu.com/mansion/library/id/P0033864/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京建物アメニティサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206370",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -16623,7 +16658,7 @@
    ]
   },
   "way/170537272": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-15",
    "unknown": [],
    "name": "ライオンズタワー上野黒門町",
    "relations": [
@@ -16638,6 +16673,12 @@
      "company": "大京",
      "source_url": "https://www.nomu.com/mansion/library/id/P0001974/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "property_manager",
+     "company": "ライフポート西洋",
+     "source_url": "https://t23m-navi.jp/indexes/d/10985",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -29997,6 +30038,12 @@
      "company": "藤和不動産",
      "source_url": "https://www.nomu.com/mansion/library/id/P0001861/",
      "note": "分譲（当時の社名）"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/11085",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -41848,6 +41895,1293 @@
    "name": "イニシアイオ目黒",
    "relations": [],
    "memo": "位置と階数が近い物件「イニシアイオ目黒」（東京都目黒区目黒１丁目２４－３、6階、管理会社 大和ライフネクスト・旧分譲主 コスモスイニシア・施工 ライト工業、https://t23m-navi.jp/indexes/d/131733）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/174624261": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クラッシィハウス谷中道灌山west",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クラッシィハウス谷中道灌山west」（東京都台東区谷中３丁目２５－１７、9階、管理会社 住商建物・旧分譲主 住友商事・施工 東急建設、https://t23m-navi.jp/indexes/d/3200876）と対応する可能性（推定・距離30m）。名前で確認できないため未登録"
+  },
+  "way/231882454": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ザ・パークハウス谷中道灌山レジデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ザ・パークハウス谷中道灌山レジデンス」（東京都台東区谷中３丁目２３ー９、15階、管理会社 三菱地所コミュニティ・旧分譲主 三菱地所レジデンス・施工 東洋建設、https://t23m-navi.jp/indexes/d/4207116）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+  },
+  "way/231882445": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "オープンレジデンシア谷中",
+   "relations": [],
+   "memo": "位置と階数が近い物件「オープンレジデンシア谷中」（東京都台東区谷中３丁目１９ー５、5階、管理会社 日本ハウズイング・旧分譲主 オープンハウス・ディベロップメント・施工 新三平建設、https://t23m-navi.jp/indexes/d/4206759）と対応する可能性（推定・距離68m）。名前で確認できないため未登録"
+  },
+  "way/174315858": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "パークタワー上野池之端",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークタワー上野池之端」（東京都台東区池之端２丁目１－１、30階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産レジデンシャル・施工 清水建設、https://t23m-navi.jp/indexes/d/9298）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+  },
+  "way/174315635": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クレヴィア上野池之端",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "イチケン",
+     "source_url": "https://t23m-navi.jp/indexes/d/4217523",
+     "note": "2021年1月築・18階（マンションナビ「クレヴィア上野池之端」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠都市開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/4217523",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4217523",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/174315633": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライオンズマンション池之端",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日産建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/11122",
+     "note": "1978年1月築・10階（マンションナビ「ライオンズマンション池之端」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/11122",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/11122",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/174315648": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライオンズプラザ池之端",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/42531",
+     "note": "1999年9月築・14階（マンションナビ「ライオンズプラザ池之端」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/42531",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/42531",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/174315900": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "池之端パークハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「池之端パークハイツ」（東京都台東区池之端２丁目１－３９、10階、管理会社 日本ハウズイング・旧分譲主 ニイガタ開発・施工 鹿島建設、https://t23m-navi.jp/indexes/d/105042）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/170415765": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ウスダム・コーヅ池之端ハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "桂木建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/26302",
+     "note": "1980年8月築・9階（マンションナビ「ウスダムコーヅ池之端ハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "辰栄興発",
+     "source_url": "https://t23m-navi.jp/indexes/d/26302",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/217420955": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "池之端永谷 コーポラス",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "永谷建物管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/29518",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170415753": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "池之端ハイマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「池之端ハイマンション」（東京都台東区池之端１丁目１－７、8階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/56167）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/231210770": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ステージファースト上野",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "住協建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/1819344",
+     "note": "2013年8月築・12階（マンションナビ「ステージファースト上野」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "グランドシティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1819344",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "快適空間",
+     "source_url": "https://t23m-navi.jp/indexes/d/1819344",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/231210830": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "アドレ上野",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "白石",
+     "source_url": "https://t23m-navi.jp/indexes/d/169785",
+     "note": "2001年1月築・11階（マンションナビ「アドレ上野」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ナビシステム",
+     "source_url": "https://t23m-navi.jp/indexes/d/169785",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "美建",
+     "source_url": "https://t23m-navi.jp/indexes/d/169785",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/196947974": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "カーニープレイス新御徒町",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "戸田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4198780",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "コーシン管財",
+     "source_url": "https://t23m-navi.jp/indexes/d/4198780",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/174248732": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "アクシア浅草",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アクシア浅草」（東京都台東区西浅草３丁目２８－１４、15階、管理会社 鹿島建物総合管理・旧分譲主 豊田通商・施工 大林組、https://t23m-navi.jp/indexes/d/11098）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/229149209": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "デューク星空",
+   "relations": [],
+   "memo": "位置と階数が近い物件「デューク星空」（東京都台東区西浅草３丁目１６－９、10階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4219117）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/175217740": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "豊榮アルベルゴ上野",
+   "relations": [],
+   "memo": "位置と階数が近い物件「豊榮アルベルゴ上野」（東京都台東区上野７丁目３－９、7階、管理会社 美装堂宮川・旧分譲主 豊栄土地開発・施工 西松建設、https://t23m-navi.jp/indexes/d/4196737）と対応する可能性（推定・距離48m）。名前で確認できないため未登録"
+  },
+  "way/175536147": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "御徒町グリーンハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/2723",
+     "note": "1983年10月築・10階（マンションナビ「御徒町グリーンハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東洋不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/2723",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "森トラスト・レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/2723",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/175217778": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "アデッソ上野ベレッツァ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アデッソ上野ベレッツァ」（東京都台東区上野７丁目１１－５、11階、管理会社 日本ハウズイング・旧分譲主 ウィルレイズ・コーポレーション・施工 イチケン、https://t23m-navi.jp/indexes/d/5105）と対応する可能性（推定・距離3m）。名前で確認できないため未登録"
+  },
+  "way/175407642": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ライオンズマンション上野山下",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/25973",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/25973",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/175217665": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "フェルクルール上野駅前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フェルクルール上野駅前」（東京都台東区上野７丁目８－１５、13階、管理会社 ライフポート西洋・旧分譲主 ＣＯＬＯＲＳ・施工 新日本建設、https://t23m-navi.jp/indexes/d/4193679）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/499193991": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "リストレジデンス上野黒門町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新三平建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4205489",
+     "note": "2017年9月築・15階（マンションナビ「リストレジデンス上野黒門町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "リストデベロップメント",
+     "source_url": "https://t23m-navi.jp/indexes/d/4205489",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/4205489",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/175217776": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "プレシス上野駅前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プレシス上野駅前」（東京都台東区上野７丁目１０－２、13階、管理会社 伏見管理サービス・旧分譲主 一建設・施工 イチケン、https://t23m-navi.jp/indexes/d/4196200）と対応する可能性（推定・距離4m）。名前で確認できないため未登録"
+  },
+  "way/175217681": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ルリオン上野ステーションコート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルリオン上野ステーションコート」（東京都台東区上野７丁目９－２、9階、管理会社 サンフィール・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/113050）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/174456987": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ルミネ湯島",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "川田工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/128156",
+     "note": "1996年3月築・11階（マンションナビ「ルミネ湯島」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日栄興産",
+     "source_url": "https://t23m-navi.jp/indexes/d/128156",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/128156",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/170740000": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "黒門町ビル",
+   "relations": []
+  },
+  "way/175535999": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ハピネス御徒町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハピネス御徒町」（東京都台東区上野５丁目１３－１、7階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/354704）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/175217474": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "図師ビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「図師ビル」（東京都台東区上野７丁目１０－８、7階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/36609）と対応する可能性（推定・距離2m）。名前で確認できないため未登録"
+  },
+  "way/196947895": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "アトラス新御徒町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アトラス新御徒町」（東京都台東区元浅草１丁目３－８、11階、管理会社 旭化成不動産コミュニティ・旧分譲主 旭化成不動産レジデンス・施工 東急建設、https://t23m-navi.jp/indexes/d/17347）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/229757817": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ニュー松が谷マンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "稲村建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/5145",
+     "note": "1969年1月築・11階（マンションナビ「ニュー松が谷マンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "稲村建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/5145",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/5145",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/230529413": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "リブポート上野松が谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「リブポート上野松が谷」（東京都台東区松が谷３丁目１１－１０、9階、管理会社 大京アステージ・旧分譲主 不明・施工 新日本製鐵、https://t23m-navi.jp/indexes/d/39132）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+  },
+  "way/230529399": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "コートプラザ上野松が谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コートプラザ上野松が谷」（東京都台東区松が谷３丁目２０－１１、12階、管理会社 日本ハウズイング・旧分譲主 不明・施工 松井建設、https://t23m-navi.jp/indexes/d/41124）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/511606407": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "扶桑ハイツ上野松が谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「扶桑ハイツ上野松が谷」（東京都台東区松が谷４丁目７－１、6階、管理会社 大京アステージ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/144004）と対応する可能性（推定・距離1m）。名前で確認できないため未登録"
+  },
+  "way/230546709": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "セジョリ浅草ウエスト",
+   "relations": [],
+   "memo": "位置と階数が近い物件「セジョリ浅草ウエスト」（東京都台東区松が谷４丁目２５－９、11階、管理会社 日本ハウズイング・旧分譲主 大松アセットマネジメント・施工 住協建設、https://t23m-navi.jp/indexes/d/130234）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/560927521": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "サラパーク北上野",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サラパーク北上野」（東京都台東区松が谷４丁目１２ー８、8階、管理会社 日本ハウズイング・旧分譲主 サラ・サークル・施工 山忠建設、https://t23m-navi.jp/indexes/d/4202265）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/231057404": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ドラゴンマンション上野1番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ドラゴンマンション上野1番館」（東京都台東区北上野２丁目２０－１４、13階、管理会社 ライフポート西洋・旧分譲主 大地住販・施工 飛島建設、https://t23m-navi.jp/indexes/d/7387）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/366474358": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "スプリーム・北上野",
+   "relations": []
+  },
+  "way/366474359": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "北上野永谷コーポラス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "馬淵建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/18823",
+     "note": "1978年11月築・9階（マンションナビ「北上野永谷コーポラス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "永谷商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/18823",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "永谷建物管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/18823",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/175363051": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "サニーコート上野",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サニーコート上野」（東京都台東区下谷１丁目５－１１、13階、管理会社 フロントサイドコミュニティー・旧分譲主 アートハウジング・施工 間組、https://t23m-navi.jp/indexes/d/18927）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/560923368": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランシティ上野",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランシティ上野」（東京都台東区下谷１丁目５－３０、14階、管理会社 大和地所コミュニティライフ・旧分譲主 日本綜合地所・施工 三平建設、https://t23m-navi.jp/indexes/d/13825）と対応する可能性（推定・距離35m）。名前で確認できないため未登録"
+  },
+  "way/1494325533": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ドメイン入谷ステーションプラザ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ドメイン入谷ステーションプラザ」（東京都台東区下谷１丁目１１－５、11階、管理会社 日本施設管理・旧分譲主 ＡＢＣホーム・施工 東急建設、https://t23m-navi.jp/indexes/d/10975）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/1495007244": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ウィルレーナ東京入谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ウィルレーナ東京入谷」（東京都台東区下谷３丁目２、13階、管理会社 グローバル・ハート・旧分譲主 グローバル・エルシード・施工 風越建設、https://t23m-navi.jp/indexes/d/281204）と対応する可能性（推定・距離37m）。名前で確認できないため未登録"
+  },
+  "way/816885581": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "竹内マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「竹内マンション」（東京都台東区下谷１丁目６－７、8階、管理会社 自主管理・旧分譲主 不明・施工 ダイヤ建設、https://t23m-navi.jp/indexes/d/4209724）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+  },
+  "way/1494331337": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "モンフォアイエ上野入谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「モンフォアイエ上野入谷」（東京都台東区下谷２丁目５－３、7階、管理会社 ユニオン・シティサービス・旧分譲主 興越・施工 東急工建、https://t23m-navi.jp/indexes/d/26301）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/1495007984": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "八喜ビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「八喜ビル」（東京都台東区下谷２丁目１１ー９、7階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4201591）と対応する可能性（推定・距離52m）。名前で確認できないため未登録"
+  },
+  "way/1494323530": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "入谷サンハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「入谷サンハイツ」（東京都台東区入谷１丁目２７－１０、10階、管理会社 日本ハウズイング・旧分譲主 不明・施工 栗本建設工業、https://t23m-navi.jp/indexes/d/25342）と対応する可能性（推定・距離60m）。名前で確認できないため未登録"
+  },
+  "way/565362972": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "レーベンシティオ上野桜木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レーベンシティオ上野桜木」（東京都台東区上野桜木１丁目１５－９、8階、管理会社 レーベンコミュニティ・旧分譲主 タカラレーベン・施工 西武建設、https://t23m-navi.jp/indexes/d/3377）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+  },
+  "way/565362975": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "サンライン上野桜木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンライン上野桜木」（東京都台東区上野桜木１丁目１５－７、7階、管理会社 青山メイン企画・旧分譲主 三條商事・施工 不明、https://t23m-navi.jp/indexes/d/29446）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/1493106594": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "日神デュオステージ三ノ輪",
+   "relations": [],
+   "memo": "位置と階数が近い物件「日神デュオステージ三ノ輪」（東京都台東区千束４丁目２９－６、9階、管理会社 日神管財・旧分譲主 日神不動産・施工 オリエンタル白石、https://t23m-navi.jp/indexes/d/19932）と対応する可能性（推定・距離59m）。名前で確認できないため未登録"
+  },
+  "way/831174919": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ペガサスマンション千束",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "多田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/25981",
+     "note": "1988年9月築・7階（マンションナビ「ペガサスマンション千束」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三武",
+     "source_url": "https://t23m-navi.jp/indexes/d/25981",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/25981",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1493909291": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "コンシェリア浅草",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コンシェリア浅草」（東京都台東区千束１丁目１１－１１、14階、管理会社 クレアスコミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/218553）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/174248563": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライジングプレイス浅草4番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライジングプレイス浅草4番館」（東京都台東区千束１丁目７－６、12階、管理会社 トラストコンセルジュ・旧分譲主 ライジングトラスト・施工 住協建設、https://t23m-navi.jp/indexes/d/1841212）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
+  },
+  "way/174248742": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "サクラマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サクラマンション」（東京都台東区千束１丁目１－４、9階、管理会社 不明・旧分譲主 不明・施工 大成建設、https://t23m-navi.jp/indexes/d/4210823）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/816885565": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "イニシア上野根岸",
+   "relations": [],
+   "memo": "位置と階数が近い物件「イニシア上野根岸」（東京都台東区根岸１丁目１－２７、15階、管理会社 大和ライフネクスト・旧分譲主 コスモスイニシア・施工 淺沼組、https://t23m-navi.jp/indexes/d/1413809）と対応する可能性（推定・距離46m）。名前で確認できないため未登録"
+  },
+  "way/1495010265": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ロメック山手日暮里",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ロメック山手日暮里」（東京都台東区根岸２丁目１９－２０、11階、管理会社 トーセイ・コミュニティ・旧分譲主 日商ハーモニー・施工 未来図建設、https://t23m-navi.jp/indexes/d/149393）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/816885564": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライオンズマンション鶯谷第7",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション鶯谷第7」（東京都台東区根岸１丁目１－３０、11階、管理会社 大京アステージ・旧分譲主 大京・施工 不明、https://t23m-navi.jp/indexes/d/26295）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+  },
+  "way/239270457": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライオンズマンション日暮里第2",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日本国土開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/24546",
+     "note": "1983年12月築・8階（マンションナビ「ライオンズマンション日暮里第2」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/24546",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/24546",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1441904797": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ジョイフル根岸",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ジョイフル根岸」（東京都台東区根岸２丁目２１－１３、8階、管理会社 長谷工コミュニティ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/32760）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/1495010275": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "アーバンキャッスル根岸",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アーバンキャッスル根岸」（東京都台東区根岸２丁目１９－２４、10階、管理会社 ビルセンター・旧分譲主 アーバン・ビルド・施工 藤澤建設、https://t23m-navi.jp/indexes/d/2776）と対応する可能性（推定・距離28m）。名前で確認できないため未登録"
+  },
+  "way/530278888": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "平野ビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「平野ビル」（東京都台東区根岸１丁目１ー３４、8階、管理会社 不明・旧分譲主 不明・施工 藤木工務店、https://t23m-navi.jp/indexes/d/4198447）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/1441904840": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "フェルクルール上野根岸",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フェルクルール上野根岸」（東京都台東区根岸２丁目８－７、9階、管理会社 クレアスコミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/844528）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/1495009997": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クラスタ台東根岸",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クラスタ台東根岸」（東京都台東区根岸２丁目４ー１、11階、管理会社 クレアスコミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4204206）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/1441904806": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "アビタシオンカンセイ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アビタシオンカンセイ」（東京都台東区根岸２丁目２１－１９、6階、管理会社 メイプルリビングサービス・旧分譲主 不明・施工 日本国土開発、https://t23m-navi.jp/indexes/d/29506）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/530278889": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クレストフォルム上野根岸",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クレストフォルム上野根岸」（東京都台東区根岸１丁目１－３３、10階、管理会社 不明・旧分譲主 ゴールドクレスト・施工 不明、https://t23m-navi.jp/indexes/d/14638）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/517705368": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "鶯谷スカイマンション",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日興不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/29450",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/1441904838": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グレイスマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グレイスマンション」（東京都台東区根岸２丁目１９－１３、4階、管理会社 自主管理・旧分譲主 マツヤハウジング・施工 不明、https://t23m-navi.jp/indexes/d/145212）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
+  },
+  "way/512585275": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ステージグランデ秋葉原",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "野村建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4209461",
+     "note": "2018年3月築・13階（マンションナビ「ステージグランデ秋葉原」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "快適空間",
+     "source_url": "https://t23m-navi.jp/indexes/d/4209461",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/228770747": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ヴェラハイツ御徒町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/31903",
+     "note": "1986年1月築・11階（マンションナビ「ヴェラハイツ御徒町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ヨートー開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/31903",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "上野不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/31903",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/196306504": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランベルセントラルステージ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東海建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/109596",
+     "note": "2001年5月築・12階（マンションナビ「グランベルセントラルステージ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東海不動産管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/109596",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "太平パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/109596",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/231438570": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "御徒町グリーンプラザ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "松井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/34374",
+     "note": "1982年6月築・9階（マンションナビ「御徒町グリーンプラザ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "サマリヤ興産",
+     "source_url": "https://t23m-navi.jp/indexes/d/34374",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "アドバンスエヌケイ興産",
+     "source_url": "https://t23m-navi.jp/indexes/d/34374",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/231439079": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ラミアール御徒町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ラミアール御徒町」（東京都台東区台東４丁目３１－７、11階、管理会社 ユニオン・シティサービス・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/109578）と対応する可能性（推定・距離5m）。名前で確認できないため未登録"
+  },
+  "way/196314913": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "陽輪台みかみビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「陽輪台みかみビル」（東京都台東区台東２丁目６－６、8階、管理会社 合人社計画研究所・旧分譲主 ニッポー企画・施工 古久根建設、https://t23m-navi.jp/indexes/d/143988）と対応する可能性（推定・距離40m）。名前で確認できないため未登録"
+  },
+  "way/231416532": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ダイアパレス竹町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ダイアパレス竹町」（東京都台東区台東２丁目１９－７、9階、管理会社 東急コミュニティー・旧分譲主 ダイア建設・施工 多田建設、https://t23m-navi.jp/indexes/d/25976）と対応する可能性（推定・距離44m）。名前で確認できないため未登録"
+  },
+  "way/231439166": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ユーハイツ御徒町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大雄",
+     "source_url": "https://t23m-navi.jp/indexes/d/105085",
+     "note": "1982年8月築・5階（マンションナビ「ユーハイツ御徒町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大雄",
+     "source_url": "https://t23m-navi.jp/indexes/d/105085",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "クラシテ",
+     "source_url": "https://t23m-navi.jp/indexes/d/105085",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/231439903": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "property_manager"
+   ],
+   "name": "スターハイツ台東",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "山田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4197530",
+     "note": "1982年9月築・8階（マンションナビ「スターハイツ台東」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日星建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/4197530",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/231438443": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "藤和シティコープ御徒町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「藤和シティコープ御徒町」（東京都台東区台東３丁目１８－７、6階、管理会社 ファースト管理サービス・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/276932）と対応する可能性（推定・距離45m）。名前で確認できないため未登録"
+  },
+  "way/196306497": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "セントオフィス秋葉原",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "アドバンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/123740",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/196306436": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "日興パレス秋葉原",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "安藤・間",
+     "source_url": "https://t23m-navi.jp/indexes/d/24550",
+     "note": "1981年1月築・6階（マンションナビ「日興パレス秋葉原」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日本興和",
+     "source_url": "https://t23m-navi.jp/indexes/d/24550",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/490788907": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ロータリーパレス秋葉原",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ロータリーパレス秋葉原」（東京都台東区台東１丁目１２－１０、11階、管理会社 日本総合コミュニティー・旧分譲主 総和地所・施工 新日本建設、https://t23m-navi.jp/indexes/d/4273）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/1427328946": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クレイシア秋葉原",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クレイシア秋葉原」（東京都台東区浅草橋５丁目５－６、13階、管理会社 プロパティエージェント・旧分譲主 プロパティエージェント・施工 松井建設、https://t23m-navi.jp/indexes/d/4190298）と対応する可能性（推定・距離63m）。名前で確認できないため未登録"
+  },
+  "way/198193651": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "サンスターレ浅草橋",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/7273",
+     "note": "1999年3月築・9階（マンションナビ「サンスターレ浅草橋」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "横浜地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/7273",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "秀栄興産",
+     "source_url": "https://t23m-navi.jp/indexes/d/7273",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/438489370": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ディナスカーラ秋葉原",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ディナスカーラ秋葉原」（東京都台東区浅草橋５丁目１１－５、10階、管理会社 日本ハウズイング・旧分譲主 ダイナシティ・施工 西松建設、https://t23m-navi.jp/indexes/d/16414）と対応する可能性（推定・距離5m）。名前で確認できないため未登録"
+  },
+  "way/198109383": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "小島町永谷マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「小島町永谷マンション」（東京都台東区小島２丁目１８－１３、8階、管理会社 永谷建物管理・旧分譲主 永谷商事・施工 間組、https://t23m-navi.jp/indexes/d/7986）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/182134708": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ガラステーション蔵前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ガラステーション蔵前」（東京都台東区蔵前４丁目１４－１、12階、管理会社 エフ・ジェー・コミュニティ・旧分譲主 ＦＪネクスト・施工 馬淵建設、https://t23m-navi.jp/indexes/d/177983）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/197312871": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "蔵前アムフラット3",
+   "relations": [],
+   "memo": "位置と階数が近い物件「蔵前アムフラット3」（東京都台東区蔵前４丁目３７－７、10階、管理会社 プロスビルメンテ・旧分譲主 プロス住宅・施工 井上工業、https://t23m-navi.jp/indexes/d/11114）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/182134626": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ストーク蔵前M&amp;K",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ストーク蔵前M&amp;K」（東京都台東区蔵前４丁目１６－６、7階、管理会社 鈴与三和建物・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1102161）と対応する可能性（推定・距離47m）。名前で確認できないため未登録"
+  },
+  "way/1491189606": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "サンハイツ蔵前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンハイツ蔵前」（東京都台東区蔵前３丁目３ー４、8階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4198652）と対応する可能性（推定・距離65m）。名前で確認できないため未登録"
+  },
+  "way/228469500": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "サンハイツ三筋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンハイツ三筋」（東京都台東区三筋１丁目１０－８、8階、管理会社 サンスリービル管理センター・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/36549）と対応する可能性（推定・距離3m）。名前で確認できないため未登録"
+  },
+  "way/229544960": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ストークホリバハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ストークホリバハイツ」（東京都台東区三筋２丁目２１－２、5階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/121303）と対応する可能性（推定・距離60m）。名前で確認できないため未登録"
+  },
+  "way/1427678270": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ザ・パークハウス浅草橋タワーレジデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ザ・パークハウス浅草橋タワーレジデンス」（東京都台東区柳橋２丁目１－６、20階、管理会社 三菱地所コミュニティ・旧分譲主 三菱地所レジデンス・施工 熊谷組、https://t23m-navi.jp/indexes/d/1869654）と対応する可能性（推定・距離35m）。名前で確認できないため未登録"
+  },
+  "way/299387816": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "柳橋リバーサイドマンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/2981",
+     "note": "1978年10月築・10階（マンションナビ「柳橋リバーサイドマンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "永谷商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/2981",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "シービーケー",
+     "source_url": "https://t23m-navi.jp/indexes/d/2981",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1493622091": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ヴェルステージ南千住",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヴェルステージ南千住」（東京都台東区清川２丁目３６－１０、14階、管理会社 クレアスコミュニティー・旧分譲主 リビングクリエイト・施工 後藤組、https://t23m-navi.jp/indexes/d/4196396）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/1493902824": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "三の輪フラワーマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「三の輪フラワーマンション」（東京都台東区日本堤２丁目３１－２、8階、管理会社 サニーライフ・旧分譲主 長谷部産業・施工 長谷部建設、https://t23m-navi.jp/indexes/d/105038）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/1493901400": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "エルニシア三ノ輪",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エルニシア三ノ輪」（東京都台東区日本堤２丁目２４－２、8階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4203457）と対応する可能性（推定・距離4m）。名前で確認できないため未登録"
+  },
+  "way/235397361": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "三ノ輪アムフラット",
+   "relations": [],
+   "memo": "位置と階数が近い物件「三ノ輪アムフラット」（東京都台東区三ノ輪１丁目２６－１２、9階、管理会社 プロスビルメンテ・旧分譲主 不明・施工 三平建設、https://t23m-navi.jp/indexes/d/25372）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/759455850": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "レジェンド三ノ輪",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レジェンド三ノ輪」（東京都台東区三ノ輪１丁目１５－８、8階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/142982）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/230477026": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ノバ浅草",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ノバ浅草」（東京都台東区浅草４丁目２７－８、15階、管理会社 ユニオン・シティサービス・旧分譲主 ノバ・施工 栗本建設工業、https://t23m-navi.jp/indexes/d/105062）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/961041377": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "プレサンスジェネ浅草EAST",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プレサンスジェネ浅草EAST」（東京都台東区浅草４丁目３４－９、10階、管理会社 不明・旧分譲主 プレサンスコーポレーション・施工 菊地建設、https://t23m-navi.jp/indexes/d/4214142）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/230285469": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ディアハイム浅草",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ディアハイム浅草」（東京都台東区浅草３丁目１６－１、12階、管理会社 日本ハウズイング・旧分譲主 鹿島建設・施工 鹿島建設、https://t23m-navi.jp/indexes/d/143985）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/659461593": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "リビオレゾン浅草",
+   "relations": [],
+   "memo": "位置と階数が近い物件「リビオレゾン浅草」（東京都台東区浅草３丁目３７－５、14階、管理会社 日鉄興和不動産コミュニティ・旧分譲主 日鉄興和不動産・施工 山田建設、https://t23m-navi.jp/indexes/d/4211030）と対応する可能性（推定・距離35m）。名前で確認できないため未登録"
+  },
+  "way/841784639": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ヴェレーナ浅草",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本綜合地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/2782071",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和地所コミュニティライフ",
+     "source_url": "https://t23m-navi.jp/indexes/d/2782071",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/971651037": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ヴォーガコルテ浅草アジールコート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヴォーガコルテ浅草アジールコート」（東京都台東区浅草５丁目１８－２、13階、管理会社 ライフポート西洋・旧分譲主 PIM・施工 後藤組、https://t23m-navi.jp/indexes/d/4223738）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/230477290": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "キャッスル高井",
+   "relations": [],
+   "memo": "位置と階数が近い物件「キャッスル高井」（東京都台東区浅草４丁目２７－６、10階、管理会社 不明・旧分譲主 不明・施工 柴山建設、https://t23m-navi.jp/indexes/d/26325）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/1493103441": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "リライア浅草",
+   "relations": [],
+   "memo": "位置と階数が近い物件「リライア浅草」（東京都台東区浅草５丁目６４－５、11階、管理会社 日神管財・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1742870）と対応する可能性（推定・距離4m）。名前で確認できないため未登録"
+  },
+  "way/174248683": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "デュオスカーラ浅草国際通り",
+   "relations": [],
+   "memo": "位置と階数が近い物件「デュオスカーラ浅草国際通り」（東京都台東区浅草２丁目１３－７、11階、管理会社 日本ハウズイング・旧分譲主 ダイナシティ・施工 名工建設、https://t23m-navi.jp/indexes/d/11108）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/1493008185": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライオンズパレス浅草",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズパレス浅草」（東京都台東区浅草６丁目３６－１７、10階、管理会社 大京アステージ・旧分譲主 大京・施工 鉄建建設、https://t23m-navi.jp/indexes/d/11073）と対応する可能性（推定・距離47m）。名前で確認できないため未登録"
+  },
+  "way/230285545": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ルミネ浅草",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルミネ浅草」（東京都台東区浅草６丁目７－２、9階、管理会社 日本ハウズイング・旧分譲主 日栄興産・施工 錢高組、https://t23m-navi.jp/indexes/d/109590）と対応する可能性（推定・距離49m）。名前で確認できないため未登録"
+  },
+  "way/1494319656": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "浅草ハイム",
+   "relations": [],
+   "memo": "位置と階数が近い物件「浅草ハイム」（東京都台東区浅草４丁目３０－５、7階、管理会社 住商建物・旧分譲主 不明・施工 竹中工務店、https://t23m-navi.jp/indexes/d/10913）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/958611193": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ソルフィエスタ浅草",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ソルフィエスタ浅草」（東京都台東区浅草４丁目２１－８、13階、管理会社 エムズイースト・旧分譲主 杉本興業・施工 冨士工、https://t23m-navi.jp/indexes/d/18008）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/958611190": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "GSハイム浅草",
+   "relations": [],
+   "memo": "位置と階数が近い物件「GSハイム浅草」（東京都台東区浅草３丁目３７－６、6階、管理会社 辰栄興発・旧分譲主 大志・施工 不明、https://t23m-navi.jp/indexes/d/24581）と対応する可能性（推定・距離67m）。名前で確認できないため未登録"
+  },
+  "way/842145878": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "第6さくらコーポ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「第6さくらコーポ」（東京都台東区浅草５丁目５３－１、6階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/150878）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
+  },
+  "way/1493008211": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "リード浅草",
+   "relations": [],
+   "memo": "位置と階数が近い物件「リード浅草」（東京都台東区浅草５丁目３－１０、6階、管理会社 不明・旧分譲主 不明・施工 ハウデホーム、https://t23m-navi.jp/indexes/d/4221553）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/229399296": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "フォルスコート浅草隅田公園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フォルスコート浅草隅田公園」（東京都台東区花川戸２丁目２－２、14階、管理会社 日本ハウズイング・旧分譲主 洋伸不動産・施工 東洋建設、https://t23m-navi.jp/indexes/d/105047）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/230285429": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "デ・リード浅草言問橋",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/113714",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/543774955": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "花川戸サニーマンション",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/124883",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/779250038": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "第1サンライズ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「第1サンライズ」（東京都台東区花川戸２丁目１５－６、8階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/138234）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/229399196": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "リバビュー・コート浅草",
+   "relations": [],
+   "memo": "位置と階数が近い物件「リバビュー・コート浅草」（東京都台東区花川戸１丁目２－１１、11階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4215685）と対応する可能性（推定・距離48m）。名前で確認できないため未登録"
+  },
+  "way/229756187": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "駒形茜日伸ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「駒形茜日伸ハイツ」（東京都台東区駒形１丁目１２－１０、11階、管理会社 合人社計画研究所・旧分譲主 不明・施工 多田建設、https://t23m-navi.jp/indexes/d/29447）と対応する可能性（推定・距離69m）。名前で確認できないため未登録"
   }
  }
 }
