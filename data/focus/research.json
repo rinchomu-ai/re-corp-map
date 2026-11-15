@@ -1210,7 +1210,7 @@
    ]
   },
   "way/740991257": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "パークコート渋谷ザ・タワー",
    "relations": [
@@ -1225,6 +1225,12 @@
      "company": "東急建設",
      "source_url": "https://www.livable.co.jp/mansion/library/0000809197/",
      "note": "設計は日本設計"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4209922",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -1519,7 +1525,7 @@
    ]
   },
   "way/96368982": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "青山パークタワー",
    "relations": [
@@ -1546,6 +1552,18 @@
      "company": "東急建設",
      "source_url": "https://www.livable.co.jp/mansion/library/000000045586/",
      "note": "共同施工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/624",
+     "note": "2003年3月築・34階（マンションナビ「青山パークタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/624",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -1826,7 +1844,7 @@
    ]
   },
   "way/1385351879": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "ザ・パークハウス渋谷美竹",
    "relations": [
@@ -1835,11 +1853,23 @@
      "company": "清水建設",
      "source_url": "https://www.livable.co.jp/mansion/library/0000074989/",
      "note": "分譲は三菱地所レジデンス（定期借地権）"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/1880417",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1880417",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
   "way/138594103": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "テラス渋谷美竹",
    "relations": [
@@ -1854,6 +1884,18 @@
      "company": "熊谷組",
      "source_url": "https://www.land-create.co.jp/mansion_guide/detail.php?id=15309",
      "note": ""
+    },
+    {
+     "role": "developer",
+     "company": "新日鉄都市開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/1332697",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日鉄興和不動産コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1332697",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -3448,8 +3490,10 @@
    ]
   },
   "way/136394059": {
-   "checked_at": "2026-11-08",
-   "unknown": [],
+   "checked_at": "2026-11-14",
+   "unknown": [
+    "property_manager"
+   ],
    "name": "ピアース渋谷WEST",
    "relations": [
     {
@@ -3511,7 +3555,7 @@
    ]
   },
   "way/491722174": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "宮益坂ビルディング",
    "relations": [
@@ -3526,6 +3570,12 @@
      "company": "旭化成不動産レジデンス",
      "source_url": "https://www.asahi-kasei.co.jp/j-koho/press/20230411-02/index/",
      "note": "建替え支援・分譲"
+    },
+    {
+     "role": "property_manager",
+     "company": "旭化成不動産コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4209755",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -3578,7 +3628,7 @@
    ]
   },
   "way/138594093": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "プレミスト渋谷宮益坂",
    "relations": [
@@ -3593,6 +3643,12 @@
      "company": "大和ハウス工業",
      "source_url": "https://www.daikyo-anabuki.co.jp/building/TO00095630",
      "note": "分譲時の売主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/2428846",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -4108,7 +4164,7 @@
    ]
   },
   "way/209331939": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "フェニックス西参道タワー",
    "relations": [
@@ -4123,6 +4179,12 @@
      "company": "トーシンパートナーズ",
      "source_url": "https://www.livable.co.jp/mansion/library/000000074544/",
      "note": "事業主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ＬＥＮＺ ＤＸ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4195793",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -4519,7 +4581,7 @@
    ]
   },
   "way/153149924": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "パークホームズ初台ザレジデンス",
    "relations": [
@@ -4528,6 +4590,18 @@
      "company": "西松建設",
      "source_url": "https://www.31mansion.com/parkhomes_hatsudai_the_residence/mansion/outline/",
      "note": "三井不動産レジデンシャルの物件概要"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211080",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211080",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -4717,7 +4791,7 @@
    ]
   },
   "way/164420144": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "パレ・ソレイユ西新宿",
    "relations": [
@@ -4726,6 +4800,18 @@
      "company": "若築建設",
      "source_url": "https://www.daikyo-anabuki.co.jp/building/TO00049966",
      "note": "事業主も若築建設・パートナーズ21"
+    },
+    {
+     "role": "developer",
+     "company": "アセット・パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/17466",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ロイヤル・ビル管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/17466",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -5413,7 +5499,7 @@
    ]
   },
   "way/153182188": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "グランスイート代々木",
    "relations": [
@@ -5422,6 +5508,18 @@
      "company": "前田建設工業",
      "source_url": "https://mansion.odakyu-chukai.com/mansion/19194.html",
      "note": "設計施工。2006年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "丸紅",
+     "source_url": "https://t23m-navi.jp/indexes/d/18534",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/18534",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -7909,7 +8007,7 @@
    "memo": "再調査（2026-11-09）：「レジーナエビス 施工会社」で検索したが確認できず"
   },
   "way/136587667": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "ノア道玄坂",
    "relations": [
@@ -7918,6 +8016,18 @@
      "company": "大日本土木",
      "source_url": "https://www.kencorp.co.jp/housing/properties/102161/",
      "note": "1979年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "日本保証マンション",
+     "source_url": "https://t23m-navi.jp/indexes/d/3282",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "合人社計画研究所",
+     "source_url": "https://t23m-navi.jp/indexes/d/3282",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -7941,7 +8051,7 @@
    ]
   },
   "way/1528064874": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "ノア渋谷",
    "relations": [
@@ -7956,11 +8066,35 @@
      "company": "日本保証マンション",
      "source_url": "https://www.daikyo-anabuki.co.jp/building/TO00047272",
      "note": "分譲時の売主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ジョイ・コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/608",
+     "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "日本国土開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/29301",
+     "note": "1980年3月築・12階（マンションナビ「ノア渋谷パート2」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ダイヤ産業",
+     "source_url": "https://t23m-navi.jp/indexes/d/29301",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/29301",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
   "way/138917074": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "神宮前コーポラス",
    "relations": [
@@ -7975,6 +8109,12 @@
      "company": "日本開発",
      "source_url": "https://ebisu-sales.com/mansion/%E5%A3%B2%E8%B2%B7/7032/",
      "note": "分譲時の売主"
+    },
+    {
+     "role": "property_manager",
+     "company": "自主管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/12597",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -7987,7 +8127,7 @@
    "relations": []
   },
   "way/136570571": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "マイキャッスル渋谷JP",
    "relations": [
@@ -8002,6 +8142,12 @@
      "company": "山田建設",
      "source_url": "https://ebisu-sales.com/mansion/%E5%A3%B2%E8%B2%B7/207/",
      "note": "分譲時の売主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/757",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -8088,7 +8234,7 @@
    ]
   },
   "way/1553605176": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "ガーラ・アヴェニュー渋谷",
    "relations": [
@@ -8097,11 +8243,29 @@
      "company": "大旺新洋",
      "source_url": "https://www.livable.co.jp/mansion/library/000000073023/",
      "note": "分譲はエフ・ジェー・ネクスト"
+    },
+    {
+     "role": "general_contractor",
+     "company": "王旺新洋",
+     "source_url": "https://t23m-navi.jp/indexes/d/4194583",
+     "note": "2013年6月築・11階（マンションナビ「ガーラアヴェニュー渋谷」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "エフジェーネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/4194583",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "エフ・ジェー・コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4194583",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
   "way/138671945": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "青山セブンハイツ",
    "relations": [
@@ -8116,6 +8280,12 @@
      "company": "有楽土地",
      "source_url": "https://www.athome.co.jp/bldg-library/tokyo/shibuya/14149/",
      "note": "施主（現 大成有楽不動産）"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京互光",
+     "source_url": "https://t23m-navi.jp/indexes/d/7347",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -8770,7 +8940,7 @@
    "memo": "再調査（2026-11-09）：「ドミール北新宿 施工会社」で検索。施工会社は掲載なし"
   },
   "way/844536693": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "中野坂上マンション",
    "relations": [
@@ -8779,6 +8949,24 @@
      "company": "國分建設",
      "source_url": "https://suumo.jp/library/tf_13/sc_13113/to_1001172684/",
      "note": "渋谷区本町3丁目の物件"
+    },
+    {
+     "role": "general_contractor",
+     "company": "国分建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/6874",
+     "note": "1970年1月築・11階（マンションナビ「中野坂上マンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "国分産業",
+     "source_url": "https://t23m-navi.jp/indexes/d/6874",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "秀栄興産",
+     "source_url": "https://t23m-navi.jp/indexes/d/6874",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -9086,15 +9274,16 @@
    "memo": "再調査（2026-11-09）：「SNT渋谷ビル 所有」で検索したが確認できず"
   },
   "way/141478773": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "property_manager"
    ],
    "name": "レジディア代官山",
    "relations": []
   },
   "way/138910916": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "セントラル渋谷246",
    "relations": [
@@ -9103,6 +9292,12 @@
      "company": "辰建設",
      "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0036856/",
      "note": "1984年竣工"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/21073",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -9159,7 +9354,7 @@
    "memo": "地図の名前が「VORT渋谷」のみで、VORT渋谷east／eastⅡのどれか特定できず"
   },
   "way/138671613": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "スタープラザ青山",
    "relations": [
@@ -9168,11 +9363,23 @@
      "company": "西松建設",
      "source_url": "https://www.homes.co.jp/archive/b-20130132/",
      "note": "1987年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "日星建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/2954",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/2954",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
   "way/138594115": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "グローリア宮益坂",
    "relations": [
@@ -9181,6 +9388,24 @@
      "company": "真柄建設",
      "source_url": "https://www.livable.co.jp/mansion/library/000000101166/",
      "note": "1983年竣工。分譲は初穂"
+    },
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://t23m-navi.jp/indexes/d/19877",
+     "note": "1985年9月築・12階（マンションナビ「グローリア宮益坂3」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "グローリア初穂",
+     "source_url": "https://t23m-navi.jp/indexes/d/19877",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/19877",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -9772,7 +9997,7 @@
    "memo": "再調査（2026-11-09）：「ジュール渋谷 施工」（設計は浅井謙建築研究所。施工の記載なし）で検索したが確認できず"
   },
   "way/138594064": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "宮益坂STビル",
    "relations": [
@@ -9781,6 +10006,12 @@
      "company": "東急建設",
      "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/543466/",
      "note": "1984年竣工。分譲は昭和地所"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/34948",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -9851,7 +10082,7 @@
    "memo": "同じ住所に大幸建設の東京支店がある（施工の裏付けはなし）。再調査（2026-11-09）：「大幸第二ビル 渋谷 施工 大幸建設」（大幸建設の沿革にある1980年の大幸第2ビルとは築年が違う）で検索したが確認できず"
   },
   "way/138910963": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-14",
    "unknown": [],
    "name": "青山台ビル",
    "relations": [
@@ -9860,6 +10091,12 @@
      "company": "辰村組",
      "source_url": "https://mansion-market.com/mansions/detail/14271",
      "note": "1970年竣工。分譲は浅妻呉服店"
+    },
+    {
+     "role": "property_manager",
+     "company": "エード",
+     "source_url": "https://t23m-navi.jp/indexes/d/133894",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -25013,6 +25250,2869 @@
    "name": "アルテシモリブラ",
    "relations": [],
    "memo": "位置と階数が近い物件「アルテシモリブラ」（東京都新宿区箪笥町29-1、11階、管理会社 不明・旧分譲主 グローバル・リンク・マネジメント・施工 立花建設、https://t23m-navi.jp/indexes/d/4217117）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/1557374140": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "幡ヶ谷ハウス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/104840",
+     "note": "1976年7月築・7階（マンションナビ「幡ヶ谷ハウス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/104840",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "住友不動産建物サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/104840",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1557374169": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "幡ヶ谷ハイムグランシス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「幡ヶ谷ハイムグランシス」（東京都渋谷区幡ヶ谷３丁目３１－１０、13階、管理会社 住商建物・旧分譲主 住友商事・施工 西松建設、https://t23m-navi.jp/indexes/d/16731）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/164597765": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "アルム幡ヶ谷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://t23m-navi.jp/indexes/d/7598",
+     "note": "1982年9月築・11階（マンションナビ「アルム幡ヶ谷」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "安藤商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/7598",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/7598",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1557374185": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ライオンズガーデン幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズガーデン幡ヶ谷」（東京都渋谷区幡ヶ谷３丁目５５－１、7階、管理会社 大京アステージ・旧分譲主 大京・施工 東海興業、https://t23m-navi.jp/indexes/d/12628）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/1495798847": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "グランドメゾン幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランドメゾン幡ヶ谷」（東京都渋谷区幡ヶ谷３丁目２０－２、6階、管理会社 東急コミュニティー・旧分譲主 積水ハウス・施工 清水建設、https://t23m-navi.jp/indexes/d/12569）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/1557373723": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ザ・パークハウス渋谷笹塚",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ザ・パークハウス渋谷笹塚」（東京都渋谷区幡ヶ谷３丁目３７ー１８、13階、管理会社 三菱地所コミュニティ・旧分譲主 三菱地所レジデンス・施工 東亜建設工業、https://t23m-navi.jp/indexes/d/4205512）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/1557373491": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ロムルスコート幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ロムルスコート幡ヶ谷」（東京都渋谷区幡ヶ谷３丁目３３－１、7階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 日鉄ライフ・施工 鹿島建設、https://t23m-navi.jp/indexes/d/18592）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/201892830": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ガーデンホーム笹塚",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ガーデンホーム笹塚」（東京都渋谷区幡ヶ谷３丁目７６－５、8階、管理会社 東京ディフェンス・旧分譲主 マツヤハウジング・施工 冨士工、https://t23m-navi.jp/indexes/d/8950）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/1530082587": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "フィールT幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フィールT幡ヶ谷」（東京都渋谷区幡ヶ谷１丁目３２－５、7階、管理会社 長谷工コミュニティ・旧分譲主 ジョイント・コーポレーション・施工 熊谷組、https://t23m-navi.jp/indexes/d/22561）と対応する可能性（推定・距離29m）。名前で確認できないため未登録"
+  },
+  "way/164591095": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "カーサ幡ヶ谷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "中野組",
+     "source_url": "https://t23m-navi.jp/indexes/d/12709",
+     "note": "1975年5月築・8階（マンションナビ「カーサ幡ヶ谷」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "中野組",
+     "source_url": "https://t23m-navi.jp/indexes/d/12709",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本管財住宅管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/12709",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/164591115": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "キャッスルマンション幡ヶ谷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "木田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/22871",
+     "note": "1983年10月築・10階（マンションナビ「キャッスルマンション幡ヶ谷」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "田園信販",
+     "source_url": "https://t23m-navi.jp/indexes/d/22871",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/22871",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/164597784": {
+   "checked_at": "2026-11-14",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "シャトレ-幡ヶ谷第2",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "サンユービルコンサルタンツ",
+     "source_url": "https://t23m-navi.jp/indexes/d/22543",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/202401946": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ライオンズヴィアーレ幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズヴィアーレ幡ヶ谷」（東京都渋谷区幡ヶ谷３丁目３１－３、8階、管理会社 大京アステージ・旧分譲主 大京・施工 大末建設、https://t23m-navi.jp/indexes/d/12627）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/202401851": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "イニシアクラウド渋谷笹塚",
+   "relations": [],
+   "memo": "位置と階数が近い物件「イニシアクラウド渋谷笹塚」（東京都渋谷区幡ヶ谷３丁目７２ー５、5階、管理会社 大和ライフネクスト・旧分譲主 不明・施工 大豊建設、https://t23m-navi.jp/indexes/d/4206441）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/1560809903": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "幡ヶ谷コーエイマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「幡ヶ谷コーエイマンション」（東京都渋谷区幡ヶ谷１丁目６－５、10階、管理会社 ユニオン・シティサービス・旧分譲主 不明・施工 小松建設工業、https://t23m-navi.jp/indexes/d/11243）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/202402095": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ガーデンホーム幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ガーデンホーム幡ヶ谷」（東京都渋谷区幡ヶ谷３丁目７３－５、5階、管理会社 クラシテ・旧分譲主 マツヤハウジング・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/19662）と対応する可能性（推定・距離50m）。名前で確認できないため未登録"
+  },
+  "way/1540727430": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "シンシア幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シンシア幡ヶ谷」（東京都渋谷区幡ヶ谷２丁目１６－２、7階、管理会社 エレマックス・旧分譲主 フレッグインターナショナル・施工 石黒建設、https://t23m-navi.jp/indexes/d/106005）と対応する可能性（推定・距離66m）。名前で確認できないため未登録"
+  },
+  "way/202402114": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "コーポラス幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コーポラス幡ヶ谷」（東京都渋谷区幡ヶ谷２丁目５６－１、8階、管理会社 サニーライフ・旧分譲主 不明・施工 不二建設、https://t23m-navi.jp/indexes/d/12591）と対応する可能性（推定・距離68m）。名前で確認できないため未登録"
+  },
+  "way/164597768": {
+   "checked_at": "2026-11-14",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "京王幡ヶ谷マンション",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "メイプルリビングサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/8128",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/164597773": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "幡ヶ谷ダイヤモンドマンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "村本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/12683",
+     "note": "1983年4月築・10階（マンションナビ「幡ヶ谷ダイヤモンドマンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "ファシリティパートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/12683",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1542823723": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "日神デュオステージ幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「日神デュオステージ幡ヶ谷」（東京都渋谷区幡ヶ谷３丁目２２－３、8階、管理会社 日神管財・旧分譲主 日神不動産・施工 小原建設、https://t23m-navi.jp/indexes/d/77730）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/1542822717": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "パールハイツ幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パールハイツ幡ヶ谷」（東京都渋谷区幡ヶ谷３丁目５－１、8階、管理会社 自主管理・旧分譲主 不明・施工 真柄建設、https://t23m-navi.jp/indexes/d/108400）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+  },
+  "way/1557374434": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ズーム渋谷笹塚",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ズーム渋谷笹塚」（東京都渋谷区幡ヶ谷３丁目３７－１６、14階、管理会社 ＬＥＮＺ ＤＸ・旧分譲主 トーシンパートナーズ・施工 後藤組、https://t23m-navi.jp/indexes/d/4214852）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/215220000": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "パラスト幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パラスト幡ヶ谷」（東京都渋谷区幡ヶ谷２丁目２６－３、7階、管理会社 大賀不動産・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/28894）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/1540727136": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "メインステージ幡ヶ谷駅前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メインステージ幡ヶ谷駅前」（東京都渋谷区幡ヶ谷２丁目１９－１８、4階、管理会社 クレアスコミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/198573）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/1540707532": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "光シャンブル笹塚",
+   "relations": [],
+   "memo": "位置と階数が近い物件「光シャンブル笹塚」（東京都渋谷区幡ヶ谷１丁目１１－１３、5階、管理会社 ファシリティパートナーズ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/460816）と対応する可能性（推定・距離47m）。名前で確認できないため未登録"
+  },
+  "way/1542821723": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ペンギン幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ペンギン幡ヶ谷」（東京都渋谷区幡ヶ谷３丁目９－３、4階、管理会社 ユニオン・シティサービス・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/22526）と対応する可能性（推定・距離47m）。名前で確認できないため未登録"
+  },
+  "way/164597769": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "メビウス渋谷幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メビウス渋谷幡ヶ谷」（東京都渋谷区幡ヶ谷２丁目２１－３、10階、管理会社 グローバル・リンク・マネジメント・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/2095146）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/202401784": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "サンピア幡ヶ谷公園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンピア幡ヶ谷公園」（東京都渋谷区幡ヶ谷３丁目３９－１１、5階、管理会社 ニチビルコミュニティ・旧分譲主 三明・施工 三井建設、https://t23m-navi.jp/indexes/d/25358）と対応する可能性（推定・距離40m）。名前で確認できないため未登録"
+  },
+  "way/1540707714": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "プレールドゥーク渋谷幡ヶ谷II",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プレールドゥーク渋谷幡ヶ谷II」（東京都渋谷区幡ヶ谷１丁目２３ー１６、4階、管理会社 キノシタコミュニティ・旧分譲主 木下不動産・施工 第一ヒューテック、https://t23m-navi.jp/indexes/d/4203728）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+  },
+  "way/1542824181": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "シーズリカルド幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シーズリカルド幡ヶ谷」（東京都渋谷区幡ヶ谷３丁目２３ー４、4階、管理会社 日本ハウズイング・旧分譲主 シーズクリエイト・施工 清水建設、https://t23m-navi.jp/indexes/d/4202083）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+  },
+  "way/1540726758": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "レジデンシャルスター幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レジデンシャルスター幡ヶ谷」（東京都渋谷区幡ヶ谷２丁目２５ー１、10階、管理会社 国土管理・旧分譲主 東京レジデンシャル不動産・施工 佐田建設、https://t23m-navi.jp/indexes/d/4199897）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/1557373506": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ダイアパレス高橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ダイアパレス高橋」（東京都渋谷区幡ヶ谷３丁目３７－１１、6階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/38253）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/1542823702": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ルーブル幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルーブル幡ヶ谷」（東京都渋谷区幡ヶ谷３丁目２３－１４、5階、管理会社 TFDコミュニティ・旧分譲主 ＴＦＤコーポレーション・施工 本間組、https://t23m-navi.jp/indexes/d/10543）と対応する可能性（推定・距離53m）。名前で確認できないため未登録"
+  },
+  "way/1542821719": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "協和マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「協和マンション」（東京都渋谷区幡ヶ谷３丁目１０－３、6階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/132039）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/1542828047": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "メゾンドルウィール",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メゾンドルウィール」（東京都渋谷区幡ヶ谷３丁目６２－１、4階、管理会社 マイムコミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/152254）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/1557731621": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "パークタワー渋谷本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークタワー渋谷本町」（東京都渋谷区本町３丁目１－４、21階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産レジデンシャル・施工 三井住友建設、https://t23m-navi.jp/indexes/d/1819571）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/202054540": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ザ・パークワンズ渋谷本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ザ・パークワンズ渋谷本町」（東京都渋谷区本町３丁目４９ー１７、13階、管理会社 三菱地所コミュニティ・旧分譲主 三菱地所レジデンス・施工 イチケン、https://t23m-navi.jp/indexes/d/4207144）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+  },
+  "way/1557730861": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "プラウド渋谷本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プラウド渋谷本町」（東京都渋谷区本町３丁目５１ー１７、13階、管理会社 野村不動産パートナーズ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4208287）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/1557730841": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "渋谷本町マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「渋谷本町マンション」（東京都渋谷区本町２丁目３－１、11階、管理会社 自主管理・旧分譲主 東京労働者住宅協会・施工 大日本土木、https://t23m-navi.jp/indexes/d/1530）と対応する可能性（推定・距離35m）。名前で確認できないため未登録"
+  },
+  "way/202054493": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "初台中央マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「初台中央マンション」（東京都渋谷区本町３丁目５２－５、13階、管理会社 自主管理・旧分譲主 ヂョルダン商事・施工 藤田組、https://t23m-navi.jp/indexes/d/108136）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/1557731674": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ディオレ西新宿",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ディオレ西新宿」（東京都渋谷区本町３丁目３１－３、15階、管理会社 ホームライフ管理・旧分譲主 ビケンテクノ・施工 前田建設工業、https://t23m-navi.jp/indexes/d/18543）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/1542820526": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ライオンズマンション渋谷本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション渋谷本町」（東京都渋谷区本町５丁目３８－１０、5階、管理会社 大京アステージ・旧分譲主 大京・施工 新建設、https://t23m-navi.jp/indexes/d/18590）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+  },
+  "way/753342132": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "パークアベニュー新宿西",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークアベニュー新宿西」（東京都渋谷区本町４丁目１１－１、5階、管理会社 東急コミュニティー・旧分譲主 旭化成工業・施工 三井建設、https://t23m-navi.jp/indexes/d/8576）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+  },
+  "way/1542816433": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ピアース初台センティア",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ピアース初台センティア」（東京都渋谷区本町１丁目１２ー４、15階、管理会社 モリモトクオリティ・旧分譲主 モリモト・施工 大旺新洋、https://t23m-navi.jp/indexes/d/4189864）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/851688848": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "アクサス西新宿アジールコート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "多田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193811",
+     "note": "2014年4月築・7階（マンションナビ「アクサス西新宿アジールコート」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "アーバネットコーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193811",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "アセットコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193811",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1542816437": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "エクセリア代々木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクセリア代々木」（東京都渋谷区本町１丁目１６－２、11階、管理会社 クラシテ・旧分譲主 シンアイ・施工 田中建設、https://t23m-navi.jp/indexes/d/18603）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/753435298": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "初台ハイホーム",
+   "relations": [],
+   "memo": "位置と階数が近い物件「初台ハイホーム」（東京都渋谷区本町４丁目４－７、8階、管理会社 穴吹ハウジングサービス・旧分譲主 角栄建設・施工 鉄建建設、https://t23m-navi.jp/indexes/d/12624）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/164419937": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "スカーラ西新宿シティプラザ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「スカーラ西新宿シティプラザ」（東京都渋谷区本町３丁目３８－１、13階、管理会社 日本ハウズイング・旧分譲主 ダイナシティ・施工 植木組、https://t23m-navi.jp/indexes/d/14730）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/1539704089": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "プレールドゥーク渋谷初台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プレールドゥーク渋谷初台」（東京都渋谷区本町１丁目５４－１、12階、管理会社 キノシタコミュニティ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1728573）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/202054587": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "藤和シティホームズ初台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「藤和シティホームズ初台」（東京都渋谷区本町４丁目１－１６、6階、管理会社 三菱地所コミュニティ・旧分譲主 不明・施工 大日本土木、https://t23m-navi.jp/indexes/d/22531）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/1540734027": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ステージファースト幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ステージファースト幡ヶ谷」（東京都渋谷区本町６丁目２２－７、6階、管理会社 日本ハウズイング・旧分譲主 明和住販・施工 佐藤工業、https://t23m-navi.jp/indexes/d/36552）と対応する可能性（推定・距離4m）。名前で確認できないため未登録"
+  },
+  "way/1542819034": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ビューパレー新宿新都心",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ビューパレー新宿新都心」（東京都渋谷区本町５丁目４２－１１、6階、管理会社 京阪カインド・旧分譲主 木下工務店・施工 熊谷組、https://t23m-navi.jp/indexes/d/27847）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/201879583": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "クレアシオン渋谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クレアシオン渋谷」（東京都渋谷区本町４丁目１３－９、10階、管理会社 ユニオン・シティサービス・旧分譲主 日本フェルテ・施工 白木建設工業、https://t23m-navi.jp/indexes/d/36786）と対応する可能性（推定・距離3m）。名前で確認できないため未登録"
+  },
+  "way/1540732206": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ルーブル渋谷初台2番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルーブル渋谷初台2番館」（東京都渋谷区本町６丁目４－２、7階、管理会社 TFDコミュニティ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/240158）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/1540732177": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ルーブル渋谷初台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルーブル渋谷初台」（東京都渋谷区本町６丁目１－２、5階、管理会社 TFDコミュニティ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/428171）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/164420060": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "エクセルシオール西新宿",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクセルシオール西新宿」（東京都渋谷区本町３丁目３９－１２、13階、管理会社 ハリマビステム・旧分譲主 平和地所・施工 不明、https://t23m-navi.jp/indexes/d/18538）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/1540731055": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ロアール渋谷本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ロアール渋谷本町」（東京都渋谷区本町２丁目１２－７、4階、管理会社 シイ･アイ･シー・旧分譲主 真和エンタープライズ・施工 合田工務店、https://t23m-navi.jp/indexes/d/4194617）と対応する可能性（推定・距離55m）。名前で確認できないため未登録"
+  },
+  "way/201879542": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ウエリス渋谷本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ウエリス渋谷本町」（東京都渋谷区本町４丁目４９－１０、12階、管理会社 NTTアーバンバリューサポート・旧分譲主 ＮＴＴ都市開発・施工 アイサワ工業、https://t23m-navi.jp/indexes/d/4199655）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/1546005127": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ジェイシティ渋谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ジェイシティ渋谷」（東京都渋谷区本町５丁目２６－５、5階、管理会社 合人社計画研究所・旧分譲主 日本プレスト・施工 冨士工、https://t23m-navi.jp/indexes/d/2659）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/1557732108": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ライオンズシティ渋谷本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズシティ渋谷本町」（東京都渋谷区本町５丁目２６－２、7階、管理会社 大京アステージ・旧分譲主 大京・施工 木内建設、https://t23m-navi.jp/indexes/d/17280）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/1559031575": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "サンシャインコーポベル初台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンシャインコーポベル初台」（東京都渋谷区本町１丁目３９－１、4階、管理会社 自主管理・旧分譲主 ベル興産・施工 田中建設、https://t23m-navi.jp/indexes/d/2636）と対応する可能性（推定・距離42m）。名前で確認できないため未登録"
+  },
+  "way/868174501": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "セントヒルズ清水橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「セントヒルズ清水橋」（東京都渋谷区本町３丁目４５－１１、5階、管理会社 アドバンス・旧分譲主 香陵商事・施工 島藤建設工業、https://t23m-navi.jp/indexes/d/132716）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/1542819436": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "渋谷ゴールデンマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「渋谷ゴールデンマンション」（東京都渋谷区本町５丁目３４－１１、4階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4207690）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
+  },
+  "way/1540735172": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "メゾンドタンブール",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メゾンドタンブール」（東京都渋谷区本町５丁目８－１４、4階、管理会社 マイムコミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/8968）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/202054389": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "パークウェル渋谷本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークウェル渋谷本町」（東京都渋谷区本町３丁目４－３、6階、管理会社 合人社計画研究所・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/143934）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/1559030796": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ロイヤルパレス初台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ロイヤルパレス初台」（東京都渋谷区本町１丁目１８－７、10階、管理会社 日本ハウズイング・旧分譲主 日商ハーモニー・施工 堀松建設工業、https://t23m-navi.jp/indexes/d/22576）と対応する可能性（推定・距離64m）。名前で確認できないため未登録"
+  },
+  "way/1557731063": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ジェノヴィア渋谷本町グリーンヴェール",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ジェノヴィア渋谷本町グリーンヴェール」（東京都渋谷区本町４丁目２３－１、5階、管理会社 グッドコム・旧分譲主 グッドコムアセット・施工 松下産業、https://t23m-navi.jp/indexes/d/4195554）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/1557731892": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ダイホープラザ幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ダイホープラザ幡ヶ谷」（東京都渋谷区本町５丁目４２－１６、7階、管理会社 ユニオン・シティサービス・旧分譲主 大芳建設・施工 不明、https://t23m-navi.jp/indexes/d/107854）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/1557730910": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "パークレーン渋谷本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークレーン渋谷本町」（東京都渋谷区本町４丁目８－１３、9階、管理会社 大松アセットマネジメント・旧分譲主 ベルフラッツ・施工 第一ヒューテック、https://t23m-navi.jp/indexes/d/688）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/201879530": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "グリーンキャピタル西新宿",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グリーンキャピタル西新宿」（東京都渋谷区本町３丁目４１－１２、8階、管理会社 ウィッツコミュニティ・旧分譲主 力建・施工 力建、https://t23m-navi.jp/indexes/d/24612）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/1540734229": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "日興パレス渋谷パート3",
+   "relations": [],
+   "memo": "位置と階数が近い物件「日興パレス渋谷パート3」（東京都渋谷区本町６丁目１５－４、4階、管理会社 ウイングホーム・旧分譲主 不明・施工 佐工不動産、https://t23m-navi.jp/indexes/d/239854）と対応する可能性（推定・距離28m）。名前で確認できないため未登録"
+  },
+  "way/164420154": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "アイディコート新宿西ディアナ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アイディコート新宿西ディアナ」（東京都渋谷区本町３丁目４１－１６、12階、管理会社 テス・旧分譲主 飯田建設工業・施工 安藤・間、https://t23m-navi.jp/indexes/d/968188）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/201879473": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "アイディーコート新宿西アルテ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アイディーコート新宿西アルテ」（東京都渋谷区本町３丁目３８－３、12階、管理会社 あなぶきホームライフ・旧分譲主 飯田建設工業・施工 安藤・間、https://t23m-navi.jp/indexes/d/19719）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/201879528": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ルリオン渋谷本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルリオン渋谷本町」（東京都渋谷区本町３丁目３７ー４、11階、管理会社 インヴァランス・旧分譲主 バンズインベストマネジメント・施工 古里建設工業、https://t23m-navi.jp/indexes/d/4203601）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/1542818610": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "デュフレ渋谷本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「デュフレ渋谷本町」（東京都渋谷区本町６丁目８ー６、5階、管理会社 レーベンコミュニティ・旧分譲主 サジェスト・施工 大勝、https://t23m-navi.jp/indexes/d/4203841）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/1540732024": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "菱和パレス渋谷本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「菱和パレス渋谷本町」（東京都渋谷区本町２丁目１８－１４、6階、管理会社 クレアスコミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/24630）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/1539704293": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ルーブル西新宿",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルーブル西新宿」（東京都渋谷区本町４丁目３７－７、4階、管理会社 TFDコミュニティ・旧分譲主 翠光円ハウス・施工 鈴木組、https://t23m-navi.jp/indexes/d/130345）と対応する可能性（推定・距離42m）。名前で確認できないため未登録"
+  },
+  "way/201879556": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "第2三喜マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「第2三喜マンション」（東京都渋谷区本町３丁目３６−６、4階、管理会社 サニーライフ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4195377）と対応する可能性（推定・距離70m）。名前で確認できないため未登録"
+  },
+  "way/1530083100": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "第2マスコビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「第2マスコビル」（東京都渋谷区本町４丁目４１－１５、5階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/107900）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/1540732063": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "幡ケ谷マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「幡ケ谷マンション」（東京都渋谷区本町２丁目１６－７、5階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4210563）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/1542813776": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ガーラ笹塚駅前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ガーラ笹塚駅前」（東京都渋谷区笹塚２丁目１８－２、14階、管理会社 日本ハウズイング・旧分譲主 エフ・ジェー・ネクスト・施工 淺沼組、https://t23m-navi.jp/indexes/d/19316）と対応する可能性（推定・距離58m）。名前で確認できないため未登録"
+  },
+  "way/787160590": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "アクサス渋谷笹塚",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アクサス渋谷笹塚」（東京都渋谷区笹塚３丁目３６－２１、6階、管理会社 アセットコミュニティ・旧分譲主 アセットリード・施工 日広建設、https://t23m-navi.jp/indexes/d/4222029）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/1542812634": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "プロスペアー笹塚",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プロスペアー笹塚」（東京都渋谷区笹塚１丁目６２－１６、8階、管理会社 大京アステージ・旧分譲主 国栄建設・施工 福田組、https://t23m-navi.jp/indexes/d/24699）と対応する可能性（推定・距離45m）。名前で確認できないため未登録"
+  },
+  "way/787098355": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ユースフル笹塚NO2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ユースフル笹塚NO2」（東京都渋谷区笹塚３丁目２１－４、5階、管理会社 大我管理センター・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/11292）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/1542812635": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "笹塚シティハウス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「笹塚シティハウス」（東京都渋谷区笹塚１丁目４１－６、6階、管理会社 住友不動産建物サービス・旧分譲主 住友不動産・施工 新井組、https://t23m-navi.jp/indexes/d/17362）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+  },
+  "way/215385312": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "プレミアムキューブ笹塚",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "合田工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/142946",
+     "note": "2011年9月築・9階（マンションナビ「プレミアムキューブ笹塚」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ヴェリタス・インベストメント",
+     "source_url": "https://t23m-navi.jp/indexes/d/142946",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ヴェリタス・インベストメント",
+     "source_url": "https://t23m-navi.jp/indexes/d/142946",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1557374145": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "笹塚富士マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「笹塚富士マンション」（東京都渋谷区笹塚３丁目２－１４、7階、管理会社 大成有楽不動産・旧分譲主 不明・施工 林建設興業、https://t23m-navi.jp/indexes/d/2635）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/1539693905": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ホームズ笹塚",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ホームズ笹塚」（東京都渋谷区笹塚１丁目４０－８、6階、管理会社 三菱地所コミュニティ・旧分譲主 プラスタ・施工 片山組、https://t23m-navi.jp/indexes/d/17585）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+  },
+  "way/1530081982": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "イトーピア幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「イトーピア幡ヶ谷」（東京都渋谷区西原１丁目３６－６、6階、管理会社 伊藤忠アーバンコミュニティ・旧分譲主 伊藤忠商事・施工 不明、https://t23m-navi.jp/indexes/d/18499）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/1530081974": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "オリオ渋谷西原",
+   "relations": [],
+   "memo": "位置と階数が近い物件「オリオ渋谷西原」（東京都渋谷区西原１丁目３５－１７、7階、管理会社 日本ハウズイング・旧分譲主 ジェミニ・施工 大和小田急建設、https://t23m-navi.jp/indexes/d/27486）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+  },
+  "way/1530081983": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "デュオスカーラ幡ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「デュオスカーラ幡ヶ谷」（東京都渋谷区西原１丁目３６－８、5階、管理会社 日本ハウズイング・旧分譲主 ダイナシティ・施工 松下産業、https://t23m-navi.jp/indexes/d/28912）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+  },
+  "way/1539700887": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "グランヴェール代々木西原",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランヴェール代々木西原」（東京都渋谷区西原２丁目５０－６、6階、管理会社 日本管財住宅管理・旧分譲主 東京建物・施工 東亜建設工業、https://t23m-navi.jp/indexes/d/64549）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/1530081967": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ルセージュ初台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルセージュ初台」（東京都渋谷区西原１丁目３５－１４、6階、管理会社 大成有楽不動産・旧分譲主 モンファイエ・施工 大旺建設、https://t23m-navi.jp/indexes/d/11162）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/1540725138": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ライオンズマンション代々木上原",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション代々木上原」（東京都渋谷区西原３丁目１８－５、5階、管理会社 スタジオエスシーピー管理課脇田スタジオ・旧分譲主 大京・施工 小松建設工業、https://t23m-navi.jp/indexes/d/84065）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/1542814494": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "代々木高野マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「代々木高野マンション」（東京都渋谷区西原１丁目３０－６、5階、管理会社 自主管理・旧分譲主 高野敏男商店・施工 不明、https://t23m-navi.jp/indexes/d/4197710）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/1540256290": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ザ・パームス代々木上原",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ザ・パームス代々木上原」（東京都渋谷区西原１丁目４５－３、5階、管理会社 クラシテ・旧分譲主 東誠不動産・施工 熊谷組、https://t23m-navi.jp/indexes/d/2848）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/1148270833": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "稲見マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「稲見マンション」（東京都渋谷区西原１丁目５０－２、6階、管理会社 不明・旧分譲主 不明・施工 稲見木材、https://t23m-navi.jp/indexes/d/4214602）と対応する可能性（推定・距離5m）。名前で確認できないため未登録"
+  },
+  "way/472040716": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "渡部ビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「渡部ビル」（東京都渋谷区西原３丁目７ー５、5階、管理会社 不明・旧分譲主 渡部勇・施工 渡部建設、https://t23m-navi.jp/indexes/d/4198701）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/1540724915": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ザ・テラス代々木上原",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ザ・テラス代々木上原」（東京都渋谷区西原３丁目３７－３、4階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4217443）と対応する可能性（推定・距離34m）。名前で確認できないため未登録"
+  },
+  "way/135158744": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "代々木上原ペアシティ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「代々木上原ペアシティ」（東京都渋谷区上原３丁目６－１１、7階、管理会社 エード・旧分譲主 東高ハウス・施工 竹中工務店、https://t23m-navi.jp/indexes/d/86398）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+  },
+  "way/135157168": {
+   "checked_at": "2026-11-14",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "代々木上原コーポ",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/18531",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1542813796": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "代々木上原アパートメント",
+   "relations": [],
+   "memo": "位置と階数が近い物件「代々木上原アパートメント」（東京都渋谷区上原１丁目２４－１１、5階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4216659）と対応する可能性（推定・距離69m）。名前で確認できないため未登録"
+  },
+  "way/1540719790": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ベルテ代々木上原2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ベルテ代々木上原2」（東京都渋谷区上原２丁目２－２１、4階、管理会社 アルテカマネジメント・旧分譲主 不明・施工 日本建設、https://t23m-navi.jp/indexes/d/2056546）と対応する可能性（推定・距離50m）。名前で確認できないため未登録"
+  },
+  "way/1031378624": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "パークコート神宮北参道ザタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水・フジタ建設共同企業体",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210892",
+     "note": "2023年6月築・27階（マンションナビ「パークコート神宮北参道ザタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210892",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210892",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/153185116": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "北参道ダイヤモンドパレス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「北参道ダイヤモンドパレス」（東京都渋谷区千駄ヶ谷４丁目２９－１２、11階、管理会社 新日本管財・旧分譲主 丸善建設・施工 フジタ、https://t23m-navi.jp/indexes/d/12580）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/1511213602": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "スカイコート原宿",
+   "relations": [],
+   "memo": "位置と階数が近い物件「スカイコート原宿」（東京都渋谷区千駄ヶ谷４丁目４－８、14階、管理会社 スカイサービス・旧分譲主 スカイコート・施工 西武建設、https://t23m-navi.jp/indexes/d/6200）と対応する可能性（推定・距離40m）。名前で確認できないため未登録"
+  },
+  "way/153182699": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ヴァントヌーベル代々木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヴァントヌーベル代々木」（東京都渋谷区千駄ヶ谷５丁目１８ー１８、14階、管理会社 三菱地所コミュニティ・旧分譲主 プロパスト・施工 扶桑建設、https://t23m-navi.jp/indexes/d/4199497）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/153182364": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ニュー外苑ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ニュー外苑ハイツ」（東京都渋谷区千駄ヶ谷４丁目５－１、10階、管理会社 日本ハウズイング・旧分譲主 コーポランド建設・施工 島藤建設工業、https://t23m-navi.jp/indexes/d/315763）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/153500385": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "原宿第2コーポ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「原宿第2コーポ」（東京都渋谷区千駄ヶ谷３丁目５９－８、7階、管理会社 辰栄興発・旧分譲主 日本コーポ・施工 安藤・間、https://t23m-navi.jp/indexes/d/9819）と対応する可能性（推定・距離35m）。名前で確認できないため未登録"
+  },
+  "way/153282656": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "マンションヴィップ原宿",
+   "relations": [],
+   "memo": "位置と階数が近い物件「マンションヴィップ原宿」（東京都渋谷区千駄ヶ谷３丁目１６－８、8階、管理会社 アオヤギエンタープライズ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/24845）と対応する可能性（推定・距離61m）。名前で確認できないため未登録"
+  },
+  "way/153185044": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "第2宮庭マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「第2宮庭マンション」（東京都渋谷区千駄ヶ谷４丁目２－８、6階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/35791）と対応する可能性（推定・距離2m）。名前で確認できないため未登録"
+  },
+  "way/138522693": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "シャトレー新宿御苑第2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シャトレー新宿御苑第2」（東京都渋谷区千駄ヶ谷５丁目３３ー２、6階、管理会社 不明・旧分譲主 高野敏男商店・施工 小松建設工業、https://t23m-navi.jp/indexes/d/4198646）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/153156164": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "バロール代々木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「バロール代々木」（東京都渋谷区代々木２丁目２６－５、11階、管理会社 東急コミュニティー・旧分譲主 中央ビルト工業・施工 熊谷組、https://t23m-navi.jp/indexes/d/12705）と対応する可能性（推定・距離48m）。名前で確認できないため未登録"
+  },
+  "way/153182199": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "シティハウス代々木ステーションコート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シティハウス代々木ステーションコート」（東京都渋谷区代々木１丁目３１－８、14階、管理会社 住友不動産建物サービス・旧分譲主 住友不動産・施工 スミセキコンテック、https://t23m-navi.jp/indexes/d/2864）と対応する可能性（推定・距離49m）。名前で確認できないため未登録"
+  },
+  "way/425742242": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "グランドガーラ代々木参宮橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランドガーラ代々木参宮橋」（東京都渋谷区代々木４丁目６２－１８、13階、管理会社 エフ・ジェー・コミュニティ・旧分譲主 不明・施工 福田組、https://t23m-navi.jp/indexes/d/183912）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/153140972": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "コスモ参宮橋パークビュー",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コスモ参宮橋パークビュー」（東京都渋谷区代々木４丁目４２－１７、12階、管理会社 大和ライフネクスト・旧分譲主 リクルートコスモス・施工 前田建設工業、https://t23m-navi.jp/indexes/d/18575）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/1511213745": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "東高代々木ペアシティB棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「東高代々木ペアシティB棟」（東京都渋谷区代々木３丁目３６－８、5階、管理会社 東高建物・旧分譲主 東高ハウス・施工 竹中工務店、https://t23m-navi.jp/indexes/d/9336）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/1562494521": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "藤和参宮橋コープ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「藤和参宮橋コープ」（東京都渋谷区代々木５丁目４２－４、5階、管理会社 三菱地所コミュニティ・旧分譲主 藤和不動産・施工 フジタ、https://t23m-navi.jp/indexes/d/12697）と対応する可能性（推定・距離35m）。名前で確認できないため未登録"
+  },
+  "way/436061533": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "代々木山手パークハウス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「代々木山手パークハウス」（東京都渋谷区代々木５丁目１７－１、14階、管理会社 三菱地所コミュニティ・旧分譲主 三菱地所レジデンス・施工 フジタ、https://t23m-navi.jp/indexes/d/18485）と対応する可能性（推定・距離38m）。名前で確認できないため未登録"
+  },
+  "way/1511214086": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "インペリアル代々木の杜",
+   "relations": [],
+   "memo": "位置と階数が近い物件「インペリアル代々木の杜」（東京都渋谷区代々木３丁目４１－１９、8階、管理会社 日本ハウズイング・旧分譲主 東京興産・施工 新井組、https://t23m-navi.jp/indexes/d/12579）と対応する可能性（推定・距離37m）。名前で確認できないため未登録"
+  },
+  "way/158239506": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ブランズ代々木参宮橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ブランズ代々木参宮橋」（東京都渋谷区代々木３丁目５９－４、7階、管理会社 東急コミュニティー・旧分譲主 東急不動産・施工 第一建設工業、https://t23m-navi.jp/indexes/d/4210931）と対応する可能性（推定・距離41m）。名前で確認できないため未登録"
+  },
+  "way/151690882": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "アクシア代々木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アクシア代々木」（東京都渋谷区代々木１丁目５８－２、11階、管理会社 名鉄コミュニティライフ・旧分譲主 豊田通商・施工 新日本製鉄、https://t23m-navi.jp/indexes/d/13899）と対応する可能性（推定・距離58m）。名前で確認できないため未登録"
+  },
+  "way/153142165": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "代々木ロイヤルマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「代々木ロイヤルマンション」（東京都渋谷区代々木５丁目１２－１０、8階、管理会社 大和ライフネクスト・旧分譲主 川鉄物産・施工 日産建設、https://t23m-navi.jp/indexes/d/24853）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/1511213596": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "アクサス代々木アジールコート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アクサス代々木アジールコート」（東京都渋谷区代々木１丁目１８－１８、11階、管理会社 日神管財・旧分譲主 アセットリード・施工 多田建設、https://t23m-navi.jp/indexes/d/289558）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/138725395": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "藤和参宮橋コープ2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「藤和参宮橋コープ2」（東京都渋谷区代々木５丁目４２－１０、4階、管理会社 不明・旧分譲主 藤和不動産・施工 飛島建設、https://t23m-navi.jp/indexes/d/36619）と対応する可能性（推定・距離66m）。名前で確認できないため未登録"
+  },
+  "way/153182815": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ヴェラハイツ代々木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヴェラハイツ代々木」（東京都渋谷区代々木１丁目５８－７、8階、管理会社 伊藤忠アーバンコミュニティ・旧分譲主 ヨードー開発・施工 東海興業、https://t23m-navi.jp/indexes/d/30884）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/138522526": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "GSハイム新宿南口佐藤ビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「GSハイム新宿南口佐藤ビル」（東京都渋谷区代々木２丁目７－６、10階、管理会社 アメニティサービス・旧分譲主 大志・施工 新建設、https://t23m-navi.jp/indexes/d/25548）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/436086997": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "星和代々木ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「星和代々木ハイツ」（東京都渋谷区代々木５丁目８－６、7階、管理会社 三菱地所コミュニティ・旧分譲主 星和住宅・施工 東海興業、https://t23m-navi.jp/indexes/d/22478）と対応する可能性（推定・距離1m）。名前で確認できないため未登録"
+  },
+  "way/158239507": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "マンションアクロス代々木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「マンションアクロス代々木」（東京都渋谷区代々木３丁目４４－８、7階、管理会社 日本ハウズイング・旧分譲主 朝日建物・施工 熊谷組、https://t23m-navi.jp/indexes/d/24628）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/1562493915": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "日神パレステージ代々木公園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「日神パレステージ代々木公園」（東京都渋谷区代々木５丁目３７－４、6階、管理会社 日神管財・旧分譲主 日神不動産・施工 多田建設、https://t23m-navi.jp/indexes/d/832）と対応する可能性（推定・距離52m）。名前で確認できないため未登録"
+  },
+  "way/153142087": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "アクサス渋谷初台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アクサス渋谷初台」（東京都渋谷区代々木４丁目４１ー１９、11階、管理会社 アセットコミュニティ・旧分譲主 アセットリード・施工 アセット建設、https://t23m-navi.jp/indexes/d/4209633）と対応する可能性（推定・距離1m）。名前で確認できないため未登録"
+  },
+  "way/138725442": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "プレシス代々木公園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プレシス代々木公園」（東京都渋谷区代々木５丁目５９－７、7階、管理会社 伏見管理サービス・旧分譲主 一建設・施工 大木建設、https://t23m-navi.jp/indexes/d/2678366）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/153147952": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "セザール参宮橋",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東洋建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/12623",
+     "note": "1985年2月築・8階（マンションナビ「セザール参宮橋」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ジャパンビル",
+     "source_url": "https://t23m-navi.jp/indexes/d/12623",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "穴吹コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/12623",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/153182340": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "パークウェル代々木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークウェル代々木」（東京都渋谷区代々木１丁目２１－２、7階、管理会社 クレアスコミュニティー・旧分譲主 不明・施工 前田建設工業、https://t23m-navi.jp/indexes/d/121510）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/1149900156": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ステージファースト代々木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ステージファースト代々木」（東京都渋谷区代々木４丁目４２－１８、9階、管理会社 日本ハウズイング・旧分譲主 明和住販・施工 小松建設工業、https://t23m-navi.jp/indexes/d/133886）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/138725390": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "オープンレジデンシア代々木ザ・ハウス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「オープンレジデンシア代々木ザ・ハウス」（東京都渋谷区代々木５丁目５１ー７、5階、管理会社 不明・旧分譲主 オープンハウス・ディベロップメント・施工 ナカノフドー建設、https://t23m-navi.jp/indexes/d/4204268）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+  },
+  "way/1511214092": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ザ・パームス代々木3",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ザ・パームス代々木3」（東京都渋谷区代々木３丁目３８－１４、8階、管理会社 日本ハウズイング・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/18602）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/436087000": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "メインステージ代々木公園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メインステージ代々木公園」（東京都渋谷区代々木５丁目８－９、8階、管理会社 青山メイン企画・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/315814）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/153142101": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ベルヴィラージュドメイン参宮橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ベルヴィラージュドメイン参宮橋」（東京都渋谷区代々木４丁目４２－１３、7階、管理会社 日本ハウズイング・旧分譲主 三田ハウジング・施工 勝村建設、https://t23m-navi.jp/indexes/d/4288）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/1562494517": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ライオンズマンション参宮橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション参宮橋」（東京都渋谷区代々木５丁目６１－１、5階、管理会社 大京アステージ・旧分譲主 大京・施工 村中建設、https://t23m-navi.jp/indexes/d/24687）と対応する可能性（推定・距離5m）。名前で確認できないため未登録"
+  },
+  "way/436059424": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "サンクタス代々木ヒルズ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンクタス代々木ヒルズ」（東京都渋谷区代々木５丁目２１－１２、9階、管理会社 大京アステージ・旧分譲主 オリックス・施工 東洋建設、https://t23m-navi.jp/indexes/d/4175）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/153141271": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "アンクレール初台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アンクレール初台」（東京都渋谷区代々木４丁目３７－８、8階、管理会社 ナイスコミュニティー・旧分譲主 日本協同企画・施工 日産建設、https://t23m-navi.jp/indexes/d/12570）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/436059433": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "朝日プラザ 代々木山手",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "不二建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/31593",
+     "note": "1979年3月築・8階（マンションナビ「朝日プラザ代々木山手」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "朝日住建",
+     "source_url": "https://t23m-navi.jp/indexes/d/31593",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ユニオン・シティサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/31593",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/153141788": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ハイツ参宮橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハイツ参宮橋」（東京都渋谷区代々木４丁目４１－１４、6階、管理会社 信徳ミライオ・旧分譲主 大志・施工 多田建設、https://t23m-navi.jp/indexes/d/9745）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/382955892": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ノバガーデン代々木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ノバガーデン代々木」（東京都渋谷区代々木５丁目７－８、9階、管理会社 穴吹コミュニティ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/24855）と対応する可能性（推定・距離3m）。名前で確認できないため未登録"
+  },
+  "way/153141069": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "藤和シティホームズ代々木2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「藤和シティホームズ代々木2」（東京都渋谷区代々木４丁目３６－１０、6階、管理会社 三菱地所コミュニティ・旧分譲主 不明・施工 三井住友建設、https://t23m-navi.jp/indexes/d/28900）と対応する可能性（推定・距離69m）。名前で確認できないため未登録"
+  },
+  "way/153142104": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "スカイタウン代々木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「スカイタウン代々木」（東京都渋谷区代々木４丁目４１－１６、8階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/150897）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+  },
+  "way/1562493940": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "パークサイド白鳳代々木公園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークサイド白鳳代々木公園」（東京都渋谷区代々木５丁目６４－５、7階、管理会社 不明・旧分譲主 不明・施工 奥村組、https://t23m-navi.jp/indexes/d/5143）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/1562493938": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "コムロンド代々木公園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コムロンド代々木公園」（東京都渋谷区代々木５丁目６３－８、7階、管理会社 日本ハウズイング・旧分譲主 不明・施工 松尾工務店、https://t23m-navi.jp/indexes/d/25539）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/1511214091": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "西参道マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「西参道マンション」（東京都渋谷区代々木３丁目３８－１０、7階、管理会社 ケイエヌ・マネージメント・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/24872）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/153141667": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "代々木コンド",
+   "relations": [],
+   "memo": "位置と階数が近い物件「代々木コンド」（東京都渋谷区代々木５丁目１１－６、8階、管理会社 興和ビルメンテ・旧分譲主 不明・施工 北野建設、https://t23m-navi.jp/indexes/d/18536）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/158304686": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ラアトレ代々木神宮の杜",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ラアトレ代々木神宮の杜」（東京都渋谷区代々木１丁目６－４、5階、管理会社 テス・旧分譲主 ラ・アトレ・施工 不明、https://t23m-navi.jp/indexes/d/28889）と対応する可能性（推定・距離60m）。名前で確認できないため未登録"
+  },
+  "way/151690921": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ドルミ第2代々木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ドルミ第2代々木」（東京都渋谷区代々木１丁目５７－４、10階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/316616）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/1511213637": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "代々木プリンスマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「代々木プリンスマンション」（東京都渋谷区代々木２丁目３６－４、4階、管理会社 日本ハウズイング・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/22479）と対応する可能性（推定・距離44m）。名前で確認できないため未登録"
+  },
+  "way/1511213741": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "フラワーマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フラワーマンション」（東京都渋谷区代々木３丁目３９－１、6階、管理会社 日立ビルシステム・旧分譲主 不明・施工 安藤・間、https://t23m-navi.jp/indexes/d/202937）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/157660758": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "新宿スクエアビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「新宿スクエアビル」（東京都渋谷区代々木２丁目１５－４、4階、管理会社 大和ライフネクスト・旧分譲主 旭化成工業・施工 旭化成工業、https://t23m-navi.jp/indexes/d/1972501）と対応する可能性（推定・距離65m）。名前で確認できないため未登録"
+  },
+  "way/1511214104": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "プライムメゾン初台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プライムメゾン初台」（東京都渋谷区初台１丁目４５－２、14階、管理会社 不明・旧分譲主 積水ハウス不動産東京・施工 不明、https://t23m-navi.jp/indexes/d/4215761）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/1530081966": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "プラウド代々木初台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プラウド代々木初台」（東京都渋谷区初台１丁目２６－１４、9階、管理会社 野村不動産パートナーズ・旧分譲主 野村不動産・施工 安藤・間、https://t23m-navi.jp/indexes/d/18502）と対応する可能性（推定・距離3m）。名前で確認できないため未登録"
+  },
+  "way/1530081944": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ライオンズプラザ初台グランフォート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズプラザ初台グランフォート」（東京都渋谷区初台１丁目３０－１、11階、管理会社 大京アステージ・旧分譲主 大京・施工 前田建設工業、https://t23m-navi.jp/indexes/d/758）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/1530081981": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "シャロンロイヤル代々木初台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シャロンロイヤル代々木初台」（東京都渋谷区初台２丁目１３－１５、8階、管理会社 西山総合管理・旧分譲主 高千穂・施工 三平建設、https://t23m-navi.jp/indexes/d/18507）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/814581230": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "WTC代々木ガーデン",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/14845",
+     "note": "2000年11月築・5階（マンションナビ「WTC代々木ガーデン」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/14845",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1530081233": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "パシフィックパレス新代々木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パシフィックパレス新代々木」（東京都渋谷区初台２丁目２３－５、5階、管理会社 ライフコミュニティ・旧分譲主 パシフィックアトラス・施工 不二建設、https://t23m-navi.jp/indexes/d/12566）と対応する可能性（推定・距離54m）。名前で確認できないため未登録"
+  },
+  "way/1530081243": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "アクサス代々木八幡アジールコート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アクサス代々木八幡アジールコート」（東京都渋谷区初台２丁目８ー１１、6階、管理会社 アセットコミュニティ・旧分譲主 アーバネットコーポレーション・施工 後藤組、https://t23m-navi.jp/indexes/d/4209553）と対応する可能性（推定・距離34m）。名前で確認できないため未登録"
+  },
+  "way/1530081242": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "マートルコート代々木八幡",
+   "relations": [],
+   "memo": "位置と階数が近い物件「マートルコート代々木八幡」（東京都渋谷区初台２丁目７－１４、6階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 荒井商店・施工 神島建設、https://t23m-navi.jp/indexes/d/12674）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+  },
+  "way/1539703326": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "センチュリー初台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「センチュリー初台」（東京都渋谷区初台１丁目１１ー２、7階、管理会社 伏見管理サービス・旧分譲主 飯田産業・施工 松村組、https://t23m-navi.jp/indexes/d/4203794）と対応する可能性（推定・距離2m）。名前で確認できないため未登録"
+  },
+  "way/1148270858": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "エクセルシオール初台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクセルシオール初台」（東京都渋谷区初台２丁目１１－６、6階、管理会社 日本ハウズイング・旧分譲主 テイボンホームテック・施工 三菱建設、https://t23m-navi.jp/indexes/d/14879）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/1530081977": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "アピス初台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アピス初台」（東京都渋谷区初台１丁目２７－１８、4階、管理会社 アポロビルサービス・旧分譲主 積和不動産・施工 東海興業、https://t23m-navi.jp/indexes/d/22578）と対応する可能性（推定・距離41m）。名前で確認できないため未登録"
+  },
+  "way/1539702094": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "デュオヴェール渋谷初台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「デュオヴェール渋谷初台」（東京都渋谷区初台２丁目１４ー７、5階、管理会社 不明・旧分譲主 フージャースコーポレーション・施工 ライト工業、https://t23m-navi.jp/indexes/d/4209585）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/1530081950": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "初台レヂデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「初台レヂデンス」（東京都渋谷区初台１丁目３１－２、4階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/192790）と対応する可能性（推定・距離46m）。名前で確認できないため未登録"
+  },
+  "way/1539702097": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "フェアロージュ初台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フェアロージュ初台」（東京都渋谷区初台２丁目１４－１２、5階、管理会社 日鉄興和不動産コミュニティ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/12739）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/136608994": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ライオンズマンション道玄坂",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/8120",
+     "note": "1979年4月築・8階（マンションナビ「ライオンズマンション道玄坂」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/8120",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/8120",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/136667860": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "藤和エクシール道玄坂",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://t23m-navi.jp/indexes/d/12728",
+     "note": "1981年2月築・9階（マンションナビ「藤和エクシール道玄坂」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "藤和不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/12728",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "合人社計画研究所",
+     "source_url": "https://t23m-navi.jp/indexes/d/12728",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/136396932": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ヴェラハイツ道玄坂",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヴェラハイツ道玄坂」（東京都渋谷区道玄坂１丁目１７－９、11階、管理会社 鈴与三和建物・旧分譲主 ヨートー開発・施工 藤田建設、https://t23m-navi.jp/indexes/d/22475）と対応する可能性（推定・距離69m）。名前で確認できないため未登録"
+  },
+  "way/140637508": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "東急スカイラインアパート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「東急スカイラインアパート」（東京都渋谷区道玄坂１丁目２１－６、10階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4196461）と対応する可能性（推定・距離53m）。名前で確認できないため未登録"
+  },
+  "way/136396891": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "二葉ビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「二葉ビル」（東京都渋谷区道玄坂１丁目１６－６、11階、管理会社 不明・旧分譲主 不明・施工 奥村組、https://t23m-navi.jp/indexes/d/17998）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/136396894": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "道玄坂1ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「道玄坂1ハイツ」（東京都渋谷区道玄坂１丁目１５－１０、7階、管理会社 不明・旧分譲主 設計企画てぃてぃえす・施工 増田建設、https://t23m-navi.jp/indexes/d/4214439）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/136587845": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ストークビル道玄坂",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ストークビル道玄坂」（東京都渋谷区道玄坂２丁目１１－４、9階、管理会社 鈴与三和建物・旧分譲主 三和建物販売・施工 冨士工、https://t23m-navi.jp/indexes/d/4196969）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/136396923": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "セントラル道玄坂",
+   "relations": [],
+   "memo": "位置と階数が近い物件「セントラル道玄坂」（東京都渋谷区道玄坂１丁目１５－７、7階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/22589）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/136692164": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "山手マンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/22519",
+     "note": "1966年3月築・11階（マンションナビ「山手マンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/22519",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/138391456": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ユニーブル渋谷神南",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ユニーブル渋谷神南」（東京都渋谷区宇田川町７－１７、10階、管理会社 ライフポート西洋・旧分譲主 ユニホー・施工 麦島建設、https://t23m-navi.jp/indexes/d/1883197）と対応する可能性（推定・距離5m）。名前で確認できないため未登録"
+  },
+  "way/1528064887": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "オリオ渋谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「オリオ渋谷」（東京都渋谷区宇田川町４１－２４、7階、管理会社 日本ハウズイング・旧分譲主 ジェミニ・施工 幸建設、https://t23m-navi.jp/indexes/d/121499）と対応する可能性（推定・距離2m）。名前で確認できないため未登録"
+  },
+  "way/1528064888": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "エスコート渋谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エスコート渋谷」（東京都渋谷区宇田川町４１－３５、7階、管理会社 日本住宅管理・旧分譲主 ショウエイプロス・施工 サンユー建設、https://t23m-navi.jp/indexes/d/106491）と対応する可能性（推定・距離4m）。名前で確認できないため未登録"
+  },
+  "way/138576904": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "プレミアムキューブG渋谷神南",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プレミアムキューブG渋谷神南」（東京都渋谷区神南１丁目３－１、15階、管理会社 ヴェリタス・インベストメント・旧分譲主 ヴェリタスインベストメント・施工 合田工務店、https://t23m-navi.jp/indexes/d/2771186）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/138576892": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "東高神南ペアシティ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「東高神南ペアシティ」（東京都渋谷区神南１丁目１３－１５、8階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/133470）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/138582778": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "プラウドジェム渋谷神南",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プラウドジェム渋谷神南」（東京都渋谷区神南１丁目４－１３、7階、管理会社 野村不動産パートナーズ・旧分譲主 野村不動産・施工 安藤・間、https://t23m-navi.jp/indexes/d/22570）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/138567307": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "メゾン渋谷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/23102",
+     "note": "1970年1月築・9階（マンションナビ「メゾン渋谷」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "三栄ビルディング",
+     "source_url": "https://t23m-navi.jp/indexes/d/23102",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/137089525": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "渋谷神山町レジデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「渋谷神山町レジデンス」（東京都渋谷区神山町２２ー８、15階、管理会社 東急コミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4204465）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/137090308": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "トーシンフェニックス松濤",
+   "relations": [],
+   "memo": "位置と階数が近い物件「トーシンフェニックス松濤」（東京都渋谷区神山町２５－１６、9階、管理会社 ＬＥＮＺ ＤＸ・旧分譲主 トーシン・施工 不明、https://t23m-navi.jp/indexes/d/146962）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/1528064897": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "菱和パレス代々木公園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「菱和パレス代々木公園」（東京都渋谷区神山町１０－４、4階、管理会社 日本ハウズイング・旧分譲主 菱和ライフクリエイト・施工 小川建設、https://t23m-navi.jp/indexes/d/19645）と対応する可能性（推定・距離51m）。名前で確認できないため未登録"
+  },
+  "way/137203191": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "クレアシオン渋谷神山町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クレアシオン渋谷神山町」（東京都渋谷区神山町２６－８、8階、管理会社 ライフポート西洋・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/42453）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/137090299": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "スカイコート渋谷神山町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「スカイコート渋谷神山町」（東京都渋谷区神山町２４ー８、10階、管理会社 不明・旧分譲主 スカイコート・施工 福子工務店、https://t23m-navi.jp/indexes/d/4190912）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/138910753": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ガーラ・プレシャス渋谷六本木通り",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ガーラ・プレシャス渋谷六本木通り」（東京都渋谷区渋谷２丁目１２ー１３、14階、管理会社 エフ・ジェー・コミュニティ・旧分譲主 エフジェーネクスト・施工 大和小田急建設、https://t23m-navi.jp/indexes/d/4190729）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/140482603": {
+   "checked_at": "2026-11-14",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "高桑ビル",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "東京都住宅供給公社",
+     "source_url": "https://t23m-navi.jp/indexes/d/4196457",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/139980897": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "常磐松葵マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「常磐松葵マンション」（東京都渋谷区渋谷４丁目３－１７、10階、管理会社 三菱地所コミュニティ・旧分譲主 葵興業・施工 杉山建設、https://t23m-navi.jp/indexes/d/1372）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/138910975": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "美竹コート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「美竹コート」（東京都渋谷区渋谷１丁目３ー１、15階、管理会社 不明・旧分譲主 不明・施工 奥村組、https://t23m-navi.jp/indexes/d/4190893）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/138876449": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "パークノヴァ渋谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークノヴァ渋谷」（東京都渋谷区渋谷２丁目１１－１２、7階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産・施工 鹿島建設、https://t23m-navi.jp/indexes/d/18503）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+  },
+  "way/138594060": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "トーカン渋谷キャステール",
+   "relations": [],
+   "memo": "位置と階数が近い物件「トーカン渋谷キャステール」（東京都渋谷区渋谷１丁目９－５、6階、管理会社 東急コミュニティー・旧分譲主 地産トーカン・施工 東急建設、https://t23m-navi.jp/indexes/d/24854）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/139980899": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "青山コーポラス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「青山コーポラス」（東京都渋谷区渋谷４丁目３－２７、8階、管理会社 朝日管理・旧分譲主 信販コーポラス・施工 佐藤工業、https://t23m-navi.jp/indexes/d/22536）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/138910991": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "青山アジアマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「青山アジアマンション」（東京都渋谷区渋谷２丁目５－１２、5階、管理会社 東急コミュニティー・旧分譲主 亜細亜住宅・施工 松井建設、https://t23m-navi.jp/indexes/d/22474）と対応する可能性（推定・距離61m）。名前で確認できないため未登録"
+  },
+  "way/141293566": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "オーベル渋谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「オーベル渋谷」（東京都渋谷区渋谷３丁目１－８、8階、管理会社 大成有楽不動産・旧分譲主 大成有楽不動産・施工 大成建設、https://t23m-navi.jp/indexes/d/11184）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/138911118": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "三信マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「三信マンション」（東京都渋谷区渋谷２丁目２－１３、7階、管理会社 長谷工コミュニティ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/24691）と対応する可能性（推定・距離51m）。名前で確認できないため未登録"
+  },
+  "way/140483965": {
+   "checked_at": "2026-11-14",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "シンシア渋谷",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "フレッグインターナショナル",
+     "source_url": "https://t23m-navi.jp/indexes/d/16278",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "エレマックス",
+     "source_url": "https://t23m-navi.jp/indexes/d/16278",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/140484010": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "エクセシオーネ渋谷駅前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクセシオーネ渋谷駅前」（東京都渋谷区渋谷３丁目２５－１５、9階、管理会社 陽光ビルシステム・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4220160）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/93185598": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ペイサージュ渋谷ファースト",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ペイサージュ渋谷ファースト」（東京都渋谷区渋谷３丁目２６－１２、8階、管理会社 ワールドライフパートナー・旧分譲主 大地住販・施工 共立建設、https://t23m-navi.jp/indexes/d/22501）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/139980884": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "クレマージュ南青山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クレマージュ南青山」（東京都渋谷区渋谷４丁目２－６、8階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 新東地建・施工 安藤・間、https://t23m-navi.jp/indexes/d/12377）と対応する可能性（推定・距離37m）。名前で確認できないため未登録"
+  },
+  "way/138911156": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ST青山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ST青山」（東京都渋谷区渋谷２丁目６－８、7階、管理会社 東京工事管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/19783）と対応する可能性（推定・距離53m）。名前で確認できないため未登録"
+  },
+  "way/139980896": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ヴェルデ青山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヴェルデ青山」（東京都渋谷区渋谷４丁目３－２０、6階、管理会社 エード・旧分譲主 サマリヤ興産・施工 大成建設、https://t23m-navi.jp/indexes/d/28905）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+  },
+  "way/139980908": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "リブ青山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「リブ青山」（東京都渋谷区渋谷４丁目２ー２４、4階、管理会社 ユニオン・シティサービス・旧分譲主 鍛冶屋・施工 三井建設株式会社、https://t23m-navi.jp/indexes/d/4217544）と対応する可能性（推定・距離54m）。名前で確認できないため未登録"
+  },
+  "way/136467350": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "松濤ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「松濤ハイツ」（東京都渋谷区神泉町１８－８、11階、管理会社 明和地所コミュニティ・旧分譲主 大成有楽不動産・施工 大成建設、https://t23m-navi.jp/indexes/d/18518）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/136467381": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "エスポワール渋谷松濤",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/135790",
+     "note": "1999年2月築・7階（マンションナビ「エスポワール渋谷松濤」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ニチモ",
+     "source_url": "https://t23m-navi.jp/indexes/d/135790",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/135790",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/136467409": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ロアール渋谷松濤",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "福田組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4199904",
+     "note": "2011年11月築・7階（マンションナビ「ロアール渋谷松濤」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "真和エンタープライズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4199904",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "シイ･アイ･シー",
+     "source_url": "https://t23m-navi.jp/indexes/d/4199904",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/136417354": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "MKC神泉ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「MKC神泉ハイツ」（東京都渋谷区神泉町２０－２２、8階、管理会社 日本管財住宅管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/59913）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/133755312": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "渋谷マンションウェルス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「渋谷マンションウェルス」（東京都渋谷区神泉町２５－８、7階、管理会社 自主管理・旧分譲主 丸富不動産・施工 大木建設、https://t23m-navi.jp/indexes/d/149583）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/136396101": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "第18宮庭マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「第18宮庭マンション」（東京都渋谷区円山町２８－８、12階、管理会社 クレアスコミュニティー・旧分譲主 宮庭商事・施工 佐藤工業、https://t23m-navi.jp/indexes/d/30092）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/136396146": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "サンテミリオン渋谷道玄坂",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンテミリオン渋谷道玄坂」（東京都渋谷区円山町２８－６、15階、管理会社 大京アステージ・旧分譲主 京和建物・施工 新日本建設、https://t23m-navi.jp/indexes/d/16525）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/136396139": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "道玄坂スクエア",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4203299",
+     "note": "2004年10月築・9階（マンションナビ「道玄坂スクエア」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/4203299",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/4203299",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/136396124": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "プレール渋谷1番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プレール渋谷1番館」（東京都渋谷区円山町２５－５、5階、管理会社 木下グループ・旧分譲主 エム・シー・コーポレーション・施工 柴山建設、https://t23m-navi.jp/indexes/d/18598）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/136396100": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "道玄坂ビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「道玄坂ビル」（東京都渋谷区円山町５－４、9階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/150618）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/136731966": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "秀和松濤レジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/5768",
+     "note": "1970年10月築・7階（マンションナビ「秀和松濤レジデンス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "秀和",
+     "source_url": "https://t23m-navi.jp/indexes/d/5768",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ナイスコミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/5768",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/136794219": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "シテリオ渋谷・松濤",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/13984",
+     "note": "1999年10月築・13階（マンションナビ「シテリオ渋谷松濤」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工アーベスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/13984",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ライフポート西洋",
+     "source_url": "https://t23m-navi.jp/indexes/d/13984",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/136677101": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "シティコート松濤",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シティコート松濤」（東京都渋谷区松濤１丁目２９－２４、7階、管理会社 東急コミュニティー・旧分譲主 江南ハウジング・施工 戸田建設、https://t23m-navi.jp/indexes/d/22528）と対応する可能性（推定・距離49m）。名前で確認できないため未登録"
+  },
+  "way/136856691": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "サンクタス松濤ロワール",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "安藤・間",
+     "source_url": "https://t23m-navi.jp/indexes/d/24662",
+     "note": "1998年7月築・11階（マンションナビ「サンクタス松濤ロワール」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "オリックス",
+     "source_url": "https://t23m-navi.jp/indexes/d/24662",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/24662",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/136731978": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "リッツクリスタル松濤",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水組",
+     "source_url": "https://t23m-navi.jp/indexes/d/14872",
+     "note": "2002年7月築・6階（マンションナビ「リッツクリスタル松濤」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "清水産業開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/14872",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "住友不動産建物サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/14872",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1528064911": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "松濤イースト",
+   "relations": [],
+   "memo": "位置と階数が近い物件「松濤イースト」（東京都渋谷区松濤１丁目４－８、8階、管理会社 東急コミュニティー・旧分譲主 不明・施工 安藤・間、https://t23m-navi.jp/indexes/d/124297）と対応する可能性（推定・距離50m）。名前で確認できないため未登録"
+  },
+  "way/1540722162": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ブランズ渋谷代々木公園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ブランズ渋谷代々木公園」（東京都渋谷区富ヶ谷１丁目１６、12階、管理会社 東急コミュニティー・旧分譲主 東急不動産・施工 森組、https://t23m-navi.jp/indexes/d/4216517）と対応する可能性（推定・距離60m）。名前で確認できないため未登録"
+  },
+  "way/137203242": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ラミアール富ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ラミアール富ヶ谷」（東京都渋谷区富ヶ谷１丁目２９－２３、4階、管理会社 東急コミュニティー・旧分譲主 総和都市開発・施工 清水建設、https://t23m-navi.jp/indexes/d/12723）と対応する可能性（推定・距離41m）。名前で確認できないため未登録"
+  },
+  "way/137936027": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "アーバンパレス代々木公園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アーバンパレス代々木公園」（東京都渋谷区富ヶ谷１丁目３１－１２、9階、管理会社 長谷工コミュニティ・旧分譲主 第一交通産業・施工 西武建設、https://t23m-navi.jp/indexes/d/18568）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/137936076": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ライオンズマンション代々木公園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション代々木公園」（東京都渋谷区富ヶ谷１丁目３１－１０、7階、管理会社 大京アステージ・旧分譲主 大京・施工 三昌建設、https://t23m-navi.jp/indexes/d/24879）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/137936108": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ライオンズマンション代々木公園第2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション代々木公園第2」（東京都渋谷区富ヶ谷１丁目３１－１３、7階、管理会社 大京アステージ・旧分譲主 大京・施工 三昌建設、https://t23m-navi.jp/indexes/d/371513）と対応する可能性（推定・距離4m）。名前で確認できないため未登録"
+  },
+  "way/138865014": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "コープオリンピア",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/12781",
+     "note": "1965年3月築・11階（マンションナビ「コープオリンピア」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "自主管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/12781",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/139079460": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ブリスベージュ神宮前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ブリスベージュ神宮前」（東京都渋谷区神宮前１丁目２３－８、9階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 オリックス・施工 大林組、https://t23m-navi.jp/indexes/d/105016）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/139043650": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "原宿コーポ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「原宿コーポ」（東京都渋谷区神宮前１丁目１４－１４、5階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/152073）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/139072563": {
+   "checked_at": "2026-11-14",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "サンキュービル",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "アポロビルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/88041",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1540719810": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ピアース代々木上原",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ピアース代々木上原」（東京都渋谷区元代々木町２０－３、6階、管理会社 モリモトクオリティ・旧分譲主 モリモト・施工 松村組、https://t23m-navi.jp/indexes/d/4210909）と対応する可能性（推定・距離30m）。名前で確認できないため未登録"
+  },
+  "way/1540719813": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "アトラス元代々木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アトラス元代々木」（東京都渋谷区元代々木町２７－５、6階、管理会社 旭化成不動産コミュニティ・旧分譲主 旭化成不動産レジデンス・施工 三井住友建設、https://t23m-navi.jp/indexes/d/4195236）と対応する可能性（推定・距離46m）。名前で確認できないため未登録"
+  },
+  "way/1540254763": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ザ・パームス代々木上原3",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ザ・パームス代々木上原3」（東京都渋谷区元代々木町１１－４、8階、管理会社 トーセイ・コミュニティ・旧分譲主 東誠不動産・施工 松井建設、https://t23m-navi.jp/indexes/d/12924）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/1540719812": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "パーク代々木上原",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パーク代々木上原」（東京都渋谷区元代々木町２３－１１、5階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/133882）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/1540254764": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "パレ元代々木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パレ元代々木」（東京都渋谷区元代々木町１７－６、4階、管理会社 日本ハウズイング・旧分譲主 不明・施工 佐藤秀、https://t23m-navi.jp/indexes/d/631）と対応する可能性（推定・距離49m）。名前で確認できないため未登録"
+  },
+  "way/981898376": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ビューネ渋谷桜丘",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ビューネ渋谷桜丘」（東京都渋谷区桜丘町７－１１、11階、管理会社 日本ハウズイング・旧分譲主 昌立地所・施工 日産建設、https://t23m-navi.jp/indexes/d/108417）と対応する可能性（推定・距離50m）。名前で確認できないため未登録"
+  },
+  "way/204243855": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "シティコート桜丘",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "多田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/105516",
+     "note": "1982年4月築・5階（マンションナビ「シティコート桜丘」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "江南ハウジング",
+     "source_url": "https://t23m-navi.jp/indexes/d/105516",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/105516",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/139107543": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "渋谷サニーヒル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「渋谷サニーヒル」（東京都渋谷区桜丘町１４－５、5階、管理会社 自主管理・旧分譲主 不明・施工 白石建設、https://t23m-navi.jp/indexes/d/1110430）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/139102184": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "渋谷ローヤルコーポ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「渋谷ローヤルコーポ」（東京都渋谷区桜丘町９－１５、6階、管理会社 東急コミュニティー・旧分譲主 不明・施工 藤沢建設、https://t23m-navi.jp/indexes/d/9864）と対応する可能性（推定・距離1m）。名前で確認できないため未登録"
+  },
+  "way/139106955": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ジェイパーク渋谷桜丘",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ジェイパーク渋谷桜丘」（東京都渋谷区桜丘町８－５、9階、管理会社 大京アステージ・旧分譲主 ジョイント・コーポレーション・施工 不明、https://t23m-navi.jp/indexes/d/109229）と対応する可能性（推定・距離60m）。名前で確認できないため未登録"
+  },
+  "way/140637495": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ヴァンヴェール渋谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヴァンヴェール渋谷」（東京都渋谷区桜丘町２９－２７、5階、管理会社 栄和建物管理・旧分譲主 アサヒ都市開発・施工 不明、https://t23m-navi.jp/indexes/d/1103283）と対応する可能性（推定・距離53m）。名前で確認できないため未登録"
+  },
+  "way/139102197": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "タカシマ桜丘マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「タカシマ桜丘マンション」（東京都渋谷区桜丘町９－１８、5階、管理会社 大京アステージ・旧分譲主 高島・施工 冨士工、https://t23m-navi.jp/indexes/d/132036）と対応する可能性（推定・距離2m）。名前で確認できないため未登録"
+  },
+  "way/140626436": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "メイサ南平台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メイサ南平台」（東京都渋谷区桜丘町３０－１８、7階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/130366）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/140493150": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "シャトーポレール渋谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シャトーポレール渋谷」（東京都渋谷区桜丘町２２－２０、5階、管理会社 ナイスコミュニティー・旧分譲主 北辰鉱業・施工 青木建設、https://t23m-navi.jp/indexes/d/140664）と対応する可能性（推定・距離41m）。名前で確認できないため未登録"
+  },
+  "way/140626427": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "渋谷ビレッジ南平台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「渋谷ビレッジ南平台」（東京都渋谷区桜丘町３１－８、8階、管理会社 合人社計画研究所・旧分譲主 埼玉建興・施工 埼玉建興、https://t23m-navi.jp/indexes/d/35841）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/139106962": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ベラコート渋谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ベラコート渋谷」（東京都渋谷区桜丘町７－３、5階、管理会社 興栄商事・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/33285）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/140641676": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "秀和第2南平台レジデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「秀和第2南平台レジデンス」（東京都渋谷区南平台町１２－１３、12階、管理会社 レジデンス・ビルディングマネジメント・旧分譲主 秀和・施工 熊谷組、https://t23m-navi.jp/indexes/d/7498）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/140637517": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ザ・パークハウス渋谷南平台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ザ・パークハウス渋谷南平台」（東京都渋谷区南平台町５ー３、10階、管理会社 三菱地所コミュニティ・旧分譲主 三菱地所レジデンス・施工 東急建設、https://t23m-navi.jp/indexes/d/4208301）と対応する可能性（推定・距離59m）。名前で確認できないため未登録"
+  },
+  "way/140637466": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "南平台セントラルハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「南平台セントラルハイツ」（東京都渋谷区南平台町１３－４、11階、管理会社 大成有楽不動産・旧分譲主 大成有楽不動産・施工 大成建設、https://t23m-navi.jp/indexes/d/109043）と対応する可能性（推定・距離61m）。名前で確認できないため未登録"
+  },
+  "way/1188404516": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ガーラシティ渋谷南平台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ガーラシティ渋谷南平台」（東京都渋谷区南平台町２－１０、15階、管理会社 エフ・ジェー・コミュニティ・旧分譲主 エフ・ジェー・ネクスト・施工 大旺新洋、https://t23m-navi.jp/indexes/d/1317279）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/140637523": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "日興パレス南平台アヅマ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「日興パレス南平台アヅマ」（東京都渋谷区南平台町２－８、7階、管理会社 不明・旧分譲主 日本興和・施工 不明、https://t23m-navi.jp/indexes/d/223353）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/140641715": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "アルカサーノ南平台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アルカサーノ南平台」（東京都渋谷区南平台町１６－４、5階、管理会社 合人社計画研究所・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/22575）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/142337509": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "恵比寿スカイハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「恵比寿スカイハイツ」（東京都渋谷区恵比寿西２丁目６－１４、9階、管理会社 東急コミュニティー・旧分譲主 長谷工不動産・施工 長谷川工務店、https://t23m-navi.jp/indexes/d/35278）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+  },
+  "way/142446467": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "メゾンドエビス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メゾンドエビス」（東京都渋谷区恵比寿西２丁目３－１１、10階、管理会社 東急コミュニティー・旧分譲主 不明・施工 冨士工、https://t23m-navi.jp/indexes/d/22502）と対応する可能性（推定・距離4m）。名前で確認できないため未登録"
+  },
+  "way/142226756": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "サンリーブ恵比寿",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンリーブ恵比寿」（東京都渋谷区恵比寿西２丁目６－３、11階、管理会社 東急コミュニティー・旧分譲主 トーショースチール・施工 東急建設、https://t23m-navi.jp/indexes/d/4256）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/60442258": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "代官山デュープレックス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "古久根建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/22556",
+     "note": "1999年8月築・14階（マンションナビ「代官山デュープレックス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "リテック・コンサルタンツ",
+     "source_url": "https://t23m-navi.jp/indexes/d/22556",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/22556",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1329234570": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ミツワマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ミツワマンション」（東京都渋谷区恵比寿西２丁目１－７、10階、管理会社 東急コミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/35848）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/141906531": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "グレイス代官山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グレイス代官山」（東京都渋谷区恵比寿西１丁目２１－３、14階、管理会社 日本ハウズイング・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/20221）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/1027050876": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ザ・パークハウス代官山レジデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ザ・パークハウス代官山レジデンス」（東京都渋谷区恵比寿西１丁目３３－２７、13階、管理会社 三菱地所コミュニティ・旧分譲主 三菱地所レジデンス・施工 東急建設、https://t23m-navi.jp/indexes/d/1902376）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/142337494": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ノトス代官山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ノトス代官山」（東京都渋谷区恵比寿西２丁目１２－１、6階、管理会社 東急コミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/108141）と対応する可能性（推定・距離44m）。名前で確認できないため未登録"
+  },
+  "way/142113762": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "恵比寿富士蔵ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「恵比寿富士蔵ハイツ」（東京都渋谷区恵比寿西１丁目３－１、9階、管理会社 自主管理・旧分譲主 富士蔵・施工 佐田建設、https://t23m-navi.jp/indexes/d/22529）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/142337510": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "代官山ハウス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「代官山ハウス」（東京都渋谷区恵比寿西２丁目１２－１９、6階、管理会社 日広管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/170733）と対応する可能性（推定・距離58m）。名前で確認できないため未登録"
+  },
+  "way/142446469": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "JPC恵比寿マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「JPC恵比寿マンション」（東京都渋谷区恵比寿西２丁目１１－４、6階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/24619）と対応する可能性（推定・距離64m）。名前で確認できないため未登録"
+  },
+  "way/142077211": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "恵比寿日基ビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「恵比寿日基ビル」（東京都渋谷区恵比寿西１丁目７―１３、5階、管理会社 サンワークス・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4198219）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/1329234572": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "恵比寿ファイブホームズ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「恵比寿ファイブホームズ」（東京都渋谷区恵比寿西２丁目２－６、9階、管理会社 ハリマビステム・旧分譲主 不明・施工 安藤建設、https://t23m-navi.jp/indexes/d/4214520）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/141906547": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ファスト東横ビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ファスト東横ビル」（東京都渋谷区恵比寿西１丁目３２ー１２、5階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4198442）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/141294055": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "菱和パレス青山南",
+   "relations": [],
+   "memo": "位置と階数が近い物件「菱和パレス青山南」（東京都渋谷区東１丁目２－２４、8階、管理会社 クレアスコミュニティー・旧分譲主 菱和ライフクリエイト・施工 石田組、https://t23m-navi.jp/indexes/d/6821）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/142757265": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ペガサスマンション恵比寿",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ペガサスマンション恵比寿」（東京都渋谷区東２丁目２７－１４、7階、管理会社 日本ハウズイング・旧分譲主 三武・施工 多田建設、https://t23m-navi.jp/indexes/d/12678）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/141297005": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "シャンボール常磐松",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シャンボール常磐松」（東京都渋谷区東４丁目４－１２、7階、管理会社 東急コミュニティー・旧分譲主 大蔵屋・施工 小田急建設、https://t23m-navi.jp/indexes/d/22486）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/142757243": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "カーサ第2渋谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「カーサ第2渋谷」（東京都渋谷区東２丁目２７－１１、6階、管理会社 日本管財住宅管理・旧分譲主 中野組・施工 中野組、https://t23m-navi.jp/indexes/d/8031）と対応する可能性（推定・距離5m）。名前で確認できないため未登録"
+  },
+  "way/143059353": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ステージファースト恵比寿東",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ステージファースト恵比寿東」（東京都渋谷区東３丁目２１－７、7階、管理会社 快適空間・旧分譲主 明和住販・施工 不明、https://t23m-navi.jp/indexes/d/140700）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/141293911": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ベルファース渋谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ベルファース渋谷」（東京都渋谷区東１丁目２－２、7階、管理会社 大京アステージ・旧分譲主 オリックス・リアルエステート・施工 多田建設、https://t23m-navi.jp/indexes/d/109241）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/218092625": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "エクセルハイム恵比寿",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクセルハイム恵比寿」（東京都渋谷区東３丁目２４－１４、7階、管理会社 サニーライフ・旧分譲主 盟和産業・施工 新建設、https://t23m-navi.jp/indexes/d/22484）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/1554394414": {
+   "checked_at": "2026-11-14",
+   "unknown": [
+    "property_manager"
+   ],
+   "name": "渋谷ソーシャルハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三平興業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4218042",
+     "note": "1980年11月築・7階（マンションナビ「渋谷ソーシャルハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "加島不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4218042",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/142757220": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ストーク代官山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ストーク代官山」（東京都渋谷区東２丁目２６－１５、7階、管理会社 レーベンコミュニティ・旧分譲主 不明・施工 三和建物、https://t23m-navi.jp/indexes/d/29565）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/142757194": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "セントラル恵比寿ビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「セントラル恵比寿ビル」（東京都渋谷区東２丁目２９－６、8階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/143605）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/143460512": {
+   "checked_at": "2026-11-14",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "小倉ビル",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "自主管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/4198401",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/60739617": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "SUビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "馬渕建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4242",
+     "note": "1992年12月築・9階（マンションナビ「SUビル」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "自主管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/4242",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/218023506": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "シャンボール恵比寿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://t23m-navi.jp/indexes/d/12621",
+     "note": "1983年8月築・11階（マンションナビ「シャンボール恵比寿」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大蔵屋",
+     "source_url": "https://t23m-navi.jp/indexes/d/12621",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "秀栄興産",
+     "source_url": "https://t23m-navi.jp/indexes/d/12621",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/93182026": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "フラッツ景丘",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/24664",
+     "note": "1983年10月築・7階（マンションナビ「フラッツ景丘」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東京興産",
+     "source_url": "https://t23m-navi.jp/indexes/d/24664",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "田園都市ライフサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/24664",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/218023546": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "クレヴィア恵比寿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/118782",
+     "note": "2010年3月築・14階（マンションナビ「クレヴィア恵比寿」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠都市開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/118782",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/118782",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/218023498": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ルイシャトレ恵比寿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/8080",
+     "note": "1985年3月築・11階（マンションナビ「ルイシャトレ恵比寿」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ニチモ",
+     "source_url": "https://t23m-navi.jp/indexes/d/8080",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/8080",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/218023543": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "クレスト恵比寿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大日本土木",
+     "source_url": "https://t23m-navi.jp/indexes/d/7244",
+     "note": "1980年7月築・11階（マンションナビ「クレスト恵比寿」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "氷川商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/7244",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/7244",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/383586553": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "第2エビスハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三恵建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/37856",
+     "note": "1967年12月築・8階（マンションナビ「第2エビスハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三栄コーポ",
+     "source_url": "https://t23m-navi.jp/indexes/d/37856",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "クラシテ",
+     "source_url": "https://t23m-navi.jp/indexes/d/37856",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/123684705": {
+   "checked_at": "2026-11-14",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "陸中ビルハイツ",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "自主管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/133881",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/383586551": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ディアナガーデン恵比寿TheHouse",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ディアナガーデン恵比寿TheHouse」（東京都渋谷区恵比寿４丁目１２－１５、8階、管理会社 モリモトクオリティ・旧分譲主 モリモト・施工 東亜建設工業、https://t23m-navi.jp/indexes/d/4219089）と対応する可能性（推定・距離63m）。名前で確認できないため未登録"
+  },
+  "way/217919924": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "東急ドエルグラフィオ広尾",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/110934",
+     "note": "2001年1月築・12階（マンションナビ「東急ドエルグラフィオ広尾」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/110934",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/110934",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/217919768": {
+   "checked_at": "2026-11-14",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "第2広尾フラワーハイホームＡ棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "角栄建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/69217",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/141478766": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "代官山マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「代官山マンション」（東京都渋谷区代官山町４－１、13階、管理会社 三菱地所コミュニティ・旧分譲主 日章産業・施工 清水建設、https://t23m-navi.jp/indexes/d/132037）と対応する可能性（推定・距離65m）。名前で確認できないため未登録"
+  },
+  "way/1027050861": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "パークリュクス恵比寿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://t23m-navi.jp/indexes/d/195965",
+     "note": "2011年10月築・14階（マンションナビ「パークリュクス恵比寿」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/195965",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/195965",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/393404322": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "プラウド恵比寿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/1305890",
+     "note": "2012年3月築・8階（マンションナビ「プラウド恵比寿」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/1305890",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1305890",
+     "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4209616",
+     "note": "2020年1月築・11階（マンションナビ「プラウド恵比寿ヒルサイドガーデン」）。出典はこの1件のみ"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4192996",
+     "note": "2016年11月築・13階（マンションナビ「プラウド恵比寿南」）。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/142545759": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "第1恵比寿マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「第1恵比寿マンション」（東京都渋谷区恵比寿南２丁目３－３、7階、管理会社 シートークプラス・旧分譲主 国分建設・施工 国分建設、https://t23m-navi.jp/indexes/d/55417）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/692167285": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "オーパスレジデンス恵比寿",
+   "relations": [],
+   "memo": "位置と階数が近い物件「オーパスレジデンス恵比寿」（東京都渋谷区恵比寿南２丁目４－４、13階、管理会社 ケン・コーポレーション・旧分譲主 不明・施工 ピーエス三菱、https://t23m-navi.jp/indexes/d/4216991）と対応する可能性（推定・距離40m）。名前で確認できないため未登録"
+  },
+  "way/692167261": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "マンション南恵比寿",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/12779",
+     "note": "1974年8月築・9階（マンションナビ「マンション南恵比寿」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日通不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/12779",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/12779",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/691841377": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ガーデンヒル恵比寿南",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "ミトモ建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/23100",
+     "note": "2000年7月築・5階（マンションナビ「ガーデンヒル恵比寿南」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "コスミックジャパン",
+     "source_url": "https://t23m-navi.jp/indexes/d/23100",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/23100",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/393407135": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "クオリア恵比寿サウス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クオリア恵比寿サウス」（東京都渋谷区恵比寿南２丁目７－４、6階、管理会社 東京建物アメニティサポート・旧分譲主 東急不動産・施工 東急建設、https://t23m-navi.jp/indexes/d/22593）と対応する可能性（推定・距離62m）。名前で確認できないため未登録"
+  },
+  "way/692167640": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "恵比寿ビリジアン",
+   "relations": [],
+   "memo": "位置と階数が近い物件「恵比寿ビリジアン」（東京都渋谷区恵比寿南１丁目２５－４、6階、管理会社 日本ハウズイング・旧分譲主 不明・施工 山田建設、https://t23m-navi.jp/indexes/d/34797）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/1027050872": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ハイネス代官山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハイネス代官山」（東京都渋谷区恵比寿南３丁目７－２、9階、管理会社 ハイネス管理・旧分譲主 ハイネス恒産・施工 山田建設、https://t23m-navi.jp/indexes/d/4196955）と対応する可能性（推定・距離52m）。名前で確認できないため未登録"
+  },
+  "way/692167419": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "恵比寿パレス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「恵比寿パレス」（東京都渋谷区恵比寿南１丁目１７－５、5階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/149619）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+  },
+  "way/142077172": {
+   "checked_at": "2026-11-14",
+   "unknown": [],
+   "name": "ブラウンヴェセル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ブラウンヴェセル」（東京都渋谷区恵比寿南１丁目２－１２、8階、管理会社 シノザキコミュニティ・旧分譲主 不明・施工 ミモト建設、https://t23m-navi.jp/indexes/d/1869502）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
   }
  }
 }
