@@ -1799,8 +1799,10 @@
    ]
   },
   "way/148781458": {
-   "checked_at": "2026-11-08",
-   "unknown": [],
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
    "name": "神谷町MTビル",
    "relations": [
     {
@@ -2040,7 +2042,7 @@
    ]
   },
   "way/145394373": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-15",
    "unknown": [],
    "name": "三菱商事ビルディング",
    "relations": [
@@ -2049,6 +2051,12 @@
      "company": "三菱商事",
      "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E5%95%86%E4%BA%8B%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
      "note": "東京都の資料でも事業者・所有者は三菱商事（2020年10月時点）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_mitsubishishojibuilding",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
     }
    ]
   },
@@ -6566,7 +6574,7 @@
    ]
   },
   "way/484695620": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-15",
    "unknown": [],
    "name": "JR南新宿ビル",
    "relations": [
@@ -6581,6 +6589,24 @@
      "company": "みずほ信託銀行",
      "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-minami-shinjuku-building",
      "note": "2022年時点の所有者（JR東日本不動産投資顧問が組成したファンドへ売却後の信託名義）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-minami-shinjuku-building",
+     "note": "施工会社（清水建設・日本電設工業）（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "operator",
+     "company": "ジェイアール東日本ビルディング",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-minami-shinjuku-building",
+     "note": "運営会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "JR東日本ビルテック",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-minami-shinjuku-building",
+     "note": "設備管理会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
     }
    ]
   },
@@ -11708,15 +11734,19 @@
    ]
   },
   "way/454866513": {
-   "checked_at": "2026-11-09",
-   "unknown": [],
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
    "name": "ドゥ・トゥールキャナル＆スパ ウエスト棟",
    "relations": [],
    "memo": "日建連サステナブル建築事例集に記載があったが、資料が「記載内容の二次利用を禁止」としているため出典に使わず未登録"
   },
   "way/454866514": {
-   "checked_at": "2026-11-09",
-   "unknown": [],
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
    "name": "ドゥ・トゥールキャナル＆スパ イースト棟",
    "relations": [],
    "memo": "日建連サステナブル建築事例集に記載があったが、資料が「記載内容の二次利用を禁止」としているため出典に使わず未登録"
@@ -15943,10 +15973,29 @@
    ]
   },
   "way/847361874": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-15",
    "unknown": [],
    "name": "日比谷三井タワー",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_tokyo-midtown-hibiya",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料「東京ミッドタウン日比谷」の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_tokyo-midtown-hibiya",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料「東京ミッドタウン日比谷」の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産ビルマネジメント",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_tokyo-midtown-hibiya",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料「東京ミッドタウン日比谷」の建物諸元）"
+    }
+   ],
    "memo": "日建連サステナブル建築事例集に記載があったが、資料が「記載内容の二次利用を禁止」としているため出典に使わず未登録"
   },
   "way/1031568319": {
@@ -15981,12 +16030,23 @@
    ]
   },
   "way/333413426": {
-   "checked_at": "2026-11-10",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-15",
+   "unknown": [],
    "name": "msb Tamachi 田町ステーションタワーN",
-   "relations": []
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京ガス不動産",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2022/vol11_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「田町ステーションタワーN」）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2022/vol11_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「田町ステーションタワーN」）"
+    }
+   ]
   },
   "way/882217709": {
    "checked_at": "2026-11-10",
@@ -16510,12 +16570,23 @@
    "relations": []
   },
   "way/170739976": {
-   "checked_at": "2026-11-10",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-15",
+   "unknown": [],
    "name": "上野フロンティアタワー",
-   "relations": []
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大丸松坂屋百貨店",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal18_01.pdf",
+     "note": "建築主（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal18_01.pdf",
+     "note": "施工（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
   },
   "way/89218720": {
    "checked_at": "2026-11-10",
@@ -17036,10 +17107,23 @@
    "relations": []
   },
   "way/929171296": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-15",
    "unknown": [],
    "name": "SMBC豊洲ビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2022/vol11_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「SMBC 豊洲ビル」）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2022/vol11_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「SMBC 豊洲ビル」）"
+    }
+   ],
    "memo": "日建連サステナブル建築事例集（豊洲ベイサイドクロス）に施工者の記載があったが、資料が「記載内容の二次利用を禁止」としているため出典に使わず未登録"
   },
   "way/163551940": {
@@ -28113,6 +28197,2400 @@
    "name": "ブラウンヴェセル",
    "relations": [],
    "memo": "位置と階数が近い物件「ブラウンヴェセル」（東京都渋谷区恵比寿南１丁目２－１２、8階、管理会社 シノザキコミュニティ・旧分譲主 不明・施工 ミモト建設、https://t23m-navi.jp/indexes/d/1869502）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/168966369": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "日立ソリューションズタワーB",
+   "relations": []
+  },
+  "way/168966374": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "品川シーサイドパークタワー",
+   "relations": []
+  },
+  "way/326826206": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グランドプリンスホテル高輪",
+   "relations": []
+  },
+  "way/149860753": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ニューピア竹芝ノースタワー",
+   "relations": []
+  },
+  "way/145404000": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "中央合同庁舎第5号館 本館",
+   "relations": []
+  },
+  "way/23974980": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "都市センターホテル",
+   "relations": [],
+   "memo": "リーガロイヤルホテルグループの一員（千代田区観光協会サイト）。運営会社の法人名は未確認"
+  },
+  "way/168966367": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ホテルサンルート品川シーサイド",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_shinagawaseasideeasttower",
+     "note": "品川シーサイドイーストタワー（地上23階、2004年8月竣工。ホテルは16〜22階）の建物諸元。設計も鹿島建設"
+    },
+    {
+     "role": "owner",
+     "company": "インベスコ・オフィス・ジェイリート投資法人",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_shinagawaseasideeasttower",
+     "note": "事業者・所有者（2020年3月現在の建物諸元）。現在の所有者は未確認"
+    }
+   ]
+  },
+  "way/1243868991": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "プラウドタワー武蔵小金井クロスウエスト",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000406786/",
+     "note": "2020年5月築・地上26階"
+    }
+   ]
+  },
+  "way/240751512": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "中野セントラルパーク サウス（南棟）",
+   "relations": []
+  },
+  "way/579044958": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "大泉学園ゆめりあ2",
+   "relations": []
+  },
+  "way/217384026": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "トミンタワー26号棟",
+   "relations": []
+  },
+  "way/374896295": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "順天堂大学医学部付属順天堂医院B棟",
+   "relations": [],
+   "memo": "検索要約に「清水建設の設計施工」との記載があったが、開いた資料で確認できず未登録"
+  },
+  "way/149860791": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ニューピア竹芝サウスタワー",
+   "relations": []
+  },
+  "way/145495565": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "新宿三井ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_shinjuku-mitsui-building",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和4年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_shinjuku-mitsui-building",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和4年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産ビルマネジメント",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_shinjuku-mitsui-building",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和4年度 の建物諸元）"
+    }
+   ]
+  },
+  "way/535427342": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "JR新宿ミライナタワー",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国土交通省",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_jr_shinjuku_miraina_tower",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_jr_shinjuku_miraina_tower",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_jr_shinjuku_miraina_tower",
+     "note": "施工会社（大林・大成・鉄建・フジタ建設共同企業体）（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_jr_shinjuku_miraina_tower",
+     "note": "施工会社（大林・大成・鉄建・フジタ建設共同企業体）（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_jr_shinjuku_miraina_tower",
+     "note": "施工会社（大林・大成・鉄建・フジタ建設共同企業体）（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_jr_shinjuku_miraina_tower",
+     "note": "施工会社（大林・大成・鉄建・フジタ建設共同企業体）（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "operator",
+     "company": "JR東日本ビルディング",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_jr_shinjuku_miraina_tower",
+     "note": "運営会社（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "JR東日本ビルテック",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_jr_shinjuku_miraina_tower",
+     "note": "設備管理会社（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    }
+   ]
+  },
+  "way/338737796": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "品川シーズンテラス",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "NTT都市開発",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_shinagawa_season_terrace",
+     "note": "事業者・所有者（共同）（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "大成建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_shinagawa_season_terrace",
+     "note": "事業者・所有者（共同）（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "NTT都市開発リート投資法人",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_shinagawa_season_terrace",
+     "note": "事業者・所有者（共同）（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "大成建設プライベート投資法人",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_shinagawa_season_terrace",
+     "note": "事業者・所有者（共同）（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "東京都市開発",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_shinagawa_season_terrace",
+     "note": "事業者・所有者（共同）（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "東京都下水道局",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_shinagawa_season_terrace",
+     "note": "事業者・所有者（共同）（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_shinagawa_season_terrace",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "品川シーズンテラス",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_shinagawa_season_terrace",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    }
+   ]
+  },
+  "relation/4250778": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "三井住友銀行本店ビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_sumitomo_mitsui_banking_head_office",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_sumitomo_mitsui_banking_head_office",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産ビルマネジメント",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_sumitomo_mitsui_banking_head_office",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    }
+   ]
+  },
+  "way/151481853": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "銀座三井ビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_Ginzamitsuibuilding",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_Ginzamitsuibuilding",
+     "note": "施工会社（共同企業体）（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_Ginzamitsuibuilding",
+     "note": "施工会社（共同企業体）（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産ビルマネジメント",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_Ginzamitsuibuilding",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産ファシリティーズ",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_Ginzamitsuibuilding",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    }
+   ]
+  },
+  "way/87510456": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "日本電気本社ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_NEC_Headofficebuilding",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "日本電気",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_NEC_Headofficebuilding",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_NEC_Headofficebuilding",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_NEC_Headofficebuilding",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "NECファシリティーズ",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_NEC_Headofficebuilding",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    }
+   ]
+  },
+  "way/187748880": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "日本橋三井タワー",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_Nihonbashimitsuitower",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "千疋屋総本店",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_Nihonbashimitsuitower",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_Nihonbashimitsuitower",
+     "note": "施工会社（鹿島・清水・三井住友・銭高・東レ・佐藤 共同企業体）（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_Nihonbashimitsuitower",
+     "note": "施工会社（鹿島・清水・三井住友・銭高・東レ・佐藤 共同企業体）（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_Nihonbashimitsuitower",
+     "note": "施工会社（鹿島・清水・三井住友・銭高・東レ・佐藤 共同企業体）（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "銭高組",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_Nihonbashimitsuitower",
+     "note": "施工会社（鹿島・清水・三井住友・銭高・東レ・佐藤 共同企業体）（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東レ建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_Nihonbashimitsuitower",
+     "note": "施工会社（鹿島・清水・三井住友・銭高・東レ・佐藤 共同企業体）（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_Nihonbashimitsuitower",
+     "note": "施工会社（鹿島・清水・三井住友・銭高・東レ・佐藤 共同企業体）（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産ビルマネジメント",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r7_Nihonbashimitsuitower",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和7年度 の建物諸元）"
+    }
+   ]
+  },
+  "way/145403204": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "飯野ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "飯野海運",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_iinobuilding",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_iinobuilding",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "イイノ・ビルテック",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_iinobuilding",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    }
+   ]
+  },
+  "way/91264848": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "サピアタワー",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_sapiatower",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_sapiatower",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_sapiatower",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "ジェイアール東日本ビルディング",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_sapiatower",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ホテル",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_sapiatower",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    }
+   ]
+  },
+  "way/151481757": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "汐留シティセンター",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "アルダニー・インベストメンツ・ピーティーイー・リミテッド",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_shiodomecitycenter",
+     "note": "事業者・所有者（共同）（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "パナソニック",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_shiodomecitycenter",
+     "note": "事業者・所有者（共同）（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "東日本鉄道文化財団",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_shiodomecitycenter",
+     "note": "事業者・所有者（共同）（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_shiodomecitycenter",
+     "note": "事業者・所有者（共同）（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_shiodomecitycenter",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_shiodomecitycenter",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    }
+   ]
+  },
+  "way/151481820": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "汐留タワー",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三菱UFJ信託銀行",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_shiodometower",
+     "note": "事業者・所有者（信託受託者）（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_shiodometower",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "鹿島建物総合管理",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_shiodometower",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+    }
+   ]
+  },
+  "way/207150002": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "赤坂Bizタワー",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "TBSホールディングス",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_akasaka-biz-tower",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_akasaka-biz-tower",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産ビルマネジメント",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_akasaka-biz-tower",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    }
+   ]
+  },
+  "relation/3818454": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グラントウキョウノースタワー",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_grantokyo-north-tower",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_grantokyo-north-tower",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_grantokyo-north-tower",
+     "note": "施工会社（東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体）（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_grantokyo-north-tower",
+     "note": "施工会社（東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体）（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_grantokyo-north-tower",
+     "note": "施工会社（東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体）（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_grantokyo-north-tower",
+     "note": "施工会社（東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体）（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_grantokyo-north-tower",
+     "note": "施工会社（東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体）（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_grantokyo-north-tower",
+     "note": "施工会社（東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体）（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_grantokyo-north-tower",
+     "note": "施工会社（東京駅八重洲口開発計画北ビルⅠ期新築工事共同企業体）（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "JR東日本クロスステーション",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_grantokyo-north-tower",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産ビルマネジメント",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_grantokyo-north-tower",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    }
+   ]
+  },
+  "way/95274405": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グラントウキョウサウスタワー",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_grantokyo-south-tower",
+     "note": "事業者（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "日本ビルファンド投資法人",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_grantokyo-south-tower",
+     "note": "事業者（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "鹿島八重洲開発",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_grantokyo-south-tower",
+     "note": "事業者（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "三井住友信託銀行",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_grantokyo-south-tower",
+     "note": "事業者（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "ジェイアール東日本ビルディング",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_grantokyo-south-tower",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    }
+   ],
+   "memo": "施工は「東京駅八重洲口開発計画南棟新築工事共同企業体」（構成会社は資料に記載なし）"
+  },
+  "way/74265116": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "JR東急目黒ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "東急",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    }
+   ]
+  },
+  "way/1059984885": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "JR東急目黒ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "東急",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    }
+   ]
+  },
+  "way/1059984886": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "JR東急目黒ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "owner",
+     "company": "東急",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    }
+   ]
+  },
+  "way/187653204": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "アートヴィレッジ大崎セントラルタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_art-village-osaki-central-tower",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和4年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林新星和不動産",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r4_art-village-osaki-central-tower",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和4年度 の建物諸元）"
+    }
+   ],
+   "memo": "所有者は「アートヴィレッジ大崎セントラルタワー管理組合」（区分所有）と記載"
+  },
+  "relation/2266005": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "新宿住友ビルディング",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal48_02.pdf",
+     "note": "建築主（日本エレベーター協会 Elevator Journal No.48 建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal48_02.pdf",
+     "note": "施工：鹿島建設・三井住友建設・竹中工務店JV（新築時）。2020年のリニューアル施工は大成建設"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal48_02.pdf",
+     "note": "施工：鹿島建設・三井住友建設・竹中工務店JV（新築時）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal48_02.pdf",
+     "note": "施工：鹿島建設・三井住友建設・竹中工務店JV（新築時）"
+    }
+   ]
+  },
+  "way/312900232": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "新宿センタービル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.belca.or.jp/fwp/wp-content/uploads/2025/07/prize20-2.pdf",
+     "note": "施工者（BELCA賞 ロングライフ部門 資料、1979年竣工）"
+    }
+   ]
+  },
+  "way/137626356": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新宿野村ビル",
+   "relations": [],
+   "memo": "1978年竣工時の施工会社は確認できず。2015〜2016年の長周期地震動対策工事は竹中工務店が設計・施工（野村不動産・野村不動産オフィスファンド投資法人・竹中工務店の共同発表 https://www.takenaka.co.jp/news/2015/02/02/20150219.pdf）"
+  },
+  "way/116596175": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "京王プラザホテル",
+   "relations": []
+  },
+  "way/852000385": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "東急歌舞伎町タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東急",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal46_02.pdf",
+     "note": "建築主（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "developer",
+     "company": "東急レクリエーション",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal46_02.pdf",
+     "note": "建築主（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal46_02.pdf",
+     "note": "施工：清水・東急建設共同企業体（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal46_02.pdf",
+     "note": "施工：清水・東急建設共同企業体（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
+  },
+  "way/145495557": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "モード学園コクーンタワー",
+   "relations": []
+  },
+  "way/448633267": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "小田急サザンタワー",
+   "relations": []
+  },
+  "way/158802528": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ヒルトン東京",
+   "relations": []
+  },
+  "way/137626285": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "損保ジャパン本社ビル",
+   "relations": []
+  },
+  "way/620756764": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "住友不動産大崎ツインビル東館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2023/vol12_2-2.pdf",
+     "note": "施主（駒井ハルテック技報 Vol.12 工事紹介）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2023/vol12_2-2.pdf",
+     "note": "施工者 清水建設 東京支店（駒井ハルテック技報 Vol.12 工事紹介）"
+    }
+   ]
+  },
+  "way/215734833": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ガーデンシティ品川御殿山",
+   "relations": []
+  },
+  "way/306095927": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "住友不動産新宿グランドタワー",
+   "relations": []
+  },
+  "way/571960032": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "住友不動産新宿セントラルパークタワー",
+   "relations": []
+  },
+  "way/1228173990": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "住友不動産新宿ファーストタワー",
+   "relations": []
+  },
+  "way/158191290": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "西新宿三井ビルディング",
+   "relations": []
+  },
+  "way/95793043": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "KDDIビル",
+   "relations": []
+  },
+  "way/566237490": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "住友不動産大崎ガーデンタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "西品川一丁目地区市街地再開発組合",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2019/vol8_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「西品川一丁目地区」）"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2019/vol8_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「西品川一丁目地区」）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2019/vol8_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「西品川一丁目地区」）。A街区（地上24階）"
+    }
+   ]
+  },
+  "way/155570988": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ダイヤゲート池袋",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "西武鉄道",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2020/vol9_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「西武鉄道池袋ビル新築」）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2020/vol9_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「西武鉄道池袋ビル新築」）。大林・西武建設工事建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西武建設",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2020/vol9_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「西武鉄道池袋ビル新築」）。大林・西武建設工事建設共同企業体"
+    }
+   ]
+  },
+  "way/617560918": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "渋谷スクランブルスクエア",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東急",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2021/vol10_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「渋谷スクランブルスクエア」）"
+    },
+    {
+     "role": "developer",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2021/vol10_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「渋谷スクランブルスクエア」）"
+    },
+    {
+     "role": "developer",
+     "company": "東京地下鉄",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2021/vol10_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「渋谷スクランブルスクエア」）"
+    }
+   ],
+   "memo": "施工は「渋谷駅街区東棟新築工事共同企業体」（構成会社はこの資料に記載なし）"
+  },
+  "way/1237939469": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "JR目黒MARCビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "JR東日本ビルディング",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2023/vol12_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「JR 目黒 MARC」）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2023/vol12_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「JR 目黒 MARC」）。竹中・鉄建JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2023/vol12_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「JR 目黒 MARC」）。竹中・鉄建JV"
+    }
+   ]
+  },
+  "way/1158739441": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "麻布台ヒルズ森JPタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "虎ノ門・麻布台地区市街地再開発組合",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2024/vol13_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「虎ノ門・麻布台地区」）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2024/vol13_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「虎ノ門・麻布台地区」）。A街区"
+    },
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal61_01.pdf",
+     "note": "特定建築者（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
+  },
+  "way/631442240": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "msb Tamachi 田町ステーションタワーS",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2019/vol8_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「ＴＧＭＭ芝浦」）"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2019/vol8_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「ＴＧＭＭ芝浦」）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2019/vol8_2-2.pdf",
+     "note": "施主・施工者（駒井ハルテック技報 工事紹介「ＴＧＭＭ芝浦」）。TGMM芝浦プロジェクト A棟・ホテル棟（地上31階）"
+    }
+   ]
+  },
+  "way/782276571": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "中野ツインマークタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0024206/",
+     "note": "2012年8月築・29階（ノムコム マンションライブラリー）"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0024206/",
+     "note": "分譲"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0024206/",
+     "note": "分譲"
+    }
+   ]
+  },
+  "way/1245161849": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ザ・パークハウス中野タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0029902/",
+     "note": "2017年7月築・24階（ノムコム マンションライブラリー）"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0029902/",
+     "note": "分譲"
+    },
+    {
+     "role": "developer",
+     "company": "首都圏不燃建築公社",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0029902/",
+     "note": "分譲"
+    }
+   ]
+  },
+  "way/1511460112": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "シティタワーズ板橋大山サウスタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM2065667/",
+     "note": "2024年12月築・地上26階（三井のリハウス マンションライブラリー）"
+    }
+   ]
+  },
+  "way/183101570": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "メルクマール笹塚",
+   "relations": []
+  },
+  "way/759392886": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "アルファグランデ小岩スカイファースト",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0037861/",
+     "note": "施工 大成建設／スターツCAM。2015年4月築・29階（ノムコム）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "スターツCAM",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0037861/",
+     "note": "施工 大成建設／スターツCAM（ノムコム）"
+    },
+    {
+     "role": "developer",
+     "company": "スターツコーポレーション",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0037861/",
+     "note": "分譲"
+    }
+   ]
+  },
+  "way/759543001": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "プラウドタワー小岩ファースト",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0040409/",
+     "note": "2022年3月築・22階（ノムコム）"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0040409/",
+     "note": "分譲"
+    },
+    {
+     "role": "developer",
+     "company": "タカラレーベン",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0040409/",
+     "note": "分譲"
+    },
+    {
+     "role": "developer",
+     "company": "清水建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0040409/",
+     "note": "分譲"
+    }
+   ]
+  },
+  "way/428004852": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "紀尾井タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "西武プロパティーズ",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal12_01.pdf",
+     "note": "建築主（Elevator Journal No.12 東京ガーデンテラス紀尾井町の建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal12_01.pdf",
+     "note": "施工（紀尾井タワー）：鹿島・鉄建・熊谷建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal12_01.pdf",
+     "note": "施工（紀尾井タワー）：鹿島・鉄建・熊谷建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal12_01.pdf",
+     "note": "施工（紀尾井タワー）：鹿島・鉄建・熊谷建設共同企業体"
+    }
+   ]
+  },
+  "way/1241874009": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "プラウドタワー金町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0188609/",
+     "note": "2021年6月築・地上21階（三井のリハウス マンションライブラリー）"
+    }
+   ]
+  },
+  "way/22918544": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "豊洲センタービル アネックス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal46_04.pdf",
+     "note": "施工（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
+  },
+  "way/741868660": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "イースト21タワー",
+   "relations": []
+  },
+  "way/1313249018": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "TOC有明",
+   "relations": []
+  },
+  "way/434687415": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ロッテシティホテル錦糸町",
+   "relations": []
+  },
+  "way/140109074": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "中央合同庁舎第2号館",
+   "relations": []
+  },
+  "way/168966370": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "日立ソリューションズタワーA",
+   "relations": []
+  },
+  "way/324418651": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "越中島会館",
+   "relations": []
+  },
+  "way/163551921": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "シティハイツ港南",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "港区",
+     "source_url": "https://www.city.minato.tokyo.jp/documents/8017/20260116143019.pdf",
+     "note": "港区特定公共賃貸住宅（港区「シティハイツ港南等大規模改修工事に係るサウンディング型市場調査 実施要領」令和8年1月）"
+    }
+   ]
+  },
+  "way/109684614": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新青山ビルイストマンション",
+   "relations": []
+  },
+  "way/98473412": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "第一ホテル 両国",
+   "relations": []
+  },
+  "way/765033009": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "シティテラス町田ステーションコート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "多田建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0034707/",
+     "note": "2019年10月築・19階（ノムコム）"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0034707/",
+     "note": "分譲"
+    }
+   ]
+  },
+  "way/502570229": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "シティタワー調布南ステーションコート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大豊建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204177",
+     "note": "2017年9月築（マンションナビ）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204177",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/229411830": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "Brillia上野Garden",
+   "relations": []
+  },
+  "way/1245467041": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "シティハウス西池袋",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0040961/",
+     "note": "2022年12月築・19階（ノムコム）"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0040961/",
+     "note": "分譲"
+    }
+   ]
+  },
+  "way/249519201": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "リビオ東中野ヒルトップ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "アイサワ工業",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0188781/",
+     "note": "施工 アイサワ工業 他。2022年3月築（三井のリハウス）"
+    }
+   ]
+  },
+  "way/183582606": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クリオタワー大塚台",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.land-create.co.jp/mansion_guide/detail.php?id=25749",
+     "note": "2004年12月築（ランドクリエイト マンションガイド）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "明和地所",
+     "source_url": "https://www.land-create.co.jp/mansion_guide/detail.php?id=25749",
+     "note": "施主"
+    }
+   ]
+  },
+  "way/475434162": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ハイエスト荻窪",
+   "relations": []
+  },
+  "way/779049904": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クレヴィア巣鴨",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0025745/",
+     "note": "2013年6月築・19階（ノムコム）"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠都市開発",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0025745/",
+     "note": "分譲"
+    }
+   ]
+  },
+  "way/217955990": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ザ・ライオンズ上野の森",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0005538/",
+     "note": "2008年2月築・地上19階（三井のリハウス）"
+    }
+   ]
+  },
+  "way/179605923": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "プラウド門前仲町ディアージュ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "木内建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0030588/",
+     "note": "2018年2月築・19階（ノムコム）"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0030588/",
+     "note": "分譲"
+    }
+   ]
+  },
+  "way/176649853": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "田端ASUKAタワー",
+   "relations": []
+  },
+  "way/145344134": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "上野アインスタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0001861/",
+     "note": "2002年2月築・19階（ノムコム）"
+    },
+    {
+     "role": "developer",
+     "company": "エフ・ティー都市開発",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0001861/",
+     "note": "分譲"
+    },
+    {
+     "role": "developer",
+     "company": "藤和不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0001861/",
+     "note": "分譲（当時の社名）"
+    }
+   ]
+  },
+  "way/777557921": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "サウスフロンテージ町田参宮橋",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0003130/",
+     "note": "2000年10月築・18階（ノムコム）"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0003130/",
+     "note": "分譲"
+    }
+   ]
+  },
+  "way/1029365257": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "パークアクシス豊洲キャナル",
+   "relations": []
+  },
+  "way/528328304": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ザ・パークハビオ板橋区役所前",
+   "relations": []
+  },
+  "way/176484797": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "プライムメゾン大塚",
+   "relations": []
+  },
+  "way/545644594": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ヒューリック府中タワー高層棟",
+   "relations": []
+  },
+  "way/133628277": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "Daiwa荻窪タワー",
+   "relations": []
+  },
+  "way/155828707": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "丸井グループ本社",
+   "relations": []
+  },
+  "way/684949900": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "プライムメゾン板橋",
+   "relations": []
+  },
+  "way/126867282": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ビビオ赤羽アボードII",
+   "relations": []
+  },
+  "way/139078638": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "セコム本社ビル",
+   "relations": []
+  },
+  "way/115139806": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ニッセイアロマスクエア",
+   "relations": []
+  },
+  "way/160079349": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アルコタワー",
+   "relations": []
+  },
+  "way/58199796": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "墨田区役所",
+   "relations": []
+  },
+  "way/155046029": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アルカイースト",
+   "relations": []
+  },
+  "way/243878540": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "東京芸術センター",
+   "relations": []
+  },
+  "way/60794837": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ＮＴＴドコモ中野ビル",
+   "relations": [],
+   "memo": "中野区建設委員会資料（2020年6月8日）に、敷地内（中野四丁目2番74）の通路の所有者として株式会社NTTドコモと記載 https://kugikai-nakano.jp/shiryou/2061784547.pdf 。建物の所有者としての記載ではないため関係には登録しない"
+  },
+  "way/208431972": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "住友不動産神田ビル2号館",
+   "relations": []
+  },
+  "way/518122379": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "パソナスクエア",
+   "relations": []
+  },
+  "way/175403733": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "トーセイホテル ココネ上野御徒町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東鉄工業",
+     "source_url": "https://toseicorp.co.jp/news/files/20200123-02.pdf",
+     "note": "施工（トーセイ株式会社 2020年1月23日発表。所在地 台東区上野3-23-9、鉄骨造地上19階）"
+    },
+    {
+     "role": "developer",
+     "company": "トーセイ",
+     "source_url": "https://toseicorp.co.jp/news/files/20200123-02.pdf",
+     "note": "開業（2020年7月1日）を発表した事業者"
+    }
+   ]
+  },
+  "way/155144010": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ハートンホテル",
+   "relations": []
+  },
+  "way/222771609": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "住友不動産品川ビル",
+   "relations": []
+  },
+  "way/187653169": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "東五反田スクエア",
+   "relations": []
+  },
+  "way/201749169": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "オーバルコート大崎マークウエスト",
+   "relations": []
+  },
+  "way/667312308": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "三井ガーデンホテル五反田",
+   "relations": []
+  },
+  "way/1044651642": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "九段会館テラス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.tokyu-land.co.jp/news/assets/02525b2b72f61be38b9804dcac40f386.pdf",
+     "note": "施工者（東急不動産・鹿島建設の発表資料）"
+    }
+   ]
+  },
+  "way/1244777819": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "Dタワー豊洲",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://travel.watch.impress.co.jp/docs/news/1148159.html",
+     "note": "大和ハウス工業が豊洲埠頭4-1B地区に開発する複合施設（トラベル Watch 2018年10月16日）"
+    }
+   ]
+  },
+  "way/1023799959": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ホテルJALシティ東京 豊洲",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://travel.watch.impress.co.jp/docs/news/1148159.html",
+     "note": "ホテルが入る複合施設「Dタワー豊洲」の開発者（トラベル Watch 2018年10月16日）"
+    },
+    {
+     "role": "operator",
+     "company": "オークラ ニッコー ホテルマネジメント",
+     "source_url": "https://travel.watch.impress.co.jp/docs/news/1148159.html",
+     "note": "ホテルの運営管理契約を大和ハウス工業と締結（2017年9月7日）"
+    }
+   ]
+  },
+  "way/1245135046": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ソフィアタワー",
+   "relations": []
+  },
+  "way/967270344": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "日本青年館・日本スポーツ振興センタービル",
+   "relations": []
+  },
+  "way/420999767": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "BrilliaTower八王子",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "飛島建設",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0123768/",
+     "note": "2018年11月築・17階（三井のリハウス）"
+    }
+   ]
+  },
+  "way/184142918": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ルミナス立川プライムタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0013770/",
+     "note": "2003年5月築・17階（ノムコム）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東海興業",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0013770/",
+     "note": "2003年5月築・17階（ノムコム）"
+    },
+    {
+     "role": "developer",
+     "company": "日本勤労者住宅協会",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0013770/",
+     "note": "分譲"
+    }
+   ]
+  },
+  "way/1191967083": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ブリリア聖蹟桜ヶ丘ブルーミングテラス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0041993/",
+     "note": "2024年11月築・17階（ノムコム）"
+    },
+    {
+     "role": "developer",
+     "company": "東栄住宅",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0041993/",
+     "note": "分譲"
+    }
+   ]
+  },
+  "way/144848335": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ザ・パークハウス千代田麹町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0030206/",
+     "note": "2017年11月築・17階（ノムコム）"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0030206/",
+     "note": "分譲"
+    }
+   ]
+  },
+  "way/569831890": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "プラウド本郷ヒルトップ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0025958/",
+     "note": "2014年2月築・17階（ノムコム）"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0025958/",
+     "note": "分譲"
+    }
+   ]
+  },
+  "way/566236078": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "パークアクシス滝野川 ラ ブリーズ",
+   "relations": []
+  },
+  "way/149853746": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "浜離宮パークサイドプレイス",
+   "relations": []
+  },
+  "way/1388538731": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "シティハウス武蔵野",
+   "relations": []
+  },
+  "way/43988830": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アロフト東京銀座",
+   "relations": []
+  },
+  "way/172665585": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新橋東急ビル",
+   "relations": []
+  },
+  "way/171730108": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ヒューリック八丁堀ビル",
+   "relations": []
+  },
+  "way/143051434": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "秋葉原センタープレイスビル",
+   "relations": []
+  },
+  "way/89877471": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "東京都庁舎 第一本庁舎",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京都",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal3_06.pdf",
+     "note": "建築主（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal3_06.pdf",
+     "note": "施工：第一本庁舎は大成建設など12社JV（構成会社の全数は記載なし）（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
+  },
+  "way/145397143": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "読売新聞ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "読売新聞東京本社",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal4_05.pdf",
+     "note": "建築主（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal4_05.pdf",
+     "note": "施工（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
+  },
+  "way/149167543": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "東急プラザ銀座",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal10_06.pdf",
+     "note": "建築主（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal10_06.pdf",
+     "note": "施工（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
+  },
+  "relation/21295080": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "武蔵野音楽大学江古田キャンパス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "武蔵野音楽学園",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal14_04.pdf",
+     "note": "建築主（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal14_04.pdf",
+     "note": "施工（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
+  },
+  "way/145403154": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "日比谷パークフロント",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "グリーンアセットインベストメント特定目的会社",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal17_04.pdf",
+     "note": "建築主（ケネディクス・東急不動産・日本政策投資銀行の共同出資の特定目的会社）（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal17_04.pdf",
+     "note": "施工（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
+  },
+  "way/449619430": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "日本橋髙島屋三井ビルディング",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本橋二丁目地区市街地再開発組合",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal22_01.pdf",
+     "note": "建築主（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal22_01.pdf",
+     "note": "施工（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
+  },
+  "way/1181162211": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ヒューリックスクエア東京",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ヒューリック",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal23_05.pdf",
+     "note": "建築主（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal23_05.pdf",
+     "note": "施工（所在地 千代田区有楽町2-3-3、地上13階）（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
+  },
+  "way/819117399": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "虎ノ門ヒルズビジネスタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal31_04.pdf",
+     "note": "施工（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
+  },
+  "way/1156841864": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "KANDA SQUARE",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友商事",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal32_02.pdf",
+     "note": "建築主（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal32_02.pdf",
+     "note": "施工（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
+  },
+  "way/436096964": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "東京ポートシティー竹芝オフィスタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "アルベログランデ",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal33_01.pdf",
+     "note": "建築主（東急不動産と鹿島建設が設立した事業会社）（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal33_01.pdf",
+     "note": "施工（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
+  },
+  "way/98250475": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ヤンマー東京",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "セイレイ興産",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal41_02.pdf",
+     "note": "建築主（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal41_02.pdf",
+     "note": "施工（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
+  },
+  "way/68034865": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "田町センタービル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "田町ビル",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal42_02.pdf",
+     "note": "建築主（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal42_02.pdf",
+     "note": "施工（所在地 港区芝5-34-7、地上15階）（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
+  },
+  "way/1200029947": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "Shibuya Sakura Stage SHIBUYA Tower",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "渋谷駅桜丘口地区市街地再開発組合",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal51_03.pdf",
+     "note": "建築主（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal51_03.pdf",
+     "note": "施工：鹿島建設・戸田建設共同企業体（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal51_03.pdf",
+     "note": "施工：鹿島建設・戸田建設共同企業体（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ]
+  },
+  "way/92831653": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "大森ベルポートD館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "第一生命保険",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal36_01.pdf",
+     "note": "建築主（大森ベルポートA〜E館の施設全体として記載）（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ],
+   "memo": "同資料の施工欄（清水建設）は2019〜2022年のエレベーター改修時の記事に載ったもので、新築時の施工か判別できないため未登録"
+  },
+  "way/92831642": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "大森ベルポートE館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "第一生命保険",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal36_01.pdf",
+     "note": "建築主（大森ベルポートA〜E館の施設全体として記載）（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    }
+   ],
+   "memo": "同資料の施工欄（清水建設）は2019〜2022年のエレベーター改修時の記事に載ったもので、新築時の施工か判別できないため未登録"
+  },
+  "way/901881642": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "赤坂インターシティAIR",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "日鉄興和不動産",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_akasaka-intercity-air",
+     "note": "事業者・所有者（「日鉄興和不動産株式会社 他」と記載）（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_akasaka-intercity-air",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "赤坂インターシティマネジメント",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_akasaka-intercity-air",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和3年度 の建物諸元）"
+    }
+   ]
+  },
+  "way/181930209": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "室町東三井ビルディング（COREDO室町1）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_muromachi_mitsui_buildings",
+     "note": "事業者・所有者（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_muromachi_mitsui_buildings",
+     "note": "施工会社（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産ビルマネジメント",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_muromachi_mitsui_buildings",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    }
+   ]
+  },
+  "way/629051415": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "室町ちばぎん三井ビルディング（COREDO室町3）",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "三井不動産ビルマネジメント",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/r6_muromachi_mitsui_buildings",
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和6年度 の建物諸元）"
+    }
+   ],
+   "memo": "同資料では所有者は「室町ちばぎん三井ビルディング管理組合」（区分所有）、施工は「室町東地区開発計画1-5街区建設共同企業体」（構成会社の記載なし）。資料の階数は地上17階で、地図の階数（22階）と異なる"
   }
  }
 }
