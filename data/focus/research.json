@@ -16296,7 +16296,7 @@
    ]
   },
   "way/217745846": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-15",
    "unknown": [],
    "name": "ウェリスシティ大森タワー",
    "relations": [
@@ -16323,6 +16323,18 @@
      "company": "京浜急行電鉄",
      "source_url": "https://t23m-navi.jp/indexes/d/11694",
      "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "ＮＴＴ都市開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/11694",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "NTTアーバンバリューサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/11694",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -16468,7 +16480,7 @@
    "relations": []
   },
   "way/556388378": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-15",
    "unknown": [],
    "name": "ザ・山王タワー",
    "relations": [
@@ -16495,6 +16507,12 @@
      "company": "長谷工コーポレーション",
      "source_url": "https://www.nomu.com/mansion/library/id/P0026209/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/2570381",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -45128,6 +45146,2431 @@
    "name": "藤和シティホームズ文京向丘",
    "relations": [],
    "memo": "位置と階数が近い物件「藤和シティホームズ文京向丘」（東京都文京区向丘２丁目２８－１３、14階、管理会社 三菱地所コミュニティ・旧分譲主 藤和不動産・施工 フジタ、https://t23m-navi.jp/indexes/d/8763）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/477789353": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "コンド田園調布",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "北野建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/12188",
+     "note": "1972年2月築・12階（マンションナビ「コンド田園調布」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東京住邸",
+     "source_url": "https://t23m-navi.jp/indexes/d/12188",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/12188",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/478272067": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クレヴィア田園調布本町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "村本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4199812",
+     "note": "2011年8月築・5階（マンションナビ「クレヴィア田園調布本町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠都市開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/4199812",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4199812",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/225198151": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ステージグランデ田園調布アジールコート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ステージグランデ田園調布アジールコート」（東京都大田区田園調布本町３３－５、4階、管理会社 快適空間・旧分譲主 明和住販・施工 合田工務店、https://t23m-navi.jp/indexes/d/15653）と対応する可能性（推定・距離61m）。名前で確認できないため未登録"
+  },
+  "way/725138089": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "田園調布サニーハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「田園調布サニーハイツ」（東京都大田区田園調布本町４１－３、7階、管理会社 東急コミュニティー・旧分譲主 ニチメン・施工 安藤・間、https://t23m-navi.jp/indexes/d/1401）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/725138114": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "マノー田園調布",
+   "relations": [],
+   "memo": "位置と階数が近い物件「マノー田園調布」（東京都大田区田園調布本町４１－１、6階、管理会社 マンションサポート・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4585）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/477686696": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "フラット田園調布",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フラット田園調布」（東京都大田区田園調布１丁目１０－３、12階、管理会社 大成有楽不動産・旧分譲主 内外不動産・施工 鹿島建設、https://t23m-navi.jp/indexes/d/11706）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/588035460": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ニューハイツ田園調布",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ニューハイツ田園調布」（東京都大田区田園調布１丁目１２－２３、11階、管理会社 東京建物アメニティサポート・旧分譲主 東京建物・施工 大成建設、https://t23m-navi.jp/indexes/d/20643）と対応する可能性（推定・距離28m）。名前で確認できないため未登録"
+  },
+  "way/588030293": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ソーラ田園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ソーラ田園」（東京都大田区田園調布１丁目１１－１０、5階、管理会社 自主管理・旧分譲主 藤本産業・施工 加藤建設、https://t23m-navi.jp/indexes/d/4196857）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/588035447": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "パレロワイヤル田園調布",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パレロワイヤル田園調布」（東京都大田区田園調布１丁目１２－４、4階、管理会社 ホームライフ管理・旧分譲主 長谷川工務店・施工 長谷川工務店、https://t23m-navi.jp/indexes/d/15344）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/372340287": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ブランズ南雪谷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/255615",
+     "note": "2011年7月築・8階（マンションナビ「ブランズ南雪谷」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/255615",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/255615",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/606526825": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "菱和パレス田園調布東",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "塩田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/8539",
+     "note": "2000年8月築・7階（マンションナビ「菱和パレス田園調布東」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "菱和ライフクリエイト",
+     "source_url": "https://t23m-navi.jp/indexes/d/8539",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "クレアスコミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/8539",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/127879232": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ウエストタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/3010",
+     "note": "2004年12月築・28階（マンションナビ「ザ・リバープレイスウエストタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/3010",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/3010",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/127879246": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "イーストタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/7450",
+     "note": "2004年9月築・28階（マンションナビ「ザ・リバープレイスイーストタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/7450",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/7450",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/127879208": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "サウスタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/10638",
+     "note": "2004年9月築・28階（マンションナビ「ザ・リバープレイスサウスタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱商事、三菱地所、三井物産他",
+     "source_url": "https://t23m-navi.jp/indexes/d/10638",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/10638",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/735228834": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クリオ鵜の木1番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クリオ鵜の木1番館」（東京都大田区鵜の木２丁目１－１、6階、管理会社 明和地所コミュニティ・旧分譲主 明和地所・施工 星野和建設、https://t23m-navi.jp/indexes/d/8132）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/728116112": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "デュオシティ鵜の木",
+   "relations": [],
+   "memo": "位置と階数が近い物件「デュオシティ鵜の木」（東京都大田区鵜の木１丁目１６－１３、5階、管理会社 日神管財・旧分譲主 明和地所・施工 中野建設、https://t23m-navi.jp/indexes/d/9048）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/213244588": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "朝日プラザ旗の台",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "山田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4771",
+     "note": "1986年10月築・7階（マンションナビ「朝日プラザ旗の台」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "朝日住建",
+     "source_url": "https://t23m-navi.jp/indexes/d/4771",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/4771",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/617720234": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランドール馬込",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランドール馬込」（東京都大田区北馬込１丁目２３－５、4階、管理会社 自主管理・旧分譲主 ニチメン・施工 不明、https://t23m-navi.jp/indexes/d/35115）と対応する可能性（推定・距離42m）。名前で確認できないため未登録"
+  },
+  "way/209994053": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "レイクヒル長原",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "辰村組",
+     "source_url": "https://t23m-navi.jp/indexes/d/21789",
+     "note": "1970年11月築・9階（マンションナビ「レイクヒル長原」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "長岡建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/21789",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "アポロビルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/21789",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/209994050": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ビューハイム上池台",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷川工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/9858",
+     "note": "1977年9月築・8階（マンションナビ「ビューハイム上池台」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "アサヒ都市開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/9858",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "秀栄興産",
+     "source_url": "https://t23m-navi.jp/indexes/d/9858",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/209994728": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "上池台スカイマンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷川工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/4665",
+     "note": "1974年2月築・9階（マンションナビ「上池台スカイマンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日興不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4665",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "興和不動産ファシリティーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4665",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/217830020": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "コート上池台",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/4526",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/213246788": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライオンズマンション上池台",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東興建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4576",
+     "note": "1985年11月築・8階（マンションナビ「ライオンズマンション上池台」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/4576",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4576",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/217830544": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ハイツ上池台",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷川工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/7364",
+     "note": "1974年7月築・8階（マンションナビ「ハイツ上池台」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京互光",
+     "source_url": "https://t23m-navi.jp/indexes/d/7364",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/218414128": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ダイアパレス上池台",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ダイア建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/28126",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/28126",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/217830021": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ベルメゾン上池台 エミネンス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三平地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/19635",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ハリマビステム",
+     "source_url": "https://t23m-navi.jp/indexes/d/19635",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/721165002": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライオンズマンション洗足池",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション洗足池」（東京都大田区東雪谷１丁目１－１８、6階、管理会社 大京アステージ・旧分譲主 大京・施工 東興建設、https://t23m-navi.jp/indexes/d/15356）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/721165372": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "東急ドエルアルス石川台2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「東急ドエルアルス石川台2」（東京都大田区東雪谷２丁目３－１８、5階、管理会社 東急コミュニティー・旧分譲主 東急不動産・施工 東急建設、https://t23m-navi.jp/indexes/d/12297）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/475720125": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ニューハイム池上",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日鉄工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4376",
+     "note": "1974年8月築・13階（マンションナビ「ニューハイム池上」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "秀栄興産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4376",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/577365453": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ルーブル池上2番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルーブル池上2番館」（東京都大田区仲池上２丁目１８－１２、6階、管理会社 TFDコミュニティ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/28204）と対応する可能性（推定・距離48m）。名前で確認できないため未登録"
+  },
+  "way/471785080": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ディックピア多摩川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷川工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/15351",
+     "note": "1974年11月築・7階（マンションナビ「ディックピア多摩川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "アドバンスエヌケイ興産",
+     "source_url": "https://t23m-navi.jp/indexes/d/15351",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/732621315": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ルーブル多摩川6番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルーブル多摩川6番館」（東京都大田区多摩川１丁目２－６、6階、管理会社 TFDコミュニティ・旧分譲主 ＴＦＤコーポレーション・施工 小俣組、https://t23m-navi.jp/indexes/d/1380）と対応する可能性（推定・距離70m）。名前で確認できないため未登録"
+  },
+  "way/732621309": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ヴォーガコルテ多摩川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヴォーガコルテ多摩川」（東京都大田区多摩川１丁目２６－７、6階、管理会社 ライフポート西洋・旧分譲主 プロパティー・インベストメント・マネージャーズ・施工 不明、https://t23m-navi.jp/indexes/d/41716）と対応する可能性（推定・距離63m）。名前で確認できないため未登録"
+  },
+  "way/732418478": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "CQレジデンス多摩川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「CQレジデンス多摩川」（東京都大田区多摩川１丁目１１－１２、6階、管理会社 合人社計画研究所・旧分譲主 チャイナクイックインベストメント・施工 第一ヒューテック、https://t23m-navi.jp/indexes/d/27099）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/732621420": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "マンション多摩川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「マンション多摩川」（東京都大田区多摩川１丁目１－６、7階、管理会社 ナイスコミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/132009）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/732417688": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ウィン多摩川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ウィン多摩川」（東京都大田区矢口１丁目１９－１２、4階、管理会社 日本ハウズイング・旧分譲主 大和土地建物・施工 不明、https://t23m-navi.jp/indexes/d/4472）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+  },
+  "way/209992256": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "長原パークハウス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/27027",
+     "note": "1982年5月築・6階（マンションナビ「長原パークハウス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/27027",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/27027",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/217912918": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "セザール中馬込",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "セザール",
+     "source_url": "https://t23m-navi.jp/indexes/d/91106",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "穴吹ハウジングサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/91106",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/161937173": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "山王アーバンライフ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/35605",
+     "note": "1974年7月築・12階（マンションナビ「山王アーバンライフ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "帝石不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/35605",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "関東管財",
+     "source_url": "https://t23m-navi.jp/indexes/d/35605",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/566045864": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "大森山王リハイム",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/14986",
+     "note": "1971年12月築・10階（マンションナビ「大森山王リハイム」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "勧業不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/14986",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "エヌケー建物管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/14986",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/207830515": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ワールドパレス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "白石建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4536",
+     "note": "1969年8月築・10階（マンションナビ「ワールドパレス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "中野建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/4536",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/4536",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/556382768": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "大森山王センチュリーマンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "松村組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4366",
+     "note": "1972年3月築・10階（マンションナビ「大森山王センチュリーマンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "蝶理",
+     "source_url": "https://t23m-navi.jp/indexes/d/4366",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4366",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/445413321": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "山王パレス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "白石建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/15388",
+     "note": "1967年6月築・7階（マンションナビ「山王パレス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/15388",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/557556826": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "大森山王ホームズ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/16517",
+     "note": "1980年8月築・7階（マンションナビ「大森山王ホームズ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "第一ホテルエンタープライズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/16517",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/16517",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/739089621": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ロイヤルメイツ山王",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ロイヤルメイツ山王」（東京都大田区山王２丁目８－１８、7階、管理会社 名鉄不動産・旧分譲主 名鉄不動産・施工 西松建設、https://t23m-navi.jp/indexes/d/20683）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/219607091": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライオンズマンション馬込",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三平建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/9750",
+     "note": "1974年4月築・11階（マンションナビ「ライオンズマンション馬込」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/9750",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/9750",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/621085041": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ハイタウン南馬込",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "木内建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/5692",
+     "note": "1989年12月築・5階（マンションナビ「ハイタウン南馬込」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "マツヤハウジング",
+     "source_url": "https://t23m-navi.jp/indexes/d/5692",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京ディフェンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/5692",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/207257115": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "南馬込スカイマンション",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日興不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/38120",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "興和不動産ファシリティーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/38120",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/221294696": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グラントゥルース馬込",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "日本コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/326225",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/451661771": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランシティ大森",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/19632",
+     "note": "2005年2月築・7階（マンションナビ「グランシティ大森」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日本綜合地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/19632",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和地所コミュニティライフ",
+     "source_url": "https://t23m-navi.jp/indexes/d/19632",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/230700050": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ドミール蒲田",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "石原建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/15380",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "友隣サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/15380",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/562629112": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライオンズマンション蒲田第3",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "山田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/39734",
+     "note": "1989年3月築・6階（マンションナビ「ライオンズマンション蒲田第3」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/39734",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/39734",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/579088238": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "スカイコート蒲田ガーデン",
+   "relations": [],
+   "memo": "位置と階数が近い物件「スカイコート蒲田ガーデン」（東京都大田区蒲田５丁目５０－２、11階、管理会社 スカイサービス・旧分譲主 スカイコート・施工 藤木工務店、https://t23m-navi.jp/indexes/d/4194543）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/230453263": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "パラスト蒲田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4530",
+     "note": "1979年1月築・13階（マンションナビ「パラスト蒲田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "大賀不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4530",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/630380738": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "エスコート蒲田",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エスコート蒲田」（東京都大田区蒲田４丁目４３－１３、11階、管理会社 サンビルド・旧分譲主 不明・施工 大旺建設、https://t23m-navi.jp/indexes/d/20665）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/580007382": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "エンゼルハイム蒲田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日榮建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/22986",
+     "note": "1984年10月築・9階（マンションナビ「エンゼルハイム蒲田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "アゼル",
+     "source_url": "https://t23m-navi.jp/indexes/d/22986",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ナイスコミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/22986",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/363852931": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ハイライフ蒲田",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハイライフ蒲田」（東京都大田区蒲田５丁目４８－１０、11階、管理会社 秀栄興産・旧分譲主 新明建物・施工 幸建設、https://t23m-navi.jp/indexes/d/4390）と対応する可能性（推定・距離38m）。名前で確認できないため未登録"
+  },
+  "relation/13344561": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ローレルコート蒲田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大日本土木",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193918",
+     "note": "2014年6月築・14階（マンションナビ「ローレルコート蒲田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "近鉄不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193918",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "近鉄住宅管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193918",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/579086386": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "蒲田公園マンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷川工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/12919",
+     "note": "1973年6月築・10階（マンションナビ「蒲田公園マンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "ユニオン・シティサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/12919",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/579083202": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ロイヤルハイツ蒲田",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "友隣サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/11661",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/755901512": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ファミネス梅屋敷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ファミネス梅屋敷」（東京都大田区蒲田３丁目１０－１１、6階、管理会社 東急コミュニティー・旧分譲主 不明・施工 日本国土開発、https://t23m-navi.jp/indexes/d/28344）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/579088239": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "リクレイシア蒲田",
+   "relations": [],
+   "memo": "位置と階数が近い物件「リクレイシア蒲田」（東京都大田区蒲田５丁目５０ー９、13階、管理会社 レーベンコミュニティ・旧分譲主 プロパティエージェント・施工 塩田建設、https://t23m-navi.jp/indexes/d/4203478）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/363853846": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "蒲田コーポ2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「蒲田コーポ2」（東京都大田区蒲田４丁目３１－１、7階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4578）と対応する可能性（推定・距離63m）。名前で確認できないため未登録"
+  },
+  "way/224318567": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "カーサ蒲田",
+   "relations": [],
+   "memo": "位置と階数が近い物件「カーサ蒲田」（東京都大田区西蒲田７丁目４－３、10階、管理会社 日本管財住宅管理・旧分譲主 中野組・施工 中野組、https://t23m-navi.jp/indexes/d/4524）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/224318493": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "メゾン蒲田",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メゾン蒲田」（東京都大田区西蒲田７丁目７－７、9階、管理会社 東急コミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/16557）と対応する可能性（推定・距離46m）。名前で確認できないため未登録"
+  },
+  "way/684676635": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "メインステージ西蒲田2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メインステージ西蒲田2」（東京都大田区西蒲田７丁目５４－７、11階、管理会社 青山メイン企画・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/276243）と対応する可能性（推定・距離66m）。名前で確認できないため未登録"
+  },
+  "way/224318479": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "シティプラザ蒲田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "幸建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/17012",
+     "note": "1982年7月築・9階（マンションナビ「シティプラザ蒲田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "幸建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/17012",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "クラシテ",
+     "source_url": "https://t23m-navi.jp/indexes/d/17012",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/224318573": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ニューカマタビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ニューカマタビル」（東京都大田区西蒲田７丁目２９ー５、8階、管理会社 不明・旧分譲主 不明・施工 鉄建、https://t23m-navi.jp/indexes/d/4203876）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/494953745": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "リラーシュコート西蒲田",
+   "relations": [],
+   "memo": "位置と階数が近い物件「リラーシュコート西蒲田」（東京都大田区西蒲田７丁目４３ー６、8階、管理会社 日本ハウズイング・旧分譲主 東急リバブル・施工 醍醐建設、https://t23m-navi.jp/indexes/d/4203265）と対応する可能性（推定・距離65m）。名前で確認できないため未登録"
+  },
+  "way/1557287395": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ルーブル仲六郷2番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルーブル仲六郷2番館」（東京都大田区仲六郷４丁目３１－１、7階、管理会社 TFDコミュニティ・旧分譲主 ＴＦＤコーポレーション・施工 藤木工務店、https://t23m-navi.jp/indexes/d/4193774）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/1557288531": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "コートピア雑色",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コートピア雑色」（東京都大田区仲六郷２丁目４１－１３、6階、管理会社 三生管財・旧分譲主 カドヤ不動産部・施工 白石建設、https://t23m-navi.jp/indexes/d/28333）と対応する可能性（推定・距離2m）。名前で確認できないため未登録"
+  },
+  "way/326171018": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "多摩川パークスクエア",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4583",
+     "note": "1995年10月築・14階（マンションナビ「多摩川パークスクエア」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4583",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "住友不動産建物サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4583",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1558060268": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランイーグル多摩川7",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランイーグル多摩川7」（東京都大田区西六郷４丁目３０－１４、8階、管理会社 日本企画管財・旧分譲主 グランイーグル・施工 今井産業、https://t23m-navi.jp/indexes/d/3223116）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/1558060264": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ハーモニーレジデンス東京サウスゲート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハーモニーレジデンス東京サウスゲート」（東京都大田区西六郷４丁目３１－９、5階、管理会社 不明・旧分譲主 シノケンハーモニー・施工 三和建設工業、https://t23m-navi.jp/indexes/d/4218790）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/630396661": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "エクセルダイア",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクセルダイア」（東京都大田区南蒲田２丁目６－４、8階、管理会社 長谷工コミュニティ・旧分譲主 東邦ハウジング・施工 不明、https://t23m-navi.jp/indexes/d/121591）と対応する可能性（推定・距離40m）。名前で確認できないため未登録"
+  },
+  "way/653701246": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "六郷東豊エステート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4386",
+     "note": "1974年9月築・14階（マンションナビ「六郷東豊エステート」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東豊エステート",
+     "source_url": "https://t23m-navi.jp/indexes/d/4386",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ホームライフ管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/4386",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/733859249": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "フェアコート多摩川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/4404",
+     "note": "1995年2月築・10階（マンションナビ「フェアコート多摩川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "住友商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/4404",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "住商建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/4404",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1557287734": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ルーブル多摩川南六郷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルーブル多摩川南六郷」（東京都大田区南六郷３丁目２２ー１５、9階、管理会社 不明・旧分譲主 ＴＦＤコーポレーション・施工 風越建設、https://t23m-navi.jp/indexes/d/4199692）と対応する可能性（推定・距離51m）。名前で確認できないため未登録"
+  },
+  "way/1557287755": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "メイツ多摩川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メイツ多摩川」（東京都大田区南六郷３丁目１７－２、6階、管理会社 東急コミュニティー・旧分譲主 近鉄不動産・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/4528）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
+  },
+  "way/1557294897": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランイーグル多摩川エイト",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランイーグル多摩川エイト」（東京都大田区南六郷１丁目３４－２１、8階、管理会社 日本企画管財・旧分譲主 グランイーグル・施工 今井産業、https://t23m-navi.jp/indexes/d/4216438）と対応する可能性（推定・距離29m）。名前で確認できないため未登録"
+  },
+  "way/1557291226": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランイーグル南六郷3",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランイーグル南六郷3」（東京都大田区南六郷２丁目３７－１３、10階、管理会社 日本企画管財・旧分譲主 グランイーグル・施工 ピーエス三菱、https://t23m-navi.jp/indexes/d/4204956）と対応する可能性（推定・距離42m）。名前で確認できないため未登録"
+  },
+  "way/498845971": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "セブンスターマンション大森",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://t23m-navi.jp/indexes/d/37466",
+     "note": "1973年2月築・10階（マンションナビ「セブンスターマンション大森」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "北斗建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/37466",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "スタック",
+     "source_url": "https://t23m-navi.jp/indexes/d/37466",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/496553062": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ガラ・シティ大森",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "レジテックコーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/5157",
+     "note": "2006年6月築・14階（マンションナビ「ガラシティ大森」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "エフ・ジェー・ネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/5157",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "エフ・ジェー・コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/5157",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/875023275": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランイーグルシーサイド大森",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランイーグルシーサイド大森」（東京都大田区大森本町１丁目２ー１６、12階、管理会社 日本企画管財・旧分譲主 グランイーグル・施工 淺沼組、https://t23m-navi.jp/indexes/d/4199804）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/1560647451": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライオンズウイングゲート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4194794",
+     "note": "2012年8月築・9階（マンションナビ「ライオンズウイングゲート」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/4194794",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4194794",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1546652414": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ル・リオン大鳥居",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大旺新洋",
+     "source_url": "https://t23m-navi.jp/indexes/d/2428851",
+     "note": "2012年10月築・10階（マンションナビ「ルリオン大鳥居」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "バンズ・インベスト・マネジメント",
+     "source_url": "https://t23m-navi.jp/indexes/d/2428851",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "インヴァランス",
+     "source_url": "https://t23m-navi.jp/indexes/d/2428851",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/253836927": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "トーア第2糀谷マンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4474",
+     "note": "1980年11月築・9階（マンションナビ「トーア第2糀谷マンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東亜起業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4474",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/4474",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/229031993": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ニューライフマンション東糀谷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/26074",
+     "note": "1981年3月築・7階（マンションナビ「ニューライフマンション東糀谷」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "交通公社総合開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/26074",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/26074",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1381180067": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ルーブル大鳥居伍番館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "京王建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206560",
+     "note": "2014年10月築・9階（マンションナビ「ルーブル大鳥居伍番館」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ＴＦＤコーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206560",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "TFDコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206560",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1558419506": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ルネ南大田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/29415",
+     "note": "1984年11月築・7階（マンションナビ「ルネ南大田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "安宅地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/29415",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/29415",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1560936563": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "ルーブル大鳥居参番館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ＴＦＤコーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4195599",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/631425699": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ルーブル羽田西",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "京王建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/1721583",
+     "note": "2013年2月築・10階（マンションナビ「ルーブル羽田西」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ＴＦＤコーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/1721583",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "TFDコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1721583",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1546649430": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ハーモニーレジデンス羽田ウエスト",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "シノケンアメニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1741063",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1556483814": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グローリア初穂東糀谷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "村本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/5151",
+     "note": "1989年3月築・7階（マンションナビ「グローリア初穂東糀谷」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "初穂",
+     "source_url": "https://t23m-navi.jp/indexes/d/5151",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ナイスコミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/5151",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1556483815": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "レクセルマンション大鳥居",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "土屋組",
+     "source_url": "https://t23m-navi.jp/indexes/d/12309",
+     "note": "2005年2月築・6階（マンションナビ「レクセルマンション大鳥居」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "扶桑レクセル",
+     "source_url": "https://t23m-navi.jp/indexes/d/12309",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/12309",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1550057208": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グランイーグル大鳥居",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "グランイーグル",
+     "source_url": "https://t23m-navi.jp/indexes/d/16587",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "テクノ防災サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/16587",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/587879743": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クレッセント羽田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "松村組",
+     "source_url": "https://t23m-navi.jp/indexes/d/16526",
+     "note": "1994年3月築・8階（マンションナビ「クレッセント羽田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "都市空間",
+     "source_url": "https://t23m-navi.jp/indexes/d/16526",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "モリモトクオリティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/16526",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/732063085": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランイーグル大鳥居3",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "森本組",
+     "source_url": "https://t23m-navi.jp/indexes/d/108560",
+     "note": "2004年1月築・10階（マンションナビ「グランイーグル大鳥居3」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "グランイーグル",
+     "source_url": "https://t23m-navi.jp/indexes/d/108560",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "シーエルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/108560",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1558419515": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "property_manager"
+   ],
+   "name": "ファミール東糀谷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大日本土木",
+     "source_url": "https://t23m-navi.jp/indexes/d/35117",
+     "note": "1982年1月築・6階（マンションナビ「ファミール東糀谷」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "丸紅不動産販売",
+     "source_url": "https://t23m-navi.jp/indexes/d/35117",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/732063748": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "コスモ大鳥居",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "間組",
+     "source_url": "https://t23m-navi.jp/indexes/d/29466",
+     "note": "1999年2月築・5階（マンションナビ「コスモ大鳥居」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "リクルートコスモス",
+     "source_url": "https://t23m-navi.jp/indexes/d/29466",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/29466",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1361945760": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "アデニウム大鳥居",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大日本土木",
+     "source_url": "https://t23m-navi.jp/indexes/d/4196239",
+     "note": "2012年11月築・9階（マンションナビ「アデニウム大鳥居」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ジョイント・コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4196239",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4196239",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1560647463": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "トーア東糀谷マンション",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/4517",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/631415375": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "東糀谷ダイヤモンドマンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東洋建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/19608",
+     "note": "1983年8月築・9階（マンションナビ「東糀谷ダイヤモンドマンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "丸善建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/19608",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "アポロビルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/19608",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1556483806": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "セントパレス大鳥居",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "エヌティーコーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/10935",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/732063498": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "東糀谷ローヤルコーポ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "藤澤建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/27034",
+     "note": "1982年1月築・5階（マンションナビ「東糀谷ローヤルコーポ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "藤澤建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/27034",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三建サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/27034",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1556483807": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "シティ・パル",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/28141",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/732063564": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "エンゼルハイム大鳥居第10",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日榮建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4407",
+     "note": "1995年2月築・8階（マンションナビ「エンゼルハイム大鳥居第10」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "アゼル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4407",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4407",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1574055564": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "ロアール大鳥居",
+   "relations": []
+  },
+  "way/732063149": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランイーグル大鳥居6",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大木建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/23549",
+     "note": "2005年2月築・7階（マンションナビ「グランイーグル大鳥居6」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "グランイーグル",
+     "source_url": "https://t23m-navi.jp/indexes/d/23549",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本企画管財",
+     "source_url": "https://t23m-navi.jp/indexes/d/23549",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1568993827": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グレイス蒲田東",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "川田工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4375",
+     "note": "1997年6月築・12階（マンションナビ「グレイス蒲田東」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "住友不動産建物サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4375",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1546652399": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランイーグル大鳥居5",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "森本組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206388",
+     "note": "2004年2月築・7階（マンションナビ「グランイーグル大鳥居5」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "グランイーグル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206388",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本企画管財",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206388",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/732063770": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "アルシオンエアポートタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "佐藤秀",
+     "source_url": "https://t23m-navi.jp/indexes/d/11597",
+     "note": "2005年3月築・15階（マンションナビ「アルシオンエアポートタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "岡部マイカ工業所",
+     "source_url": "https://t23m-navi.jp/indexes/d/11597",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/11597",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/756428109": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "アンビエンテ羽田",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アンビエンテ羽田」（東京都大田区西糀谷４丁目４－１２、6階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4216444）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/732063740": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランイーグル西糀谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランイーグル西糀谷」（東京都大田区西糀谷３丁目２８－５、6階、管理会社 長谷工コミュニティ・旧分譲主 グランイーグル・施工 不明、https://t23m-navi.jp/indexes/d/12180）と対応する可能性（推定・距離56m）。名前で確認できないため未登録"
+  },
+  "way/1434314042": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "フォルティス2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フォルティス2」（東京都大田区西糀谷１丁目１１ー１２、5階、管理会社 不明・旧分譲主 日商ハーモニー・施工 未来図建設、https://t23m-navi.jp/indexes/d/4203396）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
+  },
+  "way/157397618": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "エクセルダイア西糀谷2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクセルダイア西糀谷2」（東京都大田区西糀谷３丁目４３ー５、11階、管理会社 東急コミュニティー・旧分譲主 東邦ハウジング・施工 不明、https://t23m-navi.jp/indexes/d/4203317）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/630414813": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランイーグル京急蒲田",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランイーグル京急蒲田」（東京都大田区西糀谷４丁目３２ー１８、9階、管理会社 日本企画管財・旧分譲主 グランイーグル・施工 村本建設、https://t23m-navi.jp/indexes/d/4193645）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/253834294": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "三洋キャッスルハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/6266",
+     "note": "1973年11月築・11階（マンションナビ「三洋キャッスルハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三洋マネージメント",
+     "source_url": "https://t23m-navi.jp/indexes/d/6266",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "合人社計画研究所",
+     "source_url": "https://t23m-navi.jp/indexes/d/6266",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1353976568": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "アイルエアポート羽田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "小川建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4214537",
+     "note": "2019年7月築・5階（マンションナビ「アイルエアポート羽田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "NST",
+     "source_url": "https://t23m-navi.jp/indexes/d/4214537",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日神管財",
+     "source_url": "https://t23m-navi.jp/indexes/d/4214537",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/157397941": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "プライム羽田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/7534",
+     "note": "1999年7月築・5階（マンションナビ「プライム羽田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "京急サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/7534",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1496333219": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "property_manager"
+   ],
+   "name": "ハーモニーレジデンス東京羽田スカイブリッジ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "池田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4214235",
+     "note": "2022年8月築・7階（マンションナビ「ハーモニーレジデンス東京羽田スカイブリッジ」）。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/1353383916": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ステーションプラザ羽田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "木内建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/29410",
+     "note": "1989年11月築・5階（マンションナビ「ステーションプラザ羽田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京ディフェンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/29410",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1352913959": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "スカイパーク多摩川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/25727",
+     "note": "1982年1月築・10階（マンションナビ「スカイパーク多摩川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "グローバルコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/25727",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/228265498": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グランイーグル大鳥居2",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "グランイーグル",
+     "source_url": "https://t23m-navi.jp/indexes/d/27658",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本企画管財",
+     "source_url": "https://t23m-navi.jp/indexes/d/27658",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/443492221": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "セザールシーサイド羽田",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "セザール",
+     "source_url": "https://t23m-navi.jp/indexes/d/26057",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "穴吹ハウジングサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/26057",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1396116969": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "クレストタップ羽田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "福子工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/4219518",
+     "note": "2022年9月築・6階（マンションナビ「クレストタップ羽田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ウィルレイズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4219518",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ライフポート西洋",
+     "source_url": "https://t23m-navi.jp/indexes/d/4219518",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/224985024": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライオンズマンション羽田第2",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大末建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4258",
+     "note": "1999年3月築・7階（マンションナビ「ライオンズマンション羽田第2」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/4258",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4258",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1496327503": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "エクセルシオール羽田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "合田工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/16355",
+     "note": "2011年2月築・8階（マンションナビ「エクセルシオール羽田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "宮川建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/16355",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "レーベンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/16355",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1353976541": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "ライオンズマンション羽田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "片山組",
+     "source_url": "https://t23m-navi.jp/indexes/d/19582",
+     "note": "1988年6月築・5階（マンションナビ「ライオンズマンション羽田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/19582",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/19582",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1529277901": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グラサージュTOKYO CENTER PORT",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日成工事",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213790",
+     "note": "2022年1月築・5階（マンションナビ「グラサージュTOKYO CENTER PORT」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ベルフラッツ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213790",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213790",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/254130661": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "リベレンス大鳥居トライアード",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "馬淵建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/15007",
+     "note": "2005年11月築・8階（マンションナビ「リベレンス大鳥居トライアード」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "榎本商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/15007",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/15007",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1477814293": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ビッグヴァンポーディアム羽田",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "ポートハウジングサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/29411",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1496333159": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グランドーム羽田",
+   "relations": []
+  },
+  "way/732069508": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "シャンハイツ松輝",
+   "relations": []
+  },
+  "way/225035143": {
+   "checked_at": "2026-11-15",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グレイトアドバンス羽田",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "コトブキホームステーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/11689",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/631425695": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "マイシティダイヤモンドマンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鉄健建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4570",
+     "note": "1982年10月築・8階（マンションナビ「マイシティダイヤモンドマンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "ダイヤモンドコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4570",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1557509382": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "エンゼルザグランドハーツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エンゼルザグランドハーツ」（東京都大田区大森南２丁目９－６、10階、管理会社 長谷工コミュニティ・旧分譲主 アゼル・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/33808）と対応する可能性（推定・距離35m）。名前で確認できないため未登録"
+  },
+  "way/1557506901": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランイーグル大森南5",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランイーグル大森南5」（東京都大田区大森南２丁目８－６、14階、管理会社 日本企画管財・旧分譲主 グランイーグル・施工 日東みらい建設、https://t23m-navi.jp/indexes/d/84327）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/1557506739": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "大森南ダイヤモンドマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「大森南ダイヤモンドマンション」（東京都大田区大森南３丁目３２－８、7階、管理会社 日本ハウズイング・旧分譲主 不明・施工 東洋建設、https://t23m-navi.jp/indexes/d/4544）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/1557506723": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "オリンポス大森",
+   "relations": [],
+   "memo": "位置と階数が近い物件「オリンポス大森」（東京都大田区大森南３丁目４－３、5階、管理会社 日本ハウズイング・旧分譲主 不明・施工 五洋建設、https://t23m-navi.jp/indexes/d/4586）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/1557596635": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランイーグル大森南6",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランイーグル大森南6」（東京都大田区大森南４丁目８－８、8階、管理会社 日本企画管財・旧分譲主 グランイーグル・施工 ピーエス三菱、https://t23m-navi.jp/indexes/d/4195688）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/1557296028": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランイーグル多摩川スカイガーデン",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランイーグル多摩川スカイガーデン」（東京都大田区本羽田２丁目１４－１０、13階、管理会社 日本企画管財・旧分譲主 グランイーグル・施工 ピーエス三菱、https://t23m-navi.jp/indexes/d/4193933）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/1557294656": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "イニシア多摩川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「イニシア多摩川」（東京都大田区本羽田２丁目７－７、15階、管理会社 大和ライフネクスト・旧分譲主 コスモスイニシア・施工 木内建設、https://t23m-navi.jp/indexes/d/81246）と対応する可能性（推定・距離50m）。名前で確認できないため未登録"
+  },
+  "way/1557296039": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランイーグル多摩川スカイビュー",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランイーグル多摩川スカイビュー」（東京都大田区本羽田２丁目１５－２２、17階、管理会社 日本企画管財・旧分譲主 グランイーグル・施工 森本組、https://t23m-navi.jp/indexes/d/2570421）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/465552018": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "エンゼルハイム多摩リバーサイド第3",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新井組",
+     "source_url": "https://t23m-navi.jp/indexes/d/29562",
+     "note": "1996年3月築・8階（マンションナビ「エンゼルハイム多摩リバーサイド第3」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "アゼル",
+     "source_url": "https://t23m-navi.jp/indexes/d/29562",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/29562",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1557295351": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランイーグル多摩川緑地6",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランイーグル多摩川緑地6」（東京都大田区本羽田１丁目３１－１３、7階、管理会社 日本企画管財・旧分譲主 グランイーグル・施工 太平工業、https://t23m-navi.jp/indexes/d/1706174）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/1557297110": {
+   "checked_at": "2026-11-15",
+   "unknown": [],
+   "name": "グランイーグル多摩川リバーサイド",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランイーグル多摩川リバーサイド」（東京都大田区本羽田３丁目２９ー８、7階、管理会社 日本企画管財・旧分譲主 グランイーグル・施工 吉原組、https://t23m-navi.jp/indexes/d/4210567）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
   }
  }
 }
