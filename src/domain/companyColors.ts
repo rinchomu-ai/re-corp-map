@@ -44,18 +44,20 @@ export function majorOf(company: string): MajorCompany | null {
 
 /**
  * ゼネコンタブで使う、施工会社の色（スーパーゼネコン5社と、施工棟数の多い大手。2026-11-15 ユーザー決定）
- * 不動産会社の色とは別の表示モードなので、同じ色を使い回している（凡例で区別）
+ * 各社の公式サイトのロゴ画像（2026-11-15 取得）に使われている色から選んだ。ロゴに複数の色がある会社は、
+ * ほかの会社と見分けやすい色を選んでいる（例：大成建設はロゴの橙、戸田建設はロゴの水色）。
+ * 前田建設工業だけは公式サイトでロゴの色を確認できなかったため、仮の色（黄）にしている。
  */
 export const MAJOR_GCS: MajorCompany[] = [
-  { key: "kajima", name: "鹿島建設", match: /^鹿島建設/, color: "#d7263d" },
-  { key: "obayashi", name: "大林組", match: /^大林組/, color: "#1f5fbf" },
-  { key: "taisei", name: "大成建設", match: /^大成建設/, color: "#1a9a55" },
-  { key: "shimizu", name: "清水建設", match: /^清水建設/, color: "#7b3fbf" },
-  { key: "takenaka", name: "竹中工務店", match: /^竹中工務店/, color: "#0e9aa7" },
-  { key: "haseko", name: "長谷工コーポレーション", match: /^長谷工コーポレーション/, color: "#8b5a2b" },
-  { key: "toda", name: "戸田建設", match: /^戸田建設/, color: "#1c2a55" },
-  { key: "smcon", name: "三井住友建設", match: /^三井住友建設/, color: "#b8962e" },
-  { key: "maeda", name: "前田建設工業", match: /^前田建設工業/, color: "#8cc63f" },
+  { key: "kajima", name: "鹿島建設", match: /^鹿島建設/, color: "#e6002d" },
+  { key: "obayashi", name: "大林組", match: /^大林組/, color: "#3a81c4" },
+  { key: "taisei", name: "大成建設", match: /^大成建設/, color: "#ed6d46" },
+  { key: "shimizu", name: "清水建設", match: /^清水建設/, color: "#005eac" },
+  { key: "takenaka", name: "竹中工務店", match: /^竹中工務店/, color: "#861c3c" },
+  { key: "haseko", name: "長谷工コーポレーション", match: /^長谷工コーポレーション/, color: "#009850" },
+  { key: "toda", name: "戸田建設", match: /^戸田建設/, color: "#1bb8ce" },
+  { key: "smcon", name: "三井住友建設", match: /^三井住友建設/, color: "#19258a" },
+  { key: "maeda", name: "前田建設工業", match: /^前田建設工業/, color: "#f2b800" },
 ];
 
 export function majorGcOf(company: string): MajorCompany | null {

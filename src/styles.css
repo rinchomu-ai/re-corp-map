@@ -1087,8 +1087,10 @@ a.iconbtn {
   .colorkey {
     font-size: 11px;
     padding: 6px 8px;
-    top: auto;
-    bottom: calc(70px + env(safe-area-inset-bottom));
+    /* 右下は拡大・縮小ボタンと重なるので、狭い画面では左側（絞り込みの下）に出す */
+    right: auto;
+    left: 10px;
+    top: 270px;
     transform: none;
   }
 }

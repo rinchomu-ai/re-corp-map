@@ -450,11 +450,11 @@ export default function App() {
         </div>
       </div>
 
-      {colorByGc && hintsActive && mapMode.kind === "normal" && (
-        <aside className="colorkey" aria-label="ゼネコンの色">
-          <div className="colorkey__title">施工会社の色</div>
+      {hintsActive && mapMode.kind === "normal" && (
+        <aside className="colorkey" aria-label={colorByGc ? "施工会社の色" : "不動産会社の色"}>
+          <div className="colorkey__title">{colorByGc ? "施工会社の色" : "不動産会社の色"}</div>
           <ul>
-            {MAJOR_GCS.map((m) => (
+            {(colorByGc ? MAJOR_GCS : MAJOR_COMPANIES).map((m) => (
               <li key={m.key}>
                 <span className="swatch" style={{ background: m.color }} /> {m.name.replace("コーポレーション", "")}
               </li>
