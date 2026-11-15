@@ -28,7 +28,7 @@ describe("建物を会社の色で塗る", () => {
     expect(buildingCompanyColor(b(item("operator", "三井不動産"), item("owner", "住友不動産")))?.color).toBe(color("sumitomo"));
     expect(buildingCompanyColor(b(item("general_contractor", "大成建設")))).toBeNull();
   });
-  it("色を決めた8社以外の会社はピンク、情報がなければ塗らない", () => {
+  it("色を決めた会社以外の会社はピンク、情報がなければ塗らない", () => {
     expect(buildingCompanyColor(b(item("owner", "NTT都市開発")))?.color).toBe(OTHER_COMPANY_COLOR);
     expect(buildingCompanyColor(b())).toBeNull();
   });
@@ -38,5 +38,11 @@ describe("建物を会社の色で塗る", () => {
     expect(majorOf("森トラストリート投資法人")?.key).toBe("moritrust");
     expect(majorOf("東京建物")?.key).toBe("tatemono");
     expect(majorOf("ヒューリック")?.key).toBe("hulic");
+  });
+  it("JRグループは各社・グループ会社をまとめて1色", () => {
+    for (const c of ["東日本旅客鉄道", "九州旅客鉄道", "ＪＲ西日本プロパティーズ", "ジェイアール東日本ビルディング", "JR長崎シティ"])
+      expect(majorOf(c)?.key).toBe("jr");
+    expect(majorOf("鉄建建設")).toBeNull();
+    expect(majorOf("東日本鉄道文化財団")).toBeNull();
   });
 });

@@ -27,6 +27,8 @@ export const MAJOR_COMPANIES: MajorCompany[] = [
   { key: "tatemono", name: "東京建物", match: /^東京建物/, color: "#8b5a2b" },
   { key: "moritrust", name: "森トラスト", match: /^森トラスト/, color: "#1c2a55" },
   { key: "hulic", name: "ヒューリック", match: /^ヒューリック/, color: "#b8962e" },
+  // JRグループ（JR各社とそのグループ会社を1色にまとめる。2026-11-15 ユーザー決定）
+  { key: "jr", name: "JRグループ", match: /^(JR|ジェイアール)|旅客鉄道$/, color: "#8cc63f" },
 ];
 /** 色を決めた会社以外の会社が関わる建物（情報なしの薄いグレーと見分けやすいピンク。2026-11-15 ユーザー決定） */
 export const OTHER_COMPANY_COLOR = "#e98bb0";
