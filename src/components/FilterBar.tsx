@@ -5,7 +5,8 @@ import { useCompanyLabel } from "./CompanyNotes";
 import { availableGroups, isGroupOn, toggleGroup } from "../domain/roleGroups";
 
 type ChipCompany = Company & { is_unverified?: boolean; revenue?: number | null; is_real_estate?: boolean };
-type Tab = "estate" | "reit" | "gc";
+export type FilterTab = "estate" | "reit" | "gc";
+type Tab = FilterTab;
 const MAX_CHIPS = 40;
 /** 未検証の会社は、関係建物がこの数以上のときだけボタンに出す（それ以外は検索から選べる） */
 const MIN_BUILDINGS_UNVERIFIED = 3;
@@ -26,6 +27,8 @@ interface Props {
   /** 会社ごとにデータがある役割（ボタンを必要な分だけ出すため） */
   companyRoles?: Map<string, Set<string>>;
   onChange: (m: MapMode) => void;
+  /** タブを切り替えたとき（ゼネコンタブでは建物をゼネコンの色で塗るため） */
+  onTabChange?: (t: FilterTab) => void;
 }
 
 /**
@@ -45,6 +48,7 @@ export function FilterBar({
   matchedUnverified = 0,
   companyRoles,
   onChange,
+  onTabChange,
 }: Props) {
   const [tabState, setTab] = useState<Tab>("estate");
   const label = useCompanyLabel();
@@ -106,6 +110,7 @@ export function FilterBar({
             className={`tab ${tab === id ? "tab--on" : ""}`}
             onClick={() => {
               setTab(id);
+              onTabChange?.(id);
               // REIT タブを開いたら、すぐに REIT の建物だけを強調する
               if (id === "reit") onChange({ kind: "reit" });
               else if (mode.kind !== "normal") onChange({ kind: "normal" });

@@ -42,6 +42,37 @@ export function majorOf(company: string): MajorCompany | null {
   return MAJOR_COMPANIES.find((m) => m.match.test(n)) ?? null;
 }
 
+/**
+ * ゼネコンタブで使う、施工会社の色（スーパーゼネコン5社と、施工棟数の多い大手。2026-11-15 ユーザー決定）
+ * 不動産会社の色とは別の表示モードなので、同じ色を使い回している（凡例で区別）
+ */
+export const MAJOR_GCS: MajorCompany[] = [
+  { key: "kajima", name: "鹿島建設", match: /^鹿島建設/, color: "#d7263d" },
+  { key: "obayashi", name: "大林組", match: /^大林組/, color: "#1f5fbf" },
+  { key: "taisei", name: "大成建設", match: /^大成建設/, color: "#1a9a55" },
+  { key: "shimizu", name: "清水建設", match: /^清水建設/, color: "#7b3fbf" },
+  { key: "takenaka", name: "竹中工務店", match: /^竹中工務店/, color: "#0e9aa7" },
+  { key: "haseko", name: "長谷工コーポレーション", match: /^長谷工コーポレーション/, color: "#8b5a2b" },
+  { key: "toda", name: "戸田建設", match: /^戸田建設/, color: "#1c2a55" },
+  { key: "smcon", name: "三井住友建設", match: /^三井住友建設/, color: "#b8962e" },
+  { key: "maeda", name: "前田建設工業", match: /^前田建設工業/, color: "#8cc63f" },
+];
+
+export function majorGcOf(company: string): MajorCompany | null {
+  const n = norm(company);
+  return MAJOR_GCS.find((m) => m.match.test(n)) ?? null;
+}
+
+/** ゼネコンタブでの建物の色（大手ゼネコンの色／その他の施工会社はピンク／施工会社の情報がなければ null）。共同企業体は先に載っている大手の色 */
+export function buildingGcColor(b: HintBuilding): { color: string; company: string; major: MajorCompany | null } | null {
+  const items = b.items.filter((i) => i.role === "general_contractor");
+  for (const i of items) {
+    const major = majorGcOf(i.company);
+    if (major) return { color: major.color, company: major.name, major };
+  }
+  return items.length ? { color: OTHER_COMPANY_COLOR, company: items[0].company, major: null } : null;
+}
+
 /** 建物の色（大手5社の色／その他の会社はピンク／所有・開発・運営の情報がなければ null） */
 export function buildingCompanyColor(b: HintBuilding): { color: string; company: string; major: MajorCompany | null } | null {
   for (const role of ROLE_ORDER) {

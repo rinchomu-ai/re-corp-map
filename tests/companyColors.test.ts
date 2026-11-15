@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildingCompanyColor, MAJOR_COMPANIES, majorOf, OTHER_COMPANY_COLOR } from "../src/domain/companyColors";
+import { buildingCompanyColor, buildingGcColor, MAJOR_COMPANIES, MAJOR_GCS, majorOf, OTHER_COMPANY_COLOR } from "../src/domain/companyColors";
 import type { HintBuilding, HintItem } from "../src/domain/hints";
 
 const item = (role: string, company: string): HintItem => ({
@@ -44,5 +44,13 @@ describe("建物を会社の色で塗る", () => {
       expect(majorOf(c)?.key).toBe("jr");
     expect(majorOf("鉄建建設")).toBeNull();
     expect(majorOf("東日本鉄道文化財団")).toBeNull();
+  });
+  it("ゼネコンタブでは施工会社の色。大手以外はピンク、施工の情報がなければ塗らない", () => {
+    const gc = (key: string) => MAJOR_GCS.find((m) => m.key === key)!.color;
+    expect(buildingGcColor(b(item("general_contractor", "株式会社大林組")))?.color).toBe(gc("obayashi"));
+    expect(buildingGcColor(b(item("general_contractor", "木内建設"), item("general_contractor", "鹿島建設")))?.color).toBe(gc("kajima"));
+    expect(buildingGcColor(b(item("general_contractor", "木内建設")))?.color).toBe(OTHER_COMPANY_COLOR);
+    expect(buildingGcColor(b(item("owner", "三井不動産")))).toBeNull();
+    expect(new Set([...MAJOR_GCS.map((m) => m.color), OTHER_COMPANY_COLOR]).size).toBe(MAJOR_GCS.length + 1);
   });
 });

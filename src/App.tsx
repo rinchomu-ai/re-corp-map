@@ -21,10 +21,10 @@ import { NationalCard, NationalDetailPage } from "./components/National";
 import { HINTS_INDEX_URL, useHintIndex } from "./components/Hints";
 import { hintCompaniesAsCompanies, hintCounts, hintMatches, isHintCompanyId, pinLabel } from "./domain/hints";
 import { generalContractorBuildings } from "./domain/logic";
-import { buildingCompanyColor, MAJOR_COMPANIES, OTHER_COMPANY_COLOR } from "./domain/companyColors";
+import { buildingCompanyColor, buildingGcColor, MAJOR_COMPANIES, MAJOR_GCS, OTHER_COMPANY_COLOR } from "./domain/companyColors";
 import { isGeneralContractorCompany } from "./domain/roleGroups";
 import { SearchBox } from "./components/SearchBox";
-import { FilterBar } from "./components/FilterBar";
+import { FilterBar, type FilterTab } from "./components/FilterBar";
 import { BuildingCard } from "./components/BuildingCard";
 import { AccountPage } from "./pages/Account";
 import { useAuth } from "./auth/auth";
@@ -53,6 +53,9 @@ export default function App() {
   const [selected, setSelected] = useState<{ fid: number; nearby: number[] } | null>(null);
   const [fly, setFly] = useState<FlyRequest | null>(null);
   const [legendOpen, setLegendOpen] = useState(false);
+  // 会社の種類のタブ（ゼネコンタブでは、建物を施工会社の色で塗る）
+  const [filterTab, setFilterTab] = useState<FilterTab>("estate");
+  const colorByGc = filterTab === "gc";
   const [mapReady, setMapReady] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   /** 案内を出した地点（対象外の建物をタップしたとき）。住所の目安を表示する */
@@ -158,11 +161,11 @@ export default function App() {
     const m = new Map<string, string>();
     if (!hintsActive || mapMode.kind !== "normal") return m;
     for (const [cid, b] of hintIndex.byCid) {
-      const c = buildingCompanyColor(b);
+      const c = colorByGc ? buildingGcColor(b) : buildingCompanyColor(b);
       if (c) m.set(cid, c.color);
     }
     return m;
-  }, [hintsActive, hintIndex, mapMode.kind]);
+  }, [hintsActive, hintIndex, mapMode.kind, colorByGc]);
   // 企業情報（参考情報）がある建物。通常表示のときだけ「情報あり」の色で塗る
   const infoCids = useMemo(() => (hintsActive && mapMode.kind === "normal" ? new Set(hintIndex.byCid.keys()) : null), [hintsActive, hintIndex, mapMode.kind]);
   const hintPins = useMemo(() => {
@@ -411,6 +414,7 @@ export default function App() {
             companyRoles={companyRoles}
             gcCompanyIds={gcCompanyIds}
             onChange={changeMapMode}
+            onTabChange={setFilterTab}
           />
         )}
         <div className={`modebar ${isDemo ? "modebar--demo" : ""}`} role="status">
@@ -456,15 +460,20 @@ export default function App() {
               <>
                 {hintsActive && (
                   <>
-                    {MAJOR_COMPANIES.map((m) => (
+                    {(colorByGc ? MAJOR_GCS : MAJOR_COMPANIES).map((m) => (
                       <li key={m.key}>
-                        <span className="swatch" style={{ background: m.color }} /> {m.name}（グループ含む）
+                        <span className="swatch" style={{ background: m.color }} /> {m.name}
+                        {colorByGc ? "" : "（グループ含む）"}
                       </li>
                     ))}
                     <li>
-                      <span className="swatch" style={{ background: OTHER_COMPANY_COLOR }} /> その他の会社
+                      <span className="swatch" style={{ background: OTHER_COMPANY_COLOR }} /> {colorByGc ? "その他の施工会社" : "その他の会社"}
                     </li>
-                    <li className="legend__note">所有→開発→運営の順で判定（未検証の参考情報。色はアプリで割り当てた識別色）</li>
+                    <li className="legend__note">
+                      {colorByGc
+                        ? "施工会社で判定。共同企業体は先に載っている大手の色（未検証の参考情報。色はアプリで割り当てた識別色）"
+                        : "所有→開発→運営の順で判定（未検証の参考情報。色はアプリで割り当てた識別色）"}
+                    </li>
                   </>
                 )}
                 <li>
