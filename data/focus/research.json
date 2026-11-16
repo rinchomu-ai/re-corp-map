@@ -13059,12 +13059,19 @@
    ]
   },
   "relation/14081140": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-16",
    "unknown": [
-    "general_contractor"
+    "property_manager"
    ],
    "name": "ビュータワー八王子",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "間組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4215126",
+     "note": "2003年7月築・28階（マンションナビ「ビュータワー八王子」）。出典はこの1件のみ"
+    }
+   ],
    "memo": "「ビュータワー八王子 施工会社」で検索。物件ライブラリー（リハウス）の施工会社欄は空欄で確認できず"
   },
   "way/717190438": {
@@ -14444,10 +14451,8 @@
    ]
   },
   "way/1245121991": {
-   "checked_at": "2026-11-10",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-16",
+   "unknown": [],
    "name": "シティタワー八王子フレシア",
    "relations": [
     {
@@ -14455,6 +14460,18 @@
      "company": "住友不動産",
      "source_url": "https://www.nomu.com/mansion/library/id/P0032154/",
      "note": "分譲（日本貨物鉄道と共同）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204178",
+     "note": "2018年9月築・26階（マンションナビ「シティタワー八王子フレシア」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "住友不動産建物サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204178",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -79220,6 +79237,244 @@
    "name": "リーデンススクエア瑞江",
    "relations": [],
    "memo": "位置と階数が近い物件「リーデンススクエア瑞江」（東京都江戸川区春江町３丁目２－１２、10階、管理会社 三菱地所コミュニティ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/7661）と対応する可能性（推定・距離34m）。名前で確認できないため未登録"
+  },
+  "way/215453450": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "高尾スカイハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「高尾スカイハイツ」（東京都八王子市初沢町１２９９、6階、管理会社 日本ハウズイング・旧分譲主 長谷川不動産・施工 長谷川工務店、https://t23m-navi.jp/indexes/d/1834333）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+  },
+  "way/1236850357": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ベレッサ高尾ステーションビュー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "アサカワホーム",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193914",
+     "note": "2014年1月築・12階（マンションナビ「ベレッサ高尾ステーションビュー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "アサカワホーム",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193914",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "穴吹ハウジングサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193914",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/829542256": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ゴールデンパレス高尾",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ゴールデンパレス高尾」（東京都八王子市東浅川町９１７－６、8階、管理会社 日本ハウズイング・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1857959）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/1030877134": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "アクシア八王子ピュアマークス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アクシア八王子ピュアマークス」（東京都八王子市大和田町６丁目３－２９、14階、管理会社 三菱地所コミュニティ・旧分譲主 豊田通商・施工 福田組、https://t23m-navi.jp/indexes/d/309690）と対応する可能性（推定・距離50m）。名前で確認できないため未登録"
+  },
+  "relation/13798502": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "Brillia八王子River Terrace",
+   "relations": [],
+   "memo": "位置と階数が近い物件「Brillia八王子River Terrace」（東京都八王子市大和田町６丁目１－６、10階、管理会社 東京建物アメニティサポート・旧分譲主 東京建物・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/4220441）と対応する可能性（推定・距離58m）。名前で確認できないため未登録"
+  },
+  "way/1030877136": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "日神パレステージ八王子ビューウインズ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「日神パレステージ八王子ビューウインズ」（東京都八王子市大和田町６丁目７－１６、14階、管理会社 東急コミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/894843）と対応する可能性（推定・距離53m）。名前で確認できないため未登録"
+  },
+  "way/420556809": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "クリオ京王八王子ビサイド",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "本間組",
+     "source_url": "https://t23m-navi.jp/indexes/d/195653",
+     "note": "2003年9月築・15階（マンションナビ「クリオ京王八王子ビサイド」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "明和地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/195653",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "明和地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/195653",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/690181921": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "サットンアリビオ八王子",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サットンアリビオ八王子」（東京都八王子市明神町３丁目８－７、7階、管理会社 大和ライフネクスト・旧分譲主 不明・施工 片山組、https://t23m-navi.jp/indexes/d/4194624）と対応する可能性（推定・距離37m）。名前で確認できないため未登録"
+  },
+  "way/593035609": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "セザール京王八王子",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大旺建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/247498",
+     "note": "1999年6月築・9階（マンションナビ「セザール京王八王子」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "セザール",
+     "source_url": "https://t23m-navi.jp/indexes/d/247498",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "穴吹ハウジングサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/247498",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/419684362": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "昴ハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "佐藤秀工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/158074",
+     "note": "1982年2月築・9階（マンションナビ「昴ハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "丸増",
+     "source_url": "https://t23m-navi.jp/indexes/d/158074",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/158074",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/500428929": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "マクシスタワーズアーバンデュオ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「マクシスタワーズアーバンデュオ」（東京都八王子市横山町１８－７、20階、管理会社 伊藤忠アーバンコミュニティ・旧分譲主 日本中央地所・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/110971）と対応する可能性（推定・距離5m）。名前で確認できないため未登録"
+  },
+  "way/420985198": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ライオンズマンション八王子第2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション八王子第2」（東京都八王子市横山町２０－１１、9階、管理会社 大京アステージ・旧分譲主 大京・施工 山忠建設、https://t23m-navi.jp/indexes/d/154598）と対応する可能性（推定・距離46m）。名前で確認できないため未登録"
+  },
+  "way/1030877149": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "リッツタワー八王子",
+   "relations": [],
+   "memo": "位置と階数が近い物件「リッツタワー八王子」（東京都八王子市横山町２３－４、13階、管理会社 日本ハウズイング・旧分譲主 清水産業開発・施工 不明、https://t23m-navi.jp/indexes/d/316930）と対応する可能性（推定・距離30m）。名前で確認できないため未登録"
+  },
+  "way/279553597": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グランデハイツ八王子",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/270485",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/598245252": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ユニハイム八王子",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ユニハイム八王子」（東京都八王子市元横山町２丁目９－１９、10階、管理会社 日本ハウズイング・旧分譲主 ユニチカ興発・施工 淺沼組、https://t23m-navi.jp/indexes/d/128357）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/1035393290": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "フジタ八王子マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フジタ八王子マンション」（東京都八王子市元横山町２丁目６－２４、7階、管理会社 藤田グリーン・サービス・旧分譲主 藤田観光・施工 国土総合建設、https://t23m-navi.jp/indexes/d/303528）と対応する可能性（推定・距離68m）。名前で確認できないため未登録"
+  },
+  "way/419665171": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "パールツリー新町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パールツリー新町」（東京都八王子市新町１ー７、10階、管理会社 桑都ビル管理・旧分譲主 東京建設工業・施工 東京建設工業、https://t23m-navi.jp/indexes/d/4200025）と対応する可能性（推定・距離28m）。名前で確認できないため未登録"
+  },
+  "way/403647064": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "プレセダンヒルズ南大沢",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/355223",
+     "note": "2004年3月築・14階（マンションナビ「プレセダンヒルズ南大沢」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ナイス",
+     "source_url": "https://t23m-navi.jp/indexes/d/355223",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ナイスコミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/355223",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/851755025": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "京王北野マンションE棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「京王北野マンションE棟」（東京都八王子市打越町３３４－２、8階、管理会社 大成有楽不動産・旧分譲主 京王帝都電鉄・施工 大成建設、https://t23m-navi.jp/indexes/d/834402）と対応する可能性（推定・距離42m）。名前で確認できないため未登録"
+  },
+  "way/750954757": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "マリオン平山城址",
+   "relations": [],
+   "memo": "位置と階数が近い物件「マリオン平山城址」（東京都八王子市長沼町１７８－４２、5階、管理会社 自主管理・旧分譲主 永禄建設・施工 日本伝研、https://t23m-navi.jp/indexes/d/132747）と対応する可能性（推定・距離65m）。名前で確認できないため未登録"
   }
  }
 }
