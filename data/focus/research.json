@@ -91087,6 +91087,65 @@
      "note": "旧分譲主"
     }
    ]
+  },
+  "way/1105954408": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "アーバンキャッスル秋津",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "菊池建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/135226",
+     "note": "2008年1月築・6階（マンションナビ「アーバンキャッスル秋津」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "アーバン・ビルド",
+     "source_url": "https://t23m-navi.jp/indexes/d/135226",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ビルセンター",
+     "source_url": "https://t23m-navi.jp/indexes/d/135226",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1107571685": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "マンション清瀬",
+   "relations": []
+  },
+  "way/1106485265": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "クリオ清瀬",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "TSUCHIYA",
+     "source_url": "https://t23m-navi.jp/indexes/d/4220208",
+     "note": "2012年8月築・9階（マンションナビ「クリオ清瀬」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "明和地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/4220208",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "明和地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4220208",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
   }
  }
 }
