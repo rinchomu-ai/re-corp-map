@@ -14419,7 +14419,7 @@
    "memo": "建築概要PDF（office.nskre.co.jp）に事業主として日鉄興和不動産・住友生命の記載があるとの検索要約があったが、PDFの文字を取り出せず自分で確認できなかったため未登録"
   },
   "way/825001593": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-16",
    "unknown": [],
    "name": "プラウドタワー立川",
    "relations": [
@@ -14434,11 +14434,17 @@
      "company": "野村不動産",
      "source_url": "https://www.nomu.com/mansion/library/id/P0027006/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/3250116",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
   "way/356937100": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-16",
    "unknown": [],
    "name": "ライオンズステージ立川ラフィナタワー",
    "relations": [
@@ -14459,6 +14465,12 @@
      "company": "東京電力",
      "source_url": "https://www.nomu.com/mansion/library/id/P0002615/",
      "note": "分譲時会社（大京と共同）"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/122094",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -30640,7 +30652,7 @@
    ]
   },
   "way/184142918": {
-   "checked_at": "2026-11-15",
+   "checked_at": "2026-11-16",
    "unknown": [],
    "name": "ルミナス立川プライムタワー",
    "relations": [
@@ -30661,6 +30673,12 @@
      "company": "日本勤労者住宅協会",
      "source_url": "https://www.nomu.com/mansion/library/id/P0013770/",
      "note": "分譲"
+    },
+    {
+     "role": "property_manager",
+     "company": "ライフポート西洋",
+     "source_url": "https://t23m-navi.jp/indexes/d/315815",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -85454,6 +85472,171 @@
    "name": "マイキャッスル三鷹台",
    "relations": [],
    "memo": "位置と階数が近い物件「マイキャッスル三鷹台」（東京都三鷹市牟礼６丁目２４ー１、5階、管理会社 エム・シー・サービス・旧分譲主 山田建設・施工 山田建設、https://t23m-navi.jp/indexes/d/4203010）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/1477792959": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ソルヴィエントメイツ西武立川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193792",
+     "note": "2014年1月築・10階（マンションナビ「ソルヴィエントメイツ西武立川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "名鉄不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193792",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "メイツ合人社コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193792",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/187420870": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "クリオ立川2番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クリオ立川2番館」（東京都立川市曙町２丁目３３－１４、15階、管理会社 明和地所コミュニティ・旧分譲主 明和地所・施工 大成建設、https://t23m-navi.jp/indexes/d/109095）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/265379418": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ダイアパレス立川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ダイアパレス立川」（東京都立川市曙町２丁目２０－９、20階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 ダイア建設・施工 三井住友建設、https://t23m-navi.jp/indexes/d/106816）と対応する可能性（推定・距離4m）。名前で確認できないため未登録"
+  },
+  "relation/11652036": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "グランツ立川昭和記念公園",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "五光建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/112675",
+     "note": "2007年1月築・13階（マンションナビ「グランツ立川昭和記念公園」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "五光建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/112675",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/112675",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/849847439": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ソフィア立川昭和記念公園",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://t23m-navi.jp/indexes/d/159283",
+     "note": "1999年2月築・10階（マンションナビ「ソフィア立川昭和記念公園」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日商岩井住宅販売",
+     "source_url": "https://t23m-navi.jp/indexes/d/159283",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "双日ライフワン",
+     "source_url": "https://t23m-navi.jp/indexes/d/159283",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/788066026": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "曙マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「曙マンション」（東京都立川市曙町３丁目７－１４、11階、管理会社 自主管理・旧分譲主 不明・施工 福田組、https://t23m-navi.jp/indexes/d/108778）と対応する可能性（推定・距離4m）。名前で確認できないため未登録"
+  },
+  "way/830136958": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ベルジュール立川ステーションエリア",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ベルジュール立川ステーションエリア」（東京都立川市曙町２丁目２９、10階、管理会社 日本管財住宅管理・旧分譲主 多摩建設・施工 寄居建設、https://t23m-navi.jp/indexes/d/4214117）と対応する可能性（推定・距離48m）。名前で確認できないため未登録"
+  },
+  "way/265378028": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "サンパレス立川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンパレス立川」（東京都立川市曙町２丁目３２－３、9階、管理会社 東急コミュニティー・旧分譲主 オリエンタル・施工 六合建設、https://t23m-navi.jp/indexes/d/143086）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/265897352": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グリーンキャピタル立川",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "ケイエヌ・マネージメント",
+     "source_url": "https://t23m-navi.jp/indexes/d/1771770",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "relation/11347800": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ファーレイーストビル",
+   "relations": []
+  },
+  "way/506592145": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ハイライフ立川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハイライフ立川」（東京都立川市柴崎町２丁目５ー２、9階、管理会社 日本ハウズイング・旧分譲主 加藤貞雄・施工 三平興業、https://t23m-navi.jp/indexes/d/4198360）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/351921076": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "モナーク立川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "田中建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/144315",
+     "note": "1996年9月築・13階（マンションナビ「モナーク立川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "田中建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/144315",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/144315",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
   }
  }
 }
