@@ -90382,6 +90382,711 @@
      "note": "管理会社（マンションナビ物件概要）"
     }
    ]
+  },
+  "way/1020591444": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "飛鳥ハイツ青梅",
+   "relations": []
+  },
+  "way/947272508": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "サンレイ青梅",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "片山組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4202346",
+     "note": "1993年12月築・8階（マンションナビ「サンレイ青梅」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "片山組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4202346",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ビルセンター",
+     "source_url": "https://t23m-navi.jp/indexes/d/4202346",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/947283098": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ミカイ青梅ハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "ミカイ建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4197553",
+     "note": "1982年4月築・11階（マンションナビ「ミカイ青梅ハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ミカイ建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4197553",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/1021506062": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "スプリングパレス青梅",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "藤木工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/242846",
+     "note": "1993年4月築・8階（マンションナビ「スプリングパレス青梅」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/242846",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1021359322": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ライオンズガーデン青梅",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "田中建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/361299",
+     "note": "1993年8月築・9階（マンションナビ「ライオンズガーデン青梅」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/361299",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/361299",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1023348546": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ハイホーム東青梅",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハイホーム東青梅」（東京都青梅市東青梅１丁目２－５、16階、管理会社 大京アステージ・旧分譲主 エルカクエイ・施工 清水建設、https://t23m-navi.jp/indexes/d/131572）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/383899171": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "朝日マンション東青梅",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/193453",
+     "note": "1998年2月築・14階（マンションナビ「朝日マンション東青梅」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "朝日建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/193453",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/193453",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/383916085": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "セトル東青梅",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷川工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/126833",
+     "note": "1981年5月築・6階（マンションナビ「セトル東青梅」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/126833",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/908882715": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ダイアパレスグランデージ東青梅３",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/381935",
+     "note": "1996年9月築・9階（マンションナビ「ダイアパレスグランデージ東青梅3」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ダイア建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/381935",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/381935",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/384765403": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "アイディーコート東青梅",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "多田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/289001",
+     "note": "2009年1月築・7階（マンションナビ「アイディーコート東青梅」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "一建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/289001",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伏見管理サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/289001",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/383917029": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ホーユウコンフォルト東青梅",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "地崎工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/330550",
+     "note": "1991年1月築・6階（マンションナビ「ホーユウコンフォルト東青梅」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "朋友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/330550",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "クラシテ",
+     "source_url": "https://t23m-navi.jp/indexes/d/330550",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/800638299": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "河辺パーク・ホームズ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/195199",
+     "note": "1990年7月築・5階（マンションナビ「河辺パークホームズ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/195199",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/195199",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/741728335": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "すまいる館河辺",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "ナガイコーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4202522",
+     "note": "1994年9月築・5階（マンションナビ「すまいる館河辺」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "多磨中央ミサワホーム",
+     "source_url": "https://t23m-navi.jp/indexes/d/4202522",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京建物アメニティサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/4202522",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/916745083": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ワコーレ河辺2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ワコーレ河辺2」（東京都青梅市東青梅４丁目１－１、5階、管理会社 マイムコミュニティー・旧分譲主 檜不動産・施工 不明、https://t23m-navi.jp/indexes/d/265788）と対応する可能性（推定・距離47m）。名前で確認できないため未登録"
+  },
+  "way/908842180": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グランツ東青梅ビュータワー",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "五光建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/315703",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/800671734": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "インパレス東青梅",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://t23m-navi.jp/indexes/d/475552",
+     "note": "1982年3月築・7階（マンションナビ「インパレス東青梅」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "緑地ホーム",
+     "source_url": "https://t23m-navi.jp/indexes/d/475552",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/475552",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/384810088": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ファミネス東青梅",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日本国土開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/320807",
+     "note": "1981年8月築・5階（マンションナビ「ファミネス東青梅」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "旭エステート",
+     "source_url": "https://t23m-navi.jp/indexes/d/320807",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/320807",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/908882699": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "メゾン東青梅",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "伏見建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210161",
+     "note": "1982年8月築・6階（マンションナビ「メゾン東青梅」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "飯田建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210161",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/145884",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/384810109": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ダイアパレス河辺第３",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/1818359",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/384810087": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "コスモ河辺",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "宮崎建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/293547",
+     "note": "1990年12月築・6階（マンションナビ「コスモ河辺」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/293547",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/916911252": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "日神パレステージ河辺",
+   "relations": [],
+   "memo": "位置と階数が近い物件「日神パレステージ河辺」（東京都青梅市東青梅４丁目１４－１、5階、管理会社 日神管財・旧分譲主 日神不動産・施工 伏見建設、https://t23m-navi.jp/indexes/d/189179）と対応する可能性（推定・距離61m）。名前で確認できないため未登録"
+  },
+  "way/916911233": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "スカイマンション河辺",
+   "relations": [],
+   "memo": "位置と階数が近い物件「スカイマンション河辺」（東京都青梅市東青梅４丁目８－３、5階、管理会社 東急コミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/294318）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/908882622": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "安田ビル",
+   "relations": []
+  },
+  "way/152820619": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "パーセル東青梅",
+   "relations": []
+  },
+  "way/740453236": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "レクセルプラザ河辺",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "安藤・間",
+     "source_url": "https://t23m-navi.jp/indexes/d/316097",
+     "note": "1999年2月築・11階（マンションナビ「レクセルプラザ河辺」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "扶桑レクセル",
+     "source_url": "https://t23m-navi.jp/indexes/d/316097",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/316097",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "relation/19415522": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ライオンズプラザ河辺駅前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズプラザ河辺駅前」（東京都青梅市河辺町１０丁目１－５、12階、管理会社 住友不動産建物サービス・旧分譲主 大京・施工 日新建設、https://t23m-navi.jp/indexes/d/167400）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/822951064": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "サンクレイドル河辺",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "伏見管理サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/367428",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "relation/19277465": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ライオンズ河辺ステーションアクシス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "埼玉建興",
+     "source_url": "https://t23m-navi.jp/indexes/d/178553",
+     "note": "2008年11月築・12階（マンションナビ「ライオンズ河辺ステーションアクシス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/178553",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/178553",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "relation/19275297": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "レクセルマンション河辺第２",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "浅野工事",
+     "source_url": "https://t23m-navi.jp/indexes/d/288997",
+     "note": "1997年1月築・12階（マンションナビ「レクセルマンション河辺第2」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "扶桑レクセル",
+     "source_url": "https://t23m-navi.jp/indexes/d/288997",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/288997",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/822950885": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "セントエルモ河辺",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "アルデプロ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4202884",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "メイプルリビングサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4202884",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/917697614": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ライオンズガーデン小作けやき通り",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三平建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/118907",
+     "note": "1998年1月築・12階（マンションナビ「ライオンズガーデン小作けやき通り」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/118907",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/118907",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/804915495": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "サンクレイドル青梅新町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "井上工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/311185",
+     "note": "2005年10月築・10階（マンションナビ「サンクレイドル青梅新町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "アーネストワン",
+     "source_url": "https://t23m-navi.jp/indexes/d/311185",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伏見管理サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/311185",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/792717394": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "リーベスト青梅新町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日産建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/328688",
+     "note": "1998年8月築・6階（マンションナビ「リーベスト青梅新町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "住友石炭鉱業",
+     "source_url": "https://t23m-navi.jp/indexes/d/328688",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/328688",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/792219267": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ダイアパレス青梅新町２",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大和建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/336291",
+     "note": "1996年9月築・7階（マンションナビ「ダイアパレス青梅新町2」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ダイア建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/336291",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/336291",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/792263761": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ロイヤルステージ小作",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新井組",
+     "source_url": "https://t23m-navi.jp/indexes/d/300172",
+     "note": "1998年7月築・8階（マンションナビ「ロイヤルステージ小作」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "国土信和",
+     "source_url": "https://t23m-navi.jp/indexes/d/300172",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/918253035": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "メリーコート",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "五光建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4202515",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/792234899": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "アスティーコート新町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "荒井組",
+     "source_url": "https://t23m-navi.jp/indexes/d/1916026",
+     "note": "1996年12月築・6階（マンションナビ「アスティーコート新町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "荒井組",
+     "source_url": "https://t23m-navi.jp/indexes/d/1916026",
+     "note": "旧分譲主"
+    }
+   ]
   }
  }
 }
