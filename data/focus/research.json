@@ -89769,6 +89769,63 @@
    "name": "デュオステージ狛江",
    "relations": [],
    "memo": "位置と階数が近い物件「デュオステージ狛江」（東京都狛江市岩戸北３丁目１７－１０、5階、管理会社 日神管財・旧分譲主 日神不動産・施工 古久根建設、https://t23m-navi.jp/indexes/d/4214873）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/172644922": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "クレッセント国立ディアナプレイス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/113422",
+     "note": "2003年2月築・13階（マンションナビ「クレッセント国立ディアナプレイス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "モリモト",
+     "source_url": "https://t23m-navi.jp/indexes/d/113422",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "モリモトクオリティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/113422",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/273027088": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "国立デュープレックス1",
+   "relations": [],
+   "memo": "位置と階数が近い物件「国立デュープレックス1」（東京都国立市北１丁目３－１１、13階、管理会社 三菱地所コミュニティ・旧分譲主 リテック・コンサルタンツ・施工 大成建設、https://t23m-navi.jp/indexes/d/141155）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+  },
+  "way/273027067": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "アーデル国立",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "青木あすなろ建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/369916",
+     "note": "2000年2月築・9階（マンションナビ「アーデル国立」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "フォーユー",
+     "source_url": "https://t23m-navi.jp/indexes/d/369916",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/369916",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
   }
  }
 }
