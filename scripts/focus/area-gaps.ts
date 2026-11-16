@@ -26,6 +26,13 @@ export const AREAS: Record<string, { label: string; center: [number, number]; ra
   shinagawa: { label: "品川駅周辺（半径1km：港南・高輪）", center: [139.7395, 35.6290], radiusKm: 1.0 },
   // 市全域：data/focus/boundaries/<name>.geojson（OSMの行政界）の内側だけを数える。radiusKm は境界を覆う範囲の目安
   tokyo: { label: "東京都全域（島しょ部を除く、OSMの行政界）", center: [139.42, 35.69], radiusKm: 48, boundary: "tokyo", rowsMinLevels: 5 },
+  // 関東6県（2026-11-16 ユーザー指示「関東全域」。マンション照合のため5階以上を一覧に出す）
+  kanagawa: { label: "神奈川県全域（OSMの行政界）", center: [139.39, 35.32], radiusKm: 50, boundary: "kanagawa", rowsMinLevels: 5 },
+  saitama: { label: "埼玉県全域（OSMの行政界）", center: [139.31, 36.02], radiusKm: 55, boundary: "saitama", rowsMinLevels: 5 },
+  chiba: { label: "千葉県全域（OSMの行政界）", center: [140.32, 35.36], radiusKm: 95, boundary: "chiba", rowsMinLevels: 5 },
+  ibaraki: { label: "茨城県全域（OSMの行政界）", center: [140.36, 36.34], radiusKm: 75, boundary: "ibaraki", rowsMinLevels: 5 },
+  tochigi: { label: "栃木県全域（OSMの行政界）", center: [139.81, 36.68], radiusKm: 60, boundary: "tochigi", rowsMinLevels: 5 },
+  gunma: { label: "群馬県全域（OSMの行政界）", center: [139.03, 36.52], radiusKm: 70, boundary: "gunma", rowsMinLevels: 5 },
   numazu: { label: "沼津市全域（OSMの行政界）", center: [138.7797, 35.0712], radiusKm: 17, boundary: "numazu" },
   nagasaki: { label: "長崎駅周辺（半径1.2km：大黒町・出島・浜町の一部）", center: [129.8697, 32.7503], radiusKm: 1.2 },
 };

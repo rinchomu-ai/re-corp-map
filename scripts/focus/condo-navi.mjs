@@ -61,7 +61,9 @@ const tokyoMuniCodes = {
   東京都稲城市: "13225", 東京都羽村市: "13227", 東京都あきる野市: "13228", 東京都西東京市: "13229",
   東京都瑞穂町: "13303", 東京都日の出町: "13305", 東京都檜原村: "13307", 東京都奥多摩町: "13308",
 };
-const targetMuniCode = tokyoMuniCodes[city];
+// 関東6県（東京都を除く）は data/focus/muni-codes-kanto.json（国土地理院 muni.js から作成）
+const kantoMuniCodes = JSON.parse(readFileSync(join(ROOT, "data/focus/muni-codes-kanto.json"), "utf8")).codes;
+const targetMuniCode = tokyoMuniCodes[city] ?? kantoMuniCodes[city];
 
 // 1. 町名
 const towns = new Set();
