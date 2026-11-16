@@ -91358,6 +91358,442 @@
    "name": "サンライズ福生",
    "relations": [],
    "memo": "位置と階数が近い物件「サンライズ福生」（東京都福生市武蔵野台１丁目３－８、4階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1798011）と対応する可能性（推定・距離29m）。名前で確認できないため未登録"
+  },
+  "way/918501376": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "レクセルプラザ小作",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "浅野工事",
+     "source_url": "https://t23m-navi.jp/indexes/d/311184",
+     "note": "1998年12月築・14階（マンションナビ「レクセルプラザ小作」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "扶桑レクセル",
+     "source_url": "https://t23m-navi.jp/indexes/d/311184",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/311184",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/807828457": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ライオンズグローベル 小作ステーションプラザ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東鉄工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/281564",
+     "note": "2005年8月築・8階（マンションナビ「ライオンズグローベル小作ステーションプラザ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/281564",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/281564",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/919081456": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "グランエール小作駅前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "五光建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/193969",
+     "note": "2007年7月築・12階（マンションナビ「グランエール小作駅前」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ライフエール",
+     "source_url": "https://t23m-navi.jp/indexes/d/193969",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "五光建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/193969",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/917877744": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "フォレストリア小作台",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "多田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4199751",
+     "note": "2013年11月築・9階（マンションナビ「フォレストリア小作台」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "多田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4199751",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日神管財",
+     "source_url": "https://t23m-navi.jp/indexes/d/4199751",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/344038567": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ネオハイツ羽村駅前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/151066",
+     "note": "1994年9月築・9階（マンションナビ「ネオハイツ羽村駅前」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/151066",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/151066",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/450354639": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "日神パレステージ羽村",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "日神管財",
+     "source_url": "https://t23m-navi.jp/indexes/d/895514",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/450567672": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "エスカイア羽村駅前",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "タクサン",
+     "source_url": "https://t23m-navi.jp/indexes/d/329918",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/329918",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1390304530": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ラティア",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/156126",
+     "note": "2006年1月築・10階（マンションナビ「ラティア」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日商岩井不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/156126",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "双日ライフワン",
+     "source_url": "https://t23m-navi.jp/indexes/d/156126",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1389432875": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ライオンズガーデン羽村",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/216899",
+     "note": "2003年1月築・6階（マンションナビ「ライオンズガーデン羽村」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/216899",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/216899",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1390304534": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "アトレ羽村グランブリエ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/1297510",
+     "note": "2012年1月築・11階（マンションナビ「アトレ羽村グランブリエ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三交不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/1297510",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1297510",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1390304533": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "サンマンション羽村",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷川工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/140232",
+     "note": "1973年2月築・7階（マンションナビ「サンマンション羽村」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "国際興産",
+     "source_url": "https://t23m-navi.jp/indexes/d/140232",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "コムエステートサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/140232",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1389305307": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "神明台住宅",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本勤労者住宅協会",
+     "source_url": "https://t23m-navi.jp/indexes/d/349855",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ライフポート西洋",
+     "source_url": "https://t23m-navi.jp/indexes/d/349855",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1390304526": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "第2サンマンション羽村",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三交不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/328713",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/328713",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1390304536": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "レクセル羽村マークレジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "ピーエス三菱",
+     "source_url": "https://t23m-navi.jp/indexes/d/281647",
+     "note": "2009年4月築・8階（マンションナビ「レクセル羽村マークレジデンス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "扶桑レクセル",
+     "source_url": "https://t23m-navi.jp/indexes/d/281647",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/281647",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/452828578": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "リーベスト羽村",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友石炭鉱業",
+     "source_url": "https://t23m-navi.jp/indexes/d/484171",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/484171",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1445752585": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "フローラルガーデン羽村",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://t23m-navi.jp/indexes/d/133003",
+     "note": "1991年6月築・6階（マンションナビ「フローラルガーデン羽村」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/133003",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1391134510": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "バームハイツ羽村",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "桜和建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4202304",
+     "note": "1992年7月築・5階（マンションナビ「バームハイツ羽村」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "丸増",
+     "source_url": "https://t23m-navi.jp/indexes/d/4202304",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/4202304",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1391134509": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ライオンズマンション羽村第2",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "片山組",
+     "source_url": "https://t23m-navi.jp/indexes/d/358655",
+     "note": "1990年6月築・5階（マンションナビ「ライオンズマンション羽村第2」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/358655",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/358655",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1390306437": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "パークアベニュー羽村",
+   "relations": []
+  },
+  "way/1188248005": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "第１３コーワコーポ",
+   "relations": []
   }
  }
 }
