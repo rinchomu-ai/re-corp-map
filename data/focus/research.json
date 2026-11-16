@@ -104986,9 +104986,24 @@
   },
   "way/645861400": {
    "checked_at": "2026-11-16",
-   "unknown": [],
+   "unknown": [
+    "property_manager"
+   ],
    "name": "パークタワー新川崎",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189334",
+     "note": "2016年10月築・47階（マンションナビ「パークタワー新川崎」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189334",
+     "note": "旧分譲主"
+    }
+   ],
    "memo": "対応する可能性：日本ビルファンド投資法人の「新川崎三井ビルディング」（神奈川県川崎市幸区鹿島田一丁目1番2号、住所の位置から53m。名前で確認できず関係は入れていない）出典 https://www.nbf-m.com/file/96a04abb5973cc7753b3c7315cd8b1994aa7475a.pdf"
   },
   "way/1572469976": {
@@ -111281,6 +111296,322 @@
    "name": "パークサイド平安",
    "relations": [],
    "memo": "位置と階数が近い物件「パークサイド平安」（神奈川県横浜市鶴見区平安町２丁目１９－１、5階、管理会社 自主管理・旧分譲主 横浜市住宅供給公社・施工 松尾工務店、https://t23m-navi.jp/indexes/d/283550）と対応する可能性（推定・距離29m）。名前で確認できないため未登録"
+  },
+  "way/679028327": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "クレッセント川崎センティア",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/153203",
+     "note": "2004年2月築・15階（マンションナビ「クレッセント川崎センティア」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "モリモト",
+     "source_url": "https://t23m-navi.jp/indexes/d/153203",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "モリモトクオリティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/153203",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/679027090": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "パティーナ川崎南DUO",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パティーナ川崎南DUO」（神奈川県川崎市川崎区南町１２－１３、14階、管理会社 NET WORTH COMMUNITY・旧分譲主 TOKYO NET WORTH・施工 小川組、https://t23m-navi.jp/indexes/d/4222446）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/282729657": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "プレジールレジデンス川崎",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プレジールレジデンス川崎」（神奈川県川崎市川崎区南町２０－１５、14階、管理会社 東急コミュニティー・旧分譲主 エイビス・施工 五洋建設、https://t23m-navi.jp/indexes/d/129028）と対応する可能性（推定・距離46m）。名前で確認できないため未登録"
+  },
+  "way/679025810": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "日神パレステージ川崎",
+   "relations": [],
+   "memo": "位置と階数が近い物件「日神パレステージ川崎」（神奈川県川崎市川崎区南町１５－３、8階、管理会社 日神管財・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/167700）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/888079155": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "エステムプラザ川崎",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エステムプラザ川崎」（神奈川県川崎市川崎区東田町２－１３、15階、管理会社 不明・旧分譲主 東京日商エステム・施工 南海辰村建設、https://t23m-navi.jp/indexes/d/4189309）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/400579706": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ニックヴィヴァンメゾン川崎京町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ニックヴィヴァンメゾン川崎京町」（神奈川県川崎市川崎区渡田山王町２０－１６、8階、管理会社 ナイスコミュニティー・旧分譲主 日榮住宅資材・施工 馬淵建設、https://t23m-navi.jp/indexes/d/4196310）と対応する可能性（推定・距離60m）。名前で確認できないため未登録"
+  },
+  "way/400892519": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ニックハイム川崎八丁畷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ニックハイム川崎八丁畷」（神奈川県川崎市川崎区元木２丁目４－１５、5階、管理会社 ナイスコミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/163292）と対応する可能性（推定・距離47m）。名前で確認できないため未登録"
+  },
+  "way/996488869": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ハイホーム川崎",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハイホーム川崎」（神奈川県川崎市川崎区元木１丁目２－１、14階、管理会社 大京アステージ・旧分譲主 エルカクエイ・施工 大木建設、https://t23m-navi.jp/indexes/d/124044）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/964014299": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "東急ドエルアルス川崎八丁畷",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://t23m-navi.jp/indexes/d/316813",
+     "note": "1996年8月築・11階（マンションナビ「東急ドエルアルス川崎八丁畷」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/316813",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/316813",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/238812786": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "プライムスタイル川崎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急・京急建設共同企業体",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211257",
+     "note": "2021年3月築・18階（マンションナビ「プライムスタイル川崎」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "京浜急行電鉄",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211257",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "京急リブコ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211257",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/721879454": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "リヴァリエB棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://t23m-navi.jp/indexes/d/2914136",
+     "note": "2014年11月築・29階（マンションナビ「リヴァリエB棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "京浜急行電鉄",
+     "source_url": "https://t23m-navi.jp/indexes/d/2914136",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "レーベンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/2914136",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/721879455": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "property_manager"
+   ],
+   "name": "リヴァリエC棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189353",
+     "note": "2016年11月築・28階（マンションナビ「リヴァリエC棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "京浜急行電鉄・大和ハウス工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189353",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/888077502": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "メインステージ川崎駅前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メインステージ川崎駅前」（神奈川県川崎市川崎区堀之内町１－６、6階、管理会社 青山メイン企画・旧分譲主 不明・施工 高栄建設、https://t23m-navi.jp/indexes/d/136129）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/330603656": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ラヴィータシティ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ラヴィータシティ」（神奈川県川崎市川崎区富士見１丁目２－１、7階、管理会社 大和ライフネクスト・旧分譲主 不明・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/129400）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+  },
+  "way/1246751156": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ナイスエスアリーナ新川崎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "松井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/3544706",
+     "note": "2015年3月築・7階（マンションナビ「ナイスエスアリーナ新川崎」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ナイスエスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/3544706",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ナイスコミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/3544706",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1246750855": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "イニシア新川崎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大豊建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/134177",
+     "note": "2008年10月築・18階（マンションナビ「イニシア新川崎」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "コスモスイニシア",
+     "source_url": "https://t23m-navi.jp/indexes/d/134177",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/134177",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/129619920": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "セントラルタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/182547",
+     "note": "2007年1月築・34階（マンションナビ「ラゾーナ川崎レジデンスセントラルタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東芝不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/182547",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/182547",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/129619921": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ライトウィング",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/175277",
+     "note": "2007年1月築・34階（マンションナビ「ラゾーナ川崎レジデンスライトウィング」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東芝不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/175277",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/175277",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/220893735": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ホーユウコンフォルト川崎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/118506",
+     "note": "1991年7月築・7階（マンションナビ「ホーユウコンフォルト川崎」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "朋友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/118506",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ウィッツコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/118506",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/133943323": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "イクス川崎ザタワー",
+   "relations": [],
+   "memo": "位置と階数が近い物件「イクス川崎ザタワー」（神奈川県川崎市幸区大宮町２－８、24階、管理会社 東急コミュニティー・旧分譲主 東急不動産・施工 大成建設、https://t23m-navi.jp/indexes/d/117925）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
   }
  }
 }
