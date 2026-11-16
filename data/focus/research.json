@@ -14629,7 +14629,7 @@
    ]
   },
   "way/1149825289": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-16",
    "unknown": [],
    "name": "ブリリアタワー聖蹟桜ヶ丘ブルーミングレジデンス",
    "relations": [
@@ -14662,6 +14662,12 @@
      "company": "伊藤忠都市開発",
      "source_url": "https://www.nomu.com/mansion/library/id/P0040457/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京建物アメニティサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210925",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -30700,7 +30706,7 @@
    ]
   },
   "way/1191967083": {
-   "checked_at": "2026-11-15",
+   "checked_at": "2026-11-16",
    "unknown": [],
    "name": "ブリリア聖蹟桜ヶ丘ブルーミングテラス",
    "relations": [
@@ -30715,6 +30721,18 @@
      "company": "東栄住宅",
      "source_url": "https://www.nomu.com/mansion/library/id/P0041993/",
      "note": "分譲"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/4220221",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京建物アメニティサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/4220221",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -88217,6 +88235,310 @@
    "name": "ジェイパーク聖蹟桜ヶ丘2",
    "relations": [],
    "memo": "位置と階数が近い物件「ジェイパーク聖蹟桜ヶ丘2」（東京都日野市落川２００１－７、6階、管理会社 大京アステージ・旧分譲主 ジョイント・コーポレーション・施工 三平建設、https://t23m-navi.jp/indexes/d/129768）と対応する可能性（推定・距離35m）。名前で確認できないため未登録"
+  },
+  "way/1188017497": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ヒルトップマークス多摩唐木田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "ファーストコーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4203812",
+     "note": "2017年3月築・11階（マンションナビ「ヒルトップマークス多摩唐木田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日鉄興和不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4203812",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日鉄興和不動産コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4203812",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1188019195": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ガーデンコート多摩センター",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東レ建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4199565",
+     "note": "2017年6月築・13階（マンションナビ「ガーデンコート多摩センター」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "サンウッド",
+     "source_url": "https://t23m-navi.jp/indexes/d/4199565",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/4199565",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/210215013": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "モナーク多摩センター",
+   "relations": [],
+   "memo": "位置と階数が近い物件「モナーク多摩センター」（東京都多摩市落合１丁目５－３、10階、管理会社 東和総合管理・旧分譲主 田中建設・施工 不明、https://t23m-navi.jp/indexes/d/1343505）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/274197670": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "レアシス多摩センター",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レアシス多摩センター」（東京都多摩市落合１丁目１－１７、10階、管理会社 サンビルド・旧分譲主 ジェイレックス・コーポレーション・施工 アゼル、https://t23m-navi.jp/indexes/d/193129）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
+  },
+  "way/274197571": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "カインドステージ京王多摩センター",
+   "relations": [],
+   "memo": "位置と階数が近い物件「カインドステージ京王多摩センター」（東京都多摩市落合１丁目１－１６、7階、管理会社 八王子建物管理・旧分譲主 ケイ・エス・シー・施工 相鉄建設、https://t23m-navi.jp/indexes/d/172071）と対応する可能性（推定・距離64m）。名前で確認できないため未登録"
+  },
+  "way/210214960": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "グランノエル多摩センター１",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "アゼル",
+     "source_url": "https://t23m-navi.jp/indexes/d/328536",
+     "note": "2006年7月築・10階（マンションナビ「グランノエル多摩センター1」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/328536",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/172007190": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "property_manager"
+   ],
+   "name": "ダイアパレス多摩センター３",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日広建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4202806",
+     "note": "1998年2月築・5階（マンションナビ「ダイアパレス多摩センター3」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ダイア建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4202806",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/282626753": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "グランスイート多摩センター",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランスイート多摩センター」（東京都多摩市南野３丁目１－１、14階、管理会社 三菱地所コミュニティ・旧分譲主 丸紅・施工 青木あすなろ建設、https://t23m-navi.jp/indexes/d/105974）と対応する可能性（推定・距離5m）。名前で確認できないため未登録"
+  },
+  "way/1149060336": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "サンクレイドル聖蹟桜ヶ丘レジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺川組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211137",
+     "note": "2022年8月築・14階（マンションナビ「サンクレイドル聖蹟桜ヶ丘レジデンス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "アーネストワン",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211137",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伏見管理サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211137",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/118598442": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ハイマート第４聖蹟桜ヶ丘",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://t23m-navi.jp/indexes/d/312692",
+     "note": "1984年1月築・11階（マンションナビ「ハイマート第4聖蹟桜ヶ丘」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "浅沼興産",
+     "source_url": "https://t23m-navi.jp/indexes/d/312692",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/312692",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/277754088": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "エクセレントシティ聖蹟桜ヶ丘",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新日本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211042",
+     "note": "2021年5月築・12階（マンションナビ「エクセレントシティ聖蹟桜ヶ丘」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "新日本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211042",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "新日本コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211042",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/277754039": {
+   "checked_at": "2026-11-16",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "第2大起ビル",
+   "relations": []
+  },
+  "way/1185940585": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "レーベン多摩永山GARDEN HILLS",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "りんかい日産建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204115",
+     "note": "2015年2月築・7階（マンションナビ「レーベン多摩永山GARDEN HILLS」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "タカラレーベン",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204115",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "レーベンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204115",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/277020507": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "レーベンハイム多摩永山パークサイドスイート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レーベンハイム多摩永山パークサイドスイート」（東京都多摩市馬引沢２丁目１５－３、7階、管理会社 レーベンコミュニティ・旧分譲主 タカラレーベン・施工 ノバック、https://t23m-navi.jp/indexes/d/1319605）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/370708343": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ライオンズマンション多摩永山第3",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション多摩永山第3」（東京都多摩市馬引沢１丁目６－８、5階、管理会社 大京アステージ・旧分譲主 大京・施工 不明、https://t23m-navi.jp/indexes/d/189689）と対応する可能性（推定・距離69m）。名前で確認できないため未登録"
+  },
+  "way/277020503": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "ロアーブル多摩永山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ロアーブル多摩永山」（東京都多摩市馬引沢２丁目１７－２、5階、管理会社 合人社計画研究所・旧分譲主 セイワ建設・施工 セイワ建設、https://t23m-navi.jp/indexes/d/1326056）と対応する可能性（推定・距離63m）。名前で確認できないため未登録"
+  },
+  "way/555724913": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "プレシス多摩永山レヴィエ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プレシス多摩永山レヴィエ」（東京都多摩市諏訪４丁目２４ー３、7階、管理会社 伏見管理サービス・旧分譲主 不明・施工 ファーストコーポレーション、https://t23m-navi.jp/indexes/d/4190760）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/1185209533": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "エクレール多摩 永山ヒルズ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/285780",
+     "note": "1996年3月築・7階（マンションナビ「エクレール多摩永山ヒルズ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ホリウチコーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/285780",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ホームライフ管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/285780",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/171960258": {
+   "checked_at": "2026-11-16",
+   "unknown": [],
+   "name": "藤和永山コープ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "明生",
+     "source_url": "https://t23m-navi.jp/indexes/d/128330",
+     "note": "1981年9月築・6階（マンションナビ「藤和永山コープ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "藤和不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/128330",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/128330",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
   }
  }
 }
