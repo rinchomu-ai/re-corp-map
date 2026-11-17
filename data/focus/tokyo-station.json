@@ -1,12 +1,12 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-16T22:59:31.223Z",
+ "measured_at": "2026-11-17T07:25:49.922Z",
  "all": {
   "buildings": 857,
-  "any": 211,
-  "operator_or_owner": 200,
-  "general_contractor": 157,
-  "checked_unknown": 39
+  "any": 212,
+  "operator_or_owner": 202,
+  "general_contractor": 159,
+  "checked_unknown": 42
  },
  "major": {
   "buildings": 194,
@@ -152,10 +152,13 @@
     ],
     "owner": [
      "三菱地所"
+    ],
+    "developer": [
+     "三菱地所・日本生命保険・丸ノ内ホテル・中央不動産"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-16）。[ゼネコン実績・名前の一部一致で未確定] 戸田建設の実績「丸の内北口ビルディング（丸の内オアゾ）」（https://www.toda.co.jp/works/marunouchi-oazo.html）。施工:戸田建設 発注:三菱地所・日本生命保険・丸ノ内ホテル・中央不動産。"
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 戸田建設の実績「丸の内北口ビルディング（丸の内オアゾ）」（https://www.toda.co.jp/works/marunouchi-oazo.html）。施工:戸田建設 発注:三菱地所・日本生命保険・丸ノ内ホテル・中央不動産。"
   },
   {
    "cid": "relation/3817855",
@@ -1233,7 +1236,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 大林組の実績「小野薬品工業 東京ビル」（https://www.obayashi.co.jp/works/detail/work_2277.html）。施工:大林組 発注:小野薬品工業。"
   },
   {
    "cid": "way/145397105",
@@ -1845,6 +1848,9 @@
      "東京都交通局"
     ],
     "operator": [
+     "東京交通会館"
+    ],
+    "developer": [
      "東京交通会館"
     ]
    },
@@ -2724,7 +2730,9 @@
      "清水建設"
     ],
     "developer": [
-     "三菱地所"
+     "三菱地所",
+     "みずほフィナンシャルグループ",
+     "全国銀行協会"
     ]
    },
    "share": null,
@@ -2921,7 +2929,8 @@
      "竹中工務店"
     ],
     "developer": [
-     "有楽町駅前第1地区市街地再開発組合"
+     "有楽町駅前第1地区市街地再開発組合",
+     "丸井"
     ],
     "owner": [
      "日本プライムリアルティ投資法人"
@@ -3037,7 +3046,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・改修工事] 大成建設が改修工事を担当（松屋銀座［改修］、https://www.taisei.co.jp/works/01376.html）。新築の施工会社ではない。発注:松屋。"
   },
   {
    "cid": "way/117928767",
@@ -3201,6 +3210,9 @@
    "roles": {
     "operator": [
      "Apple Inc."
+    ],
+    "general_contractor": [
+     "鹿島建設"
     ]
    },
    "share": null,
@@ -3331,7 +3343,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 大成建設の実績「マロニエゲート」（https://www.taisei.co.jp/works/01535.html）。施工:大成建設 発注:読売新聞東京本社。"
   },
   {
    "cid": "way/149149677",
@@ -3423,7 +3435,7 @@
    "lat": 35.67388368933106,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 大成建設の実績「マロニエゲート」（https://www.taisei.co.jp/works/01535.html）。施工:大成建設 発注:読売新聞東京本社。"
   },
   {
    "cid": "way/149149736",
@@ -3508,6 +3520,9 @@
    "roles": {
     "general_contractor": [
      "清水建設"
+    ],
+    "developer": [
+     "東映"
     ]
    },
    "share": null,
@@ -3535,7 +3550,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 大成建設の実績「マロニエゲート」（https://www.taisei.co.jp/works/01535.html）。施工:大成建設 発注:読売新聞東京本社。"
   },
   {
    "cid": "way/149158111",
@@ -3986,7 +4001,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・増築工事] 鹿島建設が増築工事を担当（グラントウキョウノースタワー（増築）、https://www.kajima.co.jp/project/detail/201210grntn.html）。新築の施工会社ではない。発注:東日本旅客鉄道。"
   },
   {
    "cid": "relation/15339753",
@@ -4188,7 +4203,14 @@
    "major": false,
    "lng": 139.770587682724,
    "lat": 35.6823373385058,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "安藤ハザマ"
+    ],
+    "developer": [
+     "中央土地"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4202,7 +4224,7 @@
    "lat": 35.68303450670905,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 熊谷組の実績「VORT 東京八重洲 maxim」（https://www.kumagaigumi.co.jp/works/004211.html）。施工:熊谷組 発注:八重洲一丁目開発。"
   },
   {
    "cid": "way/134971953",
@@ -6454,7 +6476,7 @@
    "lat": 35.68187546121639,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「日本橋一丁目ビルディング」（https://www.shimz.co.jp/works/jp_off_200401_N1.html）。施工:清水建設。"
   },
   {
    "cid": "way/187643781",
@@ -8090,6 +8112,10 @@
     ],
     "owner": [
      "日本プライムリアルティ投資法人"
+    ],
+    "developer": [
+     "兼松",
+     "第一生命保険"
     ]
    },
    "share": null,
@@ -11822,7 +11848,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 鹿島建設の実績「銀座一丁目イーストビル」（https://www.kajima.co.jp/project/detail/office_commerce01_1510_032.html）。施工:鹿島建設。"
   },
   {
    "cid": "way/187797519",

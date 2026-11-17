@@ -1,11 +1,11 @@
 {
  "area": "長崎駅周辺（半径1.2km：大黒町・出島・浜町の一部）",
- "measured_at": "2026-11-16T23:01:19.878Z",
+ "measured_at": "2026-11-17T07:27:01.291Z",
  "all": {
   "buildings": 262,
-  "any": 29,
-  "operator_or_owner": 26,
-  "general_contractor": 9,
+  "any": 30,
+  "operator_or_owner": 27,
+  "general_contractor": 10,
   "checked_unknown": 8
  },
  "major": {
@@ -1673,7 +1673,14 @@
    "major": false,
    "lng": 129.87101554870605,
    "lat": 32.7429502364201,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "鹿島建設"
+    ],
+    "developer": [
+     "長崎県産業振興財団"
+    ]
+   },
    "share": null,
    "note": null
   },

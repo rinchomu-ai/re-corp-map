@@ -1,17 +1,17 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-16T22:59:36.718Z",
+ "measured_at": "2026-11-17T07:25:55.297Z",
  "all": {
   "buildings": 1742,
-  "any": 169,
-  "operator_or_owner": 153,
-  "general_contractor": 111,
-  "checked_unknown": 89
+  "any": 172,
+  "operator_or_owner": 156,
+  "general_contractor": 115,
+  "checked_unknown": 90
  },
  "major": {
   "buildings": 316,
   "any": 116,
-  "operator_or_owner": 106,
+  "operator_or_owner": 107,
   "general_contractor": 89,
   "checked_unknown": 39
  },
@@ -72,6 +72,9 @@
     ],
     "general_contractor": [
      "清水建設"
+    ],
+    "developer": [
+     "道玄坂一丁目駅前地区市街地再開発組合"
     ]
    },
    "share": null,
@@ -88,6 +91,9 @@
    "roles": {
     "operator": [
      "株式会社SHIBUYA109エンタテイメント"
+    ],
+    "general_contractor": [
+     "東急建設"
     ]
    },
    "share": null,
@@ -4440,7 +4446,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「ヒューリック 渋谷公園通りビル」（https://www.shimz.co.jp/works/jp_com_201712_hulicshibuya.html）。施工:清水建設 発注:ヒューリック。"
   },
   {
    "cid": "way/136692174",
@@ -5531,7 +5537,7 @@
    "lat": 35.660042173964655,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 大林組の実績「タイムズスクエアビル」（https://www.obayashi.co.jp/works/detail/work_221.html）。施工:大林組 発注:レールシティ東開発・高島屋・東急ハンズ。"
   },
   {
    "cid": "way/137083583",
@@ -6478,7 +6484,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「ヒューリック 渋谷公園通りビル」（https://www.shimz.co.jp/works/jp_com_201712_hulicshibuya.html）。施工:清水建設 発注:ヒューリック。"
   },
   {
    "cid": "way/138557629",
@@ -8012,6 +8018,11 @@
      "東京地下鉄",
      "東急",
      "京王電鉄"
+    ],
+    "developer": [
+     "帝都高速度交通営団",
+     "京王電鉄",
+     "東京急行電鉄"
     ]
    },
    "share": null,
@@ -8037,7 +8048,14 @@
    "major": false,
    "lng": 139.69815731048584,
    "lat": 35.664204468841085,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "東急建設"
+    ],
+    "developer": [
+     "三井不動産レジデンシャル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8165,7 +8183,8 @@
     "developer": [
      "東急",
      "東日本旅客鉄道",
-     "東京地下鉄"
+     "東京地下鉄",
+     "東急・東日本旅客鉄道・東京地下鉄"
     ],
     "operator": [
      "東急",
@@ -8175,7 +8194,7 @@
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-16）。施工は「渋谷駅街区東棟新築工事共同企業体」（構成会社はこの資料に記載なし）"
+   "note": "調査済み（2026-11-17）。施工は「渋谷駅街区東棟新築工事共同企業体」（構成会社はこの資料に記載なし）"
   },
   {
    "cid": "way/623977152",
@@ -8495,9 +8514,13 @@
    "major": false,
    "lng": 139.69695031642914,
    "lat": 35.66583446027463,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 大成建設の実績「ＮＨＫ放送センター」（https://www.taisei.co.jp/works/00188.html）。施工:大成建設 発注:日本放送協会。 [ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「NHK放送センター」（https://www.shimz.co.jp/works/jp_off_196507_nhk_center.html）。施工:清水建設 発注:日本放送協会。 [ゼネコン実績・名前の一部一致で未確定] 大林組の実績「NHK放送センター」（https://www.obayashi.co.jp/works/detail/work_H730.html）。施工:大林組 発注:日本放送協会。"
   },
   {
    "cid": "way/1233446448",
@@ -8540,7 +8563,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 竹中工務店の実績「MIYASHITA PARK」（https://www.takenaka.co.jp/majorworks/21806182020.html）。施工:竹中工務店。"
   },
   {
    "cid": "way/1246197014",
@@ -9450,7 +9473,8 @@
      "CTリアルティ"
     ],
     "developer": [
-     "東急"
+     "東急",
+     "東京急行電鉄"
     ]
    },
    "share": null,
@@ -12607,7 +12631,14 @@
    "major": false,
    "lng": 139.7024917602539,
    "lat": 35.64922791015459,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "鹿島建設"
+    ],
+    "developer": [
+     "代官山地区市街地再開発組合"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -12808,6 +12839,9 @@
     ],
     "general_contractor": [
      "西松建設"
+    ],
+    "developer": [
+     "住友不動産"
     ]
    },
    "share": null,
@@ -13108,7 +13142,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] アルソシア建設の実績「プラウド代官山フロント」（https://www.arsocia.co.jp/works/2021/06151939/）。施工:アルソシア建設 発注:野村不動産。"
   },
   {
    "cid": "way/1345112640",
@@ -17961,6 +17995,9 @@
      "TTM",
      "TIM",
      "嘉栄ビル"
+    ],
+    "developer": [
+     "渋谷新文化街区プロジェクト推進協議会"
     ]
    },
    "share": null,
@@ -21777,10 +21814,13 @@
     "general_contractor": [
      "東急建設",
      "大林組"
+    ],
+    "developer": [
+     "東急"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）。OSMの周辺情報で渋谷ストリームの建物と判断"
+   "note": "調査済み（2026-11-17）。OSMの周辺情報で渋谷ストリームの建物と判断"
   },
   {
    "cid": "way/623681572",

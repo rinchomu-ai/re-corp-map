@@ -1,12 +1,12 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-16T22:59:33.893Z",
+ "measured_at": "2026-11-17T07:25:52.300Z",
  "all": {
   "buildings": 1362,
   "any": 226,
   "operator_or_owner": 209,
-  "general_contractor": 161,
-  "checked_unknown": 33
+  "general_contractor": 162,
+  "checked_unknown": 37
  },
  "major": {
   "buildings": 218,
@@ -149,7 +149,7 @@
    "lat": 35.66508920094102,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 大成建設の実績「東京ミッドタウン　イースト棟」（https://www.taisei.co.jp/works/01510.html）。施工:大成建設 発注:アール・ピー・ベータ。"
   },
   {
    "cid": "relation/10331907",
@@ -584,7 +584,7 @@
    "lat": 35.665934699303335,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 大成建設の実績「東京ミッドタウン　ウエスト棟」（https://www.taisei.co.jp/works/01511.html）。施工:大成建設 発注:アール・ピー・ベータ。"
   },
   {
    "cid": "way/103007067",
@@ -2337,6 +2337,12 @@
    "roles": {
     "owner": [
      "サンケイリアルエステート投資法人"
+    ],
+    "general_contractor": [
+     "東急建設"
+    ],
+    "developer": [
+     "サンケイビル"
     ]
    },
    "share": null,
@@ -10061,7 +10067,8 @@
      "大林組"
     ],
     "developer": [
-     "溜池"
+     "溜池",
+     "赤坂一丁目地区市街地再開発組合"
     ],
     "operator": [
      "赤坂インターシティマネジメント株式会社",
@@ -10768,7 +10775,7 @@
    "lat": 35.67101185937591,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 奥村組の実績「溜池山王ビル」（https://www.okumuragumi.co.jp/works/design/detail_takeikesanno_building.html）。施工:奥村組。"
   },
   {
    "cid": "way/1378292574",
@@ -12994,7 +13001,7 @@
    "lat": 35.668096345125804,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 大林組の実績「銀泉西新橋ビル」（https://www.obayashi.co.jp/works/detail/work_2644.html）。施工:大林組 発注:銀泉。"
   },
   {
    "cid": "way/145660859",

@@ -1,18 +1,18 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-16T22:59:39.691Z",
+ "measured_at": "2026-11-17T07:25:57.580Z",
  "all": {
   "buildings": 2878,
-  "any": 244,
-  "operator_or_owner": 223,
-  "general_contractor": 160,
+  "any": 245,
+  "operator_or_owner": 224,
+  "general_contractor": 161,
   "checked_unknown": 130
  },
  "major": {
   "buildings": 494,
-  "any": 192,
-  "operator_or_owner": 173,
-  "general_contractor": 145,
+  "any": 193,
+  "operator_or_owner": 174,
+  "general_contractor": 146,
   "checked_unknown": 66
  },
  "rows": [
@@ -265,7 +265,7 @@
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：施工は公開資料で確認できず"
+   "note": "調査済み（2026-11-17）：施工は公開資料で確認できず。[ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「ユニカビル」（https://www.shimz.co.jp/works/jp_com_201003_yunika.html）。施工:清水建設。"
   },
   {
    "cid": "way/137626093",
@@ -885,7 +885,8 @@
      "損害保険ジャパン日本興亜"
     ],
     "developer": [
-     "安田火災海上保険(現損害保険ジャパン)"
+     "安田火災海上保険(現損害保険ジャパン)",
+     "安田火災海上保険"
     ],
     "operator": [
      "損害保険ジャパン"
@@ -13018,6 +13019,9 @@
     ],
     "operator": [
      "三井不動産商業マネジメント"
+    ],
+    "developer": [
+     "中村屋"
     ]
    },
    "share": null,
@@ -13146,7 +13150,8 @@
    "lat": 35.69190108330891,
    "roles": {
     "developer": [
-     "第一生命保険"
+     "第一生命保険",
+     "小田急電鉄"
     ],
     "general_contractor": [
      "清水建設"
@@ -22906,7 +22911,7 @@
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-15）：施工は公開資料で確認できず"
+   "note": null
   },
   {
    "cid": "way/484695620",
@@ -23049,7 +23054,12 @@
      "髙島屋"
     ],
     "general_contractor": [
-     "大林組"
+     "大林組",
+     "錢高組"
+    ],
+    "developer": [
+     "レールシティ東開発",
+     "髙栄開発"
     ]
    },
    "share": null,
@@ -35025,7 +35035,14 @@
    "major": true,
    "lng": 139.70323741436005,
    "lat": 35.692402113500016,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "安藤ハザマ"
+    ],
+    "developer": [
+     "T&Tビル"
+    ]
+   },
    "share": null,
    "note": null
   },

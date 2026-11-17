@@ -1,11 +1,11 @@
 {
  "area": "品川駅周辺（半径1km：港南・高輪）",
- "measured_at": "2026-11-16T22:59:42.518Z",
+ "measured_at": "2026-11-17T07:26:03.510Z",
  "all": {
   "buildings": 507,
-  "any": 86,
-  "operator_or_owner": 83,
-  "general_contractor": 53,
+  "any": 87,
+  "operator_or_owner": 84,
+  "general_contractor": 54,
   "checked_unknown": 22
  },
  "major": {
@@ -4924,7 +4924,14 @@
    "major": false,
    "lng": 139.73715662956238,
    "lat": 35.62686681550831,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "東急建設"
+    ],
+    "developer": [
+     "京浜急行電鉄"
+    ]
+   },
    "share": null,
    "note": null
   },
