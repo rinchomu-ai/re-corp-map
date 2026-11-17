@@ -1004,8 +1004,42 @@ a.iconbtn {
     opacity: 0.3;
   }
 }
-/* 現在地の青い丸（地図アプリでおなじみの表示） */
+/* 現在地の青い丸（地図アプリでおなじみの表示）。向きが分かるときは丸の外側に矢印を付ける */
+.rcm-user-loc {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+}
+.rcm-user-arrow {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 56px;
+  height: 56px;
+  margin: -28px 0 0 -28px;
+  pointer-events: none;
+  transform-origin: 50% 50%;
+}
+.rcm-user-arrow[hidden] {
+  display: none;
+}
+.rcm-user-arrow svg {
+  display: block;
+  overflow: visible;
+}
+/* 白い縁取り＋影で、明るい地図にも暗い地図にも沈まないように */
+.rcm-user-arrow path {
+  fill: #1a73e8;
+  stroke: #fff;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, 0.45));
+}
 .rcm-user-dot {
+  position: relative;
   width: 18px;
   height: 18px;
   border-radius: 50%;
