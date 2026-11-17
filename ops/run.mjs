@@ -5,6 +5,7 @@
  *   node ops/run.mjs auto                           期限が来た取得元だけ取得して点検まで行う（定期実行用。反映はしない）
  *   node ops/run.mjs fetch <reit|gc|ondanka|condo>  1つの取得元を今すぐ取得して点検まで行う
  *        condo は --pref=神奈川県,埼玉県 / --city=東京都港区 で範囲を絞れる（省略時は東京都と関東6県の全市区町村）
+ *   node ops/run.mjs import <取得元> <ファイル>      手元の取得結果（調査セッションの出力など）を点検待ちに入れて点検する
  *   node ops/run.mjs review [点検待ちファイル名]     点検をやり直す（省略時はすべて）
  *   node ops/run.mjs approve <点検待ちファイル名> [--drop=cid,…] [--keep=cid,…] [--no-commit]
  *        点検を通った分を research.json に反映 → 公開データ・未調査一覧を更新 → テスト・ビルド → コミット
@@ -424,6 +425,9 @@ try {
       if (due || unfinishedCondo) fetchSource(k);
     }
     log("自動実行を終了。点検待ちは node ops/run.mjs status で確認");
+  } else if (cmd === "import") {
+    if (pos.length < 2) throw new Error("使い方：import <取得元> <ファイル>");
+    enqueue(pos[0], join(ROOT, pos[1]), stampOf()) ?? log("点検待ちに入れるものはなかった");
   } else if (cmd === "review") {
     for (const f of pos.length ? pos : readdirSync(DIRS.queue).filter((f) => f.endsWith(".json"))) review(f);
   } else if (cmd === "approve") {
