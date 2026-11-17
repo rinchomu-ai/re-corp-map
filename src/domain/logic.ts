@@ -89,14 +89,16 @@ export function companyFilterBuildings(
   roles: readonly Role[] | null = null,
 ): Set<string> {
   const out = new Set<string>();
-  for (const r of rels) {
-    if (r.company_id !== companyId) continue;
-    if (roles && !roles.includes(r.role)) continue;
-    // 施工実績は竣工後も事実として残るため有効期間で除外しない。それ以外は有効な関係のみ。
-    if (r.role !== "general_contractor" && !isActive(r, today)) continue;
-    out.add(r.building_id);
-  }
+  for (const r of rels) if (companyFilterRelMatches(r, companyId, today, roles)) out.add(r.building_id);
   return out;
+}
+
+/** 企業別フィルターで、この関係が該当するか（地図の強調と建物一覧で同じ判定を使う） */
+export function companyFilterRelMatches(r: Relationship, companyId: string, today: string, roles: readonly Role[] | null = null): boolean {
+  if (r.company_id !== companyId) return false;
+  if (roles && !roles.includes(r.role)) return false;
+  // 施工実績は竣工後も事実として残るため有効期間で除外しない。それ以外は有効な関係のみ。
+  return r.role === "general_contractor" || isActive(r, today);
 }
 
 /**

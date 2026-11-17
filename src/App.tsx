@@ -32,6 +32,8 @@ import { AboutPage, BuildingDetailPage, CandidateDetailPage, CompanyDetailPage }
 import { href, useRoute } from "./router";
 import { useViewModel } from "./viewModel";
 import { AddressText } from "./components/Address";
+import { MatchList } from "./components/MatchList";
+import { isListMode, matchRows, sortRows, type MatchRow } from "./domain/matchList";
 
 const STYLE_URL = import.meta.env.VITE_BASEMAP_STYLE_URL || "https://tiles.openfreemap.org/styles/positron";
 const DEFAULT_MODE = (import.meta.env.VITE_DEFAULT_MODE || "auto") as "auto" | DataMode;
@@ -61,6 +63,8 @@ export default function App() {
   /** 案内を出した地点（対象外の建物をタップしたとき）。住所の目安を表示する */
   const [noticeAt, setNoticeAt] = useState<{ lng: number; lat: number } | null>(null);
   const [national, setNational] = useState<NationalBuilding | null>(null);
+  /** 地図の中心（建物一覧を近い順に並べるため。移動が止まったときだけ更新） */
+  const [mapCenter, setMapCenter] = useState<{ lng: number; lat: number }>({ lng: INITIAL_VIEW.center[0], lat: INITIAL_VIEW.center[1] });
   // 未検証の参考情報（Wikidata）も地図・フィルターに使うか。既定はオン（ユーザー決定 2026-11-04）
   const [showHints, setShowHints] = useState(() => {
     try {
@@ -254,6 +258,39 @@ export default function App() {
     [vm],
   );
 
+  // 特定の1社・1つの REIT を選んだときの建物一覧（地図の強調と同じ判定）。並び替えは中心が動いたときだけ
+  const listRowsBase = useMemo(() => {
+    if (!vm || !isListMode(mapMode)) return null;
+    return matchRows({
+      mode: mapMode,
+      buildingById: vm.buildingById,
+      relationships: vm.bundle.relationships,
+      fidsByBuilding: vm.fidsByBuilding,
+      positionOfFid: (fid) => {
+        const f = vm.featureByFid.get(fid);
+        return f ? centroidOfFeature(f) : null;
+      },
+      hints: hintsActive ? hintIndex : null,
+      today,
+    });
+  }, [vm, mapMode, hintsActive, hintIndex, today]);
+  const listRows = useMemo(() => (listRowsBase ? sortRows(listRowsBase, mapCenter) : null), [listRowsBase, mapCenter]);
+  const selectedListKey = useMemo(() => {
+    if (!listRows || !vm) return null;
+    const selCid = selected ? vm.featureByFid.get(selected.fid)?.properties.candidate_id.replace(/^osm:/, "") : national?.cid;
+    return (
+      listRows.find((r) => (r.fid !== undefined && r.fid === selected?.fid) || (r.cid !== undefined && r.cid === selCid))?.key ?? null
+    );
+  }, [listRows, vm, selected, national]);
+  const pickListRow = useCallback(
+    (r: MatchRow) => {
+      setNotice(null);
+      if (r.fid !== undefined) flyToFid(r.fid);
+      else if (r.cid !== undefined && r.lng !== null && r.lat !== null) openHintBuilding(r.cid, r.lng, r.lat);
+    },
+    [flyToFid, openHintBuilding],
+  );
+
   const changeMapMode = useCallback((m: MapMode) => {
     setMapMode(m);
   }, []);
@@ -331,6 +368,7 @@ export default function App() {
           infoCids={infoCids}
           hintPins={hintPins}
           onHintPinClick={openHintBuilding}
+          onMoveEnd={setMapCenter}
           onNationalSelect={(b) => {
             setSelected(null);
             setNotice(null);
@@ -415,6 +453,21 @@ export default function App() {
             gcCompanyIds={gcCompanyIds}
             onChange={changeMapMode}
             onTabChange={setFilterTab}
+          />
+        )}
+        {listRows && isListMode(mapMode) && (
+          <MatchList
+            rows={listRows}
+            resetKey={`${mapMode.companyId}|${mapMode.roles?.join(",") ?? ""}|${hintsActive}`}
+            byDistance
+            selectedKey={selectedListKey}
+            onPick={pickListRow}
+            onExpand={(narrow) => {
+              // スマホ幅では概要カードが一覧に重なるので、一覧を開いたらカードを閉じる
+              if (!narrow) return;
+              setSelected(null);
+              setNational(null);
+            }}
           />
         )}
         <div className={`modebar ${isDemo ? "modebar--demo" : ""}`} role="status">

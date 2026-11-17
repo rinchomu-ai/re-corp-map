@@ -115,6 +115,8 @@ interface Props {
   /** 参考情報の会社名ピン（GeoJSON Point、properties: cid, label, match） */
   hintPins?: { type: "FeatureCollection"; features: unknown[] };
   onHintPinClick?: (cid: string, lng: number, lat: number) => void;
+  /** 地図の移動が止まったとき（中心の位置。建物一覧を近い順に並べるため） */
+  onMoveEnd?: (center: { lng: number; lat: number }) => void;
 }
 
 /** 全国タイル上の建物（ソースのタグ値のみ） */
@@ -396,6 +398,10 @@ export function MapView(p: Props) {
         lng: e.lngLat.lng,
         lat: e.lngLat.lat,
       });
+    });
+    map.on("moveend", () => {
+      const c = map.getCenter();
+      latest.current.onMoveEnd?.({ lng: c.lng, lat: c.lat });
     });
     map.on("mouseenter", L_3D, () => (map.getCanvas().style.cursor = "pointer"));
     map.on("mouseenter", L_NATIONAL, () => (map.getCanvas().style.cursor = "help"));

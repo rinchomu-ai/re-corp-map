@@ -93,11 +93,13 @@ export function hintMatches(index: HintIndex, mode: MapMode, today: string): Set
   }
   if (!isHintCompanyId(mode.companyId)) return out;
   const roles: readonly Role[] | null = mode.kind === "gc" ? ["general_contractor"] : mode.roles;
-  for (const [cid, b] of index.byCid)
-    for (const i of b.items)
-      if (hintCompanyId(i.company_wikidata) === mode.companyId && (!roles || roles.includes(i.role as Role)) && current(i, today))
-        out.add(cid);
+  for (const [cid, b] of index.byCid) if (b.items.some((i) => hintItemMatches(i, mode.companyId, roles, today))) out.add(cid);
   return out;
+}
+
+/** 企業別フィルターで、この参考情報が該当するか（地図の強調と建物一覧で同じ判定を使う） */
+export function hintItemMatches(i: HintItem, companyId: string, roles: readonly Role[] | null, today: string): boolean {
+  return hintCompanyId(i.company_wikidata) === companyId && (!roles || roles.includes(i.role as Role)) && current(i, today);
 }
 
 /** フィルターチップ・検索用に Company 形へ変換（未検証であることを is_unverified で示す） */
