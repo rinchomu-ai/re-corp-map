@@ -8,3 +8,7 @@ tsconfig.tsbuildinfo
 data/ingest/hints-full.json
 .env.production
 .env.production.local
+
+# 定期更新の作業ファイル（ops/run.mjs）
+ops/state/
+scripts/focus/__pycache__/

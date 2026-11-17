@@ -1,0 +1,89 @@
+{
+ "about": "定期更新で回す取得元の設定。ops/run.mjs が読む。commands は順に実行し、output に出たファイルを点検待ちに回す。{OUT} は ops/state/out/<取得元>-<日時>.json に置き換わる。RCM_CACHE_MAX_AGE_DAYS は、各スクリプトがそれより古いキャッシュ（一覧ページなど）を取り直すための日数",
+ "sources": {
+  "reit": {
+   "label": "J-REITの取得・譲渡の開示",
+   "intervalDays": 7,
+   "commands": [
+    [
+     "python",
+     "-I",
+     "scripts/focus/office-reit.py",
+     "crawl"
+    ],
+    [
+     "python",
+     "-I",
+     "scripts/focus/office-reit.py",
+     "parse"
+    ],
+    [
+     "python",
+     "-I",
+     "scripts/focus/office-reit.py",
+     "match2"
+    ]
+   ],
+   "output": "data/focus/pending/office-reit2.json",
+   "env": {
+    "RCM_CACHE_MAX_AGE_DAYS": "6"
+   }
+  },
+  "gc": {
+   "label": "ゼネコン各社の施工実績",
+   "intervalDays": 30,
+   "commands": [
+    [
+     "node",
+     "scripts/focus/office-gc.mjs",
+     "all"
+    ]
+   ],
+   "env": {
+    "OFFICE_GC_OUT": "{OUT}",
+    "RCM_CACHE_MAX_AGE_DAYS": "25"
+   },
+   "output": "{OUT}"
+  },
+  "ondanka": {
+   "label": "自治体の温暖化対策計画書・建築物環境計画書",
+   "intervalDays": 365,
+   "hours": [
+    9,
+    23
+   ],
+   "hoursNote": "東京都の公開所は開庁日の9時〜24時だけ利用できる",
+   "commands": [
+    [
+     "python",
+     "-I",
+     "scripts/focus/office-ondanka.py",
+     "fetch",
+     "all"
+    ],
+    [
+     "python",
+     "-I",
+     "scripts/focus/office-ondanka.py",
+     "fetch2"
+    ],
+    [
+     "python",
+     "-I",
+     "scripts/focus/office-ondanka.py",
+     "build2"
+    ]
+   ],
+   "output": "data/focus/pending/office-ondanka2.json",
+   "env": {
+    "RCM_CACHE_MAX_AGE_DAYS": "300"
+   }
+  },
+  "condo": {
+   "label": "マンションナビ（分譲マンションの施工・分譲・管理会社）",
+   "intervalDays": 180,
+   "builtin": "condo",
+   "cacheMaxAgeDays": 150
+  }
+ }
+}

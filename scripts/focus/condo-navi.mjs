@@ -9,7 +9,7 @@
  *  4. 物件の住所を国土地理院の住所検索で座標にし、近く（70m以内）で階数が合う（±1）建物、または名前が一致する建物に対応づける
  * 出力: 一時ファイル（標準出力に TSV）。人（Claude）が確認してから data/focus/research.json に記録する。自動では記録しない
  */
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
 
@@ -25,14 +25,27 @@ const writeStatus = (data) => writeFileSync(STATUS, JSON.stringify({ ...data, up
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 /** アクセス間隔（ミリ秒）。2026-11-15 ユーザー指定で0.1秒 */
 const WAIT = 100;
+/** キャッシュの有効日数。環境変数 CONDO_CACHE_MAX_AGE_DAYS で指定したときだけ、それより古いページを取り直す（定期更新用。ops/run.mjs が使う）。未指定なら従来どおり無期限 */
+const MAX_AGE_MS = process.env.CONDO_CACHE_MAX_AGE_DAYS ? Number(process.env.CONDO_CACHE_MAX_AGE_DAYS) * 86400_000 : Infinity;
 
 async function get(url, wait = WAIT) {
   // 長いURL（日本語の住所を含む住所検索）は先頭180字で切ると別の住所と衝突するため、ハッシュで名前を付ける
   const enc = encodeURIComponent(url);
   const f = join(CACHE, enc.length <= 180 ? enc : "h_" + createHash("sha1").update(url).digest("hex"));
-  if (existsSync(f)) return readFileSync(f, "utf8");
+  if (existsSync(f) && Date.now() - statSync(f).mtimeMs < MAX_AGE_MS) return readFileSync(f, "utf8");
   await sleep(wait);
-  const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(10_000) });
+  // 回線が一時的に切れたとき（名前解決の失敗・タイムアウト）は、30秒・2分・5分あけて取り直す。それでもだめなら諦める
+  let res;
+  for (const backoff of [30_000, 120_000, 300_000, null]) {
+    try {
+      res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(10_000) });
+      break;
+    } catch (e) {
+      if (backoff === null) throw e;
+      console.error("取り直し", url, e.cause?.code ?? e.message);
+      await sleep(backoff);
+    }
+  }
   const t = res.ok ? await res.text() : "";
   writeFileSync(f, t);
   return t;
@@ -43,24 +56,9 @@ const dist = (a, b) => Math.hypot((a[0] - b[0]) * Math.cos((a[1] * Math.PI) / 18
 
 const rows = JSON.parse(readFileSync(join(ROOT, `data/focus/${area}.json`), "utf8")).rows.filter((r) => (r.levels ?? 0) >= minL);
 
-// 東京都の自治体コード。東京都内の処理では、町名検索前に対象自治体だけへ絞る。
-const tokyoMuniCodes = {
-  東京都千代田区: "13101", 東京都中央区: "13102", 東京都港区: "13103", 東京都新宿区: "13104",
-  東京都文京区: "13105", 東京都台東区: "13106", 東京都墨田区: "13107", 東京都江東区: "13108",
-  東京都品川区: "13109", 東京都目黒区: "13110", 東京都大田区: "13111", 東京都世田谷区: "13112",
-  東京都渋谷区: "13113", 東京都中野区: "13114", 東京都杉並区: "13115", 東京都豊島区: "13116",
-  東京都北区: "13117", 東京都荒川区: "13118", 東京都板橋区: "13119", 東京都練馬区: "13120",
-  東京都足立区: "13121", 東京都葛飾区: "13122", 東京都江戸川区: "13123",
-  東京都八王子市: "13201", 東京都立川市: "13202", 東京都武蔵野市: "13203", 東京都三鷹市: "13204",
-  東京都府中市: "13206", 東京都調布市: "13208", 東京都町田市: "13209", 東京都小金井市: "13210",
-  東京都国分寺市: "13214", 東京都多摩市: "13224",
-  // 多摩地域の残りの市町村（島しょ部は対象外。2026-11-16 ユーザー指示「東京全域」）
-  東京都青梅市: "13205", 東京都昭島市: "13207", 東京都小平市: "13211", 東京都日野市: "13212",
-  東京都東村山市: "13213", 東京都国立市: "13215", 東京都福生市: "13218", 東京都狛江市: "13219",
-  東京都東大和市: "13220", 東京都清瀬市: "13221", 東京都東久留米市: "13222", 東京都武蔵村山市: "13223",
-  東京都稲城市: "13225", 東京都羽村市: "13227", 東京都あきる野市: "13228", 東京都西東京市: "13229",
-  東京都瑞穂町: "13303", 東京都日の出町: "13305", 東京都檜原村: "13307", 東京都奥多摩町: "13308",
-};
+// 東京都の自治体コード（data/focus/muni-codes-tokyo.json）。東京都内の処理では、町名検索前に対象自治体だけへ絞る。
+const tokyoMuniCodes = JSON.parse(readFileSync(join(ROOT, "data/focus/muni-codes-tokyo.json"), "utf8")).codes;
+
 // 関東6県（東京都を除く）は data/focus/muni-codes-kanto.json（国土地理院 muni.js から作成）
 const kantoMuniCodes = JSON.parse(readFileSync(join(ROOT, "data/focus/muni-codes-kanto.json"), "utf8")).codes;
 const targetMuniCode = tokyoMuniCodes[city] ?? kantoMuniCodes[city];
