@@ -1,5 +1,5 @@
-import { describe, expect, it } from "vitest";
-import { geolocationErrorMessage, nextPitch, PITCH_3D } from "../src/map/viewControls";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { geolocationErrorMessage, LocateControl, nextPitch, PITCH_3D } from "../src/map/viewControls";
 
 describe("3D/2D 切り替え", () => {
   it("斜め（3D）なら真上（2D）へ、真上なら斜めへ。何度押しても交互に切り替わる", () => {
@@ -15,5 +15,64 @@ describe("現在地が取れないときの案内", () => {
     expect(geolocationErrorMessage(1)).toMatch(/許可されていません/);
     expect(geolocationErrorMessage(3)).toMatch(/時間がかかって/);
     expect(geolocationErrorMessage(2)).toMatch(/取得できませんでした/);
+  });
+});
+
+describe("現在地ボタン", () => {
+  type Ok = (p: unknown) => void;
+  type Ng = (e: unknown) => void;
+  const pos = (lng: number, lat: number) => ({ coords: { longitude: lng, latitude: lat, heading: null, speed: null } });
+
+  function setup() {
+    const pending: { ok: Ok; ng: Ng }[] = [];
+    let watchCb: Ok | null = null;
+    const geo = {
+      getCurrentPosition: vi.fn((ok: Ok, ng: Ng) => pending.push({ ok, ng })),
+      watchPosition: vi.fn((ok: Ok) => {
+        watchCb = ok;
+        return 1;
+      }),
+      clearWatch: vi.fn(),
+    };
+    Object.defineProperty(navigator, "geolocation", { configurable: true, value: geo });
+    vi.spyOn(LocateControl.prototype, "showDot").mockImplementation(() => undefined);
+    const map = { flyTo: vi.fn(), getZoom: () => 12, on: vi.fn(), off: vi.fn() };
+    const onError = vi.fn();
+    const ctrl = new LocateControl(onError);
+    const container = ctrl.onAdd(map as never);
+    const btn = container.querySelector("button")!;
+    return { ctrl, map, btn, geo, pending, onError, watch: (p: unknown) => watchCb?.(p) };
+  }
+
+  afterEach(() => vi.restoreAllMocks());
+
+  it("起動時の自動取得の途中に押したら、結果が来たときに移動する（海外判定でも移動）", () => {
+    const t = setup();
+    t.ctrl.locate({ silent: true, accept: () => false });
+    t.btn.click(); // 取得中に押す
+    expect(t.geo.getCurrentPosition).toHaveBeenCalledTimes(1);
+    t.pending[0].ok(pos(139.7, 35.6));
+    expect(t.map.flyTo).toHaveBeenCalledWith(expect.objectContaining({ center: [139.7, 35.6] }));
+  });
+
+  it("起動時の自動取得だけなら、断られても案内を出さない。押していれば案内する", () => {
+    const a = setup();
+    a.ctrl.locate({ silent: true });
+    a.pending[0].ng({ code: 1 });
+    expect(a.onError).not.toHaveBeenCalled();
+    a.btn.click();
+    a.pending[1].ng({ code: 1 });
+    expect(a.onError).toHaveBeenCalledWith(expect.stringMatching(/許可されていません/));
+  });
+
+  it("追跡中は、押したら取り直しを待たずに最新の位置へすぐ移動する", () => {
+    const t = setup();
+    t.btn.click();
+    t.pending[0].ok(pos(139.7, 35.6));
+    t.watch(pos(139.71, 35.61)); // 歩いて位置が変わった
+    t.map.flyTo.mockClear();
+    t.btn.click();
+    expect(t.geo.getCurrentPosition).toHaveBeenCalledTimes(1);
+    expect(t.map.flyTo).toHaveBeenCalledWith(expect.objectContaining({ center: [139.71, 35.61] }));
   });
 });

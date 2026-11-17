@@ -13,6 +13,9 @@ import { arrowRotation, headingFromCoords, headingFromOrientation, offsetLngLat,
 
 export const PITCH_3D = 55;
 
+/** 追跡中の位置がこの時間（ミリ秒）以内なら、ボタンを押したとき取り直さずにすぐ移動する */
+export const LAST_FIX_FRESH_MS = 15000;
+
 /** 3D/2D の切り替え先（いまの傾きから決める） */
 export function nextPitch(current: number): number {
   return current > 10 ? 0 : PITCH_3D;
@@ -108,6 +111,10 @@ export class LocateControl implements maplibregl.IControl {
   private orientationOn = false;
   private gpsHeading: { deg: number; at: number } | null = null;
   private orientationHeading: number | null = null;
+  /** 最後に取れた位置（追跡中はこれを使ってすぐ移動する） */
+  private last: { lng: number; lat: number; at: number } | null = null;
+  /** 取得中（起動時の自動取得など）にボタンが押された。結果が来たら必ず移動・案内する */
+  private manualPending = false;
   constructor(private onError: (msg: string) => void) {}
 
   /** 現在地の青い丸を出す（起動時に許可されたときにも使う） */
@@ -135,6 +142,7 @@ export class LocateControl implements maplibregl.IControl {
   private onPosition(pos: GeolocationPosition) {
     const h = headingFromCoords(pos.coords);
     if (h != null) this.gpsHeading = { deg: h, at: Date.now() };
+    this.last = { lng: pos.coords.longitude, lat: pos.coords.latitude, at: Date.now() };
     this.showDot(pos.coords.longitude, pos.coords.latitude);
   }
 
@@ -209,37 +217,63 @@ export class LocateControl implements maplibregl.IControl {
     const icon =
       '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
     this.btn = button("rcm-ctrl-locate", "現在地を表示", icon, () => {
-      this.requestOrientationPermission();
       this.locate();
+      // 位置の取得を先に始めてから、方位センサーの許可（iOS）を求める。どちらもこの操作の中で呼ぶ
+      this.requestOrientationPermission();
     });
     this.container.appendChild(this.btn);
     map.on("move", this.renderArrow);
     return this.container;
   }
 
+  /** 現在地へ移動する */
+  private flyTo(lng: number, lat: number) {
+    const map = this.map;
+    if (!map) return;
+    map.flyTo({ center: [lng, lat], zoom: Math.max(map.getZoom(), 16), essential: true });
+  }
+
   /**
-   * 現在地を取って移動する。silent（起動時の自動）では、断られても案内を出さず、日本国外なら移動しない
+   * 現在地を取って移動する。silent（起動時の自動）では、断られても案内を出さず、日本国外なら移動しない。
+   * ボタンで呼ばれたときは必ず移動する：
+   * - 追跡中で新しい位置があれば、取り直しを待たずにすぐ移動する
+   * - 起動時の取得の途中なら、その結果が来たときに移動する（押したのに何も起きない、をなくす）
    */
   locate(opts: { silent?: boolean; accept?: (lng: number, lat: number) => boolean } = {}) {
     const map = this.map;
-    if (!map || this.busy) return;
+    if (!map) return;
+    if (!opts.silent && this.last && Date.now() - this.last.at <= LAST_FIX_FRESH_MS) {
+      this.showDot(this.last.lng, this.last.lat);
+      this.flyTo(this.last.lng, this.last.lat);
+      return;
+    }
+    if (this.busy) {
+      if (!opts.silent) this.manualPending = true;
+      return;
+    }
     if (!("geolocation" in navigator)) return opts.silent ? undefined : this.onError("このブラウザでは現在地を使えません。");
     this.busy = true;
+    this.manualPending = !opts.silent;
     this.btn?.classList.add("rcm-ctrl--waiting");
+    const done = () => {
+      this.busy = false;
+      this.btn?.classList.remove("rcm-ctrl--waiting");
+      const manual = this.manualPending;
+      this.manualPending = false;
+      return manual;
+    };
     navigator.geolocation.getCurrentPosition(
       (pos) => {
-        this.busy = false;
-        this.btn?.classList.remove("rcm-ctrl--waiting");
+        const manual = done();
         const { longitude: lng, latitude: lat } = pos.coords;
         this.onPosition(pos);
         this.startWatch();
-        if (opts.accept && !opts.accept(lng, lat)) return;
-        map.flyTo({ center: [lng, lat], zoom: Math.max(map.getZoom(), 16), essential: true });
+        if (!manual && opts.accept && !opts.accept(lng, lat)) return;
+        this.flyTo(lng, lat);
       },
       (err) => {
-        this.busy = false;
-        this.btn?.classList.remove("rcm-ctrl--waiting");
-        if (!opts.silent) this.onError(geolocationErrorMessage(err?.code));
+        const manual = done();
+        if (manual) this.onError(geolocationErrorMessage(err?.code));
       },
       { enableHighAccuracy: true, timeout: 15000, maximumAge: 30000 },
     );
