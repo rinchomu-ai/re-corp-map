@@ -38,3 +38,28 @@ describe("並び順と合計", () => {
     expect(base.shareholders.map((h) => h.pct)).toEqual([35, 46, 5]);
   });
 });
+
+import { findSponsor, leadShareholders, reitNames } from "../src/domain/reitSponsors";
+
+describe("スポンサー（筆頭株主）と表記ゆれ", () => {
+  it("筆頭株主を出す。同率なら全員", () => {
+    expect(leadShareholders(base).map((h) => h.name)).toEqual(["A社"]);
+    expect(leadShareholders({ ...base, shareholders: [{ name: "X", pct: 50 }, { name: "Y", pct: 50 }] }).map((h) => h.name)).toEqual(["X", "Y"]);
+  });
+  it("比率の記載がないとき：1社なら出す（100%とはみなさない）、複数なら決めない", () => {
+    const one = { ...base, shareholders: [{ name: "親会社", pct: null }] };
+    expect(isPublishableSponsor(one)).toBe(true);
+    expect(leadShareholders(one)).toEqual([{ name: "親会社", pct: null }]);
+    expect(totalPct(one)).toBeNull();
+    expect(leadShareholders({ ...base, shareholders: [{ name: "P", pct: null }, { name: "Q", pct: null }] })).toEqual([]);
+  });
+  it("REIT名の表記ゆれ（空白・中黒）を吸収して引く", () => {
+    const file = { reits: { Oneリート投資法人: base, 森トラストリート投資法人: base } };
+    expect(findSponsor(file, "One リート投資法人")).toBe(base);
+    expect(findSponsor(file, "森トラスト・リート投資法人")).toBe(base);
+    expect(findSponsor(file, "無い投資法人")).toBeUndefined();
+  });
+  it("役割を問わず投資法人だけを取り出し、表記ゆれは1つにまとめる", () => {
+    expect(reitNames(["三井不動産", "日本ビルファンド投資法人", "投資法人みらい", "投資法人 みらい"])).toEqual(["日本ビルファンド投資法人", "投資法人みらい"]);
+  });
+});

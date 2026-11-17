@@ -57,7 +57,8 @@ export function buildNoteIndex(curated: CompanyNotesFile | null, sponsors: ReitS
     for (const k of [name, ...(n.aliases ?? [])]) idx.set(normalizeCompany(k), note);
   }
   for (const [reit, s] of Object.entries(sponsors?.reits ?? {})) {
-    const top = [...s.shareholders].sort((a, b) => b.pct - a.pct)[0];
+    // 比率の記載がない株主は「〇〇系」の判断に使わない
+    const top = s.shareholders.filter((h): h is { name: string; pct: number } => h.pct !== null).sort((a, b) => b.pct - a.pct)[0];
     if (!top || top.pct < 33) continue; // 最大株主が3分の1未満なら「〇〇系」とは言わない
     const topNote = idx.get(normalizeCompany(top.name));
     // 最大株主が持株会社・海外の受け皿会社なら、その先のグループを使う（例：ＫＪＲＭホールディングス → KKR系）

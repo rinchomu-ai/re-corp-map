@@ -90,6 +90,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
         <HintFields
           cid={f.properties.candidate_id}
           skipRoles={[...(op ? ["operator"] : []), ...SUMMARY_ROLES.filter((r) => byRole.has(r)).map((r) => (r === "developer" ? "developer" : r))]}
+          reitsAlso={rels.map((r) => vm.companyById.get(r.company_id)?.name ?? "").filter(Boolean)}
         />
       )}
       {!b && (

@@ -102,8 +102,34 @@ describe("未検証の参考情報", () => {
       </HintsProvider>,
     );
     await waitFor(() => expect(screen.getByText("100%")).toBeTruthy());
-    expect(screen.getByText("C社")).toBeTruthy();
+    expect(screen.getAllByText("C社").length).toBe(2); // スポンサーの行と株主の一覧
+    expect(screen.getByText(/スポンサー：/)).toBeTruthy();
     expect(screen.getByText(/運用会社への出資比率/)).toBeTruthy();
+  });
+
+  it("REITが所有者でなく運営として載っていても、表記ゆれがあっても、スポンサーを出す", async () => {
+    const reitFile = {
+      generated_at: "x",
+      buildings: { "way/4": { ...file.buildings["way/1"], items: [{ ...file.buildings["way/1"].items[0], role: "operator", company: "カード・投資法人" }] } },
+    };
+    const { index, regions } = splitHints(reitFile as HintsFile);
+    const [[region, detail]] = [...regions];
+    const sponsors = {
+      reits: {
+        "カード投資法人": { asset_manager: "カード運用株式会社", shareholders: [{ name: "D社", pct: 46 }, { name: "E社", pct: 35 }], source_url: "https://example.com/d", checked_at: "2026-11-17" },
+      },
+    };
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async (url: string) => ({ ok: true, json: async () => (url.endsWith("hints/index.json") ? index : url.endsWith(`hints/r/${region}.json`) ? detail : url.endsWith("reit-sponsors.json") ? sponsors : null) })),
+    );
+    render(
+      <HintsProvider>
+        <HintFields cid="way/4" skipRoles={["operator"]} />
+      </HintsProvider>,
+    );
+    await waitFor(() => expect(screen.getByText(/スポンサー：/)).toBeTruthy());
+    expect(screen.getByText(/運用会社の筆頭株主・46%/)).toBeTruthy();
   });
 
   it("情報がない建物・読み込み失敗時は何も出さない", async () => {

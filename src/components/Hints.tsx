@@ -9,7 +9,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import { buildHintIndex, expandHintsIndex, hintRegion, type HintBuilding, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
 
 import { useCompanyLabel } from "./CompanyNotes";
-import { isPublishableSponsor, sortedShareholders, totalPct, type ReitSponsor, type ReitSponsorsFile } from "../domain/reitSponsors";
+import { findSponsor, isPublishableSponsor, leadShareholders, reitNames, sortedShareholders, totalPct, type ReitSponsor, type ReitSponsorsFile } from "../domain/reitSponsors";
 
 export type { HintItem, HintsFile } from "../domain/hints";
 const Ctx = createContext<HintsFile | null>(null);
@@ -119,7 +119,7 @@ export function HintsSection({ cid, compact = false }: { cid: string | null | un
         ))}
         {compact && h.items.length > items.length && <li className="muted">ほか{h.items.length - items.length}件</li>}
       </ul>
-      {!compact && <ReitSponsors reits={[...new Set(h.items.filter((i) => i.role === "owner" && i.company.includes("投資法人")).map((i) => i.company))]} />}
+      {!compact && <ReitSponsors reits={reitNames(h.items.map((i) => i.company))} />}
       <p className="hints__note">
         Wikidata・ウィキペディア（誰でも編集できる百科事典・データベース）や各社公式サイトの物件一覧から自動取得した情報です。建物との対応付けを含め人の確認を行っていないため、事実と異なる場合があります。
       </p>
@@ -153,7 +153,7 @@ export function ReitSponsors({ reits, compact = false }: { reits: string[]; comp
       alive = false;
     };
   }, [reits.length]);
-  const list = reits.map((r) => [r, file?.reits[r]] as const).filter((x): x is readonly [string, ReitSponsor] => isPublishableSponsor(x[1]));
+  const list = reits.map((r) => [r, findSponsor(file, r)] as const).filter((x): x is readonly [string, ReitSponsor] => isPublishableSponsor(x[1]));
   if (!list.length) return null;
   return (
     <div className={`sponsors ${compact ? "sponsors--compact" : ""}`}>
@@ -165,14 +165,28 @@ export function ReitSponsors({ reits, compact = false }: { reits: string[]; comp
               {compact ? `${label(reit)}の運用会社の株主` : `${label(reit)}の資産運用会社の株主`}
               <span className="muted">（{s.asset_manager}）</span>
             </h3>
+            {leadShareholders(s).length > 0 && (
+              <p className="sponsors__lead">
+                スポンサー：
+                {leadShareholders(s).map((h, n) => (
+                  <span key={h.name}>
+                    {n > 0 && "・"}
+                    <strong>{label(h.name)}</strong>
+                  </span>
+                ))}
+                <span className="muted">
+                  （運用会社の{s.shareholders.length === 1 ? "株主" : "筆頭株主"}・{leadShareholders(s)[0].pct === null ? "比率の記載なし" : `${leadShareholders(s)[0].pct}%`}）
+                </span>
+              </p>
+            )}
             <ul className="sponsors__list">
               {sortedShareholders(s).map((h) => (
                 <li key={h.name}>
                   <span className="sponsors__name">{label(h.name)}</span>
                   <span className="sponsors__bar" aria-hidden="true">
-                    <span style={{ width: `${h.pct}%` }} />
+                    <span style={{ width: `${h.pct ?? 0}%` }} />
                   </span>
-                  <strong className="sponsors__pct">{h.pct}%</strong>
+                  <strong className="sponsors__pct">{h.pct === null ? "比率の記載なし" : `${h.pct}%`}</strong>
                 </li>
               ))}
             </ul>
@@ -180,7 +194,8 @@ export function ReitSponsors({ reits, compact = false }: { reits: string[]; comp
               {compact
                 ? "運用会社への出資比率（建物・REIT本体への出資ではありません）。"
                 : "資産運用会社（このREITの運用を任されている会社）への出資比率です。建物やREITそのものへの出資比率ではありません。"}
-              {Math.abs(total - 100) > 0.01 && ` 出典の比率の合計は${total}%で、補完はしていません。`}
+              {total !== null && Math.abs(total - 100) > 0.01 && ` 出典の比率の合計は${total}%で、補完はしていません。`}
+              {s.note && ` ${s.note}`}
               出典：
               <a href={s.source_url} target="_blank" rel="noreferrer noopener">
                 {s.asset_manager} 会社概要
@@ -205,17 +220,18 @@ const FIELD_ROLES: { role: string; label: string }[] = [
  * 概要カード用：参考情報の会社を役割の欄に「未検証」の印付きで表示する。
  * skipRoles には確認済みの関係で既に表示している役割を渡す（確認済みを優先し、重ねて出さない）。
  */
-export function HintFields({ cid, skipRoles = [] }: { cid: string | null | undefined; skipRoles?: string[] }) {
+export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: string | null | undefined; skipRoles?: string[]; reitsAlso?: string[] }) {
   const h = useHints(cid);
   const label = useCompanyLabel();
-  if (!h) return null;
+  if (!h) return reitsAlso.length ? <ReitSponsors reits={reitNames(reitsAlso)} compact /> : null;
   const rows = FIELD_ROLES.filter((r) => !skipRoles.includes(r.role))
     .map((r) => ({ ...r, names: [...new Set(h.items.filter((i) => i.role === r.role).map((i) => i.company))] }))
     .filter((r) => r.names.length);
-  if (!rows.length) return null;
+  // REIT（投資法人）が所有・運営などで関わっていれば、役割を問わず運用会社の株主（スポンサー）を出す。確認済みの欄に出ている REIT も含める
+  const reits = reitNames([...reitsAlso, ...h.items.map((i) => i.company)]);
+  if (!rows.length) return reits.length ? <ReitSponsors reits={reits} compact /> : null;
   // REIT が所有者のとき：建物の持分と、運用会社の株主・比率をカードの中で見せる（詳細を開かなくても分かるように）
   const owners = skipRoles.includes("owner") ? [] : h.items.filter((i) => i.role === "owner");
-  const reits = [...new Set(owners.filter((i) => i.company.includes("投資法人")).map((i) => i.company))];
   const shares = owners
     .filter((i) => i.ownership?.building_share_pct != null)
     .map((i) => ({ company: i.company, pct: i.ownership!.building_share_pct as number }))

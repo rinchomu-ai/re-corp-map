@@ -387,6 +387,76 @@
    ],
    "source_url": "https://one-reit.com/ja/about/asset.html",
    "checked_at": "2026-11-10"
+  },
+  "アクティビア・プロパティーズ投資法人": {
+   "asset_manager": "東急不動産リート・マネジメント株式会社",
+   "shareholders": [
+    {
+     "name": "東急不動産株式会社",
+     "pct": 100
+    }
+   ],
+   "source_url": "https://www.activia-reit.co.jp/ja/about/assetmanager.html",
+   "checked_at": "2026-11-17"
+  },
+  "投資法人みらい": {
+   "asset_manager": "三井物産・イデラパートナーズ株式会社",
+   "shareholders": [
+    {
+     "name": "三井物産アセットマネジメント・ホールディングス株式会社",
+     "pct": 50
+    },
+    {
+     "name": "株式会社イデラ キャピタルマネジメント",
+     "pct": 50
+    }
+   ],
+   "source_url": "https://3476.jp/ja/about/asset.html",
+   "checked_at": "2026-11-17"
+  },
+  "グローバル・ワン不動産投資法人": {
+   "asset_manager": "グローバル・アライアンス・リアルティ株式会社",
+   "shareholders": [
+    {
+     "name": "明治安田生命保険相互会社",
+     "pct": null
+    },
+    {
+     "name": "三菱UFJ信託銀行株式会社",
+     "pct": null
+    },
+    {
+     "name": "森ビル株式会社",
+     "pct": null
+    }
+   ],
+   "source_url": "https://www.go-reit.co.jp/ja/about/asset.html",
+   "checked_at": "2026-11-17",
+   "note": "出典に株主の比率の記載はありません。"
+  },
+  "スターアジア不動産投資法人": {
+   "asset_manager": "スターアジア投資顧問株式会社",
+   "shareholders": [
+    {
+     "name": "Star Asia Asset Management, LLC",
+     "pct": null
+    }
+   ],
+   "source_url": "https://starasia-reit.com/ja/about/asset.html",
+   "checked_at": "2026-11-17",
+   "note": "出典に株主の比率の記載はありません。"
+  },
+  "大和証券オフィス投資法人": {
+   "asset_manager": "大和リアル・エステート・アセット・マネジメント株式会社",
+   "shareholders": [
+    {
+     "name": "株式会社大和証券グループ本社",
+     "pct": null
+    }
+   ],
+   "source_url": "https://www.daiwa-office.co.jp/ja/profile/asset.html",
+   "checked_at": "2026-11-17",
+   "note": "出典に株主の欄はなく、沿革に「2009年7月 大和証券グループ本社に親会社が変更」とあるのを親会社として載せています（比率の記載なし）。"
   }
  }
 }
