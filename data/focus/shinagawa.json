@@ -1,12 +1,12 @@
 {
  "area": "品川駅周辺（半径1km：港南・高輪）",
- "measured_at": "2026-11-17T07:41:39.964Z",
+ "measured_at": "2026-11-17T07:43:58.103Z",
  "all": {
   "buildings": 507,
-  "any": 87,
-  "operator_or_owner": 84,
+  "any": 88,
+  "operator_or_owner": 85,
   "general_contractor": 54,
-  "checked_unknown": 22
+  "checked_unknown": 23
  },
  "major": {
   "buildings": 90,
@@ -1010,7 +1010,7 @@
    "lat": 35.63123576442334,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-17）。対応する可能性：アクティビア・プロパティーズ投資法人の「- P L A C E 品川東」（東京都港区港南一丁目7番18号、住所の位置から57m。名前で確認できず関係は入れていない）出典 https://www.activia-reit.co.jp/file/tmp-L5JQA.pdf"
   },
   {
    "cid": "way/157573104",
@@ -4129,7 +4129,11 @@
    "major": false,
    "lng": 139.7386372089386,
    "lat": 35.63754459362288,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "平和不動産リート投資法人"
+    ]
+   },
    "share": null,
    "note": null
   },
