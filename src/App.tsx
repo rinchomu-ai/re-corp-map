@@ -458,7 +458,7 @@ export default function App() {
         {listRows && isListMode(mapMode) && (
           <MatchList
             rows={listRows}
-            resetKey={`${mapMode.companyId}|${mapMode.roles?.join(",") ?? ""}|${hintsActive}`}
+            resetKey={`${mapMode.kind}|${mapMode.companyId}|${mapMode.kind === "company" ? (mapMode.roles?.join(",") ?? "") : ""}|${hintsActive}`}
             byDistance
             selectedKey={selectedListKey}
             onPick={pickListRow}

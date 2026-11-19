@@ -129,6 +129,29 @@ describe("matchRows（絞り込み中の建物一覧）", () => {
     expect(rows({ kind: "company", companyId: "wd:Q9", roles: null }, false)).toEqual([]);
   });
 
+  it("ゼネコン絞り込み：地図と同じく施工の建物だけを、施工として出す", () => {
+    const mode: MapMode = { kind: "gc", companyId: "M" };
+    const plan = buildColorPlan(mode, buildings, rels, [company("M"), company("X")], TODAY);
+    const r = rows(mode);
+    expect(new Set(r.map((x) => x.buildingId))).toEqual(plan.matched);
+    expect(r.map((x) => x.buildingId)).toEqual(["3"]);
+    expect(r[0].roles).toEqual(["施工"]);
+  });
+
+  it("ゼネコン絞り込み（参考情報）：施工の参考情報だけを未検証として出す", () => {
+    const gcHints = buildHintIndex({
+      generated_at: "",
+      buildings: {
+        "way/200": { building_label: "施工ビル", wikidata_item: "Q200", lng: 139.76, lat: 35.68, items: [{ key: "g", role: "general_contractor", role_label: "施工会社", company: "建設G", company_wikidata: "Q7", valid_from: null, valid_to: "2000-01-01", reference_urls: [], flags: [] }] },
+        "way/201": { building_label: "所有ビル", wikidata_item: "Q201", lng: 139.76, lat: 35.68, items: [{ key: "o", role: "owner", role_label: "所有", company: "建設G", company_wikidata: "Q7", valid_from: null, valid_to: null, reference_urls: [], flags: [] }] },
+      },
+    });
+    const mode: MapMode = { kind: "gc", companyId: "wd:Q7" };
+    const r = matchRows({ mode, buildingById: new Map(), relationships: [], fidsByBuilding: new Map(), positionOfFid: () => null, hints: gcHints, today: TODAY, center });
+    expect(new Set(r.map((x) => x.cid))).toEqual(hintMatches(gcHints, mode, TODAY));
+    expect(r.map((x) => [x.cid, x.verified, x.roles])).toEqual([["way/200", false, ["施工会社"]]]);
+  });
+
   it("特定の会社を選んでいないとき（すべて・REITすべて）は一覧を作らない", () => {
     expect(rows({ kind: "normal" })).toEqual([]);
     expect(rows({ kind: "reit" })).toEqual([]);

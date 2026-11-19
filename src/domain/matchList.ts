@@ -5,7 +5,7 @@
  */
 import { companyFilterRelMatches, type MapMode } from "./logic";
 import { hintItemMatches, type HintIndex } from "./hints";
-import { ROLE_LABELS, type Building, type Relationship } from "./types";
+import { ROLE_LABELS, type Building, type Relationship, type Role } from "./types";
 
 export interface MatchRow {
   /** "b:{building_id}"（確認済み）/ "h:{cid}"（参考情報） */
@@ -60,15 +60,17 @@ export interface MatchListInput {
   center?: { lng: number; lat: number } | null;
 }
 
-/** 一覧を出す絞り込みか（特定の1社・1つの REIT を選んだとき） */
-export function isListMode(mode: MapMode): mode is Extract<MapMode, { kind: "company" }> {
-  return mode.kind === "company";
+/** 一覧を出す絞り込みか（特定の1社・1つの REIT・1つのゼネコンを選んだとき） */
+export function isListMode(mode: MapMode): mode is Extract<MapMode, { kind: "company" | "gc" }> {
+  return mode.kind === "company" || mode.kind === "gc";
 }
 
 /** 強調される建物の一覧（地図の中心から近い順。位置不明は最後） */
 export function matchRows(p: MatchListInput): MatchRow[] {
   if (!isListMode(p.mode)) return [];
-  const { companyId, roles } = p.mode;
+  const { companyId } = p.mode;
+  // ゼネコン絞り込みは施工だけ（地図の generalContractorBuildings・hintMatches と同じ）
+  const roles: readonly Role[] | null = p.mode.kind === "gc" ? ["general_contractor"] : p.mode.roles;
   const rows: MatchRow[] = [];
 
   const verified = new Map<string, Set<string>>();
