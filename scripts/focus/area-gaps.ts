@@ -36,6 +36,11 @@ export const AREAS: Record<string, { label: string; center: [number, number]; ra
   numazu: { label: "沼津市全域（OSMの行政界）", center: [138.7797, 35.0712], radiusKm: 17, boundary: "numazu" },
   nagasaki: { label: "長崎駅周辺（半径1.2km：大黒町・出島・浜町の一部）", center: [129.8697, 32.7503], radiusKm: 1.2 },
 };
+// 関東の外の40道府県（2026-11-20 ユーザー指示「全国規模で」。マンション照合のため5階以上を一覧に出す）。scripts/focus/condo-japan-setup.mjs が作る
+const prefsJapanPath = join(ROOT, "data/focus/prefs-japan.json");
+if (existsSync(prefsJapanPath))
+  for (const [k, p] of Object.entries(JSON.parse(readFileSync(prefsJapanPath, "utf8")).prefs as Record<string, { pref: string; center: [number, number]; radiusKm: number }>))
+    AREAS[k] ??= { label: `${p.pref}全域（OSMの行政界）`, center: p.center, radiusKm: p.radiusKm, boundary: k, rowsMinLevels: 5 };
 const areaKey = process.argv.find((a) => a.startsWith("--area="))?.split("=")[1] ?? "tokyo-station";
 const area = AREAS[areaKey];
 

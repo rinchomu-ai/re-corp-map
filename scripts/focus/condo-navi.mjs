@@ -61,7 +61,9 @@ const tokyoMuniCodes = JSON.parse(readFileSync(join(ROOT, "data/focus/muni-codes
 
 // 関東6県（東京都を除く）は data/focus/muni-codes-kanto.json（国土地理院 muni.js から作成）
 const kantoMuniCodes = JSON.parse(readFileSync(join(ROOT, "data/focus/muni-codes-kanto.json"), "utf8")).codes;
-const targetMuniCode = tokyoMuniCodes[city] ?? kantoMuniCodes[city];
+// 関東の外の40道府県は data/focus/muni-codes-japan.json（condo-japan-setup.mjs が作る）
+const japanMuniCodes = existsSync(join(ROOT, "data/focus/muni-codes-japan.json")) ? JSON.parse(readFileSync(join(ROOT, "data/focus/muni-codes-japan.json"), "utf8")).codes : {};
+const targetMuniCode = tokyoMuniCodes[city] ?? kantoMuniCodes[city] ?? japanMuniCodes[city];
 
 // 1. 町名
 const towns = new Set();

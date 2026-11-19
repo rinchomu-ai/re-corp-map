@@ -1,0 +1,325 @@
+{
+ "about": "関東の外の40道府県（マンション照合用）。condo-japan-setup.mjs が作る",
+ "prefs": {
+  "hokkaido": {
+   "pref": "北海道",
+   "center": [
+    142.49,
+    43.43
+   ],
+   "radiusKm": 375
+  },
+  "aomori": {
+   "pref": "青森県",
+   "center": [
+    140.57,
+    40.91
+   ],
+   "radiusKm": 136
+  },
+  "iwate": {
+   "pref": "岩手県",
+   "center": [
+    141.49,
+    39.65
+   ],
+   "radiusKm": 124
+  },
+  "miyagi": {
+   "pref": "宮城県",
+   "center": [
+    141.16,
+    38.39
+   ],
+   "radiusKm": 104
+  },
+  "akita": {
+   "pref": "秋田県",
+   "center": [
+    140.17,
+    39.69
+   ],
+   "radiusKm": 116
+  },
+  "yamagata": {
+   "pref": "山形県",
+   "center": [
+    139.89,
+    38.66
+   ],
+   "radiusKm": 123
+  },
+  "fukushima": {
+   "pref": "福島県",
+   "center": [
+    140.3,
+    37.37
+   ],
+   "radiusKm": 122
+  },
+  "niigata": {
+   "pref": "新潟県",
+   "center": [
+    138.72,
+    37.82
+   ],
+   "radiusKm": 159
+  },
+  "toyama": {
+   "pref": "富山県",
+   "center": [
+    137.27,
+    36.76
+   ],
+   "radiusKm": 71
+  },
+  "ishikawa": {
+   "pref": "石川県",
+   "center": [
+    136.97,
+    37.1
+   ],
+   "radiusKm": 140
+  },
+  "fukui": {
+   "pref": "福井県",
+   "center": [
+    136.14,
+    35.9
+   ],
+   "radiusKm": 88
+  },
+  "yamanashi": {
+   "pref": "山梨県",
+   "center": [
+    138.66,
+    35.57
+   ],
+   "radiusKm": 62
+  },
+  "nagano": {
+   "pref": "長野県",
+   "center": [
+    138.03,
+    36.11
+   ],
+   "radiusKm": 120
+  },
+  "gifu": {
+   "pref": "岐阜県",
+   "center": [
+    136.96,
+    35.8
+   ],
+   "radiusKm": 97
+  },
+  "shizuoka": {
+   "pref": "静岡県",
+   "center": [
+    138.45,
+    35.01
+   ],
+   "radiusKm": 114
+  },
+  "aichi": {
+   "pref": "愛知県",
+   "center": [
+    137.25,
+    34.85
+   ],
+   "radiusKm": 83
+  },
+  "mie": {
+   "pref": "三重県",
+   "center": [
+    136.59,
+    34.44
+   ],
+   "radiusKm": 114
+  },
+  "shiga": {
+   "pref": "滋賀県",
+   "center": [
+    136.11,
+    35.25
+   ],
+   "radiusKm": 60
+  },
+  "kyoto": {
+   "pref": "京都府",
+   "center": [
+    135.45,
+    35.43
+   ],
+   "radiusKm": 97
+  },
+  "osaka": {
+   "pref": "大阪府",
+   "center": [
+    135.39,
+    34.66
+   ],
+   "radiusKm": 55
+  },
+  "hyogo": {
+   "pref": "兵庫県",
+   "center": [
+    134.86,
+    34.94
+   ],
+   "radiusKm": 118
+  },
+  "nara": {
+   "pref": "奈良県",
+   "center": [
+    135.88,
+    34.32
+   ],
+   "radiusKm": 61
+  },
+  "wakayama": {
+   "pref": "和歌山県",
+   "center": [
+    135.6,
+    33.81
+   ],
+   "radiusKm": 93
+  },
+  "tottori": {
+   "pref": "鳥取県",
+   "center": [
+    133.83,
+    35.43
+   ],
+   "radiusKm": 75
+  },
+  "shimane": {
+   "pref": "島根県",
+   "center": [
+    132.55,
+    35.43
+   ],
+   "radiusKm": 160
+  },
+  "okayama": {
+   "pref": "岡山県",
+   "center": [
+    133.84,
+    34.8
+   ],
+   "radiusKm": 81
+  },
+  "hiroshima": {
+   "pref": "広島県",
+   "center": [
+    132.77,
+    34.56
+   ],
+   "radiusKm": 91
+  },
+  "yamaguchi": {
+   "pref": "山口県",
+   "center": [
+    131.45,
+    34.32
+   ],
+   "radiusKm": 129
+  },
+  "tokushima": {
+   "pref": "徳島県",
+   "center": [
+    134.32,
+    33.85
+   ],
+   "radiusKm": 84
+  },
+  "kagawa": {
+   "pref": "香川県",
+   "center": [
+    133.98,
+    34.32
+   ],
+   "radiusKm": 67
+  },
+  "ehime": {
+   "pref": "愛媛県",
+   "center": [
+    132.79,
+    33.55
+   ],
+   "radiusKm": 120
+  },
+  "kochi": {
+   "pref": "高知県",
+   "center": [
+    133.38,
+    33.13
+   ],
+   "radiusKm": 137
+  },
+  "fukuoka": {
+   "pref": "福岡県",
+   "center": [
+    130.53,
+    33.79
+   ],
+   "radiusKm": 116
+  },
+  "saga": {
+   "pref": "佐賀県",
+   "center": [
+    130.09,
+    33.31
+   ],
+   "radiusKm": 61
+  },
+  "nagasaki-pref": {
+   "pref": "長崎県",
+   "center": [
+    129.18,
+    33.34
+   ],
+   "radiusKm": 211
+  },
+  "kumamoto": {
+   "pref": "熊本県",
+   "center": [
+    130.33,
+    32.6
+   ],
+   "radiusKm": 115
+  },
+  "oita": {
+   "pref": "大分県",
+   "center": [
+    131.55,
+    33.11
+   ],
+   "radiusKm": 106
+  },
+  "miyazaki": {
+   "pref": "宮崎県",
+   "center": [
+    131.45,
+    32.05
+   ],
+   "radiusKm": 113
+  },
+  "kagoshima": {
+   "pref": "鹿児島県",
+   "center": [
+    129.76,
+    29.58
+   ],
+   "radiusKm": 340
+  },
+  "okinawa": {
+   "pref": "沖縄県",
+   "center": [
+    127.13,
+    25.97
+   ],
+   "radiusKm": 500
+  }
+ }
+}

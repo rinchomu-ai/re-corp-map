@@ -261,9 +261,19 @@ function fetchSource(src, opts = {}) {
 }
 
 const PREF_KEY = { 東京都: "tokyo", 神奈川県: "kanagawa", 埼玉県: "saitama", 千葉県: "chiba", 茨城県: "ibaraki", 栃木県: "tochigi", 群馬県: "gunma" };
-function condoCities() {
+// 関東の外の40道府県（2026-11-20 全国へ拡大。scripts/focus/condo-japan-setup.mjs が作る）
+const PREFS_JAPAN = readJson(join(ROOT, "data/focus/prefs-japan.json"), { prefs: {} }).prefs;
+for (const [k, p] of Object.entries(PREFS_JAPAN)) PREF_KEY[p.pref] = k;
+/** 省略時は東京都と関東6県（--pref=全国 で関東の外の40道府県、--pref=全部 で47都道府県） */
+function condoCities(scope = "kanto") {
   const t = readJson(join(ROOT, "data/focus/muni-codes-tokyo.json")).codes;
   const k = readJson(join(ROOT, "data/focus/muni-codes-kanto.json")).codes;
+  const j = readJson(join(ROOT, "data/focus/muni-codes-japan.json"), { codes: {} }).codes;
+  // 長崎（重点）と大都市圏を先に。県ごとに点検待ちへ回るので、先に終わった県から反映できる
+  const FIRST = ["長崎県", "大阪府", "愛知県", "福岡県", "兵庫県", "京都府", "北海道", "宮城県", "広島県", "静岡県"];
+  const rank = (c) => { const i = FIRST.findIndex((p) => c.startsWith(p)); return i < 0 ? FIRST.length : i; };
+  if (scope === "japan") return Object.keys(j).sort((a, b) => rank(a) - rank(b));
+  if (scope === "all") return [...Object.keys(t), ...Object.keys(k), ...Object.keys(j)];
   return [...Object.keys(t), ...Object.keys(k)];
 }
 
@@ -277,8 +287,9 @@ function fetchCondo(cfg, stamp, opts) {
     prog = readJson(join(dir, "progress.json"));
     log(`condo：前回（${basename(dir)}）の続きから。残り ${prog.cities.length - Object.keys(prog.finished).length}市区町村`);
   } else {
-    let cities = condoCities();
-    if (opts.pref) cities = cities.filter((c) => opts.pref.split(",").some((p) => c.startsWith(p)));
+    const scope = opts.pref === "全国" ? "japan" : opts.pref === "全部" ? "all" : "kanto";
+    let cities = condoCities(opts.pref && scope === "kanto" ? "all" : scope);
+    if (opts.pref && scope === "kanto") cities = cities.filter((c) => opts.pref.split(",").some((p) => c.startsWith(p)));
     if (opts.city) cities = opts.city.split(",");
     dir = join(DIRS.condo, stamp);
     mkdirSync(dir, { recursive: true });
@@ -290,6 +301,8 @@ function fetchCondo(cfg, stamp, opts) {
   for (const city of prog.cities) {
     if (prog.finished[city]) continue;
     const pref = Object.keys(PREF_KEY).find((p) => city.startsWith(p));
+    // 県の建物一覧（5階以上）がまだなければ作る
+    if (!existsSync(join(ROOT, `data/focus/${PREF_KEY[pref]}.json`))) sh("npx", ["tsx", "scripts/focus/area-gaps.ts", `--area=${PREF_KEY[pref]}`]);
     const tsv = join(dir, `${city}.tsv`), js = join(dir, `${city}.json`);
     const ok = sh("node", ["scripts/focus/condo-navi.mjs", PREF_KEY[pref], "5", city], env, tsv) && sh("node", ["scripts/focus/condo-to-research.mjs", tsv, js]);
     prog.finished[city] = ok ? "ok" : "failed";
@@ -322,9 +335,12 @@ function fetchCondo(cfg, stamp, opts) {
 }
 
 // ---------- 反映 ----------
-function areaKeys() {
+/** 関東の外の40道府県は、その県の結果を反映するときだけ一覧を作り直す（毎回40県分を回すと7分ほど延びるため） */
+function areaKeys(name = "") {
   const s = readFileSync(join(ROOT, "scripts/focus/area-gaps.ts"), "utf8");
-  return [...s.matchAll(/^\s{2}"?([a-z-]+)"?: \{ label/gm)].map((m) => m[1]);
+  const keys = [...s.matchAll(/^\s{2}"?([a-z-]+)"?: \{ label/gm)].map((m) => m[1]);
+  const k = Object.keys(PREFS_JAPAN).find((x) => name.startsWith(`condo-${x}-`));
+  return k ? [...keys, k] : keys;
 }
 
 function approve(name, opts) {
@@ -350,7 +366,7 @@ function approve(name, opts) {
     const steps = [
       ["research.json に合流", () => sh("node", ["scripts/focus/merge-research.mjs", f])],
       ["公開データを作り直す", () => sh("npx", ["tsx", "scripts/publish.ts"])],
-      ["未調査一覧を更新", () => areaKeys().every((a) => sh("npx", ["tsx", "scripts/focus/area-gaps.ts", `--area=${a}`]) || sh("npx", ["tsx", "scripts/focus/area-gaps.ts", `--area=${a}`]))],
+      ["未調査一覧を更新", () => areaKeys(name).every((a) => sh("npx", ["tsx", "scripts/focus/area-gaps.ts", `--area=${a}`]) || sh("npx", ["tsx", "scripts/focus/area-gaps.ts", `--area=${a}`]))],
       ["テスト", () => sh("npx", ["vitest", "run"]) || sh("npx", ["vitest", "run"])],
       ["ビルド", () => sh("npm", ["run", "build"])],
       // 件数の推移（data/stats/daily.json・docs/データ件数の推移.md）。同じ日は上書きなので、反映のたびに呼んでよい
