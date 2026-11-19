@@ -1,5 +1,11 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { geolocationErrorMessage, LocateControl, nextPitch, PITCH_3D } from "../src/map/viewControls";
+import {
+  geolocationErrorMessage,
+  LocateControl,
+  nextPitch,
+  ORIENTATION_DENIED_MESSAGE,
+  PITCH_3D,
+} from "../src/map/viewControls";
 
 describe("3D/2D 切り替え", () => {
   it("斜め（3D）なら真上（2D）へ、真上なら斜めへ。何度押しても交互に切り替わる", () => {
@@ -74,5 +80,59 @@ describe("現在地ボタン", () => {
     t.btn.click();
     expect(t.geo.getCurrentPosition).toHaveBeenCalledTimes(1);
     expect(t.map.flyTo).toHaveBeenCalledWith(expect.objectContaining({ center: [139.71, 35.61] }));
+  });
+});
+
+describe("iPhone の方位センサーの許可", () => {
+  afterEach(() => {
+    vi.restoreAllMocks();
+    delete (window.DeviceOrientationEvent as unknown as { requestPermission?: unknown }).requestPermission;
+  });
+
+  function setup(answer: Promise<string>) {
+    const order: string[] = [];
+    const geo = {
+      getCurrentPosition: vi.fn(() => order.push("位置")),
+      watchPosition: vi.fn(() => 1),
+      clearWatch: vi.fn(),
+    };
+    Object.defineProperty(navigator, "geolocation", { configurable: true, value: geo });
+    if (!window.DeviceOrientationEvent) (window as unknown as { DeviceOrientationEvent: unknown }).DeviceOrientationEvent = function () {};
+    const req = vi.fn(() => {
+      order.push("向き");
+      return answer;
+    });
+    (window.DeviceOrientationEvent as unknown as { requestPermission: unknown }).requestPermission = req;
+    const onError = vi.fn();
+    const ctrl = new LocateControl(onError);
+    const map = { flyTo: vi.fn(), getZoom: () => 12, on: vi.fn(), off: vi.fn() };
+    const btn = ctrl.onAdd(map as never).querySelector("button")!;
+    return { btn, order, req, onError };
+  }
+
+  it("押したら、位置情報より先に向きの許可を求める", () => {
+    const t = setup(new Promise(() => undefined));
+    t.btn.click();
+    expect(t.order).toEqual(["向き", "位置"]);
+  });
+
+  it("断られたら、矢印が出ない理由と直し方を知らせる。次に押したらもう一度求める", async () => {
+    const t = setup(Promise.resolve("denied"));
+    t.btn.click();
+    await Promise.resolve();
+    await Promise.resolve();
+    expect(t.onError).toHaveBeenCalledWith(ORIENTATION_DENIED_MESSAGE);
+    t.btn.click();
+    expect(t.req).toHaveBeenCalledTimes(2);
+  });
+
+  it("許可されたら、次に押しても求め直さない", async () => {
+    const t = setup(Promise.resolve("granted"));
+    t.btn.click();
+    await Promise.resolve();
+    await Promise.resolve();
+    t.btn.click();
+    expect(t.req).toHaveBeenCalledTimes(1);
+    expect(t.onError).not.toHaveBeenCalled();
   });
 });

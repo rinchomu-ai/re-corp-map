@@ -13,6 +13,14 @@ import { arrowRotation, headingFromCoords, headingFromOrientation, offsetLngLat,
 
 export const PITCH_3D = 55;
 
+/** 向きの矢印が出せないときの案内 */
+export const ORIENTATION_DENIED_MESSAGE =
+  "スマホの向きの使用が許可されていないため、向きの矢印を出せません。Safari をいったん完全に閉じて開き直し、現在地ボタンを押して「許可」を選んでください。";
+export const ORIENTATION_MISSING_MESSAGE =
+  "スマホの向きを読み取れなかったため、向きの矢印を出せません（歩き始めると進む方向に矢印が出ます）。";
+/** 許可のあと、向きが届くのを待つ時間（ミリ秒） */
+export const ORIENTATION_WAIT_MS = 4000;
+
 /** 追跡中の位置がこの時間（ミリ秒）以内なら、ボタンを押したとき取り直さずにすぐ移動する */
 export const LAST_FIX_FRESH_MS = 15000;
 
@@ -159,6 +167,7 @@ export class LocateControl implements maplibregl.IControl {
   private onOrientation = (e: Event) => {
     const h = headingFromOrientation(e as unknown as Parameters<typeof headingFromOrientation>[0], screenRotation());
     if (h == null) return;
+    this.orientationSeen = true;
     this.orientationHeading = h;
     this.renderArrow();
   };
@@ -175,20 +184,52 @@ export class LocateControl implements maplibregl.IControl {
     window.addEventListener("deviceorientation", this.onOrientation);
   }
 
-  /** iOS では方位センサーの許可を、ボタンを押した操作の中で求める（一度だけ） */
+  /** iOS では方位センサーの許可を、ボタンを押した操作の中で求める（許可されるまで、押すたびに） */
   private orientationAsked = false;
+  private orientationGranted = false;
+  /** 向きが一度でも読み取れたか／読み取れない案内を出したか */
+  private orientationSeen = false;
+  private orientationWarned = false;
   private requestOrientationPermission() {
     const DOE = (window as { DeviceOrientationEvent?: OrientationPermission }).DeviceOrientationEvent;
-    if (this.orientationAsked || !DOE || typeof DOE.requestPermission !== "function") return;
+    if (!DOE || typeof DOE.requestPermission !== "function") {
+      this.checkOrientationLater();
+      return;
+    }
+    if (this.orientationGranted || this.orientationAsked) return;
     this.orientationAsked = true;
-    DOE.requestPermission()
-      .then((r) => {
-        if (r === "granted") this.startOrientation();
-        else this.orientationAsked = false; // 断られたら次に押したときにもう一度聞く
-      })
-      .catch(() => {
-        this.orientationAsked = false;
-      });
+    let p: Promise<"granted" | "denied">;
+    try {
+      p = DOE.requestPermission();
+    } catch {
+      this.orientationAsked = false;
+      return;
+    }
+    p.then((r) => {
+      this.orientationAsked = false;
+      if (r === "granted") {
+        this.orientationGranted = true;
+        this.startOrientation();
+        this.checkOrientationLater();
+      } else {
+        // iPhone は一度断ると、Safari を開き直すまで確認を出さずに断り続ける
+        this.onError(ORIENTATION_DENIED_MESSAGE);
+      }
+    }).catch(() => {
+      this.orientationAsked = false;
+      this.onError("スマホの向きの許可を確認できませんでした。もう一度、現在地ボタンを押してください。");
+    });
+  }
+
+  /** 許可はあるのに向きが届かない（センサーがない・調整中など）ときに、一度だけ知らせる */
+  private checkOrientationLater() {
+    // パソコンなど向きのセンサーがない端末では案内しない
+    if (this.orientationSeen || this.orientationWarned || !(navigator.maxTouchPoints > 0)) return;
+    window.setTimeout(() => {
+      if (this.orientationSeen || this.orientationWarned || this.gpsHeading || !this.map) return;
+      this.orientationWarned = true;
+      this.onError(ORIENTATION_MISSING_MESSAGE);
+    }, ORIENTATION_WAIT_MS);
   }
 
   /** 矢印の向きを今の地図（回転・傾き）に合わせる。向きが分からなければ隠す */
@@ -217,9 +258,9 @@ export class LocateControl implements maplibregl.IControl {
     const icon =
       '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
     this.btn = button("rcm-ctrl-locate", "現在地を表示", icon, () => {
-      this.locate();
-      // 位置の取得を先に始めてから、方位センサーの許可（iOS）を求める。どちらもこの操作の中で呼ぶ
+      // iPhone の方位センサーの許可は、押した操作の中で真っ先に求める（位置情報の確認と重なると断られることがある）
       this.requestOrientationPermission();
+      this.locate();
     });
     this.container.appendChild(this.btn);
     map.on("move", this.renderArrow);
