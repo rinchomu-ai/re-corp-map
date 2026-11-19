@@ -5883,7 +5883,7 @@
    ]
   },
   "way/153155960": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-19",
    "unknown": [
     "general_contractor"
    ],
@@ -5895,6 +5895,12 @@
      "company": "藤田観光",
      "source_url": "https://www.fujita-kanko.co.jp/group/modal/ir_exp_shinjuku_shin.html",
      "note": "ホテル運営"
+    },
+    {
+     "role": "developer",
+     "company": "タウン開発",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3%E3%83%9B%E3%83%86%E3%83%AB",
+     "note": "1986年竣工。ホテル西側隣接地の所有者として新館（地下2階・地上18階）を建て、ホテルが賃借。施工者の記載は新館のものか不明のため出さない"
     }
    ]
   },
@@ -7397,9 +7403,10 @@
    ]
   },
   "way/140907572": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer"
    ],
    "name": "Flags（新宿フラッグス）",
    "memo": "1998年開業時の施工会社は不明（2022年の改装は船場）",
@@ -9206,9 +9213,9 @@
    "memo": "位置（実践女子学園の敷地）と17階から判断"
   },
   "way/155224434": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "developer"
    ],
    "name": "新宿プリンスホテル（地図上は名前なし）",
    "relations": [
@@ -9217,6 +9224,12 @@
      "company": "西武・プリンスホテルズワールドワイド",
      "source_url": "https://prtimes.jp/main/html/rd/p/000002097.000024668.html",
      "note": "ホテル運営"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_com_197702_seibushinjuku.html",
+     "note": "西武新宿駅ビル・新宿プリンスホテル・1977年竣工・清水建設の実績ページ掲載（施工と設計の別は要確認）"
     }
    ],
    "memo": "位置（西武新宿駅の上）と25階から判断。新築時の施工会社は見つからず"
@@ -11909,9 +11922,10 @@
    "memo": "再調査（2026-11-09）：「JS銀座ビル 所有」で検索したが確認できず"
   },
   "way/91264855": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer"
    ],
    "name": "新幹線総合指令所（JR東日本新幹線運行本部ビル）",
    "relations": [
@@ -13830,21 +13844,31 @@
    ]
   },
   "way/454866513": {
-   "checked_at": "2026-11-15",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-19",
+   "unknown": [],
    "name": "ドゥ・トゥールキャナル＆スパ ウエスト棟",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.smcon.co.jp/works/2016/100317932/",
+     "note": "2015年12月竣工。三井住友建設の施工実績ページに掲載（JV・単独の別は要確認）"
+    }
+   ],
    "memo": "日建連サステナブル建築事例集に記載があったが、資料が「記載内容の二次利用を禁止」としているため出典に使わず未登録"
   },
   "way/454866514": {
-   "checked_at": "2026-11-15",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-19",
+   "unknown": [],
    "name": "ドゥ・トゥールキャナル＆スパ イースト棟",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.smcon.co.jp/works/2016/100317932/",
+     "note": "2015年12月竣工。三井住友建設の施工実績ページに掲載（JV・単独の別は要確認）"
+    }
+   ],
    "memo": "日建連サステナブル建築事例集に記載があったが、資料が「記載内容の二次利用を禁止」としているため出典に使わず未登録"
   },
   "way/386132594": {
@@ -18929,20 +18953,70 @@
    ]
   },
   "way/161163419": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "developer"
    ],
    "name": "TOC大崎ビルディング",
-   "relations": []
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%86%E3%82%A3",
+     "note": "JV。大崎ニューシティ街区全体の建設共同企業体。1号館との対応は要確認（社名は出典のとおり）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%86%E3%82%A3",
+     "note": "JV。大崎ニューシティ街区全体の建設共同企業体。1号館との対応は要確認（社名は出典のとおり）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%86%E3%82%A3",
+     "note": "JV。大崎ニューシティ街区全体の建設共同企業体。1号館との対応は要確認（社名は出典のとおり）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "住友建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%86%E3%82%A3",
+     "note": "JV。大崎ニューシティ街区全体の建設共同企業体。1号館との対応は要確認（社名は出典のとおり）"
+    }
+   ]
   },
   "way/161163421": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "developer"
    ],
    "name": "新大崎勧業ビルディング",
-   "relations": []
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%86%E3%82%A3",
+     "note": "JV。大崎ニューシティ街区全体の建設共同企業体。4号館との対応は要確認（社名は出典のとおり）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%86%E3%82%A3",
+     "note": "JV。大崎ニューシティ街区全体の建設共同企業体。4号館との対応は要確認（社名は出典のとおり）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%86%E3%82%A3",
+     "note": "JV。大崎ニューシティ街区全体の建設共同企業体。4号館との対応は要確認（社名は出典のとおり）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "住友建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%86%E3%82%A3",
+     "note": "JV。大崎ニューシティ街区全体の建設共同企業体。4号館との対応は要確認（社名は出典のとおり）"
+    }
+   ]
   },
   "way/155144007": {
    "checked_at": "2026-11-17",
@@ -18974,9 +19048,10 @@
    ]
   },
   "way/161163413": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer"
    ],
    "name": "日精ビルディング",
    "relations": []
@@ -19409,17 +19484,24 @@
    ]
   },
   "way/792430211": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "developer"
    ],
    "name": "WATERS takesiba タワー棟",
-   "relations": []
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_com_202007_WATERStakeshiba.html",
+     "note": "2020年竣工（工期2017年6月〜2020年7月）"
+    }
+   ]
   },
   "way/312552797": {
    "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "developer"
    ],
    "name": "浜松町ビルディング",
    "relations": [
@@ -19428,6 +19510,18 @@
      "company": "野村不動産",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00390keikakusyo.pdf",
      "note": "未確認（名前の一部一致・指摘で直します）。東京都 地球温暖化対策計画書（2024年度）・事業所「浜松町ビルディング/東芝ビルディング・東芝浜松町ビル」（東京都港区芝浦一丁目1番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・2024年度の計画書（2025年度分は未掲載）・未確認（地図との対応は、所在地から70m以内で名前の一部「浜松町ビル」が一致したことによる）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「野村不動産株式会社」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E6%9D%BE%E7%94%BA%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "JV（SKP建設工事企業体）。旧東芝ビルディング・1984年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E6%9D%BE%E7%94%BA%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "JV（SKP建設工事企業体）。同上"
     }
    ]
   },
@@ -19642,9 +19736,10 @@
    "memo": "東京都 地球温暖化対策計画書（2025年度）の事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）の所在地のすぐ近く。提出事業者：三菱UFJ銀行・會津屋漆器店・学校法人読売理工学院・東洋鉄球・三井不動産ほか。名前で同じ建物と確かめられないため関係には入れていない。出典 https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf"
   },
   "way/1419289745": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer"
    ],
    "name": "高輪ゲートウェイシティレジデンス",
    "relations": []
@@ -19718,9 +19813,9 @@
    ]
   },
   "way/152617880": {
-   "checked_at": "2026-11-16",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "developer"
    ],
    "name": "新お茶の水ビル オフィスタワー",
    "relations": [
@@ -19735,6 +19830,30 @@
      "company": "SOB商事",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00882keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「新お茶の水ビルディング」（東京都千代田区神田駿河台四丁目3番地）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社SOB商事」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "JV。高層棟1981年8月竣工（社名は出典のとおり）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "JV。高層棟1981年8月竣工（社名は出典のとおり）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "安藤建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "JV。高層棟1981年8月竣工（社名は出典のとおり）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "JV。高層棟1981年8月竣工（社名は出典のとおり）"
     }
    ]
   },
@@ -19887,9 +20006,10 @@
    "relations": []
   },
   "way/161163962": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer"
    ],
    "name": "北品川ONビル",
    "relations": [
@@ -20090,12 +20210,43 @@
    ]
   },
   "way/119563859": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "developer"
    ],
    "name": "聖路加タワー",
-   "relations": []
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E8%81%96%E8%B7%AF%E5%8A%A0%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3",
+     "note": "JV。聖路加ガーデン全体の施工（鹿島・大成・大林・清水・前田）。タワー単独の記載は未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E8%81%96%E8%B7%AF%E5%8A%A0%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3",
+     "note": "JV。同上"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://ja.wikipedia.org/wiki/%E8%81%96%E8%B7%AF%E5%8A%A0%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3",
+     "note": "JV。同上"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E8%81%96%E8%B7%AF%E5%8A%A0%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3",
+     "note": "JV。同上"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://ja.wikipedia.org/wiki/%E8%81%96%E8%B7%AF%E5%8A%A0%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3",
+     "note": "JV。同上"
+    }
+   ]
   },
   "way/844750420": {
    "checked_at": "2026-11-11",
@@ -21050,9 +21201,10 @@
    ]
   },
   "way/92643668": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer"
    ],
    "name": "ザ・プリンス さくらタワー東京",
    "relations": []
@@ -32063,9 +32215,9 @@
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 五洋建設の実績「ニューピア竹芝」（https://www.penta-ocean.co.jp/business/project/work/facility/office/002.html）。施工:五洋建設。"
   },
   "way/145404000": {
-   "checked_at": "2026-11-16",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "developer"
    ],
    "name": "中央合同庁舎第5号館 本館",
    "relations": [
@@ -32074,6 +32226,24 @@
      "company": "厚生労働省",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00169keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「中央合同庁舎第5号館」（東京都千代田区霞が関一丁目2番2号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%90%88%E5%90%8C%E5%BA%81%E8%88%8E%E7%AC%AC5%E5%8F%B7%E9%A4%A8",
+     "note": "JV。1983年9月竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%90%88%E5%90%8C%E5%BA%81%E8%88%8E%E7%AC%AC5%E5%8F%B7%E9%A4%A8",
+     "note": "JV。1983年9月竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%90%88%E5%90%8C%E5%BA%81%E8%88%8E%E7%AC%AC5%E5%8F%B7%E9%A4%A8",
+     "note": "JV。1983年9月竣工"
     }
    ]
   },
@@ -35313,9 +35483,10 @@
    ]
   },
   "way/43988830": {
-   "checked_at": "2026-11-15",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer"
    ],
    "name": "アロフト東京銀座",
    "relations": []
@@ -35354,9 +35525,10 @@
    "relations": []
   },
   "way/143051434": {
-   "checked_at": "2026-11-15",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer"
    ],
    "name": "秋葉原センタープレイスビル",
    "relations": []
@@ -102965,8 +103137,10 @@
    "memo": "大和証券オフィス投資法人が匿名組合出資等を通じて関与（建物の所有ではない。開示 https://www.daiwa-office.co.jp/file/news-09d0584afe9e31119455f820ac21fe4d330ca5de.pdf）。"
   },
   "way/181579883": {
-   "checked_at": "2026-11-16",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
    "name": "順天堂大学A棟",
    "relations": [
     {
@@ -104119,7 +104293,7 @@
    "memo": "[ゼネコン実績・改修工事] 大成建設が改修工事を担当（松屋銀座［改修］、https://www.taisei.co.jp/works/01376.html）。新築の施工会社ではない。発注:松屋。"
   },
   "way/143027632": {
-   "checked_at": "2026-11-16",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "三井住友海上 駿河台ビル",
    "relations": [
@@ -104128,6 +104302,42 @@
      "company": "三井住友海上火災保険",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00727keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「三井住友海上駿河台ビル」（東京都千代田区神田駿河台三丁目9番地）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「三井住友海上火災保険株式会社」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95%E4%BD%8F%E5%8F%8B%E6%B5%B7%E4%B8%8A%E9%A7%BF%E6%B2%B3%E5%8F%B0%E3%83%93%E3%83%AB",
+     "note": "JV。旧・大正海上本社ビル・1984年3月竣工（社名は出典のとおり）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95%E4%BD%8F%E5%8F%8B%E6%B5%B7%E4%B8%8A%E9%A7%BF%E6%B2%B3%E5%8F%B0%E3%83%93%E3%83%AB",
+     "note": "JV。旧・大正海上本社ビル・1984年3月竣工（社名は出典のとおり）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95%E4%BD%8F%E5%8F%8B%E6%B5%B7%E4%B8%8A%E9%A7%BF%E6%B2%B3%E5%8F%B0%E3%83%93%E3%83%AB",
+     "note": "JV。旧・大正海上本社ビル・1984年3月竣工（社名は出典のとおり）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95%E4%BD%8F%E5%8F%8B%E6%B5%B7%E4%B8%8A%E9%A7%BF%E6%B2%B3%E5%8F%B0%E3%83%93%E3%83%AB",
+     "note": "JV。旧・大正海上本社ビル・1984年3月竣工（社名は出典のとおり）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "フジタ工業",
+     "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95%E4%BD%8F%E5%8F%8B%E6%B5%B7%E4%B8%8A%E9%A7%BF%E6%B2%B3%E5%8F%B0%E3%83%93%E3%83%AB",
+     "note": "JV。旧・大正海上本社ビル・1984年3月竣工（社名は出典のとおり）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95%E4%BD%8F%E5%8F%8B%E6%B5%B7%E4%B8%8A%E9%A7%BF%E6%B2%B3%E5%8F%B0%E3%83%93%E3%83%AB",
+     "note": "JV。旧・大正海上本社ビル・1984年3月竣工（社名は出典のとおり）"
     }
    ]
   },
@@ -104796,8 +105006,11 @@
    "memo": "東京都 地球温暖化対策計画書（2025年度）の事業所「学校法人共立女子学園 神田一ツ橋キャンパス」（東京都千代田区一ツ橋二丁目2番1号）の所在地のすぐ近く。提出事業者：学校法人共立女子学園。名前で同じ建物と確かめられないため関係には入れていない。出典 https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01090keikakusyo.pdf"
   },
   "way/144848296": {
-   "checked_at": "2026-11-16",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
    "name": "二番町ガーデン",
    "relations": [
     {
@@ -106197,8 +106410,11 @@
    ]
   },
   "way/369318438": {
-   "checked_at": "2026-11-16",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
    "name": "テラススクエア",
    "relations": [
     {
@@ -107805,8 +108021,11 @@
    "memo": "対応する可能性：森トラストリート投資法人の「橋本 MTR ビル(旧名称:コーナン相模原西橋本店)」（神奈川県相模原市緑区西橋本五丁目4番3号、住所の位置から51m。名前で確認できず関係は入れていない）出典 https://www.mt-reit.jp/file/news-975f71c14be2b2da5a5fcff8c29efc8bfc91c683.pdf"
   },
   "way/161163964": {
-   "checked_at": "2026-11-16",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
    "name": "大崎MTビル",
    "relations": [
     {
@@ -114122,15 +114341,21 @@
    ]
   },
   "way/92831640": {
-   "checked_at": "2026-11-17",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
    "name": "大森ベルポートB館",
    "relations": [],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 五洋建設の実績「大森ベルポート」（https://www.penta-ocean.co.jp/business/project/work/facility/office/008.html）。施工:五洋建設。"
   },
   "way/92831649": {
-   "checked_at": "2026-11-17",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
    "name": "大森ベルポートA館",
    "relations": [],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 五洋建設の実績「大森ベルポート」（https://www.penta-ocean.co.jp/business/project/work/facility/office/008.html）。施工:五洋建設。"
@@ -114307,8 +114532,10 @@
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 鉄建建設の実績「アトレ恵比寿」（https://www.tekken.co.jp/works/000524.html）。施工:鉄建建設 発注:東日本旅客鉄道東京工事事務所。"
   },
   "way/662397595": {
-   "checked_at": "2026-11-17",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
    "name": "PMO麹町",
    "relations": [],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 前田建設工業の実績「（仮称）ＰＭＯ麹町新築工事」（https://www.maeda.co.jp/works/2021/01/01/5362.html）。施工:前田建設工業 発注:野村不動産。"
@@ -124389,8 +124616,11 @@
    ]
   },
   "way/138917104": {
-   "checked_at": "2026-11-17",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
    "name": "ＪＲＥ神宮前メディアスクエアビル",
    "relations": [
     {
@@ -125137,8 +125367,10 @@
    ]
   },
   "way/157573072": {
-   "checked_at": "2026-11-17",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
    "name": "芝浦アイランド　ブルームタワー",
    "relations": [
     {
@@ -125146,6 +125378,12 @@
      "company": "大和ハウスリート投資法人",
      "source_url": "https://www.daiwahouse-reit.co.jp/file/term-0595c4493988fa7e0adf2fd88821888b5a0b0075.pdf",
      "note": "物件名「芝浦アイランドブルームタワー」。大和ハウスリート投資法人の開示「有価証券報告書（2026-02-28時点）」（2026-02-28）の所有者欄。有価証券報告書（2026-02-28時点）の保有物件一覧に記載（2026-02-28時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（東京都港区）の位置から2025m。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%9D%E6%B5%A6%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89",
+     "note": "2008年9月竣工・設計施工"
     }
    ]
   },
@@ -163238,7 +163476,10 @@
   },
   "way/129219186": {
    "checked_at": "2026-11-19",
-   "unknown": [],
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
    "name": "新木場センタービル",
    "relations": [
     {
@@ -165662,6 +165903,401 @@
    "name": "建築 ビバモール東松山店",
    "relations": [],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 加賀田組の実績「建築 ビバモール東松山店」（https://www.kagata.co.jp/works/detail/id/127）。施工:加賀田組 発注:芙蓉総合リース。"
+  },
+  "way/240751518": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "明治大学",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_edu_201301_meijinakano.html",
+     "note": "明治大学中野キャンパス・2013年1月竣工"
+    }
+   ]
+  },
+  "way/46240404": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "住友不動産御茶ノ水ビル",
+   "relations": []
+  },
+  "way/184543357": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "ホテルベルクラシック東京",
+   "relations": []
+  },
+  "way/250938213": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
+   "name": "東京電子専門学校",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/shimzdesign/works/2019denpa.html",
+     "note": "新館計画・2019年竣工・清水建設の設計施工系の実績ページ（施工の明記は要確認）"
+    }
+   ]
+  },
+  "relation/16521288": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "伊勢丹 新宿店メンズ館",
+   "relations": []
+  },
+  "way/236662422": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "警視庁 下谷警察署",
+   "relations": []
+  },
+  "way/733266155": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アパホテル〈山手大塚駅タワー〉",
+   "relations": []
+  },
+  "way/99289007": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "池袋",
+   "relations": []
+  },
+  "way/204907988": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ドーミーイン池袋",
+   "relations": []
+  },
+  "relation/16561176": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "伊勢丹会館",
+   "relations": []
+  },
+  "way/137626195": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "EQUINIA新宿",
+   "relations": []
+  },
+  "way/158746127": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "稲荷町タワー",
+   "relations": []
+  },
+  "way/155510052": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
+   "name": "Grove Tower",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%9D%E6%B5%A6%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89",
+     "note": "2007年3月竣工・芝浦アイランド"
+    }
+   ]
+  },
+  "way/155509993": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
+   "name": "Cape Tower",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%9D%E6%B5%A6%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89",
+     "note": "2007年1月竣工（鹿島の資料は工期2004年5月〜2006年12月）・芝浦アイランド"
+    }
+   ]
+  },
+  "relation/2106955": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
+   "name": "キャピタルマークタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://kajima.co.jp/project/works/detail/200712cap.html",
+     "note": "2007年12月竣工。鹿島の施工実績ページ"
+    }
+   ]
+  },
+  "way/155510033": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "Air Tower",
+   "relations": []
+  },
+  "way/151481823": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "住友不動産汐留ウイング",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kajima.co.jp/project/works/detail/202101sfsw.html",
+     "note": "2021年1月竣工。鹿島の実績ページに掲載（施工の明記は要確認）"
+    }
+   ]
+  },
+  "way/103096481": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "日本ユニシス",
+   "relations": []
+  },
+  "way/1158752487": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "Harumi Wave Garden",
+   "relations": []
+  },
+  "way/1032775768": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "国立がん研究センター新研究棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_fac_201703_nccri.html",
+     "note": "2017年3月竣工（工期2015年5月〜2017年3月）。所在は中央区、築地キャンパスと明記なし"
+    },
+    {
+     "role": "developer",
+     "company": "国立がん研究センター",
+     "source_url": "https://www.shimz.co.jp/works/jp_fac_201703_nccri.html",
+     "note": "発注者（国立研究開発法人）"
+    }
+   ]
+  },
+  "way/932445182": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "専修大学10号館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kajima.co.jp/news/digest/dec_2020/cover_photo/index.html",
+     "note": "専修大学神田10号館（140周年記念館）・工期2017年12月〜2020年1月"
+    },
+    {
+     "role": "developer",
+     "company": "専修大学",
+     "source_url": "https://www.kajima.co.jp/news/digest/dec_2020/cover_photo/index.html",
+     "note": "発注者"
+    }
+   ]
+  },
+  "way/865853905": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
+   "name": "東京ポートシティー竹芝レジデンスタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.kajima.co.jp/news/press/202006/pdf/30a2-j.pdf",
+     "note": "JV。2020年6月竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kajima.co.jp/news/press/202006/pdf/30a2-j.pdf",
+     "note": "JV。同上"
+    }
+   ]
+  },
+  "way/319515856": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "東京国際空港管制塔・ターミナルレーダー室",
+   "relations": []
+  },
+  "way/1031566625": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "札の辻スクエア",
+   "relations": []
+  },
+  "way/201748858": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "オーバルコート大崎マークイースト",
+   "relations": []
+  },
+  "way/195551647": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ホテルグランバッハ東京銀座",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kajima.co.jp/project/works/detail/202109hgbtg.html",
+     "note": "2021年9月竣工。発注者・設計・施工とも鹿島"
+    },
+    {
+     "role": "developer",
+     "company": "鹿島建設",
+     "source_url": "https://www.kajima.co.jp/project/works/detail/202109hgbtg.html",
+     "note": "発注者として記載"
+    }
+   ]
+  },
+  "way/103272499": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "住友不動産田町ビル東館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.smcon.co.jp/works/2021/11011840/",
+     "note": "2021年4月竣工。三井住友建設の施工実績ページに掲載（施工の明記は要確認）。発注者は住友不動産"
+    }
+   ]
+  },
+  "way/149371741": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "三菱仲8号館",
+   "relations": []
+  },
+  "way/395699278": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "住友芝大門ビル",
+   "relations": []
+  },
+  "way/145397113": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "竹橋合同ビル",
+   "relations": []
+  },
+  "way/145220746": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "半蔵門PREXSouth",
+   "relations": []
+  },
+  "way/145220725": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "半蔵門PREXNorth",
+   "relations": []
+  },
+  "way/1572470180": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "東陽駅前ビル",
+   "relations": []
+  },
+  "way/145660799": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "新虎ノ門実業会館",
+   "relations": []
+  },
+  "way/231665585": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "P.M.O 神田万世橋",
+   "relations": []
+  },
+  "way/143027613": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer",
+    "general_contractor"
+   ],
+   "name": "御茶ノ水NKビル",
+   "relations": []
   }
  }
 }
