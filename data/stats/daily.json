@@ -1,0 +1,135 @@
+{
+ "about": "data/focus/research.json の件数の日ごとの推移（その日の最後の状態）",
+ "days": {
+  "2026-11-08": {
+   "buildings": 376,
+   "with_relations": 355,
+   "relations": 732,
+   "by_role": {
+    "developer": 146,
+    "owner": 143,
+    "operator": 46,
+    "property_manager": 0,
+    "general_contractor": 397
+   },
+   "checked_not_found": 20,
+   "commit": "af84845"
+  },
+  "2026-11-09": {
+   "buildings": 788,
+   "with_relations": 586,
+   "relations": 1213,
+   "by_role": {
+    "developer": 320,
+    "owner": 206,
+    "operator": 72,
+    "property_manager": 0,
+    "general_contractor": 615
+   },
+   "checked_not_found": 160,
+   "commit": "afbe3cc"
+  },
+  "2026-11-10": {
+   "buildings": 981,
+   "with_relations": 678,
+   "relations": 1463,
+   "by_role": {
+    "developer": 454,
+    "owner": 212,
+    "operator": 72,
+    "property_manager": 0,
+    "general_contractor": 725
+   },
+   "checked_not_found": 247,
+   "commit": "51415a2"
+  },
+  "2026-11-11": {
+   "buildings": 1401,
+   "with_relations": 901,
+   "relations": 1933,
+   "by_role": {
+    "developer": 674,
+    "owner": 212,
+    "operator": 73,
+    "property_manager": 30,
+    "general_contractor": 944
+   },
+   "checked_not_found": 267,
+   "commit": "1c7896c"
+  },
+  "2026-11-12": {
+   "buildings": 1657,
+   "with_relations": 950,
+   "relations": 2101,
+   "by_role": {
+    "developer": 719,
+    "owner": 212,
+    "operator": 73,
+    "property_manager": 106,
+    "general_contractor": 991
+   },
+   "checked_not_found": 268,
+   "commit": "d4ff950"
+  },
+  "2026-11-15": {
+   "buildings": 3711,
+   "with_relations": 1414,
+   "relations": 3417,
+   "by_role": {
+    "developer": 1117,
+    "owner": 252,
+    "operator": 76,
+    "property_manager": 547,
+    "general_contractor": 1425
+   },
+   "checked_not_found": 362,
+   "commit": "67e4d70"
+  },
+  "2026-11-16": {
+   "buildings": 8922,
+   "with_relations": 1887,
+   "relations": 4727,
+   "by_role": {
+    "developer": 1529,
+    "owner": 252,
+    "operator": 76,
+    "property_manager": 1031,
+    "general_contractor": 1839
+   },
+   "checked_not_found": 388,
+   "commit": "594f563"
+  },
+  "2026-11-17": {
+   "buildings": 10694,
+   "with_relations": 3079,
+   "relations": 7871,
+   "by_role": {
+    "developer": 2344,
+    "owner": 505,
+    "operator": 1058,
+    "property_manager": 1248,
+    "general_contractor": 2716
+   },
+   "checked_not_found": 355,
+   "commit": "e971dfd"
+  },
+  "2026-11-19": {
+   "buildings": 10894,
+   "with_relations": 3280,
+   "relations": 8177,
+   "by_role": {
+    "developer": 2352,
+    "owner": 531,
+    "operator": 1328,
+    "property_manager": 1248,
+    "general_contractor": 2718
+   },
+   "checked_not_found": 361,
+   "commit": "43af95a",
+   "pending": {
+    "buildings": 336,
+    "relations": 531
+   }
+  }
+ }
+}
