@@ -68,14 +68,8 @@ export default function App() {
   const [national, setNational] = useState<NationalBuilding | null>(null);
   /** 地図の中心（建物一覧を近い順に並べるため。移動が止まったときだけ更新） */
   const [mapCenter, setMapCenter] = useState<{ lng: number; lat: number }>({ lng: INITIAL_VIEW.center[0], lat: INITIAL_VIEW.center[1] });
-  // 未検証の参考情報（Wikidata）も地図・フィルターに使うか。既定はオン（ユーザー決定 2026-11-04）
-  const [showHints, setShowHints] = useState(() => {
-    try {
-      return localStorage.getItem("showHints") !== "false";
-    } catch {
-      return true;
-    }
-  });
+  // 未検証の参考情報も地図・フィルターに常に使う（切替の帯は 2026-11-20 に廃止。ユーザー決定）
+  const showHints = true;
   const hintIndex = useHintIndex();
   const auth = useAuth();
   const route = useRoute();
@@ -475,37 +469,14 @@ export default function App() {
             }}
           />
         )}
-        <div className={`modebar ${isDemo ? "modebar--demo" : ""}`} role="status">
-          {isDemo ? (
+        {isDemo && (
+          // 実データが読めなかったときだけ。架空のデータであることは必ず示す
+          <div className="modebar modebar--demo" role="status">
             <span>
               <strong>デモモード</strong>：企業・建物名・関係はすべて架空です（形状のみOSMから借用）
             </span>
-          ) : (
-            <span>
-              <strong>実データ</strong>：確認済みの企業関係 {vm?.bundle.stats.published_relationship_count ?? 0}件
-              {hintIndex.byCid.size > 0 && (
-                <label className="hinttoggle">
-                  <input
-                    type="checkbox"
-                    checked={showHints}
-                    onChange={(e) => {
-                      setShowHints(e.target.checked);
-                      try {
-                        localStorage.setItem("showHints", String(e.target.checked));
-                      } catch {
-                        /* 保存できなくても動作は継続 */
-                      }
-                    }}
-                  />
-                  参考情報（未検証）も表示 {hintIndex.byCid.size.toLocaleString()}棟
-                </label>
-              )}
-            </span>
-          )}
-          <button className="linkbtn" onClick={() => setDataMode(isDemo ? "real" : "demo")}>
-            {isDemo ? "実データに切替" : "デモを見る"}
-          </button>
-        </div>
+          </div>
+        )}
       </div>
 
       {hintsActive && mapMode.kind === "normal" && (

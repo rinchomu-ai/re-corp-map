@@ -377,18 +377,6 @@ button {
   color: var(--demo);
   border: 1px solid #f0c36d;
 }
-.hinttoggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  margin-left: 8px;
-  color: var(--warn);
-  font-weight: 600;
-  cursor: pointer;
-}
-.hinttoggle input {
-  accent-color: #ff8a00;
-}
 .linkbtn {
   border: 0;
   background: none;
