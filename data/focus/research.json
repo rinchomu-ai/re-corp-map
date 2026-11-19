@@ -97250,13 +97250,23 @@
    ]
   },
   "way/140087599": {
-   "checked_at": "2026-11-17",
-   "unknown": [
-    "general_contractor",
-    "developer"
-   ],
+   "checked_at": "2026-11-19",
+   "unknown": [],
    "name": "青山ライズスクエア",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大末建設",
+     "source_url": "https://www.daisue.co.jp/works/office/%e9%9d%92%e5%b1%b1%e3%83%a9%e3%82%a4%e3%82%ba%e3%82%b9%e3%82%af%e3%82%a8%e3%82%a2.html",
+     "note": "青山ライズスクエア／竣工2003年2月／新築（ページに工事種別の明記なし）"
+    },
+    {
+     "role": "developer",
+     "company": "青山ライズスクエア他5名",
+     "source_url": "https://www.daisue.co.jp/works/office/%e9%9d%92%e5%b1%b1%e3%83%a9%e3%82%a4%e3%82%ba%e3%82%b9%e3%82%af%e3%82%a8%e3%82%a2.html",
+     "note": "建築主（発注者）／青山ライズスクエア／竣工2003年2月／新築（ページに工事種別の明記なし）"
+    }
+   ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 錢高組の実績「青山ライズスクエアビル」（https://www.zenitaka.co.jp/works/achievements/05-10.html）。施工:錢高組 発注:青山ライズスクエア。"
   },
   "way/137626254": {
@@ -115365,10 +115375,17 @@
    ]
   },
   "way/140096038": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "参議院第二別館(南棟)",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東洋建設",
+     "source_url": "https://www.toyo-const.co.jp/construction/const-result/",
+     "note": "参議院第二別館／竣工2010年／新築（ページに工事種別の明記なし）／一覧ページのみ（物件名・所在）"
+    }
+   ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 佐藤工業の実績「参議院第二別館増築建築工事」（https://www.satokogyo.co.jp/works/detail.php?id=460）。施工:佐藤工業 発注:建設大臣官房官庁営繕部。"
   },
   "way/1238016167": {
@@ -118332,7 +118349,7 @@
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「日本橋一丁目ビルディング」（https://www.shimz.co.jp/works/jp_off_200401_N1.html）。施工:清水建設。"
   },
   "way/211461337": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "富士通ソリューションスクエア",
    "relations": [
@@ -118342,7 +118359,8 @@
      "source_url": "https://www.shimz.co.jp/works/jp_off_200310_FSS.html",
      "note": "富士通ソリューションスクエア／竣工2003年10月／新築（ページに工事種別の明記なし）／設計:富士通一級建築士事務所、山下設計／規模:S造 8F"
     }
-   ]
+   ],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 錢高組の実績「富士通ソリューションスクエア」（https://www.zenitaka.co.jp/works/achievements/05-14.html）。施工:錢高組 発注:富士通。"
   },
   "way/109878816": {
    "checked_at": "2026-11-17",
@@ -122917,13 +122935,19 @@
    "relations": []
   },
   "way/664093741": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor",
     "developer"
    ],
    "name": "アシックスジャパン本社ビル",
-   "relations": []
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大本組",
+     "source_url": "https://www.ohmoto.co.jp/works/office01.html",
+     "note": "アシックスジャパン本社ビル／新築（ページに工事種別の明記なし）／規模:S造"
+    }
+   ]
   },
   "way/421209546": {
    "checked_at": "2026-11-17",
@@ -125282,7 +125306,7 @@
    ]
   },
   "way/198994415": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "イオンモール伊丹昆陽",
    "relations": [
@@ -125291,6 +125315,12 @@
      "company": "イオンリート投資法人",
      "source_url": "https://www.aeon-jreit.co.jp/file/ir_library_term-f57a297e3aaeaee00c6935f97eea245108e5894c.pdf",
      "note": "物件名「イオンモール伊丹昆陽」。イオンリート投資法人の開示「有価証券報告書（2026-01-31時点）」（2026-01-31）の所有者欄。有価証券報告書（2026-01-31時点）の保有物件一覧に記載（2026-01-31時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（兵庫県伊丹市）の位置から1693m。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大本組",
+     "source_url": "https://www.ohmoto.co.jp/works/commerce02.html",
+     "note": "イオンモール伊丹昆陽／新築（ページに工事種別の明記なし）／規模:S造"
     }
    ]
   },
@@ -127422,7 +127452,8 @@
      "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/094/16.1-10-029r4kei.pdf",
      "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「ドコモ名古屋ビル」（愛知県名古屋市東区泉一丁目13番23号）・建築物の主たる用途 その他・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）・資料上の名称「株式会社NTTドコモ」"
     }
-   ]
+   ],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 矢作建設工業の実績「NTTドコモ名古屋ビル」（https://www.yahagi.co.jp/works/architecture/office/ntt.html）。施工:矢作建設工業 発注:エヌ・ティ・ティ東海移動通信網。"
   },
   "way/262487522": {
    "checked_at": "2026-11-19",
@@ -163717,7 +163748,8 @@
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02489keikakusyo.pdf",
      "note": "未確認（名前の一部一致・指摘で直します）。東京都 地球温暖化対策計画書（2025年度）・事業所「MIYASHITA PARK(North)」（東京都渋谷区神宮前六丁目20番10号）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・未確認（地図との対応は、所在地から70m以内で名前の一部「miyashitapark」が一致したことによる）"
     }
-   ]
+   ],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 竹中工務店の実績「MIYASHITA PARK」（https://www.takenaka.co.jp/majorworks/21806182020.html）。施工:竹中工務店。"
   },
   "way/182802989": {
    "checked_at": "2026-11-19",
@@ -165251,6 +165283,385 @@
      "note": "未確認（名前の一部一致・指摘で直します）。岡山県 温室効果ガス排出削減計画（県内の主な工場等）（2025年度）・事業所「マルナカ高屋店」（岡山県岡山市中区高屋36-1）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・未確認（地図との対応は、所在地から70m以内で名前の一部「マルナカ」が一致したことによる）・資料上の名称「株式会社フジ」"
     }
    ]
+  },
+  "way/176306967": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ザ・ガーデンオリエンタル・大阪",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "飛島建設",
+     "source_url": "https://www.tobishima.co.jp/result/detail/20210928132834.html",
+     "note": "ザ・ガーデンオリエンタル・大阪 (バンケット棟・ミュージックホール棟・待合棟) (大阪府)／新築（ページに工事種別の明記なし）／規模:S造"
+    },
+    {
+     "role": "developer",
+     "company": "Plan・Do・See",
+     "source_url": "https://www.tobishima.co.jp/result/detail/20210928132834.html",
+     "note": "建築主（発注者）／ザ・ガーデンオリエンタル・大阪 (バンケット棟・ミュージックホール棟・待合棟) (大阪府)／新築（ページに工事種別の明記なし）／規模:S造"
+    }
+   ],
+   "memo": "[ゼネコン実績・改修工事] 飛島建設が改修工事を担当（ザ・ガーデンオリエンタル・大阪 (本館改修ほか) (大阪府)、https://www.tobishima.co.jp/result/detail/20210928133543.html）。新築の施工会社ではない。発注:Plan・Do・See。"
+  },
+  "way/749973357": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "岡山県医師会館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大本組",
+     "source_url": "https://www.ohmoto.co.jp/works/office08.html",
+     "note": "岡山県医師会館／新築（ページに工事種別の明記なし）／規模:S造"
+    }
+   ]
+  },
+  "way/314565707": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "UNIQLO PARK",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大本組",
+     "source_url": "https://www.ohmoto.co.jp/works/commerce09.html",
+     "note": "UNIQLO PARK／新築（ページに工事種別の明記なし）／規模:Ｓ造"
+    }
+   ]
+  },
+  "way/588155019": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "高崎オーパ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大本組",
+     "source_url": "https://www.ohmoto.co.jp/works/commerce07.html",
+     "note": "高崎オーパ／新築（ページに工事種別の明記なし）／規模:Ｓ造"
+    }
+   ]
+  },
+  "way/683918986": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "イオンモール常滑",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大本組",
+     "source_url": "https://www.ohmoto.co.jp/works/commerce06.html",
+     "note": "イオンモール常滑／新築（ページに工事種別の明記なし）／規模:Ｓ造"
+    }
+   ]
+  },
+  "way/695894963": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "イオンモール幕張新都心",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大本組",
+     "source_url": "https://www.ohmoto.co.jp/works/commerce04.html",
+     "note": "イオンモール幕張新都心／新築（ページに工事種別の明記なし）／規模:S造"
+    }
+   ]
+  },
+  "way/1308552576": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "名鉄バス 名古屋中央営業所",
+   "relations": [],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 矢作建設工業の実績「名鉄バス 名古屋中央営業所」（https://www.yahagi.co.jp/works/architecture/office/post_117.html）。施工:矢作建設工業 発注:名鉄バス。"
+  },
+  "way/1557829535": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ひまわりネットワーク 北館",
+   "relations": [],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 矢作建設工業の実績「ひまわりネットワーク 北館」（https://www.yahagi.co.jp/works/architecture/office/post_36.html）。施工:矢作建設工業 発注:ひまわりネットワーク。"
+  },
+  "way/890948922": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "豊田信用金庫 本店",
+   "relations": [],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 矢作建設工業の実績「豊田信用金庫 本店」（https://www.yahagi.co.jp/works/architecture/office/post_32.html）。施工:矢作建設工業 発注:豊田信用金庫。"
+  },
+  "way/199760766": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アルティメイトタワー栄Ⅴ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "矢作建設工業",
+     "source_url": "https://www.yahagi.co.jp/works/architecture/office/post_30.html",
+     "note": "アルティメイトタワー栄Ⅴ／新築（ページに工事種別の明記なし）／規模:鉄骨造 階数：11階 延面積：4,758 ㎡"
+    },
+    {
+     "role": "developer",
+     "company": "矢作地所",
+     "source_url": "https://www.yahagi.co.jp/works/architecture/office/post_30.html",
+     "note": "建築主（発注者）／アルティメイトタワー栄Ⅴ／新築（ページに工事種別の明記なし）／規模:鉄骨造 階数：11階 延面積：4,758 ㎡"
+    }
+   ]
+  },
+  "way/233612736": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "SWING MALL",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "矢作建設工業",
+     "source_url": "https://www.yahagi.co.jp/works/architecture/hotel/swing_mall.html",
+     "note": "SWING MALL／新築（ページに工事種別の明記なし）／規模:鉄骨造 階数：3階 延面積：2,988 ㎡"
+    },
+    {
+     "role": "developer",
+     "company": "名古屋鉄道",
+     "source_url": "https://www.yahagi.co.jp/works/architecture/hotel/swing_mall.html",
+     "note": "建築主（発注者）／SWING MALL／新築（ページに工事種別の明記なし）／規模:鉄骨造 階数：3階 延面積：2,988 ㎡"
+    }
+   ]
+  },
+  "way/388029814": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アピタ岩倉店",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "矢作建設工業",
+     "source_url": "https://www.yahagi.co.jp/works/architecture/hotel/post_22.html",
+     "note": "アピタ岩倉店／新築（ページに工事種別の明記なし）／規模:鉄骨造 階数：3階 延面積：37,676 ㎡"
+    },
+    {
+     "role": "developer",
+     "company": "ユニー",
+     "source_url": "https://www.yahagi.co.jp/works/architecture/hotel/post_22.html",
+     "note": "建築主（発注者）／アピタ岩倉店／新築（ページに工事種別の明記なし）／規模:鉄骨造 階数：3階 延面積：37,676 ㎡"
+    }
+   ]
+  },
+  "way/679205019": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "PMO秋葉原III",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大末建設",
+     "source_url": "https://www.daisue.co.jp/works/office/pmo%e7%a7%8b%e8%91%89%e5%8e%9f%e2%85%b2.html",
+     "note": "PMO秋葉原Ⅲ／竣工2024年8月／新築（ページに工事種別の明記なし）"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.daisue.co.jp/works/office/pmo%e7%a7%8b%e8%91%89%e5%8e%9f%e2%85%b2.html",
+     "note": "建築主（発注者）／PMO秋葉原Ⅲ／竣工2024年8月／新築（ページに工事種別の明記なし）"
+    }
+   ]
+  },
+  "way/1162686030": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "名駅太閤通口ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大末建設",
+     "source_url": "https://www.daisue.co.jp/works/office/%e5%90%8d%e9%a7%85%e5%a4%aa%e9%96%a4%e9%80%9a%e5%8f%a3%e3%83%93%e3%83%ab.html",
+     "note": "名駅太閤通口ビル／竣工2021年7月／新築（ページに工事種別の明記なし）"
+    },
+    {
+     "role": "developer",
+     "company": "東海旅客鉄道",
+     "source_url": "https://www.daisue.co.jp/works/office/%e5%90%8d%e9%a7%85%e5%a4%aa%e9%96%a4%e9%80%9a%e5%8f%a3%e3%83%93%e3%83%ab.html",
+     "note": "建築主（発注者）／名駅太閤通口ビル／竣工2021年7月／新築（ページに工事種別の明記なし）"
+    },
+    {
+     "role": "developer",
+     "company": "ジェイアール東海不動産",
+     "source_url": "https://www.daisue.co.jp/works/office/%e5%90%8d%e9%a7%85%e5%a4%aa%e9%96%a4%e9%80%9a%e5%8f%a3%e3%83%93%e3%83%ab.html",
+     "note": "建築主（発注者）／名駅太閤通口ビル／竣工2021年7月／新築（ページに工事種別の明記なし）"
+    }
+   ]
+  },
+  "way/289397243": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "新大阪テラサキ第3ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大末建設",
+     "source_url": "https://www.daisue.co.jp/works/office/%e6%96%b0%e5%a4%a7%e9%98%aa%e3%83%86%e3%83%a9%e3%82%b5%e3%82%ad%e7%ac%ac%ef%bc%93%e3%83%93%e3%83%ab.html",
+     "note": "新大阪テラサキ第３ビル／竣工2008年4月／新築（ページに工事種別の明記なし）"
+    },
+    {
+     "role": "developer",
+     "company": "寺崎興発",
+     "source_url": "https://www.daisue.co.jp/works/office/%e6%96%b0%e5%a4%a7%e9%98%aa%e3%83%86%e3%83%a9%e3%82%b5%e3%82%ad%e7%ac%ac%ef%bc%93%e3%83%93%e3%83%ab.html",
+     "note": "建築主（発注者）／新大阪テラサキ第３ビル／竣工2008年4月／新築（ページに工事種別の明記なし）"
+    }
+   ]
+  },
+  "way/820391327": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "阪急オアシスくまた店",
+   "relations": [],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 大末建設の実績「阪急オアシスくまた店」（https://www.daisue.co.jp/works/commercialfacilities/%e9%98%aa%e6%80%a5%e3%82%aa%e3%82%a2%e3%82%b7%e3%82%b9%e3%81%8f%e3%81%be%e3%81%9f%e5%ba%97.html）。施工:大末建設 発注:阪食。"
+  },
+  "way/275638697": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "新大阪センイシティー新ビル",
+   "relations": [],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 大末建設の実績「新大阪センイシティー新ビル」（https://www.daisue.co.jp/works/commercialfacilities/%e6%96%b0%e5%a4%a7%e9%98%aa%e3%82%bb%e3%83%b3%e3%82%a4%e3%82%b7%e3%83%86%e3%82%a3%e3%83%bc%e6%96%b0%e3%83%93%e3%83%ab.html）。施工:大末建設 発注:協同組合新大阪センイシティ。"
+  },
+  "way/187653551": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グランド東京渋谷ビル",
+   "relations": [],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 大豊建設の実績「グランド東京渋谷ビル」（https://www.daiho.co.jp/case/2049/）。施工:大豊建設 発注:グランド東京。"
+  },
+  "way/297865734": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "MIMARU東京 八丁堀",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大豊建設",
+     "source_url": "https://www.daiho.co.jp/case/2045/",
+     "note": "MIMARU東京八丁堀／新築（ページに工事種別の明記なし）"
+    },
+    {
+     "role": "developer",
+     "company": "コスモスイニシア",
+     "source_url": "https://www.daiho.co.jp/case/2045/",
+     "note": "建築主（発注者）／MIMARU東京八丁堀／新築（ページに工事種別の明記なし）"
+    }
+   ]
+  },
+  "way/218056007": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "さわやか信用金庫",
+   "relations": [],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 東洋建設の実績「さわやか信用金庫羽田支店」（https://www.toyo-const.co.jp/construction/const-result/）。施工:東洋建設。"
+  },
+  "way/260879403": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "函館税務署",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東洋建設",
+     "source_url": "https://www.toyo-const.co.jp/construction/const-result/",
+     "note": "函館税務署／竣工2003年／新築（ページに工事種別の明記なし）／一覧ページのみ（物件名・所在）"
+    }
+   ]
+  },
+  "way/149124414": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "台場フロンティアビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東洋建設",
+     "source_url": "https://www.toyo-const.co.jp/construction/const-result/",
+     "note": "台場フロンティアビル／竣工1995年／新築（ページに工事種別の明記なし）／一覧ページのみ（物件名・所在）"
+    }
+   ]
+  },
+  "way/620883126": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "四日市港ポートビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東洋建設",
+     "source_url": "https://www.toyo-const.co.jp/construction/const-result/",
+     "note": "四日市港ポートビル／竣工1999年／新築（ページに工事種別の明記なし）／一覧ページのみ（物件名・所在）"
+    }
+   ]
+  },
+  "way/741243091": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "紀の川市役所",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東洋建設",
+     "source_url": "https://www.toyo-const.co.jp/construction/const-result/",
+     "note": "紀の川市新庁舎／竣工2013年／新築（ページに工事種別の明記なし）／一覧ページのみ（物件名・所在）"
+    }
+   ]
+  },
+  "way/140349462": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ヒロビル",
+   "relations": [],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 東洋建設の実績「カネヒロビル」（https://www.toyo-const.co.jp/construction/const-result/）。施工:東洋建設。"
+  },
+  "way/171215964": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "オリックス水道橋ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東洋建設",
+     "source_url": "https://www.toyo-const.co.jp/construction/const-result/",
+     "note": "オリックス水道橋ビル／竣工2005年／新築（ページに工事種別の明記なし）／一覧ページのみ（物件名・所在）"
+    }
+   ]
+  },
+  "way/32531899": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ヨークベニマル瀬上店",
+   "relations": [],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 佐藤工業（福島）の実績「ヨークベニマル瀬上店」（https://sato-kogyo.co.jp/works/%e3%83%a8%e3%83%bc%e3%82%af%e3%83%99%e3%83%8b%e3%83%9e%e3%83%ab%e7%80%ac%e4%b8%8a%e5%ba%97/）。施工:佐藤工業（福島）。"
+  },
+  "way/265752858": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "近江鉄道ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西武建設",
+     "source_url": "https://www.seibu-const.co.jp/works/works0055.html",
+     "note": "（仮称）近江鉄道ビル新築工事／竣工2010年／新築工事"
+    }
+   ]
+  },
+  "way/446100770": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "建築 新潟県司法書士会館",
+   "relations": [],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 加賀田組の実績「建築 新潟県司法書士会館」（https://www.kagata.co.jp/works/detail/id/22）。施工:加賀田組 発注:新潟県司法書士会。"
+  },
+  "way/955189812": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "建築 ビバモール東松山店",
+   "relations": [],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 加賀田組の実績「建築 ビバモール東松山店」（https://www.kagata.co.jp/works/detail/id/127）。施工:加賀田組 発注:芙蓉総合リース。"
   }
  }
 }
