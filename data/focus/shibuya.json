@@ -1,12 +1,12 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-19T17:18:44.645Z",
+ "measured_at": "2026-11-19T17:20:36.186Z",
  "all": {
   "buildings": 1742,
-  "any": 172,
-  "operator_or_owner": 157,
+  "any": 174,
+  "operator_or_owner": 159,
   "general_contractor": 115,
-  "checked_unknown": 97
+  "checked_unknown": 96
  },
  "major": {
   "buildings": 316,
@@ -6091,9 +6091,14 @@
    "major": false,
    "lng": 139.69633877277374,
    "lat": 35.661192819588194,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "東急百貨店",
+     "東急"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-16）。東京都 地球温暖化対策計画書（2023年度）の事業所「株式会社 東急百貨店 本店・bunkamura」（東京都渋谷区道玄坂二丁目24番1号）の所在地のすぐ近く。提出事業者：東急百貨店・東急。名前で同じ建物と確かめられないため関係には入れていない。出典 https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00744keikakusyo.pdf"
+   "note": "調査済み（2026-11-19）。東京都 地球温暖化対策計画書（2023年度）の事業所「株式会社 東急百貨店 本店・bunkamura」（東京都渋谷区道玄坂二丁目24番1号）の所在地のすぐ近く。提出事業者：東急百貨店・東急。名前で同じ建物と確かめられないため関係には入れていない。出典 https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00744keikakusyo.pdf"
   },
   {
    "cid": "way/138385454",
@@ -6481,10 +6486,14 @@
     ],
     "owner": [
      "ヒューリック"
+    ],
+    "operator": [
+     "パルコ",
+     "ヒューリック"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「ヒューリック 渋谷公園通りビル」（https://www.shimz.co.jp/works/jp_com_201712_hulicshibuya.html）。施工:清水建設 発注:ヒューリック。"
+   "note": "調査済み（2026-11-19）。[ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「ヒューリック 渋谷公園通りビル」（https://www.shimz.co.jp/works/jp_com_201712_hulicshibuya.html）。施工:清水建設 発注:ヒューリック。"
   },
   {
    "cid": "way/138557629",
@@ -8017,7 +8026,8 @@
     "operator": [
      "東京地下鉄",
      "東急",
-     "京王電鉄"
+     "京王電鉄",
+     "渋谷熱供給"
     ],
     "developer": [
      "帝都高速度交通営団",
@@ -8455,7 +8465,12 @@
    "major": false,
    "lng": 139.70170855522156,
    "lat": 35.66179864527978,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "三井不動産",
+     "渋谷区"
+    ]
+   },
    "share": null,
    "note": null
   },

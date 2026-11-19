@@ -1,19 +1,19 @@
 {
  "area": "品川駅周辺（半径1km：港南・高輪）",
- "measured_at": "2026-11-19T17:18:49.238Z",
+ "measured_at": "2026-11-19T17:20:41.058Z",
  "all": {
   "buildings": 507,
-  "any": 90,
-  "operator_or_owner": 87,
+  "any": 91,
+  "operator_or_owner": 88,
   "general_contractor": 54,
-  "checked_unknown": 23
+  "checked_unknown": 22
  },
  "major": {
   "buildings": 90,
-  "any": 61,
-  "operator_or_owner": 59,
+  "any": 62,
+  "operator_or_owner": 60,
   "general_contractor": 49,
-  "checked_unknown": 14
+  "checked_unknown": 13
  },
  "rows": [
   {
@@ -956,9 +956,13 @@
    "major": true,
    "lng": 139.73944187164307,
    "lat": 35.62499184405533,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "京王電鉄"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-16）。東京都 地球温暖化対策計画書（2025年度）の事業所「京王品川ビル」（東京都港区港南二丁目17番1号）の所在地のすぐ近く。提出事業者：京王電鉄・電通総研。名前で同じ建物と確かめられないため関係には入れていない。出典 https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00263keikakusyo.pdf"
+   "note": "調査済み（2026-11-19）。東京都 地球温暖化対策計画書（2025年度）の事業所「京王品川ビル」（東京都港区港南二丁目17番1号）の所在地のすぐ近く。提出事業者：京王電鉄・電通総研。名前で同じ建物と確かめられないため関係には入れていない。出典 https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00263keikakusyo.pdf"
   },
   {
    "cid": "way/157321185",
@@ -3214,11 +3218,12 @@
      "戸田建設"
     ],
     "operator": [
-     "森トラスト"
+     "森トラスト",
+     "小林"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-17）：所有・施工・開発は公開資料で確認できず"
+   "note": "調査済み（2026-11-19）：所有・施工・開発は公開資料で確認できず"
   },
   {
    "cid": "way/215700230",
