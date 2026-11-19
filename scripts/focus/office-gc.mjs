@@ -11,10 +11,10 @@
  *   robots.txt で禁止されたパスは読まない（2026-11-16 確認。各社とも実績ページは禁止されていない）。
  *   利用規約は「コンテンツの複製・転載の禁止」で、自動取得そのものの禁止は無い。本文や写真は保存・転載せず、
  *   事実（物件名・施工会社・発注者・竣工年）と出典URLだけを使う。
- * 中間ファイル: %TEMP%\office-gc\（cache=取得したページ、works.json=実績の一覧、status.json=進み具合、unmatched.json=対応できなかった実績）
+ * 中間ファイル: ..\re-corp-map-work\office-gc\（cache\<ホスト名>=会社ごとに取得したページ、works.json=実績の一覧、status.json=進み具合、unmatched.json=対応できなかった実績）
  * 出力: data/focus/pending/office-gc2.json（環境変数 OFFICE_GC_OUT で変更可。scripts/focus/merge-research.mjs で research.json に合流できる形。自動では合流しない）
  *   前回分（data/focus/pending/office-gc.json）と research.json に既にある関係・同じ出典URLのメモは出さない。
- *   前回分のうち今回の判定で改修・竣工年不一致になったものは %TEMP%\office-gc\suspects.json に書く
+ *   前回分のうち今回の判定で改修・竣工年不一致になったものは ..\re-corp-map-work\office-gc\suspects.json に書く
  * 2026-11-17 追加: 商業施設・複合ビルの分類も取る（ホテル・住宅・物流は外す）。東亜建設工業・五洋建設・松井建設・佐藤工業を追加。
  *   工事種別は題名に加えて「概要」「工事種別」などの欄も見る。種別の明記がなく建物の竣工年（research.json）と4年以上ずれるものはメモ止まり。
  *   名前で見つからないものは、番地まである所在地の70m以内の建物を名前の一部一致で拾う（棟名が違うものは除く）
@@ -26,15 +26,19 @@
  *  - 名前が一致したものだけ relations に入れる。名前の一部だけ一致など確かめきれないものは memo に残す
  *  - 増築・改修・内装・耐震などの工事は新築の施工会社として扱わず、memo に工事の種類を書く
  */
-import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync, copyFileSync, utimesSync } from "node:fs";
 import { join, resolve, dirname } from "node:path";
 import { createHash } from "node:crypto";
 
 const [modeArg = "all", onlyArg] = process.argv.slice(2);
 const ONLY = onlyArg ? new Set(onlyArg.split(",")) : null;
 const ROOT = join(import.meta.dirname, "..", "..");
-const TMP = join(process.env.TEMP ?? "/tmp", "office-gc");
+// 取得したページと中間ファイルは、一時フォルダではなく消えない作業フォルダに置く（2026-11-20 ユーザー指示「会社ごとにページ保持」）
+//   既定 ../re-corp-map-work/office-gc/（OFFICE_GC_DIR で変更可）。ページは cache/<サイトのホスト名>/<URLのsha1>.html（＝会社ごと）
+//   以前の一時フォルダ（%TEMP%\office-gc\cache）にあるページは、見つかったら新しい場所へ写して使う
+const TMP = resolve(process.env.OFFICE_GC_DIR ?? join(ROOT, "..", "re-corp-map-work", "office-gc"));
 const CACHE = join(TMP, "cache");
+const OLD_CACHE = join(process.env.TEMP ?? "/tmp", "office-gc", "cache");
 mkdirSync(CACHE, { recursive: true });
 const UA = "re-corp-map-research/0.1";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -50,8 +54,12 @@ const WAIT = { "www.takenaka.co.jp": 10_000, "msearch.gsi.go.jp": 1_000, "mrever
 const MAX_AGE_MS = Number(process.env.RCM_CACHE_MAX_AGE_DAYS) > 0 ? Number(process.env.RCM_CACHE_MAX_AGE_DAYS) * 86_400_000 : null;
 const STABLE_HOSTS = /(^|\.)gsi\.go\.jp$/;
 async function get(url, { detail = false } = {}) {
-  const f = join(CACHE, createHash("sha1").update(url).digest("hex") + ".html");
   const host0 = new URL(url).host;
+  const name = createHash("sha1").update(url).digest("hex") + ".html";
+  mkdirSync(join(CACHE, host0), { recursive: true });
+  const f = join(CACHE, host0, name);
+  const old = join(OLD_CACHE, name);
+  if (!existsSync(f) && existsSync(old)) { copyFileSync(old, f); utimesSync(f, statSync(old).atime, statSync(old).mtime); }
   const expired = MAX_AGE_MS && !detail && !STABLE_HOSTS.test(host0) && existsSync(f) && Date.now() - statSync(f).mtimeMs > MAX_AGE_MS;
   if (existsSync(f) && !expired) return readFileSync(f, "utf8");
   const host = new URL(url).host;
@@ -104,6 +112,7 @@ const LABELS = {
   period: /^(工期)$/,
   scale: /^(工事概要|構造・規模|構造／規模|構造\/規模|規模|階数|構造|構造・階数)$/,
   use: /^(用途|施設用途|主要用途|建物用途)$/,
+  pname: /^(名称|物件名|建物名|施設名|工事名称)$/,
   kind: /^(概要|工事概要|工事種別|工事内容|工事区分|種別|工種|工事名|工事件名)$/,
 };
 function fields(html) {
@@ -353,6 +362,44 @@ const GC = {
       return { total: null, items: dedupe(items) };
     },
   },
+  // ---- 2026-11-20 追加（中堅）: 用途の分類ページ → 詳細ページ。ページ送りは「/page/N/」をたどる ----
+  ...Object.fromEntries([
+    ["yahagi", "矢作建設工業", [["https://www.yahagi.co.jp/works/architecture/office/", "オフィス"], ["https://www.yahagi.co.jp/works/architecture/hotel/", "商業施設・ホテル"]], /\/works\/architecture\/(?:office|hotel)\/[^"\/]+\.html$/],
+    ["ohmoto", "大本組", [["https://www.ohmoto.co.jp/works/use-office/", "オフィス"], ["https://www.ohmoto.co.jp/works/use-commercial/", "商業施設"]], /\/works\/(?:office|commerce|commercial)\d*\.html$/],
+    ["daisue", "大末建設", [["https://www.daisue.co.jp/works/office/", "庁舎・オフィス"], ["https://www.daisue.co.jp/works/commercialfacilities/", "商業施設"]], /\/works\/(?:office|commercialfacilities)\/[^"\/]+\.html$/],
+    ["daiho", "大豊建設", [["https://www.daiho.co.jp/case/category/office/", "事務所・庁舎"], ["https://www.daiho.co.jp/case/category/commercial-store/", "店舗・商業施設"]], /\/case\/\d+\/$/],
+  ].map(([key, name, cats, link]) => [key, { name, async list() {
+    const items = [];
+    for (const [start, use] of cats) {
+      const seenPages = new Set();
+      const queue = [start];
+      while (queue.length && seenPages.size < 30) {
+        const u = queue.shift();
+        if (seenPages.has(u)) continue;
+        seenPages.add(u);
+        const h = await get(u);
+        for (const m of h.matchAll(/<a[^>]+href="([^"#]+)"[^>]*>([\s\S]*?)<\/a>/g)) {
+          let href; try { href = new URL(m[1], u).href; } catch { continue; }
+          if (link.test(decodeURI(new URL(href).pathname))) items.push({ title: lines(m[2]).filter((s) => s.length > 1 && !/^(詳細|詳しく|MORE|more|READ)/.test(s))[0] ?? "", url: href, pref: undefined, use });
+          else if (/\/page\/\d+\/?$/.test(href) && href.startsWith(start)) queue.push(href);
+        }
+      }
+    }
+    // 一覧のリンク文字が画像だけのときは、詳細ページの見出しを使う（fetch 側の it.title || f.title）
+    return { total: null, items: dedupe(items) };
+  } }]),
+  ),
+  toyo: {
+    name: "東洋建設",
+    async list() {
+      // 建築工事の実績は1ページの一覧だけ（物件名・用途・所在地の都道府県・竣工年）。出典は一覧ページ
+      const url = "https://www.toyo-const.co.jp/construction/const-result/";
+      const h = await get(url);
+      const all = [...h.matchAll(/record-category-name">\s*<span>\s*([^<]*?)\s*<\/span>[\s\S]*?record-condition">\s*所在地：([^\s<]*)\s*竣工年：(\d{4})年[\s\S]*?record-name">([^<]*)</g)];
+      const items = all.filter((m) => /事務所|庁舎|オフィス|商業|店舗/.test(m[1])).map((m) => ({ title: txt(m[4]), url, pref: prefOf(m[2]) ?? undefined, loc: m[2], use: m[1], year: m[3] + "年", noDetail: true }));
+      return { total: all.length, items };
+    },
+  },
   // ---- 2026-11-17 追加 ----
   toa: {
     name: "東亜建設工業",
@@ -509,7 +556,7 @@ async function fetchAll() {
         if (!builders.includes(company)) builders = [company, ...builders];
         for (const p of jv.partners) if (!builders.includes(p)) builders.push(p);
         builders = builders.filter((b) => b === company || (/(建設|組|工務店|工業|土木|ハザマ|フジタ)$/.test(b) && !/設計/.test(b)));
-        out.push({ gc: k, company, title: it.title || f.title, url: it.url, pref, loc, year: (f.done && /\d/.test(f.done) ? f.done : null) ?? it.year ?? f.text.match(/^(\d{4}) [^\s\d]{2,10}$/m)?.[1] ?? "", period: f.period, use: f.use ?? it.use, scale: f.scale ?? "", design: f.design ?? "", kind: f.kind ?? "", clients, builders, jv: jv.flag ? (jv.partners.length ? "JV（構成社はページ記載）" : "JV（構成社はページに記載なし）") : "", type: workType(it.title, f, it.tag), listOnly: !!it.noDetail });
+        out.push({ gc: k, company, title: (it.title && !/^(名称|物件名|建物名|施設名)$/.test(it.title) ? it.title : f.pname || f.title), url: it.url, pref, loc, year: (f.done && /\d/.test(f.done) ? f.done : null) ?? it.year ?? f.text.match(/^(\d{4}) [^\s\d]{2,10}$/m)?.[1] ?? "", period: f.period, use: f.use ?? it.use, scale: f.scale ?? "", design: f.design ?? "", kind: f.kind ?? "", clients, builders, jv: jv.flag ? (jv.partners.length ? "JV（構成社はページ記載）" : "JV（構成社はページに記載なし）") : "", type: workType(it.title, f, it.tag), listOnly: !!it.noDetail });
       }
       works[k] = { name: g.name, company, total: L.total ?? null, totalNote: L.totalNote, officeAll: L.officeAll ?? L.items.length, kanto: out.length, items: out };
       status[k].stage = "done";
