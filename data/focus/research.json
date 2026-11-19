@@ -15193,12 +15193,25 @@
    ]
   },
   "way/1238765955": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-19",
    "unknown": [
     "general_contractor"
    ],
    "name": "目黒MARCレジデンスタワー",
-   "relations": [],
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://www.jreast.co.jp/press/2022/20220721_ho01.pdf",
+     "note": "JV 2022年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "JR東日本都市開発",
+     "source_url": "https://www.jreast.co.jp/press/2022/20220721_ho01.pdf",
+     "note": "JV 2022年竣工"
+    }
+   ],
    "memo": "「目黒MARCレジデンスタワー 施工会社」で検索。同じ街区の分譲棟プラウドタワー目黒MARCは竹中工務店だが、賃貸棟（本棟）の施工は確認できず"
   },
   "way/576016605": {
@@ -15228,9 +15241,10 @@
    "memo": "「グリーンプリズムタワー 施工会社」で検索したが確認できず"
   },
   "way/1572448202": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer"
    ],
    "name": "ベルタワー",
    "relations": [],
@@ -18304,8 +18318,10 @@
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 鹿島建設の実績「ThinkPark Tower」（https://www.kajima.co.jp/project/detail/200708thi.html）。施工:鹿島建設 発注:明電舎・世界貿易センタービルディング。"
   },
   "way/380070697": {
-   "checked_at": "2026-11-11",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
    "name": "タワーコート北品川",
    "relations": [
     {
@@ -82522,7 +82538,7 @@
    ]
   },
   "way/804571704": {
-   "checked_at": "2026-11-15",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "レジデントプレイス西葛西",
    "relations": [
@@ -82537,6 +82553,30 @@
      "company": "大和ライフネクスト",
      "source_url": "https://t23m-navi.jp/indexes/d/4190525",
      "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0027727/",
+     "note": "JV 共同分譲 2015年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "スターツディベロップメント",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0027727/",
+     "note": "JV 共同分譲 2015年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "サンケイビル",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0027727/",
+     "note": "JV 共同分譲 2015年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0027727/",
+     "note": "JV 共同分譲 2015年竣工"
     }
    ]
   },
@@ -100976,8 +101016,10 @@
    ]
   },
   "way/102519005": {
-   "checked_at": "2026-11-16",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
    "name": "豊洲IHIビル",
    "relations": [
     {
@@ -103832,7 +103874,7 @@
    ]
   },
   "way/1290592795": {
-   "checked_at": "2026-11-16",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "芝浦工業大学 豊洲キャンパス 本部棟",
    "relations": [
@@ -103841,12 +103883,26 @@
      "company": "学校法人 芝浦工業大学",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01142keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「芝浦工業大学 豊洲キャンパス」（東京都江東区豊洲三丁目7番5号）・主たる用途 教育・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://jp.toto.com/com-et/jirei/2394/pdf/2394.pdf",
+     "note": "2022年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "芝浦工業大学",
+     "source_url": "https://jp.toto.com/com-et/jirei/2394/pdf/2394.pdf",
+     "note": "発注者(学校法人) 2022年竣工"
     }
    ]
   },
   "way/22823727": {
-   "checked_at": "2026-11-16",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
    "name": "アーバンドック ららぽーと豊洲",
    "relations": [
     {
@@ -123756,6 +123812,82 @@
      "note": "物件名「イオンモール千葉ニュータウン」。イオンリート投資法人の開示「有価証券報告書（2026-01-31時点）」（2026-01-31）の所有者欄。有価証券報告書（2026-01-31時点）の保有物件一覧に記載（2026-01-31時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（千葉県印西市）の位置から4515m。"
     }
    ]
+  },
+  "way/849754053": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "プライマル品川大森海岸",
+   "relations": []
+  },
+  "relation/10303252": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "東京ファッションタウンビル",
+   "relations": []
+  },
+  "way/149833575": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "東京国際交流館 A棟",
+   "relations": []
+  },
+  "way/172655308": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "富士ソフトビル",
+   "relations": []
+  },
+  "way/129219182": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "NECソリューションイノベータ本社",
+   "relations": []
+  },
+  "way/1568002293": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "新木場タワー",
+   "relations": []
+  },
+  "way/1225223150": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "シティテラス金町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.e-mansion.co.jp/bbs/thread/639015/",
+     "note": "分譲時情報"
+    }
+   ]
+  },
+  "way/1033207436": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "FIRSTA Ⅰ",
+   "relations": []
   }
  }
 }
