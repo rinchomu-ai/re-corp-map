@@ -461,6 +461,111 @@ const GC = {
     },
   },
 };
+// ---- 2026-11-20 追加: 実績ページを巡回する汎用の取得（中堅・地方のゼネコン用）----
+// 1) robots.txt を読み、User-agent: * の Disallow と Crawl-delay を守る
+// 2) 入口: start が無ければトップページから「施工実績／実績／作品」などのリンクを探す
+// 3) 入口と同じフォルダの下だけを巡回（最大 maxPages ページ）し、「所在地・竣工・発注者・規模・用途」などの欄が2つ以上ある
+//    ページを実績の詳細ページとみなす。用途がオフィス・商業・庁舎らしいものだけ残す（住宅・工場・物流・病院・学校・土木は外す）
+const robotsCache = {};
+async function robotsOf(host) {
+  if (robotsCache[host]) return robotsCache[host];
+  const t = await get(`https://${host}/robots.txt`);
+  const dis = [];
+  let mine = false, delay = 0;
+  for (const raw of (/user-agent/i.test(t) ? t : "").split(/\r?\n/)) {
+    const l = raw.replace(/#.*/, "").trim();
+    const m = l.match(/^([a-z-]+)\s*:\s*(.*)$/i);
+    if (!m) continue;
+    const [k, v] = [m[1].toLowerCase(), m[2].trim()];
+    if (k === "user-agent") mine = v === "*";
+    else if (mine && k === "disallow" && v) dis.push(v);
+    else if (mine && k === "crawl-delay") delay = Number(v) || 0;
+  }
+  if (delay * 1000 > (WAIT[host] ?? 1500)) WAIT[host] = delay * 1000;
+  return (robotsCache[host] = { dis });
+}
+const allowed = (r, url) => { const p = new URL(url).pathname + new URL(url).search; return !r.dis.some((d) => d === "/" || p.startsWith(d.replace(/\*.*$/, ""))); };
+const USE_OK = /(事務所|オフィス|庁舎|役所|役場|本社|支店|本店|営業所|社屋|会館|銀行|信用金庫|金庫|商業|店舗|ショッピング|モール|百貨店|スーパー|複合|ビル)/;
+const USE_NG = /(マンション|共同住宅|集合住宅|住宅|寮|社宅|工場|倉庫|物流|配送|病院|クリニック|医院|福祉|介護|老人|保育|幼稚園|学校|小学校|中学校|高校|大学|校舎|体育館|ダム|トンネル|橋|道路|下水|上水|河川|護岸|堤防|港湾|造成|鉄道|駅舎|ホテル|旅館|寺|神社|教会|斎場|火葬|浄化|処理場|発電)/;
+function makeCrawler(name, host, { start = null, maxPages = 500, company } = {}) {
+  return {
+    name, company,
+    async list() {
+      const rb = await robotsOf(host);
+      let entry = start;
+      if (!entry) {
+        const top = await get(`https://${host}/`);
+        const cands = [...top.matchAll(/<a[^>]+href="([^"#]+)"[^>]*>([\s\S]{0,120}?)<\/a>/g)].map((m) => { try { return [new URL(m[1], `https://${host}/`).href, m[2].replace(/<[^>]*>/g, "").replace(/\s+/g, "")]; } catch { return null; } })
+          .filter((x) => x && new URL(x[0]).host === host && /(施工実績|工事実績|実績紹介|実績一覧|作品紹介|建築作品|施工例|施工事例|主な実績|^実績$|WORKS|Works|works)/.test(x[1]) && !/(土木|recruit|採用|ir|news)/i.test(x[0] + x[1]));
+        entry = cands.sort((a, b) => (/建築/.test(b[1]) - /建築/.test(a[1])) || a[0].length - b[0].length)[0]?.[0] ?? null;
+      }
+      if (!entry || !allowed(rb, entry)) return { total: null, items: [], note: entry ? "入口が robots.txt で禁止" : "実績ページの入口が見つからない" };
+      const base = new URL(entry);
+      const prefix = base.pathname.replace(/[^/]*$/, "");
+      const seenU = new Set(), queue = [entry], items = [], leaf = new Set();
+      let pages = 0;
+      while (queue.length && pages < maxPages) {
+        const u = queue.shift();
+        if (seenU.has(u)) continue;
+        seenU.add(u);
+        if (!allowed(rb, u)) continue;
+        const h = await get(u);
+        pages++;
+        if (!h) continue;
+        const f = fields(h);
+        const nf = ["loc", "done", "client", "scale", "design", "use", "period"].filter((k) => f[k]).length;
+        // 一覧ページ（「所在地」「竣工」が何件分も並ぶ）は詳細ページではない
+        const many = (f.text.match(/^(所在地|所在|場所|竣工|竣工年|竣工年月|発注者|発注)[：:]?/gm) ?? []).length >= 4;
+        if (u !== entry && nf >= 2 && !many) {
+          const title = (f.pname || txt(h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] ?? "") || txt(h.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? "").split(/[|｜\-–—]/)[0]).trim();
+          const useText = [f.use ?? "", f.kind ?? "", title].join(" ");
+          if ((f.use ? USE_OK.test(f.use) && !USE_NG.test(f.use) : USE_OK.test(useText) && !USE_NG.test(useText))) items.push({ title, url: u, pref: undefined, use: f.use ?? "（用途の記載なし・名前から判断）" });
+          continue; // 詳細ページの先はたどらない
+        }
+        if (leaf.has(u)) continue; // 入口のフォルダの外のページは、詳細ページでなければ先をたどらない
+        for (const m of h.matchAll(/href="([^"#]+)"/g)) {
+          let v; try { v = new URL(ent(m[1]), u); } catch { continue; }
+          if (v.host !== host) continue;
+          if (/\.(jpe?g|png|gif|webp|svg|pdf|zip|css|js|ico|mp4|xlsx?|docx?)$/i.test(v.pathname)) continue;
+          v.hash = "";
+          if ([...v.searchParams.keys()].some((k) => !/^(page|paged|p|pg|cat|category|cat_id|category_id|gallery_type|id|type|post_type|tab|area|year|use)$/.test(k))) continue;
+          if (seenU.has(v.href)) continue;
+          if (v.pathname.startsWith(prefix)) queue.push(v.href);
+          // 一覧から別のフォルダの詳細ページへつながる作り（例: /cat_works/kenchiku/ → /works/○○/）は、その1ページだけ読む
+          else if (/(works?|result|jisseki|case|project|gallery|record|achievement|portfolio|seko|sekou)/i.test(v.pathname) && !/(recruit|saiyo|ir\/|news|company|csr|sustainab|privacy|contact|sitemap)/i.test(v.pathname)) { leaf.add(v.href); queue.push(v.href); }
+        }
+      }
+      return { total: null, totalNote: `巡回 ${pages} ページ（入口 ${entry}）`, items: dedupe(items) };
+    },
+  };
+}
+// 対象（会社名, ホスト[, 入口]）。2026-11-20 時点で robots.txt が自動取得を禁じていないことを巡回時に毎回確認する
+const CRAWL = [
+  ["青木あすなろ建設", "www.aaconst.co.jp", "https://www.aaconst.co.jp/project/pro_build/"],
+  ["南海辰村建設", "www.nantatsu.co.jp", "https://www.nantatsu.co.jp/work/"],
+  ["松村組", "www.matsumura-gumi.co.jp", "https://www.matsumura-gumi.co.jp/gallery/"],
+  ["北野建設", "www.kitano.co.jp", "https://www.kitano.co.jp/works/"],
+  ["若築建設", "www.wakachiku.co.jp", "https://www.wakachiku.co.jp/achievement/"],
+  ["森組", "www.morigumi.co.jp", "https://www.morigumi.co.jp/works/"],
+  ["佐藤工業（福島）", "sato-kogyo.co.jp", "https://sato-kogyo.co.jp/cat_works/kenchiku/"],
+  ...(process.env.OFFICE_GC_EXTRA ? JSON.parse(readFileSync(process.env.OFFICE_GC_EXTRA, "utf8")) : []),
+];
+// 各地の主なゼネコン（入口はトップページから自動で探す。つながらない・入口が無い会社は件数0として報告に出る）
+const CRAWL_MORE = [
+  // 北海道・東北
+  ["伊藤組土建", "www.itogumi.co.jp"], ["岩田地崎建設", "www.iwatachizaki.co.jp"], ["宮坂建設工業", "www.miyasaka.co.jp"], ["萩原建設工業", "www.hagiwara-gr.co.jp"], ["橋本店", "www.hashimototen.co.jp"], ["深松組", "www.fukamatsugumi.co.jp"], ["阿部和工務店", "www.abewa.co.jp"],
+  // 関東・甲信越・北陸
+  ["佐田建設", "www.satakensetsu.co.jp"], ["株木建設", "www.kabuki.co.jp"], ["馬淵建設", "www.mabuchi-kensetsu.co.jp"], ["日本建設", "www.nihonkensetsu.co.jp"], ["大和小田急建設", "www.daiwa-odakyu.co.jp"], ["西武建設", "www.seibu-const.co.jp"], ["京急建設", "www.keikyu-kensetsu.co.jp"], ["相鉄建設", "www.sotetsu-kensetsu.co.jp"],
+  ["福田組", "www.fukudagumi.co.jp"], ["本間組", "www.honmagumi.co.jp"], ["加賀田組", "www.kagata.co.jp"], ["植木組", "www.uekigumi.co.jp"], ["真柄建設", "www.magara.co.jp"], ["豊蔵組", "www.toyokura.co.jp"], ["守谷商会", "www.moriya-shokai.co.jp"],
+  // 東海
+  ["名工建設", "www.meikokensetsu.co.jp"], ["大日本土木", "www.dnc.co.jp"], ["岐建", "www.giken.co.jp"], ["市川工務店", "www.ichikawa-k.co.jp"], ["鈴中工業", "www.suzunaka.co.jp"], ["木内建設", "www.kiuchi.co.jp"],
+  // 近畿
+  ["鍜治田工務店", "www.kajita.co.jp"], ["森本組", "www.morimoto-gumi.co.jp"], ["大林新星和不動産", "www.ohbayashi-shinsei.co.jp"], ["高松建設", "www.takamatsu-const.co.jp"], ["日本国土開発", "www.n-kokudo.co.jp"],
+  // 中国・四国
+  ["増岡組", "www.masuoka.co.jp"], ["鴻治組", "www.kohjigumi.co.jp"], ["砂原組", "www.sunahara.co.jp"], ["荒木組", "www.arakigumi.co.jp"], ["四国建設", "www.shikoku-kensetsu.co.jp"], ["吉田組", "www.yoshidagumi.co.jp"],
+  // 九州・沖縄
+  ["松尾建設", "www.matsuo-const.co.jp"], ["溝江建設", "www.mizoe.co.jp"], ["岩崎建設", "www.iwasaki-k.co.jp"], ["上村建設", "www.uemura-kensetsu.co.jp"], ["國場組", "www.kokuba.co.jp"], ["大米建設", "www.daiyone.co.jp"], ["梅林建設", "www.umebayashi.co.jp"],
+];
 function dedupe(items) {
   const s = new Set();
   return items.filter((x) => (s.has(x.url) ? false : (s.add(x.url), true)));
@@ -509,6 +614,7 @@ function jvInfo(text, self) {
 // ---- 取得 ----
 async function fetchAll() {
   const works = existsSync(join(TMP, "works.json")) ? JSON.parse(readFileSync(join(TMP, "works.json"), "utf8")) : {};
+  for (const [name, host, start, opt] of [...CRAWL, ...CRAWL_MORE]) { const key = "crawl:" + host; if (!GC[key]) GC[key] = makeCrawler(name, host, { start, ...(opt ?? {}) }); }
   const keys = Object.keys(GC).filter((k) => !ONLY || ONLY.has(k));
   await Promise.all(
     keys.map(async (k) => {
