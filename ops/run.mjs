@@ -7,8 +7,8 @@
  *        condo は --pref=神奈川県,埼玉県 / --city=東京都港区 で範囲を絞れる（省略時は東京都と関東6県の全市区町村）
  *   node ops/run.mjs import <取得元> <ファイル>      手元の取得結果（調査セッションの出力など）を点検待ちに入れて点検する
  *   node ops/run.mjs review [点検待ちファイル名]     点検をやり直す（省略時はすべて）
- *   node ops/run.mjs approve <点検待ちファイル名> [--drop=cid,…] [--keep=cid,…] [--no-commit]
- *        点検を通った分を research.json に反映 → 公開データ・未調査一覧を更新 → テスト・ビルド → コミット
+ *   node ops/run.mjs approve <点検待ちファイル名> [--drop=cid,…] [--keep=cid,…] [--no-commit] [--no-push]
+ *        点検を通った分を research.json に反映 → 公開データ・未調査一覧を更新 → テスト・ビルド → コミット → GitHub に送る
  *        保留になった建物は入れない。確かめて問題なければ --keep で入れる。ほかに外したい建物は --drop
  *
  * 決まり（プロジェクトの方針）
@@ -368,7 +368,11 @@ function approve(name, opts) {
       const label = CONFIG[name.split("-")[0]]?.label ?? name;
       const msgFile = join(DIRS.out, "commit-msg.txt");
       writeFileSync(msgFile, `定期更新：${label}の結果を反映（${name.replace(/\.json$/, "")}）\n\n建物 ${Object.keys(add).length}棟・関係 ${n}件。点検で保留にした ${Object.keys(held).length - keep.size}棟は入れていない。\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n`);
-      sh("git", ["commit", "-q", "-F", msgFile]) ? log("  コミットした") : log("  コミットできなかった（変更なし、または git の設定）");
+      if (sh("git", ["commit", "-q", "-F", msgFile])) {
+        log("  コミットした");
+        // GitHub（origin）があれば送る。失敗しても反映そのものは終わっているので止めない（--no-push で送らない）
+        if (!opts["no-push"]) sh("git", ["push", "-q", "origin", "HEAD"]) ? log("  GitHub に送った") : log("  GitHub に送れなかった（ログを見る）");
+      } else log("  コミットできなかった（変更なし、または git の設定）");
     }
     renameSync(join(DIRS.queue, name), join(DIRS.done, name));
     log(`反映 ${name}：完了。公開するときは npm run deploy:pages`);
