@@ -19471,8 +19471,10 @@
    ]
   },
   "way/162947697": {
-   "checked_at": "2026-11-16",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
    "name": "天王洲セントラルタワー",
    "relations": [
     {
@@ -19553,9 +19555,10 @@
    "relations": []
   },
   "way/375047914": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer"
    ],
    "name": "東京ＭＩビル",
    "relations": []
@@ -33894,9 +33897,10 @@
    ]
   },
   "way/434687415": {
-   "checked_at": "2026-11-15",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer"
    ],
    "name": "ロッテシティホテル錦糸町",
    "relations": []
@@ -34550,12 +34554,19 @@
    "memo": "対応する可能性：日本プライムリアルティ投資法人の「所有形態 所有権 竣工年月 1989年3月」（東京都品川区東五反田二丁目17番1号地積、住所の位置から9m。名前で確認できず関係は入れていない）出典 https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf"
   },
   "way/667312308": {
-   "checked_at": "2026-11-15",
+   "checked_at": "2026-11-19",
    "unknown": [
     "general_contractor"
    ],
    "name": "三井ガーデンホテル五反田",
-   "relations": []
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://digitalpr.jp/r/27616",
+     "note": "2018年開業 運営は三井不動産ホテルマネジメント"
+    }
+   ]
   },
   "way/1044651642": {
    "checked_at": "2026-11-16",
@@ -126996,6 +127007,32 @@
      "note": "岡山県 温室効果ガス排出削減計画（県内の主な工場等）（2024年度）・事業所「岡山東郵便局」（岡山県岡山市中区原尾島4-1-13）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「日本郵便株式会社」"
     }
    ]
+  },
+  "way/383585376": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "住友大井町ビル南館",
+   "relations": []
+  },
+  "way/76187056": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
+   "name": "江戸東京博物館",
+   "relations": []
+  },
+  "way/172655273": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "住友不動産亀戸ビル",
+   "relations": []
   }
  }
 }
