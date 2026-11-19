@@ -127033,6 +127033,6080 @@
    ],
    "name": "住友不動産亀戸ビル",
    "relations": []
+  },
+  "way/219683197": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サニーハイツ西千葉",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サニーハイツ西千葉」（千葉県千葉市中央区松波２丁目８－２、5階、管理会社 三菱地所コミュニティ・旧分譲主 共済不動産・施工 飛島建設、https://t23m-navi.jp/indexes/d/414943）と対応する可能性（推定・距離53m）。名前で確認できないため未登録"
+  },
+  "way/233927080": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アーテージ西千葉",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アーテージ西千葉」（千葉県千葉市中央区春日２丁目２６－４、12階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 東方興業・施工 不明、https://t23m-navi.jp/indexes/d/316245）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/739080420": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "西千葉パーソナルハウス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「西千葉パーソナルハウス」（千葉県千葉市中央区春日１丁目２１－５、5階、管理会社 東急コミュニティー・旧分譲主 大光エンジニアリング・施工 大光エンジニアリング、https://t23m-navi.jp/indexes/d/175134）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/739068418": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "汐見丘ビル",
+   "relations": [],
+   "memo": "位置と階数が近い物件「汐見丘ビル」（千葉県千葉市中央区汐見丘町１６－８、6階、管理会社 自主管理・旧分譲主 不明・施工 日新工業、https://t23m-navi.jp/indexes/d/4195937）と対応する可能性（推定・距離61m）。名前で確認できないため未登録"
+  },
+  "way/1363632654": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "クレアホームズ千葉センタープレイス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クレアホームズ千葉センタープレイス」（千葉県千葉市中央区新町３－８、15階、管理会社 セントラルライフ・旧分譲主 セントラル総合開発・施工 新日本建設、https://t23m-navi.jp/indexes/d/4189391）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/1379085572": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エクシオ千葉中央",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/173763",
+     "note": "2006年2月築・8階（マンションナビ「エクシオ千葉中央」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "丸増",
+     "source_url": "https://t23m-navi.jp/indexes/d/173763",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/173763",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/187938976": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "千葉セントラルタワー",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1705527",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/24025563": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エクセレント ザ タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新日本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211985",
+     "note": "2023年12月築・31階（マンションナビ「エクセレントザタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "新日本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211985",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "新日本コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211985",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/204616015": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アプレ 千葉",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "アルコホームズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/222964",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "エム・エフ・リビングサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/222964",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/196607421": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ダイアパレス千葉美術館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大和建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/114822",
+     "note": "1998年9月築・14階（マンションナビ「ダイアパレス千葉美術館」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ダイア建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/114822",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/114822",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/196607344": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "千葉本町スカイマンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://t23m-navi.jp/indexes/d/310280",
+     "note": "1995年3月築・12階（マンションナビ「千葉本町スカイマンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日興不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/310280",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "住友不動産建物サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/310280",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1084381046": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "シャトードラペ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シャトードラペ」（千葉県千葉市中央区都町３丁目２１－１、11階、管理会社 自主管理・旧分譲主 ニチリン・施工 西松建設、https://t23m-navi.jp/indexes/d/149559）と対応する可能性（推定・距離47m）。名前で確認できないため未登録"
+  },
+  "way/1084381024": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ちば都町マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ちば都町マンション」（千葉県千葉市中央区都町２丁目２２－２１、7階、管理会社 自主管理・旧分譲主 不明・施工 辰村組、https://t23m-navi.jp/indexes/d/128674）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/260698552": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ヴィルヌーブ蘇我",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヴィルヌーブ蘇我」（千葉県千葉市中央区宮崎２丁目１１－１５、7階、管理会社 東京建物アメニティサポート・旧分譲主 西洋環境開発・施工 五洋建設、https://t23m-navi.jp/indexes/d/124229）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/1364508836": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ルネ蘇我ディアパーク",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルネ蘇我ディアパーク」（千葉県千葉市中央区南町２丁目２０－１２０－２、10階、管理会社 長谷工コミュニティ・旧分譲主 総合地所・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/4189288）と対応する可能性（推定・距離28m）。名前で確認できないため未登録"
+  },
+  "way/260706241": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "イクシア 蘇我駅前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新日本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/128647",
+     "note": "2008年2月築・14階（マンションナビ「イクシア蘇我駅前」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ジョイント・ランド",
+     "source_url": "https://t23m-navi.jp/indexes/d/128647",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/128647",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/260705432": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション 蘇我駅前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大末建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/316250",
+     "note": "1999年3月築・14階（マンションナビ「ライオンズマンション蘇我駅前」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/316250",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/316250",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/260698859": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "マイランド蘇我",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日本国土開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/121183",
+     "note": "1993年3月築・12階（マンションナビ「マイランド蘇我」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京ディフェンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/121183",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/260706234": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "南町コーポビアネーズ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「南町コーポビアネーズ」（千葉県千葉市中央区南町２丁目１７－１３、7階、管理会社 クラシテ・旧分譲主 栄家興業・施工 不明、https://t23m-navi.jp/indexes/d/105211）と対応する可能性（推定・距離67m）。名前で確認できないため未登録"
+  },
+  "way/260698855": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サンクレイドル蘇我南町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンクレイドル蘇我南町」（千葉県千葉市中央区南町２丁目２２－１３、10階、管理会社 伏見管理サービス・旧分譲主 アーネストワン・施工 淺川組、https://t23m-navi.jp/indexes/d/1392961）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/260698853": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エースハイムちば",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エースハイムちば」（千葉県千葉市中央区南町２丁目２２－１４、7階、管理会社 自主管理・旧分譲主 綜合エステート・施工 新日本建設、https://t23m-navi.jp/indexes/d/147204）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/1550007763": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ダイアパレス蘇我",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/194528",
+     "note": "1996年3月築・7階（マンションナビ「ダイアパレス蘇我」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ダイア建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/194528",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/194528",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/739684653": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション幕張本郷第3",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション幕張本郷第3」（千葉県千葉市花見川区幕張本郷３丁目３０－４、10階、管理会社 大京アステージ・旧分譲主 大京・施工 不明、https://t23m-navi.jp/indexes/d/341661）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/973115548": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ルネ幕張",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新井組",
+     "source_url": "https://t23m-navi.jp/indexes/d/323613",
+     "note": "1988年4月築・7階（マンションナビ「ルネ幕張」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "総合地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/323613",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/323613",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1329954751": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "シエリア幕張",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新日本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211986",
+     "note": "2023年9月築・18階（マンションナビ「シエリア幕張」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "関電不動産開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211986",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "関電コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211986",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/973115550": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズガーデン幕張",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "木内建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/345049",
+     "note": "1992年6月築・7階（マンションナビ「ライオンズガーデン幕張」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/345049",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/345049",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/973115549": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "フェリカ幕張",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/360946",
+     "note": "1994年4月築・5階（マンションナビ「フェリカ幕張」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ソニーファイナンスインターナショナル",
+     "source_url": "https://t23m-navi.jp/indexes/d/360946",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/360946",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/320328395": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ルミネ幕張",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://t23m-navi.jp/indexes/d/359797",
+     "note": "1981年10月築・5階（マンションナビ「ルミネ幕張」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日栄興産",
+     "source_url": "https://t23m-navi.jp/indexes/d/359797",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/359797",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/361911821": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "稲毛パークハウス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/322422",
+     "note": "1974年1月築・7階（マンションナビ「稲毛パークハウス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/322422",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/322422",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1483129290": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズガーデン稲毛園生町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大木建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/322060",
+     "note": "1993年2月築・12階（マンションナビ「ライオンズガーデン稲毛園生町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/322060",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/322060",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/241879505": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "プラウドタワー稲毛",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://t23m-navi.jp/indexes/d/335244",
+     "note": "2009年9月築・37階（マンションナビ「プラウドタワー稲毛」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/335244",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/335244",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/624630549": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "第3稲毛ハイツ28号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「第3稲毛ハイツ28号棟」（千葉県千葉市稲毛区小仲台７丁目８－２８、15階、管理会社 日本ハウズイング・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/607297）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/739677169": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライネスハイム稲毛",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライネスハイム稲毛」（千葉県千葉市稲毛区稲毛東４丁目１２－１３、6階、管理会社 日本住宅管理・旧分譲主 日立造船不動産・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/272402）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/426770903": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アーデル西千葉",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "村本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/190534",
+     "note": "2009年6月築・6階（マンションナビ「アーデル西千葉」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "フォーユー",
+     "source_url": "https://t23m-navi.jp/indexes/d/190534",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/190534",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/739456717": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "カーサ黒砂",
+   "relations": [],
+   "memo": "位置と階数が近い物件「カーサ黒砂」（千葉県千葉市稲毛区黒砂台１丁目２２－１５、7階、管理会社 日本管財住宅管理・旧分譲主 中野組・施工 中野組、https://t23m-navi.jp/indexes/d/113607）と対応する可能性（推定・距離29m）。名前で確認できないため未登録"
+  },
+  "way/739456709": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "稲毛ロイヤルハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/126332",
+     "note": "1973年11月築・6階（マンションナビ「稲毛ロイヤルハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日本不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/126332",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/244544092": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "西千葉レジデンスアベニュー",
+   "relations": [],
+   "memo": "位置と階数が近い物件「西千葉レジデンスアベニュー」（千葉県千葉市稲毛区弥生町７－２、7階、管理会社 野村不動産パートナーズ・旧分譲主 野村不動産・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/4221339）と対応する可能性（推定・距離63m）。名前で確認できないため未登録"
+  },
+  "relation/2905707": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズステーションプラザ西千葉",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズステーションプラザ西千葉」（千葉県千葉市稲毛区弥生町２－５、13階、管理会社 大京アステージ・旧分譲主 大京・施工 東鉄工業、https://t23m-navi.jp/indexes/d/151548）と対応する可能性（推定・距離61m）。名前で確認できないため未登録"
+  },
+  "way/163719509": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "シーアイマンション西千葉",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/426895",
+     "note": "1974年9月築・6階（マンションナビ「シーアイマンション西千葉」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/426895",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/426895",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/219856868": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アーテージ西千葉2番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アーテージ西千葉2番館」（千葉県千葉市稲毛区緑町１丁目２１－１３、9階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産・施工 三井建設、https://t23m-navi.jp/indexes/d/173694）と対応する可能性（推定・距離41m）。名前で確認できないため未登録"
+  },
+  "way/739456738": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "稲毛緑町ガーデンハウス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「稲毛緑町ガーデンハウス」（千葉県千葉市稲毛区緑町１丁目３０－８、6階、管理会社 住友不動産建物サービス・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/227004）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/738998955": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ベルレール都賀パークサイド",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ベルレール都賀パークサイド」（千葉県千葉市若葉区都賀２丁目２ー４、5階、管理会社 合人社計画研究所・旧分譲主 千城建設・施工 千城建設、https://t23m-navi.jp/indexes/d/4195025）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/353392125": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズガーデン幕張本郷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズガーデン幕張本郷」（千葉県千葉市美浜区幕張西１丁目１－１１、5階、管理会社 大京アステージ・旧分譲主 大京・施工 不明、https://t23m-navi.jp/indexes/d/431826）と対応する可能性（推定・距離42m）。名前で確認できないため未登録"
+  },
+  "way/896837802": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "シティズフォートオレンジホーム",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/390654",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/390654",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/215056381": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パティオス21番街",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/324855",
+     "note": "2001年11月築・7階（マンションナビ「パティオス21番街」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/324855",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/324855",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/207465644": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パティオスグランアクシブ3番館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://t23m-navi.jp/indexes/d/333003",
+     "note": "2006年1月築・18階（マンションナビ「パティオスグランアクシブ3番館」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/333003",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/333003",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/311548916": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "シーサイド真砂3号棟",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/1866087",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/181386590": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "セザール検見川浜",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/327618",
+     "note": "2000年8月築・20階（マンションナビ「セザール検見川浜」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "セザール",
+     "source_url": "https://t23m-navi.jp/indexes/d/327618",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "穴吹ハウジングサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/327618",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/206985650": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "クレヴィア検見川浜",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189380",
+     "note": "2013年2月築・11階（マンションナビ「クレヴィア検見川浜」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠都市開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189380",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189380",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/311548915": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "シーサイド真砂2号棟",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/1100781",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/191417155": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "パイロットハウス検見川1号棟",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/654944",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/311546767": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "パイロットハウス検見川3号棟",
+   "relations": []
+  },
+  "way/319803568": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ベイマークスクエア マリナコートタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://t23m-navi.jp/indexes/d/322423",
+     "note": "2000年9月築・30階（マンションナビ「ベイマークスクエアマリナコートタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/322423",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/322423",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/319803567": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グランエール稲毛海岸",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "森トラスト・レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/412044",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/856431291": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パインズマンションクロトーネ銚子",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パインズマンションクロトーネ銚子」（千葉県銚子市西芝町４７４－５、10階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/159930）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/1023519839": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "マークタワー銚子銀座",
+   "relations": [],
+   "memo": "位置と階数が近い物件「マークタワー銚子銀座」（千葉県銚子市新生町１丁目４１ー４、13階、管理会社 東急コミュニティー・旧分譲主 不明・施工 ジョー・コーポレーション、https://t23m-navi.jp/indexes/d/4200250）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/140478824": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークシティ市川A棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/134616",
+     "note": "2001年8月築・24階（マンションナビ「パークシティ市川A棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/134616",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/134616",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/140478835": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークシティ市川B棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/162021",
+     "note": "2001年8月築・24階（マンションナビ「パークシティ市川B棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/162021",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/162021",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/140478816": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークシティ市川C棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/171266",
+     "note": "2002年2月築・22階（マンションナビ「パークシティ市川C棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/171266",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/171266",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/140478832": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークシティ市川D棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/158810",
+     "note": "2002年3月築・20階（マンションナビ「パークシティ市川D棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/158810",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/158810",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/242842398": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズプラザ市川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズプラザ市川」（千葉県市川市市川南３丁目１４－２、12階、管理会社 大京アステージ・旧分譲主 大京・施工 大末建設、https://t23m-navi.jp/indexes/d/317050）と対応する可能性（推定・距離47m）。名前で確認できないため未登録"
+  },
+  "way/500743309": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東建ニューハイツ市川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「東建ニューハイツ市川」（千葉県市川市新田２丁目７－１１、7階、管理会社 東京建物アメニティサポート・旧分譲主 東京建物・施工 熊谷組、https://t23m-navi.jp/indexes/d/153804）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/242826644": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アフェールヤジマ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アフェールヤジマ」（千葉県市川市新田４丁目７ー９、7階、管理会社 不明・旧分譲主 不明・施工 京成建設、https://t23m-navi.jp/indexes/d/4193962）と対応する可能性（推定・距離37m）。名前で確認できないため未登録"
+  },
+  "way/244950123": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ハイマート行徳",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://t23m-navi.jp/indexes/d/300036",
+     "note": "1975年4月築・10階（マンションナビ「ハイマート行徳」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "浅沼興産",
+     "source_url": "https://t23m-navi.jp/indexes/d/300036",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ライフコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/300036",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/342676395": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ステイツ行徳イースト",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ステイツ行徳イースト」（千葉県市川市富浜１丁目３－５、7階、管理会社 野村不動産パートナーズ・旧分譲主 野村不動産・施工 東海興業、https://t23m-navi.jp/indexes/d/105175）と対応する可能性（推定・距離40m）。名前で確認できないため未登録"
+  },
+  "way/342925894": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "行徳ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「行徳ハイツ」（千葉県市川市富浜３丁目６－１５、5階、管理会社 東急コミュニティー・旧分譲主 佐工不動産・施工 佐藤工業、https://t23m-navi.jp/indexes/d/4213761）と対応する可能性（推定・距離46m）。名前で確認できないため未登録"
+  },
+  "way/635851985": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション南市川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/112995",
+     "note": "1986年7月築・14階（マンションナビ「ライオンズマンション南市川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/112995",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/112995",
+     "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/272900",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/665006844": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ローズガーデンアークス行徳",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ローズガーデンアークス行徳」（千葉県市川市福栄３丁目２－５、8階、管理会社 大和ライフネクスト・旧分譲主 ダイニチ・施工 奥村組、https://t23m-navi.jp/indexes/d/152537）と対応する可能性（推定・距離52m）。名前で確認できないため未登録"
+  },
+  "way/244823695": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ローズガーデン南行徳セントマーク",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ローズガーデン南行徳セントマーク」（千葉県市川市相之川４丁目９－１６、13階、管理会社 大和ライフネクスト・旧分譲主 ダイニチ・施工 松井建設、https://t23m-navi.jp/indexes/d/2155931）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/414723347": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アルファグランデ市川本八幡",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/115384",
+     "note": "2000年10月築・13階（マンションナビ「アルファグランデ市川本八幡」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "スターツ",
+     "source_url": "https://t23m-navi.jp/indexes/d/115384",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "スターツアメニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/115384",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/191552689": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ガレリア・サーラ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/105107",
+     "note": "2009年3月築・34階（マンションナビ「ガレリアサーラ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "プロパスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/105107",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京建物アメニティサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/105107",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/243297716": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エクセレントシティ本八幡駅前サザンライズ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新日本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206989",
+     "note": "2020年1月築・19階（マンションナビ「エクセレントシティ本八幡駅前サザンライズ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "新日本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206989",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "新日本コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206989",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/243529088": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "コスモ市川エルミタージュ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "北野建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/160175",
+     "note": "1989年1月築・6階（マンションナビ「コスモ市川エルミタージュ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "リクルートコスモス",
+     "source_url": "https://t23m-navi.jp/indexes/d/160175",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/160175",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/342565882": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ガーデナヴィルラグナ市川妙典",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ガーデナヴィルラグナ市川妙典」（千葉県市川市妙典５丁目１－２１、13階、管理会社 東急コミュニティー・旧分譲主 藤和不動産・施工 フジタ、https://t23m-navi.jp/indexes/d/175726）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/1326090597": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ルネ南市川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/161947",
+     "note": "1974年8月築・5階（マンションナビ「ルネ南市川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "安宅産業",
+     "source_url": "https://t23m-navi.jp/indexes/d/161947",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/161947",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/344464489": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サザンコーポラス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://t23m-navi.jp/indexes/d/121056",
+     "note": "1977年11月築・9階（マンションナビ「サザンコーポラスA棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "共同建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/121056",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/121056",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/161423377": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "クレストフォルム西船橋サウスステージ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クレストフォルム西船橋サウスステージ」（千葉県市川市二俣１丁目１０－１５、7階、管理会社 ゴールドクレストコミュニティ・旧分譲主 ゴールドクレスト・施工 日産建設、https://t23m-navi.jp/indexes/d/154790）と対応する可能性（推定・距離69m）。名前で確認できないため未登録"
+  },
+  "way/414723305": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "イニシア西船橋デュアルコートイースト",
+   "relations": [],
+   "memo": "位置と階数が近い物件「イニシア西船橋デュアルコートイースト」（千葉県市川市二俣１丁目１１－２５、7階、管理会社 大和ライフネクスト・旧分譲主 コスモスイニシア・施工 東レ建設、https://t23m-navi.jp/indexes/d/1909123）と対応する可能性（推定・距離55m）。名前で確認できないため未登録"
+  },
+  "way/428769098": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アンビシャスマンション西船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アンビシャスマンション西船橋」（千葉県市川市二俣２丁目１４－２０、5階、管理会社 大京アステージ・旧分譲主 アンビシャス・施工 馬淵建設、https://t23m-navi.jp/indexes/d/141602）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+  },
+  "way/414723317": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "原木キャピタルコータース",
+   "relations": [],
+   "memo": "位置と階数が近い物件「原木キャピタルコータース」（千葉県市川市原木３丁目１３－９、7階、管理会社 日本ハウズイング・旧分譲主 不明・施工 真柄建設、https://t23m-navi.jp/indexes/d/164250）と対応する可能性（推定・距離54m）。名前で確認できないため未登録"
+  },
+  "way/414723295": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "西船橋ハイリビング",
+   "relations": [],
+   "memo": "位置と階数が近い物件「西船橋ハイリビング」（千葉県市川市原木３丁目１６－３、7階、管理会社 日本ハウズイング・旧分譲主 不明・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/184865）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/414723333": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "コープエルズ市川中山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コープエルズ市川中山」（千葉県市川市原木１丁目３－２９、8階、管理会社 ライフポート西洋・旧分譲主 日本勤労者住宅協会・施工 淺沼組、https://t23m-navi.jp/indexes/d/177417）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+  },
+  "way/414723289": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グリーンコーポ西船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グリーンコーポ西船橋」（千葉県市川市原木３丁目１５－３、5階、管理会社 大成企業・旧分譲主 ニチモ・施工 不明、https://t23m-navi.jp/indexes/d/177885）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+  },
+  "way/398194404": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "スクエアマークス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「スクエアマークス」（千葉県船橋市本中山２丁目１１－１１、14階、管理会社 野村不動産パートナーズ・旧分譲主 野村不動産・施工 三井住友建設、https://t23m-navi.jp/indexes/d/126665）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/398194613": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズステーションプラザ下総中山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズステーションプラザ下総中山」（千葉県船橋市本中山２丁目１５－５、14階、管理会社 大京アステージ・旧分譲主 大京・施工 不動建設、https://t23m-navi.jp/indexes/d/171290）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+  },
+  "way/398194625": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークホームズ下総中山ステーションコンフォート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークホームズ下総中山ステーションコンフォート」（千葉県船橋市本中山２丁目１４－１７、15階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産レジデンシャル・施工 川口土木建築工業、https://t23m-navi.jp/indexes/d/1870270）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/398370745": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ハイツ中山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ハイツ中山」（千葉県船橋市本中山７丁目８－３、7階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/154579）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/398194561": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ローヤルシティ下総中山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ローヤルシティ下総中山」（千葉県船橋市本中山２丁目２０－１４、14階、管理会社 日本ハウズイング・旧分譲主 藤澤建設・施工 藤澤建設、https://t23m-navi.jp/indexes/d/335208）と対応する可能性（推定・距離28m）。名前で確認できないため未登録"
+  },
+  "way/398194398": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "中山コーポ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「中山コーポ」（千葉県船橋市本中山２丁目２２－７、5階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/954805）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/243803089": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "コスモ東中山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コスモ東中山」（千葉県船橋市東中山２丁目１１－２９、11階、管理会社 大和ライフネクスト・旧分譲主 リクルートコスモス・施工 大成プレハブ、https://t23m-navi.jp/indexes/d/175063）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/238462763": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グランドパーク西船橋アルティスタ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランドパーク西船橋アルティスタ」（千葉県船橋市東中山２丁目５－１、10階、管理会社 住友不動産建物サービス・旧分譲主 ニチメン・施工 冨士工、https://t23m-navi.jp/indexes/d/114913）と対応する可能性（推定・距離45m）。名前で確認できないため未登録"
+  },
+  "way/243803085": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズグローベル西船橋クイーンズアリーナ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズグローベル西船橋クイーンズアリーナ」（千葉県船橋市東中山２丁目１３－２０、8階、管理会社 大京アステージ・旧分譲主 大京・施工 大末建設、https://t23m-navi.jp/indexes/d/145162）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/238462768": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "コスモ下総中山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コスモ下総中山」（千葉県船橋市東中山２丁目１３－１１、7階、管理会社 大和ライフネクスト・旧分譲主 リクルートコスモス・施工 新井組、https://t23m-navi.jp/indexes/d/146250）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/238462764": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ラレーブ東中山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ラレーブ東中山」（千葉県船橋市東中山２丁目１２ー３、5階、管理会社 不明・旧分譲主 不明・施工 戸田建設、https://t23m-navi.jp/indexes/d/4209158）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
+  },
+  "way/243803084": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グランシティ西船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランシティ西船橋」（千葉県船橋市西船６丁目９－３４、10階、管理会社 大和地所コミュニティライフ・旧分譲主 日本綜合地所・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/173690）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/191008768": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "西船橋セントラルマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「西船橋セントラルマンション」（千葉県船橋市西船１丁目２４－１１、7階、管理会社 ロイヤル・ビル管理・旧分譲主 日本中央地所・施工 長谷川工務店、https://t23m-navi.jp/indexes/d/113553）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/354880716": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エクセレントシティ西船橋レジデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクセレントシティ西船橋レジデンス」（千葉県船橋市西船３丁目２－６、6階、管理会社 新日本コミュニティ・旧分譲主 新日本建設・施工 新日本建設、https://t23m-navi.jp/indexes/d/4216395）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/243803112": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "コスモフェスタ西船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コスモフェスタ西船橋」（千葉県船橋市西船６丁目１０－５、6階、管理会社 大和ライフネクスト・旧分譲主 リクルートコスモス・施工 安藤・間、https://t23m-navi.jp/indexes/d/140425）と対応する可能性（推定・距離38m）。名前で確認できないため未登録"
+  },
+  "way/191006477": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レクセルプラザ西船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レクセルプラザ西船橋」（千葉県船橋市印内町５７１－２、10階、管理会社 大京アステージ・旧分譲主 扶桑レクセル・施工 淺沼組、https://t23m-navi.jp/indexes/d/120471）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+  },
+  "way/191006452": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "西船橋駅前パークホームズ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「西船橋駅前パークホームズ」（千葉県船橋市印内町５６５－３、14階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産レジデンシャル・施工 不動建設、https://t23m-navi.jp/indexes/d/126674）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/191008769": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ファミール第1西船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ファミール第1西船橋」（千葉県船橋市山野町１７７－５、11階、管理会社 三菱地所コミュニティ・旧分譲主 丸紅不動産販売・施工 西松建設、https://t23m-navi.jp/indexes/d/115355）と対応する可能性（推定・距離3m）。名前で確認できないため未登録"
+  },
+  "way/191008763": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ファミール第2西船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ファミール第2西船橋」（千葉県船橋市山野町１６６－１、10階、管理会社 三菱地所コミュニティ・旧分譲主 丸紅不動産販売・施工 不明、https://t23m-navi.jp/indexes/d/117261）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/191008718": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "藤和西船橋コープ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「藤和西船橋コープ」（千葉県船橋市山野町１５１－５、9階、管理会社 三菱地所コミュニティ・旧分譲主 藤和不動産・施工 鴻池組、https://t23m-navi.jp/indexes/d/267901）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/273672936": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "クリオ西船橋1番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クリオ西船橋1番館」（千葉県船橋市本郷町５０５－１、8階、管理会社 明和地所コミュニティ・旧分譲主 明和地所・施工 佐藤工業、https://t23m-navi.jp/indexes/d/162011）と対応する可能性（推定・距離29m）。名前で確認できないため未登録"
+  },
+  "way/273672980": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エクセレントシティ西船橋Ⅲ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクセレントシティ西船橋Ⅲ」（千葉県船橋市本郷町４９４、7階、管理会社 新日本コミュニティ・旧分譲主 新日本建設・施工 新日本建設、https://t23m-navi.jp/indexes/d/4211400）と対応する可能性（推定・距離30m）。名前で確認できないため未登録"
+  },
+  "way/150765903": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グレースハイツ船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グレースハイツ船橋」（千葉県船橋市海神町南１丁目１５６９－１、8階、管理会社 長谷工コミュニティ・旧分譲主 八重洲工業・施工 不明、https://t23m-navi.jp/indexes/d/128660）と対応する可能性（推定・距離45m）。名前で確認できないため未登録"
+  },
+  "way/428769161": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "西船橋ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「西船橋ハイツ」（千葉県船橋市海神町南１丁目７１９－１、9階、管理会社 三菱地所コミュニティ・旧分譲主 船橋市街地改造公社・施工 勝村建設、https://t23m-navi.jp/indexes/d/147977）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/428769097": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ダイアパレス西船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ダイアパレス西船橋」（千葉県船橋市海神町南１丁目７３７－１、6階、管理会社 東急コミュニティー・旧分譲主 ダイア建設・施工 青木あすなろ建設、https://t23m-navi.jp/indexes/d/128675）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+  },
+  "way/428769106": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "クリオ西船橋2番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クリオ西船橋2番館」（千葉県船橋市海神町南１丁目７２３－１、8階、管理会社 明和地所コミュニティ・旧分譲主 明和地所・施工 熊谷組、https://t23m-navi.jp/indexes/d/312478）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/243803104": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ディアステージ西船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ディアステージ西船橋」（千葉県船橋市海神町南１丁目１４４９－１、6階、管理会社 日鉄興和不動産コミュニティ・旧分譲主 ディアイディ・施工 大和システム、https://t23m-navi.jp/indexes/d/162044）と対応する可能性（推定・距離58m）。名前で確認できないため未登録"
+  },
+  "way/428769165": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ドラゴンマンション西船橋1番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ドラゴンマンション西船橋1番館」（千葉県船橋市海神町南１丁目７２６、5階、管理会社 東急コミュニティー・旧分譲主 大和住販・施工 安藤・間、https://t23m-navi.jp/indexes/d/4194039）と対応する可能性（推定・距離4m）。名前で確認できないため未登録"
+  },
+  "way/450942610": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "西船橋リリエンハイム2番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「西船橋リリエンハイム2番館」（千葉県船橋市二子町５８８－１、10階、管理会社 日本ハウズイング・旧分譲主 昭和地所・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/168816）と対応する可能性（推定・距離40m）。名前で確認できないため未登録"
+  },
+  "way/238521566": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アデニウムザガーデンテラス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アデニウムザガーデンテラス」（千葉県船橋市藤原１丁目１３、10階、管理会社 大京アステージ・旧分譲主 ジョイント・コーポレーション・施工 安藤・間、https://t23m-navi.jp/indexes/d/196907）と対応する可能性（推定・距離62m）。名前で確認できないため未登録"
+  },
+  "way/273672983": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "西船橋スカイハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷川工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/114894",
+     "note": "1981年5月築・9階（マンションナビ「西船橋スカイハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/114894",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/114894",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/273672935": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アイフォート船橋パークサイド",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アイフォート船橋パークサイド」（千葉県船橋市藤原３丁目１７－５、9階、管理会社 ホームライフ管理・旧分譲主 伊佐建設・施工 佐田建設、https://t23m-navi.jp/indexes/d/175727）と対応する可能性（推定・距離30m）。名前で確認できないため未登録"
+  },
+  "way/432716789": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークホームズ船橋海神の丘",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークホームズ船橋海神の丘」（千葉県船橋市海神３丁目２６－８、13階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産レジデンシャル・施工 三井住友建設、https://t23m-navi.jp/indexes/d/177454）と対応する可能性（推定・距離41m）。名前で確認できないため未登録"
+  },
+  "way/191008766": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ラクシア西船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ラクシア西船橋」（千葉県船橋市海神６丁目２４－８、7階、管理会社 野村不動産パートナーズ・旧分譲主 ジェイアール貨物・施工 三井、https://t23m-navi.jp/indexes/d/654953）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/182855167": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ダイアパレスステーションサイド船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ダイアパレスステーションサイド船橋」（千葉県船橋市海神１丁目６－２６、7階、管理会社 東急コミュニティー・旧分譲主 ダイア建設・施工 東洋建設、https://t23m-navi.jp/indexes/d/105162）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/457153205": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "センチュリー船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「センチュリー船橋」（千葉県船橋市海神１丁目２０－２０、8階、管理会社 不明・旧分譲主 パラダイスリゾート・施工 多田建設、https://t23m-navi.jp/indexes/d/4189474）と対応する可能性（推定・距離38m）。名前で確認できないため未登録"
+  },
+  "way/182659156": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アドグランデ船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アドグランデ船橋」（千葉県船橋市海神２丁目１６－１８、6階、管理会社 東急コミュニティー・旧分譲主 東新住販・施工 不明、https://t23m-navi.jp/indexes/d/177498）と対応する可能性（推定・距離35m）。名前で確認できないため未登録"
+  },
+  "way/385587288": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライフヴィラ船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライフヴィラ船橋」（千葉県船橋市海神２丁目１１－１０、6階、管理会社 日鉄興和不動産コミュニティ・旧分譲主 日鉄ライフ・施工 三井不動産建設、https://t23m-navi.jp/indexes/d/168742）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/183173238": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ゼファー船橋モダンシティ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ゼファー船橋モダンシティ」（千葉県船橋市海神２丁目１７－４５、8階、管理会社 ユニオン・シティサービス・旧分譲主 ゼファー・施工 不明、https://t23m-navi.jp/indexes/d/388231）と対応する可能性（推定・距離54m）。名前で確認できないため未登録"
+  },
+  "way/190593376": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ゼファー船橋インテリジェントシティ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ゼファー船橋インテリジェントシティ」（千葉県船橋市海神２丁目８－１５、8階、管理会社 ユニオン・シティサービス・旧分譲主 ゼファー・施工 飛島建設、https://t23m-navi.jp/indexes/d/180416）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/182659154": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "新船橋ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「新船橋ハイツ」（千葉県船橋市海神３丁目２７－１、5階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/163345）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/191056507": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "日神パレステージ船橋海神",
+   "relations": [],
+   "memo": "位置と階数が近い物件「日神パレステージ船橋海神」（千葉県船橋市海神１丁目２２－２１、6階、管理会社 日神管財・旧分譲主 日神不動産・施工 今井産業、https://t23m-navi.jp/indexes/d/123237）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/190522810": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "クレアガーデン船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クレアガーデン船橋」（千葉県船橋市海神１丁目１４－１１、10階、管理会社 長谷工コミュニティ・旧分譲主 セントラル総合開発・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/292739）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/183247484": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レクセルマンション船橋海神",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レクセルマンション船橋海神」（千葉県船橋市海神６丁目２３－２５、6階、管理会社 大京アステージ・旧分譲主 扶桑レクセル・施工 鉄建建設、https://t23m-navi.jp/indexes/d/175111）と対応する可能性（推定・距離40m）。名前で確認できないため未登録"
+  },
+  "way/354964005": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "海神マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「海神マンション」（千葉県船橋市海神５丁目６－６、5階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/147971）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/191056395": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "船橋エイコーハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「船橋エイコーハイツ」（千葉県船橋市海神１丁目２０－１０、5階、管理会社 日本マンション管理・旧分譲主 不明・施工 佐々木組、https://t23m-navi.jp/indexes/d/114772）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/414717009": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "Kカーサ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「Kカーサ」（千葉県船橋市海神６丁目２０－２７、4階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/187731）と対応する可能性（推定・距離58m）。名前で確認できないため未登録"
+  },
+  "way/390609930": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "船橋山手スカイハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷川工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/161938",
+     "note": "1980年10月築・9階（マンションナビ「船橋山手スカイハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "長谷川工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/161938",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/161938",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/390609890": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "船橋ダイヤハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「船橋ダイヤハイツ」（千葉県船橋市山手２丁目３－３、4階、管理会社 メルコエステートサービス・旧分譲主 菱電不動産・施工 東急プレハブ、https://t23m-navi.jp/indexes/d/115440）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/189469120": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ブライトシティ船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ブライトシティ船橋」（千葉県船橋市北本町２丁目４０－１、14階、管理会社 長谷工コミュニティ・旧分譲主 大和土地建物他・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/128248）と対応する可能性（推定・距離63m）。名前で確認できないため未登録"
+  },
+  "way/189469118": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークホームズ船橋ヒルトップテラス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークホームズ船橋ヒルトップテラス」（千葉県船橋市北本町２丁目６－１、14階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産レジデンシャル・施工 三井住友建設、https://t23m-navi.jp/indexes/d/126684）と対応する可能性（推定・距離51m）。名前で確認できないため未登録"
+  },
+  "way/496925361": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション船橋第5",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション船橋第5」（千葉県船橋市北本町１丁目１４－７、10階、管理会社 大京アステージ・旧分譲主 大京・施工 村山工業、https://t23m-navi.jp/indexes/d/162075）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/313639106": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グランシティレイディアント船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランシティレイディアント船橋」（千葉県船橋市北本町２丁目１－９、12階、管理会社 大和地所コミュニティライフ・旧分譲主 日本綜合地所・施工 さとうベネック、https://t23m-navi.jp/indexes/d/175165）と対応する可能性（推定・距離68m）。名前で確認できないため未登録"
+  },
+  "way/189345246": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パスコマンション船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パスコマンション船橋」（千葉県船橋市北本町２丁目６３－１、8階、管理会社 野村不動産パートナーズ・旧分譲主 パスコ・施工 フドウ建研、https://t23m-navi.jp/indexes/d/154648）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/190590023": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エクセレントプレイス船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクセレントプレイス船橋」（千葉県船橋市北本町２丁目４２－１、9階、管理会社 新日本コミュニティ・旧分譲主 新日本建設・施工 新日本建設、https://t23m-navi.jp/indexes/d/114813）と対応する可能性（推定・距離65m）。名前で確認できないため未登録"
+  },
+  "way/189469119": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レクセルマンション新船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レクセルマンション新船橋」（千葉県船橋市北本町２丁目８－１、8階、管理会社 大京アステージ・旧分譲主 扶桑レクセル・施工 日本鋼管工事、https://t23m-navi.jp/indexes/d/168641）と対応する可能性（推定・距離46m）。名前で確認できないため未登録"
+  },
+  "way/436406833": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エクセレントシティ船橋THE FRONT",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクセレントシティ船橋THE FRONT」（千葉県船橋市北本町１丁目１－１、5階、管理会社 新日本コミュニティー・旧分譲主 新日本建設・施工 新日本建設、https://t23m-navi.jp/indexes/d/4223686）と対応する可能性（推定・距離62m）。名前で確認できないため未登録"
+  },
+  "way/189345322": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グランシティユーロパレス船橋",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本綜合地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/294432",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和地所コミュニティライフ",
+     "source_url": "https://t23m-navi.jp/indexes/d/294432",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/189345283": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "船橋ハイツ2号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「船橋ハイツ2号棟」（千葉県船橋市北本町２丁目６４－２、5階、管理会社 日本ハウズイング・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1903063）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/189469230": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ウィルローズ船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ウィルローズ船橋」（千葉県船橋市前貝塚町４６５－１、9階、管理会社 ユニテックス・旧分譲主 グローバル・エルシード・施工 地崎工業、https://t23m-navi.jp/indexes/d/2413241）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/439856377": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークホームズ船橋塚田",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大末建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204101",
+     "note": "2017年1月築・7階（マンションナビ「パークホームズ船橋塚田」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204101",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204101",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/190590020": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ルネ船橋レジデンスガーデン",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルネ船橋レジデンスガーデン」（千葉県船橋市行田町３５３－６、9階、管理会社 長谷工コミュニティ・旧分譲主 長谷工アーベスト・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/156241）と対応する可能性（推定・距離48m）。名前で確認できないため未登録"
+  },
+  "way/190590011": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークサイドシティ船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークサイドシティ船橋」（千葉県船橋市旭町６丁目４－５、6階、管理会社 東急コミュニティー・旧分譲主 大和土地建物・施工 安藤・間、https://t23m-navi.jp/indexes/d/177453）と対応する可能性（推定・距離38m）。名前で確認できないため未登録"
+  },
+  "way/190425016": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークホームズ船橋ブライトコート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークホームズ船橋ブライトコート」（千葉県船橋市夏見１丁目９－２１、9階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産レジデンシャル・施工 三井住友建設、https://t23m-navi.jp/indexes/d/151552）と対応する可能性（推定・距離63m）。名前で確認できないため未登録"
+  },
+  "way/190592606": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークハウス船橋夏見",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークハウス船橋夏見」（千葉県船橋市夏見３丁目１６－１５、6階、管理会社 三菱地所コミュニティ・旧分譲主 三菱地所レジデンス・施工 戸田建設、https://t23m-navi.jp/indexes/d/162530）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/183291256": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークハウスプレシア",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/163394",
+     "note": "2003年2月築・20階（マンションナビ「パークハウスプレシア」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/163394",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/163394",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/183291253": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークハウスプレシアタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://t23m-navi.jp/indexes/d/114873",
+     "note": "2009年7月築・38階（マンションナビ「パークハウスプレシアタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/114873",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/114873",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/182661143": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ふなばしハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東海興業",
+     "source_url": "https://t23m-navi.jp/indexes/d/128213",
+     "note": "1981年3月築・10階（マンションナビ「ふなばしハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/128213",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/190377600": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション船橋南",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション船橋南」（千葉県船橋市湊町２丁目１４－７、9階、管理会社 大京アステージ・旧分譲主 大京・施工 村山工業、https://t23m-navi.jp/indexes/d/168797）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+  },
+  "way/182661104": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション船橋シティ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大末建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/121066",
+     "note": "2005年3月築・10階（マンションナビ「ライオンズマンション船橋シティ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/121066",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/121066",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/190398040": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アーバンヒルズ船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アーバンヒルズ船橋」（千葉県船橋市湊町２丁目１２－２３、9階、管理会社 大京アステージ・旧分譲主 扶桑レクセル・施工 武蔵建設、https://t23m-navi.jp/indexes/d/126380）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/190378123": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ペルル船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ペルル船橋」（千葉県船橋市湊町２丁目１６－１１、11階、管理会社 住友不動産建物サービス・旧分譲主 日選開発・施工 ナガイコーポレーション、https://t23m-navi.jp/indexes/d/319198）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
+  },
+  "way/190377613": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "日神パレステージ船橋南",
+   "relations": [],
+   "memo": "位置と階数が近い物件「日神パレステージ船橋南」（千葉県船橋市湊町２丁目１５－２２、11階、管理会社 日神管財・旧分譲主 不明・施工 今井産業、https://t23m-navi.jp/indexes/d/126351）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+  },
+  "way/190378110": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション船橋」（千葉県船橋市湊町２丁目１５－２１、7階、管理会社 大京アステージ・旧分譲主 大京・施工 淺沼組、https://t23m-navi.jp/indexes/d/147975）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+  },
+  "way/190377585": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ドラゴンマンション船橋1番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ドラゴンマンション船橋1番館」（千葉県船橋市湊町２丁目１３－１１、8階、管理会社 ライフポート西洋・旧分譲主 大地住販・施工 鉄建建設、https://t23m-navi.jp/indexes/d/281358）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/190377586": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レガリアシティ船橋ガーデンコート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レガリアシティ船橋ガーデンコート」（千葉県船橋市湊町２丁目１３－１２、9階、管理会社 日立ビルシステム・旧分譲主 不明・施工 丸彦渡辺建設、https://t23m-navi.jp/indexes/d/311533）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/182661103": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "プラウドタワー船橋",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/154569",
+     "note": "2005年1月築・31階（マンションナビ「プラウドタワー船橋」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/154569",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/154569",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/190593395": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ダイアパレス ステーションプラザ船橋",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/114919",
+     "note": "1986年11月築・13階（マンションナビ「ダイアパレスステーションプラザ船橋」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ダイア建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/114919",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/114919",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/183237541": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "いづみハイツ船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「いづみハイツ船橋」（千葉県船橋市本町７丁目２１－６、7階、管理会社 エヌケー建物管理・旧分譲主 東京住生不動産・施工 大亜建設、https://t23m-navi.jp/indexes/d/171856）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/190377077": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サンヴェール船橋本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンヴェール船橋本町」（千葉県船橋市本町４丁目４３－２、13階、管理会社 大和ライフネクスト・旧分譲主 大和土地建物・施工 安藤・間、https://t23m-navi.jp/indexes/d/159919）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/182661133": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "スカイタワーエグゼ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「スカイタワーエグゼ」（千葉県船橋市本町２丁目８－１１、23階、管理会社 三菱地所コミュニティ・旧分譲主 藤和不動産・大京・施工 フジタ、https://t23m-navi.jp/indexes/d/168631）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/327630162": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "船橋シティハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/121057",
+     "note": "1979年10月築・9階（マンションナビ「船橋シティハイツA棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "大成有楽不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/121057",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/182661101": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エクセレントシティ船橋本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクセレントシティ船橋本町」（千葉県船橋市本町２丁目２２、11階、管理会社 新日本コミュニティ・旧分譲主 新日本建設・施工 新日本建設、https://t23m-navi.jp/indexes/d/4212123）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/190377607": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション船橋駅前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション船橋駅前」（千葉県船橋市本町５丁目７－１２、14階、管理会社 大和ライフネクスト・旧分譲主 大京・施工 前田建設工業、https://t23m-navi.jp/indexes/d/173716）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+  },
+  "way/447792294": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション船橋第3",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション船橋第3」（千葉県船橋市本町５丁目９－１１、8階、管理会社 大京アステージ・旧分譲主 大京・施工 村山工業、https://t23m-navi.jp/indexes/d/105100）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/190593361": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サーパス船橋本町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "穴吹工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/175119",
+     "note": "2008年2月築・11階（マンションナビ「サーパス船橋本町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "穴吹工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/175119",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/175119",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/190423081": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グレイスコート船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グレイスコート船橋」（千葉県船橋市本町３丁目５－２９、11階、管理会社 マイムコミュニティー・旧分譲主 不明・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/1701366）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+  },
+  "way/183236456": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ヒルズ船橋天沼公園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヒルズ船橋天沼公園」（千葉県船橋市本町７丁目１７－２５、13階、管理会社 野村不動産パートナーズ・旧分譲主 野村不動産・施工 東急建設、https://t23m-navi.jp/indexes/d/164312）と対応する可能性（推定・距離69m）。名前で確認できないため未登録"
+  },
+  "way/190422916": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "クレアシティ船橋本町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東海興業",
+     "source_url": "https://t23m-navi.jp/indexes/d/152539",
+     "note": "2006年8月築・12階（マンションナビ「クレアシティ船橋本町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "セントラル総合開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/152539",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "セントラルライフ",
+     "source_url": "https://t23m-navi.jp/indexes/d/152539",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/183237542": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "船橋ヒルズ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「船橋ヒルズ」（千葉県船橋市本町７丁目２０－４３、10階、管理会社 野村不動産パートナーズ・旧分譲主 野村不動産・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/317036）と対応する可能性（推定・距離40m）。名前で確認できないため未登録"
+  },
+  "way/183237543": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "プラウド船橋本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プラウド船橋本町」（千葉県船橋市本町７丁目２２－２、13階、管理会社 野村不動産パートナーズ・旧分譲主 野村不動産・施工 前田建設工業、https://t23m-navi.jp/indexes/d/114795）と対応する可能性（推定・距離28m）。名前で確認できないため未登録"
+  },
+  "way/190593406": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ダイナシティ船橋",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ダイナシティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/171259",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/171259",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/190422978": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション船橋本町通り",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション船橋本町通り」（千葉県船橋市本町４丁目３３－７、10階、管理会社 大京アステージ・旧分譲主 大京・施工 不明、https://t23m-navi.jp/indexes/d/173791）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/327114803": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "コスモ船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コスモ船橋」（千葉県船橋市本町５丁目８－３、10階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/168717）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/190422856": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "藤和シティホームズ船橋本町通り",
+   "relations": [],
+   "memo": "位置と階数が近い物件「藤和シティホームズ船橋本町通り」（千葉県船橋市本町４丁目３５－１３、14階、管理会社 三菱地所コミュニティ・旧分譲主 不明・施工 住友建設、https://t23m-navi.jp/indexes/d/128269）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/447792314": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ヴェルディーク船橋本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヴェルディーク船橋本町」（千葉県船橋市本町５丁目１３－１２、9階、管理会社 日本ハウズイング・旧分譲主 オンズコンフィアンス・施工 多田建設、https://t23m-navi.jp/indexes/d/141601）と対応する可能性（推定・距離5m）。名前で確認できないため未登録"
+  },
+  "way/190405068": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ベルメゾン船橋本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ベルメゾン船橋本町」（千葉県船橋市本町２丁目６－６、9階、管理会社 クラシテ・旧分譲主 三平地所・施工 不明、https://t23m-navi.jp/indexes/d/171213）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/190593399": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ステイツ船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ステイツ船橋」（千葉県船橋市本町７丁目１０－７、11階、管理会社 野村不動産パートナーズ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/177469）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/190425023": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "海老川ハイホーム",
+   "relations": []
+  },
+  "way/386596411": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グランドステータス船橋本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランドステータス船橋本町」（千葉県船橋市本町２丁目２６－１、9階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/163474）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/328444436": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エクセレント船橋駅前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新日本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/123216",
+     "note": "1999年8月築・8階（マンションナビ「エクセレント船橋駅前」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "新日本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/123216",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本マンション管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/123216",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/190522883": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サンファミール船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンファミール船橋」（千葉県船橋市南本町１５－１０、9階、管理会社 東急コミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/164297）と対応する可能性（推定・距離5m）。名前で確認できないため未登録"
+  },
+  "way/182792903": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークサイド船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークサイド船橋」（千葉県船橋市海神町２丁目１－１、11階、管理会社 長谷工コミュニティ・旧分譲主 不明・施工 松村組、https://t23m-navi.jp/indexes/d/105147）と対応する可能性（推定・距離61m）。名前で確認できないため未登録"
+  },
+  "way/190406073": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "デュオヒルズ船橋",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "松井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/125664",
+     "note": "2009年7月築・14階（マンションナビ「デュオヒルズ船橋」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "フージャースコーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/125664",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "フージャースウェルビーイングパートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/125664",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/183247202": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション船橋海神町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション船橋海神町」（千葉県船橋市海神町２丁目２５９－１、8階、管理会社 大京アステージ・旧分譲主 大京・施工 大末建設、https://t23m-navi.jp/indexes/d/128268）と対応する可能性（推定・距離5m）。名前で確認できないため未登録"
+  },
+  "way/190406052": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ダイアパレスライブシティ船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ダイアパレスライブシティ船橋」（千葉県船橋市栄町１丁目９－１、14階、管理会社 日本住宅管理・旧分譲主 ダイア建設・施工 三菱建設、https://t23m-navi.jp/indexes/d/115385）と対応する可能性（推定・距離44m）。名前で確認できないため未登録"
+  },
+  "way/191008767": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "西船橋ファミリーマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「西船橋ファミリーマンション」（千葉県船橋市海神町西１丁目１１９３－１、11階、管理会社 自主管理・旧分譲主 船橋ヘルスセンター・施工 西松建設、https://t23m-navi.jp/indexes/d/142258）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/191008756": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アドリーム西船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アドリーム西船橋」（千葉県船橋市海神町西１丁目１０６４－１、10階、管理会社 長谷工コミュニティ・旧分譲主 日本信販・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/163446）と対応する可能性（推定・距離29m）。名前で確認できないため未登録"
+  },
+  "way/309147927": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サンハイツ船橋海神",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンハイツ船橋海神」（千葉県船橋市海神町東１丁目１００４、7階、管理会社 東急コミュニティー・旧分譲主 不明・施工 大都建設、https://t23m-navi.jp/indexes/d/261957）と対応する可能性（推定・距離37m）。名前で確認できないため未登録"
+  },
+  "way/912378028": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークホームズLaLa南船橋ステーションプレミア",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213080",
+     "note": "2022年1月築・20階（マンションナビ「パークホームズLaLa南船橋ステーションプレミア」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213080",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213080",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/386951955": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "チュリス船橋金杉",
+   "relations": [],
+   "memo": "位置と階数が近い物件「チュリス船橋金杉」（千葉県船橋市金杉８丁目９－２５、8階、管理会社 日本ハウズイング・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/126065）と対応する可能性（推定・距離49m）。名前で確認できないため未登録"
+  },
+  "way/331644009": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "シャリエ船橋夏見台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シャリエ船橋夏見台」（千葉県船橋市夏見台１丁目８－１８、9階、管理会社 東洋コミュニティサービス・旧分譲主 東レ建設・施工 不明、https://t23m-navi.jp/indexes/d/135970）と対応する可能性（推定・距離61m）。名前で確認できないため未登録"
+  },
+  "way/331644007": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ペルルヒルズ夏見台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ペルルヒルズ夏見台」（千葉県船橋市夏見台１丁目９－２６、10階、管理会社 住友不動産建物サービス・旧分譲主 日選開発・施工 ニッセン建設、https://t23m-navi.jp/indexes/d/363591）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/448584151": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エクセレントシティ船橋夏見台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクセレントシティ船橋夏見台」（千葉県船橋市夏見台２丁目５－１、7階、管理会社 新日本コミュニティー・旧分譲主 新日本建設・施工 新日本建設、https://t23m-navi.jp/indexes/d/4222246）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+  },
+  "way/312731893": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レクセルマンション船橋夏見台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レクセルマンション船橋夏見台」（千葉県船橋市夏見台３丁目８ー１６、5階、管理会社 大京アステージ・旧分譲主 扶桑レクセル・施工 淺沼組、https://t23m-navi.jp/indexes/d/4195067）と対応する可能性（推定・距離58m）。名前で確認できないため未登録"
+  },
+  "way/189345278": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "夏見台団地18号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「夏見台団地18号棟」（千葉県船橋市夏見台１丁目９５－２、5階、管理会社 日本総合住生活・旧分譲主 都市再生機構・施工 末松建設、https://t23m-navi.jp/indexes/d/113005）と対応する可能性（推定・距離55m）。名前で確認できないため未登録"
+  },
+  "way/190425346": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "フドウ船橋ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フドウ船橋ハイツ」（千葉県船橋市市場３丁目１６－１、7階、管理会社 長谷工コミュニティ・旧分譲主 フドウ観光・施工 不動建設、https://t23m-navi.jp/indexes/d/163423）と対応する可能性（推定・距離56m）。名前で確認できないため未登録"
+  },
+  "way/312350520": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レクセルマンション東船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レクセルマンション東船橋」（千葉県船橋市市場４丁目２０－１１、8階、管理会社 大京アステージ・旧分譲主 扶桑レクセル・施工 鉄建建設、https://t23m-navi.jp/indexes/d/153791）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/183089724": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ソフィエスタワー船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ソフィエスタワー船橋」（千葉県船橋市市場２丁目１－２１、19階、管理会社 大和ライフネクスト・旧分譲主 大和ハウス工業・施工 新日本建設、https://t23m-navi.jp/indexes/d/174876）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/190425348": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レクセルマンション船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レクセルマンション船橋」（千葉県船橋市市場３丁目１８－１１、6階、管理会社 大京アステージ・旧分譲主 扶桑レクセル・施工 大末建設、https://t23m-navi.jp/indexes/d/345188）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/190423122": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "船橋スカイマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「船橋スカイマンション」（千葉県船橋市宮本２丁目１４－５、9階、管理会社 興和不動産ファシリティーズ・旧分譲主 日興不動産・施工 勝村建設、https://t23m-navi.jp/indexes/d/127423）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+  },
+  "way/392953307": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "船橋ファミリーマンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/168819",
+     "note": "1973年6月築・11階（マンションナビ「船橋ファミリーマンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "船橋ヘルスセンター",
+     "source_url": "https://t23m-navi.jp/indexes/d/168819",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ニュー船橋",
+     "source_url": "https://t23m-navi.jp/indexes/d/168819",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/385862203": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ザ・パークハウス船橋レジデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ザ・パークハウス船橋レジデンス」（千葉県船橋市宮本１丁目２２－１２、14階、管理会社 三菱地所コミュニティ・旧分譲主 三菱地所レジデンス・施工 東洋建設、https://t23m-navi.jp/indexes/d/4222167）と対応する可能性（推定・距離37m）。名前で確認できないため未登録"
+  },
+  "way/385862342": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション船橋第7",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション船橋第7」（千葉県船橋市宮本６丁目１４－１、8階、管理会社 大京アステージ・旧分譲主 大京・施工 鉄建建設、https://t23m-navi.jp/indexes/d/148854）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/190422909": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "船橋花輪グランドハイツ2号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「船橋花輪グランドハイツ2号棟」（千葉県船橋市宮本９丁目７－１、12階、管理会社 ライフポート西洋・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1789037）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/190423043": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "日神デュオステージ船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「日神デュオステージ船橋」（千葉県船橋市宮本１丁目２８－８、9階、管理会社 日神管財・旧分譲主 日神不動産・施工 丸運建設、https://t23m-navi.jp/indexes/d/134608）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/190422893": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "フォルスコート船橋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フォルスコート船橋」（千葉県船橋市宮本１丁目２０－８、13階、管理会社 日本ハウズイング・旧分譲主 洋伸不動産・施工 木内建設、https://t23m-navi.jp/indexes/d/177018）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/190422870": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "クリオ船橋5番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「クリオ船橋5番館」（千葉県船橋市宮本２丁目１２－７、10階、管理会社 明和地所コミュニティ・旧分譲主 明和地所・施工 本間組、https://t23m-navi.jp/indexes/d/105196）と対応する可能性（推定・距離46m）。名前で確認できないため未登録"
+  },
+  "way/195521802": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "宮本ファミリーマンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「宮本ファミリーマンション」（千葉県船橋市宮本２丁目１４－３０、7階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/362561）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+  },
+  "way/190423108": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション船橋宮本",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション船橋宮本」（千葉県船橋市宮本３丁目１－１、9階、管理会社 大京アステージ・旧分譲主 大京・施工 東急建設、https://t23m-navi.jp/indexes/d/120451）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/393465034": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション船橋第2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション船橋第2」（千葉県船橋市宮本２丁目６－２、7階、管理会社 大京アステージ・旧分譲主 大京・施工 植木組、https://t23m-navi.jp/indexes/d/113631）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  "way/385689025": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション東船橋第2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション東船橋第2」（千葉県船橋市東船橋４丁目１５－１５、8階、管理会社 大京アステージ・旧分譲主 大京・施工 大末建設、https://t23m-navi.jp/indexes/d/162072）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/190423015": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ドラゴンマンション南船橋1番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ドラゴンマンション南船橋1番館」（千葉県船橋市若松１丁目１－２１、13階、管理会社 ライフポート西洋・旧分譲主 大地住販・施工 鉄建建設、https://t23m-navi.jp/indexes/d/190535）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/384844440": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ロイヤルステージ船橋三咲",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ロイヤルステージ船橋三咲」（千葉県船橋市二和東５丁目４８－２０、6階、管理会社 国土信和・旧分譲主 菱和ハウス・施工 五洋建設、https://t23m-navi.jp/indexes/d/147998）と対応する可能性（推定・距離42m）。名前で確認できないため未登録"
+  },
+  "way/205885651": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "船橋グリーンハイツ2ー9ー2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「船橋グリーンハイツ2ー9ー2」（千葉県船橋市緑台２丁目９－２、5階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4195942）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/205883728": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "船橋グリーンハイツ3号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「船橋グリーンハイツ3号棟」（千葉県船橋市緑台２丁目４－３、5階、管理会社 大成有楽不動産・旧分譲主 不明・施工 大成プレハブ、https://t23m-navi.jp/indexes/d/184874）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/318312624": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション高根木戸駅前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション高根木戸駅前」（千葉県船橋市高根台７丁目３３－１、8階、管理会社 大京アステージ・旧分譲主 大京・施工 東洋建設、https://t23m-navi.jp/indexes/d/145166）と対応する可能性（推定・距離52m）。名前で確認できないため未登録"
+  },
+  "way/360050702": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アンビシャス船橋高根台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アンビシャス船橋高根台」（千葉県船橋市高根台２丁目１－２、8階、管理会社 ハリマライフサポート・旧分譲主 アンビシャス・施工 三平建設、https://t23m-navi.jp/indexes/d/105187）と対応する可能性（推定・距離67m）。名前で確認できないため未登録"
+  },
+  "way/356877097": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パールハイツA",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://t23m-navi.jp/indexes/d/212590",
+     "note": "1973年11月築・5階（マンションナビ「高根パールハイツA棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "船橋市街地改造公社",
+     "source_url": "https://t23m-navi.jp/indexes/d/212590",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/356877098": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パールハイツB",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://t23m-navi.jp/indexes/d/380213",
+     "note": "1973年11月築・5階（マンションナビ「高根パールハイツB棟」）。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/391706184": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "コスモ船橋滝不動",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コスモ船橋滝不動」（千葉県船橋市南三咲３丁目２２－１５、7階、管理会社 大和ライフネクスト・旧分譲主 リクルートコスモス・施工 木内建設、https://t23m-navi.jp/indexes/d/117265）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/202061500": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "芝山団地",
+   "relations": [],
+   "memo": "位置と階数が近い物件「芝山団地」（千葉県船橋市芝山３丁目３０－３、5階、管理会社 自主管理・旧分譲主 不明・施工 都市再生機構、https://t23m-navi.jp/indexes/d/126345）と対応する可能性（推定・距離47m）。名前で確認できないため未登録"
+  },
+  "way/355273795": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ファミール津田沼",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/123228",
+     "note": "1995年2月築・8階（マンションナビ「ファミール津田沼」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "丸紅不動産販売",
+     "source_url": "https://t23m-navi.jp/indexes/d/123228",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/123228",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/294990182": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "津田沼スカイハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷川工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/145160",
+     "note": "1982年8月築・8階（マンションナビ「津田沼スカイハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工アーベスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/145160",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/145160",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/294990154": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ザ・パークハウス津田沼前原ガーデンエアリーヒルズ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ザ・パークハウス津田沼前原ガーデンエアリーヒルズ」（千葉県船橋市前原西６丁目１－３２、6階、管理会社 三菱地所コミュニティ・旧分譲主 三菱地所レジデンス・施工 不二建設、https://t23m-navi.jp/indexes/d/4219017）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/707580150": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ファーストシーン津田沼",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大旺建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/127425",
+     "note": "2008年2月築・7階（マンションナビ「ファーストシーン津田沼」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "夢ハウジング",
+     "source_url": "https://t23m-navi.jp/indexes/d/127425",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/127425",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/355273803": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ベルシャトゥ津田沼",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "安藤・間",
+     "source_url": "https://t23m-navi.jp/indexes/d/114805",
+     "note": "1993年3月築・5階（マンションナビ「ベルシャトゥ津田沼」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "カネボウ不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/114805",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京互光",
+     "source_url": "https://t23m-navi.jp/indexes/d/114805",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/355273816": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サーパス津田沼",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サーパス津田沼」（千葉県船橋市前原西１丁目２４－１、9階、管理会社 東急コミュニティー・旧分譲主 穴吹工務店・施工 穴吹工務店、https://t23m-navi.jp/indexes/d/167774）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/355273839": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ルピアコート津田沼",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルピアコート津田沼」（千葉県船橋市前原西４丁目２１－１１、7階、管理会社 中央ビル管理・旧分譲主 中央住宅・施工 イチケン、https://t23m-navi.jp/indexes/d/4211361）と対応する可能性（推定・距離62m）。名前で確認できないため未登録"
+  },
+  "way/392622895": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "津田沼ローレルコート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「津田沼ローレルコート」（千葉県船橋市前原西７丁目１７－１９、8階、管理会社 近鉄住宅管理・旧分譲主 近鉄不動産・施工 埼玉建興、https://t23m-navi.jp/indexes/d/419622）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/355273854": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション津田沼前原",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション津田沼前原」（千葉県船橋市前原西１丁目２５－１５、8階、管理会社 大京アステージ・旧分譲主 大京・施工 東急工建、https://t23m-navi.jp/indexes/d/171185）と対応する可能性（推定・距離44m）。名前で確認できないため未登録"
+  },
+  "way/355273790": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "セントラルコート津田沼2",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/287924",
+     "note": "2001年10月築・7階（マンションナビ「セントラルコート津田沼2」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日本中央地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/287924",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/287924",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/294990150": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズヒルズ津田沼1番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズヒルズ津田沼1番館」（千葉県船橋市前原西６丁目５－１、5階、管理会社 大京アステージ・旧分譲主 大京・施工 前田建設工業、https://t23m-navi.jp/indexes/d/105145）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
+  },
+  "way/202619875": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "インプレスト東船橋",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/126398",
+     "note": "2008年6月築・9階（マンションナビ「インプレスト東船橋」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "双日新都市開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/126398",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/126398",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/392622931": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レクセルプラザ津田沼",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レクセルプラザ津田沼」（千葉県船橋市前原東４丁目１９－１、6階、管理会社 大京アステージ・旧分譲主 扶桑レクセル・施工 村中建設、https://t23m-navi.jp/indexes/d/114747）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/270126148": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "コスモ津田沼グレイスシティB棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コスモ津田沼グレイスシティB棟」（千葉県船橋市飯山満町２丁目４８２－２２、5階、管理会社 大和ライフネクスト・旧分譲主 不明・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/1368855）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/270126152": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション船橋飯山満台1番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション船橋飯山満台1番館」（千葉県船橋市飯山満町２丁目６１８－２、7階、管理会社 大京アステージ・旧分譲主 大京・施工 木内建設、https://t23m-navi.jp/indexes/d/125668）と対応する可能性（推定・距離44m）。名前で確認できないため未登録"
+  },
+  "way/428769103": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グランドムール津田沼",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランドムール津田沼」（千葉県船橋市飯山満町２丁目５３１－１、7階、管理会社 HESTAオークラハウジング・旧分譲主 大倉建設・施工 日本建設、https://t23m-navi.jp/indexes/d/322430）と対応する可能性（推定・距離69m）。名前で確認できないため未登録"
+  },
+  "way/270126169": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グリーンコーポ津田沼タウンヒルズ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グリーンコーポ津田沼タウンヒルズ」（千葉県船橋市二宮１丁目５６－１、12階、管理会社 長谷工コミュニティ・旧分譲主 ニチモ・施工 淺沼組、https://t23m-navi.jp/indexes/d/114736）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/202971976": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "習志野台団地11街区",
+   "relations": [],
+   "memo": "位置と階数が近い物件「習志野台団地11街区」（千葉県船橋市習志野台３丁目１１、5階、管理会社 日本総合住生活・旧分譲主 都市再生機構・施工 不明、https://t23m-navi.jp/indexes/d/162086）と対応する可能性（推定・距離41m）。名前で確認できないため未登録"
+  },
+  "way/294990137": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ルイシャトレ船橋習志野台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ルイシャトレ船橋習志野台」（千葉県船橋市習志野台８丁目４３－１、12階、管理会社 長谷工コミュニティ・旧分譲主 ニチモ・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/120454）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/203123825": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "習志野七ツ台団地",
+   "relations": [],
+   "memo": "位置と階数が近い物件「習志野七ツ台団地」（千葉県船橋市習志野台８丁目２２－２、5階、管理会社 日本総合住生活・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/175196）と対応する可能性（推定・距離67m）。名前で確認できないため未登録"
+  },
+  "way/203123835": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サニータウン習志野台サンハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サニータウン習志野台サンハイツ」（千葉県船橋市習志野台８丁目４１－１、6階、管理会社 合人社計画研究所・旧分譲主 長谷川工務店・施工 長谷川工務店、https://t23m-navi.jp/indexes/d/162074）と対応する可能性（推定・距離53m）。名前で確認できないため未登録"
+  },
+  "way/203123850": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "習志野台サンハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「習志野台サンハイツ」（千葉県船橋市習志野台８丁目４２－２０、6階、管理会社 セイビ・コミュニティ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/259235）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/292586824": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ダイアパレス船橋習志野台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ダイアパレス船橋習志野台」（千葉県船橋市習志野台８丁目１８－１６、6階、管理会社 東急コミュニティー・旧分譲主 ダイア建設・施工 西松建設、https://t23m-navi.jp/indexes/d/125097）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/294990179": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ネオハイツ船橋薬円台公園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ネオハイツ船橋薬円台公園」（千葉県船橋市習志野台４丁目７３－３１、9階、管理会社 大和ライフネクスト・旧分譲主 大和ハウス工業・施工 東海興業、https://t23m-navi.jp/indexes/d/317026）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+  },
+  "way/292586822": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ロータリーパレス習志野",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ロータリーパレス習志野」（千葉県船橋市習志野台４丁目７５－１１、7階、管理会社 日本総合コミュニティー・旧分譲主 総和地所・施工 志多組、https://t23m-navi.jp/indexes/d/113023）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
+  },
+  "way/202971955": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東建北習志野マンションA棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「東建北習志野マンションA棟」（千葉県船橋市習志野台３丁目１３－７、4階、管理会社 東京建物アメニティサポート・旧分譲主 東京建物・施工 大成プレハブ、https://t23m-navi.jp/indexes/d/128206）と対応する可能性（推定・距離41m）。名前で確認できないため未登録"
+  },
+  "way/202971962": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東建北習志野マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「東建北習志野マンション」（千葉県船橋市習志野台３丁目１３－２、4階、管理会社 東京建物アメニティサポート・旧分譲主 東京建物・施工 大成プレハブ、https://t23m-navi.jp/indexes/d/186755）と対応する可能性（推定・距離34m）。名前で確認できないため未登録"
+  },
+  "way/279160956": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レジェイドビオ船橋北習志野",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レジェイドビオ船橋北習志野」（千葉県船橋市習志野台４丁目３９、6階、管理会社 長谷工コミュニティ・旧分譲主 日本エスコン・施工 清水建設・日産建設共同企業体、https://t23m-navi.jp/indexes/d/4195961）と対応する可能性（推定・距離42m）。名前で確認できないため未登録"
+  },
+  "way/279160963": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ヴェラハイツ北習志野",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヴェラハイツ北習志野」（千葉県船橋市習志野台４丁目２２－４、7階、管理会社 伊藤忠アーバンコミュニティ・旧分譲主 ヨートー開発・施工 北野建設、https://t23m-navi.jp/indexes/d/1832740）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+  },
+  "way/202971999": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ロイヤルシャトー習志野台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ロイヤルシャトー習志野台」（千葉県船橋市習志野台３丁目１５－２１、6階、管理会社 大和ライフネクスト・旧分譲主 大和ハウス工業・施工 竹中工務店、https://t23m-navi.jp/indexes/d/317024）と対応する可能性（推定・距離61m）。名前で確認できないため未登録"
+  },
+  "way/279160918": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レクセルマンション習志野台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レクセルマンション習志野台」（千葉県船橋市習志野台４丁目３４－３、7階、管理会社 大京アステージ・旧分譲主 扶桑レクセル・施工 栗本建設工業、https://t23m-navi.jp/indexes/d/162215）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/498000176": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ならしのカメリアサンハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ならしのカメリアサンハイツ」（千葉県船橋市習志野台４丁目４４－９、4階、管理会社 新日本管財・旧分譲主 三建不動産・施工 三井建設、https://t23m-navi.jp/indexes/d/182169）と対応する可能性（推定・距離54m）。名前で確認できないため未登録"
+  },
+  "way/420009554": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークハウス北習志野",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークハウス北習志野」（千葉県船橋市習志野台２丁目１７－１、6階、管理会社 三菱地所コミュニティ・旧分譲主 三菱地所レジデンス・施工 新日本建設、https://t23m-navi.jp/indexes/d/305967）と対応する可能性（推定・距離30m）。名前で確認できないため未登録"
+  },
+  "way/437457597": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "薬園台ハイツ1号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「薬園台ハイツ1号棟」（千葉県船橋市薬円台４丁目７－１、5階、管理会社 自主管理・旧分譲主 不明・施工 三井建設プレハブ、https://t23m-navi.jp/indexes/d/125695）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/365144119": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アルトラージュ薬園台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アルトラージュ薬園台」（千葉県船橋市薬円台１丁目６－１、6階、管理会社 東急コミュニティー・旧分譲主 不明・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/121171）と対応する可能性（推定・距離4m）。名前で確認できないため未登録"
+  },
+  "way/292586825": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "薬円台公園ガーデンハウス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「薬円台公園ガーデンハウス」（千葉県船橋市薬円台４丁目２－２１、6階、管理会社 住友不動産建物サービス・旧分譲主 住友不動産・施工 日本国土開発、https://t23m-navi.jp/indexes/d/857289）と対応する可能性（推定・距離34m）。名前で確認できないため未登録"
+  },
+  "way/392300020": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レクセルマンション薬園台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レクセルマンション薬園台」（千葉県船橋市薬円台５丁目２－１１、7階、管理会社 日本ハウズイング・旧分譲主 扶桑レクセル・施工 不明、https://t23m-navi.jp/indexes/d/161946）と対応する可能性（推定・距離30m）。名前で確認できないため未登録"
+  },
+  "way/392300186": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東急ドエル・アルス薬園台フロントプラザ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「東急ドエル・アルス薬園台フロントプラザ」（千葉県船橋市薬円台６丁目４ー１、5階、管理会社 東急コミュニティー・旧分譲主 東急不動産・施工 飛島建設、https://t23m-navi.jp/indexes/d/4194035）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+  },
+  "way/391862751": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "北習志野セントラルガーデン",
+   "relations": [],
+   "memo": "位置と階数が近い物件「北習志野セントラルガーデン」（千葉県船橋市西習志野３丁目２６－１２、8階、管理会社 日本ハウズイング・旧分譲主 セントラル地所・施工 安藤・間、https://t23m-navi.jp/indexes/d/179869）と対応する可能性（推定・距離34m）。名前で確認できないため未登録"
+  },
+  "way/391862590": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "BELISTA北習志野ウエストストレジデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「BELISTA北習志野ウエストストレジデンス」（千葉県船橋市西習志野３丁目２７ー１、7階、管理会社 三菱地所コミュニティ・旧分譲主 藤和不動産・施工 佐藤工業、https://t23m-navi.jp/indexes/d/4209221）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/391889703": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ソフィア習志野",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ソフィア習志野」（千葉県船橋市西習志野４丁目２４－９、8階、管理会社 双日ライフワン・旧分譲主 日商岩井不動産・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/177481）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/301602658": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "習志野台マンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/375600",
+     "note": "1973年11月築・7階（マンションナビ「習志野台マンション」）。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/391889886": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パインズマンション習志野駅前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パインズマンション習志野駅前」（千葉県船橋市西習志野４丁目２０ー５、6階、管理会社 新昭和リビンズ・旧分譲主 新昭和・施工 松井建設、https://t23m-navi.jp/indexes/d/4189588）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
+  },
+  "way/371587004": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ゼファー船橋薬園台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ゼファー船橋薬園台」（千葉県船橋市田喜野井６丁目３３－１、7階、管理会社 東急コミュニティー・旧分譲主 ゼファー・施工 多田建設、https://t23m-navi.jp/indexes/d/171172）と対応する可能性（推定・距離41m）。名前で確認できないため未登録"
+  },
+  "way/365493786": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グローリア初穂薬園台ステーションプラザ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グローリア初穂薬園台ステーションプラザ」（千葉県船橋市滝台町１０５－１、8階、管理会社 グローリア・旧分譲主 グローリア初穂・施工 村松組、https://t23m-navi.jp/indexes/d/146521）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+  },
+  "way/365493776": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "中銀薬園台マンシオン",
+   "relations": [],
+   "memo": "位置と階数が近い物件「中銀薬園台マンシオン」（千葉県船橋市滝台町１０４－１、5階、管理会社 東京建物アメニティサポート・旧分譲主 不明・施工 前田建設工業、https://t23m-navi.jp/indexes/d/161978）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/308732378": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ユニーブル船橋小室",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ユニーブル船橋小室」（千葉県船橋市小室町３３０７、7階、管理会社 ライフポート西洋・旧分譲主 ユニホー・施工 不明、https://t23m-navi.jp/indexes/d/161997）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/302570874": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ダイアパレス津田沼東",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ダイアパレス津田沼東」（千葉県船橋市習志野５丁目７－１、8階、管理会社 東急コミュニティー・旧分譲主 ダイア建設・施工 大和建設、https://t23m-navi.jp/indexes/d/192997）と対応する可能性（推定・距離4m）。名前で確認できないため未登録"
+  },
+  "way/202976586": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "フェアロージュ津田沼ボスコ館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/363567",
+     "note": "2000年6月築・13階（マンションナビ「フェアロージュ津田沼ボスコ館」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "新日本製鉄",
+     "source_url": "https://t23m-navi.jp/indexes/d/363567",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日鉄興和不動産コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/363567",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/202976579": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "フェアロージュ津田沼ピアッツア館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/1270420",
+     "note": "2000年2月築・13階（マンションナビ「フェアロージュ津田沼ピアッツア館」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "新日本製鐵",
+     "source_url": "https://t23m-navi.jp/indexes/d/1270420",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日鉄興和不動産コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1270420",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/302570979": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "セレナハイム津田沼アブリール",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大和建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/145173",
+     "note": "1998年4月築・9階（マンションナビ「セレナハイム津田沼アブリール」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大和産業",
+     "source_url": "https://t23m-navi.jp/indexes/d/145173",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/145173",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/372548369": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "藤和習志野コープ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「藤和習志野コープ」（千葉県船橋市習志野１丁目１４－２、5階、管理会社 三菱地所コミュニティ・旧分譲主 藤和不動産・施工 フジタ、https://t23m-navi.jp/indexes/d/175191）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/846592259": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "フェリズ木更津",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/565030",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/846592263": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "リリー木更津",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井プレコン",
+     "source_url": "https://t23m-navi.jp/indexes/d/163471",
+     "note": "1998年3月築・13階（マンションナビ「リリー木更津」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "ホームライフ管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/163471",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/952602829": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "デュオヒルズ木更津",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "多田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4208531",
+     "note": "2020年2月築・12階（マンションナビ「デュオヒルズ木更津」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "フージャースコーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4208531",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "フージャースウェルビーイングパートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4208531",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1319944649": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ダイアパレス木更津アクアタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "片山組",
+     "source_url": "https://t23m-navi.jp/indexes/d/294430",
+     "note": "2002年6月築・13階（マンションナビ「ダイアパレス木更津アクアタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ダイア建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/294430",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/294430",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1319944638": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ウィザースレジデンス木更津",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "多田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189508",
+     "note": "2014年1月築・13階（マンションナビ「ウィザースレジデンス木更津」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "新昭和",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189508",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "新昭和リビンズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189508",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1531175086": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パインズマンション木更津2番館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大和建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4195966",
+     "note": "2001年5月築・9階（マンションナビ「パインズマンション木更津2番館」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "新昭和",
+     "source_url": "https://t23m-navi.jp/indexes/d/4195966",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "新昭和リビンズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4195966",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1134045218": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ドリームタワー木更津",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新日本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4222901",
+     "note": "2020年2月築・14階（マンションナビ「ドリームタワー木更津」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "アセットコーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4222901",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "新日本コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/4222901",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/72724456": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズステーションタワー松戸",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/136578",
+     "note": "2002年2月築・26階（マンションナビ「ライオンズステーションタワー松戸」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/136578",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/136578",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/855695219": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グランドムール松戸",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東洋建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/126338",
+     "note": "1991年3月築・7階（マンションナビ「グランドムール松戸」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大倉建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/126338",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "HESTAオークラハウジング",
+     "source_url": "https://t23m-navi.jp/indexes/d/126338",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/851352702": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "江戸川ハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "篠崎建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189907",
+     "note": "1980年9月築・7階（マンションナビ「江戸川ハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "篠崎建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189907",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/273389817": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークホームズ松戸グランフォレスト",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新日本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4195977",
+     "note": "2012年12月築・13階（マンションナビ「パークホームズ松戸グランフォレスト」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4195977",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4195977",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/610274651": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "シャルマンコーポ松戸",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東レ建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/114761",
+     "note": "1986年3月築・7階（マンションナビ「シャルマンコーポ松戸」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東レエンジニアリング",
+     "source_url": "https://t23m-navi.jp/indexes/d/114761",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東洋コミュニティサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/114761",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1550343491": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ザ・パークハウス 松戸本町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "木内建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4215462",
+     "note": "2025年1月築・10階（マンションナビ「ザ・パークハウス松戸本町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4215462",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4215462",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/378892327": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "メゾン松戸本町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「メゾン松戸本町」（千葉県松戸市本町１３－２、7階、管理会社 自主管理・旧分譲主 不明・施工 中央建設、https://t23m-navi.jp/indexes/d/364600）と対応する可能性（推定・距離56m）。名前で確認できないため未登録"
+  },
+  "way/304613264": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "新松戸南パークハウスA棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設飛島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/113599",
+     "note": "1978年2月築・14階（マンションナビ「新松戸南パークハウスA棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/113599",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/113599",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/304615196": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "新松戸南パークハウスB棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設飛島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/123249",
+     "note": "1978年2月築・13階（マンションナビ「新松戸南パークハウスB棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/123249",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/123249",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/993274676": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新松戸西パークハウスA棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/1137667",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1137667",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/987740358": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新松戸西パークハウスD棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/2261466",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/2261466",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/993088052": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "新松戸西パークハウスE棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/128277",
+     "note": "1981年2月築・10階（マンションナビ「新松戸西パークハウスE棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/128277",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/128277",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/993274675": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新松戸西パークハウスB棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/1880968",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1880968",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/987740357": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新松戸西パークハウスC棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/177425",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/177425",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/997639300": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新松戸西パークハウスF棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://t23m-navi.jp/indexes/d/364576",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/364576",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1035244564": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サーパス新松戸",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "穴吹工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/179017",
+     "note": "2012年10月築・8階（マンションナビ「サーパス新松戸」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "穴吹工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/179017",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "穴吹コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/179017",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/304611677": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パインズマンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "真柄建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/1918426",
+     "note": "2012年2月築・14階（マンションナビ「パインズマンション新松戸駅前」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "新昭和",
+     "source_url": "https://t23m-navi.jp/indexes/d/1918426",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "新昭和リビンズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1918426",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/304612531": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライトライフ新松戸",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "浅野工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/149555",
+     "note": "1982年1月築・7階（マンションナビ「ライトライフ新松戸」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/149555",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1104850399": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グランコート新松戸",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大倉建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/164346",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "HESTAオークラハウジング",
+     "source_url": "https://t23m-navi.jp/indexes/d/164346",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/304613818": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ヒルズ新松戸中央公園",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "飛島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/444124",
+     "note": "1998年8月築・6階（マンションナビ「ヒルズ新松戸中央公園」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/444124",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/444124",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/304612527": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サニーコート新松戸",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "埼玉建興",
+     "source_url": "https://t23m-navi.jp/indexes/d/457737",
+     "note": "2005年2月築・5階（マンションナビ「サニーコート新松戸」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "アートハウジング",
+     "source_url": "https://t23m-navi.jp/indexes/d/457737",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "フロントサイドコミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/457737",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/304171363": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ローレル新松戸",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/426897",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/304611997": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "新松戸京葉ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「新松戸京葉ハイツ」（千葉県松戸市新松戸２丁目２１３、5階、管理会社 自主管理・旧分譲主 京葉商事・施工 不明、https://t23m-navi.jp/indexes/d/4193848）と対応する可能性（推定・距離26m）。名前で確認できないため未登録"
+  },
+  "way/304617846": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "プチエトワール",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プチエトワール」（千葉県松戸市新松戸３丁目４５３、6階、管理会社 合人社計画研究所・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/178995）と対応する可能性（推定・距離29m）。名前で確認できないため未登録"
+  },
+  "way/304613311": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "サニーハイム新松戸",
+   "relations": []
+  },
+  "way/304619416": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "オーベルグランディオ新松戸",
+   "relations": [],
+   "memo": "位置と階数が近い物件「オーベルグランディオ新松戸」（千葉県松戸市新松戸南１丁目２９、14階、管理会社 大成有楽不動産・旧分譲主 大成有楽不動産・施工 三平建設、https://t23m-navi.jp/indexes/d/135981）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+  },
+  "way/589990621": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "鶴ハイム",
+   "relations": [],
+   "memo": "位置と階数が近い物件「鶴ハイム」（千葉県松戸市二ツ木１９０３、7階、管理会社 大京アステージ・旧分譲主 銭高建設・施工 不明、https://t23m-navi.jp/indexes/d/177385）と対応する可能性（推定・距離45m）。名前で確認できないため未登録"
+  },
+  "way/161674613": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "新松戸ニューハイツ",
+   "relations": []
+  },
+  "way/1007020516": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "松戸北小金パークホームズ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「松戸北小金パークホームズ」（千葉県松戸市小金３６２－４、10階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産レジデンシャル・施工 三井建設、https://t23m-navi.jp/indexes/d/160169）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
+  },
+  "way/307542623": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グリーンビレッジ馬橋",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/198812",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/622695139": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グローハイツ",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "総合都市開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/179353",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/583230655": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズプラザ北松戸",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/155846",
+     "note": "1999年1月築・14階（マンションナビ「ライオンズプラザ北松戸」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/155846",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/155846",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "relation/8673216": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サーパス北松戸",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サーパス北松戸」（千葉県松戸市北松戸２丁目１６－７、6階、管理会社 穴吹コミュニティ・旧分譲主 穴吹工務店・施工 穴吹工務店、https://t23m-navi.jp/indexes/d/161975）と対応する可能性（推定・距離55m）。名前で確認できないため未登録"
+  },
+  "way/120090139": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "スプリングハイツ",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/164584",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/616420202": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アベニール松戸みのり台",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "野村建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/167974",
+     "note": "1996年6月築・7階（マンションナビ「アベニール松戸みのり台」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/167974",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/167974",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/392456018": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズガーデン松戸みのり台",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大末建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/168718",
+     "note": "2001年7月築・8階（マンションナビ「ライオンズガーデン松戸みのり台」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/168718",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/168718",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/683092802": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "小根本コンド",
+   "relations": [],
+   "memo": "位置と階数が近い物件「小根本コンド」（千葉県松戸市小根本１０８－２、7階、管理会社 自主管理・旧分譲主 不明・施工 北野建設、https://t23m-navi.jp/indexes/d/307418）と対応する可能性（推定・距離28m）。名前で確認できないため未登録"
+  },
+  "way/136503771": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "藤和シティーコープ松戸岩瀬",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://t23m-navi.jp/indexes/d/105185",
+     "note": "1994年7月築・7階（マンションナビ「藤和シティコープ松戸岩瀬」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "藤和不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/105185",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/105185",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/322239281": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ウィズ松戸きらめきの森",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東海興業",
+     "source_url": "https://t23m-navi.jp/indexes/d/105086",
+     "note": "2008年2月築・16階（マンションナビ「ウィズ松戸きらめきの森」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "フージャースコーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/105086",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "フージャースウェルビーイングパートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/105086",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/436652289": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ライオンズプラザ松戸上本郷",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/140415",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/140415",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/611200431": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "松戸グリーンハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://t23m-navi.jp/indexes/d/113533",
+     "note": "1974年7月築・7階（マンションナビ「松戸グリーンハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日本保証マンション",
+     "source_url": "https://t23m-navi.jp/indexes/d/113533",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "エコロ",
+     "source_url": "https://t23m-navi.jp/indexes/d/113533",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/617810717": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ローヤルコーポ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "藤澤建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/105144",
+     "note": "1975年12月築・6階（マンションナビ「上本郷ローヤルコーポ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "藤澤建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/105144",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/620249279": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "リバブル松戸",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/249607",
+     "note": "1974年12月築・9階（マンションナビ「リバブル松戸」）。出典はこの1件のみ"
+    }
+   ]
+  },
+  "way/161839463": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レクセルプライム北小金",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レクセルプライム北小金」（千葉県松戸市大金平２丁目１１６、8階、管理会社 大京アステージ・旧分譲主 扶桑レクセル・施工 川口土木建築工業、https://t23m-navi.jp/indexes/d/160531）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/783286283": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "イートピア小金公園",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大日本土木",
+     "source_url": "https://t23m-navi.jp/indexes/d/154558",
+     "note": "1992年3月築・5階（マンションナビ「イトーピア小金公園」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/154558",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/154558",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1296624598": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ネバーランド北小金サンフォート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/115415",
+     "note": "2006年7月築・9階（マンションナビ「ネバーランド北小金サンフォート」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日本エスコン",
+     "source_url": "https://t23m-navi.jp/indexes/d/115415",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "カシワバラ・デイズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/115415",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1062947194": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グリーンコーポ五香",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大日本土木",
+     "source_url": "https://t23m-navi.jp/indexes/d/322432",
+     "note": "1987年3月築・8階（マンションナビ「グリーンコーポ五香」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ニチモ",
+     "source_url": "https://t23m-navi.jp/indexes/d/322432",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/322432",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/616109005": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ライオンズマンション東松戸",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/163455",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/163455",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/406898622": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サーパス常盤平",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "穴吹工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/113602",
+     "note": "2003年2月築・9階（マンションナビ「サーパス常盤平」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "穴吹工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/113602",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "穴吹コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/113602",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/393543726": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "常盤平コーポ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「常盤平コーポ」（千葉県松戸市常盤平１丁目２６－１、6階、管理会社 日本ハウズイング・旧分譲主 日立造船・施工 長谷川工務店、https://t23m-navi.jp/indexes/d/171164）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/1521253283": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ルピアコート松戸五香",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "川村工営",
+     "source_url": "https://t23m-navi.jp/indexes/d/4216356",
+     "note": "2025年2月築・11階（マンションナビ「ルピアコート松戸五香」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "中央住宅",
+     "source_url": "https://t23m-navi.jp/indexes/d/4216356",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三信住建",
+     "source_url": "https://t23m-navi.jp/indexes/d/4216356",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/393314828": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レクセルガーデン常盤平",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レクセルガーデン常盤平」（千葉県松戸市常盤平１丁目２２－７、7階、管理会社 大京アステージ・旧分譲主 扶桑レクセル・施工 三平建設、https://t23m-navi.jp/indexes/d/322404）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/390426125": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レクセルマンション常盤平",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レクセルマンション常盤平」（千葉県松戸市常盤平３丁目３－３、6階、管理会社 大京アステージ・旧分譲主 扶桑レクセル・施工 安藤・間、https://t23m-navi.jp/indexes/d/115439）と対応する可能性（推定・距離29m）。名前で確認できないため未登録"
+  },
+  "way/1562265170": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "モアステージ松戸六高台デルニエ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/177515",
+     "note": "1994年2月築・10階（マンションナビ「モアステージ松戸六高台デルニエ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/177515",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/177515",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1562265169": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "モアステージ松戸六高台プルミエ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/128257",
+     "note": "1993年11月築・7階（マンションナビ「モアステージ松戸六高台プルミエ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/128257",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/128257",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/624078095": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "六実マンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "冨士工",
+     "source_url": "https://t23m-navi.jp/indexes/d/979346",
+     "note": "1974年12月築・7階（マンションナビ「六実マンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/979346",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1562265171": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "松戸六高台プリンスハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/114930",
+     "note": "1991年1月築・10階（マンションナビ「松戸六高台プリンスハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "王子不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/114930",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "王子不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/114930",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1015722358": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "東和リバーサイド野田",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/131565",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1228575754": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ダイアパレス茂原",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ダイアパレス茂原」（千葉県茂原市上林１５８－１、8階、管理会社 東急コミュニティー・旧分譲主 ダイア建設・施工 東海興業、https://t23m-navi.jp/indexes/d/105236）と対応する可能性（推定・距離38m）。名前で確認できないため未登録"
+  },
+  "way/919593152": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アルファグランデ成田五番街",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アルファグランデ成田五番街」（千葉県成田市加良部１丁目２－１、10階、管理会社 スターツアメニティー・旧分譲主 スターツ・施工 淺沼組、https://t23m-navi.jp/indexes/d/4191323）と対応する可能性（推定・距離37m）。名前で確認できないため未登録"
+  },
+  "way/401428815": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "スカイタウン成田",
+   "relations": []
+  },
+  "way/187054408": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "スカイプラザステーションタワー アネックス棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/861298",
+     "note": "2003年11月築・8階（マンションナビ「スカイプラザステーションタワーアネックス棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "山万",
+     "source_url": "https://t23m-navi.jp/indexes/d/861298",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ワイエム総合サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/861298",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/187054414": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "スカイプラザステーションタワー タワー棟",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "ワイエム総合サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/1800250",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/444354961": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アパガーデンパレス佐倉駅前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アパガーデンパレス佐倉駅前」（千葉県佐倉市表町３丁目２６－２０、14階、管理会社 コムクレアール・旧分譲主 アパマンション・施工 アパ建設、https://t23m-navi.jp/indexes/d/121067）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/484150379": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "佐倉ステーションゲートサウスウイング",
+   "relations": [],
+   "memo": "位置と階数が近い物件「佐倉ステーションゲートサウスウイング」（千葉県佐倉市栄町１４、13階、管理会社 三菱地所コミュニティ・旧分譲主 藤和不動産・施工 京成建設、https://t23m-navi.jp/indexes/d/168761）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+  },
+  "relation/19276224": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "津田沼ザ・タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4205272",
+     "note": "2020年4月築・44階（マンションナビ「津田沼ザタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4205272",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4205272",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/191432563": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "幹線谷津マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「幹線谷津マンション」（千葉県習志野市谷津３丁目１３－８、7階、管理会社 自主管理・旧分譲主 幹線都市開発・施工 三井建設、https://t23m-navi.jp/indexes/d/175126）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/435602327": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "リーデンススクエア津田沼",
+   "relations": [],
+   "memo": "位置と階数が近い物件「リーデンススクエア津田沼」（千葉県習志野市津田沼１丁目１２－７、11階、管理会社 三菱地所コミュニティ・旧分譲主 藤和不動産・施工 白井建設、https://t23m-navi.jp/indexes/d/140423）と対応する可能性（推定・距離59m）。名前で確認できないため未登録"
+  },
+  "way/394632356": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ソライエ柏豊四季",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/3805271",
+     "note": "2015年7月築・10階（マンションナビ「ソライエ柏豊四季」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東武鉄道",
+     "source_url": "https://t23m-navi.jp/indexes/d/3805271",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/3805271",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1556502861": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "モアステージ南柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「モアステージ南柏」（千葉県柏市豊四季３４５－４、7階、管理会社 長谷工コミュニティ・旧分譲主 長谷工不動産・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/126391）と対応する可能性（推定・距離53m）。名前で確認できないため未登録"
+  },
+  "way/1315945910": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "オハナ柏たなかパークフロント",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213989",
+     "note": "2024年10月築・14階（マンションナビ「オハナ柏たなかパークフロント」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213989",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213989",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1315945911": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークホームズ柏たなか",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213127",
+     "note": "2024年2月築・14階（マンションナビ「パークホームズ柏たなか」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213127",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213127",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/774736284": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "シャリエ柏たなかステーションヴィラ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4197573",
+     "note": "2017年6月築・7階（マンションナビ「シャリエ柏たなかステーションヴィラ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東レ建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4197573",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4197573",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1242106006": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークシティ柏の葉キャンパスサウスマークタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4214447",
+     "note": "2021年11月築・29階（マンションナビ「パークシティ柏の葉キャンパスサウスマークタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4214447",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4214447",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/684896060": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークシティ柏の葉キャンパス　ザ・ゲートタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189974",
+     "note": "2016年11月築・36階（マンションナビ「パークシティ柏の葉キャンパスザゲートタワーイースト」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189974",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189974",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1042252293": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークシティ柏の葉キャンパス　サウスフロント",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206117",
+     "note": "2018年12月築・20階（マンションナビ「パークシティ柏の葉キャンパスサウスフロントサウスレジデンス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206117",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206117",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1563559613": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ヴィスタガーデン柏の葉キャンパス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ヴィスタガーデン柏の葉キャンパス」（千葉県柏市若柴１６０－１８、9階、管理会社 長谷工コミュニティ・旧分譲主 東武不動産・施工 不二建設、https://t23m-navi.jp/indexes/d/139388）と対応する可能性（推定・距離49m）。名前で確認できないため未登録"
+  },
+  "way/1562676355": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グランヴィル松葉",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランヴィル松葉」（千葉県柏市松葉町１丁目１８、9階、管理会社 日本総合住生活・旧分譲主 不明・施工 住宅都市整備公団、https://t23m-navi.jp/indexes/d/138796）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/1562675987": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "北柏ライフタウン",
+   "relations": [],
+   "memo": "位置と階数が近い物件「北柏ライフタウン」（千葉県柏市松葉町５丁目１９－１３、5階、管理会社 日本総合住生活・旧分譲主 住宅都市整備公団・施工 清水建設、https://t23m-navi.jp/indexes/d/105120）と対応する可能性（推定・距離49m）。名前で確認できないため未登録"
+  },
+  "way/1560193995": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "柏コーポラス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「柏コーポラス」（千葉県柏市明原１丁目４－１４、6階、管理会社 長谷工コミュニティ・旧分譲主 長谷工不動産・施工 長谷川工務店、https://t23m-navi.jp/indexes/d/151546）と対応する可能性（推定・距離44m）。名前で確認できないため未登録"
+  },
+  "way/1560200990": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "プレジール柏明原",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プレジール柏明原」（千葉県柏市明原４丁目３－３、5階、管理会社 長谷工コミュニティ・旧分譲主 エイビス・施工 森組、https://t23m-navi.jp/indexes/d/1351329）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/1560196268": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パイロットハウス柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パイロットハウス柏」（千葉県柏市明原２丁目９－１０、5階、管理会社 大成有楽不動産・旧分譲主 日本パイロットハウス・施工 大成プレハブ、https://t23m-navi.jp/indexes/d/175775）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/1560193831": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ブルーハイツ柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ブルーハイツ柏」（千葉県柏市明原１丁目２－５、6階、管理会社 自主管理・旧分譲主 不明・施工 今西組、https://t23m-navi.jp/indexes/d/230415）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/1560636817": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パレドール柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パレドール柏」（千葉県柏市富里３丁目３－１１、5階、管理会社 エヌティーコーポレーション・旧分譲主 日帝商事・施工 不明、https://t23m-navi.jp/indexes/d/168708）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/1147339695": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サーパスシティ柏",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "穴吹工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/168658",
+     "note": "2002年1月築・15階（マンションナビ「サーパスシティ柏」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "穴吹工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/168658",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "穴吹コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/168658",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1560632822": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ニックアーバンハイム柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ニックアーバンハイム柏」（千葉県柏市旭町２丁目１０－３０、7階、管理会社 ナイスコミュニティー・旧分譲主 日榮不動産・施工 日本国土開発、https://t23m-navi.jp/indexes/d/175188）と対応する可能性（推定・距離49m）。名前で確認できないため未登録"
+  },
+  "way/1560632826": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "イクシア柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「イクシア柏」（千葉県柏市旭町２丁目１０－３１、8階、管理会社 大京アステージ・旧分譲主 ジョイント・ランド・施工 埼玉建興、https://t23m-navi.jp/indexes/d/161987）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
+  },
+  "way/1124069975": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ルイシャトレ柏旭町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "佐伯建設工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/173698",
+     "note": "2002年8月築・14階（マンションナビ「ルイシャトレ柏旭町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ニチモ",
+     "source_url": "https://t23m-navi.jp/indexes/d/173698",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/173698",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1560637560": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "カクタス南柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「カクタス南柏」（千葉県柏市豊町２丁目２－１０、8階、管理会社 長谷工コミュニティ・旧分譲主 日鉱不動産・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/160172）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
+  },
+  "way/1560637388": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グランシエロ柏ライフアリーナ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランシエロ柏ライフアリーナ」（千葉県柏市豊町２丁目５－４３、8階、管理会社 日本ハウズイング・旧分譲主 川口土木建築工業・施工 川口土木建築工業、https://t23m-navi.jp/indexes/d/113580）と対応する可能性（推定・距離56m）。名前で確認できないため未登録"
+  },
+  "way/1560638124": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "コンドミニアム南柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コンドミニアム南柏」（千葉県柏市南柏１丁目３－５、8階、管理会社 東急コミュニティー・旧分譲主 日本信販・施工 佐藤工業、https://t23m-navi.jp/indexes/d/154559）と対応する可能性（推定・距離37m）。名前で確認できないため未登録"
+  },
+  "way/1560637796": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズガーデン南柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズガーデン南柏」（千葉県柏市南柏２丁目７－２０、8階、管理会社 大京アステージ・旧分譲主 大京・施工 大末建設、https://t23m-navi.jp/indexes/d/168764）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/1560637813": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション南柏パークサイド",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション南柏パークサイド」（千葉県柏市南柏２丁目６－２、6階、管理会社 大京アステージ・旧分譲主 大京・施工 不明、https://t23m-navi.jp/indexes/d/168671）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
+  },
+  "way/1560637828": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズステーションスクエア南柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズステーションスクエア南柏」（千葉県柏市南柏２丁目８－３、9階、管理会社 大京アステージ・旧分譲主 大京・施工 埼玉建興、https://t23m-navi.jp/indexes/d/317079）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/1560638141": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "高南ダイアパレス南柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「高南ダイアパレス南柏」（千葉県柏市南柏１丁目４－８、5階、管理会社 東急コミュニティー・旧分譲主 ダイア建設・施工 三進建設、https://t23m-navi.jp/indexes/d/147988）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  "way/1560638439": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パインズマンション南柏クリエール",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パインズマンション南柏クリエール」（千葉県柏市南柏１丁目７－１８、7階、管理会社 新昭和リビンズ・旧分譲主 新昭和・施工 村本建設、https://t23m-navi.jp/indexes/d/159321）と対応する可能性（推定・距離40m）。名前で確認できないため未登録"
+  },
+  "way/1560638440": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ジェネラス南柏駅前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ジェネラス南柏駅前」（千葉県柏市南柏１丁目７－２、14階、管理会社 穴吹コミュニティ・旧分譲主 地産トーカン・施工 不明、https://t23m-navi.jp/indexes/d/317413）と対応する可能性（推定・距離30m）。名前で確認できないため未登録"
+  },
+  "way/1560638132": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グランデ南柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランデ南柏」（千葉県柏市南柏１丁目２－５、6階、管理会社 自主管理・旧分譲主 大塚建設不動産部・施工 大塚建設、https://t23m-navi.jp/indexes/d/377470）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/1560638793": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グレース南柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グレース南柏」（千葉県柏市南柏１丁目１－７、5階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/140436）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/1560638146": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ドエル南柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ドエル南柏」（千葉県柏市南柏１丁目４ー１５、8階、管理会社 自主管理・旧分譲主 駒木ハウジングセンター・施工 コマキ建設工業、https://t23m-navi.jp/indexes/d/4192667）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/1560638862": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アイディーコート南柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アイディーコート南柏」（千葉県柏市南柏中央２－１０、12階、管理会社 伏見管理サービス・旧分譲主 一建設・施工 不明、https://t23m-navi.jp/indexes/d/335232）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
+  },
+  "way/1562439541": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライフプラザ柏豊住",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライフプラザ柏豊住」（千葉県柏市豊住１丁目３－１４、6階、管理会社 東急コミュニティー・旧分譲主 日鉄ライフ・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/154645）と対応する可能性（推定・距離62m）。名前で確認できないため未登録"
+  },
+  "way/1561493361": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レクセルガーデン南柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レクセルガーデン南柏」（千葉県柏市豊住１丁目１－１９、8階、管理会社 大京アステージ・旧分譲主 扶桑レクセル・施工 不明、https://t23m-navi.jp/indexes/d/180418）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/1564850859": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ブライエント柏光ヶ丘",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ブライエント柏光ヶ丘」（千葉県柏市光ケ丘団地２ー１、6階、管理会社 フージャースコーポレーション・旧分譲主 栄泉不動産・施工 東洋建設、https://t23m-navi.jp/indexes/d/4190032）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
+  },
+  "way/1564852107": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ベルドゥムール南柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ベルドゥムール南柏」（千葉県柏市東中新宿４丁目１－１５、10階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 河合工務店・施工 安藤・間、https://t23m-navi.jp/indexes/d/126051）と対応する可能性（推定・距離48m）。名前で確認できないため未登録"
+  },
+  "way/1564855149": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "フィルハイム北小金",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フィルハイム北小金」（千葉県柏市中新宿１丁目１１－１１、6階、管理会社 東急コミュニティー・旧分譲主 不明・施工 白石建設、https://t23m-navi.jp/indexes/d/160511）と対応する可能性（推定・距離55m）。名前で確認できないため未登録"
+  },
+  "way/1564855315": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グランデージ南柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランデージ南柏」（千葉県柏市中新宿３丁目９－５、5階、管理会社 自主管理・旧分譲主 不明・施工 白石建設、https://t23m-navi.jp/indexes/d/114808）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+  },
+  "way/1567297933": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ベルドゥムール柏湯元温泉",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ベルドゥムール柏湯元温泉」（千葉県柏市青葉台２丁目２４－１、11階、管理会社 日本ハウズイング・旧分譲主 リベレステ・施工 安藤・間、https://t23m-navi.jp/indexes/d/115406）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+  },
+  "way/1567297935": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ビューパレー南柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ビューパレー南柏」（千葉県柏市青葉台２丁目１－２、10階、管理会社 京阪カインド・旧分譲主 木下工務店・施工 長谷川工務店、https://t23m-navi.jp/indexes/d/160161）と対応する可能性（推定・距離62m）。名前で確認できないため未登録"
+  },
+  "way/1567296332": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "常盤平スカイハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「常盤平スカイハイツ」（千葉県柏市青葉台２丁目２７－１５、6階、管理会社 長谷工コミュニティ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/165501）と対応する可能性（推定・距離29m）。名前で確認できないため未登録"
+  },
+  "way/1567479889": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "シティパル南柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シティパル南柏」（千葉県柏市青葉台１丁目１１－５７、7階、管理会社 東急コミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1872832）と対応する可能性（推定・距離51m）。名前で確認できないため未登録"
+  },
+  "way/1563531801": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "北柏宿連寺ハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「北柏宿連寺ハイツ」（千葉県柏市宿連寺２３９－１、8階、管理会社 伊藤忠アーバンコミュニティ・旧分譲主 長谷工不動産・施工 長谷川工務店、https://t23m-navi.jp/indexes/d/166676）と対応する可能性（推定・距離38m）。名前で確認できないため未登録"
+  },
+  "way/1563122993": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "コーポニュートミセ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コーポニュートミセ」（千葉県柏市根戸７１ー６、4階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4193851）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
+  },
+  "way/1561653997": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グランコート北柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランコート北柏」（千葉県柏市北柏３丁目３－１０、8階、管理会社 HESTAオークラハウジング・旧分譲主 大倉建設・施工 日本建設、https://t23m-navi.jp/indexes/d/113555）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/1561653989": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グランコート北柏2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランコート北柏2」（千葉県柏市北柏２丁目１２－７、10階、管理会社 HESTAオークラハウジング・旧分譲主 大倉建設・施工 日本建設、https://t23m-navi.jp/indexes/d/154786）と対応する可能性（推定・距離60m）。名前で確認できないため未登録"
+  },
+  "way/1561654036": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "フジタ北柏マンション",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フジタ北柏マンション」（千葉県柏市北柏３丁目７－２、5階、管理会社 東急コミュニティー・旧分譲主 藤田観光・施工 不明、https://t23m-navi.jp/indexes/d/168832）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/700648141": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズタワー柏",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189287",
+     "note": "2016年4月築・27階（マンションナビ「ライオンズタワー柏」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189287",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189287",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1242095307": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークホームズ柏タワーレジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4214027",
+     "note": "2021年8月築・21階（マンションナビ「パークホームズ柏タワーレジデンス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4214027",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4214027",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1561664430": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アインズコート柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アインズコート柏」（千葉県柏市柏３１３－１、5階、管理会社 クラシテ・旧分譲主 新日本ハウジング・施工 冨士工、https://t23m-navi.jp/indexes/d/135755）と対応する可能性（推定・距離52m）。名前で確認できないため未登録"
+  },
+  "way/1567625601": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ウィズ柏ヒルサイドテラス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ウィズ柏ヒルサイドテラス」（千葉県柏市柏９８３－１、8階、管理会社 フージャースウェルビーイングパートナーズ・旧分譲主 フージャースコーポレーション・施工 埼玉建興、https://t23m-navi.jp/indexes/d/500772）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/1564848877": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サーパス柏イーストテラス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サーパス柏イーストテラス」（千葉県柏市柏７丁目４－１９、7階、管理会社 穴吹コミュニティ・旧分譲主 穴吹工務店・施工 穴吹工務店、https://t23m-navi.jp/indexes/d/105224）と対応する可能性（推定・距離30m）。名前で確認できないため未登録"
+  },
+  "way/1215942323": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "穂高第2ブラザーズ柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「穂高第2ブラザーズ柏」（千葉県柏市中央町５－１６、10階、管理会社 日本ハウズイング・旧分譲主 穂高ハウス・施工 島藤建設工業、https://t23m-navi.jp/indexes/d/151547）と対応する可能性（推定・距離34m）。名前で確認できないため未登録"
+  },
+  "way/1147339685": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エイム柏",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/899534",
+     "note": "1984年12月築・8階（マンションナビ「エイム柏」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東武百貨店",
+     "source_url": "https://t23m-navi.jp/indexes/d/899534",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "プロスペック",
+     "source_url": "https://t23m-navi.jp/indexes/d/899534",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1560419462": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズマンション柏第2",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズマンション柏第2」（千葉県柏市あけぼの２丁目２－２２、10階、管理会社 大京アステージ・旧分譲主 大京・施工 前田建設工業、https://t23m-navi.jp/indexes/d/171244）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/1560417269": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークハイツ柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークハイツ柏」（千葉県柏市あけぼの５丁目２－２５、9階、管理会社 長友・旧分譲主 日本ランディック・施工 清水建設、https://t23m-navi.jp/indexes/d/155847）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/1560420119": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レジデンシャルスター柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レジデンシャルスター柏」（千葉県柏市あけぼの４丁目３－１、7階、管理会社 クレアスコミュニティー・旧分譲主 ダイナシティ・施工 西松建設、https://t23m-navi.jp/indexes/d/112989）と対応する可能性（推定・距離42m）。名前で確認できないため未登録"
+  },
+  "way/1560194862": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "センチュリー柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「センチュリー柏」（千葉県柏市あけぼの４丁目１１－１、7階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1212533）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+  },
+  "way/1560195484": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サーパス柏ウエストタワー",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サーパス柏ウエストタワー」（千葉県柏市あけぼの４丁目３－１６、14階、管理会社 穴吹コミュニティ・旧分譲主 穴吹工務店・施工 穴吹工務店、https://t23m-navi.jp/indexes/d/173721）と対応する可能性（推定・距離28m）。名前で確認できないため未登録"
+  },
+  "way/1560196710": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライネスハイム柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライネスハイム柏」（千葉県柏市あけぼの４丁目４－２、4階、管理会社 マスタリー・旧分譲主 日立造船不動産・施工 西松建設、https://t23m-navi.jp/indexes/d/114741）と対応する可能性（推定・距離29m）。名前で確認できないため未登録"
+  },
+  "way/1560418575": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "柏あけぼのパークホームズ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「柏あけぼのパークホームズ」（千葉県柏市あけぼの３丁目８－１６、7階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産レジデンシャル・施工 不動建設、https://t23m-navi.jp/indexes/d/159795）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  "way/1562770755": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ビューパレー柏千代田",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ビューパレー柏千代田」（千葉県柏市千代田１丁目５－３５、11階、管理会社 京阪カインド・旧分譲主 木下工務店・施工 大成プレハブ、https://t23m-navi.jp/indexes/d/168789）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/1562770760": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サンクレイドル柏千代田",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンクレイドル柏千代田」（千葉県柏市千代田１丁目５－４１、13階、管理会社 伏見管理サービス・旧分譲主 不明・施工 五大建設工業、https://t23m-navi.jp/indexes/d/391159）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  "way/1562771114": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "チサンロイヤルステージ柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「チサンロイヤルステージ柏」（千葉県柏市千代田１丁目５－４８、9階、管理会社 穴吹コミュニティ・旧分譲主 地産・施工 不明、https://t23m-navi.jp/indexes/d/126326）と対応する可能性（推定・距離57m）。名前で確認できないため未登録"
+  },
+  "way/1562771159": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レクセルマンション柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レクセルマンション柏」（千葉県柏市東１丁目３－３、7階、管理会社 大京アステージ・旧分譲主 扶桑レクセル・施工 淺川組、https://t23m-navi.jp/indexes/d/444130）と対応する可能性（推定・距離40m）。名前で確認できないため未登録"
+  },
+  "way/1562770313": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "コルサム柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コルサム柏」（千葉県柏市東１丁目２－１７、6階、管理会社 日本ハウズイング・旧分譲主 不明・施工 小川建設、https://t23m-navi.jp/indexes/d/147207）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/1562771111": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エクセレント柏アルトロ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクセレント柏アルトロ」（千葉県柏市東１丁目２－１６、14階、管理会社 新日本コミュニティ・旧分譲主 新日本建設・施工 新日本建設、https://t23m-navi.jp/indexes/d/123236）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/1562771113": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レリアコート柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レリアコート柏」（千葉県柏市東１丁目２－１７、10階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 南海辰村建設・施工 南海辰村建設、https://t23m-navi.jp/indexes/d/4191202）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/1174539811": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "KPLACE",
+   "relations": [],
+   "memo": "位置と階数が近い物件「KPLACE」（千葉県柏市桜台１５－１８、7階、管理会社 長谷工コミュニティ・旧分譲主 田中建設・施工 勝村建設、https://t23m-navi.jp/indexes/d/174466）と対応する可能性（推定・距離45m）。名前で確認できないため未登録"
+  },
+  "way/1566980781": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ジュネシオン柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ジュネシオン柏」（千葉県柏市東台本町１２－２３、5階、管理会社 ライフポート西洋・旧分譲主 ミツウロコ・施工 東急建設、https://t23m-navi.jp/indexes/d/159926）と対応する可能性（推定・距離48m）。名前で確認できないため未登録"
+  },
+  "way/1564806640": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サンパセオ新柏D号館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンパセオ新柏D号館」（千葉県柏市新柏１丁目１２－１、14階、管理会社 日本ハウズイング・旧分譲主 東武鉄道・施工 清水建設、https://t23m-navi.jp/indexes/d/313960）と対応する可能性（推定・距離40m）。名前で確認できないため未登録"
+  },
+  "way/1564806799": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サンパセオ新柏アネックス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンパセオ新柏アネックス」（千葉県柏市新柏１丁目１３－１、8階、管理会社 東武ビルマネジメント・旧分譲主 東武百貨店・施工 清水建設、https://t23m-navi.jp/indexes/d/113026）と対応する可能性（推定・距離59m）。名前で確認できないため未登録"
+  },
+  "way/1564806636": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サンパセオ新柏C号館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンパセオ新柏C号館」（千葉県柏市新柏１丁目１２－１、7階、管理会社 日本ハウズイング・旧分譲主 東武百貨店・施工 清水建設、https://t23m-navi.jp/indexes/d/138795）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+  },
+  "way/1566976449": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "モアステージ柏",
+   "relations": [],
+   "memo": "位置と階数が近い物件「モアステージ柏」（千葉県柏市酒井根２丁目３－１、7階、管理会社 長谷工コミュニティ・旧分譲主 長谷工不動産・施工 不明、https://t23m-navi.jp/indexes/d/162792）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+  },
+  "way/1568746480": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レックス柏逆井",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レックス柏逆井」（千葉県柏市逆井２丁目１－１５、6階、管理会社 長谷工コミュニティ・旧分譲主 兼松都市開発・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/145172）と対応する可能性（推定・距離66m）。名前で確認できないため未登録"
+  },
+  "way/1569305659": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グローバル五香",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グローバル五香」（千葉県柏市しいの木台４丁目５０、5階、管理会社 伊藤忠アーバンコミュニティ・旧分譲主 エーワン商事・施工 佐藤工業、https://t23m-navi.jp/indexes/d/126400）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+  },
+  "way/1556363206": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "北柏パークホームズ1番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「北柏パークホームズ1番館」（千葉県柏市北柏台１３－２、5階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産レジデンシャル・施工 長谷川コーポレーション、https://t23m-navi.jp/indexes/d/4194015）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+  },
+  "way/1556363202": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "北柏パークホームズ2番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「北柏パークホームズ2番館」（千葉県柏市北柏台１１、6階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産レジデンシャル・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/163378）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+  },
+  "way/1556482982": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "大津ケ丘第2住宅",
+   "relations": [],
+   "memo": "位置と階数が近い物件「大津ケ丘第2住宅」（千葉県柏市大津ケ丘２丁目３１、5階、管理会社 日本総合住生活・旧分譲主 住宅都市整備公団・施工 不明、https://t23m-navi.jp/indexes/d/4191908）と対応する可能性（推定・距離41m）。名前で確認できないため未登録"
+  },
+  "way/1556483703": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "大津ケ丘第1住宅",
+   "relations": [],
+   "memo": "位置と階数が近い物件「大津ケ丘第1住宅」（千葉県柏市大津ケ丘３丁目１－５、5階、管理会社 日本総合住生活・旧分譲主 住宅都市整備公団・施工 不明、https://t23m-navi.jp/indexes/d/4213510）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/1560171605": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "コスモ柏東",
+   "relations": [],
+   "memo": "位置と階数が近い物件「コスモ柏東」（千葉県柏市塚崎１丁目１－１、7階、管理会社 大和ライフネクスト・旧分譲主 リクルートコスモス・施工 三井建設、https://t23m-navi.jp/indexes/d/151555）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+  },
+  "way/792151500": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パインズマンション五井駅前タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "村本建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/135966",
+     "note": "2005年10月築・15階（マンションナビ「パインズマンション五井駅前タワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "新昭和",
+     "source_url": "https://t23m-navi.jp/indexes/d/135966",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "新昭和リビンズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/135966",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1104894344": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グリーンパーク南流山駅前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グリーンパーク南流山駅前」（千葉県流山市南流山３丁目１－６、11階、管理会社 長谷工コミュニティ・旧分譲主 不明・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/132057）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/1104551548": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サンハイツ南流山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://t23m-navi.jp/indexes/d/188612",
+     "note": "1981年8月築・11階（マンションナビ「サンハイツ南流山」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "殖産土地相互",
+     "source_url": "https://t23m-navi.jp/indexes/d/188612",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/571148048": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ライオンズマンション南流山",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/224563",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/224563",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1115704346": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "藤和南流山コープ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「藤和南流山コープ」（千葉県流山市南流山３丁目１１－１、5階、管理会社 三菱地所コミュニティ・旧分譲主 藤和不動産・施工 不明、https://t23m-navi.jp/indexes/d/173715）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
+  },
+  "way/1097646225": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "プレミアムステージ南流山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「プレミアムステージ南流山」（千葉県流山市南流山１丁目２４－１、6階、管理会社 野村不動産パートナーズ・旧分譲主 村本建設・施工 村本建設、https://t23m-navi.jp/indexes/d/1001238）と対応する可能性（推定・距離42m）。名前で確認できないため未登録"
+  },
+  "way/413051773": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ダイアパレス北小金ヒルズ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ダイアパレス北小金ヒルズ」（千葉県流山市前ケ崎６５９－１１、9階、管理会社 東急コミュニティー・旧分譲主 ダイア建設・施工 新日本建設、https://t23m-navi.jp/indexes/d/115428）と対応する可能性（推定・距離28m）。名前で確認できないため未登録"
+  },
+  "way/413051774": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グランドステージ北小金",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グランドステージ北小金」（千葉県流山市前ケ崎６２６－５、9階、管理会社 ダイヤモンドコミュニティ・旧分譲主 ヒューザー・施工 ナカノフドー建設、https://t23m-navi.jp/indexes/d/345024）と対応する可能性（推定・距離65m）。名前で確認できないため未登録"
+  },
+  "way/438914627": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アパタワーズ八千代緑が丘",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アパタワーズ八千代緑が丘」（千葉県八千代市緑が丘１丁目２－２、20階、管理会社 合人社計画研究所・旧分譲主 アパマンション・施工 アパ建設、https://t23m-navi.jp/indexes/d/167109）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/438914585": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークタワー八千代緑が丘",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークタワー八千代緑が丘」（千葉県八千代市緑が丘１丁目２－１、31階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産レジデンシャル・施工 不明、https://t23m-navi.jp/indexes/d/1750868）と対応する可能性（推定・距離52m）。名前で確認できないため未登録"
+  },
+  "way/442998775": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "カムザスクエア八千代緑が丘エスタシオン",
+   "relations": [],
+   "memo": "位置と階数が近い物件「カムザスクエア八千代緑が丘エスタシオン」（千葉県八千代市緑が丘１丁目４－１、13階、管理会社 野村不動産パートナーズ・旧分譲主 野村不動産・施工 竹中工務店、https://t23m-navi.jp/indexes/d/127404）と対応する可能性（推定・距離42m）。名前で確認できないため未登録"
+  },
+  "way/1245138451": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "シティテラス八千代緑が丘ステーションコート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4196033",
+     "note": "2017年1月築・19階（マンションナビ「シティテラス八千代緑が丘ステーションコート」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4196033",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "住友不動産建物サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4196033",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/445165280": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アルファグランデ八千代村上",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アルファグランデ八千代村上」（千葉県八千代市村上南２丁目１４－１、10階、管理会社 スターツアメニティー・旧分譲主 スターツデベロップメント・施工 奥村組、https://t23m-navi.jp/indexes/d/1881267）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/377081813": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ラ・メール鴨川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/287927",
+     "note": "1984年11月築・14階（マンションナビ「ラメール鴨川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/287927",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/377080472": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サンライズコースト鴨川",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サンライズコースト鴨川」（千葉県鴨川市前原３５６、14階、管理会社 ケイジーエム・旧分譲主 野村不動産・施工 熊谷組、https://t23m-navi.jp/indexes/d/171265）と対応する可能性（推定・距離66m）。名前で確認できないため未登録"
+  },
+  "way/724651550": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "鴨川マリーナハイツ",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "吉田屋サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/127384",
+     "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "馬淵建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193963",
+     "note": "1989年10月築・14階（マンションナビ「三協白井鴨川マリーナハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三協企業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193963",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/723874683": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "鴨川グランドタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/113611",
+     "note": "1992年11月築・33階（マンションナビ「鴨川グランドタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "鴨川グランドホテル",
+     "source_url": "https://t23m-navi.jp/indexes/d/113611",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/113611",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/724637334": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ジェネピア鴨川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/147968",
+     "note": "1991年7月築・15階（マンションナビ「ジェネピア鴨川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ゼネラルビルディング",
+     "source_url": "https://t23m-navi.jp/indexes/d/147968",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ケィ・ティ・エス管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/147968",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1084517598": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "サーフサイド鴨川",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/184863",
+     "note": "2001年1月築・14階（マンションナビ「サーフサイド鴨川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/184863",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/724421178": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ダイアパレス小湊B棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ダイア建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/804225",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/804225",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/724668716": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "小湊シーサイドハイツ",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/521692",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/414723280": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "aieアクロスシティ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「aieアクロスシティ」（千葉県鎌ケ谷市北中沢１丁目１４－３、11階、管理会社 大和ライフネクスト・旧分譲主 大和ハウス工業・施工 青木あすなろ建設、https://t23m-navi.jp/indexes/d/121175）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
+  },
+  "way/1008907191": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ゼクシア鎌ヶ谷レジデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ゼクシア鎌ヶ谷レジデンス」（千葉県鎌ケ谷市西佐津間１丁目２８－１６、7階、管理会社 ユニオン・シティサービス・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1356195）と対応する可能性（推定・距離40m）。名前で確認できないため未登録"
+  },
+  "way/414723278": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "フェルモ新鎌ヶ谷",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フェルモ新鎌ヶ谷」（千葉県鎌ケ谷市新鎌ケ谷１丁目１１－８、13階、管理会社 東急コミュニティー・旧分譲主 日鉱不動産・施工 ナカノフドー建設、https://t23m-navi.jp/indexes/d/162803）と対応する可能性（推定・距離56m）。名前で確認できないため未登録"
+  },
+  "way/546457107": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "コスモ君津",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新昭和",
+     "source_url": "https://t23m-navi.jp/indexes/d/173752",
+     "note": "1991年11月築・6階（マンションナビ「コスモ君津」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/173752",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/553280775": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パインズマンション君津イーストタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大和建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/1369767",
+     "note": "2001年3月築・14階（マンションナビ「パインズマンション君津イーストタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "新昭和リビンズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1369767",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/553280776": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パインズマンション君津ウエストタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "松井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/294435",
+     "note": "2003年5月築・14階（マンションナビ「パインズマンション君津ウエストタワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "新昭和リビンズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/294435",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/570477858": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "パルス君津アネスタージュ",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "レーベンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/841246",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/596006641": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グローイングコート君津",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "細田工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/1062322",
+     "note": "2002年3月築・6階（マンションナビ「グローイングコート君津」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1062322",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/574647680": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "パインズマンション君津サウスタワー",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "新昭和リビンズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/1388893",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/771170630": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "エトワール君津",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/419240",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/253290162": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ステイツ舞浜",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://t23m-navi.jp/indexes/d/132051",
+     "note": "1998年2月築・7階（マンションナビ「ステイツ舞浜」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/132051",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/132051",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/120159590": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークシティグランデ新浦安リバーパレス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/177490",
+     "note": "2007年2月築・18階（マンションナビ「パークシティグランデ新浦安リバーパレス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/177490",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/177490",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/120159595": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークシティグランデ新浦安シーパレス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/166671",
+     "note": "2007年3月築・18階（マンションナビ「パークシティグランデ新浦安シーパレス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/166671",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/166671",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/253413870": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ラフィネス新浦安",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ラフィネス新浦安」（千葉県浦安市明海５丁目６－１７、14階、管理会社 日本ハウズイング・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/399916）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/120159598": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークシティ新浦安A棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークシティ新浦安A棟」（千葉県浦安市明海５丁目２、14階、管理会社 大和ライフネクスト・旧分譲主 三井不動産・施工 三井建設、https://t23m-navi.jp/indexes/d/4215061）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+  },
+  "way/117822531": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "入船東エステート6号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「入船東エステート6号棟」（千葉県浦安市入船６丁目６、11階、管理会社 日本総合住生活・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1397694）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+  },
+  "way/119599403": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "入船東エステート2号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「入船東エステート2号棟」（千葉県浦安市入船６丁目２、11階、管理会社 不明・旧分譲主 住宅都市整備公団・施工 鹿島建設、https://t23m-navi.jp/indexes/d/126035）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/119599407": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "入船東エステート1号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「入船東エステート1号棟」（千葉県浦安市入船６丁目１、14階、管理会社 日本総合住生活・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/184605）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  "way/117821049": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "入船西エステート1号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「入船西エステート1号棟」（千葉県浦安市入船２丁目１、11階、管理会社 日本ハウズイング・旧分譲主 住宅都市整備公団・施工 住宅都市整備公団、https://t23m-navi.jp/indexes/d/113044）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/117348837": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "入船東エステート8号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「入船東エステート8号棟」（千葉県浦安市入船６丁目８、14階、管理会社 不明・旧分譲主 住宅・都市整備公団・施工 鹿島建設、https://t23m-navi.jp/indexes/d/4217951）と対応する可能性（推定・距離54m）。名前で確認できないため未登録"
+  },
+  "way/253431906": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "入船西エステート3号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「入船西エステート3号棟」（千葉県浦安市入船２丁目３、11階、管理会社 日本ハウズイング・旧分譲主 住宅・都市整備公団・施工 住宅都市整備公団、https://t23m-navi.jp/indexes/d/863667）と対応する可能性（推定・距離46m）。名前で確認できないため未登録"
+  },
+  "way/253431869": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "入船西エステート4号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「入船西エステート4号棟」（千葉県浦安市入船２丁目４、11階、管理会社 日本ハウズイング・旧分譲主 住宅・都市整備公団・施工 日本住宅公団、https://t23m-navi.jp/indexes/d/198883）と対応する可能性（推定・距離44m）。名前で確認できないため未登録"
+  },
+  "way/117822529": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "入船東エステート7号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「入船東エステート7号棟」（千葉県浦安市入船６丁目７、11階、管理会社 日本総合住生活・旧分譲主 不明・施工 住宅・都市整備公団、https://t23m-navi.jp/indexes/d/4213838）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+  },
+  "way/119599402": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "入船東エステート",
+   "relations": [],
+   "memo": "位置と階数が近い物件「入船東エステート」（千葉県浦安市入船６丁目３、11階、管理会社 日本総合住生活・旧分譲主 住宅都市整備公団・施工 鹿島建設、https://t23m-navi.jp/indexes/d/168263）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/117821052": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "入船西エステート2号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「入船西エステート2号棟」（千葉県浦安市入船２丁目２、11階、管理会社 日本ハウズイング・旧分譲主 住宅・都市整備公団・施工 住宅都市整備公団、https://t23m-navi.jp/indexes/d/4222189）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+  },
+  "way/119599411": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "入船東エステート4号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「入船東エステート4号棟」（千葉県浦安市入船６丁目４－４、11階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4221824）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "way/117262849": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "美浜東エステート2号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「美浜東エステート2号棟」（千葉県浦安市美浜５丁目２、11階、管理会社 日本総合住生活・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/203717）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/119600831": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "美浜東エステート5号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「美浜東エステート5号棟」（千葉県浦安市美浜５丁目５、11階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/204964）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  "way/119600829": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "美浜東エステート6号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「美浜東エステート6号棟」（千葉県浦安市美浜５丁目６、11階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/251348）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/119600834": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "美浜東エステート7号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「美浜東エステート7号棟」（千葉県浦安市美浜５丁目７、11階、管理会社 日本総合住生活・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/276331）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+  },
+  "way/119600820": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "美浜東エステート11号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「美浜東エステート11号棟」（千葉県浦安市美浜５丁目１１、11階、管理会社 日本総合住生活・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/399539）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  "way/117262851": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "美浜東エステート3号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「美浜東エステート3号棟」（千葉県浦安市美浜５丁目３、11階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/405815）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
+  },
+  "way/119600818": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "美浜東エステート9号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「美浜東エステート9号棟」（千葉県浦安市美浜５丁目９、11階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/453294）と対応する可能性（推定・距離30m）。名前で確認できないため未登録"
+  },
+  "way/119572125": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エルシティ新浦安4番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エルシティ新浦安4番館」（千葉県浦安市美浜１丁目４、14階、管理会社 長谷工コミュニティ・旧分譲主 長谷工不動産・施工 長谷川工務店、https://t23m-navi.jp/indexes/d/142269）と対応する可能性（推定・距離47m）。名前で確認できないため未登録"
+  },
+  "way/119572123": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エルシティ新浦安3番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エルシティ新浦安3番館」（千葉県浦安市美浜１丁目３、13階、管理会社 長谷工コミュニティ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1297292）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+  },
+  "way/119572121": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エルシティ新浦安2番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エルシティ新浦安2番館」（千葉県浦安市美浜１丁目２、13階、管理会社 長谷工コミュニティ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/198873）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+  },
+  "way/119600832": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "美浜東エステート4号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「美浜東エステート4号棟」（千葉県浦安市美浜５丁目４、11階、管理会社 日本総合住生活・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/382025）と対応する可能性（推定・距離41m）。名前で確認できないため未登録"
+  },
+  "way/253286107": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "マリナイースト海風の街",
+   "relations": [],
+   "memo": "位置と階数が近い物件「マリナイースト海風の街」（千葉県浦安市日の出１丁目３、6階、管理会社 日本総合住生活・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/353948）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+  },
+  "relation/3395981": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ベイシティ新浦安C",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ベイシティ新浦安C」（千葉県浦安市日の出３丁目４、10階、管理会社 東急コミュニティー・旧分譲主 日本勤労者住宅協会・施工 鹿島建設、https://t23m-navi.jp/indexes/d/2277881）と対応する可能性（推定・距離55m）。名前で確認できないため未登録"
+  },
+  "way/119012688": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークシティ東京ベイ新浦安Coco",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークシティ東京ベイ新浦安Coco」（千葉県浦安市日の出５丁目５－１、14階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産・施工 三井住友建設、https://t23m-navi.jp/indexes/d/146544）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  "way/253284825": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークシティ東京ベイ新浦安Sea",
+   "relations": [],
+   "memo": "位置と階数が近い物件「パークシティ東京ベイ新浦安Sea」（千葉県浦安市日の出５丁目６－１、14階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産・施工 三井住友建設、https://t23m-navi.jp/indexes/d/163480）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
+  },
+  "way/253285396": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アールフォーラム新浦安",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アールフォーラム新浦安」（千葉県浦安市日の出６丁目２、14階、管理会社 伊藤忠アーバンコミュニティ・旧分譲主 伊藤忠都市開発・施工 錢高組、https://t23m-navi.jp/indexes/d/172940）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+  },
+  "way/253286122": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "フォーラム海風の街19号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フォーラム海風の街19号棟」（千葉県浦安市日の出１丁目３－１９、12階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4220575）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+  },
+  "way/253284831": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "セレナヴィータ新浦安C棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「セレナヴィータ新浦安C棟」（千葉県浦安市日の出５丁目３、9階、管理会社 日鉄興和不動産コミュニティ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1809971）と対応する可能性（推定・距離52m）。名前で確認できないため未登録"
+  },
+  "way/253286136": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "フォーラム海風の街8号棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「フォーラム海風の街8号棟」（千葉県浦安市日の出１丁目３－８、9階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4220562）と対応する可能性（推定・距離68m）。名前で確認できないため未登録"
+  },
+  "way/253295069": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "レジアスフォート新浦安F棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「レジアスフォート新浦安F棟」（千葉県浦安市高洲５丁目５、15階、管理会社 日本ハウズイング・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/198293）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+  },
+  "way/738065874": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "エクセル四街道美しが丘公園",
+   "relations": [],
+   "memo": "位置と階数が近い物件「エクセル四街道美しが丘公園」（千葉県四街道市四街道２丁目２６－３８、7階、管理会社 近鉄住宅管理・旧分譲主 近鉄不動産・施工 多田建設、https://t23m-navi.jp/indexes/d/126677）と対応する可能性（推定・距離49m）。名前で確認できないため未登録"
+  },
+  "way/1087631789": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ライオンズガーデン千葉八街",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズガーデン千葉八街」（千葉県八街市八街ほ８０１－１、7階、管理会社 大京アステージ・旧分譲主 大京・施工 安藤・間、https://t23m-navi.jp/indexes/d/151563）と対応する可能性（推定・距離60m）。名前で確認できないため未登録"
+  },
+  "way/447153823": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "成田プリンスハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「成田プリンスハイツ」（千葉県富里市日吉倉２４、11階、管理会社 長谷工コミュニティ・旧分譲主 王子不動産・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/141578）と対応する可能性（推定・距離50m）。名前で確認できないため未登録"
+  },
+  "way/1079175203": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ミオカステーロ大網白里",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ミオカステーロ大網白里」（千葉県大網白里市みやこ野１丁目３－２、13階、管理会社 エム・シー・サービス・旧分譲主 山田建設・施工 山田建設、https://t23m-navi.jp/indexes/d/309495）と対応する可能性（推定・距離51m）。名前で確認できないため未登録"
   }
  }
 }
