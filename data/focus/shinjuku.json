@@ -1,19 +1,19 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-19T17:16:51.560Z",
+ "measured_at": "2026-11-19T17:18:46.962Z",
  "all": {
   "buildings": 2878,
   "any": 246,
   "operator_or_owner": 225,
-  "general_contractor": 161,
-  "checked_unknown": 132
+  "general_contractor": 162,
+  "checked_unknown": 133
  },
  "major": {
   "buildings": 494,
   "any": 193,
   "operator_or_owner": 174,
-  "general_contractor": 146,
-  "checked_unknown": 67
+  "general_contractor": 147,
+  "checked_unknown": 68
  },
  "rows": [
   {
@@ -1379,7 +1379,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-19）：開発は公開資料で確認できず"
   },
   {
    "cid": "way/153129249",
@@ -3901,6 +3901,9 @@
    "roles": {
     "developer": [
      "三井不動産レジデンシャル"
+    ],
+    "general_contractor": [
+     "熊谷組"
     ]
    },
    "share": null,
@@ -5025,7 +5028,7 @@
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-15）：施工は公開資料で確認できず"
+   "note": "調査済み（2026-11-19）：施工・開発は公開資料で確認できず"
   },
   {
    "cid": "way/158802532",
@@ -5958,7 +5961,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-19）：開発は公開資料で確認できず"
   },
   {
    "cid": "way/230610532",
@@ -12863,7 +12866,7 @@
    "lat": 35.69196207845695,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-19）：施工・開発は公開資料で確認できず"
   },
   {
    "cid": "relation/16478612",
@@ -16135,7 +16138,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-19）：開発は公開資料で確認できず"
   },
   {
    "cid": "way/153156024",
@@ -17802,7 +17805,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-19）：開発は公開資料で確認できず"
   },
   {
    "cid": "way/158239382",
@@ -20163,7 +20166,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-19）：開発は公開資料で確認できず"
   },
   {
    "cid": "way/170268150",
@@ -22712,7 +22715,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-19）：開発は公開資料で確認できず"
   },
   {
    "cid": "way/312784752",
@@ -29129,7 +29132,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-19）：開発は公開資料で確認できず"
   },
   {
    "cid": "way/1149900158",
@@ -36475,7 +36478,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-19）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/1511213620",

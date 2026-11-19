@@ -3578,8 +3578,10 @@
    ]
   },
   "way/312628595": {
-   "checked_at": "2026-11-16",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
    "name": "東京オペラシティタワー",
    "relations": [
     {
@@ -4607,8 +4609,10 @@
    ]
   },
   "way/138582783": {
-   "checked_at": "2026-11-08",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
    "name": "ラ・トゥール渋谷神南",
    "relations": [
     {
@@ -4664,7 +4668,7 @@
    ]
   },
   "way/1238520570": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "渋谷サクラステージ セントラルビル",
    "relations": [
@@ -4679,6 +4683,12 @@
      "company": "戸田建設",
      "source_url": "https://office.tokyu-land.co.jp/bldg/central_bldg/",
      "note": "JV"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://www.tokyu-land.co.jp/news/uploads/7c1abea1c7569f017265b15734b49210c4734efe.pdf",
+     "note": "参加組合員。再開発組合施行"
     }
    ]
   },
@@ -4915,8 +4925,10 @@
    "memo": "再調査（2026-11-09）：「スクエア渋谷 ビル 道玄坂 施工」（道玄坂1丁目の渋谷スクエアA・Bは位置が違う）で検索したが確認できず"
   },
   "way/136396070": {
-   "checked_at": "2026-11-08",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
    "name": "渋谷ファーストプレイス",
    "relations": [
     {
@@ -5529,8 +5541,10 @@
    ]
   },
   "way/170267917": {
-   "checked_at": "2026-11-16",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
    "name": "エステック情報ビル",
    "relations": [
     {
@@ -5572,8 +5586,10 @@
    ]
   },
   "way/158239356": {
-   "checked_at": "2026-11-08",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
    "name": "あいおいニッセイ同和損保新宿ビル",
    "relations": [
     {
@@ -5728,8 +5744,10 @@
    ]
   },
   "way/1107959867": {
-   "checked_at": "2026-11-08",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
    "name": "キンプトン新宿東京",
    "relations": [
     {
@@ -5780,8 +5798,10 @@
    ]
   },
   "way/199584168": {
-   "checked_at": "2026-11-08",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
    "name": "住友不動産新宿セントラルパークビル",
    "relations": [
     {
@@ -5826,8 +5846,10 @@
    ]
   },
   "way/153156007": {
-   "checked_at": "2026-11-08",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
    "name": "新宿三井ビルディング2号館",
    "relations": [
     {
@@ -5932,8 +5954,10 @@
    ]
   },
   "way/153129248": {
-   "checked_at": "2026-11-08",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
    "name": "アパホテル〈新宿 歌舞伎町タワー〉",
    "relations": [
     {
@@ -19427,9 +19451,10 @@
    ]
   },
   "way/23732716": {
-   "checked_at": "2026-11-16",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer"
    ],
    "name": "文京グリーンコートセンターオフィス",
    "relations": [
@@ -31756,12 +31781,23 @@
    "relations": []
   },
   "way/374896295": {
-   "checked_at": "2026-11-15",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-11-19",
+   "unknown": [],
    "name": "順天堂大学医学部付属順天堂医院B棟",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.juntendo.ac.jp/assets/news_old/abm00017757.pdf",
+     "note": "設計施工・2016年4月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "順天堂",
+     "source_url": "https://www.juntendo.ac.jp/assets/news_old/abm00017757.pdf",
+     "note": "発注者(学校法人順天堂)"
+    }
+   ],
    "memo": "検索要約に「清水建設の設計施工」との記載があったが、開いた資料で確認できず未登録"
   },
   "way/149860791": {
@@ -33161,9 +33197,10 @@
    ]
   },
   "way/158802528": {
-   "checked_at": "2026-11-15",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer"
    ],
    "name": "ヒルトン東京",
    "relations": []
@@ -34180,9 +34217,10 @@
    ]
   },
   "way/176649853": {
-   "checked_at": "2026-11-15",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer"
    ],
    "name": "田端ASUKAタワー",
    "relations": []
@@ -34649,9 +34687,10 @@
    "relations": []
   },
   "way/967270344": {
-   "checked_at": "2026-11-15",
+   "checked_at": "2026-11-19",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer"
    ],
    "name": "日本青年館・日本スポーツ振興センタービル",
    "relations": []
@@ -98358,7 +98397,7 @@
    ]
   },
   "way/1244775958": {
-   "checked_at": "2026-11-16",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "住友不動産池袋東ビル",
    "relations": [
@@ -98367,6 +98406,12 @@
      "company": "大成建設",
      "source_url": "https://www.taisei.co.jp/works/32020.html",
      "note": "住友不動産池袋東ビル／竣工2019年9月／／新築（ページに工事種別の明記なし）／設計:日建設計／規模:地上14階"
+    },
+    {
+     "role": "developer",
+     "company": "三菱UFJ信託銀行",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal28_04.pdf",
+     "note": "建築主・2019年竣工"
     }
    ]
   },
@@ -101784,8 +101829,10 @@
    ]
   },
   "way/44776139": {
-   "checked_at": "2026-11-17",
-   "unknown": [],
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "developer"
+   ],
    "name": "浅草ビューホテル",
    "relations": [
     {
@@ -161842,6 +161889,90 @@
      "note": "管理会社（マンションナビ物件概要）"
     }
    ]
+  },
+  "way/463106590": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "東京大学医学部附属病院新入院棟B",
+   "relations": []
+  },
+  "way/555586289": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "住友不動産上野御徒町ビル",
+   "relations": []
+  },
+  "way/175536070": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "住友不動産秋葉原北ビル",
+   "relations": []
+  },
+  "relation/16270010": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "新宿高野ビル",
+   "relations": []
+  },
+  "way/1540270551": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "三井住友信託銀行・世田谷パブリックシアターなど8件が入る建物",
+   "relations": []
+  },
+  "way/1302384376": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "住友不動産新宿南口ビル",
+   "relations": []
+  },
+  "way/158204765": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パークタワー西新宿エムズポート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.mec-h.com/mansion/detail/D54X31217",
+     "note": "2013年竣工・不動産サイトの物件情報（分譲:三井不動産レジデンシャル）"
+    }
+   ]
+  },
+  "way/705716220": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "グランドスケープ池袋",
+   "relations": []
+  },
+  "way/142545732": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "恵比寿ネオナート",
+   "relations": []
   }
  }
 }
