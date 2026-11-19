@@ -57,13 +57,22 @@ describe("建物を会社の色で塗る", () => {
 
 describe("公共のまとめ色（都道府県・市区町村・財団法人系）", () => {
   it("自治体と財団・社団法人を判定する", () => {
-    expect(majorOf("東京都")?.key).toBe("pref");
-    expect(majorOf("長崎県")?.key).toBe("pref");
-    expect(majorOf("福岡市")?.key).toBe("muni");
-    expect(majorOf("品川区")?.key).toBe("muni");
+    expect(majorOf("東京都")?.key).toBe("gov");
+    expect(majorOf("長崎県")?.key).toBe("gov");
+    expect(majorOf("福岡市")?.key).toBe("gov");
+    expect(majorOf("品川区")?.key).toBe("gov");
     expect(majorOf("一般財団法人福岡コンベンションセンター")?.key).toBe("zaidan");
     expect(majorOf("公益財団法人東京都歴史文化財団")?.key).toBe("zaidan");
     expect(majorOf("東京都住宅供給公社")).toBeNull();
     expect(majorOf("三菱地所株式会社")?.key).toBe("mec");
+  });
+});
+
+describe("公共施設の設置者", () => {
+  it("設置者（role=other）は所有者の次、運営より先に見る", () => {
+    const est: HintItem = { ...item("other", "福岡市"), role_label: "設置者" };
+    expect(buildingCompanyColor(b(item("operator", "一般財団法人福岡コンベンションセンター"), est))?.major?.key).toBe("gov");
+    expect(buildingCompanyColor(b(item("owner", "三井不動産"), est))?.major?.key).toBe("mitsui");
+    expect(buildingCompanyColor(b(item("other", "福岡市")))).toBeNull();
   });
 });

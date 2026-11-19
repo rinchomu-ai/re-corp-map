@@ -38,10 +38,10 @@ export const MAJOR_COMPANIES: MajorCompany[] = [
   // JRグループ（JR各社とそのグループ会社を1色にまとめる。2026-11-15 ユーザー決定）
   { key: "jr", name: "JRグループ", match: /^(JR|ジェイアール)|旅客鉄道$/, color: "#8b5a2b" },
   // 公共（2026-11-20 ユーザー決定）：都道府県・市区町村が所有（設置）する建物、財団法人・社団法人系が関わる建物をそれぞれ1色にまとめる。
-  // 所有→開発→運営の順で見るので、市が所有し財団が運営する建物（例：市立ホールの指定管理）は市の色になる
-  { key: "pref", name: "都道府県", match: /^(東京都|北海道|京都府|大阪府|[^\s]{2,3}県)$/, color: "#1a7f6e" },
-  { key: "muni", name: "市区町村", match: /^[^\s]{1,8}?(市|区|町|村)$/, color: "#5b8def" },
-  { key: "zaidan", name: "財団・社団法人系", match: /^(公益|一般)?(財団|社団)法人/, color: "#b8860b" },
+  // 色は既存の会社色と見分けやすいよう、明るい青・青緑にした。都道府県と市区町村は1色にまとめる（2026-11-20 ユーザー指摘で変更）。
+  // 所有→設置者→開発→運営の順で見るので、市が所有し財団が運営する建物（例：市立ホールの指定管理）は市の色になる
+  { key: "gov", name: "自治体（都道府県・市区町村）", match: /^(東京都|北海道|京都府|大阪府|[^\s]{2,3}県|[^\s]{1,8}?(市|区|町|村))$/, color: "#2563eb" },
+  { key: "zaidan", name: "財団・社団法人系", match: /^(公益|一般)?(財団|社団)法人/, color: "#14b8a6" },
 ];
 /** 色を決めた会社以外の会社が関わる建物（情報なしの薄いグレーと見分けやすいピンク。2026-11-15 ユーザー決定） */
 export const OTHER_COMPANY_COLOR = "#e98bb0";
@@ -92,11 +92,12 @@ export function buildingGcColor(b: HintBuilding): { color: string; company: stri
 
 /** 建物の色（大手5社の色／その他の会社はピンク／所有・開発・運営の情報がなければ null） */
 export function buildingCompanyColor(b: HintBuilding): { color: string; company: string; major: MajorCompany | null } | null {
-  for (const role of ROLE_ORDER) {
-    const items = b.items.filter((i) => i.role === role);
+  // 公共施設の「設置者」（role=other）は所有者の次に見る（所有者とは別の関係として持つ）
+  for (const role of ["owner", "establisher", "developer", "operator"] as const) {
+    const items = b.items.filter((i) => (role === "establisher" ? i.role === "other" && i.role_label === "設置者" : i.role === role));
     const major = items.map((i) => majorOf(i.company)).find((m) => m);
     if (major) return { color: major.color, company: major.name, major };
   }
-  const any = b.items.find((i) => (ROLE_ORDER as readonly string[]).includes(i.role));
+  const any = b.items.find((i) => (ROLE_ORDER as readonly string[]).includes(i.role) || (i.role === "other" && i.role_label === "設置者"));
   return any ? { color: OTHER_COMPANY_COLOR, company: any.company, major: null } : null;
 }

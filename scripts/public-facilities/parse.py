@@ -42,14 +42,59 @@ def read_tables(path, fmt):
             except UnicodeDecodeError:
                 continue
         return [(1, [[cell(c) for c in r] for r in csv.reader(io.StringIO(txt))])]
+    if fmt == "html":
+        return [(1, rows) for rows in html_tables(open(path, "rb").read())]
     raise ValueError(fmt)
+
+
+def html_tables(b):
+    """HTML の <table> を行×セルの文字列にする（標準ライブラリのみ）。"""
+    from html.parser import HTMLParser
+    txt = b.decode("utf-8", "replace")
+    if "shift_jis" in txt[:3000].lower():
+        txt = b.decode("cp932", "replace")
+
+    class P(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.tables, self.row, self.cell, self.depth = [], None, None, 0
+
+        def handle_starttag(self, tag, a):
+            if tag == "table":
+                self.depth += 1
+                self.tables.append([])
+            elif tag == "tr" and self.depth:
+                self.row = []
+            elif tag in ("td", "th") and self.row is not None:
+                self.cell = []
+            elif tag == "br" and self.cell is not None:
+                self.cell.append("")
+
+        def handle_endtag(self, tag):
+            if tag in ("td", "th") and self.cell is not None and self.row is not None:
+                self.row.append(cell("".join(self.cell)))
+                self.cell = None
+            elif tag == "tr" and self.row is not None:
+                if self.row and self.tables:
+                    self.tables[-1].append(self.row)
+                self.row = None
+            elif tag == "table" and self.depth:
+                self.depth -= 1
+
+        def handle_data(self, d):
+            if self.cell is not None:
+                self.cell.append(d)
+
+    p = P()
+    p.feed(txt)
+    return p.tables
 
 
 def find_header(row):
     """見出し行なら {'name': i, 'op': i, 'period': i, 'dept': i, 'method': i} を返す。"""
     m = {}
     for i, c in enumerate(row):
-        c2 = c.replace(" ", "")
+        c2 = re.sub(r"\s", "", c)  # 全角空白で字間を空けた見出し（船橋市「施　設　名」）も読む
         if "name" not in m and "施設" in c2 and "名" in c2:
             m["name"] = i
         elif "op" not in m and "指定管理者" in c2 and "期間" not in c2 and "制度" not in c2:

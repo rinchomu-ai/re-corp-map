@@ -4,7 +4,7 @@
 
 ## 他のセッションへの注意（必ず読む）
 
-- `data/public-facilities/candidates.json` は**候補**。地図・`research.json`・公開データには**まだ入れない**（Phase 2 の公式照合とレビューが済んでから）。
+- `data/public-facilities/candidates.json` は候補（すべて未確認）。2026-11-20 のユーザー指示で、建物を特定できた施設だけ `map-buildings.json` 経由で地図に出している（設置者＝role other・ラベル「設置者」、指定管理者＝role operator）。`research.json` には入れない。
 - 関係はすべて `verification_status: 未確認`。品川区の報告書から来たものは「候補者選定」の段階で、**議会の指定議決は確認していない**。
 - **設置者 ≠ 所有者 ≠ 指定管理者**。設置者は一覧を公表した自治体。所有者は記録しておらず、設置者で埋めない。
 - 法人種別「共同事業体（名称から推定）」は名称だけからの推定。構成団体は取っていない。
@@ -20,7 +20,11 @@
 python -E -P scripts/public-facilities/collect.py      # 取得（未取得分のみ。--force で取り直し、--only=id,id で絞る）
 python -E -P scripts/public-facilities/parse.py        # 解析（--only=id,id 可）
 python -E -P scripts/public-facilities/normalize.py    # candidates.json を作る
+python -E -P scripts/public-facilities/geocode.py      # 座標・住所（OSM 名称一致＋地理院）。OSM 読み込みは新しい施設名だけ、1回約40分
+npx tsx scripts/public-facilities/to-map.ts            # 地図の建物に結び付け → map-buildings.json（publish.ts が読む）
 ```
+- 一覧を足すとき：`index-pages.json` に自治体の指定管理者ページ（または一覧ファイルのURL）を足して `discover.py` → `collect.py` → `parse.py`。
+- normalize.py は candidates.json を作り直すので、その後は必ず geocode.py と to-map.ts も流す。
 
 - 必要ライブラリ：`pdfplumber`、`openpyxl`（`python -m pip install --user pdfplumber openpyxl`）。`-I` を付けると user site が読めず失敗するので `-E -P` を使う。
 - 作業ファイルは `%TEMP%\public-facilities\`（raw/ 取得物・_log.json、parsed/、text/ は PDF 文字抽出キャッシュ）。リポジトリには入れない。

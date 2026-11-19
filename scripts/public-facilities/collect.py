@@ -30,6 +30,8 @@ def main():
         path = os.path.join(RAW, f"{s['id']}.{s['format']}")
         if os.path.exists(path) and not force:
             continue
+        if not force and log.get(s["id"], {}).get("status") in (403, 404, 410, "robots"):
+            continue  # 前回取れなかった資料は --force のときだけ取り直す
         url, err = (resolve_ckan(s) if s.get("ckan_id") else (s["url"], None))
         st, body, ctype = ("skip", b"", "") if err else fetch(url)
         ent = {"url": url, "status": err or st, "bytes": len(body), "content_type": ctype,

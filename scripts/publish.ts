@@ -170,6 +170,8 @@ const jwAll = [
   ...read<{ buildings: JwBuilding[] }>("data/ingest/gc-official/works.json", { buildings: [] }).buildings,
   ...read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/focus-by-name.json", { buildings: [] }).buildings,
   ...read<{ buildings: JwBuilding[] }>("data/ingest/developer-offices/buildings.json", { buildings: [] }).buildings,
+  // 公共施設（自治体の指定管理者一覧など。scripts/public-facilities/to-map.ts）：設置者と指定管理者。未確認
+  ...read<{ buildings: JwBuilding[] }>("data/public-facilities/map-buildings.json", { buildings: [] }).buildings,
 ];
 for (const b of jwAll) {
   if (!b.osm_cid || b.review_flags.some((f) => /一致しない|建物の外/.test(f))) continue;

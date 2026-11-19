@@ -102,11 +102,25 @@ def parse_date(s):
     return None
 
 
+def parse_ym(s, end):
+    """「R5.4」のように日の無い書き方（福岡県）。開始は1日、終了は月末"""
+    m = re.search(r"(令和|平成|R|H)\s*(\d{1,2})\s*[年.]\s*(\d{1,2})(?!\d|\s*[.月]\s*\d)", nfkc(s).replace("元", "1"))
+    if not m:
+        return None
+    y, mo = ERA[m.group(1)] + int(m.group(2)), int(m.group(3))
+    if not 1 <= mo <= 12:
+        return None
+    if not end:
+        return datetime.date(y, mo, 1).isoformat()
+    nx = datetime.date(y + (mo == 12), mo % 12 + 1, 1)
+    return (nx - datetime.timedelta(days=1)).isoformat()
+
+
 def parse_period(raw):
     s = nfkc(raw)
     parts = re.split(r"～|~|〜|から|-(?=\s*[RH令平])", s, maxsplit=1)
     if len(parts) == 2:
-        return parse_date(parts[0]), parse_date(parts[1])
+        return parse_date(parts[0]) or parse_ym(parts[0], False), parse_date(parts[1]) or parse_ym(parts[1], True)
     return parse_date(s), None
 
 
