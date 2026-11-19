@@ -3,7 +3,7 @@ import { ROLE_LABELS, type Role } from "../domain/types";
 import type { CandidateFeature } from "../data/load";
 import { href } from "../router";
 import type { ViewModel } from "../viewModel";
-import { companyNames, latestCheckedDate, operatorSummary, relationshipStatusLabel, UNKNOWN } from "./info";
+import { companyNames, heightText, latestCheckedDate, operatorSummary, relationshipStatusLabel, UNKNOWN } from "./info";
 import { HintFields } from "./Hints";
 import { AddressText } from "./Address";
 import { ringCenter } from "../domain/address";
@@ -77,6 +77,11 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
             ))}
             <dt>所在地</dt>
             <dd>{b?.address ?? f.properties.address ?? (center ? <AddressText lng={center[0]} lat={center[1]} /> : UNKNOWN)}</dd>
+            <dt>高さ</dt>
+            <dd>
+              {heightText(f.properties.height_m, f.properties.levels)}
+              {f.properties.height_m !== null && f.properties.levels !== null && `（${f.properties.levels}階）`}
+            </dd>
             {checked && (
               <>
                 <dt>確認日</dt>

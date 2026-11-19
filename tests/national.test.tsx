@@ -19,8 +19,7 @@ describe("全国の建物候補", () => {
     render(<NationalCard b={b} onClose={() => {}} />);
     expect(screen.getByText("企業関係未確認")).toBeTruthy();
     expect(screen.getByText("名称未登録の建物")).toBeTruthy();
-    expect(screen.getByText("31.5 m（OSMのタグ）")).toBeTruthy();
-    expect(screen.getByText("公開情報では確認できず")).toBeTruthy(); // 階数
+    expect(screen.getByText("31.5 m")).toBeTruthy();
     expect(screen.queryByText(/ソースID/)).toBeNull();
   });
 

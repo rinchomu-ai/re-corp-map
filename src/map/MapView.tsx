@@ -20,10 +20,11 @@ import { INITIAL_VIEW, isInJapan } from "../domain/area";
 import { LocateControl, PitchToggleControl } from "./viewControls";
 import { HINT_MATCH_COLOR, INFO_COLOR, SELECTED_COLOR } from "../domain/logic";
 import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
+import { DEFAULT_RENDER_HEIGHT_M } from "../components/info";
 
 const LOCAL_TAPPABLE = tappableExpression({ building: "building", name: "name", height: "height_m", levels: "levels" });
 const NATIONAL_TAPPABLE = tappableExpression();
-const NOT_TARGET_MSG = "この建物は建物候補の対象外です（住宅・小規模な建物・学校など）。形状のみ表示しています。";
+const NOT_TARGET_MSG = "建物候補の対象外の建物です（住宅・小規模な建物・学校など）。企業情報は調べていません。";
 
 /** 独自GeoJSON：選択中 > 建物レコードの色 > 候補（対象）> 対象外 */
 function localColor(defaultColor: string, nonTarget: string) {
@@ -97,7 +98,7 @@ interface Props {
   /** 全国表示（個別識別なし）の建物がタップされた */
   onNationalClick?: (at: { lng: number; lat: number }) => void;
   /** 案内メッセージ（対象外の建物をタップした等） */
-  onNotice?: (msg: string, at?: { lng: number; lat: number }) => void;
+  onNotice?: (msg: string, at?: { lng: number; lat: number }, size?: { height: number | null; levels: number | null }) => void;
   /** 起動時に現在地を尋ね、許可されたら（日本国内なら）現在地周辺へ移動して青い丸を出す */
   autoLocate?: boolean;
   /** 全国の建物候補タイル（PMTiles）のURL。未設定ならベースマップの建物を表示のみ */
@@ -225,11 +226,15 @@ export function MapView(p: Props) {
             ...(exclude.length ? { filter: ["match", ["get", "cid"], exclude, false, true] as never } : {}),
             paint: {
               "fill-extrusion-color": nationalColor(latest.current.defaultColor, latest.current.nonTargetColor) as never,
+              // 高さタグ > 階数×3.3m > 仮の9m。階数がない建物で ["*", null, 3.3] がエラーになると高さ0（平ら）で描かれるため、
+              // coalesce ではなく値の有無で分ける
               "fill-extrusion-height": [
-                "coalesce",
-                ["get", "height"],
-                ["*", ["get", "levels"], 3.3],
-                9,
+                "case",
+                [">", ["to-number", ["get", "height"], 0], 0],
+                ["to-number", ["get", "height"]],
+                [">", ["to-number", ["get", "levels"], 0], 0],
+                ["*", ["to-number", ["get", "levels"]], 3.3],
+                DEFAULT_RENDER_HEIGHT_M,
               ],
               "fill-extrusion-base": ["coalesce", ["get", "min_height"], 0],
               "fill-extrusion-opacity": 0.92,
@@ -366,7 +371,14 @@ export function MapView(p: Props) {
       const topF = e.features?.[0];
       if (topF && !ok(topF)) {
         onSelectRef.current(null, []);
-        latest.current.onNotice?.(NOT_TARGET_MSG, { lng: e.lngLat.lng, lat: e.lngLat.lat });
+        latest.current.onNotice?.(
+          NOT_TARGET_MSG,
+          { lng: e.lngLat.lng, lat: e.lngLat.lat },
+          {
+            height: typeof topF.properties.height_m === "number" ? topF.properties.height_m : null,
+            levels: typeof topF.properties.levels === "number" ? topF.properties.levels : null,
+          },
+        );
         return;
       }
       const top = topF?.id;
@@ -388,7 +400,8 @@ export function MapView(p: Props) {
         height: typeof pr.height === "number" ? pr.height : null,
         levels: typeof pr.levels === "number" ? pr.levels : null,
       };
-      if (!isTappableCandidate(tags)) return latest.current.onNotice?.(NOT_TARGET_MSG, { lng: e.lngLat.lng, lat: e.lngLat.lat });
+      if (!isTappableCandidate(tags))
+        return latest.current.onNotice?.(NOT_TARGET_MSG, { lng: e.lngLat.lng, lat: e.lngLat.lat }, { height: tags.height, levels: tags.levels });
       latest.current.onNationalSelect?.({
         cid: String(pr.cid),
         name: (pr.name as string) ?? null,

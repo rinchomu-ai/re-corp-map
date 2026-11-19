@@ -5,7 +5,7 @@
 import type { NationalBuilding } from "../map/MapView";
 import { href } from "../router";
 import { BuildingGlyph } from "./BuildingCard";
-import { UNKNOWN } from "./info";
+import { heightText, UNKNOWN } from "./info";
 import { HintFields, HintsSection } from "./Hints";
 import { AddressText } from "./Address";
 import { PoiNote, useHintName, usePoiLabel } from "./PoiName";
@@ -42,9 +42,10 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
               <AddressText lng={b.lng} lat={b.lat} />
             </dd>
             <dt>高さ</dt>
-            <dd>{b.height !== null ? `${b.height} m（OSMのタグ）` : UNKNOWN}</dd>
-            <dt>階数</dt>
-            <dd>{b.levels !== null ? `${b.levels}階（OSMのタグ）` : UNKNOWN}</dd>
+            <dd>
+              {heightText(b.height, b.levels)}
+              {b.height !== null && b.levels !== null && `（${b.levels}階）`}
+            </dd>
           </dl>
         </div>
       </div>

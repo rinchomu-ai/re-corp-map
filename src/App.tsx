@@ -32,6 +32,7 @@ import { AboutPage, BuildingDetailPage, CandidateDetailPage, CompanyDetailPage }
 import { href, useRoute } from "./router";
 import { useViewModel } from "./viewModel";
 import { AddressText } from "./components/Address";
+import { heightText } from "./components/info";
 import { MatchList } from "./components/MatchList";
 import { isListMode, matchRows, sortRows, type MatchRow } from "./domain/matchList";
 
@@ -62,6 +63,8 @@ export default function App() {
   const [notice, setNotice] = useState<string | null>(null);
   /** 案内を出した地点（対象外の建物をタップしたとき）。住所の目安を表示する */
   const [noticeAt, setNoticeAt] = useState<{ lng: number; lat: number } | null>(null);
+  /** 案内を出した建物の高さ・階数（対象外の建物をタップしたとき） */
+  const [noticeSize, setNoticeSize] = useState<{ height: number | null; levels: number | null } | null>(null);
   const [national, setNational] = useState<NationalBuilding | null>(null);
   /** 地図の中心（建物一覧を近い順に並べるため。移動が止まったときだけ更新） */
   const [mapCenter, setMapCenter] = useState<{ lng: number; lat: number }>({ lng: INITIAL_VIEW.center[0], lat: INITIAL_VIEW.center[1] });
@@ -345,11 +348,12 @@ export default function App() {
           colorByFid={vm.colorByFid}
           defaultColor={vm.defaultColor}
           nonTargetColor={vm.matchedFids ? DIMMED_COLOR : NON_TARGET_COLOR}
-          onNotice={(msg, at) => {
+          onNotice={(msg, at, size) => {
             setSelected(null);
             setNational(null);
             setNotice(msg);
             setNoticeAt(at ?? null);
+            setNoticeSize(size ?? null);
           }}
           matchedFids={vm.matchedFids}
           selectedFid={selected?.fid ?? null}
@@ -376,6 +380,7 @@ export default function App() {
           }}
           onNationalClick={(at) => {
             setNoticeAt(at);
+            setNoticeSize(null);
             setNotice("この地域の建物は形状の表示のみです（地図タイル由来で1棟ずつ識別できません）。建物ごとの情報は、建物候補データの整備後に表示します。");
           }}
         />
@@ -597,6 +602,12 @@ export default function App() {
             {noticeAt && (
               <span className="notice__addr">
                 所在地：<AddressText lng={noticeAt.lng} lat={noticeAt.lat} />
+              </span>
+            )}
+            {noticeSize && (
+              <span className="notice__addr">
+                高さ：{heightText(noticeSize.height, noticeSize.levels)}
+                {noticeSize.levels !== null && noticeSize.height !== null && <>（{noticeSize.levels}階）</>}
               </span>
             )}
           </span>
