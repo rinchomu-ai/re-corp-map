@@ -45,15 +45,10 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
             <dd>{b.height !== null ? `${b.height} m（OSMのタグ）` : UNKNOWN}</dd>
             <dt>階数</dt>
             <dd>{b.levels !== null ? `${b.levels}階（OSMのタグ）` : UNKNOWN}</dd>
-            <dt>ソースID</dt>
-            <dd>OSM {b.cid}</dd>
           </dl>
         </div>
       </div>
       {hintsOn && <HintFields cid={b.cid} />}
-      <p className="card__note">
-        全国の建物候補（出典: OpenStreetMap）を自動で地図化したものです。出典確認済みの関係企業はまだ登録されていません。関係が「ない」という意味ではありません。
-      </p>
       <div className="card__actions">
         <a className="btn btn--primary" href={href.national(b.cid)}>
           詳細を見る

@@ -21,7 +21,7 @@ describe("全国の建物候補", () => {
     expect(screen.getByText("名称未登録の建物")).toBeTruthy();
     expect(screen.getByText("31.5 m（OSMのタグ）")).toBeTruthy();
     expect(screen.getByText("公開情報では確認できず")).toBeTruthy(); // 階数
-    expect(screen.getByText(/関係が「ない」という意味ではありません/)).toBeTruthy();
+    expect(screen.queryByText(/ソースID/)).toBeNull();
   });
 
   it("選択情報がなくても詳細ページはソースへのリンクを出す", () => {
