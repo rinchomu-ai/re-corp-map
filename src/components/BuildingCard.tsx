@@ -8,6 +8,7 @@ import { HintFields } from "./Hints";
 import { AddressText } from "./Address";
 import { ringCenter } from "../domain/address";
 import { PoiNote, usePoiLabel } from "./PoiName";
+import { ReportIssue } from "./ReportIssue";
 
 interface Props {
   vm: ViewModel;
@@ -102,6 +103,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
         <a className="btn btn--primary" href={detailHref}>
           詳細を見る
         </a>
+        <ReportIssue buildingId={b?.building_id ?? f.properties.candidate_id ?? fid} buildingName={name} />
       </div>
       {others.length > 0 && (
         <div className="nearby">

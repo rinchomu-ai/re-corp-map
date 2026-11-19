@@ -1256,3 +1256,9 @@ a.iconbtn {
     max-height: calc(100vh - 32px);
   }
 }
+
+/* 建物ごとの「誤りを指摘」 */
+.report { display: grid; gap: 8px; margin-top: 8px; width: 100%; }
+.report label { display: grid; gap: 4px; font-size: 0.9em; }
+.report textarea, .report select { font: inherit; width: 100%; box-sizing: border-box; }
+.report__actions { display: flex; gap: 8px; }

@@ -8,13 +8,15 @@ import { BuildingGlyph } from "./BuildingCard";
 import { UNKNOWN } from "./info";
 import { HintFields, HintsSection } from "./Hints";
 import { AddressText } from "./Address";
-import { PoiNote, usePoiLabel } from "./PoiName";
+import { PoiNote, useHintName, usePoiLabel } from "./PoiName";
+import { ReportIssue } from "./ReportIssue";
 
 const osmUrl = (cid: string) => `https://www.openstreetmap.org/${cid}`;
 
 export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuilding; onClose: () => void; hintsOn?: boolean }) {
-  const poi = usePoiLabel(b.cid, b.lng, b.lat, !b.name);
-  const name = b.name ?? poi?.label ?? "名称未登録の建物";
+  const hintName = useHintName(b.cid, b.lng, b.lat, !b.name);
+  const poi = usePoiLabel(b.cid, b.lng, b.lat, !b.name && !hintName);
+  const name = b.name ?? hintName ?? poi?.label ?? "名称未登録の建物";
   return (
     <section className="card" aria-label={`${name} の概要`}>
       <div className="card__grip" aria-hidden="true" />
@@ -30,7 +32,7 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
           <h2 className="card__title">
             <a href={href.national(b.cid)}>{name}</a>
           </h2>
-          {!b.name && poi && <PoiNote label={poi} />}
+          {!b.name && !hintName && poi && <PoiNote label={poi} />}
           <div className="badges">
             <span className="badge badge--status badge--warn">企業関係未確認</span>
           </div>
@@ -56,20 +58,22 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
         <a className="btn btn--primary" href={href.national(b.cid)}>
           詳細を見る
         </a>
+        <ReportIssue buildingId={b.cid} buildingName={name} />
       </div>
     </section>
   );
 }
 
 export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }: { cid: string; building: NationalBuilding | null; isDemo: boolean; hintsOn?: boolean }) {
-  const poi = usePoiLabel(cid, b?.lng, b?.lat, !!b && !b.name);
+  const hintName = useHintName(cid, b?.lng, b?.lat, !!b && !b.name);
+  const poi = usePoiLabel(cid, b?.lng, b?.lat, !!b && !b.name && !hintName);
   return (
     <div className="page" role="dialog" aria-modal="true" aria-label="建物候補の詳細">
       <header className="page__head">
         <a className="page__back" href={href.map()} aria-label="地図に戻る">
           ← 地図
         </a>
-        <h1 className="page__title">{b?.name ?? poi?.label ?? "建物候補"}</h1>
+        <h1 className="page__title">{b?.name ?? hintName ?? poi?.label ?? "建物候補"}</h1>
       </header>
       {isDemo && <div className="page__demo">デモモード中ですが、この建物候補は実際のOSMデータです（企業情報はありません）</div>}
       <div className="page__body">
@@ -83,7 +87,7 @@ export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }
           <dl className="kv kv--wide">
             <dt>名称</dt>
             <dd>
-              {b.name ?? (poi ? <>{poi.label} <PoiNote label={poi} /></> : UNKNOWN)}
+              {b.name ?? hintName ?? (poi ? <>{poi.label} <PoiNote label={poi} /></> : UNKNOWN)}
             </dd>
             <dt>高さ</dt>
             <dd>{b.height !== null ? `${b.height} m（OSMの高さタグ）` : UNKNOWN}</dd>

@@ -34,6 +34,38 @@ export function usePoiLabel(cid: string | null | undefined, lng: number | null |
   return state && state.key === key ? state.label : null;
 }
 
+const hintCache = new Map<string, Promise<Record<string, { building_label?: string }>>>();
+function loadHintRegion(region: string) {
+  let p = hintCache.get(region);
+  if (!p) {
+    p = fetch(`${import.meta.env.BASE_URL}data/hints/r/${region}.json`)
+      .then((r) => (r.ok ? r.json() : { buildings: {} }))
+      .then((j: { buildings?: Record<string, { building_label?: string }> }) => j.buildings ?? {})
+      .catch(() => ({}));
+    hintCache.set(region, p);
+  }
+  return p;
+}
+
+/**
+ * 地図タイル（OSM）に名前のない建物でも、調査データ（配信している hints）に建物名があればそれを使う。
+ * 例：京橋エドグランは OSM の建物に名前のタグがなく、中の店から「やまやが入る建物」と呼ばれていた
+ */
+export function useHintName(cid: string | null | undefined, lng: number | null | undefined, lat: number | null | undefined, enabled = true): string | null {
+  const key = cid?.replace(/^osm:/, "") ?? "";
+  const region = lng != null && lat != null ? hintRegion(lng, lat) : null;
+  const [state, setState] = useState<{ key: string; name: string | null } | null>(null);
+  useEffect(() => {
+    if (!enabled || !key || !region) return;
+    let alive = true;
+    loadHintRegion(region).then((m) => alive && setState({ key, name: m[key]?.building_label?.trim() || null }));
+    return () => {
+      alive = false;
+    };
+  }, [enabled, key, region]);
+  return state && state.key === key ? state.name : null;
+}
+
 /** カードなどで使う小さな注記 */
 export function PoiNote({ label }: { label: PoiLabel }) {
   return <span className="muted poi-note">（建物名は未登録。{label.asName ? "中の施設名から推定" : "入っている施設"}・OSM）</span>;
