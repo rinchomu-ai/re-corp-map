@@ -161814,6 +161814,34 @@
    "name": "鶴ヶ島駅通りダイカンプラザ",
    "relations": [],
    "memo": "位置と階数が近い物件「鶴ヶ島駅通りダイカンプラザ」（埼玉県鶴ヶ島市大字鶴ヶ丘８１－１、7階、管理会社 名鉄コミュニティライフ・旧分譲主 ダイカンホーム・施工 近藤建設、https://t23m-navi.jp/indexes/d/160923）と対応する可能性（推定・距離46m）。名前で確認できないため未登録"
+  },
+  "way/423436327": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "日光スカイヴィラ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「日光スカイヴィラ」（栃木県日光市相生町１－３、10階、管理会社 東急コミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/321841）と対応する可能性（推定・距離62m）。名前で確認できないため未登録"
+  },
+  "way/427208525": {
+   "checked_at": "2026-11-19",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "サーパス 自治医大前",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "穴吹工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/321746",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "穴吹コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/321746",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
   }
  }
 }
