@@ -1,10 +1,10 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-19T12:03:31.077Z",
+ "measured_at": "2026-11-19T12:05:57.518Z",
  "all": {
   "buildings": 857,
-  "any": 212,
-  "operator_or_owner": 202,
+  "any": 214,
+  "operator_or_owner": 204,
   "general_contractor": 159,
   "checked_unknown": 44
  },
@@ -107,7 +107,11 @@
    "major": false,
    "lng": 139.7659957408905,
    "lat": 35.68400617473023,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "中央日本土地建物"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2627,7 +2631,12 @@
    "major": false,
    "lng": 139.7684097290039,
    "lat": 35.68111292210476,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "東海旅客鉄道",
+     "東京ステーション開発"
+    ]
+   },
    "share": null,
    "note": null
   },

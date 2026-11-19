@@ -15489,13 +15489,74 @@
    ]
   },
   "way/169670046": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [
     "general_contractor",
     "developer"
    ],
    "name": "文京ガーデン ゲートタワー",
-   "relations": [],
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三菱UFJ銀行",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「株式会社三菱UFJ銀行」"
+    },
+    {
+     "role": "operator",
+     "company": "會津屋漆器店",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「有限会社會津屋漆器店」"
+    },
+    {
+     "role": "operator",
+     "company": "学校法人読売理工学院",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）"
+    },
+    {
+     "role": "operator",
+     "company": "東洋鉄球",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「東洋鉄球株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "三井不動産",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「三井不動産株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "猪瀬印刷",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「猪瀬印刷株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "慶キャピタルマネージメント",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「株式会社慶キャピタルマネージメント」"
+    },
+    {
+     "role": "operator",
+     "company": "ザクロス",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「株式会社ザクロス」"
+    },
+    {
+     "role": "operator",
+     "company": "白鳥印刷",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「株式会社白鳥印刷」"
+    },
+    {
+     "role": "operator",
+     "company": "税経ビル",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「税経ビル株式会社」"
+    }
+   ],
    "memo": "「文京ガーデン ゲートタワー 施工会社」で検索したが確認できず"
   },
   "way/172598553": {
@@ -32996,13 +33057,20 @@
    "memo": "1978年竣工時の施工会社は確認できず。2015〜2016年の長周期地震動対策工事は竹中工務店が設計・施工（野村不動産・野村不動産オフィスファンド投資法人・竹中工務店の共同発表 https://www.takenaka.co.jp/news/2015/02/02/20150219.pdf）"
   },
   "way/116596175": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [
     "general_contractor",
     "developer"
    ],
    "name": "京王プラザホテル",
-   "relations": []
+   "relations": [
+    {
+     "role": "operator",
+     "company": "京王電鉄",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00338keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「京王プラザホテル新宿」（東京都新宿区西新宿二丁目2番1号）・主たる用途 宿泊・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「京王電鉄株式会社」"
+    }
+   ]
   },
   "way/852000385": {
    "checked_at": "2026-11-16",
@@ -34962,7 +35030,7 @@
    ]
   },
   "way/819117399": {
-   "checked_at": "2026-11-16",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "虎ノ門ヒルズビジネスタワー",
    "relations": [
@@ -35043,6 +35111,60 @@
      "company": "ユナイテッド・アーバン投資法人",
      "source_url": "https://www.united-reit.co.jp/file/news-9fb96fa4e718c0c69ec3e53105c9b6b70fccaeb0.pdf",
      "note": "物件名「虎ノ門ヒルズ ビジネスタワー」。ユナイテッド・アーバン投資法人の開示「国内不動産信託受益権の取得に関するお知らせ（虎ノ門ヒルズ ビジネスタワー）」（2024-02-01）の所有者欄。信託受益権として取得（建物の登記上の所有者は信託受託者「三井住友信託銀行株式会社」で、投資法人は受益者）。取得日 2024-02-01。地図との対応付け：名前一致・住所（東京都港区虎ノ門一丁目17番1号）の位置から60m。"
+    },
+    {
+     "role": "operator",
+     "company": "縣木箱工業",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01520keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「虎ノ門ヒルズ」（東京都港区虎ノ門一丁目23番1号・3号・4号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「縣木箱工業株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "オフィックス",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01520keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「虎ノ門ヒルズ」（東京都港区虎ノ門一丁目23番1号・3号・4号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「オフィックス株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "東機貿",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01520keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「虎ノ門ヒルズ」（東京都港区虎ノ門一丁目23番1号・3号・4号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「株式会社東機貿」"
+    },
+    {
+     "role": "operator",
+     "company": "寺山自動車",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01520keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「虎ノ門ヒルズ」（東京都港区虎ノ門一丁目23番1号・3号・4号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「寺山自動車株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "東洋海事工業",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01520keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「虎ノ門ヒルズ」（東京都港区虎ノ門一丁目23番1号・3号・4号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「東洋海事工業株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "西野商店",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01520keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「虎ノ門ヒルズ」（東京都港区虎ノ門一丁目23番1号・3号・4号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「有限会社西野商店」"
+    },
+    {
+     "role": "operator",
+     "company": "ホシノ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01520keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「虎ノ門ヒルズ」（東京都港区虎ノ門一丁目23番1号・3号・4号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「株式会社ホシノ」"
+    },
+    {
+     "role": "operator",
+     "company": "森トラスト",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01520keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「虎ノ門ヒルズ」（東京都港区虎ノ門一丁目23番1号・3号・4号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「森トラスト株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "笠和",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01520keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「虎ノ門ヒルズ」（東京都港区虎ノ門一丁目23番1号・3号・4号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「笠和株式会社」"
     }
    ]
   },
@@ -35072,7 +35194,7 @@
    ]
   },
   "way/436096964": {
-   "checked_at": "2026-11-16",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "東京ポートシティー竹芝オフィスタワー",
    "relations": [
@@ -35087,6 +35209,18 @@
      "company": "鹿島建設",
      "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal33_01.pdf",
      "note": "施工（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "operator",
+     "company": "アルベログランデ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02463keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「東京ポートシティ竹芝オフィスタワー」（東京都港区海岸一丁目7番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社アルベログランデ」"
+    },
+    {
+     "role": "operator",
+     "company": "東京都",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02463keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「東京ポートシティ竹芝オフィスタワー」（東京都港区海岸一丁目7番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
     }
    ]
   },
@@ -113666,7 +113800,7 @@
    ]
   },
   "relation/18937587": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "名古屋市役所本庁舎",
    "relations": [
@@ -113675,6 +113809,12 @@
      "company": "大成建設",
      "source_url": "https://www.taisei.co.jp/works/10034.html",
      "note": "名古屋市庁舎／竣工1933年／新築（ページに工事種別の明記なし）／設計:平林金吾"
+    },
+    {
+     "role": "owner",
+     "company": "名古屋市",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/091/3-2-008r5nagoyasihon_keikaku.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2024年度）・事業所「名古屋市役所本庁舎・東庁舎」（愛知県名古屋市中区三の丸三丁目1番1号）・建築物の主たる用途 事務所・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）"
     }
    ],
    "memo": "[ゼネコン実績・改修工事] 戸田建設が改修工事を担当（名古屋市本庁舎（免震工事）、https://www.toda.co.jp/works/nagoya-city-hall-seismic-retrofit.html）。新築の施工会社ではない。発注:名古屋市。"
@@ -113712,10 +113852,17 @@
    ]
   },
   "way/141028342": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "アリオ亀有店",
-   "relations": [],
+   "relations": [
+    {
+     "role": "operator",
+     "company": "イトーヨーカ堂",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01161keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「アリオ亀有」（東京都葛飾区亀有三丁目49番3号）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社 イトーヨーカ堂」"
+    }
+   ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 戸田建設の実績「アリオ亀有店」（https://www.toda.co.jp/works/ario-kameari.html）。施工:戸田建設 発注:イトーヨーカ堂。"
   },
   "way/72660646": {
@@ -114143,7 +114290,7 @@
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 佐藤工業の実績「PMO田町」（https://www.satokogyo.co.jp/works/detail.php?id=407）。施工:佐藤工業 発注:野村不動産。"
   },
   "relation/5817885": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "タイム24ビル",
    "relations": [
@@ -114158,6 +114305,12 @@
      "company": "タイム二十四",
      "source_url": "https://www.satokogyo.co.jp/works/detail.php?id=116",
      "note": "建築主（発注者）／タイム24ビル、テレコムセンター／竣工平成8(1996)年1月／新築（ページに工事種別の明記なし）／設計:株式会社日建設計、NTTファシリティーズ株式会社／規模:S RC SRC"
+    },
+    {
+     "role": "operator",
+     "company": "東京ビッグサイト",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00554keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「タイム24ビル」（東京都江東区青海二丁目4番32号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社東京ビッグサイト」"
     }
    ]
   },
@@ -114654,10 +114807,17 @@
    ]
   },
   "way/185025742": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "フレスポ八潮店",
-   "relations": [],
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大和リース",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0501-0600.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「フレスポ八潮」（埼玉県八潮市大瀬一丁目1番地3）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・資料上の名称「大和リース株式会社」"
+    }
+   ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 西松建設の実績「フレスポ八潮店」（https://www.nishimatsu.co.jp/ourworks/facility/commercial/post_533.html）。施工:西松建設 発注:大和工商リース。"
   },
   "way/596541031": {
@@ -114952,10 +115112,17 @@
    ]
   },
   "way/199768230": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "名古屋ビルデイング",
-   "relations": [],
+   "relations": [
+    {
+     "role": "operator",
+     "company": "名古屋ビルディング",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/091/3-2-010r5nagoyabil_keikaku.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2024年度）・事業所「名古屋ビルディング株式会社」（愛知県名古屋市中村区名駅四丁目6番17号）・建築物の主たる用途 事務所・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・資料上の名称「名古屋ビルディング株式会社」"
+    }
+   ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 錢高組の実績「三井海上火災保険 名古屋ビル」（https://www.zenitaka.co.jp/works/achievements/05-93.html）。施工:錢高組 発注:三井海上火災保険。 [ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「十六銀行名古屋ビル」（https://www.shimz.co.jp/works/jp_off_199402_juroku.html）。施工:清水建設 発注:十六銀行。 [ゼネコン実績・名前の一部一致で未確定] 大林組の実績「三菱UFJ銀行名古屋ビル」（https://www.obayashi.co.jp/works/detail/work_2587.html）。施工:大林組 発注:三菱UFJ銀行。 [ゼネコン実績・名前の一部一致で未確定] 大林組の実績「日本郵政グループ 名古屋ビル」（https://www.obayashi.co.jp/works/detail/work_2412.html）。施工:大林組 発注:日本郵政グループ。"
   },
   "way/70561758": {
@@ -115495,7 +115662,7 @@
    ]
   },
   "way/502874902": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "JRゲートタワー",
    "relations": [
@@ -115516,6 +115683,12 @@
      "company": "ジェイアールセントラルビル",
      "source_url": "https://www.taisei.co.jp/works/31729.html",
      "note": "建築主（発注者）／ＪＲゲートタワー／竣工2017年2月／新築（ページに工事種別の明記なし）／設計:設計統括 ：当社 ／実施設計 ：当社、 日建設計、ジェイアール東海コンサルタンツ／ [名古屋駅新ビル(仮称)実施設計共同企業体] ／デザイン・ アーキテクト ： Kohn Pedersen Fox Associates PC／規模:地上46階、地下6階"
+    },
+    {
+     "role": "operator",
+     "company": "ビックカメラ",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/099/3-4-014r5keikaku_bicjr.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2024年度）・事業所「株式会社ビックカメラ 名古屋JRゲートタワー店」（愛知県名古屋市中村区名駅1-1-3 地上9階~10階）・建築物の主たる用途 物販店・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「株式会社ビックカメラ」"
     }
    ]
   },
@@ -115624,7 +115797,7 @@
    "memo": "[ゼネコン実績・改修工事] 大成建設が改修工事を担当（荒川区本庁舎［改修］、https://www.taisei.co.jp/works/01795.html）。新築の施工会社ではない。発注:荒川区。"
   },
   "way/1303645187": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "仙台トラストタワー",
    "relations": [
@@ -115639,6 +115812,12 @@
      "company": "森トラスト",
      "source_url": "https://www.taisei.co.jp/works/01704.html",
      "note": "建築主（発注者）／仙台トラストタワー／竣工2010年4月／新築（ページに工事種別の明記なし）／設計:当社／規模:地上37階、地下2階"
+    },
+    {
+     "role": "operator",
+     "company": "森トラスト",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_1000_k01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「仙台トラストタワー」（宮城県仙台市青葉区一番町1-9ー1）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「森トラスト株式会社」"
     }
    ]
   },
@@ -115749,7 +115928,7 @@
    ]
   },
   "way/108450141": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "仙台MTビル",
    "relations": [
@@ -115770,14 +115949,81 @@
      "company": "森トラストリート投資法人",
      "source_url": "https://www.mt-reit.jp/file/news-aee2b2868478b0fe22bfd4164571d0312fd90a95.pdf",
      "note": "物件名「仙台MT ビル(追加取得)」。森トラストリート投資法人の開示「資産の譲渡（新橋駅前MTRビル）並びに資産の取得（仙台MTビル）及び貸借に関するお知らせ」（2023-02-28）の所有者欄。取得時点（2023-02-28）の所有者。持分：共有持分9.155%（資料の記載のまま。100%に補正していない）。取得日 2023-02-28。地図との対応付け：名前が一致・住所（宮城県仙台市宮城野区榴岡四丁目2番3号）の位置から46m。"
+    },
+    {
+     "role": "operator",
+     "company": "森トラスト",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_1000_k01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「仙台MTビル」（宮城県仙台市宮城野区榴岡4-2-3）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「森トラスト株式会社」"
     }
    ]
   },
   "way/584051030": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "ゲートシティ大崎",
-   "relations": [],
+   "relations": [
+    {
+     "role": "operator",
+     "company": "竹宝亭",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00565keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「ゲートシティ大崎」（東京都品川区大崎一丁目11番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では6棟に対応）・資料上の名称「株式会社竹宝亭」"
+    },
+    {
+     "role": "operator",
+     "company": "ヤマザキ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00565keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「ゲートシティ大崎」（東京都品川区大崎一丁目11番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では6棟に対応）・資料上の名称「株式会社ヤマザキ」"
+    },
+    {
+     "role": "operator",
+     "company": "東京都",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00565keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「ゲートシティ大崎」（東京都品川区大崎一丁目11番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では6棟に対応）"
+    },
+    {
+     "role": "operator",
+     "company": "伊藤合金",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00565keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「ゲートシティ大崎」（東京都品川区大崎一丁目11番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では6棟に対応）・資料上の名称「伊藤合金有限会社」"
+    },
+    {
+     "role": "operator",
+     "company": "大崎タケダ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00565keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「ゲートシティ大崎」（東京都品川区大崎一丁目11番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では6棟に対応）・資料上の名称「有限会社大崎タケダ」"
+    },
+    {
+     "role": "operator",
+     "company": "近藤畜産",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00565keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「ゲートシティ大崎」（東京都品川区大崎一丁目11番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では6棟に対応）・資料上の名称「株式会社近藤畜産」"
+    },
+    {
+     "role": "operator",
+     "company": "盛輪社モータース",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00565keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「ゲートシティ大崎」（東京都品川区大崎一丁目11番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では6棟に対応）・資料上の名称「有限会社盛輪社モータース」"
+    },
+    {
+     "role": "operator",
+     "company": "特定非営利活動法人神崎共生のすまいの会",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00565keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「ゲートシティ大崎」（東京都品川区大崎一丁目11番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では6棟に対応）"
+    },
+    {
+     "role": "operator",
+     "company": "藤島銘鈑製作所",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00565keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「ゲートシティ大崎」（東京都品川区大崎一丁目11番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では6棟に対応）・資料上の名称「有限会社藤島銘鈑製作所」"
+    },
+    {
+     "role": "operator",
+     "company": "テーオーシー",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00565keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「ゲートシティ大崎」（東京都品川区大崎一丁目11番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では6棟に対応）・資料上の名称「株式会社テーオーシー」"
+    }
+   ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 大成建設の実績「ゲートシティ大崎」（https://www.taisei.co.jp/works/01060.html）。施工:大成建設 発注:大崎駅東口第2地区市街地再開発組合。"
   },
   "way/207839944": {
@@ -115847,7 +116093,7 @@
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 大成建設の実績「スカイプラザ柏」（https://www.taisei.co.jp/works/00335.html）。施工:大成建設 発注:柏市ほか。"
   },
   "way/1230247562": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "NHK放送センター情報棟",
    "relations": [
@@ -115856,6 +116102,12 @@
      "company": "竹中工務店",
      "source_url": "https://www.takenaka.co.jp/majorworks/21605882024.html",
      "note": "NHK放送センター情報棟／竣工2024／新築（ページに工事種別の明記なし）／設計:竹中工務店／ 久米設計／規模:鉄骨造（柱コンクリート充填鋼管構造）,／ 鉄骨鉄筋コンクリート造,免震構造/／ 地下2階,地上10階,塔屋1階"
+    },
+    {
+     "role": "operator",
+     "company": "日本放送協会",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00627keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「NHK放送センター」（東京都渋谷区神南二丁目2番1号）・主たる用途 放送局・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）"
     }
    ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 大成建設の実績「ＮＨＫ放送センター」（https://www.taisei.co.jp/works/00188.html）。施工:大成建設 発注:日本放送協会。 [ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「NHK放送センター」（https://www.shimz.co.jp/works/jp_off_196507_nhk_center.html）。施工:清水建設 発注:日本放送協会。 [ゼネコン実績・名前の一部一致で未確定] 大林組の実績「NHK放送センター」（https://www.obayashi.co.jp/works/detail/work_H730.html）。施工:大林組 発注:日本放送協会。"
@@ -117056,10 +117308,29 @@
    ]
   },
   "way/149860763": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "シーバンス(SEAVANS)",
-   "relations": [],
+   "relations": [
+    {
+     "role": "operator",
+     "company": "清水建設",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00447keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーバンス(芝浦NSP)」（東京都港区芝浦一丁目2番1号、2号及び3号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では3棟に対応）・資料上の名称「清水建設株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "NTT都市開発",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00447keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーバンス(芝浦NSP)」（東京都港区芝浦一丁目2番1号、2号及び3号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では3棟に対応）・資料上の名称「NTT都市開発株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "馬淵建設",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00447keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーバンス(芝浦NSP)」（東京都港区芝浦一丁目2番1号、2号及び3号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では3棟に対応）・資料上の名称「馬淵建設株式会社」"
+    }
+   ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「シーバンス(SEAVANS)」（https://www.shimz.co.jp/works/jp_off_199101_seavans.html）。施工:清水建設 発注:清水建設・NTT都市開発・東和運輸倉庫・桝田鉄工所・華陽電機工業所・大阪商船三井船舶・国際コンテナターミナル。"
   },
   "way/105828477": {
@@ -117504,7 +117775,7 @@
    ]
   },
   "way/183128248": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "アスナル金山",
    "relations": [
@@ -117513,11 +117784,17 @@
      "company": "清水建設",
      "source_url": "https://www.shimz.co.jp/works/jp_com_200502_Asunal.html",
      "note": "アスナル金山／竣工2005年2月／新築（ページに工事種別の明記なし）／設計:北山創造研究所、K計画事務所、日建設計、清水建設／規模:S造 5F"
+    },
+    {
+     "role": "owner",
+     "company": "公益財団法人 名古屋まちづくり公社",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/097/1.1-4-056r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「アスナル金山」（愛知県名古屋市中区金山1-17-1）・建築物の主たる用途 物販店・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）・事業所は複数棟にまたがる（地図では2棟に対応）"
     }
    ]
   },
   "way/183128250": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "アスナル金山",
    "relations": [
@@ -117526,6 +117803,12 @@
      "company": "清水建設",
      "source_url": "https://www.shimz.co.jp/works/jp_com_200502_Asunal.html",
      "note": "アスナル金山／竣工2005年2月／新築（ページに工事種別の明記なし）／設計:北山創造研究所、K計画事務所、日建設計、清水建設／規模:S造 5F"
+    },
+    {
+     "role": "owner",
+     "company": "公益財団法人 名古屋まちづくり公社",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/097/1.1-4-056r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「アスナル金山」（愛知県名古屋市中区金山1-17-1）・建築物の主たる用途 物販店・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）・事業所は複数棟にまたがる（地図では2棟に対応）"
     }
    ]
   },
@@ -117593,7 +117876,7 @@
    ]
   },
   "way/178288366": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "金山南ビル",
    "relations": [
@@ -117602,6 +117885,12 @@
      "company": "清水建設",
      "source_url": "https://www.shimz.co.jp/works/jp_com_199811_kanayama.html",
      "note": "金山南ビル／竣工1998年11月／新築（ページに工事種別の明記なし）／設計:金山南ビル設計共同企業体（日建設計、日本設計、東海設計）／規模:鉄骨鉄筋コンクリート造／地下4階、地上31階、塔屋1階"
+    },
+    {
+     "role": "operator",
+     "company": "公益財団法人名古屋まちづくり公社",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/090/12.1-2-007tpshir4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「金山南ビル」（愛知県名古屋市中区金山町一丁目1番1号）・建築物の主たる用途 ホテル・旅館・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）"
     }
    ]
   },
@@ -117710,10 +117999,29 @@
    "memo": "[ゼネコン実績・リニューアル工事] 鹿島建設がリニューアル工事を担当（住友生命岡山ビル（リニューアル）、https://www.kajima.co.jp/project/detail/202503slobr.html）。新築の施工会社ではない。発注:住友生命保険。"
   },
   "way/119590451": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "三田NNビル(リニューアル)",
-   "relations": [],
+   "relations": [
+    {
+     "role": "operator",
+     "company": "日本生命保険相互会社",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00833keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「三田NNビル」（東京都港区芝四丁目1番23号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）"
+    },
+    {
+     "role": "operator",
+     "company": "ニッセイリアルティマネジメント",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00833keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「三田NNビル」（東京都港区芝四丁目1番23号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「ニッセイリアルティマネジメント株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "東京都交通局",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00833keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「三田NNビル」（東京都港区芝四丁目1番23号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）"
+    }
+   ],
    "memo": "[ゼネコン実績・リニューアル工事] 鹿島建設がリニューアル工事を担当（三田NNビル（リニューアル）、https://www.kajima.co.jp/project/detail/202410mnbr.html）。新築の施工会社ではない。発注:日本生命保険・三井住友信託銀行・東京都交通局。"
   },
   "way/172028880": {
@@ -118036,7 +118344,7 @@
    ]
   },
   "way/820101101": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "ANA Blue Base",
    "relations": [
@@ -118051,6 +118359,12 @@
      "company": "ANAホールディングス",
      "source_url": "https://www.kajima.co.jp/project/detail/201903abb.html",
      "note": "建築主（発注者）／ANA Blue Base／竣工2019年3月／新築（ページに工事種別の明記なし）／設計:基本設計：梓設計 実施設計：鹿島"
+    },
+    {
+     "role": "operator",
+     "company": "ANAホールディングス",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02400keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「ANA Blue Base」（東京都大田区羽田旭町10番8号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「ANAホールディングス株式会社」"
     }
    ]
   },
@@ -118586,7 +118900,7 @@
    ]
   },
   "way/1009292084": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "東北電力本店ビル",
    "relations": [
@@ -118601,6 +118915,12 @@
      "company": "東北シティ開発",
      "source_url": "https://www.kajima.co.jp/project/detail/tohoku-denryoku-buil.html",
      "note": "建築主（発注者）／東北電力本店ビル／竣工2002年4月／新築（ページに工事種別の明記なし）／設計:日建設計"
+    },
+    {
+     "role": "operator",
+     "company": "東日本興業",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_1000_k01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「東日本興業株式会社 東北電力本店ビル」（宮城県仙台市青葉区本町一丁目7番1号）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「東日本興業株式会社」"
     }
    ]
   },
@@ -120495,10 +120815,17 @@
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 大林組の実績「ホームセンターコーナン豊中島江店」（https://www.obayashi.co.jp/works/detail/work_1360.html）。施工:大林組 発注:コーナン商事。"
   },
   "relation/17177373": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "ララガーデン長町",
-   "relations": [],
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三井不動産",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_1000_k01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「ララガーデン長町」（宮城県仙台市太白区長町7-20-5）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「三井不動産株式会社」"
+    }
+   ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 大林組の実績「ララガーデン長町」（https://www.obayashi.co.jp/works/detail/work_1329.html）。施工:大林組 発注:三井不動産。"
   },
   "way/117144116": {
@@ -121176,7 +121503,7 @@
    "memo": "[ゼネコン実績・改修工事] 竹中工務店が改修工事を担当（ローム京都駅前ビル、https://www.takenaka.co.jp/majorworks/42901432010.html）。新築の施工会社ではない。"
   },
   "way/199919508": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "愛知県産業労働センタ",
    "relations": [
@@ -121185,6 +121512,12 @@
      "company": "竹中工務店",
      "source_url": "https://www.takenaka.co.jp/majorworks/31609202009.html",
      "note": "愛知県産業労働センター/WINC あいち／竣工2009／新築（ページに工事種別の明記なし）／設計:安井建築設計事務所,／ 竹中工務店／規模:鉄骨造,コンクリート造／／ 地下4階,地上18階"
+    },
+    {
+     "role": "operator",
+     "company": "アイラック愛知",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/090/3-2-002r5aichisangyouroudou_keikaku.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2024年度）・事業所「愛知県産業労働センター」（愛知県名古屋市中村区名駅四丁目4番38号）・建築物の主たる用途 事務所・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・資料上の名称「アイラック愛知株式会社」"
     }
    ]
   },
@@ -121618,7 +121951,7 @@
    "memo": "日本ビルファンド投資法人が保有していたが 2025-09-30 に譲渡（開示 https://www.nbf-m.com/file/news-e401a1bec1eac54074ffee80975c9fede7fa5eb1.pdf）。譲渡先は開示に記載なし（非開示）のため所有者は出していない。"
   },
   "way/199929474": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-19",
    "unknown": [],
    "name": "名古屋三井ビルディング本館",
    "relations": [
@@ -121627,6 +121960,12 @@
      "company": "日本ビルファンド投資法人",
      "source_url": "https://www.nbf-m.com/file/20200817_j_NoticeOfAcquisitionAndDispositionOfAssets.pdf",
      "note": "物件名「名古屋三井ビルディング本館」。日本ビルファンド投資法人の開示「国内不動産の取得及び譲渡に関するお知らせ（「大崎ブライトタワー」他2物件の取得及び「ＮＢＦ新川ビル（東館及びメゾンニュー」（2020-08-17）の所有者欄。取得時点（2020-08-17）の所有者。持分：共有持分70%（資料の記載のまま。100%に補正していない）。地図との対応付け：名前が一致・住所（愛知県名古屋市中村区名駅南一丁目24番30号）の位置から14m。"
+    },
+    {
+     "role": "operator",
+     "company": "三井不動産",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/091/34.1-2-031r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「名古屋三井ビルディング本館」（愛知県名古屋市中村区名駅南一丁目24番30号）・建築物の主たる用途 事務所・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・資料上の名称「三井不動産株式会社 中部支店」"
     }
    ]
   },
@@ -123888,6 +124227,2775 @@
    ],
    "name": "FIRSTA Ⅰ",
    "relations": []
+  },
+  "way/683687389": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "厚生労働省上石神井庁舎",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "厚生労働省",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00004keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「厚生労働省上石神井庁舎」（東京都練馬区上石神井四丁目8番4号）・主たる用途 情報通信・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/310811228": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "町田市民病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "町田市民病院",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00023keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「町田市民病院」（東京都町田市旭町二丁目15番41号）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/185586236": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "千住ミルディス",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "足立市街地開発",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00030keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「千住ミルディス」（東京都足立区千住三丁目92番）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では3棟に対応）・資料上の名称「足立市街地開発 株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "丸井",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00030keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「千住ミルディス」（東京都足立区千住三丁目92番）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では3棟に対応）・資料上の名称「株式会社 丸井」"
+    },
+    {
+     "role": "operator",
+     "company": "住信",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00030keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「千住ミルディス」（東京都足立区千住三丁目92番）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では3棟に対応）・資料上の名称「住信 株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "白亜興産",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00030keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「千住ミルディス」（東京都足立区千住三丁目92番）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では3棟に対応）・資料上の名称「白亜興産 株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "アドック",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00030keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「千住ミルディス」（東京都足立区千住三丁目92番）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では3棟に対応）・資料上の名称「有限会社 アドック」"
+    },
+    {
+     "role": "operator",
+     "company": "ニューブリッヂ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00030keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「千住ミルディス」（東京都足立区千住三丁目92番）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では3棟に対応）・資料上の名称「株式会社 ニューブリッヂ」"
+    },
+    {
+     "role": "operator",
+     "company": "三和不動産",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00030keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「千住ミルディス」（東京都足立区千住三丁目92番）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では3棟に対応）・資料上の名称「株式会社 三和不動産」"
+    },
+    {
+     "role": "operator",
+     "company": "三菱UFJ信託銀行",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00030keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「千住ミルディス」（東京都足立区千住三丁目92番）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では3棟に対応）・資料上の名称「三菱UFJ信託銀行 株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "ヤジマ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00030keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「千住ミルディス」（東京都足立区千住三丁目92番）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では3棟に対応）・資料上の名称「有限会社 ヤジマ」"
+    },
+    {
+     "role": "operator",
+     "company": "東京弁護士会",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00030keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「千住ミルディス」（東京都足立区千住三丁目92番）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では3棟に対応）"
+    }
+   ]
+  },
+  "way/151671627": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東京都立多摩総合医療センター",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "地方独立行政法人東京都立病院機構",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00045keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「東京都立多摩総合医療センター」（東京都府中市武蔵台二丁目八番地29）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    },
+    {
+     "role": "operator",
+     "company": "東京都",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00045keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「東京都立多摩総合医療センター」（東京都府中市武蔵台二丁目八番地29）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/151234781": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "日本郵便株式会社 新東京郵便局",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "日本郵便",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00064keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「日本郵便株式会社 新東京郵便局」（東京都江東区新砂二丁目4番23号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「日本郵便株式会社」"
+    }
+   ]
+  },
+  "way/161270891": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東京都水道局本郷給水所",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京都水道局",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00066keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「東京都水道局本郷給水所」（東京都文京区本郷二丁目7番29号）・主たる用途 工場その他上記以外・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/236711430": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東京都水道局南千住給水所",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京都水道局",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00072keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「東京都水道局南千住給水所」（東京都荒川区南千住八丁目2番6号）・主たる用途 工場その他上記以外・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/155510050": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "シーフォートスクエア",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三井物産・イデラパートナーズ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「三井物産・イデラパートナーズ株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "港インベストメンツ特定目的会社",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）"
+    },
+    {
+     "role": "operator",
+     "company": "テンノウズ特定目的会社",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）"
+    },
+    {
+     "role": "operator",
+     "company": "ホテル天王洲・SPC",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「合同会社ホテル天王洲・SPC」"
+    },
+    {
+     "role": "operator",
+     "company": "代々木アニメーション学院",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「株式会社 代々木アニメーション学院」"
+    }
+   ]
+  },
+  "way/170856396": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "シーフォートスクエア",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三井物産・イデラパートナーズ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「三井物産・イデラパートナーズ株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "港インベストメンツ特定目的会社",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）"
+    },
+    {
+     "role": "operator",
+     "company": "テンノウズ特定目的会社",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）"
+    },
+    {
+     "role": "operator",
+     "company": "ホテル天王洲・SPC",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「合同会社ホテル天王洲・SPC」"
+    },
+    {
+     "role": "operator",
+     "company": "代々木アニメーション学院",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「株式会社 代々木アニメーション学院」"
+    }
+   ]
+  },
+  "way/481261843": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "シーフォートスクエア",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三井物産・イデラパートナーズ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「三井物産・イデラパートナーズ株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "港インベストメンツ特定目的会社",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）"
+    },
+    {
+     "role": "operator",
+     "company": "テンノウズ特定目的会社",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）"
+    },
+    {
+     "role": "operator",
+     "company": "ホテル天王洲・SPC",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「合同会社ホテル天王洲・SPC」"
+    },
+    {
+     "role": "operator",
+     "company": "代々木アニメーション学院",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「株式会社 代々木アニメーション学院」"
+    }
+   ]
+  },
+  "way/155509983": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "シーフォートスクエア",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三井物産・イデラパートナーズ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「三井物産・イデラパートナーズ株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "港インベストメンツ特定目的会社",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）"
+    },
+    {
+     "role": "operator",
+     "company": "テンノウズ特定目的会社",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）"
+    },
+    {
+     "role": "operator",
+     "company": "ホテル天王洲・SPC",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「合同会社ホテル天王洲・SPC」"
+    },
+    {
+     "role": "operator",
+     "company": "代々木アニメーション学院",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00107keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「シーフォートスクエア」（東京都品川区東品川二丁目3番10号、11号、12号、14号、15号及び16号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「株式会社 代々木アニメーション学院」"
+    }
+   ]
+  },
+  "way/157573078": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東京都下水道局 芝浦ポンプ所",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京都下水道局",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00123keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「東京都下水道局 芝浦ポンプ所」（東京都港区芝浦四丁目20番48号）・主たる用途 工場その他上記以外・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/150773379": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東京都下水道局 落合水再生センター",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京都下水道局",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00132keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「東京都下水道局 落合水再生センター」（東京都新宿区上落合一丁目2番40号）・主たる用途 工場その他上記以外・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/161968250": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東京都下水道局 森ヶ崎水再生センター",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京都下水道局",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00136keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「東京都下水道局 森ヶ崎水再生センター」（東京都大田区大森南五丁目2番25号(森ヶ崎水再生センター)）・主たる用途 工場その他上記以外・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/1534895454": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "国立大学法人東京農工大学 府中キャンパス",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "国立大学法人東京農工大学",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00156keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「国立大学法人東京農工大学 府中キャンパス」（東京都府中市幸町三丁目5番8号）・主たる用途 教育・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/161969701": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "独立行政法人労働者健康安全機構 東京労災病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "独立行政法人労働者健康安全機構",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00175keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「独立行政法人労働者健康安全機構 東京労災病院」（東京都大田区大森南四丁目13番21号）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）"
+    }
+   ]
+  },
+  "way/161969897": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "独立行政法人労働者健康安全機構 東京労災病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "独立行政法人労働者健康安全機構",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00175keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「独立行政法人労働者健康安全機構 東京労災病院」（東京都大田区大森南四丁目13番21号）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）"
+    }
+   ]
+  },
+  "relation/21288003": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東京都立東部地域病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "地方独立行政法人東京都立病院機構",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00180keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「東京都立東部地域病院」（東京都葛飾区亀有五丁目14番1号）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/185395825": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "読売新聞東京北工場",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "読売新聞東京本社",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00186keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「読売新聞東京北工場」（東京都北区堀船四丁目2番1号）・主たる用途 工場その他上記以外・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社 読売新聞東京本社」"
+    }
+   ]
+  },
+  "way/220719924": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "羽田R&Dセンター",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ディスコ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00289keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「羽田R&Dセンター」（東京都大田区東糀谷六丁目7番56号）・主たる用途 工場その他上記以外・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社ディスコ」"
+    }
+   ]
+  },
+  "way/1413072463": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "新宿サブナード",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "新宿サブナード",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00308keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「新宿サブナード」（東京都新宿区歌舞伎町一丁目2番2号）・主たる用途 駐車場・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「新宿サブナード株式会社」"
+    }
+   ]
+  },
+  "way/659297667": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "日本大学医学部",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "学校法人日本大学",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00312keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「日本大学医学部」（東京都板橋区大谷口上町30番1号）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/688146435": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "中外製薬株式会社 浮間事業所",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "中外製薬",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00317keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「中外製薬株式会社 浮間事業所」（東京都北区浮間五丁目5番1号）・主たる用途 工場その他上記以外・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「中外製薬株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "中外製薬工業",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00317keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「中外製薬株式会社 浮間事業所」（東京都北区浮間五丁目5番1号）・主たる用途 工場その他上記以外・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「中外製薬工業株式会社」"
+    }
+   ]
+  },
+  "way/71402748": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "日本電気株式会社 府中事業場",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "日本電気",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00392keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「日本電気株式会社 府中事業場」（東京都府中市日新町一丁目10番地）・主たる用途 工場その他上記以外・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「日本電気株式会社」"
+    }
+   ]
+  },
+  "relation/3345901": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "NTTDATA三鷹ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "NTTデータグループ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00472keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「NTTDATA三鷹ビル」（東京都三鷹市下連雀五丁目7番1号）・主たる用途 情報通信・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社NTTデータグループ」"
+    }
+   ]
+  },
+  "way/93325454": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "住友商事竹橋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "NTTドコモビジネス",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00478keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「住友商事竹橋ビル」（東京都千代田区一ツ橋一丁目2番2号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「NTTドコモビジネス株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "住友商事",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00478keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「住友商事竹橋ビル」（東京都千代田区一ツ橋一丁目2番2号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「住友商事株式会社」"
+    }
+   ]
+  },
+  "way/155278110": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "独立行政法人 地域医療機能推進機構 東京山手メディカルセンター",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "独立行政法人 地域医療機能推進機構",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00535keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「独立行政法人 地域医療機能推進機構 東京山手メディカルセンター」（東京都新宿区百人町三丁目22番1号）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/231785136": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "独立行政法人地域医療機能推進機構 東京新宿メディカルセンター",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "独立行政法人地域医療機能推進機構",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00551keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「独立行政法人地域医療機能推進機構 東京新宿メディカルセンター」（東京都新宿区津久戸町5番1号）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）"
+    }
+   ]
+  },
+  "way/231785130": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "独立行政法人地域医療機能推進機構 東京新宿メディカルセンター",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "独立行政法人地域医療機能推進機構",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00551keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「独立行政法人地域医療機能推進機構 東京新宿メディカルセンター」（東京都新宿区津久戸町5番1号）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）"
+    }
+   ]
+  },
+  "way/219676963": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ハリウッドビューティプラザ",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ハリウッド",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00570keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「ハリウッドビューティプラザ」（東京都港区六本木六丁目4番1号）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「ハリウッド株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "学校法人メイ・ウシヤマ学園",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00570keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「ハリウッドビューティプラザ」（東京都港区六本木六丁目4番1号）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    },
+    {
+     "role": "operator",
+     "company": "ハリウッドビューティサロン",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00570keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「ハリウッドビューティプラザ」（東京都港区六本木六丁目4番1号）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社ハリウッドビューティサロン」"
+    },
+    {
+     "role": "operator",
+     "company": "森ビル",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00570keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「ハリウッドビューティプラザ」（東京都港区六本木六丁目4番1号）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「森ビル株式会社」"
+    }
+   ]
+  },
+  "way/627821007": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東京熱供給株式会社 光が丘支社",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京熱供給",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00631keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「東京熱供給株式会社 光が丘支社」（東京都練馬区光が丘五丁目2番5号106）・主たる用途 工場その他上記以外・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「東京熱供給株式会社」"
+    }
+   ]
+  },
+  "way/186101691": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ヒューマックスパビリオン永山",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ジョイパックレジャー",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00655keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「ヒューマックスパビリオン永山」（東京都多摩市永山一丁目3番地4）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「ジョイパックレジャー株式会社」"
+    }
+   ]
+  },
+  "way/1191699827": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "JTBフォレスタ",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "Hasu",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00672keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「JTBフォレスタ」（東京都多摩市永山二丁目1番地7）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「合同会社Hasu」"
+    },
+    {
+     "role": "operator",
+     "company": "JTB",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00672keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「JTBフォレスタ」（東京都多摩市永山二丁目1番地7）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社JTB」"
+    }
+   ]
+  },
+  "way/266824982": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "株式会社ルミネ ルミネ立川店",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ルミネ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00706keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「株式会社ルミネ ルミネ立川店」（東京都立川市曙町二丁目1番1号）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「株式会社ルミネ」"
+    }
+   ]
+  },
+  "way/144892969": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "中目黒GT",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "目黒区",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00775keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「中目黒GT」（東京都目黒区上目黒二丁目1番1号、2号及び3号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    },
+    {
+     "role": "operator",
+     "company": "三菱UFJ銀行",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00775keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「中目黒GT」（東京都目黒区上目黒二丁目1番1号、2号及び3号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社三菱UFJ銀行」"
+    },
+    {
+     "role": "operator",
+     "company": "日本ビルファンド投資法人",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00775keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「中目黒GT」（東京都目黒区上目黒二丁目1番1号、2号及び3号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    },
+    {
+     "role": "operator",
+     "company": "朝倉不動産",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00775keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「中目黒GT」（東京都目黒区上目黒二丁目1番1号、2号及び3号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「朝倉不動産株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "白石エンタプライズ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00775keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「中目黒GT」（東京都目黒区上目黒二丁目1番1号、2号及び3号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社白石エンタプライズ」"
+    },
+    {
+     "role": "operator",
+     "company": "メゾン・ド・ノガミ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00775keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「中目黒GT」（東京都目黒区上目黒二丁目1番1号、2号及び3号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社メゾン・ド・ノガミ」"
+    }
+   ]
+  },
+  "way/218023535": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "恵比寿ガーデンプレイス",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "サッポロ不動産開発",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00802keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「恵比寿ガーデンプレイス」（東京都渋谷区恵比寿四丁目20番3号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「サッポロ不動産開発株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "東京都",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00802keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「恵比寿ガーデンプレイス」（東京都渋谷区恵比寿四丁目20番3号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/157573628": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "Wビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "W不動産",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00805keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「Wビル」（東京都港区港南一丁目8番15号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社W不動産」"
+    }
+   ]
+  },
+  "way/41684576": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東急百貨店",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ヘルスケア・ジャパン",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00809keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「株式会社 東急百貨店 吉祥寺店」（東京都武蔵野市吉祥寺本町二丁目3番1号）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社 ヘルスケア・ジャパン」"
+    }
+   ]
+  },
+  "way/1042503543": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "リバーサイド隅田",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "特定目的会社 Suarez",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00822keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「リバーサイド隅田」（東京都墨田区堤通一丁目19番）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）"
+    }
+   ]
+  },
+  "way/1042503544": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "リバーサイド隅田",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "特定目的会社 Suarez",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00822keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「リバーサイド隅田」（東京都墨田区堤通一丁目19番）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）"
+    }
+   ]
+  },
+  "relation/5817667": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "青海フロンティアビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京テレポートセンター",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00837keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「青海フロンティアビル」（東京都江東区青海二丁目4番24号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社東京テレポートセンター」"
+    },
+    {
+     "role": "operator",
+     "company": "東京都下水道局",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00837keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「青海フロンティアビル」（東京都江東区青海二丁目4番24号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/154824058": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アトレ亀戸",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "アトレ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00870keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「アトレ亀戸」（東京都江東区亀戸五丁目1番1号）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社 アトレ」"
+    }
+   ]
+  },
+  "way/138770678": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "立正佼成会",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "立正佼成会",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00873keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「立正佼成会」（東京都杉並区和田二丁目11番1号）・主たる用途 文化・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    },
+    {
+     "role": "operator",
+     "company": "学校法人杏林学園",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00873keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「立正佼成会」（東京都杉並区和田二丁目11番1号）・主たる用途 文化・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/145495602": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "新霞が関ビルディング",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三井不動産",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00915keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「新霞が関ビルディング」（東京都千代田区霞が関三丁目3番2号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「三井不動産株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "社会福祉法人 全国社会福祉協議会",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00915keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「新霞が関ビルディング」（東京都千代田区霞が関三丁目3番2号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    },
+    {
+     "role": "operator",
+     "company": "一般社団法人 昭和会館",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00915keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「新霞が関ビルディング」（東京都千代田区霞が関三丁目3番2号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/1562736521": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "山崎製パン株式会社 武蔵野工場",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "山崎製パン",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00919keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「山崎製パン株式会社 武蔵野工場」（東京都東久留米市柳窪二丁目五番十四号）・主たる用途 工場その他上記以外・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「山崎製パン株式会社」"
+    }
+   ]
+  },
+  "way/197472384": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東京薬科大学",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "学校法人 東京薬科大学",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00920keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「東京薬科大学」（東京都八王子市堀之内1432番地1）・主たる用途 教育・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/155555037": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "あおぞら銀行 府中別館",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "あおぞら銀行",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00923keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「あおぞら銀行 府中別館」（東京都府中市日鋼町1番21号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社あおぞら銀行」"
+    }
+   ]
+  },
+  "way/92244095": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "品川プリンスホテル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "西武不動産",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00947keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「品川プリンスホテル」（東京都港区高輪四丁目10番30号）・主たる用途 宿泊・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社西武不動産」"
+    }
+   ]
+  },
+  "way/152095295": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "京王プラザホテル八王子",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "京王電鉄",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01029keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「京王プラザホテル八王子」（東京都八王子市旭町14番1号）・主たる用途 宿泊・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「京王電鉄株式会社」"
+    }
+   ]
+  },
+  "way/97919207": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "スーパービバホーム豊洲店",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "アークランズ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01116keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「スーパービバホーム豊洲店」（東京都江東区豊洲三丁目4番8号）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「アークランズ株式会社」"
+    }
+   ]
+  },
+  "way/1108843022": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "国立療養所多磨全生園",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "厚生労働省",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01151keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「国立療養所多磨全生園」（東京都東村山市青葉町四丁目1番地1）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）"
+    }
+   ]
+  },
+  "way/1108842420": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "国立療養所多磨全生園",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "厚生労働省",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01151keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「国立療養所多磨全生園」（東京都東村山市青葉町四丁目1番地1）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）"
+    }
+   ]
+  },
+  "way/929171295": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アーバンドックららぽーと豊洲",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三井不動産",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01157keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「アーバンドックららぽーと豊洲」（東京都江東区豊洲二丁目4番9号）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では3棟に対応）・資料上の名称「三井不動産株式会社」"
+    }
+   ]
+  },
+  "way/624764359": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東京駅一番街",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東海旅客鉄道",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01249keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「丸の内中央ビル、東京駅一番街」（東京都千代田区丸の内一丁目9番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（資料の名称から）・資料上の名称「東海旅客鉄道株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "東京ステーション開発",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01249keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「丸の内中央ビル、東京駅一番街」（東京都千代田区丸の内一丁目9番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（資料の名称から）・資料上の名称「東京ステーション開発株式会社」"
+    }
+   ]
+  },
+  "way/174624247": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "日本医科大学大学院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "学校法人 日本医科大学",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01290keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「日本医科大学大学院」（東京都文京区根津一丁目25番16号）・主たる用途 教育・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/135154454": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "NFパークビルディング",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "産業ファンド投資法人",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01382keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「NFパークビルディング」（東京都品川区二葉二丁目9番15号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/209948990": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東京アメリカンクラブ",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "一般社団法人 東京アメリカンクラブ",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01429keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「一般社団法人 東京アメリカンクラブ」（東京都港区麻布台2丁目1番2号）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/1429406686": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "国家公務員共済組合連合会 立川病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "国家公務員共済組合連合会 立川病院",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01436keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「国家公務員共済組合連合会 立川病院」（東京都立川市錦町四丁目2番22号）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/232723813": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "大森赤十字病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "日本赤十字社",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01437keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「大森赤十字病院」（東京都大田区中央四丁目30番1号）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/188074636": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "有明セントラルタワー",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京オフィス2",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01465keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「有明セントラルタワー」（東京都江東区有明三丁目7番18号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「東京オフィス2合同会社」"
+    }
+   ]
+  },
+  "way/152936887": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東京都美術館",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京都",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01466keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「東京都美術館」（東京都台東区上野公園8番地36号）・主たる用途 文化・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では3棟に対応）"
+    }
+   ]
+  },
+  "relation/2693126": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "明治安田生命新東陽町ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "明治安田生命保険相互会社",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01475keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「明治安田生命新東陽町ビル」（東京都江東区東陽二丁目2番11号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/153890900": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "日本獣医生命科学大学・日本医科大学",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "学校法人 日本医科大学",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01519keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「日本獣医生命科学大学・日本医科大学」（東京都武蔵野市境南町一丁目7番1号）・主たる用途 教育・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（資料の名称から）"
+    }
+   ]
+  },
+  "way/335868426": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "みなとパーク芝浦",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "港区",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02229keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「みなとパーク芝浦」（東京都港区芝浦一丁目16番1号）・主たる用途 文化・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/171480287": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "公益社団法人 東京都教職員互助会 三楽病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "公益社団法人 東京都教職員互助会",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02395keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「公益社団法人 東京都教職員互助会 三楽病院」（東京都千代田区神田駿河台二丁目5番地）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "way/572688546": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "虎の門病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "国家公務員共済組合連合会",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02405keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「国家公務員共済組合連合会 虎の門病院」（東京都港区虎ノ門二丁目2番2号）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    }
+   ]
+  },
+  "relation/18658794": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "有明ガーデン",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "住友不動産商業マネジメント",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02429keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「有明ガーデン シアター棟」（東京都江東区有明二丁目1番5号、6号、7号）・主たる用途 宿泊・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（資料の名称から）・資料上の名称「住友不動産商業マネジメント株式会社」"
+    }
+   ]
+  },
+  "relation/3817762": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "丸の内センタービルディング",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "中央日本土地建物",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02449keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「丸の内センタービルディング・新丸の内センタービルディング」（東京都千代田区丸の内一丁目6番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（資料の名称から）・資料上の名称「中央日本土地建物 株式会社」"
+    }
+   ]
+  },
+  "way/995756240": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "文京ガーデン ゲートタワー・文京ガーデン センターテラス・",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三菱UFJ銀行",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「株式会社三菱UFJ銀行」"
+    },
+    {
+     "role": "operator",
+     "company": "會津屋漆器店",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「有限会社會津屋漆器店」"
+    },
+    {
+     "role": "operator",
+     "company": "学校法人読売理工学院",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）"
+    },
+    {
+     "role": "operator",
+     "company": "東洋鉄球",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「東洋鉄球株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "三井不動産",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「三井不動産株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "猪瀬印刷",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「猪瀬印刷株式会社」"
+    },
+    {
+     "role": "operator",
+     "company": "慶キャピタルマネージメント",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「株式会社慶キャピタルマネージメント」"
+    },
+    {
+     "role": "operator",
+     "company": "ザクロス",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「株式会社ザクロス」"
+    },
+    {
+     "role": "operator",
+     "company": "白鳥印刷",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「株式会社白鳥印刷」"
+    },
+    {
+     "role": "operator",
+     "company": "税経ビル",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「税経ビル株式会社」"
+    }
+   ]
+  },
+  "way/645851369": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "イオンスタイル碑文谷",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "イオンリテール",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02460keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「イオンスタイル碑文谷」（東京都目黒区碑文谷四丁目1番1号）・主たる用途 商業・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「イオンリテール株式会社」"
+    }
+   ]
+  },
+  "way/144480731": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "大和ハウス工業株式会社 東京本社",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大和ハウス工業",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02587keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「大和ハウス工業株式会社 東京本社」（東京都千代田区飯田橋三丁目13番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「大和ハウス工業株式会社」"
+    }
+   ]
+  },
+  "way/814880770": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "医療法人徳洲会 武蔵野徳洲会病院、介護老人保健施設 武蔵野徳洲苑",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "医療法人徳洲会",
+     "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02591keikakusyo.pdf",
+     "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「医療法人徳洲会 武蔵野徳洲会病院、介護老人保健施設 武蔵野徳洲苑」（東京都西東京市向台町三丁目5番48号及び西東京市向台町三丁目5番57号）・主たる用途 医療・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（資料の名称から）"
+    }
+   ]
+  },
+  "way/182031703": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グランツリ-武蔵小杉店",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "イトーヨーカ堂",
+     "source_url": "https://www.city.kawasaki.jp/300/cmsfiles/contents/0000185/185524/2025k1021.pdf",
+     "note": "川崎市 事業活動脱炭素化取組計画書（2025年度）・事業所「グランツリ-武蔵小杉店」（神奈川県川崎市中原区新丸子東3-1135-1）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「株式会社イトーヨーカ堂」"
+    }
+   ]
+  },
+  "way/220992109": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "川崎市立川崎病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "川崎市病院局",
+     "source_url": "https://www.city.kawasaki.jp/300/cmsfiles/contents/0000185/185537/2025k1026.pdf",
+     "note": "川崎市 事業活動脱炭素化取組計画書（2025年度）・事業所「川崎市立川崎病院」（神奈川県川崎市川崎区新川通12-1）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/129533429": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "かながわサイエンスパーク",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ケイエスピーコミュニティ",
+     "source_url": "https://www.city.kawasaki.jp/300/cmsfiles/contents/0000185/185885/2025k6004.pdf",
+     "note": "川崎市 事業活動脱炭素化取組計画書（2025年度）・事業所「かながわサイエンスパーク」（神奈川県川崎市高津区坂戸3）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・事業所は複数棟にまたがる（地図では3棟に対応）・資料上の名称「株式会社ケイエスピーコミュニティ」"
+    }
+   ]
+  },
+  "way/309518853": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "新川崎ツインタワー",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ケネディクス・プライベート投資法人",
+     "source_url": "https://www.city.kawasaki.jp/300/cmsfiles/contents/0000175/175239/2024k4026.pdf",
+     "note": "川崎市 事業活動脱炭素化取組計画書（2024年度）・事業所「新川崎ツインタワー」（神奈川県川崎市幸区鹿島田1-1-2）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/129619927": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ソリッドスクエア",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ソリッドスクエア管理組合",
+     "source_url": "https://www.city.kawasaki.jp/300/cmsfiles/contents/0000185/185583/2025k4006.pdf",
+     "note": "川崎市 事業活動脱炭素化取組計画書（2025年度）・事業所「ソリッドスクエア」（神奈川県川崎市幸区堀川町580番地）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/518953239": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "川崎東郵便局",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "日本郵便",
+     "source_url": "https://www.city.kawasaki.jp/300/cmsfiles/contents/0000185/185880/2025k3028.pdf",
+     "note": "川崎市 事業活動脱炭素化取組計画書（2025年度）・事業所「川崎東郵便局」（神奈川県川崎市川崎区東扇島88番地）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「日本郵便株式会社」"
+    }
+   ]
+  },
+  "relation/8161860": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "関東労災病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "独立行政法人労働者健康安全機構",
+     "source_url": "https://www.city.kawasaki.jp/300/cmsfiles/contents/0000185/185641/2025k5010.pdf",
+     "note": "川崎市 事業活動脱炭素化取組計画書（2025年度）・事業所「関東労災病院」（神奈川県川崎市中原区木月住吉町1番1号）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/825737972": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "グランエミオ所沢1期2期(スロープ棟含む)",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "西武鉄道",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0101-0200.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「グランエミオ所沢1期2期(スロープ棟含む)」（埼玉県所沢市くすのき台一丁目14番地の5）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・資料上の名称「西武鉄道株式会社」"
+    }
+   ]
+  },
+  "way/100400211": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "太陽生命浦和ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "太陽生命保険",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0101-0200.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「太陽生命浦和ビル」（埼玉県さいたま市浦和区針ヶ谷四丁目2番18号）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・資料上の名称「太陽生命保険株式会社」"
+    }
+   ]
+  },
+  "way/336948809": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "桜環境センター",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "さいたま市",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0101-0200.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「桜環境センター」（埼玉県さいたま市桜区新開四丁目2番1号）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/485634068": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パイオニア株式会社 川越事業所",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "パイオニア",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0101-0200.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「パイオニア株式会社 川越事業所」（埼玉県川越市大字山田25番地1）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「パイオニア株式会社」"
+    }
+   ]
+  },
+  "way/383263460": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パイオニア株式会社 川越事業所",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "パイオニア",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0101-0200.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「パイオニア株式会社 川越事業所」（埼玉県川越市大字山田25番地1）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「パイオニア株式会社」"
+    }
+   ]
+  },
+  "way/485634062": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パイオニア株式会社 川越事業所",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "パイオニア",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0101-0200.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「パイオニア株式会社 川越事業所」（埼玉県川越市大字山田25番地1）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「パイオニア株式会社」"
+    }
+   ]
+  },
+  "way/223092004": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "パイオニア株式会社 川越事業所",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "パイオニア",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0101-0200.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「パイオニア株式会社 川越事業所」（埼玉県川越市大字山田25番地1）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「パイオニア株式会社」"
+    }
+   ]
+  },
+  "way/100400286": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "さくら浦和ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "陽栄",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0201-0300.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「さくら浦和ビル」（埼玉県さいたま市浦和区針ヶ谷四丁目2番11号）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・資料上の名称「株式会社 陽栄」"
+    }
+   ]
+  },
+  "way/484687360": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "赤城乳業株式会社 本庄千本さくら『5S』工場",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "赤城乳業",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0201-0300.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「赤城乳業株式会社 本庄千本さくら『5S』工場」（埼玉県本庄市児玉町児玉850番地10）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・資料上の名称「赤城乳業株式会社」"
+    }
+   ]
+  },
+  "way/443942146": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "八木橋百貨店",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "八木橋",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0201-0300.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「八木橋百貨店」（埼玉県熊谷市仲町74番地）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・資料上の名称「株式会社 八木橋」"
+    }
+   ]
+  },
+  "way/624446765": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "さいたま赤十字病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "日本赤十字社",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0301-0400.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「さいたま赤十字病院」（埼玉県さいたま市中央区新都心1-5）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/332614162": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "株式会社ヒガシヤデリカ 東松山工場",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ヒガシヤデリカ",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0301-0400.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「株式会社ヒガシヤデリカ 東松山工場」（埼玉県東松山市大字新郷316番地1）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・資料上の名称「株式会社ヒガシヤデリカ」"
+    }
+   ]
+  },
+  "way/1385985492": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "イトーヨーカドー久喜店",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "イトーヨーカ堂",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0301-0400.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「イトーヨーカドー久喜店」（埼玉県久喜市久喜中央四丁目9番11号）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・資料上の名称「株式会社イトーヨーカ堂」"
+    }
+   ]
+  },
+  "way/81050485": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "イトーヨーカドー三郷店",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "イトーヨーカ堂",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0301-0400.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「イトーヨーカドー三郷店」（埼玉県三郷市ピアラシティー一丁目1番地1）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・資料上の名称「株式会社イトーヨーカ堂」"
+    }
+   ]
+  },
+  "way/1303696173": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "アリオ上尾",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "イトーヨーカ堂",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0301-0400.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「イトーヨーカドー アリオ上尾」（埼玉県上尾市大字壱丁目367番地）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・資料上の名称「株式会社イトーヨーカ堂」"
+    }
+   ]
+  },
+  "way/77091077": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "MEGAドン・キホーテ三郷店",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "長崎屋",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0301-0400.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「MEGAドン・キホーテ三郷店」（埼玉県三郷市さつき平一丁目1番1号）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・資料上の名称「株式会社長崎屋」"
+    }
+   ]
+  },
+  "way/724732085": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東京北部郵便局",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "日本郵便",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0401-0500.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「東京北部郵便局」（埼玉県和光市新倉5-7-5）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・資料上の名称「日本郵便株式会社」"
+    }
+   ]
+  },
+  "way/290299874": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "国分・マルエツ 三郷流通センター",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "国分グループ本社 ・ マルエツフレッシュフーズ",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0501-0600.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「国分・マルエツ 三郷流通センター」（埼玉県三郷市インター南1-3-1）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・資料上の名称「国分グループ本社株式会社・株式会社マルエツフレッシュフーズ」"
+    }
+   ]
+  },
+  "way/610066039": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "日世株式会社 東松山工場",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "日世",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0501-0600.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「日世株式会社 東松山工場」（埼玉県東松山市坂東山3番地）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・資料上の名称「日世株式会社」"
+    }
+   ]
+  },
+  "way/1088716912": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "プロロジスパーク川島2",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "日本プロロジスリート投資法人",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0501-0600.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「プロロジスパーク川島」（埼玉県比企郡川島町かわじま2-1-1）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）"
+    }
+   ]
+  },
+  "way/730780109": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "春日部市立医療センター",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "春日部市立医療センター",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0501-0600.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「春日部市立医療センター」（埼玉県春日部市中央六丁目7番地1）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/512016426": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "株式会社湖池屋 関東工場",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "湖池屋",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0601-0661.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「株式会社湖池屋 関東工場」（埼玉県加須市久下1615番地）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・資料上の名称「株式会社 湖池屋」"
+    }
+   ]
+  },
+  "way/942612362": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ところざわサクラタウン本棟",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "KADOKAWA",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0601-0661.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「ところざわサクラタウン」（埼玉県所沢市東所沢和田三丁目31番地3）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）・資料上の名称「株式会社KADOKAWA」"
+    }
+   ]
+  },
+  "way/1278800346": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "埼玉石心会病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "社会医療法人財団 石心会",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/0601-0661.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「埼玉石心会病院」（埼玉県狭山市入間川2-37-20）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/99171029": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "さいたま新都心合同庁舎2号館、検査棟及び厚生棟",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "国土交通省関東地方整備局",
+     "source_url": "https://www.pref.saitama.lg.jp/documents/277454/8001-8015.pdf",
+     "note": "埼玉県 地球温暖化対策計画・実施状況報告（事業所の様式）（2024年度）・事業所「さいたま新都心合同庁舎2号館、検査棟及び厚生棟」（埼玉県さいたま市中央区新都心2番地1）・C事業所（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/130216502": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "名古屋観光ホテル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "エスパシオエンタープライズ",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/081/3.1-8-004r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「名古屋観光ホテル」（愛知県名古屋市中区錦一丁目19番30号）・建築物の主たる用途 ホテル・旅館・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・資料上の名称「エスパシオエンタープライズ株式会社」"
+    }
+   ]
+  },
+  "way/56141176": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ホテルメルパルク名古屋",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "メルパルク",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/081/9.1-8-007r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「ホテルメルパルク名古屋」（愛知県名古屋市東区葵3-16-16）・建築物の主たる用途 ホテル・旅館・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・資料上の名称「メルパルク株式会社」"
+    }
+   ]
+  },
+  "way/1197648790": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "愛知淑徳大学星が丘キャンパス、愛知淑徳中学・高等学校",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "学校法人 愛知淑徳学園",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/084/3.1-3-002dair4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「愛知淑徳大学星が丘キャンパス、愛知淑徳中学・高等学校」（愛知県名古屋市千種区桜が丘23番地）・建築物の主たる用途 学校・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）"
+    }
+   ]
+  },
+  "way/156120781": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "豊田工業大学",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "学校法人トヨタ学園",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/084/12.1-3-005r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「豊田工業大学」（愛知県名古屋市天白区久方2−12−1）・建築物の主たる用途 学校・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）"
+    }
+   ]
+  },
+  "way/54177362": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "モード学園スパイラルタワーズ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "学校法人日本教育財団",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/084/3-3-003r5modogakuen_keikaku.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2024年度）・事業所「モード学園スパイラルタワーズ」（愛知県名古屋市中村区名駅4丁目27番1号）・建築物の主たる用途 学校・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）"
+    }
+   ]
+  },
+  "way/977158322": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "名古屋市上下水道局 露橋水処理センター",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "名古屋市上下水道局",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/088/3-1-034r5tuyukasi_keikaku.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2024年度）・事業所「名古屋市上下水道局 露橋水処理センター」（愛知県名古屋市中川区広住町10-50）・建築物の主たる用途 工場・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）"
+    }
+   ]
+  },
+  "way/235273245": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "名古屋市上下水道局 堀留水処理センター",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "名古屋市上下水道局",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/088/3-1-026r5horidomemizu_keikaku.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2024年度）・事業所「名古屋市上下水道局 堀留水処理センター」（愛知県名古屋市中区千代田1-1-12）・建築物の主たる用途 工場・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）"
+    }
+   ]
+  },
+  "way/48998029": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "愛知県警察本部",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "愛知県警察本部",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/090/3-2-001r5aichikenkei_keikaku.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2024年度）・事業所「愛知県警察本部」（愛知県名古屋市中区三の丸二丁目1番1号）・建築物の主たる用途 事務所・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）"
+    }
+   ]
+  },
+  "way/48983476": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "愛知県庁本庁舎",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "愛知県",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/090/3-2-004r5aichihonchosya_keikaku.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2024年度）・事業所「愛知県庁本庁舎」（愛知県名古屋市中区三の丸3-1-2）・建築物の主たる用途 事務所・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）"
+    }
+   ]
+  },
+  "way/199664174": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "住友生命名古屋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "住友生命保険相互会社",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/090/26.1-2-013r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「住友生命名古屋ビル」（愛知県名古屋市中村区名駅南2丁目14番19号）・建築物の主たる用途 事務所・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）"
+    }
+   ]
+  },
+  "way/199924709": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "大東海ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "森定不動産",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/091/1.1-2-016r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「大東海ビル」（愛知県名古屋市中村区名駅3丁目22-8）・建築物の主たる用途 その他・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）・資料上の名称「森定不動産株式会社」"
+    }
+   ]
+  },
+  "way/1308939515": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "中電千代田ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "中部電力パワーグリッド",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/091/6.1-2-19r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「中電千代田ビル」（愛知県名古屋市中区千代田二丁目12番14号）・建築物の主たる用途 事務所・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）・資料上の名称「中部電力パワーグリッド株式会社」"
+    }
+   ]
+  },
+  "way/130216273": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "名古屋インターシティ",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "日鉄興和不動産",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/091/17.1-2-055r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「名古屋インターシティ」（愛知県名古屋市中区錦一丁目11番11号）・建築物の主たる用途 事務所・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・資料上の名称「日鉄興和不動産株式会社」"
+    }
+   ]
+  },
+  "way/50365485": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "名古屋国際センタービル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "第一ビルディング",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/091/20.1-2-056r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「名古屋国際センタービル」（愛知県名古屋市中村区那古野1-47-1）・建築物の主たる用途 事務所・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・資料上の名称「株式会社第一ビルディング 名古屋支店」"
+    }
+   ]
+  },
+  "way/200117541": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "名古屋東宝ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東宝",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/091/29.1-8-014r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「名古屋東宝ビル」（愛知県名古屋市中区栄一丁目2番7号）・建築物の主たる用途 事務所・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・資料上の名称「東宝株式会社」"
+    }
+   ]
+  },
+  "way/199958576": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "名古屋ルーセントタワー",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "名古屋ルーセントタワーオフィス部会",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/091/35.1-2-050r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「名古屋ルーセントタワー」（愛知県名古屋市西区牛島町6番1号）・建築物の主たる用途 事務所・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）"
+    }
+   ]
+  },
+  "way/129932557": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "日土地名古屋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "中央日本土地建物",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/091/3-2-012r5nittotinagoya_keikaku.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2024年度）・事業所「日土地名古屋ビル」（愛知県名古屋市中区栄二丁目1番1号）・建築物の主たる用途 事務所・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・資料上の名称「中央日本土地建物株式会社」"
+    }
+   ]
+  },
+  "way/200266719": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "明治安田生命名古屋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "明治安田生命保険相互会社",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/092/2-2-004meijiyasudaseimeir5kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2023年度）・事業所「明治安田生命名古屋ビル」（愛知県名古屋市中区新栄町一丁目1番地）・建築物の主たる用途 事務所・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）"
+    }
+   ]
+  },
+  "way/230397128": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "愛知芸術文化センター",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "愛知芸術文化センター",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/093/3-6-001r5keikaku_aichigeizyutu.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2024年度）・事業所「愛知芸術文化センター」（愛知県名古屋市東区東桜一丁目13番2号）・建築物の主たる用途 その他・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）"
+    }
+   ]
+  },
+  "way/200265349": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "NTT栄ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "西日本電信電話",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/094/2.1-10-009r4ke.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「NTT栄ビル」（愛知県名古屋市中区新栄町2-10）・建築物の主たる用途 その他・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「西日本電信電話株式会社」"
+    }
+   ]
+  },
+  "relation/9364834": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "NTT栄ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "西日本電信電話",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/094/2.1-10-009r4ke.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「NTT栄ビル」（愛知県名古屋市中区新栄町2-10）・建築物の主たる用途 その他・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「西日本電信電話株式会社」"
+    }
+   ]
+  },
+  "way/200265442": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "NTTコム 名古屋栄ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "エヌ・ティ・ティ・コミュニケーションズ",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/094/6.1-10-008r4ke.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「NTTコム 名古屋栄ビル」（愛知県名古屋市中区新栄町2−10）・建築物の主たる用途 その他・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）・資料上の名称「エヌ・ティ・ティ・コミュニケーションズ株式会社」"
+    }
+   ]
+  },
+  "way/536792022": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "中京テレビ放送株式会社",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "中京テレビ放送",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/094/9-1-10-023r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「中京テレビ放送株式会社」（愛知県名古屋市中村区平池町4丁目60番地11）・建築物の主たる用途 事務所・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）・資料上の名称「中京テレビ放送株式会社」"
+    }
+   ]
+  },
+  "way/199750939": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "中電シーティーアイ 中電名駅南ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "中電シーティーアイ",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/094/11.1-10-025r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「中電シーティーアイ 中電名駅南ビル」（愛知県名古屋市中村区名駅南三丁目16番6号）・建築物の主たる用途 事務所・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・資料上の名称「株式会社 中電シーティーアイ」"
+    }
+   ]
+  },
+  "way/208163919": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ドコモ阿由知ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "NTTドコモ",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/094/15.1-10-028r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「ドコモ阿由知ビル」（愛知県名古屋市昭和区阿由知通2丁目10番地）・建築物の主たる用途 その他・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）・資料上の名称「株式会社NTTドコモ」"
+    }
+   ]
+  },
+  "way/231316267": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ドコモ名古屋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "NTTドコモ",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/094/16.1-10-029r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「ドコモ名古屋ビル」（愛知県名古屋市東区泉一丁目13番23号）・建築物の主たる用途 その他・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）・資料上の名称「株式会社NTTドコモ」"
+    }
+   ]
+  },
+  "way/262487522": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "名古屋市立大学医学部附属西部医療センター",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "公立大学人名古屋市立大学",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/096/3-7-009r5keikaku_seibuiryo.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2024年度）・事業所「名古屋市立大学医学部附属西部医療センター」（愛知県名古屋市北区平手町1丁目1番地の1）・建築物の主たる用途 病院・医療関連施設・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）"
+    }
+   ]
+  },
+  "way/110166447": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "名古屋記念病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "社会医療法人 名古屋記念財団",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/096/16.1-7-008r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「名古屋記念病院」（愛知県名古屋市天白区平針四丁目305番地）・建築物の主たる用途 病院・医療関連施設・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）"
+    }
+   ]
+  },
+  "way/1278937913": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "独立行政法人国立病院機構東名古屋病院",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "独立行政法人国立病院機構東名古屋病院",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/096/3-7-003r5keikaku_higasinagoya.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2024年度）・事業所「独立行政法人国立病院機構東名古屋病院」（愛知県名古屋市名東区梅森坂五丁目101番地）・建築物の主たる用途 記載なし・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）"
+    }
+   ]
+  },
+  "way/305933783": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "藤田医科大学ばんたね病院",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "学校法人藤田学園",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/096/1-7-003keikakushor3.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「藤田医科大学ばんたね病院」（愛知県名古屋市中川区尾頭橋三丁目6番10号）・建築物の主たる用途 病院・医療関連施設・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）"
+    }
+   ]
+  },
+  "way/383218915": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "イオンタウン名西",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イオンタウン",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/097/3-4-013r5aeontownmeisei_keikaku.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2024年度）・事業所「イオンタウン名西」（愛知県名古屋市西区香呑町六丁目49番地1）・建築物の主たる用途 物販店・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）・資料上の名称「イオンタウン株式会社」"
+    }
+   ]
+  },
+  "way/312442028": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "イオンモール新瑞橋",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "イオンモール イオンモール新瑞橋",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/097/3-4-005aeonmollaratama_keikaku.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2024年度）・事業所「イオンモール新瑞橋」（愛知県名古屋市南区菊住1丁目7-10）・建築物の主たる用途 物販店・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・資料上の名称「イオンモール株式会社 イオンモール新瑞橋」"
+    }
+   ]
+  },
+  "way/39661653": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "イオンモール大高",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イオンリテール",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/097/3-4-006r5aeonmooloodaka_keikaku.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2024年度）・事業所「イオンモール大高」（愛知県名古屋市緑区南大高2丁目450番地）・建築物の主たる用途 物販店・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）・資料上の名称「イオンリテール株式会社」"
+    }
+   ]
+  },
+  "way/264630091": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "星が丘テラス",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東山遊園",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/099/6.1-4-068r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「星が丘テラス」（愛知県名古屋市千種区星が丘元町16-50）・建築物の主たる用途 物販店・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「東山遊園株式会社」"
+    }
+   ]
+  },
+  "way/264709913": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "星が丘テラス",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東山遊園",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/099/6.1-4-068r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「星が丘テラス」（愛知県名古屋市千種区星が丘元町16-50）・建築物の主たる用途 物販店・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「東山遊園株式会社」"
+    }
+   ]
+  },
+  "way/51558142": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "マルエイガレリア",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大和ハウスリアルティマネジメント",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/099/2-4-003marueigarerriar4.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2023年度）・事業所「マルエイガレリア」（愛知県名古屋市中区栄三丁目3-1）・建築物の主たる用途 物販店・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・資料上の名称「大和ハウスリアルティマネジメント株式会社」"
+    }
+   ]
+  },
+  "way/51061021": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "名鉄バスターミナルビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "名古屋鉄道",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/099/9.1-4-050r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「名鉄バスターミナルビル」（愛知県名古屋市中村区名駅一丁目2番4号）・建築物の主たる用途 物販店・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「名古屋鉄道株式会社」"
+    }
+   ]
+  },
+  "way/51504389": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "名鉄バスターミナルビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "名古屋鉄道",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/099/9.1-4-050r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「名鉄バスターミナルビル」（愛知県名古屋市中村区名駅一丁目2番4号）・建築物の主たる用途 物販店・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「名古屋鉄道株式会社」"
+    }
+   ]
+  },
+  "way/142376764": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "MEGAドン・キホーテ UNY東海通店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "UDリテール",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/099/13.1-4-074r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「MEGAドン・キホーテ UNY東海通店」（愛知県名古屋市港区港明1-10-28）・建築物の主たる用途 物販店・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）・資料上の名称「UDリテール株式会社」"
+    }
+   ]
+  },
+  "way/570288475": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "メッツ大曽根",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "阪急阪神リート投資法人",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/099/14.1-4-061r4kei.pdf",
+     "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「メッツ大曽根」（愛知県名古屋市東区矢田二丁目1番95号）・建築物の主たる用途 物販店・建築物の所有形態「自社ビル等(自ら所有し自ら使用している建築物)」（資料の区分により、届出者が所有し使用する建築物）"
+    }
+   ]
+  },
+  "way/103762922": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "仙台市ガス局港工場",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "仙台市ガス局",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_1000_f01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「仙台市ガス局港工場」（宮城県仙台市宮城野区港四丁目13番1号）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/109875020": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "KDDI 仙台第二ネットワークセンター",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "KDDI",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_1000_g01_v2.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「KDDI 仙台第二ネットワークセンター」（宮城県仙台市青葉区北目町7-27）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「KDDI株式会社」"
+    }
+   ]
+  },
+  "way/305794431": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "仙台第2ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ヨドバシカメラ",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_1000_i01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「仙台第2ビル」（宮城県仙台市宮城野区榴岡1丁目2-13）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「株式会社 ヨドバシカメラ」"
+    }
+   ]
+  },
+  "way/30614287": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "SS30",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ユナイテッド・アーバン投資法人",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_1000_j01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「SS30」（宮城県仙台市青葉区中央4-6-1）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/225775687": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "仙台第一生命タワービルディング",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "第一生命保険",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_1000_k01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「仙台第一生命タワービルディング」（宮城県仙台市青葉区一番町四丁目6番1号）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「第一生命保険株式会社」"
+    }
+   ]
+  },
+  "way/169096612": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "仙台ロイヤルパークホテル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三菱地所ホテルズ&リゾーツ",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_1000_m01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「仙台ロイヤルパークホテル」（宮城県仙台市泉区寺岡6-2-1）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「三菱地所ホテルズ&リゾーツ株式会社」"
+    }
+   ]
+  },
+  "way/103933898": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "仙台コロナワールド",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "コロナワールド",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_1000_n01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「仙台コロナワールド」（宮城県仙台市宮城野区福室字田中前1-53-1）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「株式会社コロナワールド」"
+    }
+   ]
+  },
+  "way/348463497": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "仙台市立病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "仙台市立病院",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_1000_p01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「仙台市立病院」（宮城県仙台市太白区あすと長町一丁目1番1号）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/106405137": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東日本旅客鉄道株式会社 JR仙台病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_1000_p01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「東日本旅客鉄道株式会社 JR仙台病院」（宮城県仙台市青葉区五橋1―1―5）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「東日本旅客鉄道株式会社」"
+    }
+   ]
+  },
+  "way/105141906": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "宮城県庁舎",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "宮城県",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_1000_s01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「宮城県庁舎」（宮城県仙台市青葉区本町3丁目8番1号）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/993143547": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "東北ボーリング株式会社 本社",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東北ボーリング",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_d02.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2024年度）・事業所「東北ボーリング株式会社 本社」（宮城県仙台市若林区六丁目字南12番先8街区8画地）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「東北ボーリング株式会社」"
+    }
+   ]
+  },
+  "way/991856896": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "佐藤通信工業株式会社",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "佐藤通信工業",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_d03.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2025年度）・事業所「佐藤通信工業株式会社」（宮城県仙台市若林区伊在二丁目1番地の4）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「佐藤通信工業株式会社」"
+    }
+   ]
+  },
+  "way/801632703": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "仙台市水道局 本庁舎",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "仙台市水道局",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_f01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「仙台市水道局 本庁舎」（宮城県仙台市太白区南大野田29番地の1）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/988783774": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ツネマツガス株式会社",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ツネマツガス",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_f02.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「ツネマツガス株式会社」（宮城県仙台市宮城野区平成2-6-50）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「ツネマツガス株式会社」"
+    }
+   ]
+  },
+  "way/109977792": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "仙台東京海上日動ビルディング",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京海上日動火災保険",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_j01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「仙台東京海上日動ビルディング」（宮城県仙台市青葉区中央2-8-16）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「東京海上日動火災保険株式会社」"
+    }
+   ]
+  },
+  "way/109980618": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "第一広瀬ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "広瀬ビル",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_k01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「第一広瀬ビル」（宮城県仙台市青葉区本町二丁目1番8号）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「株式会社 広瀬ビル」"
+    }
+   ]
+  },
+  "way/109977769": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "株式会社 水晶堂ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "水晶堂ビル",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_k01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「株式会社 水晶堂ビル」（宮城県仙台市青葉区中央2-4-11）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「株式会社 水晶堂ビル」"
+    }
+   ]
+  },
+  "way/367258186": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "萩野町Mビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "前田商事",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_k01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2024年度）・事業所「萩野町Mビル」（宮城県仙台市宮城野区萩野町一丁目11番地1）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「有限会社前田商事」"
+    }
+   ]
+  },
+  "way/108580534": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "橋本地所仙台榴岡第二ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "橋本地所",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_k02.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2025年度）・事業所「橋本地所仙台榴岡第二ビル」（宮城県仙台市宮城野区榴岡4-5-15）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「橋本地所株式会社」"
+    }
+   ]
+  },
+  "way/109736216": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "シエロ仙台ビル(本社)",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ホットハウス",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_k02.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2025年度）・事業所「シエロ仙台ビル(本社)」（宮城県仙台市青葉区本町一丁目5-31）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「株式会社ホットハウス」"
+    }
+   ]
+  },
+  "way/109846636": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "仙台画像検診クリニック",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "アイリスオーヤマ",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_p01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「仙台画像検診クリニック」（宮城県仙台市青葉区五橋2-1-25）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「アイリスオーヤマ株式会社」"
+    }
+   ]
+  },
+  "way/992087728": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ここさいむら小田原",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ここみケア",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_p03.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2025年度）・事業所「ここさいむら小田原」（宮城県仙台市宮城野区小田原3丁目4-55）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「株式会社ここみケア」"
+    }
+   ]
+  },
+  "way/984548217": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ピボット若林",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "社会福祉法人つどいの家",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_p03.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2025年度）・事業所「ピボット若林」（宮城県仙台市若林区遠見塚2丁目16-15）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/104977723": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "トータルリペアカーホーム",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "カーホーム",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_r02.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2024年度）・事業所「トータルリペアカーホーム」（宮城県仙台市若林区荒井字宅地18-1）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「株式会社カーホーム」"
+    }
+   ]
+  },
+  "way/112790924": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "仙台市役所本庁舎",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "仙台市",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_s01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「仙台市役所本庁舎」（宮城県仙台市青葉区国分町三丁目7番1号）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/867300582": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "青葉区宮城総合支所",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "仙台市",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_s01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「青葉区宮城総合支所」（宮城県仙台市青葉区下愛子字観音堂5番地）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "relation/14759947": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "若林区役所",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "仙台市",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_s01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「若林区役所」（宮城県仙台市若林区保春院前丁3番地の1）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/77775558": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "仙台市宮城野区役所",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "仙台市",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_s01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「仙台市宮城野区役所」（宮城県仙台市宮城野区五輪2丁目12-35）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/106358624": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "仙台市太白区役所",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "仙台市",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_s01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「仙台市太白区役所」（宮城県仙台市太白区長町南三丁目1番15号）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/105141909": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "青葉区役所",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "仙台市役所",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_2000_s01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「青葉区役所」（宮城県仙台市青葉区上杉一丁目5番1号）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/996171965": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "仙台営業所",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "佐川急便",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_3000_h02.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「仙台営業所」（宮城県仙台市宮城野区扇町7-5-33）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「佐川急便株式会社」"
+    }
+   ]
+  },
+  "way/990572497": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "仙都タクシー株式会社",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "仙都タクシー",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_4000_h01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「仙都タクシー株式会社」（宮城県仙台市宮城野区日の出町2丁目5番17）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「仙都タクシー株式会社」"
+    }
+   ]
+  },
+  "way/995454372": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "永楽交通株式会社",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "永楽交通",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_4000_h01.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「永楽交通株式会社」（宮城県仙台市太白区東郡山1丁目1番11号）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「永楽交通株式会社」"
+    }
+   ]
+  },
+  "way/992815558": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "株式会社 仙台タクシー",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "仙台タクシー",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_4000_h02.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「株式会社 仙台タクシー」（宮城県仙台市若林区卸町東五丁目2番38号）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「株式会社 仙台タクシー」"
+    }
+   ]
+  },
+  "way/992815567": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "株式会社 宝タクシー",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "宝タクシー",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_4000_h02.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「株式会社 宝タクシー」（宮城県仙台市若林区卸町東五丁目2番7号）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「株式会社 宝タクシー」"
+    }
+   ]
+  },
+  "way/990572540": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "株式会社仙台ピアノサービス",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "仙台ピアノサービス",
+     "source_url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/documents/r7_4000_h02.zip",
+     "note": "仙台市 事業者温室効果ガス削減計画書概要（2023年度）・事業所「株式会社仙台ピアノサービス」（宮城県仙台市宮城野区日の出町二丁目4番1号）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「株式会社仙台ピアノサービス」"
+    }
+   ]
+  },
+  "way/181577790": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "トーア紡マテリアル株式会社 四日市工場",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "トーア紡マテリアル",
+     "source_url": "https://www.pref.mie.lg.jp/common/content/001140344.pdf",
+     "note": "三重県 地球温暖化対策計画書（各事業所の計画概要）（2025年度）・事業所「トーア紡マテリアル株式会社 四日市工場」（三重県四日市市楠町南川50番地）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「トーア紡マテリアル株式会社」"
+    }
+   ]
+  },
+  "way/184729265": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "株式会社近鉄百貨店 四日市店",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "近鉄百貨店",
+     "source_url": "https://www.pref.mie.lg.jp/common/content/001140344.pdf",
+     "note": "三重県 地球温暖化対策計画書（各事業所の計画概要）（2025年度）・事業所「株式会社近鉄百貨店 四日市店」（三重県四日市市諏訪栄町7番34号）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「株式会社近鉄百貨店」"
+    }
+   ]
+  },
+  "way/443498274": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "株式会社エフ・シー・シー 鈴鹿工場",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "エフ・シー・シー",
+     "source_url": "https://www.pref.mie.lg.jp/common/content/001140344.pdf",
+     "note": "三重県 地球温暖化対策計画書（各事業所の計画概要）（2025年度）・事業所「株式会社エフ・シー・シー 鈴鹿工場」（三重県鈴鹿市御薗町5421番地）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「株式会社エフ・シー・シー」"
+    }
+   ]
+  },
+  "way/447688235": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ニプロファーマ株式会社 伊勢工場",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ニプロファーマ",
+     "source_url": "https://www.pref.mie.lg.jp/common/content/001140344.pdf",
+     "note": "三重県 地球温暖化対策計画書（各事業所の計画概要）（2025年度）・事業所「ニプロファーマ株式会社 伊勢工場」（三重県松阪市嬉野天花寺町647番地240）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「ニプロファーマ株式会社」"
+    }
+   ]
+  },
+  "way/447689663": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "ニプロファーマ株式会社 伊勢工場",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ニプロファーマ",
+     "source_url": "https://www.pref.mie.lg.jp/common/content/001140344.pdf",
+     "note": "三重県 地球温暖化対策計画書（各事業所の計画概要）（2025年度）・事業所「ニプロファーマ株式会社 伊勢工場」（三重県松阪市嬉野天花寺町647番地240）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「ニプロファーマ株式会社」"
+    }
+   ]
+  },
+  "way/445448357": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "プリマハム株式会社 三重工場",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "プリマハム",
+     "source_url": "https://www.pref.mie.lg.jp/common/content/001140344.pdf",
+     "note": "三重県 地球温暖化対策計画書（各事業所の計画概要）（2025年度）・事業所「プリマハム株式会社 三重工場」（三重県伊賀市御代1番地）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「プリマハム株式会社」"
+    }
+   ]
+  },
+  "relation/19943669": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "三重県立総合医療センター 医療業",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三重県立総合医療センター",
+     "source_url": "https://www.pref.mie.lg.jp/common/content/001140346.pdf",
+     "note": "三重県 地球温暖化対策計画書（各事業所の計画概要）（2025年度）・事業所「三重県立総合医療センター 医療業」（三重県四日市市大字日永5450番地132）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/276254111": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "倉敷成人病センター",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "一般財団法人倉敷成人病センター",
+     "source_url": "https://www.pref.okayama.jp/uploaded/attachment/404539.pdf",
+     "note": "岡山県 温室効果ガス排出削減計画（県内の主な工場等）（2025年度）・事業所「倉敷成人病センター」（岡山県倉敷市白楽町250）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    }
+   ]
+  },
+  "way/1549262994": {
+   "checked_at": "2026-11-19",
+   "unknown": [],
+   "name": "岡山東郵便局",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "日本郵便",
+     "source_url": "https://www.pref.okayama.jp/uploaded/attachment/377045.pdf",
+     "note": "岡山県 温室効果ガス排出削減計画（県内の主な工場等）（2024年度）・事業所「岡山東郵便局」（岡山県岡山市中区原尾島4-1-13）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）・資料上の名称「日本郵便株式会社」"
+    }
+   ]
   }
  }
 }

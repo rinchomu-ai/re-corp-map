@@ -1,10 +1,10 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-19T12:03:36.876Z",
+ "measured_at": "2026-11-19T12:06:04.555Z",
  "all": {
   "buildings": 1742,
   "any": 172,
-  "operator_or_owner": 156,
+  "operator_or_owner": 157,
   "general_contractor": 115,
   "checked_unknown": 97
  },
@@ -8517,10 +8517,13 @@
    "roles": {
     "general_contractor": [
      "竹中工務店"
+    ],
+    "operator": [
+     "日本放送協会"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-17）。[ゼネコン実績・名前の一部一致で未確定] 大成建設の実績「ＮＨＫ放送センター」（https://www.taisei.co.jp/works/00188.html）。施工:大成建設 発注:日本放送協会。 [ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「NHK放送センター」（https://www.shimz.co.jp/works/jp_off_196507_nhk_center.html）。施工:清水建設 発注:日本放送協会。 [ゼネコン実績・名前の一部一致で未確定] 大林組の実績「NHK放送センター」（https://www.obayashi.co.jp/works/detail/work_H730.html）。施工:大林組 発注:日本放送協会。"
+   "note": "調査済み（2026-11-19）。[ゼネコン実績・名前の一部一致で未確定] 大成建設の実績「ＮＨＫ放送センター」（https://www.taisei.co.jp/works/00188.html）。施工:大成建設 発注:日本放送協会。 [ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「NHK放送センター」（https://www.shimz.co.jp/works/jp_off_196507_nhk_center.html）。施工:清水建設 発注:日本放送協会。 [ゼネコン実績・名前の一部一致で未確定] 大林組の実績「NHK放送センター」（https://www.obayashi.co.jp/works/detail/work_H730.html）。施工:大林組 発注:日本放送協会。"
   },
   {
    "cid": "way/1233446448",
