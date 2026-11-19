@@ -1,9 +1,15 @@
 # J-REIT（上場不動産投資法人）の公開開示資料から、関東のオフィスビルの企業関係を集める
 #
-#   python -I scripts/focus/office-reit.py crawl   各投資法人の公式サイトのニュース一覧から「取得／譲渡のお知らせ」PDFを集める
-#   python -I scripts/focus/office-reit.py parse   PDFを読み、物件名・所在地・用途・設計者・施工者・建築主・取得日などを抜き出す
-#   python -I scripts/focus/office-reit.py match   data/focus/<エリア>.json の建物と名前・位置で対応付け、
-#                                                  data/focus/pending/office-reit.json に出す
+#   python -I scripts/focus/office-reit.py crawl    各投資法人の公式サイトのニュース一覧から「取得／譲渡のお知らせ」PDFを集め、
+#                                                   資料ページから最新の有価証券報告書（なければ資産運用報告）を探す
+#   python -I scripts/focus/office-reit.py parse    PDFを読み、物件名・所在地・用途・施工者・建築主・PM会社・譲渡先・取得日など、
+#                                                   有価証券報告書の保有物件一覧を抜き出す
+#   python -I scripts/focus/office-reit.py match2   全国の建物（data/focus の一覧・hints-full・poi-names）と名前・位置で対応付け、
+#                                                   前回分と重ならないものを data/focus/pending/office-reit2.json に出す
+#   （match は1回目の形式で data/focus/pending/office-reit.json に出す旧工程）
+#
+#   環境変数 RCM_CACHE_MAX_AGE_DAYS=N を付けると、N日より新しいニュース一覧・資料一覧ページは保存分を使い回す。
+#   PDF は内容が変わらないので、一度落としたものを常に使い回す
 #
 # 守ること
 #  - robots.txt を守る。同じサイトへのアクセスは1秒以上空ける。自動アクセスを拒むサイトは回避しない（飛ばす）
@@ -242,6 +248,31 @@ EXTRA_URLS = [
  "https://www2.jpx.co.jp/disc/89870/140120230815543042.pdf"
 ]
 
+# 2回目で足した投資法人（オフィス・商業・複合を関東に持つもの）
+REITS.update({
+ "3279": {"name": "アクティビア・プロパティーズ投資法人", "home": "https://www.activia-reit.co.jp/", "years": "https://www.activia-reit.co.jp/ja/ir/press-{Y}.html"},
+ "3292": {"name": "イオンリート投資法人", "home": "https://www.aeon-jreit.co.jp/", "years": "https://www.aeon-jreit.co.jp/ja/ir/press-{Y}.html"},
+ "8964": {"name": "三井不動産商業ファンド投資法人", "home": "https://www.mrf-r.co.jp/", "skip": "ニュース一覧が eir-parts.net 配信（robots.txt で全面禁止）。有価証券報告書だけ読む"},
+})
+
+# 有価証券報告書・資産運用報告を置いている資料ページ（自社ドメイン）。eir-parts・xj-storage 配信のものは読まない
+LIBRARY = {
+ "8951": "https://www.nbf-m.com/nbf/ir/library.html", "8952": "https://www.j-re.co.jp/ja_cms/ir/library.html",
+ "8954": "https://www.orixjreit.com/ja/ir/library.html", "8955": "https://www.jpr-reit.co.jp/ja/ir/library.html",
+ "8956": "https://nud-reit.co.jp/ja/ir/library.html", "8957": "https://www.tokyu-reit.co.jp/ir/library",
+ "8958": "https://www.go-reit.co.jp/ja/ir/library.html", "8960": "https://www.united-reit.co.jp/ja/ir/library.html",
+ "8961": "https://www.mt-reit.jp/ja/ir/library.html", "8966": "https://www.heiwa-re.co.jp/ja/ir/disclosure.html",
+ "8972": "https://www.kdx-reit.com/ja/ir/library.html", "8975": "https://www.ichigo-office.co.jp/ir/library/",
+ "8976": "https://www.daiwa-office.co.jp/ja/ir/disclosure.html", "8987": "https://www.excellent-reit.co.jp/ja/ir/library.html",
+ "3234": "https://www.mori-hills-reit.co.jp/ja/ir/library.html", "3462": "https://www.nre-mf.co.jp/ja/ir/library.html",
+ "3309": "https://sekisuihouse-reit.co.jp/ja/ir/library.html", "3295": "https://www.hulic-reit.co.jp/ja/ir/library.html",
+ "3296": "https://www.nippon-reit.com/ja/ir/library.html", "3468": "https://starasia-reit.com/ja/ir/library.html",
+ "3476": "https://3476.jp/ja/ir/library.html", "2972": "https://www.s-reit.co.jp/ja/ir/library.html",
+ "3451": "https://tosei-reit.co.jp/ja/ir/library.html", "3290": "https://one-reit.com/ja/ir/library.html",
+ "8984": "https://www.daiwahouse-reit.co.jp/ja/ir/library.html", "3279": "https://www.activia-reit.co.jp/ja/ir/library.html",
+ "3292": "https://www.aeon-jreit.co.jp/ja/ir/library.html", "8964": "https://www.mrf-r.co.jp/ja/ir/library.html",
+}
+
 
 # ---------------------------------------------------------------- 通信
 _last = {}
@@ -270,6 +301,29 @@ def wait(base):
     if t > 0:
         time.sleep(t)
     _last[base] = time.time()
+
+
+PAGES = os.path.join(WORK, "pages")
+
+
+def get_list_page(url):
+    """ニュース一覧・資料一覧のページ。環境変数 RCM_CACHE_MAX_AGE_DAYS があれば、それより新しい保存分を使い回し、
+    古いものだけ取り直す。未指定なら毎回取り直す（PDFは別：一度落としたものは常に使い回す）"""
+    os.makedirs(PAGES, exist_ok=True)
+    f = os.path.join(PAGES, re.sub(r"[^\w.-]", "_", url)[-180:] + ".html")
+    age = os.environ.get("RCM_CACHE_MAX_AGE_DAYS")
+    if age and os.path.exists(f):
+        try:
+            if time.time() - os.path.getmtime(f) < float(age) * 86400:
+                return open(f, encoding="utf-8").read()
+        except ValueError:
+            pass
+    h = get(url)
+    if h is not None:
+        open(f, "w", encoding="utf-8").write(h)
+    elif os.path.exists(f):
+        return open(f, encoding="utf-8").read()  # 取れなかったときは前回分を使う
+    return h
 
 
 def get(url, binary=False):
@@ -337,6 +391,12 @@ def want(t):
 
 
 def crawl():
+    crawl_news()
+    if not sys.argv[2:]:
+        library()  # 有価証券報告書の置き場も、この工程で探す
+
+
+def crawl_news():
     """REITS の設定ごとに一覧を読む
     years: 年別ページのURL（{Y} を年に置き換える）／ json: 記事一覧JSON（title・file）／ pages: 一覧ページ（ページ送りも1段たどる）
     skip: 読まない理由（robots.txt で全面禁止の配信サービス経由など）"""
@@ -361,7 +421,7 @@ def crawl():
             if u in seen:
                 continue
             seen.add(u)
-            h = get(u)
+            h = get_list_page(u)
             if not h:
                 continue
             for v, t in links(h, u):
@@ -371,7 +431,7 @@ def crawl():
                     pages.append(v)
         if s.get("json"):
             try:
-                j = json.loads(get(s["json"]) or "[]")
+                j = json.loads(get_list_page(s["json"]) or "[]")
             except Exception:
                 j = []
             for x in j:
@@ -483,8 +543,11 @@ def parse_one(code, name, url, title):
         if not title:
             return []
     if not name:
-        name = re.sub(r"\s+", "", (re.search(r"([^\s　]{2,30}投\s*資\s*法\s*人)", t) or ["", ""])[1])
-        if not name:
+        # 表紙の「不動産投資信託証券発行者名」欄の名前。文中の「本投資法人」などは使わない
+        m = re.search(r"発\s*行\s*者\s*名?\s*[:：]?\s*\n?\s*([^\s　「」()（）:：]{2,30}?投\s*資\s*法\s*人)", t) \
+            or re.search(r"(?:^|\n)\s*([^\s　「」()（）:：、。]{2,30}?投\s*資\s*法\s*人)\s*(?:\n|$)", t[:1500])
+        name = re.sub(r"\s+", "", m.group(1)) if m else ""
+        if not name or re.search(r"(本投資法人|以下|注意|必ず)", name) or name == "投資法人":
             return []
     issuer = name
     kind = "譲渡" if re.search(r"(譲渡|売却)", title) and not re.search(r"取得", title) else "取得"
@@ -546,8 +609,22 @@ def parse_one(code, name, url, title):
         out.append(o)
     # 書類の日付（取得日が取れないときの補い）
     dd = ymd(t[:1500])
+    # 譲渡先：「譲渡先の概要」の名称欄、なければ概要表の「譲渡先」欄。非開示・「国内の事業法人」などは出さない
+    buyer = ""
+    sec = re.search(k("譲渡先の概要") + r"([\s\S]{0,600})", t)
+    if sec:
+        body = re.split(r"(媒介|\n\s*\d+\s*[.．、]|\n\s*[(（]\d+[)）])", sec.group(1))[0]
+        buyer = field(body, "(?:" + k("名称") + "|" + k("商号") + ")")
+    if not buyer:
+        buyer = field(t, k("譲渡先") + r"(?!" + SP + "[のと])")
+    buyer = clean_co(buyer)
+    if re.search(r"(開示|同意|得られ|国内|海外|事業法人|一般|個人|投資家|後記|参照|概要|価格|媒介|決済)", buyer) \
+            or not re.search(r"(株式会社|合同会社|有限会社|特定目的会社|投資法人|一般社団法人|相互会社|\(株\))", buyer) \
+            or re.search(r"媒介[^\n]{0,40}" + re.escape(buyer[:8]), t):
+        buyer = ""
     for o in out:
         o["doc_date"] = dd
+        o["buyer"] = buyer if o["kind"] == "譲渡" else ""
     return out
 
 
@@ -568,6 +645,151 @@ def parse():
         out += parse_one(code, REITS.get(code, {}).get("name", ""), url, "")
     print(f"追加入力（JPX）: PDF {len(extra)} 物件 {len(out) - n0}", flush=True)
     json.dump(out, open(os.path.join(WORK, "parsed.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # 有価証券報告書の物件一覧も、この工程で読む（crawl で見つけたPDF）
+    if os.path.exists(os.path.join(WORK, "library.json")):
+        yuho()
+
+
+# ---------------------------------------------------------------- 2b. 有価証券報告書の物件一覧
+def library():
+    """資料ページから最新の有価証券報告書（なければ資産運用報告）のPDFを1件ずつ探す"""
+    p = os.path.join(WORK, "library.json")
+    prev = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+    out = {}
+    for code, u in LIBRARY.items():
+        host = urllib.parse.urlsplit(u).netloc.split(".", 1)[-1]
+        found = None
+        h = get_list_page(u) or ""
+        for label in ("有価証券報告書", "資産運用報告"):
+            # 見出し（<th>有価証券報告書</th> など）の直後にある最初のPDF。訂正・正誤表は除く
+            for m in re.finditer(label + r"(?!\s*(?:&nbsp;)?\s*(?:訂正|正誤|の訂正))", h):
+                for v in re.finditer(r'href="([^"]+\.pdf)"', h[m.end():m.end() + 2500]):
+                    url = urllib.parse.urljoin(u, v.group(1))
+                    if re.search(r"(errata|teisei|correct|表紙|目次)", url, re.I) or not urllib.parse.urlsplit(url).netloc.endswith(host):
+                        continue
+                    found = (url, label)
+                    break
+                if found:
+                    break
+            if found:
+                break
+        # 見出しの直後で見つからなければ、資料ページ・トップページで、リンク文字に「有価証券報告書」があるPDF（表紙・目次・訂正は除く）
+        for page in ((u, REITS[code]["home"]) if not found else ()):
+            h = get_list_page(page) or ""
+            for label in ("有価証券報告書", "資産運用報告"):
+                for v, t in links(h, page):
+                    if label in t and not re.search(r"(訂正|正誤|表紙|目次)", t + v) and v.lower().split("?")[0].endswith(".pdf") \
+                            and urllib.parse.urlsplit(v).netloc.endswith(host) and not re.search(r"(errata|teisei|correct)", v, re.I):
+                        found = (v, label)
+                        break
+                if found:
+                    break
+            if found:
+                break
+        if found:
+            out[code] = {"name": REITS[code]["name"], "url": found[0], "label": found[1]}
+        elif code in prev:
+            out[code] = prev[code]  # 今回ページが取れなかったときは前回見つけたものを使う
+            found = (prev[code]["url"], prev[code]["label"] + "（前回分）")
+        print(f"{code} {REITS[code]['name']}: {found[1] + ' ' + found[0] if found else '見つからず'}", flush=True)
+    json.dump(out, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+NAME_NG = re.compile(r"(立地|^-\s*\d+\s*-$|注|。|保有物件|^<|ます|です|取得|信託|所在|^\d|^\(|地積|面積|構造|用途|賃貸|テナント|鑑定|価格|期末|^[A-Za-z ]+$)")
+
+
+def parse_yuho(code, name, url, label):
+    t = pdf_text(url)
+    if not t:
+        return []
+    t = re.sub(r"[ 　]*\n[ 　]*", "\n", zen(t))
+    asof = ymd((re.search(r"至\s*((?:20\d\d|令和\s*\d+|平成\s*\d+)\s*年\s*\d+\s*月\s*\d+\s*日)", t) or [None, ""])[1])
+    L = t.split("\n")
+    out = []
+    starts = [i for i, l in enumerate(L) if re.match(k("特定資産の種類"), l)]
+    for n, i in enumerate(starts):
+        nm = ""
+        for j in range(i - 1, max(i - 10, 0), -1):
+            c = L[j].strip()
+            if 2 <= len(c) <= 60 and not NAME_NG.search(re.sub(r"[(（]物件番号[^)）]*[)）]", "", c)):
+                nm = c
+                break
+        if not nm:
+            continue
+        nm = re.sub(r"\s*[(（]物件番号[^)）]*[)）]", "", nm).strip()
+        end = starts[n + 1] if n + 1 < len(starts) else i + 60
+        blk = "\n".join(L[i:min(end, i + 60)])
+        addr = field(blk, k("所在")) or field(blk, r"[（(]?" + k("住居表示") + SP + r"[)）]?")
+        kind_v = field(blk, k("特定資産の種類"))
+        share = re.search(r"((?:準)?共有持分[^\n]{0,25}?\d+(?:\.\d+)?\s*%|区分所有(?:権)?[^\n]{0,30}|持分割合[^\n]{0,20}?\d+(?:\.\d+)?\s*%)", blk)
+        out.append({
+            "reit": name, "code": code, "url": url, "doc_title": f"{label}（{asof}時点）", "kind": "保有", "property": nm,
+            "addr": addr, "use": field(blk, k("用途") + "(?!" + SP + "地" + SP + "域)"), "acq_date": ymd(field(blk, k("取得年月日"))),
+            "trust": "信託" in kind_v, "trustee": clean_co(field(blk, "(?:" + k("信託受託者") + ")")), "share": share.group(1).strip() if share else "",
+            "gc": "", "client": "", "designer": "", "pm": "", "tk": False, "doc_date": asof, "asof": asof,
+        })
+    # 一覧表の形：「物件名 (東京都中央区)」「物件名 東京都中央区…」または物件名の次の行に所在
+    seen = set()  # 一覧表は個別欄と別に読み、あとで突き合わせる
+    pref_rx = r"(北海道|東京都|京都府|大阪府|(?:青森|岩手|宮城|秋田|山形|福島|茨城|栃木|群馬|埼玉|千葉|神奈川|新潟|富山|石川|福井|山梨|長野|岐阜|静岡|愛知|三重|滋賀|兵庫|奈良|和歌山|鳥取|島根|岡山|広島|山口|徳島|香川|愛媛|高知|福岡|佐賀|長崎|熊本|大分|宮崎|鹿児島|沖縄)県)\s*[^\s()（）]{1,12}?[区市町村郡]"
+    # 表の行が「Of-05 水天宮平和ビル 東京都」「中央区 信託受益権 …」のように都道府県と区市で折り返すので、つないでから読む
+    pref_only = pref_rx.split(r")\s*")[0] + ")"
+    L2, skip = [], False
+    for i, l in enumerate(L):
+        if skip:
+            skip = False
+            continue
+        if i + 1 < len(L) and re.search(pref_only + r"\s*$", l) and re.match(r"\s*[^\s()（）]{1,12}?[区市町村郡]", L[i + 1]):
+            L2.append(l + L[i + 1].strip())
+            skip = True
+        else:
+            L2.append(l)
+    L = L2
+    for i, l in enumerate(L):
+        m = re.search(r"[(（]?\s*(" + pref_rx + r"[^\s()（）]*)\s*[)）]?", l)
+        if not m:
+            continue
+        nm = l[:m.start()].strip()
+        if len(nm) < 2 and i > 0:
+            nm = L[i - 1].strip()
+        nm = re.sub(r"^([A-Za-z]{1,3}-?[A-Za-z]?-?\d+|\d+)\s+", "", nm)
+        nm = re.sub(r"\s*[(（]物件番号[^)）]*[)）]", "", nm).strip()
+        if not (2 <= len(nm) <= 40) or NAME_NG.search(nm) or re.search(r"(株式会社|銀行|会社|法人|組合|信託|口\)|本店|支店|代表|連絡|場所|\d{2,}\s*$)", nm):
+            continue
+        if not re.search(r"(ビル|タワー|スクエア|センター|プラザ|ヒルズ|モール|フロント|テラス|ゲート|館|SC|ガーデン|シティ|ハウス|ビルディング|ビルヂング|コート|ポート|フォレスト|クロス|ステージ|アネックス)", nm):
+            continue
+        if norm(nm) in seen:
+            continue
+        seen.add(norm(nm))
+        out.append({
+            "reit": name, "code": code, "url": url, "doc_title": f"{label}（{asof}時点）", "kind": "保有", "property": nm,
+            "addr": m.group(1), "use": "", "acq_date": "", "trust": "信託受益権" in l[m.end():], "trustee": "", "share": "",
+            "gc": "", "client": "", "designer": "", "pm": "", "tk": False, "doc_date": asof, "asof": asof, "table": True,
+            # 同じ行に「信託受益権」「不動産」と書いてあれば、保有の形が分かる
+            "trust_known": bool(re.search(r"(信託受益権|不動産)", l[m.end():])),
+        })
+    # 個別欄の物件名と住所がずれて読めていないか、一覧表の所在（区・市）と突き合わせる。食い違いが多い資料は個別欄を捨てる
+    table = {norm(o["property"]): o["addr"] for o in out if o.get("table")}
+    blocks = [o for o in out if not o.get("table")]
+    pairs = [(o, table[norm(o["property"])]) for o in blocks if norm(o["property"]) in table]
+    bad = [o for o, ta in pairs if re.sub(r"^.*?[都道府県]", "", ta)[:3] not in zen(o["addr"])]
+    if blocks and (len(bad) > 0.3 * max(len(pairs), 1) or len(pairs) < 3 and len(blocks) > 10 and any(re.search(r"(種別|特記|責任|パス・スルー)", o["property"]) for o in blocks)):
+        print(f"  {name}: 個別欄の物件名と住所がずれているため個別欄は使わない（突合 {len(pairs)} 件中 {len(bad)} 件が不一致）", flush=True)
+        out = [o for o in out if o.get("table")]
+    else:
+        out = [o for o in out if o not in bad and not re.search(r"(種別|特記|責任|パス・スルー)", o["property"])]
+        kept = {norm(o["property"]) for o in out if not o.get("table")}
+        out = [o for o in out if not (o.get("table") and norm(o["property"]) in kept)]  # 個別欄がある物件は一覧表の行を重ねない
+    return out
+
+
+def yuho():
+    lib = json.load(open(os.path.join(WORK, "library.json"), encoding="utf-8"))
+    out = []
+    for code, r in lib.items():
+        rows = parse_yuho(code, r["name"], r["url"], r["label"])
+        print(f"{code} {r['name']}: 物件 {len(rows)}（{r['label']}）", flush=True)
+        out += rows
+    json.dump(out, open(os.path.join(WORK, "yuho.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 # ---------------------------------------------------------------- 3. 地図の建物と対応付ける
@@ -580,9 +802,74 @@ NOT_OFFICE = re.compile(r"(共同住宅|住宅|寄宿舎|ホテル|旅館|倉庫
 NAME_NOT_OFFICE = re.compile(r"(レジデンス|ホテル|イン$|ロジ|物流|倉庫|ホーム|マンション|寮|ハイツ|コート$|パーク(?!ビル|タワー|スクエア)|モール|SC$|ショッピング|プラザ$|底地)")
 
 
+PREFS = ["北海道", "青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県", "茨城県", "栃木県", "群馬県", "埼玉県", "千葉県", "東京都", "神奈川県",
+         "新潟県", "富山県", "石川県", "福井県", "山梨県", "長野県", "岐阜県", "静岡県", "愛知県", "三重県", "滋賀県", "京都府", "大阪府", "兵庫県",
+         "奈良県", "和歌山県", "鳥取県", "島根県", "岡山県", "広島県", "山口県", "徳島県", "香川県", "愛媛県", "高知県", "福岡県", "佐賀県", "長崎県",
+         "熊本県", "大分県", "宮崎県", "鹿児島県", "沖縄県"]
+CITY_HINT += [(r"^(札幌)市", "北海道"), (r"^(仙台)市", "宮城県"), (r"^(名古屋)市", "愛知県"), (r"^(京都)市", "京都府"), (r"^(大阪|堺|吹田|豊中)市", "大阪府"),
+              (r"^(神戸|尼崎|西宮|姫路)市", "兵庫県"), (r"^(広島)市", "広島県"), (r"^(福岡|北九州)市", "福岡県"), (r"^(静岡|浜松)市", "静岡県"),
+              (r"^(新潟)市", "新潟県"), (r"^(岡山)市", "岡山県"), (r"^(熊本)市", "熊本県"), (r"^(那覇)市", "沖縄県")]
+# 物件名に入っている地名と、その都道府県（住所欄の取り違えを見つけるため）
+PLACE_PREF = [(r"札幌", "北海道"), (r"仙台", "宮城県"), (r"名古屋|名駅", "愛知県"), (r"京都(?!府)|四条烏丸", "京都府"),
+              (r"大阪|梅田|難波|なんば|淀屋橋|心斎橋|堺筋|御堂筋|天王寺", "大阪府"), (r"神戸|三宮|尼崎|西宮", "兵庫県"), (r"広島", "広島県"),
+              (r"岡山", "岡山県"), (r"博多|天神|福岡", "福岡県"), (r"熊本", "熊本県"), (r"鹿児島", "鹿児島県"), (r"那覇", "沖縄県"),
+              (r"新潟", "新潟県"), (r"金沢", "石川県"), (r"富山", "富山県"), (r"静岡|浜松", "静岡県"), (r"高松", "香川県"), (r"松山", "愛媛県")]
+
+
+class Candidates:
+    """地図が持つ全国の建物（名前・位置）。0.25度の格子で引く"""
+
+    def __init__(self):
+        self.all, self.grid, self.by_name = {}, {}, {}
+
+    def add(self, cid, lng, lat, name, kind, levels=None):
+        if not (lng and lat and name):
+            return
+        r = self.all.get(cid)
+        if not r:
+            r = self.all[cid] = {"cid": cid, "name": name, "lng": lng, "lat": lat, "levels": levels, "names": []}
+            self.grid.setdefault((int(lat * 4 // 1), int(lng * 4 // 1)), []).append(r)
+        if levels and not r.get("levels"):
+            r["levels"] = levels
+        n = norm(name)
+        if len(n) >= 2 and all(x[0] != n for x in r["names"]):
+            r["names"].append((n, name, kind))
+            self.by_name.setdefault(n, []).append(r)
+
+    def near(self, pos):
+        y, x = int(pos[1] * 4 // 1), int(pos[0] * 4 // 1)
+        return [r for dy in (-1, 0, 1) for dx in (-1, 0, 1) for r in self.grid.get((y + dy, x + dx), [])]
+
+
+def load_candidates():
+    C = Candidates()
+    fd = os.path.join(ROOT, "data", "focus")
+    for f in sorted(os.listdir(fd)):
+        if f.endswith(".json") and f not in ("research.json",) and not f.startswith("muni-"):
+            try:
+                rows = json.load(open(os.path.join(fd, f), encoding="utf-8")).get("rows") or []
+            except Exception:
+                continue
+            for r in rows:
+                C.add(r.get("cid"), r.get("lng"), r.get("lat"), r.get("name"), "map", r.get("levels"))
+    # 関係を持つ全国の建物（public/data/hints の元）
+    hp = os.path.join(ROOT, "data", "ingest", "hints-full.json")
+    if os.path.exists(hp):
+        for cid, b in json.load(open(hp, encoding="utf-8"))["buildings"].items():
+            C.add(cid, b.get("lng"), b.get("lat"), b.get("building_label"), "map")
+    # 建物内の施設名（public/data/names の元）
+    pp = os.path.join(ROOT, "data", "ingest", "osm", "poi-names.json")
+    if os.path.exists(pp):
+        for cid, b in json.load(open(pp, encoding="utf-8"))["buildings"].items():
+            for nm, _ in b.get("pois", [])[:5]:
+                C.add(cid, b.get("lng"), b.get("lat"), nm, "poi")
+    print(f"照合先の建物 {len(C.all)} 棟", flush=True)
+    return C
+
+
 def pref_of(addr):
     a = re.sub(r"^\s*((地番|住居表示|土地|建物)\s*[:：)）]?\s*)+", "", zen(addr))
-    for p in AREAS:
+    for p in PREFS:
         if a.startswith(p):
             return p, a
     for rx, p in CITY_HINT:
@@ -675,12 +962,77 @@ def cos(v):
 
 ROLE_JA = {"owner": "所有者", "developer": "建築主", "general_contractor": "施工者", "property_manager": "PM会社"}
 
+# 名前の一部一致（2回目）で共通部分から外す一般語
+GENERIC = ["ビル", "タワー", "センター", "スクエア", "プラザ", "ビジネス", "オフィス", "東京", "号館", "本館", "新館", "別館", "building", "tower",
+           "ガーデン", "パーク", "フロント", "ヒルズ", "シティ", "テラス", "ゲート", "ステーション", "駅前", "駅", "第", "が入る建物", "棟"]
 
-def match():
+
+def lcs(a, b):
+    best, at = 0, 0
+    prev = [0] * (len(b) + 1)
+    for i in range(1, len(a) + 1):
+        cur = [0] * (len(b) + 1)
+        for j in range(1, len(b) + 1):
+            if a[i - 1] == b[j - 1]:
+                cur[j] = prev[j - 1] + 1
+                if cur[j] > best:
+                    best, at = cur[j], i
+        prev = cur
+    return a[at - best:at]
+
+
+def name_overlap(a, b, addr):
+    """一般語を除いた名前どうしに3文字以上の共通部分があり、それが住所の地名ではないとき、その共通部分を返す"""
+    for g in GENERIC:
+        a, b = a.replace(g, " "), b.replace(g, " ")
+    a, b = re.sub(r"\s+", "", a), re.sub(r"\s+", "", b)
+    short, long = (a, b) if len(a) <= len(b) else (b, a)
+    # 短い方の名前（一般語を除く）が長い方にまるごと含まれること。地名だけの重なり（「虎ノ門」「市ヶ谷」など）を避けるため、
+    # 短い方はカタカナ・英字を含むか6文字以上で、住所に出てくる地名そのものではないこと
+    if len(short) < 3 or short not in long or short in norm(addr):
+        return ""
+    if not re.search(r"[ァ-ヶa-z]", short) and len(short) < 6:
+        return ""
+    # ブランド名だけの重なり（「NTT」「イオンモール」「PMO」など）は同じ建物の根拠にならない
+    if len(short) < 4 or short in ("ntt", "pmo", "イオン", "イオンモル", "イオンモール", "イオンタウン", "ダイエ", "ダイエー", "bizcore", "jre", "nbf", "kdx"):
+        return ""
+    return short
+
+
+def is_target2(o):
+    # 2回目：オフィス・商業・複合。住宅・ホテル・物流・工場・ヘルスケア・底地は外す
+    if re.search(r"(工場|倉庫|物流|ロジ|ホテル|hotel|ステイ|イン$|レジデンス|底地|土地|敷地|ホーム|マンション|寮|プライムアーバン|カスタリア|コート)", o["property"], re.I):
+        return False
+    u = zen(o.get("use", ""))
+    if u:
+        if re.search(r"(事務所|店舗|商業|百貨店|映画館|飲食)", u):
+            return True
+        if NOT_OFFICE.search(u):
+            return False
+    # 用途が分からないものは、名前にオフィス・商業らしい語があり、住宅のブランド名でないものだけ
+    if re.search(r"(パークアクシス|アクシス|ルネ(?!新宿御苑)|レジデンス|アパートメント|ハイム|メゾン|ドミトリー|ドーミー|クレスト|フラット|グランフォンテ|都民住宅|ステージ|ヴィラ|荘)", o["property"]):
+        return False
+    return bool(re.search(r"(ビル|オフィス|タワー|スクエア|センター|プラザ|モール|ショッピング|SC|ヒルズ|フロント|テラス|ゲート|館|店|フォレスト|クロス|ポート|BIZ|PMO|QFRONT|UDX|ビジネス)", o["property"], re.I))
+
+
+def strip_kk(c):
+    # 反映先の表記にそろえて「株式会社」を外す
+    return re.sub(r"\s+", "", re.sub(r"株式会社|\(株\)|（株）", "", c or ""))
+
+
+def match2():
+    match(round2=True)
+
+
+def match(round2=False):
     parsed = json.load(open(os.path.join(WORK, "parsed.json"), encoding="utf-8"))
-    rows = {}
-    for p, a in AREAS.items():
-        rows[p] = [r for r in json.load(open(os.path.join(ROOT, "data", "focus", a + ".json"), encoding="utf-8"))["rows"] if r.get("lat") and r.get("lng")]
+    if round2:
+        yp = os.path.join(WORK, "yuho.json")
+        parsed += json.load(open(yp, encoding="utf-8")) if os.path.exists(yp) else []
+        target = is_target2
+    else:
+        target = is_office
+    C = load_candidates()
     # 物件ごとにまとめる（同じ投資法人・同じ物件名）
     props = {}
     for o in parsed:
@@ -691,53 +1043,85 @@ def match():
         # 同じ物件名の欄でも、取得先などの住所を拾っている場合があるので、住所の候補は全部持っておく
         if pref and (pref, addr) not in g["addrs"]:
             g["addrs"].append((pref, addr))
-        if is_office(o):
+        if target(o):
             g["office"] = True
-    stat = {"物件（関東・オフィス）": 0, "対応できた物件": 0, "対応する可能性（memo）": 0, "対応できず": 0}
+    stat = {"物件（全国・対象用途）": 0, "対応できた物件": 0, "対応する可能性（memo）": 0, "対応できず": 0}
+    by_reit, by_pref = {}, {}
     rel_count = {}
     out, log = {}, []
+
+    def label(r, n):
+        return f"建物内の施設名「{n[1]}」" if n[2] == "poi" else "名前"
+
     for (reit, nk), g in props.items():
-        # 物件名に関東以外の地名が入っているもの（別欄の住所を拾っている）は外す
-        if re.search(r"(札幌|仙台|名古屋|京都|大阪|梅田|難波|淀屋橋|心斎橋|堺筋|神戸|三宮|尼崎|西宮|広島|岡山|博多|天神|福岡|熊本|鹿児島|那覇|新潟|金沢|富山|静岡|浜松|高松|松山)", g["property"]):
-            continue
         if not g["addrs"] or not g["office"] or len(nk) < 3:
             continue
-        stat["物件（関東・オフィス）"] += 1
+        # 物件名の地名と住所の都道府県が食い違うもの（別欄の住所を拾っている）は外す
+        hint = next((pf for rx, pf in PLACE_PREF if re.search(rx, g["property"])), None)
+        if hint and all(pf != hint for pf, _ in g["addrs"]):
+            continue
+        stat["物件（全国・対象用途）"] += 1
         best, how = None, ""
         first_pos = None
         for pref, addr in g["addrs"]:
             pos = geocode(addr)
             if pos and not first_pos:
                 first_pos, g["pref"], g["addr"] = pos, pref, addr
-            cand = rows[pref]
-            exact = [r for r in cand if r.get("name") and norm(r["name"]) == nk]
+            coarse = not re.search(r"(\d|丁目|番)", addr)  # 区・市までしか分からない所在（有報の一覧表）
             if pos:
-                near = sorted(((dist(pos, (r["lng"], r["lat"])), r) for r in exact), key=lambda x: x[0])
-                if near and near[0][0] < 400:
-                    best, how = near[0][1], f"名前一致・住所（{addr}）の位置から{int(near[0][0])}m"
+                cand = C.near(pos)
+                exact = [(dist(pos, (r["lng"], r["lat"])), r, n) for r in cand for n in r["names"] if n[0] == nk]
+                exact.sort(key=lambda x: x[0])
+                exact = [x for i, x in enumerate(exact) if all(x[1] is not y[1] for y in exact[:i])]
+                if exact and exact[0][0] < (6000 if coarse else 400) and (not coarse or len(exact) == 1 or exact[1][0] > 6000):
+                    d, best, n = exact[0]
+                    how = f"{label(best, n)}が一致・住所（{addr}）の位置から{int(d)}m"
                 else:
                     part = []
                     for r in cand:
-                        if not r.get("name"):
-                            continue
-                        rn = norm(r["name"])
-                        if len(rn) >= 5 and len(nk) >= 5 and same_building(nk, rn):
-                            d = dist(pos, (r["lng"], r["lat"]))
-                            if d < (250 if min(len(rn), len(nk)) >= 6 else 150):
-                                part.append((d, r))
+                        for n in r["names"]:
+                            if len(n[0]) >= 5 and len(nk) >= 5 and same_building(nk, n[0]):
+                                d = dist(pos, (r["lng"], r["lat"]))
+                                if d < (6000 if coarse else 250 if min(len(n[0]), len(nk)) >= 6 else 150):
+                                    part.append((d, r, n))
                     part.sort(key=lambda x: x[0])
-                    if part:
-                        best, how = part[0][1], f"名前の部分一致・住所（{addr}）の位置から{int(part[0][0])}m"
-            elif len(exact) == 1 and len(nk) >= 6:
-                best, how = exact[0], "名前一致（住所の位置は出せず、同じ都県で同名の建物は1棟だけ）"
+                    if part and not coarse:  # 区・市までの所在では部分一致は使わない（完全一致だけ）
+                        d, best, n = part[0]
+                        how = f"{label(best, n)}の部分一致・住所（{addr}）の位置から{int(d)}m"
+            else:
+                exact = C.by_name.get(nk, [])
+                if len(exact) == 1 and len(nk) >= 6:
+                    best, how = exact[0], "名前一致（住所の位置は出せず、全国で同名の建物は1棟だけ）"
             if best:
+                g["pref"], g["addr"] = pref, addr
+                first_pos = pos or first_pos
                 break
-        if not first_pos:
+        if not first_pos and not best:
             g["pref"], g["addr"] = g["addrs"][0]
-        pos, cand = first_pos, rows[g["pref"]]
+        pos = first_pos
+        cand = C.near(pos) if pos else []
+        g_coarse = not re.search(r"(\d|丁目|番)", g["addr"])
+        if not best and round2 and pos and not g_coarse:
+            # 2回目：住所の位置から70m以内で、名前の一部が一致する建物（name_overlap の条件）
+            near = []
+            for r in cand:
+                d = dist(pos, (r["lng"], r["lat"]))
+                if d <= 70:
+                    for n in r["names"]:
+                        s_ = name_overlap(nk, n[0], g["addr"])
+                        if s_:
+                            near.append((d, r, s_, n))
+            near.sort(key=lambda x: x[0])
+            if near:
+                d, best, s_, n = near[0]
+                how = f"住所（{g['addr']}）の位置から{int(d)}mで、{label(best, n)}の一部「{s_}」が一致"
+        br = by_reit.setdefault(reit, [0, 0])
+        bp = by_pref.setdefault(g["pref"], [0, 0])
+        br[0] += 1
+        bp[0] += 1
         if not best:
             near = []
-            if pos:
+            if pos and not g_coarse:
                 near = sorted(((dist(pos, (r["lng"], r["lat"])), r) for r in cand if (r.get("levels") or 0) >= 4), key=lambda x: x[0])
                 near = [x for x in near if x[0] < 60][:1]
             if near:
@@ -748,17 +1132,26 @@ def match():
                 stat["対応する可能性（memo）"] += 1
             else:
                 stat["対応できず"] += 1
-            log.append({"reit": reit, "property": g["property"], "addr": g["addr"], "pos": pos, "matched": None, "maybe": near[0][1]["cid"] if near else None})
+            log.append({"reit": reit, "property": g["property"], "addr": g["addr"], "pref": g["pref"], "pos": pos, "matched": None, "maybe": near[0][1]["cid"] if near else None})
             continue
         stat["対応できた物件"] += 1
-        log.append({"reit": reit, "property": g["property"], "addr": g["addr"], "matched": best["cid"], "map_name": best.get("name"), "how": how})
+        br[1] += 1
+        bp[1] += 1
+        log.append({"reit": reit, "property": g["property"], "addr": g["addr"], "pref": g["pref"], "matched": best["cid"], "map_name": best.get("name"), "how": how})
         e = out.setdefault(best["cid"], {"name": best.get("name"), "relations": [], "unknown": [], "memo": ""})
         docs = sorted(g["docs"], key=lambda o: o.get("acq_date") or o.get("doc_date") or "")
         acq = [o for o in docs if o["kind"] == "取得"]
         sold = [o for o in docs if o["kind"] == "譲渡"]
-        last_acq = max([o.get("acq_date") or o.get("doc_date") or "" for o in acq] or [""])
+        held = [o for o in docs if o["kind"] == "保有"]
+        last_acq = max([o.get("acq_date") or o.get("doc_date") or "" for o in acq] + [o.get("asof") or "" for o in held] or [""])
         last_sold = max([o.get("acq_date") or o.get("doc_date") or "" for o in sold] or [""])
         disposed = bool(sold) and last_sold >= last_acq
+        # 一部（持分・区分の一部）だけの譲渡なら、投資法人はまだ残りを持っているので所有者は消さない
+        partial_sale = bool(sold) and bool(re.search(r"(一部|持分|準共有|区分)", sold[-1]["doc_title"] + sold[-1]["property"]))
+        if partial_sale and round2:
+            disposed = False
+        share_txt = next((o["share"] for o in docs if o.get("share")), "")
+        share_note = f"持分：{share_txt}（資料の記載のまま。100%に補正していない）。" if share_txt else ""
 
         def add(role, company, o, extra=""):
             company = (company or "").strip()
@@ -779,35 +1172,80 @@ def match():
                 ex = f"記載全体：{o['gc']}。" if co != o["gc"] else ""
                 add("general_contractor", co, o, ex + (f"設計者：{o['designer']}。" if o.get("designer") else ""))
 
+        def trust_note(o, verb):
+            if not o.get("trust"):
+                return ""
+            return f"信託受益権として{verb}（建物の登記上の所有者は信託受託者" + (f"「{o['trustee']}」" if o.get("trustee") else "") + "で、投資法人は受益者）。"
+
         for o in acq:
             if o.get("tk"):
                 m = f"{reit}が匿名組合出資等を通じて関与（建物の所有ではない。開示 {o['url']}）。"
-                if m not in e["memo"]:
+                if f"{reit}が匿名組合出資等" not in e["memo"]:
                     e["memo"] = (e["memo"] + "／" if e["memo"] else "") + m
             if not disposed and not o.get("tk"):
-                tr = ""
-                if o.get("trust"):
-                    tr = "信託受益権として取得（建物の登記上の所有者は信託受託者" + (f"「{o['trustee']}」" if o.get("trustee") else "") + "で、投資法人は受益者）。"
-                add("owner", reit, o, tr)
+                when = f"取得時点（{o.get('acq_date') or o.get('doc_date') or '日付不明'}）の所有者。" if round2 else ""
+                add("owner", reit, o, when + trust_note(o, "取得") + share_note)
             if o.get("client"):
                 for co in cos(o["client"]):
                     add("developer", co, o, "建築主として記載" + (f"（記載全体：{o['client']}）" if co != o["client"] else "") + "。")
             gc_rel(o)
             if o.get("pm") and not disposed:
-                add("property_manager", o["pm"], o, "取得時点のPM会社。")
+                add("property_manager", o["pm"], o, f"取得時点（{o.get('acq_date') or o.get('doc_date') or '日付不明'}）のPM会社。" if round2 else "取得時点のPM会社。")
+        if not disposed:
+            for o in held:
+                add("owner", reit, o, f"{o['doc_title']}の保有物件一覧に記載（{o.get('asof')}時点の所有者）。"
+                    + ("不動産か信託受益権かはこの一覧では確認していない。" if o.get("table") and not o.get("trust_known") else ("不動産として保有（一覧の記載）。" if o.get("table") and not o.get("trust") else trust_note(o, "保有")) if o.get("table") else trust_note(o, "保有")) + (f"取得年月日 {o['acq_date']}。" if o.get("acq_date") else "") + share_note)
         for o in sold:
             gc_rel(o)
+        if partial_sale and round2:
+            last = sold[-1]
+            if last.get("buyer"):
+                add("owner", last["buyer"], last, f"{reit}からの一部（持分）譲渡の譲渡先として記載（{last_sold}時点。持分の割合は開示本文を参照、100%の所有ではない）。")
+            m = f"{reit}が {last_sold} に持分・一部を譲渡（開示 {last['url']}）。残りは引き続き保有している前提で所有者を残している。"
+            e["memo"] = (e["memo"] + "／" if e["memo"] else "") + m
         if disposed:
-            m = f"{reit}が保有していたが {last_sold} に譲渡（開示 {sold[-1]['url']}）。譲渡後の所有者は出していない。"
+            last = sold[-1]
+            if round2 and last.get("buyer"):
+                # 譲渡先が開示に書かれていれば、その時点の所有者として出す
+                add("owner", last["buyer"], last, f"{reit}からの譲渡先として記載（{last_sold}時点の所有者。その後の異動は未確認）。"
+                    + ("信託受益権の譲渡のため、譲渡先は受益者（登記上の所有者は信託受託者）。" if last.get("trust") else ""))
+                m = f"{reit}が保有していたが {last_sold} に譲渡（開示 {last['url']}）。譲渡先は開示に記載の「{last['buyer']}」。"
+            else:
+                m = f"{reit}が保有していたが {last_sold} に譲渡（開示 {last['url']}）。" + ("譲渡先は開示に記載なし（非開示）のため所有者は出していない。" if round2 else "譲渡後の所有者は出していない。")
             e["memo"] = (e["memo"] + "／" if e["memo"] else "") + m
     out = {k: v for k, v in out.items() if v["relations"] or v["memo"]}
     os.makedirs(os.path.join(ROOT, "data", "focus", "pending"), exist_ok=True)
-    json.dump(out, open(os.path.join(ROOT, "data", "focus", "pending", "office-reit.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if round2:
+        # 前回分（research.json に反映済み・office-reit.json）と重なる関係・メモは出さない。会社名は「株式会社」を外してそろえる
+        db = json.load(open(os.path.join(ROOT, "data", "focus", "research.json"), encoding="utf-8"))["buildings"]
+        prev = json.load(open(os.path.join(ROOT, "data", "focus", "pending", "office-reit.json"), encoding="utf-8"))
+        rel_count, dropped = {}, 0
+        for cid, v in list(out.items()):
+            have = {(x["role"], strip_kk(x["company"])) for x in db.get(cid, {}).get("relations", []) + prev.get(cid, {}).get("relations", [])}
+            keep = []
+            for x in v["relations"]:
+                x["company"] = strip_kk(x["company"])
+                if len(x["company"]) < 2 or (x["role"], x["company"]) in have or any(y["role"] == x["role"] and y["company"] == x["company"] for y in keep):
+                    dropped += 1
+                    continue
+                keep.append(x)
+                rel_count[x["role"]] = rel_count.get(x["role"], 0) + 1
+            v["relations"] = keep
+            old_memo = (db.get(cid, {}).get("memo") or "") + (prev.get(cid, {}).get("memo") or "")
+            v["memo"] = "／".join(m for m in v["memo"].split("／") if m and m[:40] not in old_memo)
+            if not v["relations"] and not v["memo"]:
+                del out[cid]
+        stat["前回分と重なり外した関係"] = dropped
+        json.dump(out, open(os.path.join(ROOT, "data", "focus", "pending", "office-reit2.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    else:
+        json.dump(out, open(os.path.join(ROOT, "data", "focus", "pending", "office-reit.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(log, open(os.path.join(WORK, "match-log.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     stat["pendingに出した建物"] = len(out)
     stat["関係（役割ごと）"] = rel_count
+    stat["投資法人ごと［物件, 対応］"] = by_reit
+    stat["都道府県ごと［物件, 対応］"] = dict(sorted(by_pref.items(), key=lambda x: -x[1][0]))
     print(json.dumps(stat, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":
-    {"crawl": crawl, "parse": parse, "match": match}[sys.argv[1]]()
+    {"crawl": crawl, "parse": parse, "match": match, "library": library, "yuho": yuho, "match2": match2}[sys.argv[1]]()
