@@ -353,6 +353,8 @@ function approve(name, opts) {
       ["未調査一覧を更新", () => areaKeys().every((a) => sh("npx", ["tsx", "scripts/focus/area-gaps.ts", `--area=${a}`]) || sh("npx", ["tsx", "scripts/focus/area-gaps.ts", `--area=${a}`]))],
       ["テスト", () => sh("npx", ["vitest", "run"]) || sh("npx", ["vitest", "run"])],
       ["ビルド", () => sh("npm", ["run", "build"])],
+      // 件数の推移（data/stats/daily.json・docs/データ件数の推移.md）。同じ日は上書きなので、反映のたびに呼んでよい
+      ["件数の推移を記録", () => sh("node", ["scripts/stats/daily.mjs"])],
     ];
     for (const [label, fn] of steps) {
       log(`  ${label}`);
@@ -362,7 +364,7 @@ function approve(name, opts) {
       }
     }
     if (!opts["no-commit"]) {
-      sh("git", ["add", ":(glob)data/focus/*.json", ":(glob)data/focus/*.txt", "public/data"]);
+      sh("git", ["add", ":(glob)data/focus/*.json", ":(glob)data/focus/*.txt", "public/data", "data/stats", "docs/データ件数の推移.md"]);
       const label = CONFIG[name.split("-")[0]]?.label ?? name;
       const msgFile = join(DIRS.out, "commit-msg.txt");
       writeFileSync(msgFile, `定期更新：${label}の結果を反映（${name.replace(/\.json$/, "")}）\n\n建物 ${Object.keys(add).length}棟・関係 ${n}件。点検で保留にした ${Object.keys(held).length - keep.size}棟は入れていない。\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n`);
