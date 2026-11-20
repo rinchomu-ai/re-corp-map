@@ -26,6 +26,7 @@ import { isGeneralContractorCompany } from "./domain/roleGroups";
 import { SearchBox } from "./components/SearchBox";
 import { FilterBar, type FilterTab } from "./components/FilterBar";
 import { BuildingCard } from "./components/BuildingCard";
+import { TriviaListPage } from "./components/Trivia";
 import { AccountPage } from "./pages/Account";
 import { useAuth } from "./auth/auth";
 import { AboutPage, BuildingDetailPage, CandidateDetailPage, CompanyDetailPage } from "./pages/Pages";
@@ -328,6 +329,8 @@ export default function App() {
             location.hash = href.map();
           }}
         />
+      ) : route.page === "trivia" ? (
+        <TriviaListPage />
       ) : (
         <AboutPage vm={vm} isDemo={isDemo} />
       )
@@ -558,6 +561,9 @@ export default function App() {
             </li>
             <li>
               <a href={href.about()}>データ・出典について</a>
+            </li>
+            <li>
+              <a href={href.trivia()}>豆知識の一覧</a>
             </li>
           </ul>
         )}

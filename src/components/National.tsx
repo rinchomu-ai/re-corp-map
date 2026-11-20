@@ -10,6 +10,7 @@ import { HintFields, HintsSection } from "./Hints";
 import { AddressText } from "./Address";
 import { PoiNote, useHintName, usePoiLabel } from "./PoiName";
 import { ReportIssue } from "./ReportIssue";
+import { TriviaSection } from "./Trivia";
 
 const osmUrl = (cid: string) => `https://www.openstreetmap.org/${cid}`;
 
@@ -50,6 +51,7 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
         </div>
       </div>
       {hintsOn && <HintFields cid={b.cid} />}
+      <TriviaSection cid={b.cid} />
       <div className="card__actions">
         <a className="btn btn--primary" href={href.national(b.cid)}>
           詳細を見る
@@ -79,6 +81,7 @@ export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }
           企業関係が「ない」という意味ではありません。
         </p>
         {hintsOn && <HintsSection cid={cid} />}
+        <TriviaSection cid={cid} />
         {b ? (
           <dl className="kv kv--wide">
             <dt>名称</dt>

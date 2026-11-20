@@ -1250,3 +1250,84 @@ a.iconbtn {
 .report label { display: grid; gap: 4px; font-size: 0.9em; }
 .report textarea, .report select { font: inherit; width: 100%; box-sizing: border-box; }
 .report__actions { display: flex; gap: 8px; }
+
+/* ---- 豆知識（動画内の発言・未確認） ---- */
+.trivia {
+  margin-top: 10px;
+  border: 1px solid #d7e0f5;
+  background: #f5f8ff;
+  border-radius: 12px;
+  padding: 8px 12px;
+  font-size: 13px;
+}
+.trivia__head {
+  font-weight: 600;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.trivia__tag {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--warn);
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 0 6px;
+}
+.trivia__list {
+  margin: 6px 0 4px;
+  padding-left: 18px;
+}
+.trivia__list li + li {
+  margin-top: 4px;
+}
+.trivia__src {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+}
+.trivia__src a,
+.trivia__all {
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+.trivia__lead {
+  font-size: 13px;
+}
+.trivia__search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 14px;
+  margin: 4px 0 12px;
+}
+.trivia__group h2 {
+  font-size: 15px;
+}
+.trivia__rows {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.trivia__rows li {
+  border-top: 1px solid var(--line);
+  padding: 8px 0;
+  font-size: 13px;
+}
+.trivia__name {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+.trivia__bld {
+  margin-left: 8px;
+  font-weight: 400;
+  font-size: 12px;
+}
+.trivia__unplaced {
+  margin-left: 8px;
+  font-weight: 400;
+  font-size: 11px;
+  color: var(--muted);
+}

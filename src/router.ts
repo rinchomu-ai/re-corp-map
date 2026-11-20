@@ -7,6 +7,7 @@ export type Route =
   | { page: "company"; id: string }
   | { page: "national"; cid: string }
   | { page: "about" }
+  | { page: "trivia" }
   | { page: "account" };
 
 export function parseHash(hash: string): Route {
@@ -19,6 +20,7 @@ export function parseHash(hash: string): Route {
   if (kind === "candidate" && id && Number.isFinite(Number(id))) return { page: "candidate", fid: Number(id) };
   if (kind === "company" && id) return { page: "company", id };
   if (kind === "about") return { page: "about" };
+  if (kind === "trivia") return { page: "trivia" };
   if (kind === "account") return { page: "account" };
   return { page: "map" };
 }
@@ -30,6 +32,7 @@ export const href = {
   company: (id: string) => `#/company/${encodeURIComponent(id)}`,
   national: (cid: string) => `#/osm/${cid}`,
   about: () => "#/about",
+  trivia: () => "#/trivia",
   account: () => "#/account",
 };
 

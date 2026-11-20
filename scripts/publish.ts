@@ -14,6 +14,7 @@ import { splitHints, type HintsFile } from "../src/domain/hints";
 import { applyPublishGate, type BundleMode } from "../src/domain/publish";
 import { isPublishableSponsor, type ReitSponsorsFile } from "../src/domain/reitSponsors";
 import { isWithheldUrl } from "../src/domain/withheld";
+import { buildTrivia } from "./trivia/build";
 import type { Building, BuildingImage, Company, Evidence, Facility, PublicBundle, Relationship } from "../src/domain/types";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -441,6 +442,9 @@ console.log({ reit_sponsors: Object.keys(sponsorsOut).length, withheld: Object.k
   write("public/data/company-notes.json", { companies: ok });
   console.log({ company_notes: Object.keys(ok).length });
 }
+
+// 豆知識（動画内の発言・未確認）。検査して配信する（scripts/trivia/build.ts）
+console.log(buildTrivia(ROOT));
 
 // 名前のない建物に、中にある施設（OSM の点）の名前を地域ごとに配信する（scripts/ingest/poi-names.ts の出力）
 {

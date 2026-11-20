@@ -9,6 +9,7 @@ import { AddressText } from "./Address";
 import { ringCenter } from "../domain/address";
 import { PoiNote, usePoiLabel } from "./PoiName";
 import { ReportIssue } from "./ReportIssue";
+import { TriviaSection } from "./Trivia";
 
 interface Props {
   vm: ViewModel;
@@ -99,6 +100,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
           reitsAlso={rels.map((r) => vm.companyById.get(r.company_id)?.name ?? "").filter(Boolean)}
         />
       )}
+      {!b?.is_fictional && <TriviaSection cid={f.properties.candidate_id} />}
       {!b && (
         <p className="card__note">
           この建物は自動取得した建物候補です（出典: OpenStreetMap）。出典確認済みの関係企業はまだ登録されていません。関係が「ない」という意味ではありません。

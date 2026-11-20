@@ -1,0 +1,143 @@
+/**
+ * 豆知識（動画内の発言・未確認）。建物カードの欄と、一覧画面
+ * データは public/data/trivia.json を1回だけ読む
+ */
+import { useEffect, useMemo, useState } from "react";
+import { buildTriviaIndex, normCid, videoAt, type TriviaFile, type TriviaItem } from "../domain/trivia";
+import { href } from "../router";
+
+let filePromise: Promise<TriviaFile | null> | null = null;
+function loadTrivia() {
+  filePromise ??= fetch(`${import.meta.env.BASE_URL}data/trivia.json`)
+    .then((r) => (r.ok ? (r.json() as Promise<TriviaFile>) : null))
+    .catch(() => null);
+  return filePromise;
+}
+/** テスト用 */
+export function resetTriviaForTest() {
+  filePromise = null;
+}
+
+export function useTriviaFile(): TriviaFile | null {
+  const [f, setF] = useState<TriviaFile | null>(null);
+  useEffect(() => {
+    let alive = true;
+    loadTrivia().then((x) => alive && setF(x));
+    return () => {
+      alive = false;
+    };
+  }, []);
+  return f;
+}
+
+function TriviaSource({ file, it }: { file: TriviaFile; it: TriviaItem }) {
+  const v = file.videos[it.video];
+  if (!v) return null;
+  return (
+    <span className="trivia__src">
+      出典：
+      <a href={videoAt(v, it.t)} target="_blank" rel="noopener noreferrer">
+        動画「{v.title}」{it.t}〜
+      </a>
+    </span>
+  );
+}
+
+/** 建物カード・詳細ページの豆知識欄。cid は "way/123" または "osm:way/123" */
+export function TriviaSection({ cid }: { cid: string | null | undefined }) {
+  const file = useTriviaFile();
+  const idx = useMemo(() => buildTriviaIndex(file), [file]);
+  const items = cid ? idx.get(normCid(cid)) : undefined;
+  if (!file || !items?.length) return null;
+  return (
+    <div className="trivia" aria-label="豆知識">
+      <div className="trivia__head">
+        <span>豆知識</span>
+        <span className="trivia__tag">動画内の発言・未確認</span>
+      </div>
+      <ul className="trivia__list">
+        {items.map((it) => (
+          <li key={it.id}>
+            {it.text}
+            <TriviaSource file={file} it={it} />
+          </li>
+        ))}
+      </ul>
+      <a className="trivia__all" href={href.trivia()}>
+        豆知識の一覧
+      </a>
+    </div>
+  );
+}
+
+/** 豆知識の一覧画面（動画ごと） */
+export function TriviaListPage() {
+  const file = useTriviaFile();
+  const [q, setQ] = useState("");
+  const groups = useMemo(() => {
+    if (!file) return [];
+    const s = q.trim();
+    const hit = (it: TriviaItem) => !s || it.name.includes(s) || it.text.includes(s);
+    return Object.entries(file.videos)
+      .sort((a, b) => b[1].added_at.localeCompare(a[1].added_at))
+      .map(([id, v]) => ({ id, v, items: file.items.filter((it) => it.video === id && hit(it)) }))
+      .filter((g) => g.items.length);
+  }, [file, q]);
+  const total = file?.items.length ?? 0;
+  return (
+    <div className="page" role="dialog" aria-modal="true" aria-label="豆知識の一覧">
+      <header className="page__head">
+        <a className="page__back" href={href.map()} aria-label="地図に戻る">
+          ← 地図
+        </a>
+        <h1 className="page__title">豆知識の一覧</h1>
+      </header>
+      <div className="page__body">
+        <p className="trivia__lead">
+          動画で語られた建物の話を、動画ごとにまとめています（{total}件）。どれも<strong>動画内の発言で、内容は確認していません</strong>。出典の時刻から動画で確かめられます。
+        </p>
+        <input className="trivia__search" type="search" placeholder="建物名・言葉で絞り込み" value={q} onChange={(e) => setQ(e.target.value)} aria-label="豆知識を絞り込む" />
+        {!file && <p>読み込み中…</p>}
+        {file && !groups.length && <p>該当する豆知識はありません。</p>}
+        {groups.map(({ id, v, items }) => (
+          <section key={id} className="trivia__group">
+            <h2>
+              <a href={v.url} target="_blank" rel="noopener noreferrer">
+                {v.title}
+              </a>
+            </h2>
+            <ul className="trivia__rows">
+              {items.map((it) => (
+                <li key={it.id}>
+                  <div className="trivia__name">
+                    {it.cids.length ? (
+                      it.cids.length === 1 ? (
+                        <a href={href.national(normCid(it.cids[0]))}>{it.name}</a>
+                      ) : (
+                        <>
+                          {it.name}
+                          {it.cids.map((c, i) => (
+                            <a key={c} className="trivia__bld" href={href.national(normCid(c))}>
+                              建物{i + 1}
+                            </a>
+                          ))}
+                        </>
+                      )
+                    ) : (
+                      <>
+                        {it.name}
+                        <span className="trivia__unplaced">地図の建物は未特定</span>
+                      </>
+                    )}
+                  </div>
+                  <div>{it.text}</div>
+                  <TriviaSource file={file!} it={it} />
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+    </div>
+  );
+}

@@ -170,3 +170,34 @@ schtasks /Delete /TN re-corp-map-update /F
 ## 公開しない出典
 
 `data/sources/withheld-domains.json` に挙げたサイト（利用規約で転載・第三者提供・無断の商用利用を禁じている、または規約を確認できていない不動産ポータル・仲介サイト）を出典とする関係を、公開データ（`public/data`）から除外する仕組みです（`npm run publish:data` のときに除外）。現在は `domains` が空で、何も除外していません。除外の候補（規約で転載・第三者提供を禁じる不動産ポータル等）は `candidates` に記録してあります。
+
+## 豆知識（動画の発言）
+
+建物カード（地図で建物をタップしたとき）と全国の建物の詳細ページに、その建物の「豆知識」を出します。一覧は `#/trivia`（凡例の「豆知識の一覧」）。どれも**動画内の発言・未確認**として表示し、出典として動画URLと時刻（その時刻から再生するリンク）を付けます。
+
+- 元データ：`data/curated/trivia.json`（手で編集する）
+- 配信：`public/data/trivia.json`（`npm run publish:data` のとき、または `npx tsx scripts/trivia/build.ts` で検査して書き出す）
+- 型と検査：`src/domain/trivia.ts`（テスト `tests/trivia.test.ts` が元データも検査する）
+
+データの形：
+
+```json
+{
+  "videos": {
+    "<YouTubeの動画ID>": { "title": "動画タイトル", "url": "https://www.youtube.com/watch?v=<ID>", "added_at": "YYYY-MM-DD", "note": "任意" }
+  },
+  "items": [
+    { "id": "<動画ID>-01", "cids": ["way/123"], "name": "建物名", "text": "発言の要約", "video": "<動画ID>", "t": "mm:ss", "place_note": "任意" }
+  ]
+}
+```
+
+動画の文字起こしから足す手順：
+
+1. `videos` に動画を1件足す（ID・タイトル・URL・追加日）。
+2. 文字起こしから建物についての発言を拾い、1話題1件で `items` に足す。`t` は文字起こしの時刻見出し（その発言を含む区切りの頭）。
+   - 自動字幕は誤字が多いので、建物名・会社名は正式名に直して**要約**する（長い引用はしない）。
+   - 個人名（出演者・住民・有名人）は入れない。発言者の住居歴など個人の話も入れない。
+   - 断定せず「〜と紹介」「〜との発言」で書く。7割がた合っていそうなら載せてよい（未確認として出る）。
+3. `cids` に地図の建物ID（OSM の `way/…` / `relation/…`）を入れる。探し方は、`data/focus/*.json` の `rows`（名前・位置）→ 全国タイルの名前（`scripts/lib/locate.ts` の `TileLocator`）→ 住所を国土地理院で座標にして `TileLocator.at()`、の順。複数棟の話は複数入れてよい。特定できなければ `cids: []` にして `place_note` に理由を書く（一覧には「地図の建物は未特定」で出る）。
+4. `npx tsx scripts/trivia/build.ts` で検査・書き出し（件数が出る）→ コミット → 公開。
