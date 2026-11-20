@@ -26,7 +26,7 @@
  *  - 名前が一致したものだけ relations に入れる。名前の一部だけ一致など確かめきれないものは memo に残す
  *  - 増築・改修・内装・耐震などの工事は新築の施工会社として扱わず、memo に工事の種類を書く
  */
-import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync, copyFileSync, utimesSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync, copyFileSync, utimesSync, readdirSync } from "node:fs";
 import { join, resolve, dirname } from "node:path";
 import { createHash } from "node:crypto";
 
@@ -448,6 +448,55 @@ const GC = {
       return { total: null, items };
     },
   },
+  // 2026-11-21 ユーザー提供の一覧（各社の公式サイトの実績から作ったCSV）。作業フォルダの user-csv/*.csv を読む。
+  // 物件ごとのURLが無いので、出典はその会社の公式サイトの実績ページ。土木・海外は外し、改修などは工事区分で見分ける
+  userCsv: {
+    name: "ユーザー提供の施工実績一覧",
+    async list() {
+      const SRC = { 北野建設: "https://www.kitano.co.jp/works/", 岩田地崎建設: "https://www.iwatachizaki.jp/jisseki/", 東鉄工業: "https://www.totetsu.co.jp/case/", 大鉄工業: "https://www.daitetsu.co.jp/produce/construction/", イチケン: "https://www.ichiken.co.jp/works/", 髙松建設: "https://www.takamatsu-const.co.jp/works/", 高松建設: "https://www.takamatsu-const.co.jp/works/", 若築建設: "https://www.wakachiku.co.jp/achievement/", 西武建設: "https://www.seibu-const.co.jp/works/index.html" };
+      const dir = join(TMP, "user-csv");
+      if (!existsSync(dir)) return { total: 0, items: [] };
+      const parseCsv = (t) => {
+        const rows = []; let row = [], cell = "", q = false;
+        for (let i = 0; i < t.length; i++) {
+          const ch = t[i];
+          if (q) { if (ch === '"') { if (t[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += ch; }
+          else if (ch === '"') q = true;
+          else if (ch === ",") { row.push(cell); cell = ""; }
+          else if (ch === "\n" || ch === "\r") { if (ch === "\r" && t[i + 1] === "\n") i++; row.push(cell); rows.push(row); row = []; cell = ""; }
+          else cell += ch;
+        }
+        if (cell || row.length) { row.push(cell); rows.push(row); }
+        return rows;
+      };
+      // 個人名らしい発注者（「本城慎之介」など組織の語を含まない漢字だけの名前）は載せない
+      const ORG = /(株式会社|法人|会社|組合|連合|[市町村県都府国省庁局]|機構|公社|公団|協会|学園|学校|大学|銀行|金庫|寺|院|神社|宮|教会|会|社|ホールディングス|不動産|建設|建工|工業|商事|電鉄|鉄道|開発|ビル|生命|財団|商店|製作所|グループ|センター|事業団|地所|物産|電力|ガス|新聞|放送)/;
+      const items = [];
+      let total = 0;
+      for (const f of readdirSync(dir).filter((x) => /\.csv$/i.test(x))) {
+        const rows = parseCsv(readFileSync(join(dir, f), "utf8").replace(/^﻿/, ""));
+        const head = rows.shift() ?? [];
+        const col = (r, name) => r[head.indexOf(name)]?.trim() ?? "";
+        for (const r of rows) {
+          const co = col(r, "会社名");
+          if (!co) continue;
+          total++;
+          const field = [col(r, "分野・備考"), col(r, "事業区分"), col(r, "用途・工種")].join(" / ");
+          if (/^(土木|海外)/.test(field) || /^(土木|海外)$/.test(col(r, "事業区分"))) continue;
+          const client = col(r, "発注者") || (col(r, "分野・備考").match(/発注者[:：]([^）)/]+)/)?.[1] ?? "");
+          items.push({
+            title: col(r, "工事・物件名"), url: SRC[co] ?? null, pref: prefOf(col(r, "所在地")) ?? undefined, loc: col(r, "所在地").replace(/（推定）/, ""),
+            use: col(r, "用途・工種") || field, year: col(r, "竣工時期") || col(r, "竣工年"), noDetail: true, keepAll: true,
+            design: col(r, "設計者"), scaleText: [col(r, "構造"), col(r, "規模"), col(r, "延床面積")].filter(Boolean).join(" "),
+            gcOverride: co.replace(/^高松建設$/, "髙松建設"), clientOverride: null, client: ORG.test(client) || /[ァ-ヶA-Za-z]/.test(client) ? client : "",
+            kindText: [col(r, "工事区分"), col(r, "備考・JV等")].join(" "),
+            extra: "ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ" + (/推定/.test(col(r, "工事区分") + col(r, "所在地")) ? "（工事区分・所在地に推定を含む）" : ""),
+          });
+        }
+      }
+      return { total, items: items.filter((x) => x.url && x.title) };
+    },
+  },
   toyo: {
     name: "東洋建設",
     async list() {
@@ -745,7 +794,7 @@ async function fetchAll() {
         status[k].done++;
         writeStatus();
         if (!h && !it.noDetail) continue;
-        const f = it.noDetail ? { text: "", title: "" } : fields(h);
+        const f = it.noDetail ? { text: it.kindText ?? "", title: "", kind: it.kindText || undefined, scale: it.scaleText || undefined } : fields(h);
         const loc = f.loc ?? it.loc ?? "";
         // 本文から都道府県を拾うのは、物件名が出てくる行から60行以内だけ（フッターの本社住所を拾わないため）
         const TL = f.text.split("\n");
@@ -769,7 +818,7 @@ async function fetchAll() {
         // 第三者の記録（安藤大理石）は、記録に書かれた元請を施工会社にする（元請が建設会社でなければ施工会社は空）
         if ("gcOverride" in it) builders = it.gcOverride ? [it.gcOverride] : [];
         for (const p of jv.partners) if (!builders.includes(p)) builders.push(p);
-        builders = builders.filter((b) => b === company || (/(建設|組|工務店|工業|土木|ハザマ|フジタ)$/.test(b) && !/設計/.test(b)));
+        builders = builders.filter((b) => b === company || b === it.gcOverride || (/(建設|組|工務店|工業|土木|ハザマ|フジタ)$/.test(b) && !/設計/.test(b)));
         out.push({ gc: k, company: it.gcOverride ?? company, extra: it.extra ?? "", title: (it.title && !/^(名称|物件名|建物名|施設名)$/.test(it.title) ? it.title : f.pname || f.title), url: it.url, pref, loc, year: (f.done && /\d/.test(f.done) ? f.done.split("／")[0] : null) ?? it.year ?? f.text.match(/^(\d{4}) [^\s\d]{2,10}$/m)?.[1] ?? "", period: f.period, use: f.use ?? it.use, scale: f.scale ?? "", design: f.design ?? it.design ?? "", designBuild: !!(f.designBuild || /設計施工/.test(it.tag ?? "")), kind: f.kind ?? "", clients, builders, jv: jv.flag ? (jv.partners.length ? "JV（構成社はページ記載）" : "JV（構成社はページに記載なし）") : "", type: workType(it.title, f, it.tag), listOnly: !!it.noDetail });
       }
       works[k] = { name: g.name, company, total: L.total ?? null, totalNote: L.totalNote, officeAll: L.officeAll ?? L.items.length, kanto: out.length, items: out };
@@ -887,7 +936,7 @@ async function match(works) {
     stats[k] = { name: w.name, total: w.total, totalNote: w.totalNote, officeAll: w.officeAll, kanto: w.kanto, matched: 0, byLocation: 0, memoOnly: 0, renovation: 0, yearMismatch: 0, buildings: new Set() };
     for (const it of w.items) {
       // 対象はオフィス・商業・複合ビル。商業の分類に入っているホテル・住宅・物流は外す（オフィスの分類にあるものは残す）
-      if (!/オフィス|事務所|庁舎|官公|office/i.test(it.use ?? "") && /(ホテル|旅館|イン阪急|パークホームズ|レジデンス|レジダンス|パークハウス|マンション|ハウス|ハイツ|シティタワー|GLP|MFLP|ロジ|物流|倉庫|配送|工場)/i.test(it.title)) { stats[k].excluded = (stats[k].excluded ?? 0) + 1; continue; }
+      if (!it.keepAll && !/オフィス|事務所|庁舎|官公|office/i.test(it.use ?? "") && /(ホテル|旅館|イン阪急|パークホームズ|レジデンス|レジダンス|パークハウス|マンション|ハウス|ハイツ|シティタワー|GLP|MFLP|ロジ|物流|倉庫|配送|工場)/i.test(it.title)) { stats[k].excluded = (stats[k].excluded ?? 0) + 1; continue; }
       it.builders = it.builders.filter((b) => !/・/.test(b));
       // 「住宅棟:都市再生機構」「…組合(事業協力者:…)」「…組合・丸井」を整える
       it.clients = [...new Set(it.clients.flatMap((c) => { c = c.replace(/^[^:：]{1,8}棟[:：]/, "").replace(/[（(][^）)]*[）)]/g, "").trim(); return /組合・/.test(c) ? c.split("・") : [c]; }).filter((c) => c.length >= 2))];

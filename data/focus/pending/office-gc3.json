@@ -4324,7 +4324,7 @@
   "unknown": []
  },
  "way/544672040": {
-  "name": "福岡高等・地方・家庭・簡易裁判所庁舎",
+  "name": "福岡高等・地方・家庭・簡易裁判所合同庁舎",
   "relations": [
    {
     "role": "designer",
@@ -7151,6 +7151,18 @@
     "company": "竹中工務店",
     "source_url": "https://www.takenaka.co.jp/majorworks/20812102002.html",
     "note": "設計（施工会社自身）／東京サンケイビル／竣工2002／新築（ページに工事種別の明記なし）／JV（構成社はページ記載）／設計:竹中工務店／規模:鉄骨造一部鉄骨鉄筋コンクリート造／ ／地下4階，地上31階"
+   },
+   {
+    "role": "general_contractor",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "東京サンケイビル／竣工2002年／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:竹中工務店／規模:鉄骨造　鉄骨鉄筋コンクリート造 地上31階　地下4階 80,000.0㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "developer",
+    "company": "サンケイビル",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "建築主（発注者）／東京サンケイビル／竣工2002年／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:竹中工務店／規模:鉄骨造　鉄骨鉄筋コンクリート造 地上31階　地下4階 80,000.0㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
    }
   ],
   "unknown": []
@@ -8541,5 +8553,1127 @@
   "relations": [],
   "unknown": [],
   "memo": "[ゼネコン実績・名前の一部一致で未確定] 鴻池組の実績「島根県信用保証協会本店ビル」（https://www.konoike.co.jp/archi_design/work/detail/95）。施工:鴻池組 発注:京阪電鉄不動産。"
+ },
+ "way/137626380": {
+  "name": "第一白鳳ビルディング",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 北野建設の実績「第一白鳳ビルディング」（https://www.kitano.co.jp/works/）。施工:北野建設 発注:白鳳ビルディング。"
+ },
+ "way/1414436126": {
+  "name": "MAO RINK TACHIKAWA TACHIHI",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "MAO RINK TACHIKAWA TACHIHI／竣工2024年／新築（ページに工事種別の明記なし）／設計:山下設計／規模:鉄骨造 地上2階 8,534.0㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "designer",
+    "company": "山下設計",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "設計／MAO RINK TACHIKAWA TACHIHI／竣工2024年／新築（ページに工事種別の明記なし）／設計:山下設計／規模:鉄骨造 地上2階 8,534.0㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "developer",
+    "company": "立飛ホールディングス",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "建築主（発注者）／MAO RINK TACHIKAWA TACHIHI／竣工2024年／新築（ページに工事種別の明記なし）／設計:山下設計／規模:鉄骨造 地上2階 8,534.0㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/87709581": {
+  "name": "Classense武蔵小杉",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "Classense武蔵小杉／竣工2023年／新築（ページに工事種別の明記なし）／設計:北野建設／規模:鉄骨造 地上4階 1,569.1㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "designer",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "設計（施工会社自身）／Classense武蔵小杉／竣工2023年／新築（ページに工事種別の明記なし）／設計:北野建設／規模:鉄骨造 地上4階 1,569.1㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "developer",
+    "company": "川島製作所",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "建築主（発注者）／Classense武蔵小杉／竣工2023年／新築（ページに工事種別の明記なし）／設計:北野建設／規模:鉄骨造 地上4階 1,569.1㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/612143401": {
+  "name": "長野理容美容専門学校",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "長野理容美容専門学校／竣工2022年／新築（ページに工事種別の明記なし）／設計:北野建設／規模:鉄骨造 地上6階 3,452.2㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "designer",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "設計（施工会社自身）／長野理容美容専門学校／竣工2022年／新築（ページに工事種別の明記なし）／設計:北野建設／規模:鉄骨造 地上6階 3,452.2㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "developer",
+    "company": "学校法人長野県理容美容学園",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "建築主（発注者）／長野理容美容専門学校／竣工2022年／新築（ページに工事種別の明記なし）／設計:北野建設／規模:鉄骨造 地上6階 3,452.2㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/433846714": {
+  "name": "長野県伊那文化会館",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 北野建設の実績「長野県伊那文化会館」（https://www.kitano.co.jp/works/）。施工:北野建設 発注:長野県。"
+ },
+ "way/380397290": {
+  "name": "キッセイ文化ホール",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・改修工事] 北野建設が改修工事を担当（キッセイ文化ホール、https://www.kitano.co.jp/works/）。新築の施工会社ではない。発注:長野県。"
+ },
+ "way/1347106272": {
+  "name": "東京農業大学稲花小学校",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "東京農業大学稲花小学校／竣工2018年／新築（ページに工事種別の明記なし）／設計:日建設計／規模:鉄筋コンクリート造 地上4階　地下1階 7,244.2㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "設計／東京農業大学稲花小学校／竣工2018年／新築（ページに工事種別の明記なし）／設計:日建設計／規模:鉄筋コンクリート造 地上4階　地下1階 7,244.2㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "developer",
+    "company": "学校法人東京農業大学",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "建築主（発注者）／東京農業大学稲花小学校／竣工2018年／新築（ページに工事種別の明記なし）／設計:日建設計／規模:鉄筋コンクリート造 地上4階　地下1階 7,244.2㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1225906262": {
+  "name": "学校法人小松原学園浦和麗明高等学校 体育館棟",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 北野建設の実績「学校法人小松原学園浦和麗明高等学校　体育館棟」（https://www.kitano.co.jp/works/）。施工:北野建設 発注:学校法人小松原学園。"
+ },
+ "way/1225906263": {
+  "name": "学校法人小松原学園浦和麗明高等学校 体育館棟",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 北野建設の実績「学校法人小松原学園浦和麗明高等学校　体育館棟」（https://www.kitano.co.jp/works/）。施工:北野建設 発注:学校法人小松原学園。"
+ },
+ "way/1225906261": {
+  "name": "学校法人小松原学園浦和麗明高等学校 体育館棟",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 北野建設の実績「学校法人小松原学園浦和麗明高等学校　体育館棟」（https://www.kitano.co.jp/works/）。施工:北野建設 発注:学校法人小松原学園。"
+ },
+ "way/1523547096": {
+  "name": "東京交通短期大学",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 北野建設の実績「学校法人豊昭学園　東京交通短期大学１号館」（https://www.kitano.co.jp/works/）。施工:北野建設 発注:学校法人豊昭学園。"
+ },
+ "way/886374121": {
+  "name": "特別養護老人ホ-ム とらいふ武蔵野",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "特別養護老人ホ－ム とらいふ武蔵野／竣工2017年／新築（ページに工事種別の明記なし）／設計:メドックス／規模:鉄筋コンクリート造 地上3階 4,206.0㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "designer",
+    "company": "メドックス",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "設計／特別養護老人ホ－ム とらいふ武蔵野／竣工2017年／新築（ページに工事種別の明記なし）／設計:メドックス／規模:鉄筋コンクリート造 地上3階 4,206.0㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/215929340": {
+  "name": "厚生連 浅間南麓こもろ医療センター",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 北野建設の実績「厚生連 浅間南麓こもろ医療センター」（https://www.kitano.co.jp/works/）。施工:北野建設 発注:長野県厚生農業協同組合連合会。"
+ },
+ "way/175407637": {
+  "name": "レイクサイドビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "レイクサイドビル／竣工2017年／新築（ページに工事種別の明記なし）／設計:北野建設／規模:鉄骨造 地上9階　地下1階 1,856.9㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "designer",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "設計（施工会社自身）／レイクサイドビル／竣工2017年／新築（ページに工事種別の明記なし）／設計:北野建設／規模:鉄骨造 地上9階　地下1階 1,856.9㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "developer",
+    "company": "オ-エム興業",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "建築主（発注者）／レイクサイドビル／竣工2017年／新築（ページに工事種別の明記なし）／設計:北野建設／規模:鉄骨造 地上9階　地下1階 1,856.9㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/951592194": {
+  "name": "特別養護老人ホーム こまえ正吉苑 二番館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "特別養護老人ホーム こまえ正吉苑 二番館／竣工2016年／新築（ページに工事種別の明記なし）／設計:東急設計コンサルタント／規模:鉄筋コンクリート造 地上4階 5,948.0㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "designer",
+    "company": "東急設計コンサルタント",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "設計／特別養護老人ホーム こまえ正吉苑 二番館／竣工2016年／新築（ページに工事種別の明記なし）／設計:東急設計コンサルタント／規模:鉄筋コンクリート造 地上4階 5,948.0㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "developer",
+    "company": "正吉福祉会",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "建築主（発注者）／特別養護老人ホーム こまえ正吉苑 二番館／竣工2016年／新築（ページに工事種別の明記なし）／設計:東急設計コンサルタント／規模:鉄筋コンクリート造 地上4階 5,948.0㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/59256777": {
+  "name": "草加市役所第二庁舎",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 北野建設の実績「草加市役所第二庁舎」（https://www.kitano.co.jp/works/）。施工:北野建設 発注:草加市。"
+ },
+ "way/692693975": {
+  "name": "龍華コミュニティセンター",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 北野建設の実績「龍華コミュニティセンター」（https://www.kitano.co.jp/works/）。施工:北野建設 発注:八尾市。"
+ },
+ "way/625026682": {
+  "name": "権堂イーストプラザ",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 北野建設の実績「権堂イーストプラザ」（https://www.kitano.co.jp/works/）。施工:北野建設 発注:権堂B-1地区市街地再開発組合。"
+ },
+ "way/625026684": {
+  "name": "権堂イーストプラザ",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 北野建設の実績「権堂イーストプラザ」（https://www.kitano.co.jp/works/）。施工:北野建設 発注:権堂B-1地区市街地再開発組合。"
+ },
+ "way/170590650": {
+  "name": "パークサイド湯島台",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "パークサイド湯島台／竣工2013年／新築（ページに工事種別の明記なし）／設計:北野建設／規模:鉄筋コンクリート造 地上10階 1,657.1㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "designer",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "設計（施工会社自身）／パークサイド湯島台／竣工2013年／新築（ページに工事種別の明記なし）／設計:北野建設／規模:鉄筋コンクリート造 地上10階 1,657.1㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "developer",
+    "company": "新建築社",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "建築主（発注者）／パークサイド湯島台／竣工2013年／新築（ページに工事種別の明記なし）／設計:北野建設／規模:鉄筋コンクリート造 地上10階 1,657.1㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/343438688": {
+  "name": "サントリー府中スポーツセンター",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 北野建設の実績「サントリー府中スポーツセンター」（https://www.kitano.co.jp/works/）。施工:北野建設 発注:サントリーホールディングス。"
+ },
+ "way/788211687": {
+  "name": "安楽寺八角三重塔",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 北野建設の実績「安楽寺八角三重塔（保存修理）」（https://www.kitano.co.jp/works/）。施工:北野建設 発注:安楽寺。"
+ },
+ "way/644625221": {
+  "name": "プラチナビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "プラチナビル／竣工2010年／新築（ページに工事種別の明記なし）／設計:北野建設／規模:鉄骨造 地上11階　地下1階 3,307.9㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "designer",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "設計（施工会社自身）／プラチナビル／竣工2010年／新築（ページに工事種別の明記なし）／設計:北野建設／規模:鉄骨造 地上11階　地下1階 3,307.9㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   },
+   {
+    "role": "developer",
+    "company": "シーピーコーポレーション",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "建築主（発注者）／プラチナビル／竣工2010年／新築（ページに工事種別の明記なし）／設計:北野建設／規模:鉄骨造 地上11階　地下1階 3,307.9㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/161027958": {
+  "name": "信濃毎日新聞社本社ビル",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 北野建設の実績「信濃毎日新聞社本社ビル」（https://www.kitano.co.jp/works/）。施工:北野建設 発注:信濃毎日新聞社。"
+ },
+ "relation/2523791": {
+  "name": "宇宙線研究所;総合研究棟",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 北野建設の実績「東京大学総合研究棟」（https://www.kitano.co.jp/works/）。施工:北野建設 発注:東京大学。"
+ },
+ "way/1478793584": {
+  "name": "THE VILLAGE SAPPORO",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "岩田地崎建設",
+    "source_url": "https://www.iwatachizaki.jp/jisseki/",
+    "note": "THE VILLAGE SAPPORO／竣工2026年4月／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/255202721": {
+  "name": "稚内市役所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "岩田地崎建設",
+    "source_url": "https://www.iwatachizaki.jp/jisseki/",
+    "note": "稚内市庁舎／竣工2025年6月／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1137754869": {
+  "name": "トナリエ北広島",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "岩田地崎建設",
+    "source_url": "https://www.iwatachizaki.jp/jisseki/",
+    "note": "トナリエ北広島／竣工2025年2月／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1352274331": {
+  "name": "北海道新聞社ビル",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 岩田地崎建設の実績「北海道新聞社ビル」（https://www.iwatachizaki.jp/jisseki/）。施工:岩田地崎建設。"
+ },
+ "way/1014998798": {
+  "name": "ノブレス泉中央EAST",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 東鉄工業の実績「ノブレス泉中央EAST新築工事」（https://www.totetsu.co.jp/case/）。施工:東鉄工業。"
+ },
+ "way/825205720": {
+  "name": "ライオンズ立川グランフォート",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "東鉄工業",
+    "source_url": "https://www.totetsu.co.jp/case/",
+    "note": "ライオンズ立川グランフォート新築工事／竣工時期未記載（一覧ページ）／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1189861915": {
+  "name": "ジェイグラン千里丘",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大鉄工業",
+    "source_url": "https://www.daitetsu.co.jp/produce/construction/",
+    "note": "ジェイグラン千里丘／竣工2015年／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/852000793": {
+  "name": "JR金沢駅西第一NKビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大鉄工業",
+    "source_url": "https://www.daitetsu.co.jp/produce/construction/",
+    "note": "ＪＲ金沢駅西第一ＮＫビル／竣工2014年／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/282875560": {
+  "name": "本社ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大鉄工業",
+    "source_url": "https://www.daitetsu.co.jp/produce/construction/",
+    "note": "フクダ不動産 本社ビル／竣工2006年／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1511563317": {
+  "name": "イオンシネマ江釣子",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "イオンシネマ江釣子／竣工2020年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1430910399": {
+  "name": "ベルクス柏大室店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "ベルクス柏大室店／竣工2020年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1258792082": {
+  "name": "クロス向ヶ丘",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "クロス向ヶ丘／竣工2020年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/661692814": {
+  "name": "軽自動車検査協会 福岡主管事務所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "軽自動車検査協会 福岡主管事務所／竣工2020年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1291248959": {
+  "name": "アイテラスANNEX",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "アイテラスANNEX／竣工2020年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/301501831": {
+  "name": "プライムメゾン森下",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] イチケンの実績「プライムメゾン森下WEST」（https://www.ichiken.co.jp/works/）。施工:イチケン。"
+ },
+ "way/1177638479": {
+  "name": "GINZA FOREST",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "GINZA FOREST／竣工2020年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1126418943": {
+  "name": "ビエラ蒔田",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "ビエラ蒔田／竣工2020年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1117535457": {
+  "name": "ケーユーホールディングス本社",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "ケーユーホールディングス本社／竣工2020年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1309154392": {
+  "name": "あいすの家とエトセトラ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "あいすの家とエトセトラ／竣工2020年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1311973033": {
+  "name": "ラ・クラッセ札幌シティフォート",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "ラ・クラッセ札幌シティフォート／竣工2020年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1031566625": {
+  "name": "札の辻スクエア",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "札の辻スクエア／竣工2020年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/984833906": {
+  "name": "神馬の湯",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "神馬の湯／竣工2020年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1131911639": {
+  "name": "ワコーレ緑地公園グレイスガーデン",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "ワコーレ緑地公園グレイスガーデン／竣工2020年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/134192265": {
+  "name": "PMO浜松町",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] イチケンの実績「PMO浜松町Ⅱ」（https://www.ichiken.co.jp/works/）。施工:イチケン。"
+ },
+ "way/982351256": {
+  "name": "カナートモール和泉府中",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "カナートモール和泉府中／竣工2010年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/191891460": {
+  "name": "新宮温泉ふくの湯",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "新宮温泉ふくの湯／竣工2010年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/842150364": {
+  "name": "ララシャンスOKAZAKI迎賓館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "ララシャンスOKAZAKI迎賓館／竣工2010年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/615128781": {
+  "name": "マツヤスーパー伊勢田店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "マツヤスーパー伊勢田店／竣工2010年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1198316485": {
+  "name": "海南市役所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "海南市新庁舎／竣工2010年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/394900082": {
+  "name": "クレアホームズ南郷18丁目駅前",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "クレアホームズ南郷18丁目駅前／竣工2010年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/602381608": {
+  "name": "ル・センティフォーリア大阪",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "ル・センティフォーリア大阪／竣工2010年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "relation/10384846": {
+  "name": "させぼ五番街",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "させぼ五番街／竣工2010年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/607063446": {
+  "name": "伊勢外宮参道 伊勢神泉",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "伊勢外宮参道 伊勢神泉／竣工2010年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/364781860": {
+  "name": "イオンタウン南城大里",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "イオンタウン南城大里／竣工2010年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/520424697": {
+  "name": "CHARMANTSCENA TOKYO",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "CHARMANTSCENA TOKYO／竣工2010年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/439972076": {
+  "name": "スーパーエバグリーンプラス和歌山北インター店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "スーパーエバグリーンプラス和歌山北インター店／竣工2010年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/176109655": {
+  "name": "ケーズデンキHAT神戸店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "ケーズデンキHAT神戸店新築工事／竣工2000年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/935912157": {
+  "name": "aune港北",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "aune港北／竣工2000年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/413077475": {
+  "name": "大阪シティ信用金庫 関目支店",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 髙松建設の実績「大阪シティ信用金庫　関目支店」（https://www.takamatsu-const.co.jp/works/）。施工:髙松建設。 [ゼネコン実績・名前の一部一致で未確定] 髙松建設の実績「大阪シティ信用金庫　東花園支店」（https://www.takamatsu-const.co.jp/works/）。施工:髙松建設。"
+ },
+ "way/229777437": {
+  "name": "高橋ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "高橋ビル／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/151336477": {
+  "name": "大洋ビルディング",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "大洋ビル／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/792734452": {
+  "name": "グランシエル川口",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 髙松建設の実績「グランシエル川口」（https://www.takamatsu-const.co.jp/works/）。施工:髙松建設。"
+ },
+ "way/951265147": {
+  "name": "Luce(ルーチェ)",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "Luce（ルーチェ）／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1285040047": {
+  "name": "介護医療院　五木田",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "介護医療院　五木田／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/553471796": {
+  "name": "旭電業株式会社大阪支店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "旭電業株式会社大阪支店／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/220296098": {
+  "name": "大阪厚生信用金庫 八尾支店",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 髙松建設の実績「大阪厚生信用金庫　八尾支店」（https://www.takamatsu-const.co.jp/works/）。施工:髙松建設。"
+ },
+ "way/1363953555": {
+  "name": "千葉みなと病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "千葉みなと病院／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/250046878": {
+  "name": "ACN・信濃橋ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "ACN・信濃橋ビル／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/585574663": {
+  "name": "アビタシオン 巽",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "アビタシオン　巽／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/385831938": {
+  "name": "土佐機工ビル",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 髙松建設の実績「土佐機工ビル」（https://www.takamatsu-const.co.jp/works/）。施工:髙松建設。"
+ },
+ "way/123521980": {
+  "name": "町田KSビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "町田ＫＳビル／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/886113383": {
+  "name": "産経新聞社・奈良支局",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "産経新聞社・奈良支局／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/142757248": {
+  "name": "三栄電気工業株式会社",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 髙松建設の実績「三栄電気工業株式会社東京本社」（https://www.takamatsu-const.co.jp/works/）。施工:髙松建設。"
+ },
+ "way/250115959": {
+  "name": "協和病院",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 髙松建設の実績「協和病院新館」（https://www.takamatsu-const.co.jp/works/）。施工:髙松建設。"
+ },
+ "way/291460746": {
+  "name": "宮原クリニックモール",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "宮原クリニックモール／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1411436876": {
+  "name": "リアンレーヴ小平弐番館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "リアンレーヴ小平弐番館／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/252211651": {
+  "name": "ラルジュ ルーセント オーデン 難波",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "ラルジュ　ルーセント　オーデン　難波／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1496325380": {
+  "name": "メゾン新町",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "メゾン新町／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/567870207": {
+  "name": "フロレアール潮江",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "フロレアール潮江／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1503215472": {
+  "name": "プルミエール メゾン",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 髙松建設の実績「プルミエール メゾン」（https://www.takamatsu-const.co.jp/works/）。施工:髙松建設。"
+ },
+ "way/741635588": {
+  "name": "ブライトロード西宮",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "ブライトロード西宮／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1558270925": {
+  "name": "ブライトコート",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "ブライトコート／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1317696643": {
+  "name": "フォルビート",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "フォルビート／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/744630575": {
+  "name": "ノブレ甲子園口",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "ノブレ甲子園口／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/294841407": {
+  "name": "スーパーコート平野",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 髙松建設の実績「スーパーコート平野」（https://www.takamatsu-const.co.jp/works/）。施工:髙松建設。 [ゼネコン実績・名前の一部一致で未確定] 髙松建設の実績「スーパーコート三国」（https://www.takamatsu-const.co.jp/works/）。施工:髙松建設。"
+ },
+ "way/388882795": {
+  "name": "サンシャイン粉浜",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 髙松建設の実績「サンシャイン粉浜」（https://www.takamatsu-const.co.jp/works/）。施工:髙松建設。"
+ },
+ "way/511383360": {
+  "name": "サンシャイン粉浜",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 髙松建設の実績「サンシャイン粉浜」（https://www.takamatsu-const.co.jp/works/）。施工:髙松建設。"
+ },
+ "way/832060747": {
+  "name": "コテージ・タケダ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "コテージタケダ／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/253995668": {
+  "name": "グランスタイル都島",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "グランスタイル都島／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/215130428": {
+  "name": "カーサ レガーロ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "カーサ　レガーロ／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/798189922": {
+  "name": "エスポワール鎌ヶ谷",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 髙松建設の実績「エスポワール鎌ヶ谷」（https://www.takamatsu-const.co.jp/works/）。施工:髙松建設。"
+ },
+ "way/706246346": {
+  "name": "エスペランサ桃山台",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 髙松建設の実績「エスペランサ桃山台」（https://www.takamatsu-const.co.jp/works/）。施工:髙松建設。"
+ },
+ "way/1498087635": {
+  "name": "エスペランサ海老江",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 髙松建設の実績「エスペランサ海老江」（https://www.takamatsu-const.co.jp/works/）。施工:髙松建設。"
+ },
+ "way/1496325427": {
+  "name": "ヴィラージュ新町",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "ヴィラージュ新町／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1001928874": {
+  "name": "アン ソレイユ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "アン　ソレイユ／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1165909314": {
+  "name": "C forest V",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 髙松建設の実績「C forest V」（https://www.takamatsu-const.co.jp/works/）。施工:髙松建設。"
+ },
+ "way/94061850": {
+  "name": "高田馬場計画",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 西武建設の実績「（仮称）高田馬場計画新築工事」（https://www.seibu-const.co.jp/works/index.html）。施工:西武建設。"
+ },
+ "way/96328422": {
+  "name": "高田馬場計画",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 西武建設の実績「（仮称）高田馬場計画新築工事」（https://www.seibu-const.co.jp/works/index.html）。施工:西武建設。"
  }
 }
