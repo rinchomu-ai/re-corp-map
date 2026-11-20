@@ -19866,12 +19866,21 @@
    "relations": []
   },
   "way/145403151": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-20",
    "unknown": [
     "general_contractor"
    ],
    "name": "帝国ホテルタワー",
-   "relations": []
+   "relations": [
+    {
+     "role": "designer",
+     "company": "山下設計",
+     "source_url": "https://www.yamashitasekkei.co.jp/cms/wp-content/uploads/2022/03/20220325ysnews.pdf",
+     "note": "山下設計の発表資料「1983年に開業した帝国ホテルタワーを設計」"
+    }
+   ],
+   "memo": "施工はユーザー調査で清水建設・鹿島建設・安藤建設（現 安藤ハザマ）・東急建設の共同企業体。出典URLが見つからず（検索「帝国ホテルタワー 施工会社」「帝国ホテル インペリアルタワー 1983 清水建設 鹿島建設 安藤建設 東急建設 共同企業体」「インペリアルタワー 帝国ホテル 施工 清水建設 JV 1983年」）関係には入れていない",
+   "completed_year": 1983
   },
   "way/145403177": {
    "checked_at": "2026-11-16",
@@ -166237,13 +166246,45 @@
    "relations": []
   },
   "way/145397113": {
-   "checked_at": "2026-11-19",
+   "checked_at": "2026-11-20",
    "unknown": [
-    "developer",
-    "general_contractor"
+    "developer"
    ],
    "name": "竹橋合同ビル",
-   "relations": []
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://chiyoda.main.jp/seisiga/kobetsu/takegodo.html",
+     "note": "1979年竣工・地上15階・地下3階・高さ63.9m（ユーザー調査）。熊谷組を含む共同企業体とする表記もある（未確認）"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://chiyoda.main.jp/seisiga/kobetsu/takegodo.html",
+     "note": "ユーザー調査（出典ページの記載は未確認）"
+    },
+    {
+     "role": "owner",
+     "company": "国際協力銀行",
+     "source_url": "https://www.jbic.go.jp/ja/info/etc/image/2509_keiyaku_01.pdf",
+     "note": "区分所有者（入居機関）の一つ。ビル全体の総合管理業務・修繕工事を発注。持分は不明"
+    },
+    {
+     "role": "owner",
+     "company": "国際協力機構",
+     "source_url": "https://www.jica.go.jp/disc/chuki_nendo/ku57pq00000t0aea-att/chuki_keikaku04_03_01.pdf",
+     "note": "区分所有者（入居機関）の一つ（ユーザー調査）。持分は不明"
+    },
+    {
+     "role": "owner",
+     "company": "国家公務員共済組合連合会",
+     "source_url": "https://tokyo.kkr.or.jp/",
+     "note": "区分所有者（入居機関）の一つ・KKRホテル東京を運営（ユーザー調査）。持分は不明"
+    }
+   ],
+   "memo": "単一の会社が全体を運営するビルではなく、区分所有者（入居機関）が分担して管理（ユーザー調査）",
+   "completed_year": 1979
   },
   "way/145220746": {
    "checked_at": "2026-11-19",
@@ -166298,6 +166339,95 @@
    ],
    "name": "御茶ノ水NKビル",
    "relations": []
+  },
+  "way/287835293": {
+   "checked_at": "2026-11-20",
+   "unknown": [],
+   "name": "新丸の内センタービルディング",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.skyscrapercenter.com/building/shin-marunouchi-center-building/26429",
+     "note": "清水建設・安藤建設・竹中工務店・間組の共同企業体（ユーザー調査）。出典ページの主たる施工者は Shimizu Corporation。2004年竣工・地上25階・高さ119.8m・丸の内1-6-2"
+    },
+    {
+     "role": "general_contractor",
+     "company": "安藤ハザマ",
+     "source_url": "https://www.skyscrapercenter.com/building/shin-marunouchi-center-building/26429",
+     "note": "JV構成社（当時は安藤建設。2013年に間組と合併）。構成社はユーザー調査で、出典ページは代表の清水建設のみ記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.skyscrapercenter.com/building/shin-marunouchi-center-building/26429",
+     "note": "JV構成社（ユーザー調査）。出典ページは代表の清水建設のみ記載"
+    },
+    {
+     "role": "designer",
+     "company": "山下設計",
+     "source_url": "https://www.skyscrapercenter.com/building/shin-marunouchi-center-building/26429",
+     "note": "設計（出典ページの Architect: Yamashita Sekkei）"
+    },
+    {
+     "role": "owner",
+     "company": "中央日本土地建物",
+     "source_url": "https://www.skyscrapercenter.com/building/shin-marunouchi-center-building/26429",
+     "note": "出典ページの所有者は Central Real Estate（旧 中央不動産。現 中央日本土地建物）"
+    }
+   ],
+   "memo": "名前のない建物（OSM 高さ123m）。CTBUHの丸の内1-6-2・高さ119.8m・25階と位置・高さが一致。JVの間組（現 安藤ハザマ）もユーザー調査では構成社",
+   "completed_year": 2004
+  },
+  "way/145394367": {
+   "checked_at": "2026-11-20",
+   "unknown": [],
+   "name": "三菱UFJ銀行本館（建て替え中・MUFG本館）",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "三菱地所設計",
+     "source_url": "https://www.sc.mufg.jp/company/news/000022916.pdf",
+     "note": "建て替え後の「MUFG本館」（地上28階・地下4階・高さ159.76m・2030年10月末竣工予定、2026年4月1日着工）の設計"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.sc.mufg.jp/company/news/000022916.pdf",
+     "note": "建て替え後のMUFG本館：M計画 大林・戸田・錢高・大末・鉄建 建設共同企業体（代表 大林組）。旧本館の解体も大林組"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://www.sc.mufg.jp/company/news/000022916.pdf",
+     "note": "JV構成社（建て替え後のMUFG本館）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.sc.mufg.jp/company/news/000022916.pdf",
+     "note": "JV構成社（建て替え後のMUFG本館）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大末建設",
+     "source_url": "https://www.sc.mufg.jp/company/news/000022916.pdf",
+     "note": "JV構成社（建て替え後のMUFG本館）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://www.sc.mufg.jp/company/news/000022916.pdf",
+     "note": "JV構成社（建て替え後のMUFG本館）"
+    },
+    {
+     "role": "developer",
+     "company": "三菱UFJフィナンシャル・グループ",
+     "source_url": "https://www.sc.mufg.jp/company/news/000022916.pdf",
+     "note": "MUFG本館の建設（建て替え）"
+    }
+   ],
+   "memo": "東京ビルディングの北隣（OSM 高さ115m・名前なし）。旧ビルは地上24階・地下5階・高さ約110.65m（https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E9%8A%80%E8%A1%8C%E6%9C%AC%E5%BA%97_(%E5%BB%BA%E7%AF%89%E7%89%A9)）、2025年1月に解体開始。関係は建て替え後のMUFG本館（高さ159.76m）のもの。高さは建て替えで変わる"
   }
  }
 }
