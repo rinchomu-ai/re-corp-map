@@ -30,6 +30,16 @@ def key(s):
     return s if len(s) >= 4 else ""
 
 
+SUFFIX = re.compile(r"([A-ZＡ-Ｚ]館|本館|別館|新館|旧館|東館|西館|南館|北館|分館|[(（].*?[)）])$")
+
+
+def keys_of(name):
+    """照合キー：そのまま／末尾の「A館・本館・別館」などを外したもの（例：マリンメッセ福岡A館 → マリンメッセ福岡）"""
+    k1 = key(name)
+    k2 = key(SUFFIX.sub("", unicodedata.normalize("NFKC", name or "").strip()))
+    return [k for k in dict.fromkeys([k1, k2]) if k]
+
+
 # ---------- OSM ----------
 def osm_scan(keys):
     import osmium
@@ -164,20 +174,31 @@ def main():
                 f["location_source"] = {"method": "国土地理院 AddressSearch（住所から）", "matched": g[2], "verification_status": "未確認"}
                 st["forward"] += 1
     # 2. OSM 名称一致
-    todo = [f for f in facs if not f["address"] and f["latitude"] is None and key(f["facility_name"])]
+    todo = [f for f in facs if not f["address"] and f["latitude"] is None and keys_of(f["facility_name"])]
     if "--skip-osm" not in sys.argv:
-        # キャッシュには照合済みのキー一覧も持つ。新しく増えた施設名のキーだけ OSM を読み直す
-        cache = json.load(open(OSM_CACHE, encoding="utf-8")) if os.path.exists(OSM_CACHE) else {}
-        if "by" not in cache:
-            cache = {"keys": sorted(cache), "by": cache}  # 旧形式：一致したキーしか分からないので、それ以外は読み直す
-        want = {key(f["facility_name"]) for f in todo} - set(cache["keys"])
-        if want:
-            cache["by"].update(osm_scan(want))
-            cache["keys"] = sorted(set(cache["keys"]) | want)
-            write_json(OSM_CACHE, cache)
-        by = cache["by"]
+        idx = os.path.join(WORK, "osm-names.sqlite")
+        if os.path.exists(idx):
+            # osm_index.py で作った全国の施設名索引を引く（OSM を読み直さない）
+            import sqlite3
+            db = sqlite3.connect(idx)
+            by = {}
+            for k in {k for f in todo for k in keys_of(f["facility_name"])}:
+                rows = db.execute("select name, osm_id, lon, lat from names where key=?", (k,)).fetchall()
+                if rows:
+                    by[k] = [{"id": r[1], "key": k, "name": r[0], "lon": r[2], "lat": r[3]} for r in rows]
+        else:
+            # 索引が無いときは従来どおり（新しいキーだけ OSM を読む）
+            cache = json.load(open(OSM_CACHE, encoding="utf-8")) if os.path.exists(OSM_CACHE) else {}
+            if "by" not in cache:
+                cache = {"keys": sorted(cache), "by": cache}
+            want = {k for f in todo for k in keys_of(f["facility_name"])} - set(cache["keys"])
+            if want:
+                cache["by"].update(osm_scan(want))
+                cache["keys"] = sorted(set(cache["keys"]) | want)
+                write_json(OSM_CACHE, cache)
+            by = cache["by"]
         for f in todo:
-            cands = by.get(key(f["facility_name"]), [])
+            cands = next((by[k] for k in keys_of(f["facility_name"]) if by.get(k)), [])
             if not cands:
                 st["osm_none"] += 1
                 continue

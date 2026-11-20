@@ -14,6 +14,14 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 def main():
     pages = json.load(open(os.path.join(HERE, "index-pages.json"), encoding="utf-8"))
+    # 地域別に探した分（index-pages/<地域>.json）も読む
+    d = os.path.join(HERE, "index-pages")
+    for fn in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+        if fn.endswith(".json"):
+            try:
+                pages += json.load(open(os.path.join(d, fn), encoding="utf-8"))
+            except ValueError:
+                print("読めない:", fn)
     sources = load_sources()
     have = {s["url"] for s in sources}
     done_pages = {s.get("page_url") for s in sources if s.get("auto")}
