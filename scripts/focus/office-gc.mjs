@@ -1001,6 +1001,15 @@ async function match(works) {
       let counted = false;
       for (const r of cands) {
         const { b, memo } = add(r, it, how);
+        // 2026-11-21 ユーザー指示: 確かめきれないもの（名前の一部一致・所在地と階数だけ一致）も「未確認」として関係に出す。
+        // 改修・増築などは新築と取り違えないよう、これまでどおりメモだけ
+        if (!sure && !renov) {
+          const why = how === "near-memo" ? "未確認・所在地の70m以内で階数だけ一致（名前は不一致）" : "未確認・名前の一部一致";
+          for (const c of it.builders) { const rel = { role: "general_contractor", company: c, source_url: it.url, note: why + "／" + note }; if (!b.relations.some((x) => x.role === rel.role && x.company === c)) b.relations.push(rel); }
+          for (const c of it.clients) { const rel = { role: "developer", company: c, source_url: it.url, note: why + "／建築主（発注者）／" + note }; if (!b.relations.some((x) => x.role === rel.role && x.company === c)) b.relations.push(rel); }
+          stats[k].unsureOut = (stats[k].unsureOut ?? 0) + 1;
+          continue;
+        }
         if (!sure) {
           memo(how === "near-memo"
             ? `[ゼネコン実績・所在地と階数だけ一致で未確定] ${it.company}の実績「${it.title}」（${it.url}）の所在地の70m以内にある、階数の合う建物。施工:${it.builders.join("・")}${it.clients.length ? " 発注:" + it.clients.join("・") : ""}。`
