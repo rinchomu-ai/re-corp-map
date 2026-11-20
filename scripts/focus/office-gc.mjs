@@ -467,9 +467,10 @@ const GC = {
 // 3) 入口と同じフォルダの下だけを巡回（最大 maxPages ページ）し、「所在地・竣工・発注者・規模・用途」などの欄が2つ以上ある
 //    ページを実績の詳細ページとみなす。用途がオフィス・商業・庁舎らしいものだけ残す（住宅・工場・物流・病院・学校・土木は外す）
 const robotsCache = {};
+const SCHEME = {};
 async function robotsOf(host) {
   if (robotsCache[host]) return robotsCache[host];
-  const t = await get(`https://${host}/robots.txt`);
+  const t = await get(`${SCHEME[host] ?? "https"}://${host}/robots.txt`);
   const dis = [];
   let mine = false, delay = 0;
   for (const raw of (/user-agent/i.test(t) ? t : "").split(/\r?\n/)) {
@@ -487,16 +488,16 @@ async function robotsOf(host) {
 const allowed = (r, url) => { const p = new URL(url).pathname + new URL(url).search; return !r.dis.some((d) => d === "/" || p.startsWith(d.replace(/\*.*$/, ""))); };
 const USE_OK = /(事務所|オフィス|庁舎|役所|役場|本社|支店|本店|営業所|社屋|会館|銀行|信用金庫|金庫|商業|店舗|ショッピング|モール|百貨店|スーパー|複合|ビル)/;
 const USE_NG = /(マンション|共同住宅|集合住宅|住宅|寮|社宅|工場|倉庫|物流|配送|病院|クリニック|医院|福祉|介護|老人|保育|幼稚園|学校|小学校|中学校|高校|大学|校舎|体育館|ダム|トンネル|橋|道路|下水|上水|河川|護岸|堤防|港湾|造成|鉄道|駅舎|ホテル|旅館|寺|神社|教会|斎場|火葬|浄化|処理場|発電)/;
-function makeCrawler(name, host, { start = null, maxPages = 500, company } = {}) {
+function makeCrawler(name, host, { start = null, maxPages = 300, company } = {}) {
   return {
     name, company,
     async list() {
       const rb = await robotsOf(host);
       let entry = start;
       if (!entry) {
-        const top = await get(`https://${host}/`);
+        const top = await get(`${SCHEME[host] ?? "https"}://${host}/`);
         const cands = [...top.matchAll(/<a[^>]+href="([^"#]+)"[^>]*>([\s\S]{0,120}?)<\/a>/g)].map((m) => { try { return [new URL(m[1], `https://${host}/`).href, m[2].replace(/<[^>]*>/g, "").replace(/\s+/g, "")]; } catch { return null; } })
-          .filter((x) => x && new URL(x[0]).host === host && /(施工実績|工事実績|実績紹介|実績一覧|作品紹介|建築作品|施工例|施工事例|主な実績|^実績$|WORKS|Works|works)/.test(x[1]) && !/(土木|recruit|採用|ir|news)/i.test(x[0] + x[1]));
+          .filter((x) => x && new URL(x[0]).host === host && /(作品集|建築実例|施工例|事例紹介|主要実績|代表作品|プロジェクト実績|施工実績|工事実績|実績紹介|実績一覧|作品紹介|建築作品|施工例|施工事例|主な実績|^実績$|WORKS|Works|works)/.test(x[1]) && !/(土木|recruit|採用|ir|news)/i.test(x[0] + x[1]));
         entry = cands.sort((a, b) => (/建築/.test(b[1]) - /建築/.test(a[1])) || a[0].length - b[0].length)[0]?.[0] ?? null;
       }
       if (!entry || !allowed(rb, entry)) return { total: null, items: [], note: entry ? "入口が robots.txt で禁止" : "実績ページの入口が見つからない" };
@@ -566,6 +567,25 @@ const CRAWL_MORE = [
   // 九州・沖縄
   ["松尾建設", "www.matsuo-const.co.jp"], ["溝江建設", "www.mizoe.co.jp"], ["岩崎建設", "www.iwasaki-k.co.jp"], ["上村建設", "www.uemura-kensetsu.co.jp"], ["國場組", "www.kokuba.co.jp"], ["大米建設", "www.daiyone.co.jp"], ["梅林建設", "www.umebayashi.co.jp"],
 ];
+// 会社の一覧（日本語版ウィキペディア「日本の建設会社」カテゴリ → Wikidata の公式サイト）。作業フォルダにあれば巡回の対象に足す
+// （作り方: ../re-corp-map-work/office-gc/jawiki-gc.mjs。住宅メーカー・道路舗装・設備工事などは名前で外す）
+{
+  const KNOWN = /(kajima|obayashi|taisei|shimz|takenaka|toda|maeda|arsocia|smcon|kumagaigumi|nishimatsu|ad-hzm|tokyu-cnst|fujita|tekken|okumuragumi|zenitaka|asanuma|tobishima|toa-const|penta-ocean|matsui-ken|satokogyo|yahagi|ohmoto|daisue|daiho|toyo-const)\./;
+  const have = new Set([...CRAWL, ...CRAWL_MORE].map((x) => x[1]));
+  for (const f of ["jawiki-construction.json", "wikidata-construction.json"]) {
+    const p = join(TMP, f);
+    if (!existsSync(p)) continue;
+    for (const c of JSON.parse(readFileSync(p, "utf8"))) {
+      let host; try { host = new URL(c.site).host.toLowerCase(); } catch { continue; }
+      if (!host.startsWith("www.") && !host.includes(".")) continue;
+      if (KNOWN.test(host) || have.has(host) || have.has(host.replace(/^www\./, "")) || have.has("www." + host)) continue;
+      if (/(住宅|ハウス|ホーム|リフォーム|道路|舗装|電気|電設|設備|空調|電工|通信|ホールディングス|グループ|不動産|リース|塗装|防水|解体|造園|測量|コンサル|設計)/.test(c.name)) continue;
+      have.add(host);
+      SCHEME[host] = new URL(c.site).protocol.replace(":", "");
+      CRAWL_MORE.push([c.name, host]);
+    }
+  }
+}
 function dedupe(items) {
   const s = new Set();
   return items.filter((x) => (s.has(x.url) ? false : (s.add(x.url), true)));
@@ -612,12 +632,18 @@ function jvInfo(text, self) {
 }
 
 // ---- 取得 ----
+let running = 0;
+const waiters = [];
+const slot = () => (running < 24 ? (running++, Promise.resolve()) : new Promise((r) => waiters.push(r)));
+const release = () => { const w = waiters.shift(); if (w) w(); else running--; };
 async function fetchAll() {
   const works = existsSync(join(TMP, "works.json")) ? JSON.parse(readFileSync(join(TMP, "works.json"), "utf8")) : {};
   for (const [name, host, start, opt] of [...CRAWL, ...CRAWL_MORE]) { const key = "crawl:" + host; if (!GC[key]) GC[key] = makeCrawler(name, host, { start, ...(opt ?? {}) }); }
   const keys = Object.keys(GC).filter((k) => !ONLY || ONLY.has(k));
   await Promise.all(
     keys.map(async (k) => {
+      if (k.startsWith("crawl:")) await slot();
+      try {
       const g = GC[k];
       const company = g.company ?? g.name;
       status[k] = { stage: "list" };
@@ -668,6 +694,7 @@ async function fetchAll() {
       status[k].stage = "done";
       writeStatus();
       writeFileSync(join(TMP, "works.json"), JSON.stringify(works, null, 1));
+      } finally { if (k.startsWith("crawl:")) release(); }
     }),
   );
   writeFileSync(join(TMP, "works.json"), JSON.stringify(works, null, 1));
