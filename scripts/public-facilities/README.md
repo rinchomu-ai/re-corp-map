@@ -22,6 +22,8 @@ python -E -P scripts/public-facilities/parse.py        # 解析（--only=id,id �
 python -E -P scripts/public-facilities/normalize.py    # candidates.json を作る
 python -E -P scripts/public-facilities/geocode.py      # 座標・住所（OSM 名称一致＋地理院）。OSM 読み込みは新しい施設名だけ、1回約40分
 npx tsx scripts/public-facilities/to-map.ts            # 地図の建物に結び付け → map-buildings.json（publish.ts が読む）
+python -E -P scripts/public-facilities/osm_index.py     # OSM の施設名索引（初回・OSM 更新時のみ。約3分）。geocode.py が使う
+npx tsx scripts/public-facilities/jawiki-facilities.ts # ウィキペディアの施設記事（博物館・図書館・体育館など）の設置者・運営・所有・施工 → jawiki-facilities.json
 ```
 - 一覧を足すとき：`index-pages.json` に自治体の指定管理者ページ（または一覧ファイルのURL）を足して `discover.py` → `collect.py` → `parse.py`。
 - normalize.py は candidates.json を作り直すので、その後は必ず geocode.py と to-map.ts も流す。
