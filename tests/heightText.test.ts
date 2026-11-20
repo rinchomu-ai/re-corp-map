@@ -2,6 +2,10 @@ import { describe, expect, it } from "vitest";
 import { heightText } from "../src/components/info";
 
 describe("高さの表示", () => {
+  it("実測（PLATEAU）があれば最優先で出し、出典を添える", () => {
+    expect(heightText(31.5, 8, 28.44)).toBe("28.4 m（実測・PLATEAU）");
+    expect(heightText(null, null, 12)).toBe("12 m（実測・PLATEAU）");
+  });
   it("高さタグがあればそのまま出す", () => {
     expect(heightText(31.5, 8)).toBe("31.5 m");
   });

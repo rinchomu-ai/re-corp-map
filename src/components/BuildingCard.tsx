@@ -9,6 +9,7 @@ import { AddressText } from "./Address";
 import { ringCenter } from "../domain/address";
 import { PoiNote, usePoiLabel } from "./PoiName";
 import { ReportIssue } from "./ReportIssue";
+import { useMeasuredHeight } from "../domain/plateau";
 import { TriviaSection } from "./Trivia";
 
 interface Props {
@@ -37,6 +38,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
   const center = ringCenter(f.geometry);
   const hasName = !!(b?.name ?? f.properties.name);
   const poi = usePoiLabel(f.properties.candidate_id, center?.[0], center?.[1], !hasName);
+  const measured = useMeasuredHeight(f.properties.candidate_id);
   const name = b?.name ?? f.properties.name ?? poi?.label ?? "名称未登録の建物";
   const detailHref = b ? href.building(b.building_id) : href.candidate(fid);
   const others = nearby.filter((x) => x !== fid);
@@ -80,8 +82,8 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
             <dd>{b?.address ?? f.properties.address ?? (center ? <AddressText lng={center[0]} lat={center[1]} /> : UNKNOWN)}</dd>
             <dt>高さ</dt>
             <dd>
-              {heightText(f.properties.height_m, f.properties.levels)}
-              {f.properties.height_m !== null && f.properties.levels !== null && `（${f.properties.levels}階）`}
+              {heightText(f.properties.height_m, f.properties.levels, measured)}
+              {(f.properties.height_m !== null || measured !== null) && f.properties.levels !== null && `（${f.properties.levels}階）`}
             </dd>
             {checked && (
               <>

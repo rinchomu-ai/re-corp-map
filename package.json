@@ -16,6 +16,7 @@
     "publish:data": "tsx scripts/publish.ts",
     "data:all": "npm run build:demo && npm run publish:data",
     "tiles:japan": "java -Xmx4g -jar ../re-corp-map-work/tools/planetiler.jar generate-custom --schema=scripts/tiles/japan-buildings.yml --osm_path=../re-corp-map-work/osm/japan-261103.osm.pbf --output=../re-corp-map-work/out/japan-buildings.pmtiles --tmpdir=../re-corp-map-work/tmp --nodemap-storage=mmap --force",
+    "tiles:plateau": "tsx scripts/tiles/plateau-heights.ts ../re-corp-map-work/out/japan-buildings.pmtiles",
     "tiles:stats": "tsx scripts/tiles/stats.ts ../re-corp-map-work/out/japan-buildings.pmtiles",
     "update": "tsx scripts/update-all.ts",
     "update:full": "tsx scripts/update-all.ts --full",

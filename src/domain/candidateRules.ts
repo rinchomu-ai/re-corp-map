@@ -71,6 +71,7 @@ export function isTappableCandidate(t: CandidateTags): boolean {
 
 /**
  * 同じ条件の MapLibre 式。props のキー名はタイル側（building/name/height/levels）。
+ * 実測の高さ（PLATEAU）は feature-state "ph" にあり、高さタグがなくてもこれで高い建物と判定する
  */
 export function tappableExpression(keys = { building: "building", name: "name", height: "height", levels: "levels" }): unknown[] {
   const type = ["to-string", ["coalesce", ["get", keys.building], "yes"]];
@@ -78,6 +79,7 @@ export function tappableExpression(keys = { building: "building", name: "name", 
     "any",
     [">=", ["to-number", ["get", keys.levels], 0], MIN_LEVELS],
     [">=", ["to-number", ["get", keys.height], 0], MIN_HEIGHT_M],
+    [">=", ["to-number", ["feature-state", "ph"], 0], MIN_HEIGHT_M],
   ];
   return [
     "case",

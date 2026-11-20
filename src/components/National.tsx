@@ -6,6 +6,7 @@ import type { NationalBuilding } from "../map/MapView";
 import { href } from "../router";
 import { BuildingGlyph } from "./BuildingCard";
 import { heightText, UNKNOWN } from "./info";
+import { useMeasuredHeight } from "../domain/plateau";
 import { HintFields, HintsSection } from "./Hints";
 import { AddressText } from "./Address";
 import { PoiNote, useHintName, usePoiLabel } from "./PoiName";
@@ -18,6 +19,7 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
   const hintName = useHintName(b.cid, b.lng, b.lat, !b.name);
   const poi = usePoiLabel(b.cid, b.lng, b.lat, !b.name && !hintName);
   const name = b.name ?? hintName ?? poi?.label ?? "名称未登録の建物";
+  const measured = useMeasuredHeight(b.cid);
   return (
     <section className="card" aria-label={`${name} の概要`}>
       <div className="card__grip" aria-hidden="true" />
@@ -44,8 +46,8 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
             </dd>
             <dt>高さ</dt>
             <dd>
-              {heightText(b.height, b.levels)}
-              {b.height !== null && b.levels !== null && `（${b.levels}階）`}
+              {heightText(b.height, b.levels, measured)}
+              {(b.height !== null || measured !== null) && b.levels !== null && `（${b.levels}階）`}
             </dd>
           </dl>
         </div>

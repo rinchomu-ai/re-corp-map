@@ -75,8 +75,9 @@ export { ROLE_LONG_LABELS };
 export const DEFAULT_RENDER_HEIGHT_M = 9;
 const FLOOR_HEIGHT_M = 3.3;
 
-/** 高さの表示文言。高さタグ > 階数からの目安 > 不明（地図では仮の高さで描画）の順 */
-export function heightText(height: number | null, levels: number | null): string {
+/** 高さの表示文言。実測（PLATEAU）> 高さタグ > 階数からの目安 > 不明（地図では仮の高さで描画）の順 */
+export function heightText(height: number | null, levels: number | null, measured: number | null = null): string {
+  if (measured !== null && measured > 0) return `${Math.round(measured * 10) / 10} m（実測・PLATEAU）`;
   if (height !== null && height > 0) return `${Math.round(height * 10) / 10} m`;
   if (levels !== null && levels > 0) return `約${Math.round(levels * FLOOR_HEIGHT_M)} m（${levels}階からの目安）`;
   return `不明（地図では仮に${DEFAULT_RENDER_HEIGHT_M} mで表示）`;

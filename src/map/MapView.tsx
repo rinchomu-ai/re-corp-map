@@ -21,9 +21,30 @@ import { LocateControl, PitchToggleControl } from "./viewControls";
 import { HINT_MATCH_COLOR, INFO_COLOR, SELECTED_COLOR } from "../domain/logic";
 import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
 import { DEFAULT_RENDER_HEIGHT_M } from "../components/info";
+import { loadMeasuredHeightsIn, measuredHeightOf } from "../domain/plateau";
+import { addWindowImages, CAP_M, WINDOW_MIN_ZOOM, windowPattern } from "./windows";
 
 const LOCAL_TAPPABLE = tappableExpression({ building: "building", name: "name", height: "height_m", levels: "levels" });
 const NATIONAL_TAPPABLE = tappableExpression();
+/**
+ * 描画の高さ。実測（PLATEAU、feature-state "ph"）> 高さタグ > 階数×3.3m > 仮の9m。
+ * 階数がない建物で ["*", null, 3.3] がエラーになると高さ0（平ら）で描かれるため、coalesce ではなく値の有無で分ける
+ */
+const NATIONAL_HEIGHT = [
+  "case",
+  [">", ["to-number", ["feature-state", "ph"], 0], 0],
+  ["to-number", ["feature-state", "ph"]],
+  [">", ["to-number", ["get", "height"], 0], 0],
+  ["to-number", ["get", "height"]],
+  [">", ["to-number", ["get", "levels"], 0], 0],
+  ["*", ["to-number", ["get", "levels"]], 3.3],
+  DEFAULT_RENDER_HEIGHT_M,
+];
+/** 実測の高さを使う建物は下端を地面に（OSM の min_height と実測の高さが食い違うと壁が逆転するため） */
+const NATIONAL_BASE = ["case", [">", ["to-number", ["feature-state", "ph"], 0], 0], 0, ["coalesce", ["get", "min_height"], 0]];
+const LOCAL_HEIGHT = ["case", [">", ["to-number", ["feature-state", "ph"], 0], 0], ["to-number", ["feature-state", "ph"]], ["get", "render_height"]];
+const LOCAL_BASE = ["case", [">", ["to-number", ["feature-state", "ph"], 0], 0], 0, ["get", "render_min_height"]];
+
 const NOT_TARGET_MSG = "建物候補の対象外の建物です（住宅・小規模な建物・学校など）。企業情報は調べていません。";
 
 /** 独自GeoJSON：選択中 > 建物レコードの色 > 候補（対象）> 対象外 */
@@ -98,7 +119,7 @@ interface Props {
   /** 全国表示（個別識別なし）の建物がタップされた */
   onNationalClick?: (at: { lng: number; lat: number }) => void;
   /** 案内メッセージ（対象外の建物をタップした等） */
-  onNotice?: (msg: string, at?: { lng: number; lat: number }, size?: { height: number | null; levels: number | null }) => void;
+  onNotice?: (msg: string, at?: { lng: number; lat: number }, size?: { height: number | null; levels: number | null; cid?: string }) => void;
   /** 起動時に現在地を尋ね、許可されたら（日本国内なら）現在地周辺へ移動して青い丸を出す */
   autoLocate?: boolean;
   /** 全国の建物候補タイル（PMTiles）のURL。未設定ならベースマップの建物を表示のみ */
@@ -135,11 +156,57 @@ const SRC = "bldg";
 const L_3D = "bldg-3d";
 const L_OUTLINE = "bldg-outline";
 const L_NATIONAL = "bldg-national";
+/** 壁の窓の模様と、屋根の蓋（模様が屋根に付くのを隠す）。色の層の上に同じ形で重ねる */
+const L_NAT_WIN = "bldg-national-win";
+const L_NAT_CAP = "bldg-national-cap";
+const L_3D_WIN = "bldg-3d-win";
+const L_3D_CAP = "bldg-3d-cap";
 const SRC_NATIONAL = "national";
 const SRC_PINS = "hint-pins";
 const L_PIN_DOT = "hint-pin-dot";
 const L_PIN_LABEL = "hint-pin-label";
 const EMPTY_FC = { type: "FeatureCollection", features: [] };
+
+/** 窓の模様の層と屋根の蓋の層を足す（色の層と同じ形・同じ高さ。ズーム16以上だけ） */
+function addWindowLayers(
+  map: MLMap,
+  o: { win: string; cap: string; source: string; sourceLayer?: string; filter?: unknown[]; height: unknown[]; base: unknown[]; color: unknown[]; before?: string },
+) {
+  addWindowImages(map);
+  const common = {
+    type: "fill-extrusion" as const,
+    source: o.source,
+    ...(o.sourceLayer ? { "source-layer": o.sourceLayer } : {}),
+    minzoom: WINDOW_MIN_ZOOM,
+    ...(o.filter ? { filter: o.filter as never } : {}),
+  };
+  map.addLayer(
+    {
+      ...common,
+      id: o.win,
+      paint: {
+        "fill-extrusion-pattern": windowPattern() as never,
+        "fill-extrusion-height": o.height as never,
+        "fill-extrusion-base": o.base as never,
+        "fill-extrusion-opacity": 1,
+      },
+    } as never,
+    o.before,
+  );
+  map.addLayer(
+    {
+      ...common,
+      id: o.cap,
+      paint: {
+        "fill-extrusion-color": o.color as never,
+        "fill-extrusion-base": o.height as never,
+        "fill-extrusion-height": ["+", o.height, CAP_M] as never,
+        "fill-extrusion-opacity": 0.92,
+      },
+    } as never,
+    o.before,
+  );
+}
 
 export function MapView(p: Props) {
   const ref = useRef<HTMLDivElement>(null);
@@ -226,22 +293,24 @@ export function MapView(p: Props) {
             ...(exclude.length ? { filter: ["match", ["get", "cid"], exclude, false, true] as never } : {}),
             paint: {
               "fill-extrusion-color": nationalColor(latest.current.defaultColor, latest.current.nonTargetColor) as never,
-              // 高さタグ > 階数×3.3m > 仮の9m。階数がない建物で ["*", null, 3.3] がエラーになると高さ0（平ら）で描かれるため、
-              // coalesce ではなく値の有無で分ける
-              "fill-extrusion-height": [
-                "case",
-                [">", ["to-number", ["get", "height"], 0], 0],
-                ["to-number", ["get", "height"]],
-                [">", ["to-number", ["get", "levels"], 0], 0],
-                ["*", ["to-number", ["get", "levels"]], 3.3],
-                DEFAULT_RENDER_HEIGHT_M,
-              ],
-              "fill-extrusion-base": ["coalesce", ["get", "min_height"], 0],
+              "fill-extrusion-height": NATIONAL_HEIGHT as never,
+              "fill-extrusion-base": NATIONAL_BASE as never,
               "fill-extrusion-opacity": 0.92,
             },
           },
           firstSymbol,
         );
+        addWindowLayers(map, {
+          win: L_NAT_WIN,
+          cap: L_NAT_CAP,
+          source: SRC_NATIONAL,
+          sourceLayer: "building",
+          filter: exclude.length ? ["match", ["get", "cid"], exclude, false, true] : undefined,
+          height: NATIONAL_HEIGHT,
+          base: NATIONAL_BASE,
+          color: nationalColor(latest.current.defaultColor, latest.current.nonTargetColor),
+          before: firstSymbol,
+        });
       } else if (map.getSource("openmaptiles")) {
         map.addLayer(
           {
@@ -269,14 +338,23 @@ export function MapView(p: Props) {
           minzoom: 13,
           paint: {
             "fill-extrusion-color": localColor(latest.current.defaultColor, latest.current.nonTargetColor) as never,
-            "fill-extrusion-height": ["get", "render_height"],
-            "fill-extrusion-base": ["get", "render_min_height"],
+            "fill-extrusion-height": LOCAL_HEIGHT as never,
+            "fill-extrusion-base": LOCAL_BASE as never,
             "fill-extrusion-opacity": 0.92,
             "fill-extrusion-vertical-gradient": true,
           },
         },
         firstSymbol,
       );
+      addWindowLayers(map, {
+        win: L_3D_WIN,
+        cap: L_3D_CAP,
+        source: SRC,
+        height: LOCAL_HEIGHT,
+        base: LOCAL_BASE,
+        color: localColor(latest.current.defaultColor, latest.current.nonTargetColor),
+        before: firstSymbol,
+      });
       // 地面の輪郭線（フィルター該当・選択中は太線。色だけに頼らない識別）
       map.addLayer({
         id: L_OUTLINE,
@@ -340,6 +418,25 @@ export function MapView(p: Props) {
       });
       map.on("mouseenter", L_PIN_DOT, () => (map.getCanvas().style.cursor = "pointer"));
       map.on("mouseleave", L_PIN_DOT, () => (map.getCanvas().style.cursor = ""));
+      // 実測の高さ（PLATEAU）を建物ごとの状態として入れる（タイルが後から読まれても反映される）。
+      // 地域のファイルは、その地域が地図に映ったときに読む
+      const fidByCid = new Map(latest.current.candidates.features.map((f) => [f.properties.candidate_id, f.properties.fid]));
+      const loadHeights = () => {
+        if (map.getZoom() < 13) return;
+        const b = map.getBounds();
+        for (const p of loadMeasuredHeightsIn([b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]))
+          p.then((hs) => {
+            if (mapRef.current !== map) return;
+            const nat = !!map.getSource(SRC_NATIONAL);
+            for (const [cid, h] of hs) {
+              if (nat) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { ph: h });
+              const fid = fidByCid.get(cid);
+              if (fid !== undefined) map.setFeatureState({ source: SRC, id: fid }, { ph: h });
+            }
+          });
+      };
+      map.on("moveend", loadHeights);
+      loadHeights();
       readyRef.current = true;
       setReady(true);
       if (latest.current.autoLocate) locate.locate({ silent: true, accept: isInJapan });
@@ -364,7 +461,8 @@ export function MapView(p: Props) {
         isTappableCandidate({
           building: (f.properties.building as string) ?? null,
           name: (f.properties.name as string) ?? null,
-          height: typeof f.properties.height_m === "number" ? f.properties.height_m : null,
+          // 高さタグがなければ実測の高さ（PLATEAU）で判定する
+          height: typeof f.properties.height_m === "number" ? f.properties.height_m : measuredHeightOf(String(f.properties.candidate_id)),
           levels: typeof f.properties.levels === "number" ? f.properties.levels : null,
         });
       const fids = [...new Set(near.filter(ok).map((f) => Number(f.id)))];
@@ -377,6 +475,7 @@ export function MapView(p: Props) {
           {
             height: typeof topF.properties.height_m === "number" ? topF.properties.height_m : null,
             levels: typeof topF.properties.levels === "number" ? topF.properties.levels : null,
+            cid: String(topF.properties.candidate_id),
           },
         );
         return;
@@ -400,8 +499,8 @@ export function MapView(p: Props) {
         height: typeof pr.height === "number" ? pr.height : null,
         levels: typeof pr.levels === "number" ? pr.levels : null,
       };
-      if (!isTappableCandidate(tags))
-        return latest.current.onNotice?.(NOT_TARGET_MSG, { lng: e.lngLat.lng, lat: e.lngLat.lat }, { height: tags.height, levels: tags.levels });
+      if (!isTappableCandidate({ ...tags, height: tags.height ?? measuredHeightOf(String(pr.cid)) }))
+        return latest.current.onNotice?.(NOT_TARGET_MSG, { lng: e.lngLat.lng, lat: e.lngLat.lat }, { height: tags.height, levels: tags.levels, cid: String(pr.cid) });
       latest.current.onNationalSelect?.({
         cid: String(pr.cid),
         name: (pr.name as string) ?? null,
@@ -450,13 +549,14 @@ export function MapView(p: Props) {
         appliedColors.current.set(fid, color);
       }
     }
-    map.setPaintProperty(L_3D, "fill-extrusion-color", localColor(defaultColor, nonTargetColor) as never);
-    if (map.getLayer(L_NATIONAL))
-      map.setPaintProperty(
-        L_NATIONAL,
-        "fill-extrusion-color",
-        (map.getSource(SRC_NATIONAL) ? nationalColor(defaultColor, nonTargetColor) : defaultColor) as never,
-      );
+    for (const id of [L_3D, L_3D_CAP]) map.setPaintProperty(id, "fill-extrusion-color", localColor(defaultColor, nonTargetColor) as never);
+    for (const id of [L_NATIONAL, L_NAT_CAP])
+      if (map.getLayer(id))
+        map.setPaintProperty(
+          id,
+          "fill-extrusion-color",
+          (map.getSource(SRC_NATIONAL) ? nationalColor(defaultColor, nonTargetColor) : defaultColor) as never,
+        );
     // フィルター該当
     const nextMatch = matchedFids ?? new Set<number>();
     for (const fid of appliedMatch.current)

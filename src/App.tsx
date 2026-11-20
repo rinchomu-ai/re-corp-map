@@ -34,6 +34,7 @@ import { href, useRoute } from "./router";
 import { useViewModel } from "./viewModel";
 import { AddressText } from "./components/Address";
 import { heightText } from "./components/info";
+import { measuredHeightOf, PLATEAU_ATTRIBUTION } from "./domain/plateau";
 import { MatchList } from "./components/MatchList";
 import { isListMode, matchRows, sortRows, type MatchRow } from "./domain/matchList";
 
@@ -65,7 +66,7 @@ export default function App() {
   /** 案内を出した地点（対象外の建物をタップしたとき）。住所の目安を表示する */
   const [noticeAt, setNoticeAt] = useState<{ lng: number; lat: number } | null>(null);
   /** 案内を出した建物の高さ・階数（対象外の建物をタップしたとき） */
-  const [noticeSize, setNoticeSize] = useState<{ height: number | null; levels: number | null } | null>(null);
+  const [noticeSize, setNoticeSize] = useState<{ height: number | null; levels: number | null; cid?: string } | null>(null);
   const [national, setNational] = useState<NationalBuilding | null>(null);
   /** 地図の中心（建物一覧を近い順に並べるため。移動が止まったときだけ更新） */
   const [mapCenter, setMapCenter] = useState<{ lng: number; lat: number }>({ lng: INITIAL_VIEW.center[0], lat: INITIAL_VIEW.center[1] });
@@ -358,7 +359,7 @@ export default function App() {
           hidePoiLabels={isDemo}
           autoLocate
           fly={fly}
-          extraAttribution="建物形状: © OpenStreetMap contributors (ODbL)"
+          extraAttribution={`建物形状: © OpenStreetMap contributors (ODbL) | ${PLATEAU_ATTRIBUTION}`}
           onSelect={selectFid}
           onReady={() => setMapReady(true)}
           nationalTilesUrl={NATIONAL_TILES_URL}
@@ -583,8 +584,8 @@ export default function App() {
             )}
             {noticeSize && (
               <span className="notice__addr">
-                高さ：{heightText(noticeSize.height, noticeSize.levels)}
-                {noticeSize.levels !== null && noticeSize.height !== null && <>（{noticeSize.levels}階）</>}
+                高さ：{heightText(noticeSize.height, noticeSize.levels, measuredHeightOf(noticeSize.cid))}
+                {noticeSize.levels !== null && (noticeSize.height !== null || measuredHeightOf(noticeSize.cid) !== null) && <>（{noticeSize.levels}階）</>}
               </span>
             )}
           </span>
