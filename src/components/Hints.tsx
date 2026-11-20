@@ -212,6 +212,7 @@ export function ReitSponsors({ reits, compact = false }: { reits: string[]; comp
 const FIELD_ROLES: { role: string; label: string }[] = [
   { role: "operator", label: "運営会社" },
   { role: "general_contractor", label: "施工会社" },
+  { role: "designer", label: "設計" },
   { role: "owner", label: "所有者" },
   { role: "developer", label: "開発・建築主" },
 ];

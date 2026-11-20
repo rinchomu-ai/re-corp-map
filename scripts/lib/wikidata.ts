@@ -11,7 +11,7 @@ export const PROPERTY_ROLE: Record<string, { role: string; label: string }> = {
   P193: { role: "general_contractor", label: "施工者" },
   P88: { role: "developer", label: "発注者・建築主" },
   P178: { role: "developer", label: "開発者" },
-  P84: { role: "other", label: "設計者" },
+  P84: { role: "designer", label: "設計者" },
 };
 
 export type Row = Record<string, { value: string } | undefined>;
@@ -129,7 +129,6 @@ export async function aggregate(
           ...(m.match === "none" ? ["OSM建物と未対応"] : []),
           ...(r.gone?.value ? [`Wikidata上で解体・廃止（${r.gone.value.slice(0, 10)}）：過去の建物の可能性`] : []),
           ...(r.end?.value ? ["関係に終了日あり：過去の関係"] : []),
-          ...(pid === "P84" ? ["設計者は本アプリの役割一覧外（other扱い）"] : []),
         ],
         verification_status: "under_review",
         extraction_method: "import",

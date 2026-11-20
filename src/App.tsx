@@ -14,7 +14,7 @@ import {
 } from "./domain/logic";
 import type { CandidateLite } from "./domain/search";
 import { isTappableCandidate } from "./domain/candidateRules";
-import type { PublicBundle } from "./domain/types";
+import { isLastingRole, type PublicBundle } from "./domain/types";
 import { INITIAL_VIEW } from "./domain/area";
 import { MapView, type FlyRequest, type NationalBuilding } from "./map/MapView";
 import { NationalCard, NationalDetailPage } from "./components/National";
@@ -149,10 +149,10 @@ export default function App() {
       if (!s) other.set(id, (s = new Set()));
       s.add(key);
     };
-    for (const r of vm?.bundle.relationships ?? []) if (r.role !== "general_contractor") add(r.company_id, r.building_id);
+    for (const r of vm?.bundle.relationships ?? []) if (!isLastingRole(r.role)) add(r.company_id, r.building_id);
     if (hintsActive)
       for (const c of hintIndex.companies.values())
-        for (const [role, cids] of c.byRole) if (role !== "general_contractor") cids.forEach((cid) => add(c.id, cid));
+        for (const [role, cids] of c.byRole) if (!isLastingRole(role)) cids.forEach((cid) => add(c.id, cid));
     const ids = new Set<string>();
     for (const [id, n] of gcCounts) if (isGeneralContractorCompany(n, other.get(id)?.size ?? 0)) ids.add(id);
     return ids;

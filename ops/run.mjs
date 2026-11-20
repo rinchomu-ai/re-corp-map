@@ -29,8 +29,8 @@ for (const d of Object.values(DIRS)) mkdirSync(d, { recursive: true });
 const LAST = join(STATE, "last.json");
 const CONFIG = JSON.parse(readFileSync(join(OPS, "sources.json"), "utf8")).sources;
 const RESEARCH = join(ROOT, "data/focus/research.json");
-const ROLES = new Set(["developer", "owner", "operator", "property_manager", "general_contractor"]);
-const ROLE_JA = { developer: "開発・建築主", owner: "所有", operator: "運営", property_manager: "管理", general_contractor: "施工" };
+const ROLES = new Set(["developer", "owner", "operator", "property_manager", "general_contractor", "designer"]);
+const ROLE_JA = { developer: "開発・建築主", owner: "所有", operator: "運営", property_manager: "管理", general_contractor: "施工", designer: "設計" };
 
 // ---------- 共通 ----------
 const pad = (n) => String(n).padStart(2, "0");

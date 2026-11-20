@@ -23,7 +23,7 @@ interface Props {
   hintsOn?: boolean;
 }
 
-const SUMMARY_ROLES: Role[] = ["developer", "owner", "general_contractor"];
+const SUMMARY_ROLES: Role[] = ["developer", "owner", "general_contractor", "designer"];
 
 export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, hintsOn = false }: Props) {
   const f = vm.featureByFid.get(fid);
@@ -74,7 +74,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
               </>
             )}
             {SUMMARY_ROLES.filter((r) => byRole.has(r)).map((r) => (
-              <FragmentKV key={r} k={r === "general_contractor" ? "施工会社" : r === "developer" ? "開発会社" : "所有者"} v={companyNames(byRole.get(r)!, vm.companyById)} />
+              <FragmentKV key={r} k={r === "general_contractor" ? "施工会社" : r === "designer" ? "設計" : r === "developer" ? "開発会社" : "所有者"} v={companyNames(byRole.get(r)!, vm.companyById)} />
             ))}
             <dt>所在地</dt>
             <dd>{b?.address ?? f.properties.address ?? (center ? <AddressText lng={center[0]} lat={center[1]} /> : UNKNOWN)}</dd>

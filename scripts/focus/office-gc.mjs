@@ -129,6 +129,7 @@ function fields(html) {
     k = k.replace(/[／\/]\s*[A-Za-z].*$/, "").replace(/[\s：:]/g, ""); // 「発注者／Client」
     for (const [key, re] of Object.entries(LABELS)) if (re.test(k) && v && !f[key]) f[key] = v.slice(0, 300);
     if (k === "設計施工" && v && !f.builder) f.builder = v;
+    if (/^設計[・･]?施工$/.test(k) && v) f.designBuild = true; // 欄名が「設計施工」＝施工会社が設計も担当
   };
   const body = html.replace(/<(script|style|noscript|header|nav|footer)[\s\S]*?<\/\1>/gi, "");
   for (const m of body.matchAll(/<dt[^>]*>([\s\S]*?)<\/dt>\s*<dd[^>]*>([\s\S]*?)<\/dd>/gi)) put(txt(m[1]), txt(m[2]));
@@ -397,6 +398,56 @@ const GC = {
     return { total: null, items: dedupe(items) };
   } }]),
   ),
+  // 2026-11-20 ユーザー指定: 鴻池組 設計本部の作品紹介（一覧は画面の操作で読み込まれるので、詳細ページを番号順に読む）。
+  // 施工の欄が無いので「設計施工と推定・未確認」として出す
+  konoike: {
+    name: "鴻池組",
+    async list() {
+      const items = [];
+      let miss = 0;
+      for (let id = 1; id <= 400 && miss < 25; id++) {
+        const url = `https://www.konoike.co.jp/archi_design/work/detail/${id}`;
+        const h = await get(url);
+        const L = lines(h.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ""));
+        if (!h || !L.includes("DATA")) { miss++; continue; }
+        miss = 0;
+        const yi = L.findIndex((s, i) => /^\d{4}$/.test(s) && i > 0 && L[i - 1] === "WORKS");
+        const use = yi >= 0 ? L[yi + 1] : "";
+        const title = txt(h.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? "").split(/\s+-\s+/)[0];
+        if (/オフィス|庁舎|商業|複合/.test(use)) items.push({ title, url, pref: undefined, use, extra: "鴻池組設計本部の作品紹介（施工の明記なし・設計施工と推定、未確認）" });
+      }
+      return { total: null, items };
+    },
+  },
+  // 2026-11-20 ユーザー指定: 石材工事会社（安藤大理石）の工事経歴。発注元（得意先）ごとに物件名・設計事務所・施工地の表。
+  // 得意先が建設会社なら、その会社を施工会社として出す（第三者の記録なので未確認）。建設会社でない得意先は建築主として出す
+  andoDairiseki: {
+    name: "安藤大理石の工事経歴（第三者）",
+    async list() {
+      const items = [];
+      const details = new Set();
+      for (let p = 1; p <= 40; p++) {
+        const h = await get(`https://ando-m-t.co.jp/works-history/${p > 1 ? `page/${p}/` : ""}`);
+        const ds = [...h.matchAll(/href="(https:\/\/ando-m-t\.co\.jp\/works-history\/works-history-\d+\/)"/g)].map((m) => m[1]);
+        ds.forEach((d) => details.add(d));
+        if (!h.includes(`/works-history/page/${p + 1}/`)) break;
+      }
+      for (const url of details) {
+        const h = await get(url, { detail: true });
+        const who = corp(txt(h.match(/og:title" content="([^"]+)"/i)?.[1] ?? "").replace(/\s*\|.*$/, "").replace(/^工事経歴\s*／\s*/, ""));
+        const table = h.match(/<table[\s\S]*?<\/table>/i)?.[0] ?? "";
+        // 石材工事の発注元はほぼ建設会社（「〜建設工業」「〜土木」「安藤・間」「大和ハウス工業」も含む）
+        const isGC = /(建設|組|工務店|土建|建工|ハザマ|フジタ|コーポレーション|建設工業|土木|安藤・間|ハウス工業)$/.test(who.replace(/\s.*$/, ""));
+        for (const tr of table.matchAll(/<tr[\s\S]*?<\/tr>/gi)) {
+          const td = [...tr[0].matchAll(/<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/gi)].map((m) => txt(m[1]));
+          const [name, design, place] = td.filter((x) => x !== "").length >= 3 ? td.filter((x) => x !== "") : [];
+          if (!name || name === "物件名称") continue;
+          items.push({ title: name, url, pref: prefOf(place) ?? undefined, loc: place, use: "（記載なし）", noDetail: true, design, gcOverride: isGC ? who.replace(/\s.*$/, "") : null, clientOverride: isGC ? null : who, extra: `石材工事会社（安藤大理石）の工事経歴に${isGC ? "元請" : "発注元"}として記載（第三者の記録・未確認）` });
+        }
+      }
+      return { total: null, items };
+    },
+  },
   toyo: {
     name: "東洋建設",
     async list() {
@@ -615,7 +666,7 @@ function splitCompanies(v, self) {
   v = v.normalize("NFKC").replace(/[（(][^）)]*(代表|幹事|JV|共同企業体|旧)[^）)]*[）)]/g, "").replace(/(特定)?建設工事共同企業体|共同企業体|J\.?V\.?|ＪＶ/g, "");
   let parts = v.split(/[、,，\/／]/).map(corp).filter(Boolean);
   // 「A・B」は両方が会社名らしいときだけ分ける
-  const CO = /(建設|組|工務店|不動産|地所|建物|開発|ホールディングス|銀行|生命|保険|相互会社|信用金庫|電力|鉄道|商事|物産|都市|工業|リアルティ|アセット|リート|投資法人|ハウス|機構|協会|組合)$/;
+  const CO = /(設計|事務所|アーキテクツ|建築研究所|建設|組|工務店|不動産|地所|建物|開発|ホールディングス|銀行|生命|保険|相互会社|信用金庫|電力|鉄道|商事|物産|都市|工業|リアルティ|アセット|リート|投資法人|ハウス|機構|協会|組合)$/;
   parts = parts.flatMap((p) => { const q = p.split(/[・\s]+/).map(corp); return q.length > 1 && q.every((x) => x.length >= 2 && CO.test(x)) ? q : [p.replace(/\s+/g, "")]; });
   return parts.map((p) => (SELF.test(p) ? self : p)).filter((p) => p && p.length >= 2 && !/^(ー|-|－|非公開|個人|未定|なし|―)$/.test(p) && !/^\d/.test(p));
 }
@@ -628,6 +679,20 @@ function workType(title, f, tag) {
   if (m && !/新築/.test(s.replace(/[（(]仮称[）)]/, ""))) return m[1] + "工事";
   if (/新築|建替|建て替/.test(s)) return "新築工事";
   return "新築（ページに工事種別の明記なし）";
+}
+/**
+ * 設計者（2026-11-20 追加）：詳細ページの「設計」欄の会社。「当社」は施工会社自身。
+ * 欄が無く「設計施工」とあれば施工会社自身を設計者とする。個人名・監理だけの記載は除く
+ */
+function designersOf(it) {
+  const raw = (it.design ?? "").normalize("NFKC").replace(/[（(][^）)]*[）)]/g, "").replace(/【[^】]*】/g, "、").replace(/および|及び|\+/g, "、").replace(/(当社|弊社|自社)[^、,，\/／・]*/g, "当社");
+  if (/企業体|JV/.test(raw)) return []; // 設計の共同企業体は構成社と事業名の切り分けが難しいので使わない
+  let a = raw ? splitCompanies(raw, it.company) : [];
+  a = a.map((x) => x.replace(/^[一二12]級建築士事務所/, "").replace(/(株式会社)?[一二12]級建築士(事務所)?$/, "").replace(/(北陸|東北|九州|中国|四国|関西|中部|横浜|北海道|名古屋|大阪|東京)?(支店|支社|本店)$/, "").replace(/(東京|大阪|名古屋|九州|東北|北海道|関西|中部)?(本社|本店|支店|支社|事務所)$/, (m0, _a, _b, off, str) => (/(設計|建築)$/.test(str.slice(0, off)) ? m0 : "")));
+  a = a.map((x) => x.replace(/^(基本設計|実施設計|設計監理|設計・監理|設計|監理)[:：]?\s*/, "")).map((x) => (/^(当社|弊社|自社)/.test(x) || (x.startsWith(it.company.slice(0, 2)) && !/設計|事務所|研究所|アーキ/.test(x)) ? it.company : ABBR[x] ?? x));
+  a = a.filter((x) => x && x.length >= 2 && x.length <= 40 && !PERSON.test(x) && !/[:：]|^(監理|未定|非公開|ー|-)$/.test(x));
+  if (!a.length && it.designBuild) a = [it.company];
+  return [...new Set(a)];
 }
 // JV の略称（「鹿島・鉄建・小俣建設共同企業体」）
 const ABBR = { 鹿島: "鹿島建設", 大林: "大林組", 大成: "大成建設", 清水: "清水建設", 竹中: "竹中工務店", 戸田: "戸田建設", 前田: "前田建設工業", 西松: "西松建設", 熊谷: "熊谷組", 鉄建: "鉄建建設", 東急: "東急建設", 奥村: "奥村組", 錢高: "錢高組", 飛島: "飛島建設", 三井住友: "三井住友建設", 長谷工: "長谷工コーポレーション" };
@@ -695,15 +760,17 @@ async function fetchAll() {
         if (pref && it.pref === "関東" && !KANTO.includes(pref)) pref = null; // 一覧で関東とされたのに関東外の県になったら読み違い
         if (!pref) { (status[k].skipped ??= []).push(it.title + "（" + (place || "所在地不明") + "）"); continue; }
         const clean = (a) => a.filter((c) => !PERSON.test(c) && !/^[(（]|[(（][^)）]*$/.test(c));
-        const clients = clean(splitCompanies(f.client ?? it.client ?? (it.kw ? it.kw.split(",")[4] : ""), company));
+        const clients = it.clientOverride ? [it.clientOverride] : clean(splitCompanies(f.client ?? it.client ?? (it.kw ? it.kw.split(",")[4] : ""), company));
         // 施工欄は設計JVなどが混ざるので、建設会社らしい名前だけ
         let builders = clean(splitCompanies((f.builder ?? "").replace(/[^、,／/]*(設計|監理)[^、,／/]*JV/g, ""), company)).map((b) => ABBR[b] ?? b);
         const jv = jvInfo([f.builder ?? "", f.text.replace(/data:[^\s"]*/g, "")].join("\n"), company);
         if (/他社と共同施工/.test([f.builder ?? "", f.done ?? "", f.text].join(" "))) jv.flag = true; // 大林組の「他社と共同施工」（構成社の記載なし）
         if (!builders.includes(company)) builders = [company, ...builders];
+        // 第三者の記録（安藤大理石）は、記録に書かれた元請を施工会社にする（元請が建設会社でなければ施工会社は空）
+        if ("gcOverride" in it) builders = it.gcOverride ? [it.gcOverride] : [];
         for (const p of jv.partners) if (!builders.includes(p)) builders.push(p);
         builders = builders.filter((b) => b === company || (/(建設|組|工務店|工業|土木|ハザマ|フジタ)$/.test(b) && !/設計/.test(b)));
-        out.push({ gc: k, company, title: (it.title && !/^(名称|物件名|建物名|施設名)$/.test(it.title) ? it.title : f.pname || f.title), url: it.url, pref, loc, year: (f.done && /\d/.test(f.done) ? f.done : null) ?? it.year ?? f.text.match(/^(\d{4}) [^\s\d]{2,10}$/m)?.[1] ?? "", period: f.period, use: f.use ?? it.use, scale: f.scale ?? "", design: f.design ?? "", kind: f.kind ?? "", clients, builders, jv: jv.flag ? (jv.partners.length ? "JV（構成社はページ記載）" : "JV（構成社はページに記載なし）") : "", type: workType(it.title, f, it.tag), listOnly: !!it.noDetail });
+        out.push({ gc: k, company: it.gcOverride ?? company, extra: it.extra ?? "", title: (it.title && !/^(名称|物件名|建物名|施設名)$/.test(it.title) ? it.title : f.pname || f.title), url: it.url, pref, loc, year: (f.done && /\d/.test(f.done) ? f.done.split("／")[0] : null) ?? it.year ?? f.text.match(/^(\d{4}) [^\s\d]{2,10}$/m)?.[1] ?? "", period: f.period, use: f.use ?? it.use, scale: f.scale ?? "", design: f.design ?? it.design ?? "", designBuild: !!(f.designBuild || /設計施工/.test(it.tag ?? "")), kind: f.kind ?? "", clients, builders, jv: jv.flag ? (jv.partners.length ? "JV（構成社はページ記載）" : "JV（構成社はページに記載なし）") : "", type: workType(it.title, f, it.tag), listOnly: !!it.noDetail });
       }
       works[k] = { name: g.name, company, total: L.total ?? null, totalNote: L.totalNote, officeAll: L.officeAll ?? L.items.length, kanto: out.length, items: out };
       status[k].stage = "done";
@@ -881,7 +948,7 @@ async function match(works) {
       const sure = how === "name" || how === "near-name";
       let renov = !/^新築/.test(it.type);
       const wy = yearOf(it.year);
-      const note = [it.title, it.year && `竣工${String(it.year).replace(/^竣工/, "")}`, it.type, it.jv, it.design && `設計:${it.design}`, it.scale && `規模:${it.scale}`, it.listOnly && "一覧ページのみ（物件名・所在）", how === "near-name" && "所在地の70m以内・名前の一部一致"].filter(Boolean).join("／");
+      const note = [it.title, it.year && `竣工${String(it.year).replace(/^竣工/, "")}`, it.type, it.jv, it.design && `設計:${it.design}`, it.scale && `規模:${it.scale}`, it.extra, it.listOnly && "一覧ページのみ（物件名・所在）", how === "near-name" && "所在地の70m以内・名前の一部一致"].filter(Boolean).join("／");
       let counted = false;
       for (const r of cands) {
         const { b, memo } = add(r, it, how);
@@ -905,6 +972,10 @@ async function match(works) {
         for (const c of it.builders) {
           const FORMER = { アルソシア建設: "旧社名 三井住友建設の実績", 安藤ハザマ: "安藤建設と間組の合併（2013年）前の実績は当時どちらかの社名" };
           const rel = { role: "general_contractor", company: c, source_url: it.url, note: (c === it.company ? "" : "JV構成社／") + note + (c === it.company && FORMER[c] ? "／" + FORMER[c] : "") };
+          if (!b.relations.some((x) => x.role === rel.role && x.company === c)) b.relations.push(rel);
+        }
+        for (const c of designersOf(it)) {
+          const rel = { role: "designer", company: c, source_url: it.url, note: (c === it.company ? (it.design ? "設計（施工会社自身）／" : "設計施工／") : "設計／") + note };
           if (!b.relations.some((x) => x.role === rel.role && x.company === c)) b.relations.push(rel);
         }
         for (const c of it.clients) {

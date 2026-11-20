@@ -834,6 +834,8 @@ def parse_kanagawa_pdf(path, yr, url):
             x_addr = mode_x(x_eval + 60, hx["建築物の所在地"] + 5)
             x_own = mode_x(hx["建築物の所在地"] + 5, hx["建築主"] + 5)
             x_des = mode_x(hx["建築主"] + 5, hx["設計者"] + 5)
+            # 設計者の列の右端：次の列（区分「新築」など）のいちばん多い左端。2026-11-20 設計者も取る
+            x_next = mode_x(hx["設計者"] + 30, hx["設計者"] + 160) or hx["設計者"] + 80
             if not (x_addr and x_own and x_des):
                 continue
             nums.sort(key=lambda w: w["top"])
@@ -852,9 +854,10 @@ def parse_kanagawa_pdf(path, yr, url):
                 name = "".join(col(nw["x1"] + 1, x_eval)).strip()
                 addr = "".join(col(x_addr, x_own))
                 owners = owner_orgs(col(x_own, x_des))
+                designers = owner_orgs(col(x_des, x_next))
                 if name and addr:
                     res.append({"src": "kanagawa_casbee", "area": "kanagawa", "no": f"{yr}-{nw['text']}", "name": name, "addr": addr,
-                                "use": "", "year": yr, "url": url, "companies": [{"kind": "builder", "raw": o} for o in owners]})
+                                "use": "", "year": yr, "url": url, "companies": [{"kind": "builder", "raw": o} for o in owners] + [{"kind": "designer", "raw": o} for o in designers]})
     return res
 
 
@@ -869,12 +872,12 @@ def parse_kanagawa_page(html, yr, url):
                 return lines[i + 1]
         return ""
 
-    name, addr, own = after("建築物の名称"), after("建築物の所在地"), after("建築主")
+    name, addr, own, des = after("建築物の名称"), after("建築物の所在地"), after("建築主"), after("設計者")
     if not name or not addr:
         return []
     no = re.search(r"受付番号\s*(\d+)", "\n".join(lines))
     return [{"src": "kanagawa_casbee", "area": "kanagawa", "no": f"{yr}-{no.group(1) if no else ''}", "name": name, "addr": addr,
-             "use": after("建物用途"), "year": yr, "url": url, "companies": [{"kind": "builder", "raw": o} for o in owner_orgs([own])]}]
+             "use": after("建物用途"), "year": yr, "url": url, "companies": [{"kind": "builder", "raw": o} for o in owner_orgs([own])] + [{"kind": "designer", "raw": o} for o in owner_orgs([des])]}]
 
 
 def parse_kanagawa():
@@ -917,7 +920,7 @@ def relation2(f, c, hit_word, n_bld, multi_name):
     elif f["src"] == "saitama_k":
         base += f"・{f['use']}（他の事業所の一部〔区分所有部分・テナント部分等〕を除く事業所）・計画の提出事業者（所有かどうかの区分は資料に記載なし）"
     elif f["src"] == "kanagawa_casbee":
-        base += "・建築主（新築・増改築時）"
+        base += "・設計者（新築・増改築時）" if c["kind"] == "designer" else "・建築主（新築・増改築時）"
     elif f["src"] == "nagoya":
         base += f"・建築物の主たる用途 {f['use'] or '記載なし'}・建築物の所有形態「{f['own'] or '記載なし'}」"
         if c["kind"] == "self":
@@ -934,7 +937,7 @@ def relation2(f, c, hit_word, n_bld, multi_name):
         base += f"・事業所は複数棟にまたがる（地図では{n_bld}棟に対応）" if n_bld > 1 else "・事業所は複数棟にまたがる（資料の名称から）"
     if full != short:
         base += f"・資料上の名称「{full}」"
-    role = "developer" if f["src"] == "kanagawa_casbee" else ("owner" if c["kind"] == "self" else "operator")
+    role = ("designer" if c["kind"] == "designer" else "developer") if f["src"] == "kanagawa_casbee" else ("owner" if c["kind"] == "self" else "operator")
     return {"role": role, "company": short, "source_url": f["url"], "note": base}
 
 

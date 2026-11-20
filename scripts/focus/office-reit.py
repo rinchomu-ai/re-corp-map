@@ -960,7 +960,7 @@ def cos(v):
     return out
 
 
-ROLE_JA = {"owner": "所有者", "developer": "建築主", "general_contractor": "施工者", "property_manager": "PM会社"}
+ROLE_JA = {"owner": "所有者", "developer": "建築主", "general_contractor": "施工者", "property_manager": "PM会社", "designer": "設計者"}
 
 # 名前の一部一致（2回目）で共通部分から外す一般語
 GENERIC = ["ビル", "タワー", "センター", "スクエア", "プラザ", "ビジネス", "オフィス", "東京", "号館", "本館", "新館", "別館", "building", "tower",
@@ -1172,6 +1172,13 @@ def match(round2=False):
                 ex = f"記載全体：{o['gc']}。" if co != o["gc"] else ""
                 add("general_contractor", co, o, ex + (f"設計者：{o['designer']}。" if o.get("designer") else ""))
 
+        def designer_rel(o):
+            # 2026-11-20 設計者も関係として出す（開示の「設計者」欄）
+            if not o.get("designer"):
+                return
+            for co in cos(o["designer"]):
+                add("designer", co, o, f"記載全体：{o['designer']}。" if co != o["designer"] else "")
+
         def trust_note(o, verb):
             if not o.get("trust"):
                 return ""
@@ -1189,6 +1196,7 @@ def match(round2=False):
                 for co in cos(o["client"]):
                     add("developer", co, o, "建築主として記載" + (f"（記載全体：{o['client']}）" if co != o["client"] else "") + "。")
             gc_rel(o)
+            designer_rel(o)
             if o.get("pm") and not disposed:
                 add("property_manager", o["pm"], o, f"取得時点（{o.get('acq_date') or o.get('doc_date') or '日付不明'}）のPM会社。" if round2 else "取得時点のPM会社。")
         if not disposed:
@@ -1197,6 +1205,7 @@ def match(round2=False):
                     + ("不動産か信託受益権かはこの一覧では確認していない。" if o.get("table") and not o.get("trust_known") else ("不動産として保有（一覧の記載）。" if o.get("table") and not o.get("trust") else trust_note(o, "保有")) if o.get("table") else trust_note(o, "保有")) + (f"取得年月日 {o['acq_date']}。" if o.get("acq_date") else "") + share_note)
         for o in sold:
             gc_rel(o)
+            designer_rel(o)
         if partial_sale and round2:
             last = sold[-1]
             if last.get("buyer"):

@@ -1,7 +1,7 @@
 /**
  * 表示判定ロジック（仕様書 §4.3）。UI・地図SDKから独立した純粋関数。
  */
-import type { Building, Company, Relationship, Role } from "./types";
+import { isLastingRole, type Building, type Company, type Relationship, type Role } from "./types";
 
 export const FILTER_HIGHLIGHT_COLOR = "#e5243b"; // 企業フィルター状態色（ブランド色ではない）
 export const GC_HIGHLIGHT_COLOR = "#e5243b"; // ゼネコン絞り込みも同じ「該当」状態色（凡例で区別）
@@ -98,7 +98,7 @@ export function companyFilterRelMatches(r: Relationship, companyId: string, toda
   if (r.company_id !== companyId) return false;
   if (roles && !roles.includes(r.role)) return false;
   // 施工実績は竣工後も事実として残るため有効期間で除外しない。それ以外は有効な関係のみ。
-  return r.role === "general_contractor" || isActive(r, today);
+  return isLastingRole(r.role) || isActive(r, today);
 }
 
 /**
@@ -123,7 +123,7 @@ export function generalContractorCompanies(companies: Company[], rels: Relations
 export function companyBuildingCounts(rels: Relationship[], today: string): Map<string, number> {
   const sets = new Map<string, Set<string>>();
   for (const r of rels) {
-    if (r.role !== "general_contractor" && !isActive(r, today)) continue;
+    if (!isLastingRole(r.role) && !isActive(r, today)) continue;
     let s = sets.get(r.company_id);
     if (!s) sets.set(r.company_id, (s = new Set()));
     s.add(r.building_id);

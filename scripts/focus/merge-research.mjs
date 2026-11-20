@@ -2,8 +2,8 @@
  * 調査結果の JSON を data/focus/research.json に合流する
  *   node scripts/focus/merge-research.mjs <追加.json> [確認日 YYYY-MM-DD（省略時は今日）]
  *
- * 追加.json の形: { "<cid>": { "name": "建物名", "relations": [{ "role", "company", "source_url", "note" }], "unknown": ["general_contractor"], "memo": "..." } }
- *  - role は developer / owner / operator / property_manager / general_contractor のいずれか。source_url は必須（ないものは捨てる）
+ * 追加.json の形: { "<cid>": { "name": "建物名", "relations": [{ "role", "company", "source_url", "note" }], "unknown": ["general_contractor"], "memo": "...", "completed_year": 2013 } }
+ *  - role は developer / owner / operator / property_manager / general_contractor / designer（設計）のいずれか。source_url は必須（ないものは捨てる）
  *  - 同じ役割・同じ会社の関係は重複させない
  *  - 関係が見つかった役割は unknown から外す
  *  - 既にメモがある建物には、新しいメモを追記しない（重複防止）。古い「検索1回で確認できず」メモは置き換える
@@ -17,7 +17,7 @@ if (!addPath) {
   process.exit(1);
 }
 const date = dateArg ?? new Date().toISOString().slice(0, 10);
-const ROLES = new Set(["developer", "owner", "operator", "property_manager", "general_contractor"]);
+const ROLES = new Set(["developer", "owner", "operator", "property_manager", "general_contractor", "designer"]);
 const p = join(import.meta.dirname, "..", "..", "data", "focus", "research.json");
 const db = JSON.parse(readFileSync(p, "utf8"));
 const add = JSON.parse(readFileSync(addPath, "utf8"));

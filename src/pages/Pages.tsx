@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { companyFilterBuildings, generalContractorBuildings, groupByRole, isActive } from "../domain/logic";
-import { ROLES, ROLE_LABELS, ROLE_LONG_LABELS, type Relationship } from "../domain/types";
+import { ROLES, ROLE_LABELS, ROLE_LONG_LABELS, isLastingRole, type Relationship } from "../domain/types";
 import { href } from "../router";
 import type { ViewModel } from "../viewModel";
 import { BuildingGlyph } from "../components/BuildingCard";
@@ -28,7 +28,7 @@ export function BuildingDetailPage({ vm, id, today, isDemo }: { vm: ViewModel; i
   const b = vm.buildingById.get(id);
   if (!b) return <Shell title="建物が見つかりません" isDemo={isDemo}>指定の建物は公開されていないか、存在しません。</Shell>;
   const rels = vm.relsByBuilding.get(b.building_id) ?? [];
-  const current = rels.filter((r) => r.role === "general_contractor" || isActive(r, today));
+  const current = rels.filter((r) => isLastingRole(r.role) || isActive(r, today));
   const past = rels.filter((r) => !current.includes(r));
   const byRole = groupByRole(current);
   const status = relationshipStatusLabel(b, rels.length);
@@ -222,7 +222,7 @@ export function CompanyDetailPage({
   const rels = vm.bundle.relationships.filter((r) => r.company_id === id);
   const all = companyFilterBuildings(id, rels, today);
   const gc = generalContractorBuildings(id, rels);
-  const byRole = groupByRole(rels.filter((r) => r.role === "general_contractor" || isActive(r, today)));
+  const byRole = groupByRole(rels.filter((r) => isLastingRole(r.role) || isActive(r, today)));
   const updated = latestCheckedDate(rels, vm.evidenceById);
   return (
     <Shell title={c.name} isDemo={isDemo}>

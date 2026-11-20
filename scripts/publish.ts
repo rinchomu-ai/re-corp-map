@@ -117,6 +117,8 @@ const hints: Record<string, { building_label: string; wikidata_item: string; lng
 let hintCount = 0;
 for (const f of hintSources) {
   for (const c of read<{ candidates: WdCand[] }>(f, { candidates: [] }).candidates) {
+    // 以前の取得分では設計者（P84）を other で保存していた（2026-11-20 から役割「設計」）
+    if (c.role === "other" && c.property_label === "設計者") c.role = "designer";
     if (c.role === "other") continue;
     // 座標だけの対応付けはテナント・駅などの取り違えが多いので、建物名も一致する場合だけ採用
     const coordOk =
@@ -173,6 +175,8 @@ const jwAll = [
   ...read<{ buildings: JwBuilding[] }>("data/ingest/developer-offices/buildings.json", { buildings: [] }).buildings,
   // 公共施設（自治体の指定管理者一覧など。scripts/public-facilities/to-map.ts）：設置者と指定管理者。未確認
   ...read<{ buildings: JwBuilding[] }>("data/public-facilities/map-buildings.json", { buildings: [] }).buildings,
+  // 公共施設のウィキペディア記事（博物館・図書館・体育館などの情報欄。scripts/public-facilities/jawiki-facilities.ts）
+  ...read<{ buildings: JwBuilding[] }>("data/public-facilities/jawiki-facilities.json", { buildings: [] }).buildings,
 ];
 for (const b of jwAll) {
   if (!b.osm_cid || b.review_flags.some((f) => /一致しない|建物の外/.test(f))) continue;
@@ -360,7 +364,7 @@ type Research = {
   /** share_pct は出典に書かれた建物の所有割合（区分所有・共有持分）。出資比率ではない。補完・調整はしない */
   relations: { role: string; company: string; source_url: string; note?: string; share_pct?: number; ownership?: string }[];
 };
-const RESEARCH_LABEL: Record<string, string> = { developer: "開発・建築主", owner: "所有者", operator: "運営", property_manager: "管理会社", general_contractor: "施工" };
+const RESEARCH_LABEL: Record<string, string> = { developer: "開発・建築主", owner: "所有者", operator: "運営", property_manager: "管理会社", general_contractor: "施工", designer: "設計" };
 // 位置は重点エリアの一覧（data/focus/<area>.json）から
 const focusPos = new Map<string, [number, number]>();
 // 都県全域の一覧（tokyo・関東6県）も含める。含めないと、マンション照合で足した建物の多くが「位置不明」になり、地図のピンが出ない

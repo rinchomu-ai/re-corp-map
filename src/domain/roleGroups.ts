@@ -6,13 +6,14 @@
 import type { Role } from "./types";
 
 export interface RoleGroup {
-  id: "build" | "operate" | "own" | "invest";
+  id: "build" | "design" | "operate" | "own" | "invest";
   label: string;
   roles: Role[];
 }
 
 export const ROLE_GROUPS: RoleGroup[] = [
   { id: "build", label: "施工", roles: ["general_contractor"] },
+  { id: "design", label: "設計", roles: ["designer"] },
   { id: "operate", label: "運営", roles: ["operator", "property_manager"] },
   { id: "own", label: "所有・開発", roles: ["owner", "developer"] },
   { id: "invest", label: "投資", roles: ["investor"] },

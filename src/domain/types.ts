@@ -23,10 +23,16 @@ export const ROLES = [
   "operator",
   "property_manager",
   "general_contractor",
+  "designer",
   "investor",
   "other",
 ] as const;
 export type Role = (typeof ROLES)[number];
+
+/** 竣工後も事実として残る役割（施工・設計）。有効期間で「過去の関係」にしない */
+export function isLastingRole(role: string): boolean {
+  return role === "general_contractor" || role === "designer";
+}
 
 export const ROLE_LABELS: Record<Role, string> = {
   developer: "開発",
@@ -34,6 +40,7 @@ export const ROLE_LABELS: Record<Role, string> = {
   operator: "運営",
   property_manager: "管理",
   general_contractor: "施工",
+  designer: "設計",
   investor: "投資・出資",
   other: "その他",
 };
@@ -44,6 +51,7 @@ export const ROLE_LONG_LABELS: Record<Role, string> = {
   operator: "運営会社",
   property_manager: "管理会社（PM）",
   general_contractor: "施工会社（ゼネコン）",
+  designer: "設計会社（設計事務所）",
   investor: "投資家・出資者",
   other: "その他の関係",
 };

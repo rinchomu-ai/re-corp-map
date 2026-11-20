@@ -3,7 +3,7 @@
  * 確認済み関係（Relationship）とは別系統で扱い、結果も別集合として返す。
  */
 import { isReitName, type MapMode } from "./logic";
-import type { Company, Role } from "./types";
+import { isLastingRole, type Company, type Role } from "./types";
 
 export interface HintItem {
   key: string;
@@ -80,7 +80,7 @@ export function buildHintIndex(file: HintsFile | null): HintIndex {
 
 /** 過去の関係（終了日が今日より前）は「現在の関係」としては扱わない（施工は除く） */
 function current(i: HintItem, today: string) {
-  return i.role === "general_contractor" || !i.valid_to || i.valid_to >= today;
+  return isLastingRole(i.role) || !i.valid_to || i.valid_to >= today;
 }
 
 /** フィルター（企業別・ゼネコン）に該当する参考情報の建物（cid 集合）。通常時は null */

@@ -5,15 +5,16 @@
 /** 情報欄の欄名 → アプリの役割 */
 export const FIELD_ROLE: { re: RegExp; role: string; label: string }[] = [
   { re: /^施工(者|会社)?$/, role: "general_contractor", label: "施工" },
+  { re: /^(設計(者|会社|事務所)?|設計・監理|設計監理)$/, role: "designer", label: "設計" },
   { re: /^(デベロッパー|事業主体?|事業者|開発(者|事業者)?|建築主|発注者)$/, role: "developer", label: "開発・事業主" },
   { re: /^(所有者|所有|オーナー)$/, role: "owner", label: "所有者" },
   { re: /^(管理運営|運営(者|会社)?|管理(者|会社)?)$/, role: "operator", label: "運営・管理" },
 ];
 
 /** wikitext から最初の {{建築物 …}} の欄を取り出す（入れ子のテンプレートを考慮） */
-export function infoboxFields(wikitext: string): Map<string, string> {
+export function infoboxFields(wikitext: string, templates: RegExp = /\{\{\s*(建築物|Infobox 建築物)/): Map<string, string> {
   const fields = new Map<string, string>();
-  const start = wikitext.search(/\{\{\s*(建築物|Infobox 建築物)/);
+  const start = wikitext.search(templates);
   if (start < 0) return fields;
   let depth = 0;
   let i = start;
