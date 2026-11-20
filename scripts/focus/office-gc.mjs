@@ -48,6 +48,7 @@ const writeStatus = () => writeFileSync(STATUS, JSON.stringify({ ...status, upda
 
 // ---- 取得（ホストごとに間隔を守る。キャッシュは調査時と同じ sha1 名） ----
 const lastAt = {};
+const deadHost = {};
 const WAIT = { "www.takenaka.co.jp": 10_000, "msearch.gsi.go.jp": 1_000, "mreversegeocoder.gsi.go.jp": 1_000 };
 // キャッシュの期限（定期更新用）。RCM_CACHE_MAX_AGE_DAYS が指定されたときだけ、それより古い「更新されうるページ」
 // （実績の一覧・一覧JSON）を取り直す。実績ごとの詳細ページと国土地理院の住所検索は変わりにくいので期限なし。未指定なら全部無期限
@@ -71,8 +72,12 @@ async function get(url, { detail = false } = {}) {
   }
   lastAt[host] = Date.now();
   let t = "";
+  // つながらないサイトは2回失敗したらその回は読みに行かない（大量の時間切れで処理が落ちるのを防ぐ）
+  if ((deadHost[host] ?? 0) >= 2) return expired ? readFileSync(f, "utf8") : "";
+  const ac = new AbortController();
+  const timer = setTimeout(() => ac.abort(), 30_000);
   try {
-    const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(30_000) });
+    const res = await fetch(url, { headers: { "User-Agent": UA }, signal: ac.signal });
     if (res.ok) {
       const buf = Buffer.from(await res.arrayBuffer());
       const ct = res.headers.get("content-type") ?? "";
@@ -81,7 +86,10 @@ async function get(url, { detail = false } = {}) {
     } else console.error("HTTP", res.status, url);
   } catch (e) {
     console.error("ERR", url, String(e).slice(0, 80));
+    deadHost[host] = (deadHost[host] ?? 0) + 1;
     return expired ? readFileSync(f, "utf8") : ""; // 取り直しに失敗したら古いキャッシュを使う
+  } finally {
+    clearTimeout(timer);
   }
   if (expired && !t) return readFileSync(f, "utf8");
   writeFileSync(f, t);
@@ -499,6 +507,13 @@ function makeCrawler(name, host, { start = null, maxPages = 300, company } = {})
         const cands = [...top.matchAll(/<a[^>]+href="([^"#]+)"[^>]*>([\s\S]{0,120}?)<\/a>/g)].map((m) => { try { return [new URL(m[1], `https://${host}/`).href, m[2].replace(/<[^>]*>/g, "").replace(/\s+/g, "")]; } catch { return null; } })
           .filter((x) => x && new URL(x[0]).host === host && /(作品集|建築実例|施工例|事例紹介|主要実績|代表作品|プロジェクト実績|施工実績|工事実績|実績紹介|実績一覧|作品紹介|建築作品|施工例|施工事例|主な実績|^実績$|WORKS|Works|works)/.test(x[1]) && !/(土木|recruit|採用|ir|news)/i.test(x[0] + x[1]));
         entry = cands.sort((a, b) => (/建築/.test(b[1]) - /建築/.test(a[1])) || a[0].length - b[0].length)[0]?.[0] ?? null;
+        // メニューが画面の操作で作られるなどでリンクが見つからないときは、よくある場所を直接確かめる（実績らしい語があるページだけ）
+        if (!entry) for (const path of ["/works/", "/jisseki/", "/results/", "/result/", "/case/", "/project/", "/projects/", "/achievement/", "/achievements/", "/record/", "/gallery/", "/construction/", "/sekou/", "/seko/"]) {
+          const u = `${SCHEME[host] ?? "https"}://${host}${path}`;
+          if (!allowed(rb, u)) continue;
+          const h = await get(u);
+          if (h.length > 2000 && /(施工実績|工事実績|実績|作品|事例|WORKS|Works)/.test(h.slice(0, 60000))) { entry = u; break; }
+        }
       }
       if (!entry || !allowed(rb, entry)) return { total: null, items: [], note: entry ? "入口が robots.txt で禁止" : "実績ページの入口が見つからない" };
       const base = new URL(entry);

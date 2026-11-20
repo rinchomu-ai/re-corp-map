@@ -197,6 +197,42 @@
   "unknown": [],
   "memo": "[ゼネコン実績・名前の一部一致で未確定] 東洋建設の実績「タイムズスクエアビル」（https://www.toyo-const.co.jp/construction/const-result/）。施工:東洋建設。"
  },
+ "way/1383897885": {
+  "name": "滋賀銀行栗東支店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "三東工業社",
+    "source_url": "https://www.santo.co.jp/works/872/",
+    "note": "滋賀銀行 栗東支店／竣工2015年／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/155289370": {
+  "name": "東京芸術劇場",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "日本国土開発",
+    "source_url": "https://www.n-kokudo.co.jp/results/b008/l-211/",
+    "note": "東京芸術劇場／竣工1990／新築（ページに工事種別の明記なし）／規模:設計事務所：（有）芦原建築設計研究所／ 用途：文化施設／ 階数：地上10階 地下4階／ 延床面積：49,739m 2 ／ 構造：SRC造 一部S造／"
+   },
+   {
+    "role": "developer",
+    "company": "東京都財務局営繕部",
+    "source_url": "https://www.n-kokudo.co.jp/results/b008/l-211/",
+    "note": "建築主（発注者）／東京芸術劇場／竣工1990／新築（ページに工事種別の明記なし）／規模:設計事務所：（有）芦原建築設計研究所／ 用途：文化施設／ 階数：地上10階 地下4階／ 延床面積：49,739m 2 ／ 構造：SRC造 一部S造／"
+   }
+  ],
+  "unknown": []
+ },
+ "way/277523993": {
+  "name": "巣鴨信用金庫 本店",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 本間組の実績「巣鴨信用金庫」（https://www.honmagumi.co.jp/works/45262/）。施工:本間組。"
+ },
  "way/102645266": {
   "name": "唐橋ビル",
   "relations": [
@@ -286,6 +322,18 @@
   "relations": [],
   "unknown": [],
   "memo": "[ゼネコン実績・改修工事] 岩永組が改修工事を担当（肥後銀行南熊本支店改修工事、https://i-gumi.co.jp/showcase/shougyo/071.html）。新築の施工会社ではない。"
+ },
+ "way/199957437": {
+  "name": "旧加藤商会ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "徳倉建設",
+    "source_url": "https://www.tokura.co.jp/works/entry-3210.html",
+    "note": "旧加藤商会ビル／竣工2004年／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
  },
  "way/768736135": {
   "name": "FS BUILDING",
@@ -382,5 +430,41 @@
    }
   ],
   "unknown": []
+ },
+ "way/161968219": {
+  "name": "上野合同庁舎",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] ナカノフドー建設の実績「施工実績 上野合同庁舎」（https://www.wave-nakano.co.jp/works/5）。施工:ナカノフドー建設。"
+ },
+ "way/365784923": {
+  "name": "イオンモール仙台上杉",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 福田組の実績「イオンモール仙台上杉」（https://www.fkd.co.jp/works/22640/）。施工:福田組 発注:イオンモール。"
+ },
+ "way/184604667": {
+  "name": "有明フロンティアビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "福田組",
+    "source_url": "https://www.fkd.co.jp/works/15911/",
+    "note": "有明フロンティアビル／竣工1995年／新築（ページに工事種別の明記なし）"
+   },
+   {
+    "role": "developer",
+    "company": "東京臨海副都心建設",
+    "source_url": "https://www.fkd.co.jp/works/15911/",
+    "note": "建築主（発注者）／有明フロンティアビル／竣工1995年／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/958743362": {
+  "name": "東テク北海道(株) 本社社屋",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 福田組の実績「東テク北海道(株) 本社社屋」（https://www.fkd.co.jp/works/18597/）。施工:福田組 発注:東テク北海道。"
  }
 }
