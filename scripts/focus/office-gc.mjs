@@ -476,7 +476,8 @@ const GC = {
       for (const f of readdirSync(dir).filter((x) => /\.csv$/i.test(x))) {
         const rows = parseCsv(readFileSync(join(dir, f), "utf8").replace(/^﻿/, ""));
         const head = rows.shift() ?? [];
-        const col = (r, name) => r[head.indexOf(name)]?.trim() ?? "";
+        // 列名は CSV ごとに違う（「工事・物件名」/「工事名」、「設計者」/「設計」など）ので、候補のうち最初にある列を読む
+        const col = (r, ...names) => { for (const n of names) { const i = head.indexOf(n); if (i >= 0) return r[i]?.trim() ?? ""; } return ""; };
         for (const r of rows) {
           const co = col(r, "会社名");
           if (!co) continue;
@@ -484,13 +485,15 @@ const GC = {
           const field = [col(r, "分野・備考"), col(r, "事業区分"), col(r, "用途・工種")].join(" / ");
           if (/^(土木|海外)/.test(field) || /^(土木|海外)$/.test(col(r, "事業区分"))) continue;
           const client = col(r, "発注者") || (col(r, "分野・備考").match(/発注者[:：]([^）)/]+)/)?.[1] ?? "");
+          // 設計の欄の「伊藤組土建（設計施工）」は、その会社を設計者として読む
+          const design = col(r, "設計者", "設計").replace(/[（(]設計施工[）)]/, "").trim();
           items.push({
-            title: col(r, "工事・物件名"), url: SRC[co] ?? null, pref: prefOf(col(r, "所在地")) ?? undefined, loc: col(r, "所在地").replace(/（推定）/, ""),
-            use: col(r, "用途・工種") || field, year: col(r, "竣工時期") || col(r, "竣工年"), noDetail: true, keepAll: true,
-            design: col(r, "設計者"), scaleText: [col(r, "構造"), col(r, "規模"), col(r, "延床面積")].filter(Boolean).join(" "),
+            title: col(r, "工事・物件名", "工事名"), url: col(r, "URL") || SRC[co] || null, pref: prefOf(col(r, "所在地")) ?? undefined, loc: col(r, "所在地").replace(/（推定）/, ""),
+            use: col(r, "用途・工種", "用途") || field, year: col(r, "竣工時期", "竣工") || col(r, "竣工年"), noDetail: true, keepAll: true,
+            design, scaleText: [col(r, "構造"), col(r, "規模"), col(r, "構造・規模"), col(r, "延床面積")].filter(Boolean).join(" "),
             gcOverride: co.replace(/^高松建設$/, "髙松建設"), clientOverride: null, client: ORG.test(client) || /[ァ-ヶA-Za-z]/.test(client) ? client : "",
             kindText: [col(r, "工事区分"), col(r, "備考・JV等")].join(" "),
-            extra: "ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ" + (/推定/.test(col(r, "工事区分") + col(r, "所在地")) ? "（工事区分・所在地に推定を含む）" : ""),
+            extra: "ユーザー提供の一覧（各社公式サイトの実績から作成）" + (col(r, "URL") ? "" : "。出典は会社の実績ページ") + (/推定/.test(col(r, "工事区分") + col(r, "所在地")) ? "（工事区分・所在地に推定を含む）" : ""),
           });
         }
       }
@@ -969,6 +972,16 @@ async function match(works) {
         if (cands.filter((r) => !r.pref).length > 8) cands = cands.filter((r) => r.pref === it.pref);
         else { const ok = []; for (const r of cands) if ((await prefOfRow(r)) === it.pref) ok.push(r); cands = ok; }
       }
+      // 2026-11-21 ユーザー指示「高さも使って」: 実績の階数（地上○階）と地図の建物の階数を比べる。
+      // 候補が複数なら階数の合う（±1）ものに絞り、名前が一致しても階数が大きく違う（3階以上）ときは未確認にする
+      const floors = Number(String(it.scale ?? "").normalize("NFKC").match(/地上\s*(\d+)\s*階|(\d+)\s*階建|B\d+-(\d+)F|(\d+)\s*F\b/)?.slice(1).find(Boolean)) || null;
+      it._floor = "";
+      if (floors && cands.length) {
+        const fit = cands.filter((r) => r.levels && Math.abs(r.levels - floors) <= 1);
+        if (cands.length > 1 && fit.length) cands = fit;
+        if (cands.every((r) => r.levels && Math.abs(r.levels - floors) >= 3)) { if (how === "name") how = "part"; it._floor = `階数が合わない（実績${floors}階・地図${cands[0].levels}階）`; }
+        else if (cands.some((r) => r.levels && Math.abs(r.levels - floors) <= 1)) it._floor = `階数一致（${floors}階）`;
+      }
       if (cands.length > 1) {
         const top = [...cands].sort((a, b) => (b.levels ?? 0) - (a.levels ?? 0))[0];
         const near = cands.filter((r) => dist([r.lng, r.lat], [top.lng, top.lat]) <= 300);
@@ -997,7 +1010,7 @@ async function match(works) {
       const sure = how === "name" || how === "near-name";
       let renov = !/^新築/.test(it.type);
       const wy = yearOf(it.year);
-      const note = [it.title, it.year && `竣工${String(it.year).replace(/^竣工/, "")}`, it.type, it.jv, it.design && `設計:${it.design}`, it.scale && `規模:${it.scale}`, it.extra, it.listOnly && "一覧ページのみ（物件名・所在）", how === "near-name" && "所在地の70m以内・名前の一部一致"].filter(Boolean).join("／");
+      const note = [it.title, it.year && `竣工${String(it.year).replace(/^竣工/, "")}`, it.type, it.jv, it.design && `設計:${it.design}`, it.scale && `規模:${it.scale}`, it.extra, it._floor, it.listOnly && "一覧ページのみ（物件名・所在）", how === "near-name" && "所在地の70m以内・名前の一部一致"].filter(Boolean).join("／");
       let counted = false;
       for (const r of cands) {
         const { b, memo } = add(r, it, how);
