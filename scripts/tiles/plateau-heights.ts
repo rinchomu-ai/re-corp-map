@@ -6,7 +6,7 @@
  *   を Indigo 社がベクトルタイルにしたもの（https://github.com/indigo-lab/plateau-tokyo23ku-building-mvt-2020）。ライセンス CC BY 4.0
  * - 割り当て方: OSM 建物の代表点（外周の重心）を含む PLATEAU の建物の高さ。含む建物がなければ割り当てない（推測しない）
  * - 取得したタイルは data/ingest/plateau/tiles/ に保存し、2回目以降は再取得しない
- * 出力: public/data/plateau/<area>.json  { cid: 高さ(m) }
+ * 出力: public/data/plateau/<area>.json  { heights: { cid: 高さ(m) }, in3d: [区の3Dモデルで描く cid] }
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { open } from "node:fs/promises";
@@ -20,8 +20,8 @@ const UA = process.env.INGEST_USER_AGENT ?? "re-corp-map-ingest/0.1";
 const PLATEAU_URL = "https://indigo-lab.github.io/plateau-tokyo23ku-building-mvt-2020";
 
 /** 対象範囲（区の範囲を少し広めに取った矩形。隣の区の建物が少し入ってもよい） */
-const AREAS: Record<string, { name: string; bbox: [number, number, number, number] }> = {
-  shinagawa: { name: "品川区", bbox: [139.692, 35.582, 139.785, 35.641] },
+const AREAS: Record<string, { name: string; code: string; bbox: [number, number, number, number] }> = {
+  shinagawa: { name: "品川区", code: "13109", bbox: [139.692, 35.582, 139.785, 35.641] },
 };
 
 const file = process.argv[2];
@@ -41,6 +41,8 @@ const toLat = (y: number, z: number) => (Math.atan(Math.sinh(Math.PI * (1 - (2 *
 type Ring = [number, number][];
 interface PBldg {
   h: number;
+  /** その区の建物か（建物IDの先頭が区のコード）。区の3Dモデル（LOD2）で描く建物 */
+  inArea: boolean;
   rings: Ring[];
   box: [number, number, number, number];
 }
@@ -75,7 +77,7 @@ for (let x = tileX(minLon, PZ); x <= tileX(maxLon, PZ); x++)
       for (const [lo, la] of rings[0] ?? []) {
         a = Math.min(a, lo); b = Math.min(b, la); c = Math.max(c, lo); d = Math.max(d, la);
       }
-      plateau.push({ h, rings, box: [a, b, c, d] });
+      plateau.push({ h, inArea: String(f.properties["建物ID"] ?? "").startsWith(`${area.code}-`), rings, box: [a, b, c, d] });
     }
   }
 console.log(`PLATEAU: ${plateau.length} 棟（新たに取得したタイル ${fetched} 枚）`);
@@ -100,12 +102,12 @@ function inRing(lo: number, la: number, r: Ring) {
   }
   return inside;
 }
-function heightAt(lo: number, la: number): number | null {
+function buildingAt(lo: number, la: number): PBldg | null {
   for (const i of grid.get(`${Math.floor(lo / CELL)},${Math.floor(la / CELL)}`) ?? []) {
     const p = plateau[i];
     if (lo < p.box[0] || lo > p.box[2] || la < p.box[1] || la > p.box[3]) continue;
     // 外周の内側で、穴（2つ目以降の輪）の外側
-    if (inRing(lo, la, p.rings[0]) && !p.rings.slice(1).some((r) => inRing(lo, la, r))) return p.h;
+    if (inRing(lo, la, p.rings[0]) && !p.rings.slice(1).some((r) => inRing(lo, la, r))) return p;
   }
   return null;
 }
@@ -123,6 +125,7 @@ const source: Source = {
 const pm = new PMTiles(source);
 const OZ = 14;
 const heights: Record<string, number> = {};
+const in3d: string[] = [];
 let osmCount = 0;
 const seen = new Set<string>();
 for (let x = tileX(minLon, OZ); x <= tileX(maxLon, OZ); x++)
@@ -150,8 +153,11 @@ for (let x = tileX(minLon, OZ); x <= tileX(maxLon, OZ); x++)
       const lo = toLon(x + cx / L.extent, OZ), la = toLat(y + cy / L.extent, OZ);
       if (lo < minLon || lo > maxLon || la < minLat || la > maxLat) continue;
       osmCount++;
-      const h = heightAt(lo, la);
-      if (h !== null) heights[cid] = Math.round(h * 10) / 10;
+      const pb = buildingAt(lo, la);
+      if (pb) {
+        heights[cid] = Math.round(pb.h * 10) / 10;
+        if (pb.inArea) in3d.push(cid);
+      }
     }
   }
 await fh.close();
@@ -167,6 +173,8 @@ writeFileSync(
     license: "CC BY 4.0",
     created_at: new Date().toISOString().slice(0, 10),
     heights,
+    // 区の3Dモデル（本物の形）で描く建物。地図ではこれらの箱を消して、3Dモデルを見せる
+    in3d,
   }) + "\n",
 );
-console.log(`OSM 建物 ${osmCount} 棟のうち ${Object.keys(heights).length} 棟に実測の高さを割り当て`);
+console.log(`OSM 建物 ${osmCount} 棟のうち ${Object.keys(heights).length} 棟に実測の高さを割り当て、うち ${in3d.length} 棟は${area.name}の3Dモデルで描く`);
