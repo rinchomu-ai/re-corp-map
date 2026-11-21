@@ -17,7 +17,7 @@
  *  - 名前の食い違い・1棟に別々の物件が重なった疑い・施工会社の食い違い・改修工事らしいものは「保留」にする
  * 作業ファイルは ops/state/（git に入れない）
  */
-import { spawnSync } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
 import { appendFileSync, copyFileSync, existsSync, mkdirSync, openSync, closeSync, readdirSync, readFileSync, renameSync, statSync, unlinkSync, writeFileSync } from "node:fs";
 import { basename, join } from "node:path";
 
@@ -226,7 +226,8 @@ function fetchSource(src, opts = {}) {
       return false;
     }
   }
-  const unlock = lock(src);
+  // マンションは回（フォルダ）ごとにロックする（並列実行のため。fetchCondo の中で取る）
+  const unlock = cfg.builtin === "condo" ? () => {} : lock(src);
   if (!unlock) {
     log(`${src}：ほかで実行中のため飛ばした`);
     return false;
@@ -280,8 +281,14 @@ function condoCities(scope = "kanto") {
 /** マンションナビ：市区町村を1つずつ（並列にしない）。途中で止まっても、次の実行で続きから */
 function fetchCondo(cfg, stamp, opts) {
   // 終わっていない回があれば続きから
+  // --run=<回> でその回を、指定がなければ「ほかで動いていない、終わっていない回」の続きから
   const runs = readdirSync(DIRS.condo).sort();
-  let dir = runs.map((r) => join(DIRS.condo, r)).find((d) => !readJson(join(d, "progress.json"), { done: true }).done);
+  const alive = (d) => { const f = join(STATE, `lock-condo-${basename(d)}`); if (!existsSync(f)) return false; try { process.kill(Number(readFileSync(f, "utf8")), 0); return true; } catch { return false; } };
+  let dir = opts.run ? join(DIRS.condo, opts.run) : runs.map((r) => join(DIRS.condo, r)).find((d) => !readJson(join(d, "progress.json"), { done: true }).done && !alive(d));
+  if (!opts.run && !dir && !opts.pref && !opts.city && runs.some((r) => !readJson(join(DIRS.condo, r, "progress.json"), { done: true }).done)) {
+    log("condo：終わっていない回はすべてほかで実行中のため飛ばした");
+    return false;
+  }
   let prog;
   if (dir && !opts.pref && !opts.city) {
     prog = readJson(join(dir, "progress.json"));
@@ -297,6 +304,19 @@ function fetchCondo(cfg, stamp, opts) {
     writeJson(join(dir, "progress.json"), prog);
     log(`condo：取得を開始（${cities.length}市区町村）`);
   }
+  const unlockRun = lock(`condo-${basename(dir)}`);
+  if (!unlockRun) {
+    log(`condo：${basename(dir)} はほかで実行中のため飛ばした`);
+    return false;
+  }
+  try {
+    return runCondo(cfg, dir, prog);
+  } finally {
+    unlockRun();
+  }
+}
+
+function runCondo(cfg, dir, prog) {
   const env = cfg.cacheMaxAgeDays ? { CONDO_CACHE_MAX_AGE_DAYS: String(cfg.cacheMaxAgeDays) } : {};
   for (const city of prog.cities) {
     if (prog.finished[city]) continue;
@@ -329,9 +349,53 @@ function fetchCondo(cfg, stamp, opts) {
   }
   prog.done = true;
   writeJson(join(dir, "progress.json"), prog);
-  setLast("condo", { lastOk: new Date().toISOString() });
+  if (!readdirSync(DIRS.condo).some((r) => !readJson(join(DIRS.condo, r, "progress.json"), { done: true }).done)) setLast("condo", { lastOk: new Date().toISOString() });
   log(`condo：すべて終了（失敗 ${Object.values(prog.finished).filter((v) => v === "failed").length}市区町村）`);
   return true;
+}
+
+/**
+ * 終わっていないマンション取得の回を、県ごとに N 本へ分けて同時に回す（2026-11-21 ユーザー指示「もっと並行処理で」）
+ *   node ops/run.mjs split-condo 3
+ * 各本は別の回（<元の回>-w1…）になり、それぞれの県が終わるたびに点検待ちへ回る。途中の県の終わった市区町村は引き継ぐ。
+ * 元の回が動いていたら先に止める（市区町村の途中で止めても、キャッシュがあるので取り直しは速い）
+ */
+function splitCondo(n) {
+  const src = readdirSync(DIRS.condo).sort().map((r) => join(DIRS.condo, r)).filter((d) => !readJson(join(d, "progress.json"), { done: true }).done);
+  for (const d of src) for (const f of [join(STATE, `lock-condo-${basename(d)}`), join(STATE, "lock-condo")]) {
+    if (!existsSync(f)) continue;
+    try { process.kill(Number(readFileSync(f, "utf8"))); } catch {}
+    unlinkSync(f);
+  }
+  const groups = Array.from({ length: n }, () => ({ cities: [], finished: {}, load: 0, from: [] }));
+  for (const d of src) {
+    const prog = readJson(join(d, "progress.json"));
+    const prefs = [];
+    for (const c of prog.cities) { const p = Object.keys(PREF_KEY).find((x) => c.startsWith(x)); if (!prefs.includes(p) && !prog.enqueued.includes(p)) prefs.push(p); }
+    for (const p of prefs) {
+      const cs = prog.cities.filter((c) => c.startsWith(p));
+      const rows = readJson(join(ROOT, `data/focus/${PREF_KEY[p]}.json`), { rows: [] }).rows;
+      // 残りの手間の目安：まだの市区町村にある5階以上の建物数（住所の先頭で数えられないので、県全体×まだの割合）
+      const load = rows.length * (cs.filter((c) => !prog.finished[c]).length / cs.length) + 1;
+      const g = groups.reduce((a, b) => (b.load < a.load ? b : a));
+      g.cities.push(...cs);
+      for (const c of cs) if (prog.finished[c]) { g.finished[c] = prog.finished[c]; g.from.push([d, c]); }
+      g.load += load;
+    }
+    prog.done = true;
+    prog.splitAt = new Date().toISOString();
+    writeJson(join(d, "progress.json"), prog);
+  }
+  const stamp = stampOf();
+  groups.filter((g) => g.cities.length).forEach((g, i) => {
+    const dir = join(DIRS.condo, `${stamp}-w${i + 1}`);
+    mkdirSync(dir, { recursive: true });
+    for (const [d, c] of g.from) for (const ext of [".tsv", ".json"]) if (existsSync(join(d, c + ext))) copyFileSync(join(d, c + ext), join(dir, c + ext));
+    writeJson(join(dir, "progress.json"), { cities: g.cities, finished: g.finished, enqueued: [], done: false });
+    const prefs = [...new Set(g.cities.map((c) => Object.keys(PREF_KEY).find((x) => c.startsWith(x))))];
+    log(`condo：${basename(dir)} を起動（${prefs.join("・")}、残り ${g.cities.length - Object.keys(g.finished).length}市区町村）`);
+    spawn(process.execPath, [join(ROOT, "ops/run.mjs"), "fetch", "condo", `--run=${basename(dir)}`], { cwd: ROOT, detached: true, stdio: "ignore", windowsHide: true }).unref();
+  });
 }
 
 // ---------- 反映 ----------
@@ -447,6 +511,8 @@ try {
       if (due || unfinishedCondo) fetchSource(k);
     }
     log("自動実行を終了。点検待ちは node ops/run.mjs status で確認");
+  } else if (cmd === "split-condo") {
+    splitCondo(Number(pos[0] ?? 3));
   } else if (cmd === "import") {
     if (pos.length < 2) throw new Error("使い方：import <取得元> <ファイル>");
     enqueue(pos[0], join(ROOT, pos[1]), stampOf()) ?? log("点検待ちに入れるものはなかった");
