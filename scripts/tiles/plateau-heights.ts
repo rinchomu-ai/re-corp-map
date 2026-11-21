@@ -6,7 +6,7 @@
  *   を Indigo 社がベクトルタイルにしたもの（https://github.com/indigo-lab/plateau-tokyo23ku-building-mvt-2020）。ライセンス CC BY 4.0
  * - 割り当て方: OSM 建物の代表点（外周の重心）を含む PLATEAU の建物の高さ。含む建物がなければ割り当てない（推測しない）
  * - 取得したタイルは data/ingest/plateau/tiles/ に保存し、2回目以降は再取得しない
- * 出力: public/data/plateau/<area>.json  { heights: { cid: 高さ(m) }, in3d: [区の3Dモデルで描く cid] }
+ * 出力: public/data/plateau/<area>.json  { heights: { cid: 高さ(m) } }
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { open } from "node:fs/promises";
@@ -41,8 +41,6 @@ const toLat = (y: number, z: number) => (Math.atan(Math.sinh(Math.PI * (1 - (2 *
 type Ring = [number, number][];
 interface PBldg {
   h: number;
-  /** その区の建物か（建物IDの先頭が区のコード）。区の3Dモデル（LOD2）で描く建物 */
-  inArea: boolean;
   rings: Ring[];
   box: [number, number, number, number];
 }
@@ -77,7 +75,7 @@ for (let x = tileX(minLon, PZ); x <= tileX(maxLon, PZ); x++)
       for (const [lo, la] of rings[0] ?? []) {
         a = Math.min(a, lo); b = Math.min(b, la); c = Math.max(c, lo); d = Math.max(d, la);
       }
-      plateau.push({ h, inArea: String(f.properties["建物ID"] ?? "").startsWith(`${area.code}-`), rings, box: [a, b, c, d] });
+      plateau.push({ h, rings, box: [a, b, c, d] });
     }
   }
 console.log(`PLATEAU: ${plateau.length} 棟（新たに取得したタイル ${fetched} 枚）`);
@@ -125,43 +123,7 @@ const source: Source = {
 const pm = new PMTiles(source);
 const OZ = 14;
 const heights: Record<string, number> = {};
-/**
- * 区の3Dモデル（2025年度 LOD2）の区画ごとの、そこで描かれる OSM の建物（区画の URI → cid の一覧）。
- * scripts/tiles/plateau-centroids.py が書き出した、区画ごとの建物の代表点が OSM の建物の内側にあれば、その区画で描かれるとする
- * （地図では、その区画の3Dモデルが届いてから OSM の箱を消す）
- */
-const in3dTiles: Record<string, string[]> = {};
-let in3dCount = 0;
-const centroidFile = join(ROOT, "..", "re-corp-map-work", "plateau", areaKey, "centroids.json");
-const cGrid = new Map<string, { lo: number; la: number; t: number }[]>();
-const tileUris: string[] = [];
-if (existsSync(centroidFile)) {
-  const cs = JSON.parse(readFileSync(centroidFile, "utf8")) as Record<string, [number, number][]>;
-  for (const [uri, pts] of Object.entries(cs)) {
-    const t = tileUris.push(uri) - 1;
-    for (const [lo, la] of pts) {
-      const k = `${Math.floor(lo / CELL)},${Math.floor(la / CELL)}`;
-      const v = cGrid.get(k);
-      if (v) v.push({ lo, la, t });
-      else cGrid.set(k, [{ lo, la, t }]);
-    }
-  }
-} else console.warn(`区画ごとの建物の代表点がありません（${centroidFile}）。先に scripts/tiles/plateau-centroids.py を実行してください`);
-/** OSM の建物（外周）の内側にある3Dモデルの建物が、いちばん多く入っている区画 */
-function tileOf(ring: Ring): number | null {
-  let a = Infinity, b = Infinity, c = -Infinity, d = -Infinity;
-  for (const [lo, la] of ring) {
-    a = Math.min(a, lo); b = Math.min(b, la); c = Math.max(c, lo); d = Math.max(d, la);
-  }
-  const count = new Map<number, number>();
-  for (let gx = Math.floor(a / CELL); gx <= Math.floor(c / CELL); gx++)
-    for (let gy = Math.floor(b / CELL); gy <= Math.floor(d / CELL); gy++)
-      for (const p of cGrid.get(`${gx},${gy}`) ?? [])
-        if (p.lo >= a && p.lo <= c && p.la >= b && p.la <= d && inRing(p.lo, p.la, ring)) count.set(p.t, (count.get(p.t) ?? 0) + 1);
-  let best: number | null = null;
-  for (const [t, n] of count) if (best === null || n > count.get(best)!) best = t;
-  return best;
-}
+
 let osmCount = 0;
 const seen = new Set<string>();
 for (let x = tileX(minLon, OZ); x <= tileX(maxLon, OZ); x++)
@@ -191,13 +153,6 @@ for (let x = tileX(minLon, OZ); x <= tileX(maxLon, OZ); x++)
       osmCount++;
       const pb = buildingAt(lo, la);
       if (pb) heights[cid] = Math.round(pb.h * 10) / 10;
-      if (cGrid.size) {
-        const t = tileOf(ring.map((p) => [toLon(x + p.x / L.extent, OZ), toLat(y + p.y / L.extent, OZ)] as [number, number]));
-        if (t !== null) {
-          (in3dTiles[tileUris[t]] ??= []).push(cid);
-          in3dCount++;
-        }
-      }
     }
   }
 await fh.close();
@@ -213,8 +168,6 @@ writeFileSync(
     license: "CC BY 4.0",
     created_at: new Date().toISOString().slice(0, 10),
     heights,
-    // 区の3Dモデル（本物の形）の区画ごとに、そこで描く建物。地図では区画が届いたらこれらの箱を消す
-    in3dTiles,
   }) + "\n",
 );
-console.log(`OSM 建物 ${osmCount} 棟のうち ${Object.keys(heights).length} 棟に実測の高さを割り当て、うち ${in3dCount} 棟は${area.name}の3Dモデル（${Object.keys(in3dTiles).length} 区画）で描く`);
+console.log(`OSM 建物 ${osmCount} 棟のうち ${Object.keys(heights).length} 棟に実測の高さを割り当て`);

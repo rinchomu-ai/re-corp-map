@@ -35,7 +35,6 @@ import { useViewModel } from "./viewModel";
 import { AddressText } from "./components/Address";
 import { heightText } from "./components/info";
 import { measuredHeightOf, PLATEAU_ATTRIBUTION } from "./domain/plateau";
-import { PLATEAU_3D_ATTRIBUTION } from "./map/plateau3d";
 import { MatchList } from "./components/MatchList";
 import { isListMode, matchRows, sortRows, type MatchRow } from "./domain/matchList";
 
@@ -360,7 +359,7 @@ export default function App() {
           hidePoiLabels={isDemo}
           autoLocate
           fly={fly}
-          extraAttribution={`建物形状: © OpenStreetMap contributors (ODbL) | ${PLATEAU_ATTRIBUTION} | ${PLATEAU_3D_ATTRIBUTION}`}
+          extraAttribution={`建物形状: © OpenStreetMap contributors (ODbL) | ${PLATEAU_ATTRIBUTION}`}
           onSelect={selectFid}
           onReady={() => setMapReady(true)}
           nationalTilesUrl={NATIONAL_TILES_URL}

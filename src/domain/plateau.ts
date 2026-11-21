@@ -15,8 +15,6 @@ export const PLATEAU_ATTRIBUTION = "高さ: PLATEAU（国交省, CC BY 4.0）";
 
 const heights = new Map<string, number>();
 const requested = new Map<string, Promise<Map<string, number>>>();
-/** 地域ごとの「区の3Dモデルの区画（URI）→ そこで描く建物（cid）」 */
-const in3dByArea = new Map<string, Promise<Record<string, string[]>>>();
 const listeners = new Set<() => void>();
 
 /** 範囲 [西, 南, 東, 北] に重なる地域のうち、まだ読んでいないものを読み込む。読み込めた地域の分（cid → 高さ）を返す */
@@ -29,24 +27,16 @@ export function loadMeasuredHeightsIn(view: [number, number, number, number]): P
     const p = fetch(`${import.meta.env.BASE_URL}data/plateau/${a.key}.json`)
       .then((r) => (r.ok ? r.json() : { heights: {} }))
       .catch(() => ({ heights: {} }))
-      .then((f: { heights?: Record<string, number>; in3dTiles?: Record<string, string[]> }) => {
-        resolveIn3d(f.in3dTiles ?? {});
+      .then((f: { heights?: Record<string, number> }) => {
         const m = new Map(Object.entries(f.heights ?? {}));
         for (const [cid, h] of m) heights.set(cid, h);
         listeners.forEach((l) => l());
         return m;
       });
-    let resolveIn3d: (v: Record<string, string[]>) => void = () => {};
-    in3dByArea.set(a.key, new Promise((r) => (resolveIn3d = r)));
     requested.set(a.key, p);
     out.push(p);
   }
   return out;
-}
-
-/** 地域（キー）の「区の3Dモデルの区画（URI、例 data/data72.b3dm）→ そこで描く建物（cid）」。その地域のファイルを読み始めていなければ空 */
-export function in3dTiles(key: string): Promise<Record<string, string[]>> {
-  return in3dByArea.get(key) ?? Promise.resolve({});
 }
 
 export function measuredHeightOf(cid: string | null | undefined): number | null {
