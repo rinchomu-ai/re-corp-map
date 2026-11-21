@@ -19,12 +19,12 @@ const ROOT = join(import.meta.dirname, "../..");
 const UA = `${process.env.INGEST_USER_AGENT ?? "re-corp-map-ingest/0.1"} (low-volume infobox read)`;
 const TILES = process.env.NATIONAL_TILES_FILE ?? join(ROOT, "../re-corp-map-work/out/japan-buildings.pmtiles");
 const limit = Number(process.argv.find((a) => a.startsWith("--limit="))?.split("=")[1] ?? 0);
-const TEMPLATES = ["博物館", "Infobox 図書館", "体育館", "動物園", "水族館", "公園", "ホール概要", "野球場情報ボックス", "日本の学校", "病院", "Infobox 日本の学校", "Infobox 病院"];
-const TEMPLATE_RE = /\{\{\s*(博物館|Infobox 図書館|図書館|体育館|動物園|水族館|公園|ホール概要|野球場情報ボックス|日本の学校|Infobox 日本の学校|病院|Infobox 病院)\s*[|\n]/;
+const TEMPLATES = ["博物館", "Infobox 図書館", "体育館", "動物園", "水族館", "公園", "ホール概要", "野球場情報ボックス", "日本の学校", "病院", "Infobox 日本の学校", "Infobox 病院", "道の駅", "Infobox 道の駅", "日本の大学", "Infobox 日本の大学", "大学", "空港", "Infobox 空港"];
+const TEMPLATE_RE = /\{\{\s*(博物館|Infobox 図書館|図書館|体育館|動物園|水族館|公園|ホール概要|野球場情報ボックス|日本の学校|Infobox 日本の学校|病院|Infobox 病院|道の駅|Infobox 道の駅|日本の大学|Infobox 日本の大学|大学|空港|Infobox 空港)\s*[|\n]/;
 const FIELDS: { re: RegExp; role: string; label: string }[] = [
   { re: /^(設置者|設置主体|設置|開設者|開設主体)$/, role: "other", label: "設置者" },
   { re: /^(所有者|所有|所有主体)$/, role: "owner", label: "所有者" },
-  { re: /^(運営|運営者|運営主体|運営団体|管理|管理者|管理運営|管理運営者|指定管理者|運営管理)$/, role: "operator", label: "運営・管理" },
+  { re: /^(運営|運営者|運営主体|運営団体|管理|管理者|管理運営|管理運営者|指定管理者|運営管理|管理・運営|運営会社)$/, role: "operator", label: "運営・管理" },
   { re: /^施工(者|会社)?$/, role: "general_contractor", label: "施工" },
 ];
 const KIND_ONLY = /^((公益|一般)?(財団|社団)法人|(地方)?独立行政法人|国立研究開発法人|株式会社|有限会社|学校法人|社会福祉法人|特定非営利活動法人|NPO法人)$/;

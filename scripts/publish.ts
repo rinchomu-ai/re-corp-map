@@ -182,9 +182,15 @@ const jwAll = [
   // 国土数値情報（学校・市区町村役場等及び公的集会施設。CC BY 4.0。scripts/public-facilities/ksj-to-map.ts）：設置者
   ...read<{ buildings: JwBuilding[] }>("data/public-facilities/ksj-buildings.json", { buildings: [] }).buildings,
 ];
+// 公共施設（自治体の一覧・ウィキペディアの施設記事・Wikidata の施設）で地図の建物を特定できなかったものは、
+// 記事の座標や住所から付けた位置に「ピン」として出す（建物の形には結び付けない。2026-11-21 ユーザー指示）
+const PUBLIC_FACILITY = /公共施設の公表資料|施設記事の情報欄|Wikidata の施設項目/;
 for (const b of jwAll) {
-  if (!b.osm_cid || b.review_flags.some((f) => /一致しない|建物の外/.test(f))) continue;
-  const cid = b.osm_cid;
+  const badBuilding = !b.osm_cid || b.review_flags.some((f) => /一致しない|建物の外/.test(f));
+  const asPin = badBuilding && b.lng != null && b.lat != null && b.review_flags.some((f) => PUBLIC_FACILITY.test(f));
+  if (badBuilding && !asPin) continue;
+  if (asPin) b.review_flags = [...b.review_flags.filter((f) => !/一致しない|建物の外|建物がない|特定できず/.test(f)), "地図の建物は特定できず、記事の座標・住所の位置にピンで表示"];
+  const cid = asPin ? `pt:${b.lng!.toFixed(5)},${b.lat!.toFixed(5)}` : b.osm_cid!;
   const lc = localCentroid.get(cid);
   const h = (hints[cid] ??= { building_label: b.title.replace(/\s*\(.*\)$/, ""), wikidata_item: b.wikidata_item ?? "", lng: lc?.[0] ?? b.lng, lat: lc?.[1] ?? b.lat, items: [] });
   const items = h.items as { key: string; company_wikidata: string; flags: string[]; reference_urls: string[]; source: string }[];
