@@ -914,6 +914,16 @@ async function match(works) {
     for (const [key, list] of Object.entries(JSON.parse(readFileSync(NAME_INDEX, "utf8")))) { const x = nk(norm(key)); if (x.length >= 2) for (const e of list) put({ cid: e.cid, lng: e.lng, lat: e.lat, name: null, key, n: [x] }); }
     console.error("建物名索引", NAME_INDEX, "建物", seen.size);
   } else console.error("建物名索引が見つからない（関東の行だけで照合）", NAME_INDEX);
+  // 2026-11-21: 名前のない建物でも、中にある施設（病院・ホテル・店など）の名前で探せるようにする（data/ingest/osm/poi-names.json）
+  const poiName = {};
+  try {
+    for (const [cid, b] of Object.entries(JSON.parse(readFileSync(join(ROOT, "data/ingest/osm/poi-names.json"), "utf8")).buildings)) {
+      const ns = (b.pois ?? []).map(([nm]) => nk(norm(nm))).filter((x) => x.length >= 4);
+      if (!ns.length) continue;
+      poiName[cid] = b.pois[0][0];
+      put({ cid, lng: b.lng, lat: b.lat, name: null, key: b.pois[0][0], n: ns, poi: true });
+    }
+  } catch {}
   try { for (const [cid, b] of Object.entries(JSON.parse(readFileSync(join(ROOT, "data/ingest/hints-full.json"), "utf8")).buildings)) if (b.building_label) hintsLabel[cid] = b.building_label; } catch {}
   const nearby = (ll, m) => { const out = []; const d = Math.ceil(m / 2000) + 1; const [cy, cx] = cell(ll[0], ll[1]).split("_").map(Number); for (let i = -d; i <= d; i++) for (let j = -d; j <= d; j++) for (const r of grid.get(`${cy + i}_${cx + j}`) ?? []) if (dist([r.lng, r.lat], ll) <= m) out.push(r); return out; };
   // 建物の都道府県（関東の行は既知。索引だけの建物は国土地理院の逆ジオコーダで調べる）
@@ -1011,6 +1021,8 @@ async function match(works) {
           const fl = Number(String(it.scale).normalize("NFKC").match(/(?:地上|B\d+-)?(\d+)\s*(?:階|F)/)?.[1]) || null;
           const lv = fl ? near.filter((r) => r.levels && Math.abs(r.levels - fl) <= 1) : [];
           if (lv.length === 1) { cands = lv; how = "near-memo"; }
+          // 2026-11-21: 階数で決まらなくても、番地の位置から30m以内に建物が1棟だけならその建物（未確認）
+          else { const n30 = near.filter((r) => dist([r.lng, r.lat], g.ll) <= 30); if (n30.length === 1) { cands = n30; how = "near-memo"; } }
         }
       }
       if (!cands.length) pc[k][it.pref].地図になし++;

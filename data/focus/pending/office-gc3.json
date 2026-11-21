@@ -113,6 +113,24 @@
   ],
   "unknown": []
  },
+ "way/678664661": {
+  "name": "ホームセンターコーナン西橋本店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "東亜建設工業",
+    "source_url": "https://www.toa-const.co.jp/works/domestic_detail/list033.html",
+    "note": "未確認・名前の一部一致／ホームセンターコーナン西橋本店／竣工2005年／新築（ページに工事種別の明記なし）／設計:（有）南海総合設計"
+   },
+   {
+    "role": "developer",
+    "company": "コーナン商事",
+    "source_url": "https://www.toa-const.co.jp/works/domestic_detail/list033.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／ホームセンターコーナン西橋本店／竣工2005年／新築（ページに工事種別の明記なし）／設計:（有）南海総合設計"
+   }
+  ],
+  "unknown": []
+ },
  "way/298242011": {
   "name": "医療法人社団慈生会松山城東病院",
   "relations": [
@@ -653,6 +671,24 @@
   ],
   "unknown": []
  },
+ "way/608454830": {
+  "name": "埼玉成恵会病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "淺沼組",
+    "source_url": "https://www.asanuma.co.jp/seko/119.html",
+    "note": "埼玉成恵会病院／竣工2013年／新築（ページに工事種別の明記なし）／規模:S造、地上5階、延約5,700㎡"
+   },
+   {
+    "role": "developer",
+    "company": "医療法人埼玉成恵会病院",
+    "source_url": "https://www.asanuma.co.jp/seko/119.html",
+    "note": "建築主（発注者）／埼玉成恵会病院／竣工2013年／新築（ページに工事種別の明記なし）／規模:S造、地上5階、延約5,700㎡"
+   }
+  ],
+  "unknown": []
+ },
  "way/396377325": {
   "name": "高齢者ケアセンター甲南",
   "relations": [
@@ -844,6 +880,12 @@
    }
   ],
   "unknown": []
+ },
+ "way/1096931351": {
+  "name": "登戸SCリニューアル改装",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・所在地と階数だけ一致で未確定] 鉄建建設の実績「登戸SCリニューアル改装工事」（https://www.tekken.co.jp/works/001402.html）の所在地の70m以内にある、階数の合う建物。施工:鉄建建設 発注:ジェイアール東日本都市開発。"
  },
  "way/654847815": {
   "name": "エスリード摂津市千里丘東1丁目",
@@ -1043,6 +1085,12 @@
   ],
   "unknown": []
  },
+ "way/486631493": {
+  "name": "湯の川プリンスホテル渚亭増改修",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 鉄建建設の実績「湯の川プリンスホテル渚亭増改修工事」（https://www.tekken.co.jp/works/000623.html）。施工:鉄建建設 発注:サンプリンス。"
+ },
  "way/297893299": {
   "name": "ホテルルートイン 羽衣駅前",
   "relations": [
@@ -1116,6 +1164,30 @@
   "unknown": [],
   "memo": "[ゼネコン実績・名前の一部一致で未確定] 京王建設横浜の実績「相鉄フレッサイン東京田町改修工事」（https://www.keio-yokohama.co.jp/works/428）。施工:京王建設横浜 発注:相鉄ホテル開発。"
  },
+ "way/636536302": {
+  "name": "ホテルルートイン東広島西条駅前",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鉄建建設",
+    "source_url": "https://www.tekken.co.jp/works/000626.html",
+    "note": "ホテルルートイン東広島西条駅前／竣工2017年03月／新築（ページに工事種別の明記なし）／設計:株式会社釣谷建築事務所／規模:所在地"
+   },
+   {
+    "role": "designer",
+    "company": "釣谷建築事務所",
+    "source_url": "https://www.tekken.co.jp/works/000626.html",
+    "note": "設計／ホテルルートイン東広島西条駅前／竣工2017年03月／新築（ページに工事種別の明記なし）／設計:株式会社釣谷建築事務所／規模:所在地"
+   },
+   {
+    "role": "developer",
+    "company": "ルートインジャパン",
+    "source_url": "https://www.tekken.co.jp/works/000626.html",
+    "note": "建築主（発注者）／ホテルルートイン東広島西条駅前／竣工2017年03月／新築（ページに工事種別の明記なし）／設計:株式会社釣谷建築事務所／規模:所在地"
+   }
+  ],
+  "unknown": []
+ },
  "way/1079039038": {
   "name": "ザ・レジデンス廿日市駅前",
   "relations": [
@@ -1136,6 +1208,24 @@
     "company": "マリモ・三菱地所レジデンス",
     "source_url": "https://www.tekken.co.jp/works/000583.html",
     "note": "建築主（発注者）／ザ・レジデンス廿日市駅前／竣工2017年02月／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:株式会社マリモ／規模:所在地"
+   }
+  ],
+  "unknown": []
+ },
+ "way/196824538": {
+  "name": "ホテルルートイン",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鉄建建設",
+    "source_url": "https://www.tekken.co.jp/works/000625.html",
+    "note": "未確認・名前の一部一致／ホテルルートイン鯖江／竣工2016年11月／新築（ページに工事種別の明記なし）／設計:株式会社釣谷建築事務所／規模:所在地"
+   },
+   {
+    "role": "developer",
+    "company": "ルートインジャパン",
+    "source_url": "https://www.tekken.co.jp/works/000625.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／ホテルルートイン鯖江／竣工2016年11月／新築（ページに工事種別の明記なし）／設計:株式会社釣谷建築事務所／規模:所在地"
    }
   ],
   "unknown": []
@@ -1226,6 +1316,30 @@
     "company": "ダイセイ",
     "source_url": "https://www.tekken.co.jp/works/000657.html",
     "note": "建築主（発注者）／リハビリホームグランダあざみ野／竣工2015年08月／新築（ページに工事種別の明記なし）／設計:株式会社 アル．パートナーズ建築設計／規模:所在地"
+   }
+  ],
+  "unknown": []
+ },
+ "way/584430206": {
+  "name": "ホテルルートイン石巻中央",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鉄建建設",
+    "source_url": "https://www.tekken.co.jp/works/000632.html",
+    "note": "ホテルルートイン石巻中央／竣工2015年03月／新築（ページに工事種別の明記なし）／設計:株式会社 Masaki設計事務所／規模:所在地"
+   },
+   {
+    "role": "designer",
+    "company": "Masaki設計事務所",
+    "source_url": "https://www.tekken.co.jp/works/000632.html",
+    "note": "設計／ホテルルートイン石巻中央／竣工2015年03月／新築（ページに工事種別の明記なし）／設計:株式会社 Masaki設計事務所／規模:所在地"
+   },
+   {
+    "role": "developer",
+    "company": "ルートインジャパン",
+    "source_url": "https://www.tekken.co.jp/works/000632.html",
+    "note": "建築主（発注者）／ホテルルートイン石巻中央／竣工2015年03月／新築（ページに工事種別の明記なし）／設計:株式会社 Masaki設計事務所／規模:所在地"
    }
   ],
   "unknown": []
@@ -1434,6 +1548,48 @@
   ],
   "unknown": []
  },
+ "way/94056807": {
+  "name": "JR東日本横浜支社が入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鉄建建設",
+    "source_url": "https://www.tekken.co.jp/works/000507.html",
+    "note": "未確認・名前の一部一致／ＪＲ東日本横浜支社ビル／竣工2000年08月／新築（ページに工事種別の明記なし）／設計:東日本旅客鉄道株式会社 東京工事事務所／規模:所在地"
+   },
+   {
+    "role": "developer",
+    "company": "東日本旅客鉄道",
+    "source_url": "https://www.tekken.co.jp/works/000507.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／ＪＲ東日本横浜支社ビル／竣工2000年08月／新築（ページに工事種別の明記なし）／設計:東日本旅客鉄道株式会社 東京工事事務所／規模:所在地"
+   },
+   {
+    "role": "developer",
+    "company": "東京工事事務所",
+    "source_url": "https://www.tekken.co.jp/works/000507.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／ＪＲ東日本横浜支社ビル／竣工2000年08月／新築（ページに工事種別の明記なし）／設計:東日本旅客鉄道株式会社 東京工事事務所／規模:所在地"
+   }
+  ],
+  "unknown": []
+ },
+ "way/275619239": {
+  "name": "高松北警察署庁舎",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鉄建建設",
+    "source_url": "https://www.tekken.co.jp/works/000703.html",
+    "note": "未確認・名前の一部一致／高松北警察署庁舎／竣工2000年03月／新築（ページに工事種別の明記なし）／設計:株式会社内藤建築事務所／規模:所在地"
+   },
+   {
+    "role": "developer",
+    "company": "香川県",
+    "source_url": "https://www.tekken.co.jp/works/000703.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／高松北警察署庁舎／竣工2000年03月／新築（ページに工事種別の明記なし）／設計:株式会社内藤建築事務所／規模:所在地"
+   }
+  ],
+  "unknown": []
+ },
  "way/199768172": {
   "name": "JRセントラルタワーズ",
   "relations": [
@@ -1568,6 +1724,24 @@
  },
  "way/143820280": {
   "name": "御茶ノ水",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "前田建設工業",
+    "source_url": "https://www.maeda.co.jp/works/2021/01/01/5340.html",
+    "note": "未確認・名前の一部一致／（仮称）御茶ノ水計画／竣工2021／新築（ページに工事種別の明記なし）／規模:施設用途"
+   },
+   {
+    "role": "developer",
+    "company": "住友不動産",
+    "source_url": "https://www.maeda.co.jp/works/2021/01/01/5340.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／（仮称）御茶ノ水計画／竣工2021／新築（ページに工事種別の明記なし）／規模:施設用途"
+   }
+  ],
+  "unknown": []
+ },
+ "way/172011312": {
+  "name": "御茶ノ水計画",
   "relations": [
    {
     "role": "general_contractor",
@@ -1818,6 +1992,12 @@
   ],
   "unknown": []
  },
+ "way/1309183341": {
+  "name": "大阪高地簡裁庁舎本館耐震改修2期工事",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・所在地と階数だけ一致で未確定] 飛島建設の実績「大阪高地簡裁庁舎本館耐震改修2期工事（大阪府）」（https://www.tobishima.co.jp/result/detail/20241203085757.html）の所在地の70m以内にある、階数の合う建物。施工:飛島建設 発注:最高裁判所事務総局経理局。"
+ },
  "way/153156144": {
   "name": "CIRCLES西新宿",
   "relations": [
@@ -1865,6 +2045,12 @@
    }
   ],
   "unknown": []
+ },
+ "way/1343384002": {
+  "name": "レクサス横浜戸塚(改装工事)",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・改装工事] 飛島建設が改装工事を担当（レクサス横浜戸塚（改装工事）(神奈川県)、https://www.tobishima.co.jp/result/detail/20211210141017.html）。新築の施工会社ではない。発注:トヨタカローラ神奈川。"
  },
  "way/886600525": {
   "name": "姫路医療専門学校",
@@ -2130,6 +2316,12 @@
   ],
   "unknown": []
  },
+ "way/942521337": {
+  "name": "アトラス麻布台",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・所在地と階数だけ一致で未確定] 飛島建設の実績「アトラス麻布台(東京都)」（https://www.tobishima.co.jp/result/detail/20260514105806.html）の所在地の70m以内にある、階数の合う建物。施工:飛島建設 発注:飯倉三生マンション建替組合。"
+ },
  "way/935449958": {
   "name": "ソライエアイル練馬北町",
   "relations": [
@@ -2261,6 +2453,30 @@
   "relations": [],
   "unknown": [],
   "memo": "[ゼネコン実績・耐震工事] 安藤ハザマが耐震工事を担当（旧門司三井倶楽部（耐震補強）、https://www.ad-hzm.co.jp/works/japan/0476.php）。新築の施工会社ではない。発注:北九州市。"
+ },
+ "way/307876666": {
+  "name": "西鉄ホテルクルーム博多祇園 櫛田神社前",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "安藤ハザマ",
+    "source_url": "https://www.ad-hzm.co.jp/works/japan/0487.php",
+    "note": "西鉄ホテルクルーム博多祇園 櫛田神社前／竣工2023年／新築（ページに工事種別の明記なし）／安藤建設と間組の合併（2013年）前の実績は当時どちらかの社名"
+   },
+   {
+    "role": "designer",
+    "company": "安藤ハザマ",
+    "source_url": "https://www.ad-hzm.co.jp/works/japan/0487.php",
+    "note": "設計施工／西鉄ホテルクルーム博多祇園 櫛田神社前／竣工2023年／新築（ページに工事種別の明記なし）"
+   },
+   {
+    "role": "developer",
+    "company": "西鉄ホテルズ",
+    "source_url": "https://www.ad-hzm.co.jp/works/japan/0487.php",
+    "note": "建築主（発注者）／西鉄ホテルクルーム博多祇園 櫛田神社前／竣工2023年／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
  },
  "relation/18466753": {
   "name": "DPL坂戸Ⅱ",
@@ -2600,6 +2816,24 @@
     "company": "中央日本土地建物",
     "source_url": "https://www.ad-hzm.co.jp/works/japan/0313.php",
     "note": "建築主（発注者）／東急ステイ新橋／竣工2014年／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
+ },
+ "relation/8875216": {
+  "name": "総合せき損センター",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "安藤ハザマ",
+    "source_url": "https://www.ad-hzm.co.jp/works/japan/0071.php",
+    "note": "総合せき損センター／竣工2014年／新築（ページに工事種別の明記なし）／安藤建設と間組の合併（2013年）前の実績は当時どちらかの社名"
+   },
+   {
+    "role": "developer",
+    "company": "独立行政法人労働者健康福祉機構",
+    "source_url": "https://www.ad-hzm.co.jp/works/japan/0071.php",
+    "note": "建築主（発注者）／総合せき損センター／竣工2014年／新築（ページに工事種別の明記なし）"
    }
   ],
   "unknown": []
@@ -3193,6 +3427,18 @@
   ],
   "unknown": []
  },
+ "way/160362990": {
+  "name": "札幌清田整形外科病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://medical.toda.co.jp/works/index.php?id=35",
+    "note": "札幌清田整形外科病院／竣工2022／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
+ },
  "way/1201249418": {
   "name": "DPL久喜宮代",
   "relations": [
@@ -3255,6 +3501,18 @@
     "company": "戸田建設",
     "source_url": "https://medical.toda.co.jp/works/index.php?id=42",
     "note": "仙台総合放射線クリニック／竣工2020／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/899693744": {
+  "name": "腎健クリニック",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://medical.toda.co.jp/works/index.php?id=189",
+    "note": "腎健クリニック／竣工2020／新築（ページに工事種別の明記なし）"
    }
   ],
   "unknown": []
@@ -3391,6 +3649,30 @@
   ],
   "unknown": []
  },
+ "way/1126131931": {
+  "name": "鳴門山上病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://medical.toda.co.jp/works/index.php?id=448",
+    "note": "未確認・名前の一部一致／鳴門山上病院／竣工2018／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/439433685": {
+  "name": "東海眼科",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://medical.toda.co.jp/works/index.php?id=356",
+    "note": "東海眼科／竣工2018／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
+ },
  "way/674891066": {
   "name": "大阪陽子線クリニック",
   "relations": [
@@ -3471,6 +3753,18 @@
     "company": "三菱地所",
     "source_url": "https://www.toda.co.jp/works/hoshinoya-tokyo.html",
     "note": "建築主（発注者）／大手町フィナンシャルシティ宿泊施設棟　（星のや東京）／竣工2016年／新築（ページに工事種別の明記なし）／規模:地上RC造 一部S造（免震） 地下SRC造 地上18階 地下3階 棟屋1階 延床面積約13,900㎡"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1567198858": {
+  "name": "名城病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://medical.toda.co.jp/works/index.php?id=549",
+    "note": "名城病院／竣工2015／新築（ページに工事種別の明記なし）"
    }
   ],
   "unknown": []
@@ -3625,6 +3919,18 @@
   ],
   "unknown": []
  },
+ "way/769375729": {
+  "name": "国立病院機構岩国医療センター",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://medical.toda.co.jp/works/index.php?id=439",
+    "note": "岩国医療センター／竣工2013／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
+ },
  "way/625071406": {
   "name": "多治見市民病院",
   "relations": [
@@ -3763,6 +4069,24 @@
   ],
   "unknown": []
  },
+ "way/428095296": {
+  "name": "くまもと森都心プラザ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://www.toda.co.jp/works/kumamoto-moritoshin.html",
+    "note": "未確認・名前の一部一致／くまもと森都心／竣工2012年／新築工事／規模:新築 RC造、S造 36/1 延52,474㎡"
+   },
+   {
+    "role": "developer",
+    "company": "熊本市",
+    "source_url": "https://www.toda.co.jp/works/kumamoto-moritoshin.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／くまもと森都心／竣工2012年／新築工事／規模:新築 RC造、S造 36/1 延52,474㎡"
+   }
+  ],
+  "unknown": []
+ },
  "way/295953117": {
   "name": "23号館",
   "relations": [
@@ -3795,6 +4119,18 @@
     "company": "問屋町西部南街区市街地再開発組合",
     "source_url": "https://www.toda.co.jp/works/gifu-sky-wing.html",
     "note": "未確認・名前の一部一致／建築主（発注者）／岐阜スカイウイング／竣工2012年／新築工事／規模:新築 ＲＣ 37/2 延55,415㎡"
+   }
+  ],
+  "unknown": []
+ },
+ "way/478846293": {
+  "name": "大阪府済生会野江病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://medical.toda.co.jp/works/index.php?id=364",
+    "note": "未確認・名前の一部一致／大阪府済生会野江病院／竣工2011／新築（ページに工事種別の明記なし）"
    }
   ],
   "unknown": []
@@ -3879,6 +4215,18 @@
     "company": "平林金吾",
     "source_url": "https://www.taisei.co.jp/works/10034.html",
     "note": "設計／名古屋市庁舎／竣工1933年／新築（ページに工事種別の明記なし）／設計:平林金吾"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1305662982": {
+  "name": "聖霊病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://medical.toda.co.jp/works/index.php?id=339",
+    "note": "聖霊病院／竣工2009／新築（ページに工事種別の明記なし）"
    }
   ],
   "unknown": []
@@ -3969,6 +4317,24 @@
     "company": "住友不動産",
     "source_url": "https://www.toda.co.jp/works/city-tower-sapporo-odori.html",
     "note": "建築主（発注者）／シティタワー札幌大通／竣工2007年／新築工事／規模:新築 RC造 41/1 延27,849㎡"
+   }
+  ],
+  "unknown": []
+ },
+ "way/290147164": {
+  "name": "徳島駅前名店街ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://www.toda.co.jp/works/tokushima-station-shopping-arcade-building.html",
+    "note": "未確認・名前の一部一致／徳島駅前名店街ビル／竣工2006年／新築工事／規模:新築 SRC造 11/1 延8,058㎡"
+   },
+   {
+    "role": "developer",
+    "company": "猪之津興業",
+    "source_url": "https://www.toda.co.jp/works/tokushima-station-shopping-arcade-building.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／徳島駅前名店街ビル／竣工2006年／新築工事／規模:新築 SRC造 11/1 延8,058㎡"
    }
   ],
   "unknown": []
@@ -4143,6 +4509,24 @@
     "company": "京成電鉄",
     "source_url": "https://www.toda.co.jp/works/keisei-hotel-miramare.html",
     "note": "建築主（発注者）／京成ホテルミラマーレ／竣工2002年／新築工事／JV（構成社はページに記載なし）／設計:戸田建設株式会社／規模:新築 S造 16/2 延31,932㎡ （JV）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/884185098": {
+  "name": "トーハン上尾センター",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://www.toda.co.jp/works/tohan-ageo-center.html",
+    "note": "未確認・名前の一部一致／トーハン上尾センター／竣工2001年／新築工事／規模:新築 SRC造 3/0 延38,016㎡"
+   },
+   {
+    "role": "developer",
+    "company": "トーハン",
+    "source_url": "https://www.toda.co.jp/works/tohan-ageo-center.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／トーハン上尾センター／竣工2001年／新築工事／規模:新築 SRC造 3/0 延38,016㎡"
    }
   ],
   "unknown": []
@@ -5797,6 +6181,36 @@
   ],
   "unknown": []
  },
+ "way/775568881": {
+  "name": "三井ガーデンホテル札幌ウエスト",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "アルソシア建設",
+    "source_url": "https://www.arsocia.co.jp/works/2020/02190952/",
+    "note": "三井ガーデンホテル札幌ウエスト／竣工2019年11月／新築（ページに工事種別の明記なし）／設計:設計：当社、監理：株式会社久米設計／規模:S造、地下1階、地上13階／旧社名 三井住友建設の実績"
+   },
+   {
+    "role": "designer",
+    "company": "アルソシア建設",
+    "source_url": "https://www.arsocia.co.jp/works/2020/02190952/",
+    "note": "設計（施工会社自身）／三井ガーデンホテル札幌ウエスト／竣工2019年11月／新築（ページに工事種別の明記なし）／設計:設計：当社、監理：株式会社久米設計／規模:S造、地下1階、地上13階"
+   },
+   {
+    "role": "designer",
+    "company": "久米設計",
+    "source_url": "https://www.arsocia.co.jp/works/2020/02190952/",
+    "note": "設計／三井ガーデンホテル札幌ウエスト／竣工2019年11月／新築（ページに工事種別の明記なし）／設計:設計：当社、監理：株式会社久米設計／規模:S造、地下1階、地上13階"
+   },
+   {
+    "role": "developer",
+    "company": "三井不動産",
+    "source_url": "https://www.arsocia.co.jp/works/2020/02190952/",
+    "note": "建築主（発注者）／三井ガーデンホテル札幌ウエスト／竣工2019年11月／新築（ページに工事種別の明記なし）／設計:設計：当社、監理：株式会社久米設計／規模:S造、地下1階、地上13階"
+   }
+  ],
+  "unknown": []
+ },
  "way/203864964": {
   "name": "カンデオホテルズ大宮",
   "relations": [
@@ -6301,6 +6715,30 @@
   ],
   "unknown": []
  },
+ "way/148781438": {
+  "name": "泉屋博古館東京",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "アルソシア建設",
+    "source_url": "https://www.arsocia.co.jp/works/2021/11221114/",
+    "note": "泉屋博古館東京／竣工2021年05月／新築（ページに工事種別の明記なし）／設計:株式会社日建設計／規模:RC造、S造、地上1階、地下1階／旧社名 三井住友建設の実績"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://www.arsocia.co.jp/works/2021/11221114/",
+    "note": "設計／泉屋博古館東京／竣工2021年05月／新築（ページに工事種別の明記なし）／設計:株式会社日建設計／規模:RC造、S造、地上1階、地下1階"
+   },
+   {
+    "role": "developer",
+    "company": "泉屋博古館",
+    "source_url": "https://www.arsocia.co.jp/works/2021/11221114/",
+    "note": "建築主（発注者）／泉屋博古館東京／竣工2021年05月／新築（ページに工事種別の明記なし）／設計:株式会社日建設計／規模:RC造、S造、地上1階、地下1階"
+   }
+  ],
+  "unknown": []
+ },
  "way/388242447": {
   "name": "津山文化センター",
   "relations": [],
@@ -6445,6 +6883,24 @@
   ],
   "unknown": []
  },
+ "way/1530496200": {
+  "name": "SOSiLA岡山南",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://www.kumagaigumi.co.jp/works/004247.html",
+    "note": "未確認・名前の一部一致／SOSiLA岡山南／竣工2024年／新築（ページに工事種別の明記なし）／設計:株式会社熊谷組中四国一級建築士事務所／規模:S造 地上3階 延床面積：24,649㎡"
+   },
+   {
+    "role": "developer",
+    "company": "住友商事",
+    "source_url": "https://www.kumagaigumi.co.jp/works/004247.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／SOSiLA岡山南／竣工2024年／新築（ページに工事種別の明記なし）／設計:株式会社熊谷組中四国一級建築士事務所／規模:S造 地上3階 延床面積：24,649㎡"
+   }
+  ],
+  "unknown": []
+ },
  "way/134971942": {
   "name": "VORT東京八重洲",
   "relations": [
@@ -6459,6 +6915,24 @@
     "company": "八重洲一丁目開発",
     "source_url": "https://www.kumagaigumi.co.jp/works/004211.html",
     "note": "未確認・名前の一部一致／建築主（発注者）／VORT 東京八重洲 maxim／竣工2024年／新築（ページに工事種別の明記なし）／設計:株式会社東急設計コンサルタント／規模:S造 地上14階 地下1階 延床面積：5,054㎡"
+   }
+  ],
+  "unknown": []
+ },
+ "way/525097852": {
+  "name": "MEGAドン・キホーテが入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://www.kumagaigumi.co.jp/works/003887.html",
+    "note": "未確認・名前の一部一致／MEGAドン・キホーテ成増店／竣工2024年／新築（ページに工事種別の明記なし）／設計:株式会社ダイバ設計／規模:RC造 地上7階 地下3階／延床面積：33,439㎡"
+   },
+   {
+    "role": "developer",
+    "company": "ドン・キホーテ",
+    "source_url": "https://www.kumagaigumi.co.jp/works/003887.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／MEGAドン・キホーテ成増店／竣工2024年／新築（ページに工事種別の明記なし）／設計:株式会社ダイバ設計／規模:RC造 地上7階 地下3階／延床面積：33,439㎡"
    }
   ],
   "unknown": []
@@ -6771,6 +7245,54 @@
     "company": "RW川島",
     "source_url": "https://www.kumagaigumi.co.jp/works/002374.html",
     "note": "建築主（発注者）／レッドウッド川島ディストリビューションセンター／竣工2017年／新築（ページに工事種別の明記なし）／設計:株式会社熊谷組一級建築士事務所／規模:RC･S造 地上5階延床面積：39,798m²"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1474174459": {
+  "name": "JRイン札幌駅南口",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://www.kumagaigumi.co.jp/works/002346.html",
+    "note": "未確認・名前の一部一致／JRイン札幌駅南口／竣工2016年／新築（ページに工事種別の明記なし）／設計:株式会社熊谷組一級建築士事務所／規模:RC・S造 地上10階 地下1階 204室 延床面積：6,499m²"
+   },
+   {
+    "role": "developer",
+    "company": "NREG東芝不動産",
+    "source_url": "https://www.kumagaigumi.co.jp/works/002346.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／JRイン札幌駅南口／竣工2016年／新築（ページに工事種別の明記なし）／設計:株式会社熊谷組一級建築士事務所／規模:RC・S造 地上10階 地下1階 204室 延床面積：6,499m²"
+   },
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.shimz.co.jp/works/jp_com_202006_jrinn.html",
+    "note": "未確認・名前の一部一致／ＪＲイン札幌北2条／竣工2020年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:S造 B1-13F"
+   },
+   {
+    "role": "developer",
+    "company": "鉄道弘済会",
+    "source_url": "https://www.shimz.co.jp/works/jp_com_202006_jrinn.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／ＪＲイン札幌北2条／竣工2020年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:S造 B1-13F"
+   }
+  ],
+  "unknown": []
+ },
+ "way/496390669": {
+  "name": "斗南病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://www.kumagaigumi.co.jp/works/002354.html",
+    "note": "未確認・名前の一部一致／国家公務員共済組合連合会斗南病院／竣工2016年／新築（ページに工事種別の明記なし）／設計:株式会社大建設計／規模:S造／地上11階 地下1階 塔屋1階／延床面積 21,540m²"
+   },
+   {
+    "role": "developer",
+    "company": "国家公務員共済組合連合会",
+    "source_url": "https://www.kumagaigumi.co.jp/works/002354.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／国家公務員共済組合連合会斗南病院／竣工2016年／新築（ページに工事種別の明記なし）／設計:株式会社大建設計／規模:S造／地上11階 地下1階 塔屋1階／延床面積 21,540m²"
    }
   ],
   "unknown": []
@@ -7129,6 +7651,24 @@
   ],
   "unknown": []
  },
+ "way/751003473": {
+  "name": "リベラーラ仙台",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "佐藤工業",
+    "source_url": "https://www.satokogyo.co.jp/works/detail.php?id=493",
+    "note": "リベラーラ仙台／竣工平成30(2018)年12月／新築（ページに工事種別の明記なし）／規模:S"
+   },
+   {
+    "role": "developer",
+    "company": "JR東日本東北総合サービス",
+    "source_url": "https://www.satokogyo.co.jp/works/detail.php?id=493",
+    "note": "建築主（発注者）／リベラーラ仙台／竣工平成30(2018)年12月／新築（ページに工事種別の明記なし）／規模:S"
+   }
+  ],
+  "unknown": []
+ },
  "way/1183531135": {
   "name": "GLP狭山日高Ⅱ",
   "relations": [
@@ -7293,6 +7833,24 @@
     "company": "ぴあ",
     "source_url": "https://www.satokogyo.co.jp/works/detail.php?id=522",
     "note": "未確認・名前の一部一致／建築主（発注者）／ぴあアリーナMM／竣工令和2(2020)年6月／新築（ページに工事種別の明記なし）／規模:RC（一部S）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/379033020": {
+  "name": "ホテルJALシティ札幌 中島公園",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "佐藤工業",
+    "source_url": "https://www.satokogyo.co.jp/works/detail.php?id=517",
+    "note": "ホテルJALシティ札幌 中島公園／竣工令和1(2019)年8月／新築（ページに工事種別の明記なし）／規模:S"
+   },
+   {
+    "role": "developer",
+    "company": "札幌NK開発",
+    "source_url": "https://www.satokogyo.co.jp/works/detail.php?id=517",
+    "note": "建築主（発注者）／ホテルJALシティ札幌 中島公園／竣工令和1(2019)年8月／新築（ページに工事種別の明記なし）／規模:S"
    }
   ],
   "unknown": []
@@ -8593,6 +9151,24 @@
   ],
   "unknown": []
  },
+ "way/155373708": {
+  "name": "亜細亜大学（国際関係学部）・亜細亜大学（法学部）など4件が入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "東急建設",
+    "source_url": "https://www.tokyu-cnst.co.jp/works/320.html",
+    "note": "未確認・名前の一部一致／亜細亜大学５号館／竣工2013年／新築（ページに工事種別の明記なし）／設計:東急建設"
+   },
+   {
+    "role": "developer",
+    "company": "学校法人亜細亜学園",
+    "source_url": "https://www.tokyu-cnst.co.jp/works/320.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／亜細亜大学５号館／竣工2013年／新築（ページに工事種別の明記なし）／設計:東急建設"
+   }
+  ],
+  "unknown": []
+ },
  "way/1558536138": {
   "name": "亜細亜大学",
   "relations": [
@@ -8673,6 +9249,30 @@
     "company": "安井設計東急設計コンサルタント",
     "source_url": "https://www.tokyu-cnst.co.jp/works/524.html",
     "note": "設計／あべのキューズタウン／竣工2011年／新築（ページに工事種別の明記なし）／設計:安井設計 東急設計コンサルタント"
+   }
+  ],
+  "unknown": []
+ },
+ "way/831602893": {
+  "name": "小西第一病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "東急建設",
+    "source_url": "https://www.tokyu-cnst.co.jp/works/409.html",
+    "note": "小西第一病院／竣工2011年／新築（ページに工事種別の明記なし）／設計:久米設計"
+   },
+   {
+    "role": "designer",
+    "company": "久米設計",
+    "source_url": "https://www.tokyu-cnst.co.jp/works/409.html",
+    "note": "設計／小西第一病院／竣工2011年／新築（ページに工事種別の明記なし）／設計:久米設計"
+   },
+   {
+    "role": "developer",
+    "company": "医療法人小西第一病院",
+    "source_url": "https://www.tokyu-cnst.co.jp/works/409.html",
+    "note": "建築主（発注者）／小西第一病院／竣工2011年／新築（ページに工事種別の明記なし）／設計:久米設計"
    }
   ],
   "unknown": []
@@ -8997,6 +9597,24 @@
     "company": "地下鉄ビルディング",
     "source_url": "https://www.tokyu-cnst.co.jp/works/362.html",
     "note": "建築主（発注者）／AOYAMA M's TOWER／竣工2008年／新築（ページに工事種別の明記なし）／設計:日本設計"
+   }
+  ],
+  "unknown": []
+ },
+ "way/139546600": {
+  "name": "大岡山駅",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "東急建設",
+    "source_url": "https://www.tokyu-cnst.co.jp/works/419.html",
+    "note": "未確認・名前の一部一致／東急病院／竣工2007年／新築（ページに工事種別の明記なし）／設計:大建設計"
+   },
+   {
+    "role": "developer",
+    "company": "東京急行電鉄",
+    "source_url": "https://www.tokyu-cnst.co.jp/works/419.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／東急病院／竣工2007年／新築（ページに工事種別の明記なし）／設計:大建設計"
    }
   ],
   "unknown": []
@@ -9559,6 +10177,24 @@
   ],
   "unknown": []
  },
+ "way/231665521": {
+  "name": "PMO神田須田町1丁目",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_713.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／(仮称)ＰＭＯ神田須田町１丁目新築工事／竣工2023年／新築工事／設計:西松建設株式会社 関東建築支社 一級建築士事務所／規模:Ｓ造 一部 ＣＦＴ造 地上8階／／敷地面積 701.73㎡／建築面積 595.65㎡／延床面積 4,547.82㎡／"
+   },
+   {
+    "role": "developer",
+    "company": "野村不動産",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_713.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／(仮称)ＰＭＯ神田須田町１丁目新築工事／竣工2023年／新築工事／設計:西松建設株式会社 関東建築支社 一級建築士事務所／規模:Ｓ造 一部 ＣＦＴ造 地上8階／／敷地面積 701.73㎡／建築面積 595.65㎡／延床面積 4,547.82㎡／"
+   }
+  ],
+  "unknown": []
+ },
  "way/1079460335": {
   "name": "DPL流山II",
   "relations": [
@@ -9636,6 +10272,12 @@
    }
   ],
   "unknown": []
+ },
+ "way/320246511": {
+  "name": "鴨島病院増築",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・増築工事] 西松建設が増築工事を担当（（仮称）鴨島病院増築工事、https://www.nishimatsu.co.jp/ourworks/facility/medical/post_686.html）。新築の施工会社ではない。発注:ツツイ商事・医療法人徳寿会。"
  },
  "way/734351459": {
   "name": "DPL流山I",
@@ -9781,6 +10423,24 @@
   ],
   "unknown": []
  },
+ "way/967149915": {
+  "name": "末日聖徒イエス・キリスト教会 那覇集会所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/cultural/post_81.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／末日聖徒イエス・キリスト教会　那覇集会所／竣工2019年／新築（ページに工事種別の明記なし）／設計:株式会社 山田綜合設計／規模:RC造（一部SRC造・S造） 地上４階 塔屋１階／敷地面積：2,069.14㎡／建築面積：839.99㎡／延床面積：2,611.84㎡"
+   },
+   {
+    "role": "developer",
+    "company": "末日聖徒イエス・キリスト教会",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/cultural/post_81.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／末日聖徒イエス・キリスト教会　那覇集会所／竣工2019年／新築（ページに工事種別の明記なし）／設計:株式会社 山田綜合設計／規模:RC造（一部SRC造・S造） 地上４階 塔屋１階／敷地面積：2,069.14㎡／建築面積：839.99㎡／延床面積：2,611.84㎡"
+   }
+  ],
+  "unknown": []
+ },
  "way/218023541": {
   "name": "ザ・パークハウス恵比寿",
   "relations": [
@@ -9811,6 +10471,12 @@
   ],
   "unknown": []
  },
+ "way/362901617": {
+  "name": "中の坊瑞苑<br>耐震改修",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・所在地と階数だけ一致で未確定] 西松建設の実績「中の坊瑞苑<br>耐震改修工事」（https://www.nishimatsu.co.jp/ourworks/facility/hotel/post_104.html）の所在地の70m以内にある、階数の合う建物。施工:西松建設 発注:中の坊。"
+ },
  "way/545410806": {
   "name": "ブランズ横浜",
   "relations": [
@@ -9837,6 +10503,48 @@
     "company": "西松建設",
     "source_url": "https://ando-m-t.co.jp/works-history/works-history-12996/",
     "note": "設計（施工会社自身）／ブランズ横浜／新築（ページに工事種別の明記なし）／設計:東急建設㈱・西松建設㈱／石材工事会社（安藤大理石）の工事経歴に元請として記載（第三者の記録・未確認）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/966619609": {
+  "name": "東急ステイ札幌大通",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/hotel/post_97.html",
+    "note": "東急ステイ札幌大通／竣工2018年／新築（ページに工事種別の明記なし）／設計:西松建設株式会社／規模:S造 ／地上１３階 地下１階 ／延床面積：6,519.06㎡"
+   },
+   {
+    "role": "designer",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/hotel/post_97.html",
+    "note": "設計（施工会社自身）／東急ステイ札幌大通／竣工2018年／新築（ページに工事種別の明記なし）／設計:西松建設株式会社／規模:S造 ／地上１３階 地下１階 ／延床面積：6,519.06㎡"
+   },
+   {
+    "role": "developer",
+    "company": "中和石油",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/hotel/post_97.html",
+    "note": "建築主（発注者）／東急ステイ札幌大通／竣工2018年／新築（ページに工事種別の明記なし）／設計:西松建設株式会社／規模:S造 ／地上１３階 地下１階 ／延床面積：6,519.06㎡"
+   }
+  ],
+  "unknown": []
+ },
+ "way/222411848": {
+  "name": "ヒューリック大森ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/commercial/post_130.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／ヒューリック大森ビル／竣工2017年／新築（ページに工事種別の明記なし）／設計:株式会社櫻井潔建築設計事務所・ETHNOS／規模:構造 鉄骨造／階数 地上9階、PH階／建築面積 352.40㎡／延床面積 2,844.687㎡"
+   },
+   {
+    "role": "developer",
+    "company": "ヒューリック",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/commercial/post_130.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／ヒューリック大森ビル／竣工2017年／新築（ページに工事種別の明記なし）／設計:株式会社櫻井潔建築設計事務所・ETHNOS／規模:構造 鉄骨造／階数 地上9階、PH階／建築面積 352.40㎡／延床面積 2,844.687㎡"
    }
   ],
   "unknown": []
@@ -9961,6 +10669,24 @@
   ],
   "unknown": []
  },
+ "way/954632005": {
+  "name": "上都賀総合病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/medical/post_248.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／上都賀総合病院／竣工2015年／新築（ページに工事種別の明記なし）／設計:株式会社ＪＡ設計、株式会社久米設計／規模:RC造／敷地面積 15148.68m 2 ／地上8F／地下1F"
+   },
+   {
+    "role": "developer",
+    "company": "上都賀厚生連上都賀総合病院",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/medical/post_248.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／上都賀総合病院／竣工2015年／新築（ページに工事種別の明記なし）／設計:株式会社ＪＡ設計、株式会社久米設計／規模:RC造／敷地面積 15148.68m 2 ／地上8F／地下1F"
+   }
+  ],
+  "unknown": []
+ },
  "way/1245449610": {
   "name": "アトラスタワー本郷駅前",
   "relations": [
@@ -10075,6 +10801,24 @@
   ],
   "unknown": []
  },
+ "way/139334147": {
+  "name": "フロンテージ広島",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_267.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／フロンテージ広島／竣工2014年／新築（ページに工事種別の明記なし）／設計:株式会社都市生活研究所／規模:延床面積 14,689.71m 2 ／RC造／地上21階/地下1階"
+   },
+   {
+    "role": "developer",
+    "company": "広島京橋開発企業体",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_267.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／フロンテージ広島／竣工2014年／新築（ページに工事種別の明記なし）／設計:株式会社都市生活研究所／規模:延床面積 14,689.71m 2 ／RC造／地上21階/地下1階"
+   }
+  ],
+  "unknown": []
+ },
  "way/239450073": {
   "name": "ジオ釣鐘町",
   "relations": [
@@ -10089,6 +10833,30 @@
     "company": "IAO竹田設計",
     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_266.html",
     "note": "設計／ジオ釣鐘町／竣工2014年／新築（ページに工事種別の明記なし）／設計:西松建設株式会社 一級建築士事務所、株式会社ＩＡＯ竹田設計／規模:構造ＲＣ造 ／地上21階 ／延床面積11,260.06m 2"
+   }
+  ],
+  "unknown": []
+ },
+ "way/313552304": {
+  "name": "JR九州ホテル<br>ブラッサム博多中央",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/hotel/jr_1.html",
+    "note": "JR九州ホテル<br>ブラッサム博多中央／竣工2013年／新築（ページに工事種別の明記なし）／設計:株式会社豊川設計事務所／規模:延床面積8,852.59m 2 ／S造／地上14階／所在地の70m以内・名前の一部一致"
+   },
+   {
+    "role": "designer",
+    "company": "豊川設計事務所",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/hotel/jr_1.html",
+    "note": "設計／JR九州ホテル<br>ブラッサム博多中央／竣工2013年／新築（ページに工事種別の明記なし）／設計:株式会社豊川設計事務所／規模:延床面積8,852.59m 2 ／S造／地上14階／所在地の70m以内・名前の一部一致"
+   },
+   {
+    "role": "developer",
+    "company": "七洋物産",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/hotel/jr_1.html",
+    "note": "建築主（発注者）／JR九州ホテル<br>ブラッサム博多中央／竣工2013年／新築（ページに工事種別の明記なし）／設計:株式会社豊川設計事務所／規模:延床面積8,852.59m 2 ／S造／地上14階／所在地の70m以内・名前の一部一致"
    }
   ],
   "unknown": []
@@ -10165,6 +10933,24 @@
   ],
   "unknown": []
  },
+ "way/176603212": {
+  "name": "ヒューリック駒込ビル<br>ヒューリックレジデンス駒込",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_381.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／ヒューリック駒込ビル<br>ヒューリックレジデンス駒込／竣工2012年／新築（ページに工事種別の明記なし）／設計:西松建設株式会社 一級建築士事務所／規模:延床面積4,748.32m 2 ／RC造,S造／地上12階（住居施設）、地上4階（事務所）"
+   },
+   {
+    "role": "developer",
+    "company": "ヒューリック",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_381.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／ヒューリック駒込ビル<br>ヒューリックレジデンス駒込／竣工2012年／新築（ページに工事種別の明記なし）／設計:西松建設株式会社 一級建築士事務所／規模:延床面積4,748.32m 2 ／RC造,S造／地上12階（住居施設）、地上4階（事務所）"
+   }
+  ],
+  "unknown": []
+ },
  "way/449312281": {
   "name": "住友不動産渋谷ガーデンタワー",
   "relations": [
@@ -10173,6 +10959,30 @@
     "company": "日建設計",
     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_380.html",
     "note": "設計／住友不動産渋谷ガーデンタワー／竣工2012年／新築（ページに工事種別の明記なし）／設計:株式会社日建設計／規模:延床面積59,440.33m 2 ／S造／地上21階/地下3階／所在地の70m以内・名前の一部一致"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1025098001": {
+  "name": "みやぎ生活協同組合本部",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_379.html",
+    "note": "みやぎ生活協同組合本部／竣工2012年／新築（ページに工事種別の明記なし）／設計:株式会社INA新建築研究所／規模:延床面積5,126.19m 2 ／S造／地上3階／所在地の70m以内・名前の一部一致"
+   },
+   {
+    "role": "designer",
+    "company": "INA新建築研究所",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_379.html",
+    "note": "設計／みやぎ生活協同組合本部／竣工2012年／新築（ページに工事種別の明記なし）／設計:株式会社INA新建築研究所／規模:延床面積5,126.19m 2 ／S造／地上3階／所在地の70m以内・名前の一部一致"
+   },
+   {
+    "role": "developer",
+    "company": "みやぎ生活協同組合",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_379.html",
+    "note": "建築主（発注者）／みやぎ生活協同組合本部／竣工2012年／新築（ページに工事種別の明記なし）／設計:株式会社INA新建築研究所／規模:延床面積5,126.19m 2 ／S造／地上3階／所在地の70m以内・名前の一部一致"
    }
   ],
   "unknown": []
@@ -10225,6 +11035,24 @@
   ],
   "unknown": []
  },
+ "way/927149113": {
+  "name": "ライオンズマンション木ノ下",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/3_2.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／聖ウルスラ学院英智<br>小・中学校　3号館／竣工2012年／新築（ページに工事種別の明記なし）／設計:株式会社山下設計／規模:延床面積5,480.73m 2 ／RC造／地上4階"
+   },
+   {
+    "role": "developer",
+    "company": "学校法人聖ウルスラ学院",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/3_2.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／聖ウルスラ学院英智<br>小・中学校　3号館／竣工2012年／新築（ページに工事種別の明記なし）／設計:株式会社山下設計／規模:延床面積5,480.73m 2 ／RC造／地上4階"
+   }
+  ],
+  "unknown": []
+ },
  "way/679829315": {
   "name": "愛媛県医師会館",
   "relations": [
@@ -10233,6 +11061,24 @@
     "company": "石本建築事務所",
     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_413.html",
     "note": "設計／愛媛県医師会館／竣工2011年／新築（ページに工事種別の明記なし）／設計:（株）石本建築事務所／規模:延床面積4,885.20m 2 ／S造／地上6階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/300886327": {
+  "name": "東海関電ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_412.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／東海関電ビル／竣工2011年／新築（ページに工事種別の明記なし）／設計:（株）安井建築設計事務所,（株）ニュージェック／規模:延床面積14,113.00m 2 ／SRC造,S造／地上15階/地下1階／"
+   },
+   {
+    "role": "developer",
+    "company": "関電不動産",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_412.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／東海関電ビル／竣工2011年／新築（ページに工事種別の明記なし）／設計:（株）安井建築設計事務所,（株）ニュージェック／規模:延床面積14,113.00m 2 ／SRC造,S造／地上15階/地下1階／"
    }
   ],
   "unknown": []
@@ -10335,6 +11181,24 @@
     "company": "西松建設",
     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/commercial/post_405.html",
     "note": "設計（施工会社自身）／木の葉モール橋本／竣工2011年／新築（ページに工事種別の明記なし）／設計:西松建設(株)一級建築士事務所／規模:延床面積 84,478.39m 2 ／S造／地上7階/地下1階／"
+   }
+  ],
+  "unknown": []
+ },
+ "way/176645923": {
+  "name": "佐伯区役所別館<br>",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/government/post_402.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／佐伯区役所別館<br>／竣工2011年／新築（ページに工事種別の明記なし）／設計:広島市都市整備局営繕部,（株）塩見設計／規模:延床面積5,947.18m 2 ／SRC造／地上7階/地下1階"
+   },
+   {
+    "role": "developer",
+    "company": "広島市",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/government/post_402.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／佐伯区役所別館<br>／竣工2011年／新築（ページに工事種別の明記なし）／設計:広島市都市整備局営繕部,（株）塩見設計／規模:延床面積5,947.18m 2 ／SRC造／地上7階/地下1階"
    }
   ],
   "unknown": []
@@ -10579,6 +11443,24 @@
   ],
   "unknown": []
  },
+ "way/167062242": {
+  "name": "マルヤマクラス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/commercial/maruyama_class.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／maruyama class／竣工2009年／新築（ページに工事種別の明記なし）／設計:西松建設（株）一級建築士事務所／規模:延床面積 28,863.67m 2 ／S,SRC造／地上5階/地下1階／"
+   },
+   {
+    "role": "developer",
+    "company": "三菱地所・丸紅",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/commercial/maruyama_class.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／maruyama class／竣工2009年／新築（ページに工事種別の明記なし）／設計:西松建設（株）一級建築士事務所／規模:延床面積 28,863.67m 2 ／S,SRC造／地上5階/地下1階／"
+   }
+  ],
+  "unknown": []
+ },
  "way/1108501109": {
   "name": "平田東九州病院",
   "relations": [
@@ -10663,6 +11545,30 @@
   ],
   "unknown": []
  },
+ "way/732006235": {
+  "name": "別邸 朧月夜",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/hotel/post_487.html",
+    "note": "別邸　朧月夜／竣工2008年／新築（ページに工事種別の明記なし）／設計:（株）ミュゼオ／規模:延床面積3,341.37m 2 ／RC,W造／地上3階"
+   },
+   {
+    "role": "designer",
+    "company": "ミュゼオ",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/hotel/post_487.html",
+    "note": "設計／別邸　朧月夜／竣工2008年／新築（ページに工事種別の明記なし）／設計:（株）ミュゼオ／規模:延床面積3,341.37m 2 ／RC,W造／地上3階"
+   },
+   {
+    "role": "developer",
+    "company": "道後の杜",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/hotel/post_487.html",
+    "note": "建築主（発注者）／別邸　朧月夜／竣工2008年／新築（ページに工事種別の明記なし）／設計:（株）ミュゼオ／規模:延床面積3,341.37m 2 ／RC,W造／地上3階"
+   }
+  ],
+  "unknown": []
+ },
  "way/300186101": {
   "name": "ホテル金沢",
   "relations": [
@@ -10707,6 +11613,24 @@
     "company": "大和ハウス工業",
     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/hotel/post_485.html",
     "note": "建築主（発注者）／ダイワロイネットホテル大分／竣工2008年／新築（ページに工事種別の明記なし）／設計:大和ハウス工業（株）／規模:延床面積9,292.48m 2 ／S造／地上12階"
+   }
+  ],
+  "unknown": []
+ },
+ "relation/7933181": {
+  "name": "枚方市役所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_483.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／香里ヶ丘ヴィアーレ／竣工2008年／新築（ページに工事種別の明記なし）／設計:（株）遠藤剛生建築設計事務所／規模:延床面積15,810.08m2／RC造／地上12階/地下1階／"
+   },
+   {
+    "role": "developer",
+    "company": "オリックス・リアルエステート・総合地所",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_483.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／香里ヶ丘ヴィアーレ／竣工2008年／新築（ページに工事種別の明記なし）／設計:（株）遠藤剛生建築設計事務所／規模:延床面積15,810.08m2／RC造／地上12階/地下1階／"
    }
   ],
   "unknown": []
@@ -10783,6 +11707,24 @@
   ],
   "unknown": []
  },
+ "way/792734234": {
+  "name": "全労済埼玉県本部会館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_517.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／全労済埼玉県本部会館／竣工2007年／新築（ページに工事種別の明記なし）／設計:（株）NTTファシリティーズ／規模:延床面積2,970.43m 2 ／RC造,免震／地上8階"
+   },
+   {
+    "role": "developer",
+    "company": "全国労働者共済生活協同組合連合会",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_517.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／全労済埼玉県本部会館／竣工2007年／新築（ページに工事種別の明記なし）／設計:（株）NTTファシリティーズ／規模:延床面積2,970.43m 2 ／RC造,免震／地上8階"
+   }
+  ],
+  "unknown": []
+ },
  "way/397321980": {
   "name": "ココロット鶴ヶ峰",
   "relations": [
@@ -10815,6 +11757,24 @@
     "company": "ココロット鶴ヶ峰管理組合",
     "source_url": "https://www.keio-yokohama.co.jp/works/2226",
     "note": "建築主（発注者）／ココロット鶴ヶ峰／竣工2024年6月／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1382560238": {
+  "name": "LATOV",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/commercial/latov.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／LATOV／竣工2007年／新築（ページに工事種別の明記なし）／設計:（株）久米設計／規模:延床面積 46,666.46ｍ 2 ／S,RC,SRC造／地上9階/地下2階"
+   },
+   {
+    "role": "developer",
+    "company": "いわき駅前地区市街地再開発組合",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/commercial/latov.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／LATOV／竣工2007年／新築（ページに工事種別の明記なし）／設計:（株）久米設計／規模:延床面積 46,666.46ｍ 2 ／S,RC,SRC造／地上9階/地下2階"
    }
   ],
   "unknown": []
@@ -10897,6 +11857,24 @@
   ],
   "unknown": []
  },
+ "way/1159549318": {
+  "name": "St. Conifer Chapel",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/area/yamanashi/st_conifer_chapel.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／St. Conifer Chapel／竣工2006年／新築（ページに工事種別の明記なし）／設計:（株）乃村工藝社／規模:延床面積 353m 2 ／S造／地上2階／"
+   },
+   {
+    "role": "developer",
+    "company": "富士急行",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/area/yamanashi/st_conifer_chapel.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／St. Conifer Chapel／竣工2006年／新築（ページに工事種別の明記なし）／設計:（株）乃村工藝社／規模:延床面積 353m 2 ／S造／地上2階／"
+   }
+  ],
+  "unknown": []
+ },
  "way/116447500": {
   "name": "新浦安駅前プラザ マーレ",
   "relations": [
@@ -10911,6 +11889,48 @@
     "company": "新浦安駅前PFI",
     "source_url": "https://www.nishimatsu.co.jp/ourworks/area/chiba/post_544.html",
     "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／新浦安駅前プラザ　マーレ／竣工2006年／新築（ページに工事種別の明記なし）／設計:（株）アール・アイ・エー／規模:延床面積 7,912.15m 2 ／SRC,S,RC造／地上6階/地下1階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/243645752": {
+  "name": "ホテルルートイン 那覇泊港",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/hotel/post_541.html",
+    "note": "ホテルルートイン那覇前島／竣工2006年／新築（ページに工事種別の明記なし）／設計:（株）藤田建築設計事務所／規模:延床面積5,888.43m 2 ／RC造／地上14階／／所在地の70m以内・名前の一部一致"
+   },
+   {
+    "role": "designer",
+    "company": "藤田建築設計事務所",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/hotel/post_541.html",
+    "note": "設計／ホテルルートイン那覇前島／竣工2006年／新築（ページに工事種別の明記なし）／設計:（株）藤田建築設計事務所／規模:延床面積5,888.43m 2 ／RC造／地上14階／／所在地の70m以内・名前の一部一致"
+   },
+   {
+    "role": "developer",
+    "company": "ルートイン開発",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/hotel/post_541.html",
+    "note": "建築主（発注者）／ホテルルートイン那覇前島／竣工2006年／新築（ページに工事種別の明記なし）／設計:（株）藤田建築設計事務所／規模:延床面積5,888.43m 2 ／RC造／地上14階／／所在地の70m以内・名前の一部一致"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1513363361": {
+  "name": "TOKYOシティトリエ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/tokyo.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／TOKYOシティトリエ／竣工2006年／新築（ページに工事種別の明記なし）／設計:西松建設（株）一級建築士事務所／規模:延床面積17,991.80m2／RC造／地上25階/地下1階"
+   },
+   {
+    "role": "developer",
+    "company": "西巣鴨再開発事業体",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/tokyo.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／TOKYOシティトリエ／竣工2006年／新築（ページに工事種別の明記なし）／設計:西松建設（株）一級建築士事務所／規模:延床面積17,991.80m2／RC造／地上25階/地下1階"
    }
   ],
   "unknown": []
@@ -10951,6 +11971,24 @@
   ],
   "unknown": []
  },
+ "way/1550154093": {
+  "name": "武蔵野市立高齢者総合センター在宅介護支援センターが入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/post_527.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／武蔵野東小学校　北原記念館／竣工2006年／新築（ページに工事種別の明記なし）／設計:(株)新建築設計・(株)東畑建築事務所／規模:延床面積5,104.83m 2 ／RC造／地上5階/地下1階"
+   },
+   {
+    "role": "developer",
+    "company": "学校法人武蔵野東学園",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/post_527.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／武蔵野東小学校　北原記念館／竣工2006年／新築（ページに工事種別の明記なし）／設計:(株)新建築設計・(株)東畑建築事務所／規模:延床面積5,104.83m 2 ／RC造／地上5階/地下1階"
+   }
+  ],
+  "unknown": []
+ },
  "way/172009922": {
   "name": "くるる",
   "relations": [
@@ -10975,6 +12013,54 @@
   ],
   "unknown": []
  },
+ "way/1416548664": {
+  "name": "串間市民病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/medical/post_562.html",
+    "note": "串間市民病院／竣工2005年／新築（ページに工事種別の明記なし）／設計:（株）内藤建築事務所／規模:延床面積 8,805.78m 2 ／RC造／地上4階／／所在地の70m以内・名前の一部一致"
+   },
+   {
+    "role": "designer",
+    "company": "内藤建築事務所",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/medical/post_562.html",
+    "note": "設計／串間市民病院／竣工2005年／新築（ページに工事種別の明記なし）／設計:（株）内藤建築事務所／規模:延床面積 8,805.78m 2 ／RC造／地上4階／／所在地の70m以内・名前の一部一致"
+   },
+   {
+    "role": "developer",
+    "company": "串間市",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/medical/post_562.html",
+    "note": "建築主（発注者）／串間市民病院／竣工2005年／新築（ページに工事種別の明記なし）／設計:（株）内藤建築事務所／規模:延床面積 8,805.78m 2 ／RC造／地上4階／／所在地の70m以内・名前の一部一致"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1300750144": {
+  "name": "小阪病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/medical/post_560.html",
+    "note": "小阪病院／竣工2005年／新築（ページに工事種別の明記なし）／設計:（株）昭和設計／規模:延床面積 28,254.46m 2 ／S,SRC造／地上13階/地下1階／所在地の70m以内・名前の一部一致"
+   },
+   {
+    "role": "designer",
+    "company": "昭和設計",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/medical/post_560.html",
+    "note": "設計／小阪病院／竣工2005年／新築（ページに工事種別の明記なし）／設計:（株）昭和設計／規模:延床面積 28,254.46m 2 ／S,SRC造／地上13階/地下1階／所在地の70m以内・名前の一部一致"
+   },
+   {
+    "role": "developer",
+    "company": "社会福祉法人天心会",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/medical/post_560.html",
+    "note": "建築主（発注者）／小阪病院／竣工2005年／新築（ページに工事種別の明記なし）／設計:（株）昭和設計／規模:延床面積 28,254.46m 2 ／S,SRC造／地上13階/地下1階／所在地の70m以内・名前の一部一致"
+   }
+  ],
+  "unknown": []
+ },
  "way/161393954": {
   "name": "江東区防災センター",
   "relations": [
@@ -10983,6 +12069,42 @@
     "company": "大建設計",
     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/government/post_559.html",
     "note": "設計／江東区防災センター／竣工2005年／新築（ページに工事種別の明記なし）／設計:（株）大建設計／規模:延床面積4730.18m 2 ／SRC造／地上6階／／所在地の70m以内・名前の一部一致"
+   }
+  ],
+  "unknown": []
+ },
+ "way/907988695": {
+  "name": "ヤマト運輸",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/welfare/post_615.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／ケアハウス　幸風園／竣工2004年／新築（ページに工事種別の明記なし）／設計:（株）テクノ建築設計事務所／規模:延床面積 5,110.92m 2 ／S造／地上5階"
+   },
+   {
+    "role": "developer",
+    "company": "社会福祉法人興風会",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/welfare/post_615.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／ケアハウス　幸風園／竣工2004年／新築（ページに工事種別の明記なし）／設計:（株）テクノ建築設計事務所／規模:延床面積 5,110.92m 2 ／S造／地上5階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/231765910": {
+  "name": "東天満クリニック BLD.",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/medical/bld.html",
+    "note": "未確認・名前の一部一致／東天満クリニック　BLD.／竣工2004年／新築（ページに工事種別の明記なし）／設計:（株）縁設計・西松建設（株）一級建築士事務所／規模:延床面積 4,879.13m 2 ／RC造／地上8階"
+   },
+   {
+    "role": "developer",
+    "company": "厚生",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/medical/bld.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／東天満クリニック　BLD.／竣工2004年／新築（ページに工事種別の明記なし）／設計:（株）縁設計・西松建設（株）一級建築士事務所／規模:延床面積 4,879.13m 2 ／RC造／地上8階"
    }
   ],
   "unknown": []
@@ -11029,6 +12151,24 @@
   ],
   "unknown": []
  },
+ "way/1338757116": {
+  "name": "麻生工科デザイン専門学校",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/post_587.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／麻生工科デザイン専門学校／竣工2004年／新築（ページに工事種別の明記なし）／設計:株式会社日建設計／規模:延床面積3,292.74m 2 ／RC,S造／地上7階/地下1階"
+   },
+   {
+    "role": "developer",
+    "company": "学校法人麻生塾",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/post_587.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／麻生工科デザイン専門学校／竣工2004年／新築（ページに工事種別の明記なし）／設計:株式会社日建設計／規模:延床面積3,292.74m 2 ／RC,S造／地上7階/地下1階"
+   }
+  ],
+  "unknown": []
+ },
  "relation/4846514": {
   "name": "東京パークタワー",
   "relations": [
@@ -11049,6 +12189,30 @@
     "company": "神保町1丁目南部地区第一種市街地再開発組合",
     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_658.html",
     "note": "建築主（発注者）／東京パークタワー／竣工2003年／新築（ページに工事種別の明記なし）／設計:（株）山下設計／規模:延床面積137,374.79m2／RC,SRC,S造／地上29階/地下3階／"
+   }
+  ],
+  "unknown": []
+ },
+ "way/354320088": {
+  "name": "安田生命仙台ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_669.html",
+    "note": "安田生命仙台ビル／竣工2003年／新築（ページに工事種別の明記なし）／設計:（株）日本設計／規模:延床面積6,828.42m 2 ／RC造／地上6階/地下1階／所在地の70m以内・名前の一部一致"
+   },
+   {
+    "role": "designer",
+    "company": "日本設計",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_669.html",
+    "note": "設計／安田生命仙台ビル／竣工2003年／新築（ページに工事種別の明記なし）／設計:（株）日本設計／規模:延床面積6,828.42m 2 ／RC造／地上6階/地下1階／所在地の70m以内・名前の一部一致"
+   },
+   {
+    "role": "developer",
+    "company": "安田生命保険",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_669.html",
+    "note": "建築主（発注者）／安田生命仙台ビル／竣工2003年／新築（ページに工事種別の明記なし）／設計:（株）日本設計／規模:延床面積6,828.42m 2 ／RC造／地上6階/地下1階／所在地の70m以内・名前の一部一致"
    }
   ],
   "unknown": []
@@ -11113,6 +12277,24 @@
   ],
   "unknown": []
  },
+ "way/557905159": {
+  "name": "東村山市役所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/welfare/post_661.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／いきいきプラザ／竣工2003年／新築（ページに工事種別の明記なし）／設計:（株）石本建築事務所／規模:延床面積 6,727.16m 2 ／RC造／地上4階/地下1階"
+   },
+   {
+    "role": "developer",
+    "company": "東村山市",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/welfare/post_661.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／いきいきプラザ／竣工2003年／新築（ページに工事種別の明記なし）／設計:（株）石本建築事務所／規模:延床面積 6,727.16m 2 ／RC造／地上4階/地下1階"
+   }
+  ],
+  "unknown": []
+ },
  "way/146431406": {
   "name": "ホテル アジア会館",
   "relations": [
@@ -11169,6 +12351,24 @@
     "company": "匠設計工房",
     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/commercial/post_648.html",
     "note": "設計／秋田市民市場／竣工2003年／新築（ページに工事種別の明記なし）／設計:（株）匠設計工房／規模:延床面積 16,801.86m 2 ／S,SRC造／地上3階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/100417903": {
+  "name": "T棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/post_637.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／青山学院大学相模原キャンパス／竣工2003年／新築（ページに工事種別の明記なし）／設計:株式会社日建設計／規模:延床面積33,448.85m 2 ／RC造／地上4階"
+   },
+   {
+    "role": "developer",
+    "company": "学校法人青山学院",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/post_637.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／青山学院大学相模原キャンパス／竣工2003年／新築（ページに工事種別の明記なし）／設計:株式会社日建設計／規模:延床面積33,448.85m 2 ／RC造／地上4階"
    }
   ],
   "unknown": []
@@ -11251,6 +12451,60 @@
   ],
   "unknown": []
  },
+ "way/371542816": {
+  "name": "ルベール雀の宮",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_365.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／ルベール雀の宮／竣工2002年／新築（ページに工事種別の明記なし）／設計:ホンダ開発（株）／規模:延床面積10,929.15m2／RC造／地上6階/地下1階"
+   },
+   {
+    "role": "developer",
+    "company": "本田技研工業",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_365.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／ルベール雀の宮／竣工2002年／新築（ページに工事種別の明記なし）／設計:ホンダ開発（株）／規模:延床面積10,929.15m2／RC造／地上6階/地下1階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/593649686": {
+  "name": "江東区役所 南砂区民館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_364.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／エムステージ・ウェスティア／竣工2002年／新築（ページに工事種別の明記なし）／設計:西松建設（株）一級建築士事務所／規模:延床面積35,141.00m2／RC造／地上18階/地下1階"
+   },
+   {
+    "role": "developer",
+    "company": "東京建物",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_364.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／エムステージ・ウェスティア／竣工2002年／新築（ページに工事種別の明記なし）／設計:西松建設（株）一級建築士事務所／規模:延床面積35,141.00m2／RC造／地上18階/地下1階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/553963804": {
+  "name": "藤枝順心中学校・高等学校",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/sports/post_362.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／静岡県武道館／竣工2002年／新築（ページに工事種別の明記なし）／設計:（株）久米設計／規模:延床面積12,946.59m 2 ／RC造／地上3階/地下1階／"
+   },
+   {
+    "role": "developer",
+    "company": "静岡県",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/sports/post_362.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／静岡県武道館／竣工2002年／新築（ページに工事種別の明記なし）／設計:（株）久米設計／規模:延床面積12,946.59m 2 ／RC造／地上3階/地下1階／"
+   }
+  ],
+  "unknown": []
+ },
  "way/154490723": {
   "name": "イオン札幌元町ショッピングセンター",
   "relations": [
@@ -11293,8 +12547,8 @@
   ],
   "unknown": []
  },
- "way/408541491": {
-  "name": "ホテルルートイン札幌白石",
+ "way/223085468": {
+  "name": "ホテルルートイン",
   "relations": [
    {
     "role": "general_contractor",
@@ -11389,6 +12643,24 @@
   ],
   "unknown": []
  },
+ "way/1380032158": {
+  "name": "ハピネスなかま",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/welfare/post_295.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／ハピネスなかま／竣工2001年／新築（ページに工事種別の明記なし）／設計:（株）安井建築設計事務所／規模:延床面積 3,589.63m 2 ／RC造／地上4階"
+   },
+   {
+    "role": "developer",
+    "company": "中間市",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/welfare/post_295.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／ハピネスなかま／竣工2001年／新築（ページに工事種別の明記なし）／設計:（株）安井建築設計事務所／規模:延床面積 3,589.63m 2 ／RC造／地上4階"
+   }
+  ],
+  "unknown": []
+ },
  "way/450462179": {
   "name": "ドリームプールかわち",
   "relations": [
@@ -11409,6 +12681,30 @@
     "company": "都市基盤整備公団",
     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/sports/post_292.html",
     "note": "建築主（発注者）／ドリームプールかわち／竣工2001年／新築（ページに工事種別の明記なし）／設計:（株）久米設計／規模:延床面積 4,471.22m 2 ／RC,S造／地上2階/地下1階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/148653659": {
+  "name": "昭和大学横浜市北部病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/medical/post_284.html",
+    "note": "昭和大学横浜市北部病院／竣工2001年／新築（ページに工事種別の明記なし）／設計:（株）佐藤総合計画／規模:延床面積 29,856.00m 2 ／SRC,RC造／地上12階/地下3階／所在地の70m以内・名前の一部一致"
+   },
+   {
+    "role": "designer",
+    "company": "佐藤総合計画",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/medical/post_284.html",
+    "note": "設計／昭和大学横浜市北部病院／竣工2001年／新築（ページに工事種別の明記なし）／設計:（株）佐藤総合計画／規模:延床面積 29,856.00m 2 ／SRC,RC造／地上12階/地下3階／所在地の70m以内・名前の一部一致"
+   },
+   {
+    "role": "developer",
+    "company": "学校法人昭和大学",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/medical/post_284.html",
+    "note": "建築主（発注者）／昭和大学横浜市北部病院／竣工2001年／新築（ページに工事種別の明記なし）／設計:（株）佐藤総合計画／規模:延床面積 29,856.00m 2 ／SRC,RC造／地上12階/地下3階／所在地の70m以内・名前の一部一致"
    }
   ],
   "unknown": []
@@ -11475,6 +12771,42 @@
     "company": "東北公益文科大学設立準備委員会",
     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/post_279.html",
     "note": "未確認・名前の一部一致／建築主（発注者）／東北公益文科大学／竣工2001年／新築（ページに工事種別の明記なし）／設計:株式会社日本設計／規模:延床面積8,450.15m 2 ／RC造／地上3階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/168570412": {
+  "name": "国士舘大学30号館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/30_1.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／国士舘大学30号館／竣工2001年／新築（ページに工事種別の明記なし）／設計:株式会社久米設計／規模:延床面積6,272.75m 2 ／SRC造／地上5階/地下1階"
+   },
+   {
+    "role": "developer",
+    "company": "学校法人国士舘大学",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/30_1.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／国士舘大学30号館／竣工2001年／新築（ページに工事種別の明記なし）／設計:株式会社久米設計／規模:延床面積6,272.75m 2 ／SRC造／地上5階/地下1階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/780396338": {
+  "name": "大正大学2号館研究棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/2_1.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／大正大学2号館研究棟／竣工2001年／新築（ページに工事種別の明記なし）／設計:株式会社教育施設研究所／規模:延床面積6,585.07m 2 ／S造／地上8階/地下1階"
+   },
+   {
+    "role": "developer",
+    "company": "学校法人大正大学",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/2_1.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／大正大学2号館研究棟／竣工2001年／新築（ページに工事種別の明記なし）／設計:株式会社教育施設研究所／規模:延床面積6,585.07m 2 ／S造／地上8階/地下1階"
    }
   ],
   "unknown": []
@@ -11659,6 +12991,24 @@
   ],
   "unknown": []
  },
+ "way/1230090821": {
+  "name": "東北福祉大学・感性福祉研究所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/post_162.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／東北福祉大学・感性福祉研究所／竣工1999年／新築（ページに工事種別の明記なし）／設計:株式会社建築デザイン一級建築士事務所／規模:延床面積3,643.03m 2 ／RC造／地上2階/地下1階"
+   },
+   {
+    "role": "developer",
+    "company": "学校法人栴檀学園",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/post_162.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／東北福祉大学・感性福祉研究所／竣工1999年／新築（ページに工事種別の明記なし）／設計:株式会社建築デザイン一級建築士事務所／規模:延床面積3,643.03m 2 ／RC造／地上2階/地下1階"
+   }
+  ],
+  "unknown": []
+ },
  "way/257617003": {
   "name": "大阪明星学園",
   "relations": [
@@ -11725,6 +13075,84 @@
   ],
   "unknown": []
  },
+ "way/901980493": {
+  "name": "古川東ショッピングセンター",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/commercial/post_142.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／古川東ショッピングセンター／竣工1998年／新築（ページに工事種別の明記なし）／設計:西松建設(株)一級建築士事務所／規模:延床面積 28,632.79m 2 ／SRC,S造／地上2階"
+   },
+   {
+    "role": "developer",
+    "company": "ジャスコ",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/commercial/post_142.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／古川東ショッピングセンター／竣工1998年／新築（ページに工事種別の明記なし）／設計:西松建設(株)一級建築士事務所／規模:延床面積 28,632.79m 2 ／SRC,S造／地上2階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/168205729": {
+  "name": "塩山市民病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/medical/post_137.html",
+    "note": "塩山市民病院／竣工1998年／新築（ページに工事種別の明記なし）／設計:西松建設(株)一級建築士事務所／規模:延床面積10,746.20m 2 ／RC造／地上5階"
+   },
+   {
+    "role": "designer",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/medical/post_137.html",
+    "note": "設計（施工会社自身）／塩山市民病院／竣工1998年／新築（ページに工事種別の明記なし）／設計:西松建設(株)一級建築士事務所／規模:延床面積10,746.20m 2 ／RC造／地上5階"
+   },
+   {
+    "role": "developer",
+    "company": "財団法人山梨厚生会",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/medical/post_137.html",
+    "note": "建築主（発注者）／塩山市民病院／竣工1998年／新築（ページに工事種別の明記なし）／設計:西松建設(株)一級建築士事務所／規模:延床面積10,746.20m 2 ／RC造／地上5階"
+   }
+  ],
+  "unknown": []
+ },
+ "relation/3476388": {
+  "name": "早稲田大学演劇博物館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/post_134.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／早稲田大学演劇博物館／竣工1998年／新築（ページに工事種別の明記なし）／設計:西松建設株式会社一級建築士事務所／規模:延床面積1,440.58㎡／RC造／地上3階/地下1階／"
+   },
+   {
+    "role": "developer",
+    "company": "学校法人早稲田大学",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/post_134.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／早稲田大学演劇博物館／竣工1998年／新築（ページに工事種別の明記なし）／設計:西松建設株式会社一級建築士事務所／規模:延床面積1,440.58㎡／RC造／地上3階/地下1階／"
+   }
+  ],
+  "unknown": []
+ },
+ "way/549243303": {
+  "name": "こうち勤労センター",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_58.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／こうち勤労センター／竣工1997年／新築（ページに工事種別の明記なし）／設計:（株）M・A設計事務所／規模:延床面積5,932.35m 2 ／SRC造／地上7階"
+   },
+   {
+    "role": "developer",
+    "company": "社団法人高知県労働者福祉協議会",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_58.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／こうち勤労センター／竣工1997年／新築（ページに工事種別の明記なし）／設計:（株）M・A設計事務所／規模:延床面積5,932.35m 2 ／SRC造／地上7階"
+   }
+  ],
+  "unknown": []
+ },
  "way/388909576": {
   "name": "横倉山自然の森博物館",
   "relations": [
@@ -11769,6 +13197,42 @@
     "company": "三浦市",
     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/sports/post_54.html",
     "note": "建築主（発注者）／潮風アリーナ／竣工1997年／新築（ページに工事種別の明記なし）／設計:（株）類設計室／規模:延床面積 5,944.03m 2 ／S,RC造／地上5階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/423141590": {
+  "name": "山口女子大学看護学部本館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/post_41.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／山口女子大学看護学部本館／竣工1996年／新築（ページに工事種別の明記なし）／設計:（株）日本設計／規模:延床面積6,841.15m2／RC造／地上4階/地下2階"
+   },
+   {
+    "role": "developer",
+    "company": "山口県",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/educational/post_41.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／山口女子大学看護学部本館／竣工1996年／新築（ページに工事種別の明記なし）／設計:（株）日本設計／規模:延床面積6,841.15m2／RC造／地上4階/地下2階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/190437331": {
+  "name": "SE札幌ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/nss.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／NSSニューステージﾞ札幌／竣工1995年／新築（ページに工事種別の明記なし）／設計:（株）山下設計・西松建設（株）／規模:延床面積25,289.24m 2 ／S,SRC造／地上16階/地下1階"
+   },
+   {
+    "role": "developer",
+    "company": "東京建物",
+    "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/nss.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／NSSニューステージﾞ札幌／竣工1995年／新築（ページに工事種別の明記なし）／設計:（株）山下設計・西松建設（株）／規模:延床面積25,289.24m 2 ／S,SRC造／地上16階/地下1階"
    }
   ],
   "unknown": []
@@ -12907,6 +14371,30 @@
   ],
   "unknown": []
  },
+ "way/182492229": {
+  "name": "ジオグランデ白金台",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "奥村組",
+    "source_url": "https://www.okumuragumi.co.jp/works/design/2025-geogrande.html",
+    "note": "ジオグランデ白金台／竣工2025年／新築（ページに工事種別の明記なし）／規模:RC造 地上19階 地下1階"
+   },
+   {
+    "role": "designer",
+    "company": "奥村組",
+    "source_url": "https://www.okumuragumi.co.jp/works/design/2025-geogrande.html",
+    "note": "設計施工／ジオグランデ白金台／竣工2025年／新築（ページに工事種別の明記なし）／規模:RC造 地上19階 地下1階"
+   },
+   {
+    "role": "developer",
+    "company": "マンション京都白金台マンション建替組合",
+    "source_url": "https://www.okumuragumi.co.jp/works/design/2025-geogrande.html",
+    "note": "建築主（発注者）／ジオグランデ白金台／竣工2025年／新築（ページに工事種別の明記なし）／規模:RC造 地上19階 地下1階"
+   }
+  ],
+  "unknown": []
+ },
  "way/1202491451": {
   "name": "京王多摩境駅前ビル",
   "relations": [
@@ -13035,6 +14523,24 @@
     "company": "阪急電鉄",
     "source_url": "https://www.okumuragumi.co.jp/works/2022_twin-south.html",
     "note": "建築主（発注者）／大阪梅田ツインタワーズサウス／周辺公共施設整備／竣工2022／新築（ページに工事種別の明記なし）／規模:S造 SRC造 地上38階 地下3階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1175872555": {
+  "name": "八幡市役所本庁舎",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "奥村組",
+    "source_url": "https://www.okumuragumi.co.jp/works/design/detail_yahatashi_sinchocha.html",
+    "note": "八幡市新本庁舎／竣工2022年／新築（ページに工事種別の明記なし）／規模:CFT造(一部S、RC、SRC造) 地上7階"
+   },
+   {
+    "role": "designer",
+    "company": "奥村組",
+    "source_url": "https://www.okumuragumi.co.jp/works/design/detail_yahatashi_sinchocha.html",
+    "note": "設計施工／八幡市新本庁舎／竣工2022年／新築（ページに工事種別の明記なし）／規模:CFT造(一部S、RC、SRC造) 地上7階"
    }
   ],
   "unknown": []
@@ -13808,6 +15314,30 @@
   ],
   "unknown": []
  },
+ "way/438040811": {
+  "name": "光市立大和総合病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "奥村組",
+    "source_url": "https://www.okumuragumi.co.jp/works/detail_hikarishi_daiwasogobyoin.html",
+    "note": "未確認・名前の一部一致／光市立大和総合病院／新築（ページに工事種別の明記なし）／規模:6,018m"
+   }
+  ],
+  "unknown": []
+ },
+ "way/172347892": {
+  "name": "住吉スポーツセンター",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "奥村組",
+    "source_url": "https://www.okumuragumi.co.jp/works/detail_osakashi_sumiyoshi_sports_center.html",
+    "note": "未確認・名前の一部一致／大阪市立住吉スポーツセンター／新築（ページに工事種別の明記なし）／規模:SRC造 一部S造 14,322m"
+   }
+  ],
+  "unknown": []
+ },
  "way/530837940": {
   "name": "板橋ビュータワー",
   "relations": [
@@ -13894,6 +15424,18 @@
     "company": "奈良県",
     "source_url": "https://www.okumuragumi.co.jp/works/detail_nara_kencho.html",
     "note": "未確認・名前の一部一致／建築主（発注者）／奈良県庁舎／竣工1965年／新築（ページに工事種別の明記なし）／規模:SRC造 地上6階 地下2階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/172337242": {
+  "name": "西成区役所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "奥村組",
+    "source_url": "https://www.okumuragumi.co.jp/works/detail_nishinari_kuyakusho.html",
+    "note": "西成区役所／新築（ページに工事種別の明記なし）／規模:RC造 20,956m"
    }
   ],
   "unknown": []
@@ -14480,6 +16022,24 @@
   ],
   "unknown": []
  },
+ "way/149860781": {
+  "name": "Kawasakiが入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://www.taisei.co.jp/works/32101.html",
+    "note": "未確認・名前の一部一致／KAWASAKI DELTA (カワサキ デルタ)／竣工2021年4月／新築（ページに工事種別の明記なし）／設計:JR東日本建築設計／規模:地上29階、地下2階／階数が合わない（実績29階・地図10階）"
+   },
+   {
+    "role": "developer",
+    "company": "東日本旅客鉄道",
+    "source_url": "https://www.taisei.co.jp/works/32101.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／KAWASAKI DELTA (カワサキ デルタ)／竣工2021年4月／新築（ページに工事種別の明記なし）／設計:JR東日本建築設計／規模:地上29階、地下2階／階数が合わない（実績29階・地図10階）"
+   }
+  ],
+  "unknown": []
+ },
  "way/572498043": {
   "name": "SOMPO美術館",
   "relations": [
@@ -14810,8 +16370,8 @@
   ],
   "unknown": []
  },
- "way/379851447": {
-  "name": "香川銀行",
+ "way/1126430190": {
+  "name": "香川銀行本店",
   "relations": [
    {
     "role": "general_contractor",
@@ -15464,6 +17024,30 @@
   ],
   "unknown": []
  },
+ "way/502236073": {
+  "name": "ラ・ジェント・ステイ札幌大通",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://www.taisei.co.jp/works/31719.html",
+    "note": "ラ・ジェント・ステイ札幌大通／竣工2016年7月／新築（ページに工事種別の明記なし）／設計:当社／規模:地上14階、地下1階"
+   },
+   {
+    "role": "designer",
+    "company": "大成建設",
+    "source_url": "https://www.taisei.co.jp/works/31719.html",
+    "note": "設計（施工会社自身）／ラ・ジェント・ステイ札幌大通／竣工2016年7月／新築（ページに工事種別の明記なし）／設計:当社／規模:地上14階、地下1階"
+   },
+   {
+    "role": "developer",
+    "company": "大和ハウス工業",
+    "source_url": "https://www.taisei.co.jp/works/31719.html",
+    "note": "建築主（発注者）／ラ・ジェント・ステイ札幌大通／竣工2016年7月／新築（ページに工事種別の明記なし）／設計:当社／規模:地上14階、地下1階"
+   }
+  ],
+  "unknown": []
+ },
  "way/1015158647": {
   "name": "ネクストサイト渋谷ビル",
   "relations": [
@@ -15476,7 +17060,7 @@
   ],
   "unknown": []
  },
- "way/384633763": {
+ "way/249710745": {
   "name": "inovas(イノヴァス)",
   "relations": [
    {
@@ -15580,6 +17164,54 @@
     "company": "春日部市",
     "source_url": "https://www.taisei.co.jp/works/31602.html",
     "note": "未確認・名前の一部一致／建築主（発注者）／春日部市立医療センター／竣工2016年3月／新築（ページに工事種別の明記なし）／設計:昭和設計／規模:地上8階／階数一致（8階）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/674081245": {
+  "name": "中部徳洲会病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://www.taisei.co.jp/works/31601.html",
+    "note": "中部徳洲会病院／竣工2016年2月／新築（ページに工事種別の明記なし）／設計:梓設計／規模:地上12階"
+   },
+   {
+    "role": "designer",
+    "company": "梓設計",
+    "source_url": "https://www.taisei.co.jp/works/31601.html",
+    "note": "設計／中部徳洲会病院／竣工2016年2月／新築（ページに工事種別の明記なし）／設計:梓設計／規模:地上12階"
+   },
+   {
+    "role": "developer",
+    "company": "沖縄徳洲会",
+    "source_url": "https://www.taisei.co.jp/works/31601.html",
+    "note": "建築主（発注者）／中部徳洲会病院／竣工2016年2月／新築（ページに工事種別の明記なし）／設計:梓設計／規模:地上12階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1150436807": {
+  "name": "中部徳洲会病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://www.taisei.co.jp/works/31601.html",
+    "note": "中部徳洲会病院／竣工2016年2月／新築（ページに工事種別の明記なし）／設計:梓設計／規模:地上12階"
+   },
+   {
+    "role": "designer",
+    "company": "梓設計",
+    "source_url": "https://www.taisei.co.jp/works/31601.html",
+    "note": "設計／中部徳洲会病院／竣工2016年2月／新築（ページに工事種別の明記なし）／設計:梓設計／規模:地上12階"
+   },
+   {
+    "role": "developer",
+    "company": "沖縄徳洲会",
+    "source_url": "https://www.taisei.co.jp/works/31601.html",
+    "note": "建築主（発注者）／中部徳洲会病院／竣工2016年2月／新築（ページに工事種別の明記なし）／設計:梓設計／規模:地上12階"
    }
   ],
   "unknown": []
@@ -16652,6 +18284,30 @@
   ],
   "unknown": []
  },
+ "way/1272507082": {
+  "name": "JA町田市忠生支店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "フジタ",
+    "source_url": "https://www.fujita.co.jp/works/22251/",
+    "note": "JA町田市忠生支店／竣工2024年10月／新築（ページに工事種別の明記なし）／設計:全国農業協同組合連合会神奈川県本部（JA全農かながわ）／規模:S 2F"
+   },
+   {
+    "role": "designer",
+    "company": "全国農業協同組合連合会神奈川県本部",
+    "source_url": "https://www.fujita.co.jp/works/22251/",
+    "note": "設計／JA町田市忠生支店／竣工2024年10月／新築（ページに工事種別の明記なし）／設計:全国農業協同組合連合会神奈川県本部（JA全農かながわ）／規模:S 2F"
+   },
+   {
+    "role": "developer",
+    "company": "全国農業協同組合連合会東京都本部",
+    "source_url": "https://www.fujita.co.jp/works/22251/",
+    "note": "建築主（発注者）／JA町田市忠生支店／竣工2024年10月／新築（ページに工事種別の明記なし）／設計:全国農業協同組合連合会神奈川県本部（JA全農かながわ）／規模:S 2F"
+   }
+  ],
+  "unknown": []
+ },
  "way/153182955": {
   "name": "ゼニス南新宿",
   "relations": [
@@ -16792,6 +18448,30 @@
     "company": "K氏",
     "source_url": "https://www.fujita.co.jp/works/1513/",
     "note": "未確認・名前の一部一致／建築主（発注者）／金山大和ビル／竣工2009年03月／新築（ページに工事種別の明記なし）／設計:株式会社フジタ／規模:S 9F"
+   }
+  ],
+  "unknown": []
+ },
+ "way/365509607": {
+  "name": "志摩市役所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "フジタ",
+    "source_url": "https://www.fujita.co.jp/works/1121/",
+    "note": "志摩市新庁舎／竣工2008年08月／新築（ページに工事種別の明記なし）／規模:SRC 7F"
+   },
+   {
+    "role": "designer",
+    "company": "フジタ",
+    "source_url": "https://www.fujita.co.jp/works/1121/",
+    "note": "設計施工／志摩市新庁舎／竣工2008年08月／新築（ページに工事種別の明記なし）／規模:SRC 7F"
+   },
+   {
+    "role": "developer",
+    "company": "志摩市",
+    "source_url": "https://www.fujita.co.jp/works/1121/",
+    "note": "建築主（発注者）／志摩市新庁舎／竣工2008年08月／新築（ページに工事種別の明記なし）／規模:SRC 7F"
    }
   ],
   "unknown": []
@@ -17062,6 +18742,24 @@
     "company": "フジ",
     "source_url": "https://www.fujita.co.jp/works/1441/",
     "note": "未確認・名前の一部一致／建築主（発注者）／フジグラン神辺／竣工2005年04月／新築（ページに工事種別の明記なし）／規模:S 4F"
+   }
+  ],
+  "unknown": []
+ },
+ "way/472249788": {
+  "name": "フジグラン東広島",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "フジタ",
+    "source_url": "https://www.fujita.co.jp/works/1447/",
+    "note": "未確認・名前の一部一致／フジグラン東広島／竣工2000年11月／新築（ページに工事種別の明記なし）／規模:S 2F"
+   },
+   {
+    "role": "developer",
+    "company": "フジ",
+    "source_url": "https://www.fujita.co.jp/works/1447/",
+    "note": "未確認・名前の一部一致／建築主（発注者）／フジグラン東広島／竣工2000年11月／新築（ページに工事種別の明記なし）／規模:S 2F"
    }
   ],
   "unknown": []
@@ -17784,22 +19482,10 @@
   "name": "ザ・パークハウス赤坂タワーレジデンス",
   "relations": [
    {
-    "role": "general_contractor",
-    "company": "フジタ",
-    "source_url": "https://www.fujita.co.jp/works/605/",
-    "note": "ザ・パークハウス 赤坂タワーレジデンス／竣工2019年09月／新築（ページに工事種別の明記なし）／設計:株式会社フジタ／規模:RC 21F PH1F"
-   },
-   {
     "role": "designer",
     "company": "フジタ",
     "source_url": "https://www.fujita.co.jp/works/605/",
     "note": "設計（施工会社自身）／ザ・パークハウス 赤坂タワーレジデンス／竣工2019年09月／新築（ページに工事種別の明記なし）／設計:株式会社フジタ／規模:RC 21F PH1F"
-   },
-   {
-    "role": "developer",
-    "company": "三菱地所レジデンス",
-    "source_url": "https://www.fujita.co.jp/works/605/",
-    "note": "建築主（発注者）／ザ・パークハウス 赤坂タワーレジデンス／竣工2019年09月／新築（ページに工事種別の明記なし）／設計:株式会社フジタ／規模:RC 21F PH1F"
    },
    {
     "role": "developer",
@@ -17848,6 +19534,24 @@
     "company": "ステップホアード",
     "source_url": "https://www.fujita.co.jp/works/342/",
     "note": "未確認・名前の一部一致／建築主（発注者）／ホテルリブマックス仙台国分町／竣工2020年11月／新築（ページに工事種別の明記なし）／設計:株式会社ラカンデザイン研究所／規模:S B1～11F"
+   }
+  ],
+  "unknown": []
+ },
+ "way/109969403": {
+  "name": "コンフォートホテル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "フジタ",
+    "source_url": "https://www.fujita.co.jp/works/1169/",
+    "note": "未確認・名前の一部一致／コンフォートホテル仙台東口／竣工2006年03月／新築（ページに工事種別の明記なし）／規模:RC 11F"
+   },
+   {
+    "role": "developer",
+    "company": "ヘルメス・プロパティー",
+    "source_url": "https://www.fujita.co.jp/works/1169/",
+    "note": "未確認・名前の一部一致／建築主（発注者）／コンフォートホテル仙台東口／竣工2006年03月／新築（ページに工事種別の明記なし）／規模:RC 11F"
    }
   ],
   "unknown": []
@@ -18064,6 +19768,30 @@
     "company": "三菱地所",
     "source_url": "https://www.fujita.co.jp/works/17045/",
     "note": "未確認・名前の一部一致／建築主（発注者）／ネストホテル那覇西／竣工2022年01月／新築（ページに工事種別の明記なし）／設計:株式会社フジタ／規模:RC 13F 143室"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1051798672": {
+  "name": "札幌ススキノ病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "フジタ",
+    "source_url": "https://www.fujita.co.jp/works/1301/",
+    "note": "札幌ススキノ病院／ファミリードクターズホーム6・8／竣工2016年04月／新築（ページに工事種別の明記なし）／設計:大和ハウス工業株式会社／規模:RC B1～12F PH1F"
+   },
+   {
+    "role": "designer",
+    "company": "大和ハウス工業",
+    "source_url": "https://www.fujita.co.jp/works/1301/",
+    "note": "設計／札幌ススキノ病院／ファミリードクターズホーム6・8／竣工2016年04月／新築（ページに工事種別の明記なし）／設計:大和ハウス工業株式会社／規模:RC B1～12F PH1F"
+   },
+   {
+    "role": "developer",
+    "company": "ヘルスケア札幌",
+    "source_url": "https://www.fujita.co.jp/works/1301/",
+    "note": "建築主（発注者）／札幌ススキノ病院／ファミリードクターズホーム6・8／竣工2016年04月／新築（ページに工事種別の明記なし）／設計:大和ハウス工業株式会社／規模:RC B1～12F PH1F"
    }
   ],
   "unknown": []
@@ -18326,8 +20054,8 @@
   "unknown": [],
   "memo": "[ゼネコン実績・名前の一部一致で未確定] フジタの実績「練馬文化センター」（https://www.fujita.co.jp/works/20726/）。施工:フジタ 発注:東京都練馬区。"
  },
- "way/1340201411": {
-  "name": "東京都立多摩図書館",
+ "way/331006809": {
+  "name": "多摩区役所・川崎市立多摩図書館など6件が入る建物",
   "relations": [
    {
     "role": "general_contractor",
@@ -18441,7 +20169,7 @@
   "unknown": []
  },
  "relation/5958297": {
-  "name": "国際文化センターコラーレ",
+  "name": "黒部市国際文化センターコラーレ",
   "relations": [
    {
     "role": "general_contractor",
@@ -18682,6 +20410,24 @@
     "company": "清水建設",
     "source_url": "https://www.shimz.co.jp/works/jp_off_202502_bluefront.html",
     "note": "設計（施工会社自身）／BLUE FRONT SHIBAURA TOWER S／竣工2025年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:SRC造、S造 B3-43F-PH1／階数一致（43階）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1182015810": {
+  "name": "Gardenが入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.shimz.co.jp/works/jp_off_202501_m1garden.html",
+    "note": "未確認・名前の一部一致／両国M-１Garden／竣工2025年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:S造、CFT造 8F-PH1"
+   },
+   {
+    "role": "developer",
+    "company": "大坪電気",
+    "source_url": "https://www.shimz.co.jp/works/jp_off_202501_m1garden.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／両国M-１Garden／竣工2025年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:S造、CFT造 8F-PH1"
    }
   ],
   "unknown": []
@@ -19754,6 +21500,18 @@
   ],
   "unknown": []
  },
+ "way/176484720": {
+  "name": "東京建設コンサルタントが入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.shimz.co.jp/works/jp_off_200608_tokyoken.html",
+    "note": "未確認・名前の一部一致／東京建設コンサルタント新本社／竣工2006年8月／新築（ページに工事種別の明記なし）／設計:設計・施工：清水建設／設計・監修：松田平田設計 ／工事監理：東京建設コンサルタント、松田平田設計／規模:RC造 B1-7F-PH1／階数一致（7階）"
+   }
+  ],
+  "unknown": []
+ },
  "way/102519005": {
   "name": "豊洲IHIビル",
   "relations": [
@@ -20372,6 +22130,24 @@
   ],
   "unknown": []
  },
+ "way/553168609": {
+  "name": "順天堂大学医学部附属静岡病院 H棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.shimz.co.jp/works/jp_med_202404_juntendoshizuokah.html",
+    "note": "未確認・名前の一部一致／順天堂大学医学部附属静岡病院 H棟／竣工2024年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:RC造、S造 B1-8F"
+   },
+   {
+    "role": "developer",
+    "company": "学校法人順天堂",
+    "source_url": "https://www.shimz.co.jp/works/jp_med_202404_juntendoshizuokah.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／順天堂大学医学部附属静岡病院 H棟／竣工2024年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:RC造、S造 B1-8F"
+   }
+  ],
+  "unknown": []
+ },
  "relation/12332087": {
   "name": "海老名総合病院",
   "relations": [
@@ -20404,6 +22180,24 @@
     "company": "社会医療法人ジャパンメディカルアライアンス",
     "source_url": "https://www.shimz.co.jp/works/jp_med_202310_ebinahpnew.html",
     "note": "未確認・名前の一部一致／建築主（発注者）／海老名総合病院 新棟／竣工2023年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:RC造、S造 6F／階数一致（6階）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/319792129": {
+  "name": "東大阪病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.shimz.co.jp/works/jp_med_202307_higasiosakahp.html",
+    "note": "未確認・名前の一部一致／東大阪病院／竣工2023年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:RC造、S造 8F-PH1"
+   },
+   {
+    "role": "developer",
+    "company": "社会医療法人有隣会",
+    "source_url": "https://www.shimz.co.jp/works/jp_med_202307_higasiosakahp.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／東大阪病院／竣工2023年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:RC造、S造 8F-PH1"
    }
   ],
   "unknown": []
@@ -20450,20 +22244,26 @@
   ],
   "unknown": []
  },
- "way/543018381": {
+ "way/543018379": {
   "name": "浜松医科大学医学部附属病院",
   "relations": [
    {
     "role": "general_contractor",
     "company": "清水建設",
     "source_url": "https://www.shimz.co.jp/works/jp_med_202212_hama-med.html",
-    "note": "未確認・名前の一部一致／浜松医科大学医学部附属病院／竣工2022年／新築（ページに工事種別の明記なし）／設計:株式会社横河建築設計事務所／規模:RC造 B1-5F"
+    "note": "浜松医科大学医学部附属病院／竣工2022年／新築（ページに工事種別の明記なし）／設計:株式会社横河建築設計事務所／規模:RC造 B1-5F"
+   },
+   {
+    "role": "designer",
+    "company": "横河建築設計事務所",
+    "source_url": "https://www.shimz.co.jp/works/jp_med_202212_hama-med.html",
+    "note": "設計／浜松医科大学医学部附属病院／竣工2022年／新築（ページに工事種別の明記なし）／設計:株式会社横河建築設計事務所／規模:RC造 B1-5F"
    },
    {
     "role": "developer",
     "company": "国立大学法人浜松医科大学",
     "source_url": "https://www.shimz.co.jp/works/jp_med_202212_hama-med.html",
-    "note": "未確認・名前の一部一致／建築主（発注者）／浜松医科大学医学部附属病院／竣工2022年／新築（ページに工事種別の明記なし）／設計:株式会社横河建築設計事務所／規模:RC造 B1-5F"
+    "note": "建築主（発注者）／浜松医科大学医学部附属病院／竣工2022年／新築（ページに工事種別の明記なし）／設計:株式会社横河建築設計事務所／規模:RC造 B1-5F"
    }
   ],
   "unknown": []
@@ -20482,6 +22282,24 @@
     "company": "学校法人獨協学園",
     "source_url": "https://www.shimz.co.jp/works/jp_med_202210_nikkomedi.html",
     "note": "未確認・名前の一部一致／建築主（発注者）／獨協医科大学日光医療センター／竣工2022年／新築（ページに工事種別の明記なし）／設計:株式会社久米設計／規模:RC造、S造、SRC造 5F"
+   }
+  ],
+  "unknown": []
+ },
+ "way/230776537": {
+  "name": "大阪医科薬科大学病院 本館A棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.shimz.co.jp/works/jp_med_202205_ompu.html",
+    "note": "未確認・名前の一部一致／大阪医科薬科大学病院 本館A棟／竣工2022年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:S造、RC造、SRC造 B1-12F-PH2"
+   },
+   {
+    "role": "developer",
+    "company": "学校法人大阪医科薬科大学",
+    "source_url": "https://www.shimz.co.jp/works/jp_med_202205_ompu.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／大阪医科薬科大学病院 本館A棟／竣工2022年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:S造、RC造、SRC造 B1-12F-PH2"
    }
   ],
   "unknown": []
@@ -20570,6 +22388,30 @@
   ],
   "unknown": []
  },
+ "way/1451646226": {
+  "name": "安仁会 水沢病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.shimz.co.jp/works/jp_med_202001_suizawa.html",
+    "note": "安仁会 水沢病院／竣工2020年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:RC造 3F"
+   },
+   {
+    "role": "designer",
+    "company": "清水建設",
+    "source_url": "https://www.shimz.co.jp/works/jp_med_202001_suizawa.html",
+    "note": "設計（施工会社自身）／安仁会 水沢病院／竣工2020年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:RC造 3F"
+   },
+   {
+    "role": "developer",
+    "company": "医療法人安仁会水沢病院",
+    "source_url": "https://www.shimz.co.jp/works/jp_med_202001_suizawa.html",
+    "note": "建築主（発注者）／安仁会 水沢病院／竣工2020年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:RC造 3F"
+   }
+  ],
+  "unknown": []
+ },
  "way/1499923736": {
   "name": "三愛記念病院",
   "relations": [
@@ -20631,6 +22473,30 @@
   "unknown": []
  },
  "way/1377385647": {
+  "name": "セントラル病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.shimz.co.jp/works/jp_med_201901_central.html",
+    "note": "セントラル病院／竣工2019年／新築（ページに工事種別の明記なし）／設計:大旗連合建築設計株式会社／規模:RC造 B1-7F"
+   },
+   {
+    "role": "designer",
+    "company": "大旗連合建築設計",
+    "source_url": "https://www.shimz.co.jp/works/jp_med_201901_central.html",
+    "note": "設計／セントラル病院／竣工2019年／新築（ページに工事種別の明記なし）／設計:大旗連合建築設計株式会社／規模:RC造 B1-7F"
+   },
+   {
+    "role": "developer",
+    "company": "医療法人財団竹政会",
+    "source_url": "https://www.shimz.co.jp/works/jp_med_201901_central.html",
+    "note": "建築主（発注者）／セントラル病院／竣工2019年／新築（ページに工事種別の明記なし）／設計:大旗連合建築設計株式会社／規模:RC造 B1-7F"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1377387920": {
   "name": "セントラル病院",
   "relations": [
    {
@@ -20836,6 +22702,18 @@
     "company": "清水建設",
     "source_url": "https://www.shimz.co.jp/works/jp_med_200903_tsujinaka.html",
     "note": "設計（施工会社自身）／辻仲病院柏の葉／竣工2009年3月／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:RC造、S造 8F"
+   }
+  ],
+  "unknown": []
+ },
+ "way/241199901": {
+  "name": "江南厚生病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.shimz.co.jp/works/jp_med_200712_konan.html",
+    "note": "江南厚生病院／竣工2007年12月／新築（ページに工事種別の明記なし）／設計:日本設計・共同建築設計事務所共同企業体／規模:SRC造、S造 8Ｆ-PH3"
    }
   ],
   "unknown": []
@@ -21827,6 +23705,18 @@
     "company": "アイシン開発",
     "source_url": "https://www.shimz.co.jp/works/jp_fac_201603_advicshanda.html",
     "note": "未確認・名前の一部一致／建築主（発注者）／アドヴィックス半田工場／竣工2016年／新築（ページに工事種別の明記なし）／設計:アイシン開発株式会社／規模:S造 3F-PH1"
+   }
+  ],
+  "unknown": []
+ },
+ "way/161393534": {
+  "name": "清水建設技術研究所・建設技術歴史展示室が入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.shimz.co.jp/works/jp_fac_201301_shimizlabo.html",
+    "note": "未確認・名前の一部一致／清水建設 技術研究所 多目的実験棟／竣工2013年1月／新築（ページに工事種別の明記なし）／規模:S造 6F／階数一致（6階）"
    }
   ],
   "unknown": []
@@ -23469,6 +25359,24 @@
   ],
   "unknown": []
  },
+ "way/1537178766": {
+  "name": "箱根小涌園ユネッサン・ファミリーマートが入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.shimz.co.jp/works/jp_com_200012_hakone.html",
+    "note": "未確認・名前の一部一致／箱根小涌園ユネッサン／竣工2000年12月／新築（ページに工事種別の明記なし）／設計:設計・監理：日本設計／展示演出設計：乃村工藝社／規模:S、SRC、RC、木造 B2-3F-PH1"
+   },
+   {
+    "role": "developer",
+    "company": "藤田観光",
+    "source_url": "https://www.shimz.co.jp/works/jp_lei_202306_yunessun.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／箱根小涌園 ユネッサンプール棟／竣工2023年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:S造、RC造 2F／階数が合わない（実績2階・地図5階）"
+   }
+  ],
+  "unknown": []
+ },
  "way/1120009303": {
   "name": "チャチャタウン小倉",
   "relations": [
@@ -23519,6 +25427,24 @@
     "company": "日建設計",
     "source_url": "https://www.shimz.co.jp/works/jp_com_199908_urawa.html",
     "note": "設計／浦和センチュリーシティ／竣工1999年8月／新築（ページに工事種別の明記なし）／設計:日建設計／規模:地下：鉄筋コンクリート造、鉄骨鉄筋コンクリート造／地上：鉄骨造、鉄骨コンクリート造／地下3階、地上20階、塔屋1階／階数一致（20階）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/242800838": {
+  "name": "ゆめタウン高松",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.shimz.co.jp/works/jp_com_199811_yume.html",
+    "note": "ゆめタウン高松／竣工1998年11月／新築（ページに工事種別の明記なし）／設計:清水建設／規模:本館：鉄筋コンクリート造・鉄骨複合造、地下1階、地上2階、塔屋1階／南館：鉄骨造、地上2階"
+   },
+   {
+    "role": "designer",
+    "company": "清水建設",
+    "source_url": "https://www.shimz.co.jp/works/jp_com_199811_yume.html",
+    "note": "設計（施工会社自身）／ゆめタウン高松／竣工1998年11月／新築（ページに工事種別の明記なし）／設計:清水建設／規模:本館：鉄筋コンクリート造・鉄骨複合造、地下1階、地上2階、塔屋1階／南館：鉄骨造、地上2階"
    }
   ],
   "unknown": []
@@ -24262,6 +26188,30 @@
   ],
   "unknown": []
  },
+ "way/1452258690": {
+  "name": "レクサス成田",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://www.kajima.co.jp/project/detail/202306ln.html",
+    "note": "レクサス成田／竣工2023年6月／新築（ページに工事種別の明記なし）／設計:鹿島"
+   },
+   {
+    "role": "designer",
+    "company": "鹿島建設",
+    "source_url": "https://www.kajima.co.jp/project/detail/202306ln.html",
+    "note": "設計（施工会社自身）／レクサス成田／竣工2023年6月／新築（ページに工事種別の明記なし）／設計:鹿島"
+   },
+   {
+    "role": "developer",
+    "company": "千葉トヨタ自動車",
+    "source_url": "https://www.kajima.co.jp/project/detail/202306ln.html",
+    "note": "建築主（発注者）／レクサス成田／竣工2023年6月／新築（ページに工事種別の明記なし）／設計:鹿島"
+   }
+  ],
+  "unknown": []
+ },
  "way/140013175": {
   "name": "3rd MINAMI AOYAMA",
   "relations": [
@@ -24318,6 +26268,24 @@
     "company": "日本郵政",
     "source_url": "https://www.kajima.co.jp/project/detail/202208hjb.html",
     "note": "設計／広島JPビルディング／竣工2022年8月／新築（ページに工事種別の明記なし）／設計:日本郵政一級建築士事務所 （設計協力：久米設計）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/97789346": {
+  "name": "中国新聞 北館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://www.kajima.co.jp/project/detail/202203csnb.html",
+    "note": "未確認・名前の一部一致／中国新聞 北館／竣工2022年3月／新築（ページに工事種別の明記なし）／設計:大旗連合建築設計"
+   },
+   {
+    "role": "developer",
+    "company": "中国新聞社",
+    "source_url": "https://www.kajima.co.jp/project/detail/202203csnb.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／中国新聞 北館／竣工2022年3月／新築（ページに工事種別の明記なし）／設計:大旗連合建築設計"
    }
   ],
   "unknown": []
@@ -24706,6 +26674,30 @@
   ],
   "unknown": []
  },
+ "way/444571991": {
+  "name": "ゆめタウン徳山",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://www.kajima.co.jp/project/detail/201608yumett.html",
+    "note": "ゆめタウン徳山／竣工2016年8月／新築（ページに工事種別の明記なし）／設計:鹿島"
+   },
+   {
+    "role": "designer",
+    "company": "鹿島建設",
+    "source_url": "https://www.kajima.co.jp/project/detail/201608yumett.html",
+    "note": "設計（施工会社自身）／ゆめタウン徳山／竣工2016年8月／新築（ページに工事種別の明記なし）／設計:鹿島"
+   },
+   {
+    "role": "developer",
+    "company": "イズミ",
+    "source_url": "https://www.kajima.co.jp/project/detail/201608yumett.html",
+    "note": "建築主（発注者）／ゆめタウン徳山／竣工2016年8月／新築（ページに工事種別の明記なし）／設計:鹿島"
+   }
+  ],
+  "unknown": []
+ },
  "way/153133102": {
   "name": "KTビル",
   "relations": [
@@ -24726,6 +26718,24 @@
     "company": "日建設計",
     "source_url": "https://www.kajima.co.jp/project/detail/201609sgkb.html",
     "note": "設計／小学館ビル／竣工2016年9月／新築（ページに工事種別の明記なし）／設計:日建設計"
+   }
+  ],
+  "unknown": []
+ },
+ "relation/8461680": {
+  "name": "LECT",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://www.kajima.co.jp/project/detail/201704lect.html",
+    "note": "LECT／竣工2017年4月／新築（ページに工事種別の明記なし）／設計:基本設計：アール・アイ・エー 実施設計：鹿島"
+   },
+   {
+    "role": "developer",
+    "company": "イズミ",
+    "source_url": "https://www.kajima.co.jp/project/detail/201704lect.html",
+    "note": "建築主（発注者）／LECT／竣工2017年4月／新築（ページに工事種別の明記なし）／設計:基本設計：アール・アイ・エー 実施設計：鹿島"
    }
   ],
   "unknown": []
@@ -24840,6 +26850,24 @@
     "company": "安井建築設計事務所",
     "source_url": "https://www.kajima.co.jp/project/detail/201412hndsc.html",
     "note": "設計／半田市庁舎／竣工2014年12月／新築（ページに工事種別の明記なし）／設計:半田市、安井建築設計事務所"
+   }
+  ],
+  "unknown": []
+ },
+ "way/312061134": {
+  "name": "東雲合同庁舎が入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://www.kajima.co.jp/project/detail/201307snnmg.html",
+    "note": "未確認・名前の一部一致／東雲合同庁舎／竣工2013年7月／新築（ページに工事種別の明記なし）／設計:久米設計・鹿島 設計共同企業体"
+   },
+   {
+    "role": "developer",
+    "company": "東雲グリーンフロンティアPFI",
+    "source_url": "https://www.kajima.co.jp/project/detail/201307snnmg.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／東雲合同庁舎／竣工2013年7月／新築（ページに工事種別の明記なし）／設計:久米設計・鹿島 設計共同企業体"
    }
   ],
   "unknown": []
@@ -25552,6 +27580,30 @@
   ],
   "unknown": []
  },
+ "way/191401540": {
+  "name": "ホテルモントレエーデルホフ札幌",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://www.kajima.co.jp/project/detail/maruito-sapporo.html",
+    "note": "マルイト札幌ビル、ホテルモントレエーデルホフ札幌／竣工2000年10月／新築（ページに工事種別の明記なし）／設計:鹿島"
+   },
+   {
+    "role": "designer",
+    "company": "鹿島建設",
+    "source_url": "https://www.kajima.co.jp/project/detail/maruito-sapporo.html",
+    "note": "設計（施工会社自身）／マルイト札幌ビル、ホテルモントレエーデルホフ札幌／竣工2000年10月／新築（ページに工事種別の明記なし）／設計:鹿島"
+   },
+   {
+    "role": "developer",
+    "company": "マルイト",
+    "source_url": "https://www.kajima.co.jp/project/detail/maruito-sapporo.html",
+    "note": "建築主（発注者）／マルイト札幌ビル、ホテルモントレエーデルホフ札幌／竣工2000年10月／新築（ページに工事種別の明記なし）／設計:鹿島"
+   }
+  ],
+  "unknown": []
+ },
  "way/178424065": {
   "name": "マルイト難波ビル",
   "relations": [
@@ -25618,7 +27670,25 @@
   ],
   "unknown": []
  },
- "way/155381720": {
+ "relation/5540116": {
+  "name": "ゆめタウンみゆき",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://www.kajima.co.jp/project/detail/200910tmtwn.html",
+    "note": "未確認・名前の一部一致／ゆめタウンみゆき／竣工2009年10月／新築（ページに工事種別の明記なし）／設計:鹿島"
+   },
+   {
+    "role": "developer",
+    "company": "イズミ",
+    "source_url": "https://www.kajima.co.jp/project/detail/200910tmtwn.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／ゆめタウンみゆき／竣工2009年10月／新築（ページに工事種別の明記なし）／設計:鹿島"
+   }
+  ],
+  "unknown": []
+ },
+ "relation/5703639": {
   "name": "ゆめタウンみゆき",
   "relations": [
    {
@@ -25752,6 +27822,18 @@
     "company": "鹿島建設",
     "source_url": "https://www.kajima.co.jp/project/detail/office_commerce01_1510_032.html",
     "note": "未確認・名前の一部一致／銀座一丁目イーストビル／竣工2008年5月／新築（ページに工事種別の明記なし）／規模:地上9階／地下1階／塔屋2階／階数一致（9階）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/149090076": {
+  "name": "ワールドビジネスガーデン内郵便局・ローソンが入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://www.kajima.co.jp/project/detail/office_commerce01_1510_010.html",
+    "note": "未確認・名前の一部一致／ワールドビジネスガーデン（WBG）／竣工1991年10月／新築（ページに工事種別の明記なし）／規模:地上35階／地下1階"
    }
   ],
   "unknown": []
@@ -26176,6 +28258,36 @@
   ],
   "unknown": []
  },
+ "way/436234025": {
+  "name": "加古川中央市民病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_2865.html",
+    "note": "加古川中央市民病院／竣工2024年9月／新築（ページに工事種別の明記なし）／設計:大林組"
+   },
+   {
+    "role": "designer",
+    "company": "大林組",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_2865.html",
+    "note": "設計（施工会社自身）／加古川中央市民病院／竣工2024年9月／新築（ページに工事種別の明記なし）／設計:大林組"
+   },
+   {
+    "role": "developer",
+    "company": "加古川市民病院機構",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_2865.html",
+    "note": "建築主（発注者）／加古川中央市民病院／竣工2024年9月／新築（ページに工事種別の明記なし）／設計:大林組"
+   },
+   {
+    "role": "designer",
+    "company": "久米設計",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_2077.html",
+    "note": "設計／加古川中央市民病院／竣工2016年4月／新築（ページに工事種別の明記なし）／設計:久米設計、大林組"
+   }
+  ],
+  "unknown": []
+ },
  "way/1147394005": {
   "name": "イノゲート大阪",
   "relations": [
@@ -26526,6 +28638,30 @@
     "company": "大林組",
     "source_url": "https://www.obayashi.co.jp/works/detail/work_2696.html",
     "note": "設計（施工会社自身）／oak港南品川／竣工2022年7月／新築（ページに工事種別の明記なし）／設計:大林組"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1199509539": {
+  "name": "京都済生会病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_2676.html",
+    "note": "京都済生会病院／竣工2022年2月／新築（ページに工事種別の明記なし）／設計:内藤建築事務所"
+   },
+   {
+    "role": "designer",
+    "company": "内藤建築事務所",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_2676.html",
+    "note": "設計／京都済生会病院／竣工2022年2月／新築（ページに工事種別の明記なし）／設計:内藤建築事務所"
+   },
+   {
+    "role": "developer",
+    "company": "恩賜財団済生会支部京都府済生会",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_2676.html",
+    "note": "建築主（発注者）／京都済生会病院／竣工2022年2月／新築（ページに工事種別の明記なし）／設計:内藤建築事務所"
    }
   ],
   "unknown": []
@@ -27238,6 +29374,30 @@
   ],
   "unknown": []
  },
+ "way/205687376": {
+  "name": "都ホテル 博多",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_2397.html",
+    "note": "都ホテル 博多／竣工2019年9月／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:三菱地所設計"
+   },
+   {
+    "role": "designer",
+    "company": "三菱地所設計",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_2397.html",
+    "note": "設計／都ホテル 博多／竣工2019年9月／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:三菱地所設計"
+   },
+   {
+    "role": "developer",
+    "company": "近鉄不動産",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_2397.html",
+    "note": "建築主（発注者）／都ホテル 博多／竣工2019年9月／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:三菱地所設計"
+   }
+  ],
+  "unknown": []
+ },
  "way/1120226117": {
   "name": "ホテル古湧園 遥",
   "relations": [
@@ -27638,22 +29798,10 @@
   "name": "MJR赤坂タワー",
   "relations": [
    {
-    "role": "general_contractor",
-    "company": "大林組",
-    "source_url": "https://www.obayashi.co.jp/works/detail/work_2219.html",
-    "note": "MJR赤坂タワー／竣工2017年10月／新築（ページに工事種別の明記なし）／設計:梓設計"
-   },
-   {
     "role": "designer",
     "company": "梓設計",
     "source_url": "https://www.obayashi.co.jp/works/detail/work_2219.html",
     "note": "設計／MJR赤坂タワー／竣工2017年10月／新築（ページに工事種別の明記なし）／設計:梓設計"
-   },
-   {
-    "role": "developer",
-    "company": "九州旅客鉄道",
-    "source_url": "https://www.obayashi.co.jp/works/detail/work_2219.html",
-    "note": "建築主（発注者）／MJR赤坂タワー／竣工2017年10月／新築（ページに工事種別の明記なし）／設計:梓設計"
    }
   ],
   "unknown": []
@@ -27672,6 +29820,30 @@
     "company": "大林組",
     "source_url": "https://www.obayashi.co.jp/works/detail/work_2213.html",
     "note": "設計（施工会社自身）／桜橋御幸ビル／竣工2017年9月／新築（ページに工事種別の明記なし）／設計:日建設計、大林組"
+   }
+  ],
+  "unknown": []
+ },
+ "way/305933783": {
+  "name": "藤田医科大学ばんたね病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_2209.html",
+    "note": "藤田医科大学ばんたね病院／竣工2017年8月／新築（ページに工事種別の明記なし）／設計:大林組"
+   },
+   {
+    "role": "designer",
+    "company": "大林組",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_2209.html",
+    "note": "設計（施工会社自身）／藤田医科大学ばんたね病院／竣工2017年8月／新築（ページに工事種別の明記なし）／設計:大林組"
+   },
+   {
+    "role": "developer",
+    "company": "藤田学園",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_2209.html",
+    "note": "建築主（発注者）／藤田医科大学ばんたね病院／竣工2017年8月／新築（ページに工事種別の明記なし）／設計:大林組"
    }
   ],
   "unknown": []
@@ -28282,6 +30454,30 @@
   ],
   "unknown": []
  },
+ "way/384167263": {
+  "name": "アワーズイン阪急",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_1817.html",
+    "note": "アワーズイン阪急／阪急大井町ガーデン／竣工2014年2月／新築（ページに工事種別の明記なし）／設計:大林組"
+   },
+   {
+    "role": "designer",
+    "company": "大林組",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_1817.html",
+    "note": "設計（施工会社自身）／アワーズイン阪急／阪急大井町ガーデン／竣工2014年2月／新築（ページに工事種別の明記なし）／設計:大林組"
+   },
+   {
+    "role": "developer",
+    "company": "大井開発",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_1817.html",
+    "note": "建築主（発注者）／アワーズイン阪急／阪急大井町ガーデン／竣工2014年2月／新築（ページに工事種別の明記なし）／設計:大林組"
+   }
+  ],
+  "unknown": []
+ },
  "way/139486800": {
   "name": "青山ビル",
   "relations": [
@@ -28506,6 +30702,24 @@
     "company": "イトーヨーカ堂",
     "source_url": "https://www.obayashi.co.jp/works/detail/work_1637.html",
     "note": "未確認・名前の一部一致／建築主（発注者）／アリオ鷲宮／竣工2012年11月／新築（ページに工事種別の明記なし）／設計:東急設計コンサルタント、大林組"
+   }
+  ],
+  "unknown": []
+ },
+ "way/518794939": {
+  "name": "熊谷商工信用組合本店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_1632.html",
+    "note": "未確認・名前の一部一致／熊谷商工信用組合本店／竣工2012年9月／新築（ページに工事種別の明記なし）／設計:三菱地所設計"
+   },
+   {
+    "role": "developer",
+    "company": "熊谷商工信用組合",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_1632.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／熊谷商工信用組合本店／竣工2012年9月／新築（ページに工事種別の明記なし）／設計:三菱地所設計"
    }
   ],
   "unknown": []
@@ -28992,6 +31206,24 @@
     "company": "日本設計",
     "source_url": "https://www.obayashi.co.jp/works/detail/work_1046.html",
     "note": "設計／仙台マークワン／竣工2008年7月／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:日本設計"
+   }
+  ],
+  "unknown": []
+ },
+ "way/238320457": {
+  "name": "ルポンドシエルビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://www.obayashi.co.jp/works/detail/1312.html",
+    "note": "未確認・名前の一部一致／ルポンドシエルビル／竣工2007年／新築（ページに工事種別の明記なし）／設計:大林組"
+   },
+   {
+    "role": "developer",
+    "company": "大林不動産",
+    "source_url": "https://www.obayashi.co.jp/works/detail/1312.html",
+    "note": "未確認・名前の一部一致／建築主（発注者）／ルポンドシエルビル／竣工2007年／新築（ページに工事種別の明記なし）／設計:大林組"
    }
   ],
   "unknown": []
@@ -29568,6 +31800,30 @@
     "company": "山下設計",
     "source_url": "https://www.obayashi.co.jp/works/detail/work_57.html",
     "note": "設計／NHK　広島放送センタービル／竣工1994年8月／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:山下設計"
+   }
+  ],
+  "unknown": []
+ },
+ "way/365806242": {
+  "name": "久留米市役所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_12.html",
+    "note": "久留米市新庁舎／竣工1994年11月／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:菊竹清訓建築設計事務所"
+   },
+   {
+    "role": "designer",
+    "company": "菊竹清訓建築設計事務所",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_12.html",
+    "note": "設計／久留米市新庁舎／竣工1994年11月／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:菊竹清訓建築設計事務所"
+   },
+   {
+    "role": "developer",
+    "company": "久留米市",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_12.html",
+    "note": "建築主（発注者）／久留米市新庁舎／竣工1994年11月／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:菊竹清訓建築設計事務所"
    }
   ],
   "unknown": []
@@ -30154,6 +32410,18 @@
   ],
   "unknown": []
  },
+ "way/159801677": {
+  "name": "in bloomが入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://www.takenaka.co.jp/majorworks/21201242024.html",
+    "note": "未確認・名前の一部一致／INBLOOM／竣工2024／新築（ページに工事種別の明記なし）／規模:鉄筋コンクリート造,屋根鉄骨造/地下1階,地上3階／階数が合わない（実績3階・地図9階）"
+   }
+  ],
+  "unknown": []
+ },
  "way/548694425": {
   "name": "WITH HARAJUKU",
   "relations": [
@@ -30214,6 +32482,18 @@
   ],
   "unknown": []
  },
+ "way/953913048": {
+  "name": "ME TOKYOが入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://www.takenaka.co.jp/majorworks/21110982012.html",
+    "note": "未確認・名前の一部一致／TOKYO／竣工2012／新築（ページに工事種別の明記なし）／規模:鉄骨造／地下1階，地上3階"
+   }
+  ],
+  "unknown": []
+ },
  "way/1209060758": {
   "name": "へんばや商店宮川店",
   "relations": [
@@ -30222,6 +32502,24 @@
     "company": "竹中工務店",
     "source_url": "https://www.takenaka.co.jp/majorworks/31901452009.html",
     "note": "設計施工／へんばや商店宮川店／竣工2009／新築（ページに工事種別の明記なし）／規模:鉄筋コンクリート造,一部鉄骨造／／ 地上2階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/205749103": {
+  "name": "福寿園京都本店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://www.takenaka.co.jp/majorworks/42701342008.html",
+    "note": "福寿園京都本店／竣工2008／新築（ページに工事種別の明記なし）／規模:鉄骨造／地下1階、地上9階"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://www.takenaka.co.jp/majorworks/42701342008.html",
+    "note": "設計施工／福寿園京都本店／竣工2008／新築（ページに工事種別の明記なし）／規模:鉄骨造／地下1階、地上9階"
    }
   ],
   "unknown": []
@@ -30330,6 +32628,36 @@
     "company": "竹中工務店",
     "source_url": "https://www.takenaka.co.jp/majorworks/11702012008.html",
     "note": "設計施工／リッチモンドホテル帯広駅前／竣工2008／新築（ページに工事種別の明記なし）／規模:鉄骨鉄筋コンクリート造／ ／地上14階"
+   }
+  ],
+  "unknown": []
+ },
+ "relation/19196294": {
+  "name": "ホテルドリームゲート舞浜",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://www.takenaka.co.jp/majorworks/24203412004.html",
+    "note": "ホテルドリームゲート舞浜／竣工2004／新築（ページに工事種別の明記なし）／JV（構成社はページ記載）／設計:東日本旅客鉄道・ジェイアール東日本建築設計事務所／ 竹中工務店／規模:鉄筋コンクリート造，一部鉄骨造／ ／地上2階"
+   },
+   {
+    "role": "designer",
+    "company": "東日本旅客鉄道",
+    "source_url": "https://www.takenaka.co.jp/majorworks/24203412004.html",
+    "note": "設計／ホテルドリームゲート舞浜／竣工2004／新築（ページに工事種別の明記なし）／JV（構成社はページ記載）／設計:東日本旅客鉄道・ジェイアール東日本建築設計事務所／ 竹中工務店／規模:鉄筋コンクリート造，一部鉄骨造／ ／地上2階"
+   },
+   {
+    "role": "designer",
+    "company": "ジェイアール東日本建築設計事務所",
+    "source_url": "https://www.takenaka.co.jp/majorworks/24203412004.html",
+    "note": "設計／ホテルドリームゲート舞浜／竣工2004／新築（ページに工事種別の明記なし）／JV（構成社はページ記載）／設計:東日本旅客鉄道・ジェイアール東日本建築設計事務所／ 竹中工務店／規模:鉄筋コンクリート造，一部鉄骨造／ ／地上2階"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://www.takenaka.co.jp/majorworks/24203412004.html",
+    "note": "設計（施工会社自身）／ホテルドリームゲート舞浜／竣工2004／新築（ページに工事種別の明記なし）／JV（構成社はページ記載）／設計:東日本旅客鉄道・ジェイアール東日本建築設計事務所／ 竹中工務店／規模:鉄筋コンクリート造，一部鉄骨造／ ／地上2階"
    }
   ],
   "unknown": []
@@ -30886,7 +33214,7 @@
   ],
   "unknown": []
  },
- "way/820391327": {
+ "way/172229427": {
   "name": "阪急オアシスくまた店",
   "relations": [
    {
@@ -30984,6 +33312,18 @@
     "company": "東洋建設",
     "source_url": "https://www.toyo-const.co.jp/construction/const-result/",
     "note": "未確認・名前の一部一致／さわやか信用金庫羽田支店／竣工2019年／新築（ページに工事種別の明記なし）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/210921876": {
+  "name": "福井公共職業安定所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "東洋建設",
+    "source_url": "https://www.toyo-const.co.jp/construction/const-result/",
+    "note": "福井公共職業安定所／竣工2010年／新築（ページに工事種別の明記なし）／一覧ページのみ（物件名・所在）"
    }
   ],
   "unknown": []
@@ -31528,14 +33868,14 @@
   ],
   "unknown": []
  },
- "way/277523993": {
-  "name": "巣鴨信用金庫 本店",
+ "way/687555114": {
+  "name": "巣鴨信用金庫",
   "relations": [
    {
     "role": "general_contractor",
     "company": "本間組",
     "source_url": "https://www.honmagumi.co.jp/works/45262/",
-    "note": "未確認・名前の一部一致／巣鴨信用金庫／新築（ページに工事種別の明記なし）／規模:鉄筋コンクリート造 ８階建／階数一致（8階）"
+    "note": "巣鴨信用金庫／新築（ページに工事種別の明記なし）／規模:鉄筋コンクリート造 ８階建"
    }
   ],
   "unknown": []
@@ -31612,6 +33952,18 @@
   ],
   "unknown": []
  },
+ "way/1011743208": {
+  "name": "名取デンタルクリニック",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "本間組",
+    "source_url": "https://www.honmagumi.co.jp/works/514/",
+    "note": "名取デンタルクリニック／竣工2006年 6月／新築（ページに工事種別の明記なし）／規模:鉄骨造 ２階"
+   }
+  ],
+  "unknown": []
+ },
  "way/32531899": {
   "name": "ヨークベニマル瀬上店",
   "relations": [
@@ -31620,6 +33972,18 @@
     "company": "佐藤工業（福島）",
     "source_url": "https://sato-kogyo.co.jp/works/%e3%83%a8%e3%83%bc%e3%82%af%e3%83%99%e3%83%8b%e3%83%9e%e3%83%ab%e7%80%ac%e4%b8%8a%e5%ba%97/",
     "note": "未確認・名前の一部一致／ヨークベニマル瀬上店／新築工事／規模:商業施設/建て替え工事(新築)／ S造/平屋建て/延床面積1,452.88㎡"
+   }
+  ],
+  "unknown": []
+ },
+ "way/668416536": {
+  "name": "福島赤十字病院 (鹿島・佐藤JV)",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "佐藤工業（福島）",
+    "source_url": "https://sato-kogyo.co.jp/works/%e7%a6%8f%e5%b3%b6%e8%b5%a4%e5%8d%81%e5%ad%97%e7%97%85%e9%99%a2-%ef%bc%88%e9%b9%bf%e5%b3%b6%e3%83%bb%e4%bd%90%e8%97%a4jv%ef%bc%89/",
+    "note": "福島赤十字病院 （鹿島・佐藤JV）／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／規模:S造/地上7階/延床面積21,046.98㎡"
    }
   ],
   "unknown": []
@@ -31686,6 +34050,18 @@
     "company": "西武建設",
     "source_url": "https://www.seibu-const.co.jp/works/works0062.html",
     "note": "未確認・名前の一部一致／（仮称）高田馬場計画新築工事／竣工2021年／新築工事"
+   }
+  ],
+  "unknown": []
+ },
+ "way/96159996": {
+  "name": "関東マツダ高田馬場店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西武建設",
+    "source_url": "https://www.seibu-const.co.jp/works/works0030.html",
+    "note": "（仮称）関東マツダ高田馬場店新築工事／竣工2016年／新築工事"
    }
   ],
   "unknown": []
@@ -31896,6 +34272,36 @@
     "company": "加賀田組",
     "source_url": "https://www.kagata.co.jp/works/detail/id/24",
     "note": "未確認・名前の一部一致／建築 ケーズデンキ燕三条店／竣工2009年11月／新築（ページに工事種別の明記なし）／設計:(株)ノア設計事務所／規模:Ｓ造 平屋建 延床6,986㎡"
+   }
+  ],
+  "unknown": []
+ },
+ "way/484165846": {
+  "name": "瀬戸田光照苑",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "ツネイシクラフト&ファシリティーズ",
+    "source_url": "https://tsuneishi-fc.com/construction/results/sc15",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／ツネイシクラフト＆ファシリティーズ株式会社 TSUNEISHI FACILITIES&CRAFT CO.,LTD.／竣工平成23年3月24日／新築（ページに工事種別の明記なし）／設計:有限会社建築設計事務所 第一工房／規模:ＲＣ造 地上1階"
+   },
+   {
+    "role": "developer",
+    "company": "尾道市",
+    "source_url": "https://tsuneishi-fc.com/construction/results/sc15",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／ツネイシクラフト＆ファシリティーズ株式会社 TSUNEISHI FACILITIES&CRAFT CO.,LTD.／竣工平成23年3月24日／新築（ページに工事種別の明記なし）／設計:有限会社建築設計事務所 第一工房／規模:ＲＣ造 地上1階"
+   }
+  ],
+  "unknown": []
+ },
+ "way/692167288": {
+  "name": "KNOCK CUCINA BUONA ITALIANA 恵比寿店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "エイムクリエイツ",
+    "source_url": "https://www.aim-create.co.jp/showcasesearch/restaurant/item_a1942",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／KNOCK CUCINA BUONA ITALIANA 恵比寿店／新築（ページに工事種別の明記なし）／設計:Lyog5aSW6YOo44K144Kk44OI6KGo56S655So44GuQ1NT44GM44GT44GT44Gr5YWl44KK44G+44GZ44CCICovDQoJLmhvZ2Ugew0KDQoJfQ=="
    }
   ],
   "unknown": []
@@ -32164,6 +34570,18 @@
   ],
   "unknown": []
  },
+ "way/96378078": {
+  "name": "Hermesが入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "佐藤秀",
+    "source_url": "https://www.satohide.co.jp/works/office14/",
+    "note": "未確認・名前の一部一致／ＨＥＲＭＥＳビル／竣工2010年9月／新築（ページに工事種別の明記なし）／設計:株式会社設計センター／規模:ＲＣ造"
+   }
+  ],
+  "unknown": []
+ },
  "way/531915915": {
   "name": "ドナルド・マクドナルド・ハウス せたがや",
   "relations": [
@@ -32296,11 +34714,36 @@
   ],
   "unknown": []
  },
+ "way/414634070": {
+  "name": "眼科こがクリニック増築",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "岩永組",
+    "source_url": "https://i-gumi.co.jp/showcase/iryou/067.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／眼科こがクリニック新築工事／竣工令和2年9月／新築工事／設計:有限会社グローバルアーキテクツチーム・ガット"
+   }
+  ],
+  "unknown": [],
+  "memo": "[ゼネコン実績・所在地と階数だけ一致で未確定] 岩永組の実績「眼科こがクリニック増築工事」（https://i-gumi.co.jp/showcase/iryou/076.html）の所在地の70m以内にある、階数の合う建物。施工:岩永組。"
+ },
  "way/1339989568": {
   "name": "肥後銀行南熊本支店改修",
   "relations": [],
   "unknown": [],
   "memo": "[ゼネコン実績・改修工事] 岩永組が改修工事を担当（肥後銀行南熊本支店改修工事、https://i-gumi.co.jp/showcase/shougyo/071.html）。新築の施工会社ではない。"
+ },
+ "way/464822176": {
+  "name": "芳野旅館災害復旧",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "岩永組",
+    "source_url": "https://i-gumi.co.jp/showcase/shougyo/065.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／芳野旅館災害復旧工事／新築（ページに工事種別の明記なし）／設計:磯田節子／ 有限会社 UL設計室／ 有限会社 来夢建築設計事務所／ 株式会社 連空間デザイン研究所／ 有限会社 大央設備設計事務所／規模:鉄骨造"
+   }
+  ],
+  "unknown": []
  },
  "way/1115623359": {
   "name": "向陽台病院外部改修",
@@ -32322,6 +34765,66 @@
     "company": "丸海",
     "source_url": "https://www.iwatachizaki.jp/result/detail/526.html",
     "note": "建築主（発注者）／綾ニセコ／竣工2016年11月／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/317614567": {
+  "name": "今岡工業株式会社",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "今岡工業",
+    "source_url": "https://imaokakogyo.com/casebook/casebooks/view/90",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／今岡工業株式会社／新築（ページに工事種別の明記なし）"
+   },
+   {
+    "role": "developer",
+    "company": "医療法人社団水澄み会",
+    "source_url": "https://imaokakogyo.com/casebook/casebooks/view/90",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／今岡工業株式会社／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/422110426": {
+  "name": "今岡工業株式会社",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "今岡工業",
+    "source_url": "https://imaokakogyo.com/casebook/casebooks/view/61",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／今岡工業株式会社／新築（ページに工事種別の明記なし）／規模:木造 2階建／建築面積 570.94m²／延面積 239.95m²／敷地面積 124.56m²／"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1366370321": {
+  "name": "今岡工業株式会社",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "今岡工業",
+    "source_url": "https://imaokakogyo.com/casebook/casebooks/view/25",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／今岡工業株式会社／新築（ページに工事種別の明記なし）"
+   },
+   {
+    "role": "developer",
+    "company": "島根ダイハツ販売",
+    "source_url": "https://imaokakogyo.com/casebook/casebooks/view/25",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／今岡工業株式会社／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/110245300": {
+  "name": "ネベル仙台一番町recent",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "多田建設",
+    "source_url": "https://www.tada-con.co.jp/results/%e3%83%8d%e3%83%99%e3%83%ab%e4%bb%99%e5%8f%b0%e4%b8%80%e7%95%aa%e7%94%barecent/",
+    "note": "ネベル仙台一番町recent／竣工2024年／新築（ページに工事種別の明記なし）／規模:RC造地上15階／所在地の70m以内・名前の一部一致"
    }
   ],
   "unknown": []
@@ -32542,6 +35045,36 @@
   ],
   "unknown": []
  },
+ "way/1373247054": {
+  "name": "株式会社 鈴木工務店",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・所在地と階数だけ一致で未確定] 鈴木工務店の実績「株式会社 鈴木工務店」（https://www.suzuki-komuten.co.jp/works/public/works04.html）の所在地の70m以内にある、階数の合う建物。施工:鈴木工務店。"
+ },
+ "way/1375478155": {
+  "name": "株式会社 鈴木工務店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鈴木工務店",
+    "source_url": "https://www.suzuki-komuten.co.jp/works/business/works03.html",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／株式会社 鈴木工務店／新築工事／設計:（有）青葉設計事務所様／規模:施工・管理業務（新築）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1370865308": {
+  "name": "株式会社 鈴木工務店",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・所在地と階数だけ一致で未確定] 鈴木工務店の実績「株式会社 鈴木工務店」（https://www.suzuki-komuten.co.jp/works/medical/works08.html）の所在地の70m以内にある、階数の合う建物。施工:鈴木工務店。 [ゼネコン実績・所在地と階数だけ一致で未確定] 鈴木工務店の実績「株式会社 鈴木工務店」（https://www.suzuki-komuten.co.jp/works/medical/works04.html）の所在地の70m以内にある、階数の合う建物。施工:鈴木工務店。"
+ },
+ "way/216393214": {
+  "name": "株式会社 鈴木工務店",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・所在地と階数だけ一致で未確定] 鈴木工務店の実績「株式会社 鈴木工務店」（https://www.suzuki-komuten.co.jp/works/business/works04.html）の所在地の70m以内にある、階数の合う建物。施工:鈴木工務店。"
+ },
  "way/600394706": {
   "name": "藤和南町田ハイタウン",
   "relations": [
@@ -32686,6 +35219,30 @@
   ],
   "unknown": []
  },
+ "way/509352029": {
+  "name": "平成22年度 第5号 草津用水地区北側送水管路その1",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "三東工業社",
+    "source_url": "https://www.santo.co.jp/works/511/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／平成22年度 第5号 草津用水地区北側送水管路その１工事／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1383900353": {
+  "name": "アートミュージアム高森",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "三東工業社",
+    "source_url": "https://www.santo.co.jp/works/658/",
+    "note": "アートミュージアム高森／竣工2007年／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
+ },
  "way/263622694": {
   "name": "甲賀看護専門学校",
   "relations": [
@@ -32742,6 +35299,30 @@
     "company": "埼玉建興",
     "source_url": "https://saitamakenko.co.jp/works/sk9438/",
     "note": "特別養護老人ホーム マッシーテラス／竣工2008年／新築（ページに工事種別の明記なし）／規模:鉄骨造／4階建／"
+   }
+  ],
+  "unknown": []
+ },
+ "way/592321709": {
+  "name": "川口信用金庫が入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "埼玉建興",
+    "source_url": "https://saitamakenko.co.jp/works/sk19510/",
+    "note": "未確認・名前の一部一致／川口信用金庫 戸田支店／竣工2021年／新築（ページに工事種別の明記なし）／規模:鉄筋コンクリート造／2階建／階数が合わない（実績2階・地図9階）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/925623786": {
+  "name": "川口信用金庫 川口中央支店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "埼玉建興",
+    "source_url": "https://saitamakenko.co.jp/works/sk15505/",
+    "note": "川口信用金庫 川口中央支店／竣工2015年／新築（ページに工事種別の明記なし）／規模:その他／2階建"
    }
   ],
   "unknown": []
@@ -32879,6 +35460,24 @@
   ],
   "unknown": []
  },
+ "way/760159586": {
+  "name": "大分県中央警察署本部別館庁舎 印刷",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "佐伯建設",
+    "source_url": "http://www.saikikensetsu.co.jp/1994/12/849/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／大分県中央警察署本部別館庁舎 印刷／新築（ページに工事種別の明記なし）／規模:鉄骨鉄筋コンクリート造 地上９階地下１階建"
+   },
+   {
+    "role": "developer",
+    "company": "大分県知事平松守彦様",
+    "source_url": "http://www.saikikensetsu.co.jp/1994/12/849/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／大分県中央警察署本部別館庁舎 印刷／新築（ページに工事種別の明記なし）／規模:鉄骨鉄筋コンクリート造 地上９階地下１階建"
+   }
+  ],
+  "unknown": []
+ },
  "way/759161563": {
   "name": "OBS大分放送 新本社 印刷",
   "relations": [
@@ -32939,6 +35538,36 @@
   ],
   "unknown": []
  },
+ "way/565996297": {
+  "name": "東京農工大学 小金井団地総合研究棟 印刷",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "佐伯建設",
+    "source_url": "https://www.saikikensetsu.co.jp/2001/07/839/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／東京農工大学 小金井団地総合研究棟 印刷／新築（ページに工事種別の明記なし）／規模:鉄筋コンクリート造 ５階建"
+   },
+   {
+    "role": "developer",
+    "company": "東京農工大学様",
+    "source_url": "https://www.saikikensetsu.co.jp/2001/07/839/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／東京農工大学 小金井団地総合研究棟 印刷／新築（ページに工事種別の明記なし）／規模:鉄筋コンクリート造 ５階建"
+   }
+  ],
+  "unknown": []
+ },
+ "way/126375056": {
+  "name": "大分県労働福祉会館 ソレイユ 印刷",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "佐伯建設",
+    "source_url": "https://www.saikikensetsu.co.jp/1999/03/895/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／大分県労働福祉会館 ソレイユ 印刷／新築（ページに工事種別の明記なし）／規模:鉄骨造 地下１階 地上７階建"
+   }
+  ],
+  "unknown": []
+ },
  "way/913137761": {
   "name": "大分西部公民館",
   "relations": [],
@@ -32963,11 +35592,47 @@
   ],
   "unknown": []
  },
+ "way/1436106220": {
+  "name": "株式会社スズキ自販大分 アリーナ臼杵建替 印刷",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "佐伯建設",
+    "source_url": "https://www.saikikensetsu.co.jp/2022/02/13051/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／株式会社スズキ自販大分 アリーナ臼杵建替 印刷／竣工2021年12月／新築工事／規模:鉄骨造 地上2階"
+   },
+   {
+    "role": "developer",
+    "company": "スズキ自販大分様",
+    "source_url": "https://www.saikikensetsu.co.jp/2022/02/13051/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／株式会社スズキ自販大分 アリーナ臼杵建替 印刷／竣工2021年12月／新築工事／規模:鉄骨造 地上2階"
+   }
+  ],
+  "unknown": []
+ },
  "way/580489465": {
   "name": "株式会社スズキ自販熊本 スズキアリーナ竜田改築 印刷",
   "relations": [],
   "unknown": [],
   "memo": "[ゼネコン実績・改築工事] 佐伯建設が改築工事を担当（株式会社スズキ自販熊本 スズキアリーナ竜田改築 印刷、https://www.saikikensetsu.co.jp/2018/10/9748/）。新築の施工会社ではない。発注:スズキ自販熊本様。"
+ },
+ "way/1458623180": {
+  "name": "大分トヨペット株式会社 本社・王子店 印刷",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "佐伯建設",
+    "source_url": "https://www.saikikensetsu.co.jp/2017/09/9183/",
+    "note": "未確認・名前の一部一致／大分トヨペット株式会社 本社・王子店 印刷／竣工2017年03月／新築（ページに工事種別の明記なし）／規模:鉄骨造 地上4階"
+   },
+   {
+    "role": "developer",
+    "company": "大分トヨペット様",
+    "source_url": "https://www.saikikensetsu.co.jp/2017/09/9183/",
+    "note": "未確認・名前の一部一致／建築主（発注者）／大分トヨペット株式会社 本社・王子店 印刷／竣工2017年03月／新築（ページに工事種別の明記なし）／規模:鉄骨造 地上4階"
+   }
+  ],
+  "unknown": []
  },
  "way/364551320": {
   "name": "ニトリ別府店 印刷",
@@ -33011,6 +35676,24 @@
   ],
   "unknown": []
  },
+ "way/902181325": {
+  "name": "新鮮市場 EX高崎店 印刷",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "佐伯建設",
+    "source_url": "https://www.saikikensetsu.co.jp/2007/06/1079/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／新鮮市場 EX高崎店 印刷／新築（ページに工事種別の明記なし）／規模:鉄骨造 ２階建"
+   },
+   {
+    "role": "developer",
+    "company": "オーケー様",
+    "source_url": "https://www.saikikensetsu.co.jp/2007/06/1079/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／新鮮市場 EX高崎店 印刷／新築（ページに工事種別の明記なし）／規模:鉄骨造 ２階建"
+   }
+  ],
+  "unknown": []
+ },
  "way/740046808": {
   "name": "ダイプロ 本社 印刷",
   "relations": [
@@ -33025,6 +35708,24 @@
     "company": "ダイプロ様",
     "source_url": "https://www.saikikensetsu.co.jp/2006/05/901/",
     "note": "建築主（発注者）／ダイプロ 本社 印刷／新築（ページに工事種別の明記なし）／規模:地上5階建／所在地の70m以内・名前の一部一致"
+   }
+  ],
+  "unknown": []
+ },
+ "way/412633469": {
+  "name": "セルモ玉泉院 別府会館 印刷",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "佐伯建設",
+    "source_url": "https://www.saikikensetsu.co.jp/2004/06/1111/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／セルモ玉泉院 別府会館 印刷／新築（ページに工事種別の明記なし）／規模:鉄筋コンクリート造"
+   },
+   {
+    "role": "developer",
+    "company": "セルモ様",
+    "source_url": "https://www.saikikensetsu.co.jp/2004/06/1111/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／セルモ玉泉院 別府会館 印刷／新築（ページに工事種別の明記なし）／規模:鉄筋コンクリート造"
    }
   ],
   "unknown": []
@@ -33173,6 +35874,12 @@
   ],
   "unknown": []
  },
+ "way/1392646838": {
+  "name": "ユインチホテル南城増築工事(PC工事)",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・増築工事] ピーエス・コンストラクションが増築工事を担当（ユインチホテル南城増築工事（PC工事）、https://www.psc.co.jp/works/00110.html）。新築の施工会社ではない。"
+ },
  "way/1240361373": {
   "name": "アトラスタワー小山城山町",
   "relations": [
@@ -33193,6 +35900,18 @@
     "company": "ナカノフドー建設",
     "source_url": "https://www.wave-nakano.co.jp/works/5",
     "note": "未確認・名前の一部一致／施工実績 上野合同庁舎／竣工1999年／新築（ページに工事種別の明記なし）／設計:国土交通省"
+   }
+  ],
+  "unknown": []
+ },
+ "way/365074422": {
+  "name": "ライフコミューン船橋が入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "ナカノフドー建設",
+    "source_url": "https://www.wave-nakano.co.jp/works/89",
+    "note": "未確認・名前の一部一致／施工実績 ライフコミューン船橋／竣工2001年／新築（ページに工事種別の明記なし）／設計:アーバン・ハート建築事務所"
    }
   ],
   "unknown": []
@@ -34073,6 +36792,30 @@
   ],
   "unknown": []
  },
+ "way/1548602321": {
+  "name": "フレスポ ひばりが丘",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "福田組",
+    "source_url": "https://www.fkd.co.jp/works/14352/",
+    "note": "フレスポ ひばりが丘／竣工2019年／新築（ページに工事種別の明記なし）／設計:株式会社福田組本社一級建築士事務所"
+   },
+   {
+    "role": "designer",
+    "company": "福田組",
+    "source_url": "https://www.fkd.co.jp/works/14352/",
+    "note": "設計（施工会社自身）／フレスポ ひばりが丘／竣工2019年／新築（ページに工事種別の明記なし）／設計:株式会社福田組本社一級建築士事務所"
+   },
+   {
+    "role": "developer",
+    "company": "ENEOS不動産・大和リース",
+    "source_url": "https://www.fkd.co.jp/works/14352/",
+    "note": "建築主（発注者）／フレスポ ひばりが丘／竣工2019年／新築（ページに工事種別の明記なし）／設計:株式会社福田組本社一級建築士事務所"
+   }
+  ],
+  "unknown": []
+ },
  "way/1201406261": {
   "name": "GLP吉見",
   "relations": [
@@ -34205,6 +36948,66 @@
   ],
   "unknown": []
  },
+ "way/1566338628": {
+  "name": "スプランディッド木場駅前",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "信和建設",
+    "source_url": "https://www.shinwakensetsu.com/works/view/%e3%82%b9%e3%83%97%e3%83%a9%e3%83%b3%e3%83%87%e3%82%a3%e3%83%83%e3%83%89%e6%9c%a8%e5%a0%b4%e9%a7%85%e5%89%8d-%e5%a4%a7%e9%98%aa%e5%b8%82%e4%b8%ad%e5%a4%ae%e5%8c%ba%e3%81%ae%e8%b3%83%e8%b2%b8%e3%83%9e/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／スプランディッド木場駅前／竣工2026年7月／新築（ページに工事種別の明記なし）／規模:鉄筋コンクリート造"
+   }
+  ],
+  "unknown": []
+ },
+ "way/229297726": {
+  "name": "エクシアテラス梅田",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "信和建設",
+    "source_url": "https://www.shinwakensetsu.com/works/view/%e5%8c%97%e5%8c%ba%e5%a4%a7%e6%b7%80%e4%b8%ad/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／エクシアテラス梅田／竣工2024年8月／新築（ページに工事種別の明記なし）／規模:鉄筋コンクリート造"
+   }
+  ],
+  "unknown": []
+ },
+ "way/247615959": {
+  "name": "スプランディッド上本町WestII",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "信和建設",
+    "source_url": "https://www.shinwakensetsu.com/works/view/%e3%82%b9%e3%83%97%e3%83%a9%e3%83%b3%e3%83%87%e3%82%a3%e3%83%83%e3%83%89%e4%b8%8a%e6%9c%ac%e7%94%bawest%e2%85%b1/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／スプランディッド上本町WestⅡ／竣工2025年12月／新築（ページに工事種別の明記なし）／規模:鉄筋コンクリート造"
+   }
+  ],
+  "unknown": []
+ },
+ "way/243604879": {
+  "name": "スプランディッド上本町West",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "信和建設",
+    "source_url": "https://www.shinwakensetsu.com/works/view/%e3%82%b9%e3%83%97%e3%83%a9%e3%83%b3%e3%83%87%e3%82%a3%e3%83%83%e3%83%89%e4%b8%8a%e6%9c%ac%e7%94%bawest/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／スプランディッド上本町West／竣工2025年12月／新築（ページに工事種別の明記なし）／規模:鉄筋コンクリート造"
+   }
+  ],
+  "unknown": []
+ },
+ "way/271427911": {
+  "name": "スプランディッド新大阪VI",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "信和建設",
+    "source_url": "https://www.shinwakensetsu.com/works/view/%e3%82%b9%e3%83%97%e3%83%a9%e3%83%b3%e3%83%87%e3%82%a3%e3%83%83%e3%83%89%e6%96%b0%e5%a4%a7%e9%98%aa%e2%85%b5/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／スプランディッド新大阪Ⅵ／竣工2025年2月竣工／新築（ページに工事種別の明記なし）／規模:鉄筋コンクリート造"
+   }
+  ],
+  "unknown": []
+ },
  "way/314072041": {
   "name": "パークコート三国",
   "relations": [
@@ -34241,7 +37044,7 @@
   ],
   "unknown": []
  },
- "way/1108264208": {
+ "way/961107523": {
   "name": "レッドバロン堺",
   "relations": [
    {
@@ -34265,6 +37068,42 @@
   ],
   "unknown": []
  },
+ "way/185278101": {
+  "name": "信和パーキング 中津5丁目第3駐車場",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "信和建設",
+    "source_url": "https://www.shinwakensetsu.com/works/view/%e4%bf%a1%e5%92%8c%e3%83%91%e3%83%bc%e3%82%ad%e3%83%b3%e3%82%b0-%e4%b8%ad%e6%b4%a55%e4%b8%81%e7%9b%ae%e7%ac%ac3%e9%a7%90%e8%bb%8a%e5%a0%b4/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／信和パーキング 中津5丁目第3駐車場／竣工2011以前／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/186846679": {
+  "name": "信和パーキング エピタ尼崎駐車場",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "信和建設",
+    "source_url": "https://www.shinwakensetsu.com/works/view/%e4%bf%a1%e5%92%8c%e3%83%91%e3%83%bc%e3%82%ad%e3%83%b3%e3%82%b0%e3%80%80%e3%82%a8%e3%83%94%e3%82%bf%e5%b0%bc%e5%b4%8e/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／信和パーキング エピタ尼崎駐車場／竣工2011以前／新築（ページに工事種別の明記なし）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/190918187": {
+  "name": "信和パーキング アマゴッタ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "信和建設",
+    "source_url": "https://www.shinwakensetsu.com/works/view/%e4%bf%a1%e5%92%8c%e3%83%91%e3%83%bc%e3%82%ad%e3%83%b3%e3%82%b0-%e3%82%a2%e3%83%9e%e3%82%b4%e3%83%83%e3%82%bf/",
+    "note": "信和パーキング アマゴッタ／竣工2011以前／新築（ページに工事種別の明記なし）／所在地の70m以内・名前の一部一致"
+   }
+  ],
+  "unknown": []
+ },
  "way/201866183": {
   "name": "信和パーキング十三東3丁目",
   "relations": [
@@ -34273,6 +37112,18 @@
     "company": "信和建設",
     "source_url": "https://www.shinwakensetsu.com/works/view/%e4%bf%a1%e5%92%8c%e3%83%91%e3%83%bc%e3%82%ad%e3%83%b3%e3%82%b0%e5%8d%81%e4%b8%89%e6%9d%b1%ef%bc%93%e4%b8%81%e7%9b%ae/",
     "note": "信和パーキング十三東３丁目／竣工2011以前／新築（ページに工事種別の明記なし）／所在地の70m以内・名前の一部一致"
+   }
+  ],
+  "unknown": []
+ },
+ "way/485885154": {
+  "name": "F BASE",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "信和建設",
+    "source_url": "https://www.shinwakensetsu.com/works/view/f-bese%e3%82%ac%e3%83%ac%e3%83%bc%e3%82%b8%e3%83%8f%e3%82%a6%e3%82%b9/",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／F BASE／竣工2025年9月竣工／新築（ページに工事種別の明記なし）／規模:鉄骨造"
    }
   ],
   "unknown": []
@@ -34397,6 +37248,36 @@
   ],
   "unknown": []
  },
+ "way/1097084993": {
+  "name": "MIFA Football Park 仙台",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "GOOD PLACE",
+    "source_url": "https://www.goodplace.co.jp/works/works88/",
+    "note": "MIFA Football Park 仙台／竣工2018年3月／新築（ページに工事種別の明記なし）／規模:約980坪"
+   },
+   {
+    "role": "designer",
+    "company": "GOOD PLACE",
+    "source_url": "https://www.goodplace.co.jp/works/works88/",
+    "note": "設計施工／MIFA Football Park 仙台／竣工2018年3月／新築（ページに工事種別の明記なし）／規模:約980坪"
+   }
+  ],
+  "unknown": []
+ },
+ "way/449621781": {
+  "name": "凧の博物館・たいめいけんが入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "GOOD PLACE",
+    "source_url": "https://www.goodplace.co.jp/works/works162/",
+    "note": "未確認・名前の一部一致／たいめいけん 仮店舗／竣工2021年3月／新築（ページに工事種別の明記なし）／規模:約178坪"
+   }
+  ],
+  "unknown": []
+ },
  "way/1551085422": {
   "name": "リーフィアレジデンス相模大野ヴェール",
   "relations": [
@@ -34475,6 +37356,12 @@
    }
   ],
   "unknown": []
+ },
+ "way/593830308": {
+  "name": "大鷲神社 (耐震改修)",
+  "relations": [],
+  "unknown": [],
+  "memo": "[ゼネコン実績・耐震工事] 三浦工務店が耐震工事を担当（大鷲神社 (耐震改修)、https://www.miura-k.co.jp/works/temple/w391/）。新築の施工会社ではない。"
  },
  "way/350090978": {
   "name": "子守神社",
@@ -34668,6 +37555,24 @@
   ],
   "unknown": []
  },
+ "way/260592436": {
+  "name": "辻外科リハビリテーション病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "村本建設",
+    "source_url": "http://www.muramoto.co.jp/works/0322940405",
+    "note": "辻外科リハビリテーション病院／竣工2016年06月／新築（ページに工事種別の明記なし）／規模:OTHER WORKS"
+   },
+   {
+    "role": "developer",
+    "company": "カサミラ",
+    "source_url": "http://www.muramoto.co.jp/works/0322940405",
+    "note": "建築主（発注者）／辻外科リハビリテーション病院／竣工2016年06月／新築（ページに工事種別の明記なし）／規模:OTHER WORKS"
+   }
+  ],
+  "unknown": []
+ },
  "way/737657183": {
   "name": "てらもと医療リハビリ病院",
   "relations": [
@@ -34856,6 +37761,18 @@
     "company": "ルートイン開発",
     "source_url": "https://ando-m-t.co.jp/works-history/works-history-13019/",
     "note": "未確認・名前の一部一致／建築主（発注者）／ルートイン仙台東／新築（ページに工事種別の明記なし）／設計:㈱日建社／石材工事会社（安藤大理石）の工事経歴に発注元として記載（第三者の記録・未確認）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1296385255": {
+  "name": "ホテルルートイン阿南",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "ルートイン開発",
+    "source_url": "https://ando-m-t.co.jp/works-history/works-history-13019/",
+    "note": "未確認・名前の一部一致／建築主（発注者）／ルートイン阿南／新築（ページに工事種別の明記なし）／設計:藤川設計㈱／石材工事会社（安藤大理石）の工事経歴に発注元として記載（第三者の記録・未確認）／一覧ページのみ（物件名・所在）"
    }
   ],
   "unknown": []
@@ -35934,6 +38851,24 @@
   ],
   "unknown": []
  },
+ "way/219869356": {
+  "name": "GEMSなんば",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鴻池組",
+    "source_url": "https://www.konoike.co.jp/archi_design/work/detail/3",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／GEMSなんば／竣工2018年11月／新築（ページに工事種別の明記なし）／設計:意匠：大橋達也／構造：浅井純／設備：冨上祐輔／規模:延床面積：2,544.97㎡／構造：鉄骨造／規模：地上13 階・地下 1 階・塔屋 1 階／鴻池組設計本部の作品紹介（施工の明記なし・設計施工と推定、未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "野村不動産",
+    "source_url": "https://www.konoike.co.jp/archi_design/work/detail/3",
+    "note": "未確認・所在地の70m以内で階数だけ一致（名前は不一致）／建築主（発注者）／GEMSなんば／竣工2018年11月／新築（ページに工事種別の明記なし）／設計:意匠：大橋達也／構造：浅井純／設備：冨上祐輔／規模:延床面積：2,544.97㎡／構造：鉄骨造／規模：地上13 階・地下 1 階・塔屋 1 階／鴻池組設計本部の作品紹介（施工の明記なし・設計施工と推定、未確認）"
+   }
+  ],
+  "unknown": []
+ },
  "way/224818656": {
   "name": "那智勝浦町立温泉病院",
   "relations": [
@@ -36054,7 +38989,7 @@
   ],
   "unknown": []
  },
- "way/983739651": {
+ "way/734406279": {
   "name": "兼房株式会社 仙台営業所",
   "relations": [
    {
@@ -36116,6 +39051,24 @@
     "company": "積水ハウス名古屋マンション事業部",
     "source_url": "https://www.konoike.co.jp/archi_design/work/detail/78",
     "note": "建築主（発注者）／グランドメゾン大須ザ・タワー／竣工2023年1月／新築（ページに工事種別の明記なし）／設計:意匠：高井 市朗・樋口 展寛／構造：安野 郷・山﨑 航一／設備：竹鼻 紫／規模:延床面積：14,479.38㎡／構造：鉄筋コンクリート造／規模：地上 18 階／鴻池組設計本部の作品紹介（施工の明記なし・設計施工と推定、未確認）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/207821425": {
+  "name": "ヴィアインプライム札幌大通 <鈴蘭の湯>",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鴻池組",
+    "source_url": "https://www.konoike.co.jp/archi_design/work/detail/89",
+    "note": "未確認・名前の一部一致／ヴィアインプライム札幌大通／竣工2023年6月／新築（ページに工事種別の明記なし）／設計:意匠：北峰健一・渡部菜津子／構造：関谷英一・木村築／設備：大原達朗／規模:延床面積：7,775.68㎡／構造：鉄骨造／規模：地上14階／鴻池組設計本部の作品紹介（施工の明記なし・設計施工と推定、未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "京阪電鉄不動産",
+    "source_url": "https://www.konoike.co.jp/archi_design/work/detail/89",
+    "note": "未確認・名前の一部一致／建築主（発注者）／ヴィアインプライム札幌大通／竣工2023年6月／新築（ページに工事種別の明記なし）／設計:意匠：北峰健一・渡部菜津子／構造：関谷英一・木村築／設備：大原達朗／規模:延床面積：7,775.68㎡／構造：鉄骨造／規模：地上14階／鴻池組設計本部の作品紹介（施工の明記なし・設計施工と推定、未確認）"
    }
   ],
   "unknown": []
@@ -36222,6 +39175,19 @@
   ],
   "unknown": []
  },
+ "way/229124105": {
+  "name": "札幌マタニティ・ウイメンズホスピタル 新棟増築",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "伊藤組土建",
+    "source_url": "https://www.itogumi.co.jp/trackrecord/detail.php?eid=00114&cat1=00001&cat2=&cat3=&const_year=",
+    "note": "札幌マタニティ･ウイメンズホスピタル／竣工1999年9月／新築（ページに工事種別の明記なし）／ユーザー提供の一覧（各社公式サイトの実績から作成）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": [],
+  "memo": "[ゼネコン実績・名前の一部一致で未確定] 伊藤組土建の実績「札幌マタニティ・ウイメンズホスピタル 新棟増築」（https://www.itogumi.co.jp/trackrecord/detail.php?eid=00584&cat1=00001&cat2=&cat3=&const_year=）。施工:伊藤組土建。"
+ },
  "way/168600044": {
   "name": "北海道札幌工業高等学校",
   "relations": [
@@ -36230,6 +39196,18 @@
     "company": "伊藤組土建",
     "source_url": "https://www.itogumi.co.jp/trackrecord/detail.php?eid=00586&cat1=00001&cat2=&cat3=&const_year=",
     "note": "未確認・名前の一部一致／北海道札幌工業高等学校屋内体育館／竣工2016年12月／新築（ページに工事種別の明記なし）／ユーザー提供の一覧（各社公式サイトの実績から作成）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/842063312": {
+  "name": "華岡青洲記念心臓血管クリニック",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "伊藤組土建",
+    "source_url": "https://www.itogumi.co.jp/trackrecord/detail.php?eid=00560&cat1=00001&cat2=&cat3=&const_year=",
+    "note": "華岡青洲記念心臓血管クリニック／竣工2016年7月／新築（ページに工事種別の明記なし）／ユーザー提供の一覧（各社公式サイトの実績から作成）／一覧ページのみ（物件名・所在）"
    }
   ],
   "unknown": []
@@ -36348,8 +39326,8 @@
   ],
   "unknown": []
  },
- "way/638484568": {
-  "name": "スーパーアークス",
+ "way/159049094": {
+  "name": "スーパーアークス菊水店",
   "relations": [
    {
     "role": "general_contractor",
@@ -36452,6 +39430,18 @@
     "company": "伊藤組土建",
     "source_url": "https://www.itogumi.co.jp/trackrecord/detail.php?eid=00148&cat1=00001&cat2=&cat3=&const_year=",
     "note": "未確認・名前の一部一致／パークスクエア琴似／竣工2003年3月／新築（ページに工事種別の明記なし）／設計:伊藤組土建／ユーザー提供の一覧（各社公式サイトの実績から作成）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/154507918": {
+  "name": "ホクレンショップ栄町",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "伊藤組土建",
+    "source_url": "https://www.itogumi.co.jp/trackrecord/detail.php?eid=00130&cat1=00001&cat2=&cat3=&const_year=",
+    "note": "未確認・名前の一部一致／ホクレンショップ栄町／竣工2000年12月／新築（ページに工事種別の明記なし）／ユーザー提供の一覧（各社公式サイトの実績から作成）／一覧ページのみ（物件名・所在）"
    }
   ],
   "unknown": []
@@ -36572,6 +39562,18 @@
     "company": "伊藤組土建",
     "source_url": "https://www.itogumi.co.jp/trackrecord/detail.php?eid=00083&cat1=00001&cat2=&cat3=&const_year=",
     "note": "未確認・名前の一部一致／美瑛町役場庁舎／竣工1994年10月／新築（ページに工事種別の明記なし）／ユーザー提供の一覧（各社公式サイトの実績から作成）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/506853316": {
+  "name": "札幌厚生病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "伊藤組土建",
+    "source_url": "https://www.itogumi.co.jp/trackrecord/detail.php?eid=00080&cat1=00001&cat2=&cat3=&const_year=",
+    "note": "札幌厚生病院／竣工1994年8月／新築（ページに工事種別の明記なし）／ユーザー提供の一覧（各社公式サイトの実績から作成）／一覧ページのみ（物件名・所在）"
    }
   ],
   "unknown": []
@@ -36918,6 +39920,18 @@
   ],
   "unknown": []
  },
+ "way/563968868": {
+  "name": "イオンモール松本",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "未確認・名前の一部一致／イオンモール松本／竣工2017年／新築（ページに工事種別の明記なし）／設計:北野建設／規模:鉄骨造 地上3階 7,738.4㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
  "way/951592194": {
   "name": "特別養護老人ホーム こまえ正吉苑 二番館",
   "relations": [
@@ -37064,6 +40078,18 @@
     "company": "北野建設",
     "source_url": "https://www.kitano.co.jp/works/",
     "note": "未確認・名前の一部一致／綿半ホームエイド稲里店／竣工2010年／新築（ページに工事種別の明記なし）／設計:宮本忠長建築設計事務所／規模:鉄骨造 地上2階 7,656.1㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/637083485": {
+  "name": "塩尻市立図書館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "北野建設",
+    "source_url": "https://www.kitano.co.jp/works/",
+    "note": "未確認・名前の一部一致／えんぱーく 塩尻市市民交流センター／竣工2010年／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:コンテンポラリーズ／規模:鋼板鉄筋コンクリート造　基礎免震構造　鉄骨造 地上5階　地下1階 11,889.8㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ／一覧ページのみ（物件名・所在）"
    }
   ],
   "unknown": []
@@ -37274,6 +40300,18 @@
     "company": "松村組",
     "source_url": "https://www.matsumura-gumi.co.jp/gallery/%e8%a5%bf%e6%bf%83%e9%81%8b%e8%bc%b8%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be%e8%b6%b3%e7%ab%8b%e6%94%af%e5%ba%97%e5%8e%9a%e7%94%9f%e6%a3%9f/",
     "note": "未確認・名前の一部一致／西濃運輸株式会社足立支店厚生棟／竣工2021年3月／新築（ページに工事種別の明記なし）／設計:セイノ－エンジニアリング株式会社／規模:S造 地上2階 延床面積2,066㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1278362981": {
+  "name": "医療法人和光会川島病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "松村組",
+    "source_url": "https://www.matsumura-gumi.co.jp/gallery/%e5%8c%bb%e7%99%82%e6%b3%95%e4%ba%ba%e5%92%8c%e5%85%89%e4%bc%9a%e5%b7%9d%e5%b3%b6%e7%97%85%e9%99%a2/",
+    "note": "未確認・名前の一部一致／医療法人和光会川島病院／竣工2020年11月／新築（ページに工事種別の明記なし）／設計:株式会社東畑建築事務所名古屋事務所／規模:S造 地上4階 延床面積3,617.31㎡／ユーザー提供の一覧（各社公式サイトの実績から作成）／一覧ページのみ（物件名・所在）"
    }
   ],
   "unknown": []
@@ -37854,6 +40892,18 @@
   ],
   "unknown": []
  },
+ "way/191035010": {
+  "name": "ザ ロイヤルパークホテル京都梅小路",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "ザ ロイヤルパークホテル京都梅小路／竣工2020年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
  "way/982351256": {
   "name": "カナートモール和泉府中",
   "relations": [
@@ -37986,6 +41036,18 @@
   ],
   "unknown": []
  },
+ "way/1214997282": {
+  "name": "マルハン千葉みなと店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "マルハン千葉みなと店／竣工2010年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
  "way/364781860": {
   "name": "イオンタウン南城大里",
   "relations": [
@@ -38034,6 +41096,18 @@
   ],
   "unknown": []
  },
+ "way/255319190": {
+  "name": "サイクルベースあさひ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "株式会社あさひ本社ビル／竣工2010年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
  "way/176109655": {
   "name": "ケーズデンキHAT神戸店",
   "relations": [
@@ -38058,6 +41132,18 @@
   ],
   "unknown": []
  },
+ "way/190593344": {
+  "name": "ティップネスが入る建物",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://www.ichiken.co.jp/works/",
+    "note": "未確認・名前の一部一致／ティップネス蘇我／竣工2000年代～／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
  "way/413077475": {
   "name": "大阪シティ信用金庫 関目支店",
   "relations": [
@@ -38066,6 +41152,18 @@
     "company": "髙松建設",
     "source_url": "https://www.takamatsu-const.co.jp/works/",
     "note": "未確認・名前の一部一致／大阪シティ信用金庫　関目支店／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/172281363": {
+  "name": "品川プリンスホテル メインタワー（地図上は名前なし）",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "未確認・名前の一部一致／SHINAGAWA ８２ BUILDING／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
    }
   ],
   "unknown": []
@@ -38142,7 +41240,7 @@
   ],
   "unknown": []
  },
- "way/220296098": {
+ "way/640209221": {
   "name": "大阪厚生信用金庫 八尾支店",
   "relations": [
    {
@@ -38186,6 +41284,18 @@
     "company": "髙松建設",
     "source_url": "https://www.takamatsu-const.co.jp/works/",
     "note": "アビタシオン　巽／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1198846785": {
+  "name": "明生第二病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "髙松建設",
+    "source_url": "https://www.takamatsu-const.co.jp/works/",
+    "note": "明生第二病院／竣工不明／新築工事／ユーザー提供の一覧（各社公式サイトの実績から作成）。出典は会社の実績ページ（工事区分・所在地に推定を含む）／一覧ページのみ（物件名・所在）"
    }
   ],
   "unknown": []
