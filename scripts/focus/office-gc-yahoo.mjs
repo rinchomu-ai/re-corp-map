@@ -42,17 +42,30 @@ for (const it of unmatched) {
 console.error("検索にかける残り", todo.length, "今回", Math.min(N, todo.length));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let found = 0, done = 0;
+// 検索する言葉を整える（「株式会社」「（株）」を外し、「／」は区切りに、「本社ビル」「新工場」「社屋」などを短く）。
+// 見つからなければ言い換えてもう一度だけ検索する
+const queries = (title) => {
+  const a = title.normalize("NFKC").replace(/株式会社|\(株\)|㈱|有限会社/g, " ").replace(/[／/・]/g, " ").replace(/[（(][^）)]*[）)]/g, " ").replace(/\s+/g, " ").trim();
+  const b = a.replace(/(新)?(本社ビル|本社社屋|新社屋|社屋|本館|新本館|新館|棟)$/, (m) => (/本社/.test(m) ? "本社" : "")).replace(/新(工場|事務所|本社|営業所|倉庫)/, "$1").trim();
+  return [...new Set([a, b].filter((q) => q.length >= 3))];
+};
 for (const t of todo.slice(0, N)) {
   const ac = String(PREFS.indexOf(t.pref) + 1).padStart(2, "0");
-  const url = `https://map.yahooapis.jp/search/local/V1/localSearch?appid=${encodeURIComponent(APPID)}&output=json&results=3&ac=${ac}&query=${encodeURIComponent(t.title)}`;
-  await sleep(1100);
-  let j = null;
-  try { const r = await fetch(url, { signal: AbortSignal.timeout(20000) }); j = r.ok ? await r.json() : (console.error("HTTP", r.status), null); } catch (e) { console.error("ERR", String(e).slice(0, 60)); }
-  done++;
-  if (!j) continue;
-  tried.add(t.key);
   const qn = norm(t.title);
-  const best = (j.Feature ?? []).map((f) => ({ f, l: lcs(qn, norm(f.Name)) })).filter((x) => x.l >= 0.6 * Math.min(qn.length, norm(x.f.Name).length) && x.l >= 4).sort((a, b) => b.l - a.l)[0];
+  let best = null, ok = false;
+  for (const q of queries(t.title)) {
+    const url = `https://map.yahooapis.jp/search/local/V1/localSearch?appid=${encodeURIComponent(APPID)}&output=json&results=5&ac=${ac}&query=${encodeURIComponent(q)}`;
+    await sleep(1100);
+    let j = null;
+    try { const r = await fetch(url, { signal: AbortSignal.timeout(20000) }); j = r.ok ? await r.json() : (console.error("HTTP", r.status), null); } catch (e) { console.error("ERR", String(e).slice(0, 60)); }
+    if (!j) continue;
+    ok = true;
+    best = (j.Feature ?? []).map((f) => ({ f, l: lcs(qn, norm(f.Name)) })).filter((x) => x.l >= 0.6 * Math.min(qn.length, norm(x.f.Name).length) && x.l >= 4).sort((a, b) => b.l - a.l)[0];
+    if (best) break;
+  }
+  done++;
+  if (!ok) continue;
+  tried.add(t.key);
   if (best) {
     const [lng, lat] = best.f.Geometry.Coordinates.split(",").map(Number);
     hits[t.key] = { lng, lat, name: best.f.Name, address: best.f.Property?.Address ?? "", query: t.title };

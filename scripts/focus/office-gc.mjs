@@ -934,6 +934,51 @@ async function match(works) {
     if (existsSync(pf)) for (const l of readFileSync(pf, "utf8").split("\n")) { if (!l) continue; try { const [lng, lat, nm] = JSON.parse(l); const v = nk(norm(nm)); if (want.has(v)) { let a = POINTS.get(v); if (!a) POINTS.set(v, (a = [])); a.push([lng, lat]); } } catch {} }
     console.error("名前付き地点（照合に使う分）", POINTS.size);
   }
+  // 2026-11-21: 全国建物タイル（../re-corp-map-work/out/japan-buildings.pmtiles。地図が描いている建物そのもの）から、
+  // ある座標を含む建物（なければ25m以内でいちばん近い建物）を探す。名前のない建物にも付けられる
+  const TILE_FILE = process.env.BUILDING_TILES_FILE ?? join(ROOT, "../re-corp-map-work/out/japan-buildings.pmtiles");
+  let buildingAt = async () => null;
+  if (existsSync(TILE_FILE)) {
+    const { PMTiles } = await import("pmtiles");
+    const { VectorTile } = await import("@mapbox/vector-tile");
+    const Pbf = (await import("pbf")).default;
+    const { open } = await import("node:fs/promises");
+    const fh = await open(TILE_FILE, "r");
+    const pm = new PMTiles({ getKey: () => TILE_FILE, getBytes: async (offset, length) => { const buf = Buffer.alloc(length); await fh.read(buf, 0, length, offset); return { data: buf.buffer.slice(buf.byteOffset, buf.byteOffset + length) }; } });
+    const Z = 14, NT = 2 ** Z, tiles = new Map();
+    const tileOf = async (x, y) => {
+      const k = `${x}/${y}`;
+      if (!tiles.has(k)) {
+        const r = await pm.getZxy(Z, x, y);
+        const L = r ? new VectorTile(new Pbf(new Uint8Array(r.data))).layers.building : null;
+        const fs = [];
+        if (L) for (let i = 0; i < L.length; i++) { const f = L.feature(i); fs.push({ cid: String(f.properties.cid), name: f.properties.name ?? null, levels: Number(f.properties.levels) || null, rings: f.loadGeometry(), ext: L.extent }); }
+        if (tiles.size > 3000) tiles.clear();
+        tiles.set(k, fs);
+      }
+      return tiles.get(k);
+    };
+    const inRing = (px, py, ring) => { let c = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const a = ring[i], b = ring[j]; if (a.y > py !== b.y > py && px < ((b.x - a.x) * (py - a.y)) / (b.y - a.y) + a.x) c = !c; } return c; };
+    buildingAt = async (lng, lat) => {
+      const fx = ((lng + 180) / 360) * NT, fy = ((1 - Math.asinh(Math.tan((lat * Math.PI) / 180)) / Math.PI) / 2) * NT;
+      const x = Math.floor(fx), y = Math.floor(fy);
+      const fs = await tileOf(x, y);
+      if (!fs.length) return null;
+      const ext = fs[0].ext, px = (fx - x) * ext, py = (fy - y) * ext;
+      const mPerUnit = (40075016 * Math.cos((lat * Math.PI) / 180)) / NT / ext;
+      let best = null;
+      for (const f of fs) {
+        let inside = false, dmin = Infinity;
+        for (const ring of f.rings) { if (inRing(px, py, ring)) inside = !inside; for (const p of ring) dmin = Math.min(dmin, Math.hypot(p.x - px, p.y - py)); }
+        if (inside) { best = { f, d: 0 }; break; }
+        if (!best || dmin < best.d) best = { f, d: dmin };
+      }
+      if (!best || best.d * mPerUnit > 25) return null;
+      const r = seen.get(best.f.cid);
+      return r ?? { cid: best.f.cid, lng, lat, name: best.f.name, levels: best.f.levels, n: [] };
+    };
+    console.error("全国建物タイル", TILE_FILE);
+  }
   const YAHOO = existsSync(join(TMP, "yahoo-hits.json")) ? JSON.parse(readFileSync(join(TMP, "yahoo-hits.json"), "utf8")) : {};
   const nearby = (ll, m) => { const out = []; const d = Math.ceil(m / 2000) + 1; const [cy, cx] = cell(ll[0], ll[1]).split("_").map(Number); for (let i = -d; i <= d; i++) for (let j = -d; j <= d; j++) for (const r of grid.get(`${cy + i}_${cx + j}`) ?? []) if (dist([r.lng, r.lat], ll) <= m) out.push(r); return out; };
   // 建物の都道府県（関東の行は既知。索引だけの建物は国土地理院の逆ジオコーダで調べる）
@@ -1034,6 +1079,9 @@ async function match(works) {
           // 2026-11-21: 階数で決まらなくても、番地の位置から30m以内に建物が1棟だけならその建物（未確認）
           else { const n30 = near.filter((r) => dist([r.lng, r.lat], g.ll) <= 30); if (n30.length === 1) { cands = n30; how = "near-memo"; } }
         }
+        // 手元の一覧に近い建物が無ければ、全国建物タイルで番地の位置を含む建物を探す
+        if (!cands.length) { const b = await buildingAt(g.ll[0], g.ll[1]); if (b) { cands = [b]; how = "near-memo"; }
+        }
       }
       // 2026-11-21: まだ見つからないときは、地図の名前付き地点（店・病院・施設など約73万）で物件名が一致する地点を探し、
       // 同じ都道府県（市区町村が分かればその15km以内）にあれば、地点から30m以内のいちばん近い建物を「未確認」で付ける
@@ -1041,6 +1089,7 @@ async function match(works) {
       const yh = YAHOO[`${it.pref}|${norm(it.title)}`];
       if (!cands.length && yh) {
         const near = nearby([yh.lng, yh.lat], 30).sort((a, b) => dist([a.lng, a.lat], [yh.lng, yh.lat]) - dist([b.lng, b.lat], [yh.lng, yh.lat]));
+        if (!near.length) { const b = await buildingAt(yh.lng, yh.lat); if (b) near.push(b); }
         if (near.length) { cands = [near[0]]; how = "near-memo"; it._poiHit = `Yahoo!の地域検索で「${yh.name}」（${yh.address}）と一致し、その位置の建物`; }
       }
       if (!cands.length && n.length >= 4) {
@@ -1049,6 +1098,7 @@ async function match(works) {
         for (const q of pts.slice(0, 5)) { if (g || (await prefOfRow({ lng: q[0], lat: q[1] })) === it.pref) ok.push(q); }
         if (ok.length && ok.every((q) => dist(q, ok[0]) <= 200)) {
           const near = nearby(ok[0], 30).sort((a, b) => dist([a.lng, a.lat], ok[0]) - dist([b.lng, b.lat], ok[0]));
+          if (!near.length) { const b = await buildingAt(ok[0][0], ok[0][1]); if (b) near.push(b); }
           if (near.length) { cands = [near[0]]; how = "near-memo"; it._poiHit = "地図の名前付き地点（施設名）と一致し、その位置の建物"; }
         }
       }
