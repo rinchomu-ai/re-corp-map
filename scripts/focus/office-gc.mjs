@@ -170,6 +170,10 @@ const prefOf = (s) => {
 };
 const abs = (base, u) => new URL(u, base).href;
 
+// 土木（橋・ダム・道路・トンネル・河川・港湾・上下水道・造成・発電など）。建築はこれ以外を全部取る（2026-11-21 ユーザー指示）
+// 建設会社の一覧（ウィキペディア）に入っているが、建物を建てる元請ではない会社（電気・空調設備、屋根・膜、PC・鉄骨・橋、道路、設計など）
+const NOT_GC = /^(トーエネック|きんでん|関電工|九電工|ユアテック|朝日工業社|大気社|ダイダン|大成温調|菱機工業|高砂熱学工業|三機工業|新日本空調|三晃金属工業|太陽工業|高田機工|コーアツ工業|富士ピー・エス|フソウ|トリスミ集成材|四国通建|RANTEC|イブリアスコン|大成ロテック|大阪テクノクラート|不動テトラ)/;
+const CIVIL = /(インフラ|土木|橋梁|^橋|ダム|道路|トンネル|シールド|河川|砂防|護岸|堤防|港湾|海岸|空港施設|^空港|上下水道|上水道|下水道|造成|土工|区画整理|発電|エネルギー|プラント|ライフライン|処理場|資源循環|災害復旧|維持・更新|環境整備|街づくり|dam|tunnel|bridge|road|railroad|railway|river|water|harbor|airport|creation|energy|agriculture|land_reclamation|ground|structure|shield|civil)/i;
 const GC = {
   kajima: {
     name: "鹿島建設",
@@ -177,7 +181,7 @@ const GC = {
       const a = (await getJson("https://www.kajima.co.jp/data/project/n_project_list_cms.json")) ?? [];
       // 同じ物件が実績ページ（/project/detail/YYYYMM…）と旧作品ページ（kd###.html）の2つに載っていることがあるので、名前で1つにする
       const seen = new Set();
-      const b = a.filter((x) => /オフィス|官公庁|商業施設/.test(x.category_use)).sort((x, y) => /\/kd\d+\.html$/.test(x.url) - /\/kd\d+\.html$/.test(y.url)).filter((x) => { const n = x.name.normalize("NFKC").replace(/\s/g, ""); return seen.has(n) ? false : (seen.add(n), true); });
+      const b = a.filter((x) => !CIVIL.test(x.category_use ?? "")).sort((x, y) => /\/kd\d+\.html$/.test(x.url) - /\/kd\d+\.html$/.test(y.url)).filter((x) => { const n = x.name.normalize("NFKC").replace(/\s/g, ""); return seen.has(n) ? false : (seen.add(n), true); });
       return { total: a.length, items: b.map((x) => ({ title: x.name, url: abs("https://www.kajima.co.jp/", x.url), pref: prefOf(x.category_area + " " + x.location), use: x.category_use, year: x.completion_date, tag: x.category_sort })) };
     },
   },
@@ -185,14 +189,14 @@ const GC = {
     name: "大林組",
     async list() {
       const a = (await getJson("https://www.obayashi.co.jp/works/api/entry_list.json"))?.entries ?? [];
-      return { total: a.length, items: a.filter((x) => x.works_category.some((c) => ["187", "14", "35"].includes(c.item?.id))).map((x) => ({ title: x.title, url: abs("https://www.obayashi.co.jp/", x.page_url), pref: prefOf(x.location), loc: x.location, use: x.works_category.map((c) => c.item?.label).join(","), year: x.completion_year })) };
+      return { total: a.length, items: a.filter((x) => !x.works_category.length || x.works_category.some((c) => c.parent?.id !== "19")).map((x) => ({ title: x.title, url: abs("https://www.obayashi.co.jp/", x.page_url), pref: prefOf(x.location), loc: x.location, use: x.works_category.map((c) => c.item?.label).join(","), year: x.completion_year })) };
     },
   },
   taisei: {
     name: "大成建設",
     async list() {
       const a = (await getJson("https://www.taisei.co.jp/works/json/search.json")) ?? [];
-      return { total: a.length, items: a.filter((x) => /office|commerce/.test(x.architecture_categories)).map((x) => ({ title: x.title, url: abs("https://www.taisei.co.jp/", x.url), pref: prefOf(x.location), loc: x.location, use: x.architecture_categories, year: x.completion, tag: [x.icon, x.theme_categories].filter(Boolean).join(",") })) };
+      return { total: a.length, items: a.filter((x) => x.architecture_categories && !x.civil_work_categories).map((x) => ({ title: x.title, url: abs("https://www.taisei.co.jp/", x.url), pref: prefOf(x.location), loc: x.location, use: x.architecture_categories, year: x.completion, tag: [x.icon, x.theme_categories].filter(Boolean).join(",") })) };
     },
   },
   shimizu: {
@@ -202,7 +206,7 @@ const GC = {
       let pages = 1, total = null;
       const top = await get("https://www.shimz.co.jp/works/");
       total = Number(top.match(/name="resultCount" value="(\d+)"/)?.[1]) || null;
-      for (const u of [1, 7]) for (let p = 1, pages = 1; p <= pages; p++) {
+      for (const u of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) for (let p = 1, pages = 1; p <= pages; p++) {
         const h = await get(`https://www.shimz.co.jp/works/result.html?facilityUsage=${u}${p > 1 ? `&page=${p}` : ""}`);
         for (const m of h.matchAll(/page=(\d+)#Result/g)) pages = Math.max(pages, +m[1]);
         for (const m of h.matchAll(/<a[^>]+href="(\/works\/[a-z]{2}_[^"]+\.html)"[^>]*>([\s\S]*?)<\/a>/g)) {
@@ -220,7 +224,8 @@ const GC = {
     async list() {
       const T = "https://www.takenaka.co.jp";
       const ids = (h) => new Set([...h.matchAll(/href="(?:https:\/\/www\.takenaka\.co\.jp)?\/majorworks\/(\d+)\.html"/g)].map((m) => m[1]));
-      const office = (await get(T + "/majorworks/purpose/office/index.html")) + (await get(T + "/majorworks/purpose/commercia/index.html"));
+      let office = "";
+      for (const pp of ["office", "commercia", "hotel", "housing", "medical", "education", "museum", "industrial", "traditional"]) office += await get(T + `/majorworks/purpose/${pp}/index.html`);
       const names = {};
       for (const m of office.matchAll(/href="\/majorworks\/(\d+)\.html">([\s\S]*?)<\/a>/g)) names[m[1]] = lines(m[2]).filter((s) => s !== "設計関与").pop();
       const tokyo = ids(await get(T + "/majorworks/area/tokyo23/index.html"));
@@ -236,13 +241,14 @@ const GC = {
     name: "戸田建設",
     async list() {
       const a = (await getJson("https://www.toda.co.jp/assets/scripts/json/works.json"))?.data ?? [];
-      return { total: a.length, items: a.filter((x) => /オフィス|商業施設/.test(x.category)).map((x) => ({ title: x.title, url: abs("https://www.toda.co.jp/", x.url), pref: prefOf(x.area), loc: (x.area ?? "") + (x.location ?? ""), use: x.category, year: x.date, tag: x.design_and_construction === "1" ? "設計施工" : "" })) };
+      return { total: a.length, items: a.filter((x) => !CIVIL.test(x.category ?? "")).map((x) => ({ title: x.title, url: abs("https://www.toda.co.jp/", x.url), pref: prefOf(x.area), loc: (x.area ?? "") + (x.location ?? ""), use: x.category, year: x.date, tag: x.design_and_construction === "1" ? "設計施工" : "" })) };
     },
   },
   maeda: {
     name: "前田建設工業",
     async list() {
-      const h = (await get("https://www.maeda.co.jp/works/tags/300.html")) + (await get("https://www.maeda.co.jp/works/tags/304.html"));
+      let h = "";
+      for (const t of [300, 301, 302, 304, 305, 306, 307, 308, 309, 310]) h += await get(`https://www.maeda.co.jp/works/tags/${t}.html`);
       const items = [];
       for (const m of h.matchAll(/<a href="(\/works\/\d{4}\/\d{2}\/\d{2}\/\d+\.html)">([\s\S]*?)<\/a>/g)) items.push({ title: lines(m[2]).pop() ?? "", url: abs("https://www.maeda.co.jp/", m[1]), pref: undefined, use: "オフィス" });
       return { total: null, items: dedupe(items) };
@@ -254,7 +260,7 @@ const GC = {
     async list() {
       const items = [];
       let pages = 1, total = null;
-      for (const fac of ["office-building", "business-space"]) for (let p = 1, pages = 1; p <= pages; p++) {
+      for (const fac of ["office-building", "business-space", "jyutaku", "medical-welfare", "lodging-facility", "production-architecture", "amusement", "research-facility", "education-culture", "muturtyu", "cultural-facility", "other"]) for (let p = 1, pages = 1; p <= pages; p++) {
         const j = await getJson(`https://www.arsocia.co.jp/works/search/api.php?facility=${fac}&p=${p}`);
         if (!j) break;
         pages = j.count?.pages?.all ?? 1;
@@ -269,14 +275,14 @@ const GC = {
     name: "熊谷組",
     async list() {
       const a = (await getJson("https://www.kumagaigumi.co.jp/works/json/list.json"))?.data ?? [];
-      return { total: a.length, items: a.filter((x) => (x.purpose_category ?? []).some((p) => ["office-government", "commercial"].includes(p.basename))).map((x) => ({ title: x.title, url: abs("https://www.kumagaigumi.co.jp/", x.url), pref: prefOf(x.area_category?.prefecture?.name), loc: x.area_category?.prefecture?.name, use: x.purpose_category.map((p) => p.name).join(","), year: x.year?.slice(0, 4), tag: x.purpose_category.some((p) => p.basename === "renewal") ? "リニューアル" : "" })) };
+      return { total: a.length, items: a.filter((x) => (x.purpose_category ?? []).some((p) => !CIVIL.test(p.basename) && !/tunnel|railway|water-and-sewerage|road-bridge|environment|airport-marine-port|dam|civil-engineering/.test(p.basename))).map((x) => ({ title: x.title, url: abs("https://www.kumagaigumi.co.jp/", x.url), pref: prefOf(x.area_category?.prefecture?.name), loc: x.area_category?.prefecture?.name, use: x.purpose_category.map((p) => p.name).join(","), year: x.year?.slice(0, 4), tag: x.purpose_category.some((p) => p.basename === "renewal") ? "リニューアル" : "" })) };
     },
   },
   nishimatsu: {
     name: "西松建設",
     async list() {
       const a = (await getJson("https://www.nishimatsu.co.jp/ourworks/json/ourworks.json")) ?? [];
-      return { total: a.length, items: a.filter((x) => ["office", "government", "commercial"].includes(x.facility_basename)).map((x) => ({ title: x.name, url: abs("https://www.nishimatsu.co.jp/", x.link_url), pref: prefOf(x.area), loc: x.area, use: x.type, year: x.completed_year })) };
+      return { total: a.length, items: a.filter((x) => !CIVIL.test(x.facility_basename ?? "") && !/environment|railroad/.test(x.facility_basename ?? "")).map((x) => ({ title: x.name, url: abs("https://www.nishimatsu.co.jp/", x.link_url), pref: prefOf(x.area), loc: x.area, use: x.type, year: x.completed_year })) };
     },
   },
   ando: {
@@ -284,7 +290,7 @@ const GC = {
     async list() {
       const j = await getJson("https://www.ad-hzm.co.jp/works/pages.json");
       const a = Array.isArray(j) ? j : Object.values(j ?? {}).find(Array.isArray) ?? [];
-      return { total: a.length, items: a.filter((x) => (x.work_list ?? []).some((w) => ["office", "leisure"].includes(w.basename))).map((x) => ({ title: x.title, url: abs("https://www.ad-hzm.co.jp/", x.url), pref: (x.place_list ?? []).some((p) => p.basename === "knt") ? undefined : "関東外", use: x.work_list.map((w) => w.title).join(","), year: x.work_year, tag: (x.tag_list ?? []).map((t) => t.title).join(",") })) };
+      return { total: a.length, items: a.filter((x) => (x.work_list ?? []).some((w) => !CIVIL.test(w.basename) && !/environment/.test(w.basename))).map((x) => ({ title: x.title, url: abs("https://www.ad-hzm.co.jp/", x.url), pref: (x.place_list ?? []).some((p) => p.basename === "knt") ? undefined : "関東外", use: x.work_list.map((w) => w.title).join(","), year: x.work_year, tag: (x.tag_list ?? []).map((t) => t.title).join(",") })) };
     },
   },
   tokyu: {
@@ -292,7 +298,7 @@ const GC = {
     async list() {
       const j = await getJson("https://www.tokyu-cnst.co.jp/works/data/entries.json");
       const a = Array.isArray(j) ? j : Object.values(j ?? {}).find(Array.isArray) ?? [];
-      return { total: a.length, items: a.filter((x) => /^(オフィスビル|商業施設)/.test(x.description)).map((x) => { const d = x.description.split(","); return { title: x.title, url: x.url, pref: prefOf(d[2]), loc: d[2], use: d[0], year: d[3], kw: x.keyword }; }) };
+      return { total: a.length, items: a.filter((x) => !CIVIL.test(x.description.split(",")[0] ?? "") && !/^(鉄道)/.test(x.description)).map((x) => { const d = x.description.split(","); return { title: x.title, url: x.url, pref: prefOf(d[2]), loc: d[2], use: d[0], year: d[3], kw: x.keyword }; }) };
     },
   },
   fujita: {
@@ -301,7 +307,7 @@ const GC = {
       const items = [];
       // 検索結果は40件ずつ（続きは画面の操作で読む）なので、都道府県ごとに分けて読む（ibaragi はサイトの綴り）
       const FA = "hokkaido aomori iwate miyagi akita yamagata fukushima ibaragi tochigi gunma saitama chiba tokyo kanagawa niigata toyama ishikawa fukui yamanashi nagano gifu shizuoka aichi mie shiga kyoto osaka hyogo nara wakayama tottori shimane okayama hiroshima yamaguchi tokushima kagawa ehime kochi fukuoka saga nagasaki kumamoto oita miyazaki kagoshima okinawa".split(" ");
-      for (const use of ["office", "commercial"]) for (const [a, pref] of FA.map((a, i) => [a, PREFS[i]])) {
+      for (const use of ["office", "commercial", "logistics", "production", "residential", "hotel", "medical", "education", "leisure"]) for (const [a, pref] of FA.map((a, i) => [a, PREFS[i]])) {
         const h = await get(`https://www.fujita.co.jp/works/search/?use=${use}&area=${a}`);
         for (const m of h.matchAll(/<a[^>]+href="(\/works\/\d+\/)"[^>]*>([\s\S]*?)<\/a>/g)) {
           const L = lines(m[2]);
@@ -324,7 +330,7 @@ const GC = {
       for (const m of h.matchAll(/<li class="([^"]*)">\s*<a href="(https:\/\/www\.tekken\.co\.jp\/works\/\d+\.html)">([\s\S]*?)<\/a>/g)) {
         total++;
         const label = m[3].match(/class="label">([^<]*)/)?.[1] ?? "";
-        if (!/【国内】(オフィス|商業)/.test(label)) continue;
+        if (!/【国内】/.test(label) || /(トンネル|橋梁|造成|災害復旧|維持・更新|ダム|河川|耐震補強)/.test(label)) continue;
         items.push({ title: txt(m[3].match(/<figcaption>([\s\S]*?)<\/figcaption>/)?.[1] ?? ""), url: m[2], pref: undefined, use: label });
       }
       return { total, items };
@@ -336,7 +342,7 @@ const GC = {
       const h = await get("https://www.okumuragumi.co.jp/works/list.html?cate=office?parent=architecture");
       // このページに建築・土木の全実績が class 付きで並ぶ（office / commercial で用途を見分ける）
       const all = [...h.matchAll(/<li class="([^"]*)">\s*<a href="([^"]+)">([\s\S]*?)<\/a>/g)];
-      const items = all.filter((m) => /\b(office|commercial)\b/.test(m[1])).map((m) => ({ title: txt(m[3].match(/<dt>([\s\S]*?)<\/dt>/)?.[1] ?? ""), url: abs("https://www.okumuragumi.co.jp/works/", m[2].replace(/#.*$/, "")), pref: /\bkanto\b/.test(m[1]) ? undefined : "関東外", use: /\boffice\b/.test(m[1]) ? "オフィス" : "商業・娯楽", tag: /design_construction/.test(m[1]) ? "設計施工" : "" }));
+      const items = all.filter((m) => /\barchitecture\b/.test(m[1])).map((m) => ({ title: txt(m[3].match(/<dt>([\s\S]*?)<\/dt>/)?.[1] ?? ""), url: abs("https://www.okumuragumi.co.jp/works/", m[2].replace(/#.*$/, "")), pref: /\bkanto\b/.test(m[1]) ? undefined : "関東外", use: /\boffice\b/.test(m[1]) ? "オフィス" : "商業・娯楽", tag: /design_construction/.test(m[1]) ? "設計施工" : "" }));
       return { total: all.length, items: dedupe(items) };
     },
   },
@@ -346,14 +352,15 @@ const GC = {
       const h = await get("https://www.zenitaka.co.jp/works/index.html");
       const all = [...h.matchAll(/<li class="works-list__article"><a href="([^"]+)">([\s\S]*?)<\/a>/g)];
       const items = all.map((m) => ({ url: m[1], title: txt(m[2].match(/works-list__article-hdg">([\s\S]*?)<\/p>/)?.[1] ?? ""), tags: [...m[2].matchAll(/article-tag">([^<]*)/g)].map((t) => t[1].trim()) }))
-        .filter((x) => x.tags.includes("オフィスビル") || x.tags.includes("商業施設")).map((x) => ({ title: x.title, url: x.url, pref: x.tags.includes("関東") ? undefined : "関東外", use: x.tags.join(",") }));
+        .filter((x) => x.tags.includes("建築")).map((x) => ({ title: x.title, url: x.url, pref: x.tags.includes("関東") ? undefined : "関東外", use: x.tags.join(",") }));
       return { total: all.length, items: dedupe(items) };
     },
   },
   asanuma: {
     name: "淺沼組",
     async list() {
-      const h = (await get("https://www.asanuma.co.jp/seko/office.html")) + (await get("https://www.asanuma.co.jp/seko/leisure.html"));
+      let h = "";
+      for (const pg of ["office", "leisure", "education", "medical", "house", "production", "other"]) h += await get(`https://www.asanuma.co.jp/seko/${pg}.html`);
       const items = [...h.matchAll(/<a href="(\d+\.html)"[^>]*>([\s\S]*?)<\/a>/g)].map((m) => ({ title: txt(m[2].match(/class="name">([\s\S]*?)<\/li>/)?.[1] ?? ""), url: abs("https://www.asanuma.co.jp/seko/", m[1]), pref: undefined, use: "庁舎・オフィス" }));
       return { total: null, items: dedupe(items) };
     },
@@ -362,7 +369,7 @@ const GC = {
     name: "飛島建設",
     async list() {
       const items = [];
-      for (const cat of ["office", "commercial"]) for (let skip = 0; skip < 600; skip += 15) {
+      for (const cat of ["office", "commercial", "education", "medical", "production", "childcare", "apartment", "other"]) for (let skip = 0; skip < 600; skip += 15) {
         const h = await get(`https://www.tobishima.co.jp/result/architecture/${cat}/index.html${skip ? `?rt_bn_results_list_skip=${skip}` : ""}`);
         const ms = [...h.matchAll(/<a class="rt_cf_ref" href="(\/result\/detail\/\d+\.html)">([\s\S]*?)<\/a>/g)];
         for (const m of ms) items.push({ title: lines(m[2]).find((s) => s.length > 2) ?? "", url: abs("https://www.tobishima.co.jp/", m[1]), pref: undefined, use: "オフィス・庁舎" });
@@ -414,7 +421,7 @@ const GC = {
         const yi = L.findIndex((s, i) => /^\d{4}$/.test(s) && i > 0 && L[i - 1] === "WORKS");
         const use = yi >= 0 ? L[yi + 1] : "";
         const title = txt(h.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? "").split(/\s+-\s+/)[0];
-        if (/オフィス|庁舎|商業|複合/.test(use)) items.push({ title, url, pref: undefined, use, extra: "鴻池組設計本部の作品紹介（施工の明記なし・設計施工と推定、未確認）" });
+        if (!CIVIL.test(use)) items.push({ title, url, pref: undefined, use, extra: "鴻池組設計本部の作品紹介（施工の明記なし・設計施工と推定、未確認）" });
       }
       return { total: null, items };
     },
@@ -490,8 +497,8 @@ const GC = {
           items.push({
             title: col(r, "工事・物件名", "工事名"), url: col(r, "URL") || SRC[co] || null, pref: prefOf(col(r, "所在地")) ?? undefined, loc: col(r, "所在地").replace(/（推定）/, ""),
             use: col(r, "用途・工種", "用途") || field, year: col(r, "竣工時期", "竣工") || col(r, "竣工年"), noDetail: true, keepAll: true,
-            design, scaleText: [col(r, "構造"), col(r, "規模"), col(r, "構造・規模"), col(r, "延床面積")].filter(Boolean).join(" "),
-            gcOverride: co.replace(/^高松建設$/, "髙松建設"), clientOverride: null, client: ORG.test(client) || /[ァ-ヶA-Za-z]/.test(client) ? client : "",
+            design, scaleText: [col(r, "構造"), col(r, "規模"), col(r, "構造・規模"), col(r, "構造・規模・面積"), col(r, "延床面積")].filter(Boolean).join(" "),
+            gcOverride: corp(co).replace(/^高松建設$/, "髙松建設"), // 「株式会社松村組」→「松村組」 clientOverride: null, client: ORG.test(client) || /[ァ-ヶA-Za-z]/.test(client) ? client : "",
             kindText: [col(r, "工事区分"), col(r, "備考・JV等")].join(" "),
             extra: "ユーザー提供の一覧（各社公式サイトの実績から作成）" + (col(r, "URL") ? "" : "。出典は会社の実績ページ") + (/推定/.test(col(r, "工事区分") + col(r, "所在地")) ? "（工事区分・所在地に推定を含む）" : ""),
           });
@@ -507,7 +514,7 @@ const GC = {
       const url = "https://www.toyo-const.co.jp/construction/const-result/";
       const h = await get(url);
       const all = [...h.matchAll(/record-category-name">\s*<span>\s*([^<]*?)\s*<\/span>[\s\S]*?record-condition">\s*所在地：([^\s<]*)\s*竣工年：(\d{4})年[\s\S]*?record-name">([^<]*)</g)];
-      const items = all.filter((m) => /事務所|庁舎|オフィス|商業|店舗/.test(m[1])).map((m) => ({ title: txt(m[4]), url, pref: prefOf(m[2]) ?? undefined, loc: m[2], use: m[1], year: m[3] + "年", noDetail: true }));
+      const items = all.filter((m) => !CIVIL.test(m[1])).map((m) => ({ title: txt(m[4]), url, pref: prefOf(m[2]) ?? undefined, loc: m[2], use: m[1], year: m[3] + "年", noDetail: true }));
       return { total: all.length, items };
     },
   },
@@ -516,7 +523,7 @@ const GC = {
     name: "東亜建設工業",
     async list() {
       const items = [];
-      for (const [cat, use] of [["office", "事務所・庁舎"], ["facilities", "商業・ホテル・レジャー施設"]]) {
+      for (const [cat, use] of [["office", "事務所・庁舎"], ["facilities", "商業・ホテル・レジャー施設"], ["logistics", "物流施設"], ["medical", "医療・福祉施設"], ["production", "生産・研究施設"], ["education", "教育・文化・スポーツ施設"], ["housing", "住宅"]]) {
         const h = await get(`https://www.toa-const.co.jp/works/facility/${cat}/`);
         for (const m of h.matchAll(/<a[^>]+href="(\/works\/domestic_detail\/list\d+\.html)"[^>]*>([\s\S]*?)<\/a>/g)) items.push({ title: txt(m[2].match(/<h4>([\s\S]*?)<\/h4>/)?.[1] ?? ""), url: abs("https://www.toa-const.co.jp/", m[1]), pref: undefined, use });
       }
@@ -528,7 +535,7 @@ const GC = {
     async list() {
       const B = "https://www.penta-ocean.co.jp/business/project/work/facility/";
       const items = [];
-      for (const [cat, use] of [["office", "オフィス"], ["commerce", "商業・ホテル"]]) {
+      for (const [cat, use] of [["office", "オフィス"], ["commerce", "商業・ホテル"], ["production", "生産施設"], ["welfare", "医療・福祉"], ["culture", "文化・スポーツ施設"], ["house", "住宅"], ["education", "教育"]]) {
         const h = await get(`${B}${cat}/index.html`);
         for (const m of h.matchAll(/<strong><a href="(\d+\.html)">([\s\S]*?)<\/a><\/strong>/g)) items.push({ title: txt(m[2]), url: `${B}${cat}/${m[1]}`, pref: undefined, use });
       }
@@ -567,7 +574,7 @@ const GC = {
       };
       const kanto = await ids(14);
       const items = [];
-      for (const [cat, use] of [[4, "庁舎・オフィスビル"], [5, "商業・流通"]]) for (const [id, x] of await ids(cat)) items.push({ ...x, title: x.title || kanto.get(id)?.title || "", pref: kanto.has(id) ? undefined : "関東外", use });
+      for (const [cat, use] of [[4, "庁舎・オフィスビル"], [5, "商業・流通"], [6, "生産"], [7, "医療・福祉・介護"], [8, "アリーナ・ホテル・スポーツ"], [9, "住宅"], [10, "教育・文化"]]) for (const [id, x] of await ids(cat)) items.push({ ...x, title: x.title || kanto.get(id)?.title || "", pref: kanto.has(id) ? undefined : "関東外", use });
       return { total: null, items: dedupe(items) };
     },
   },
@@ -638,7 +645,7 @@ function makeCrawler(name, host, { start = null, maxPages = 300, company } = {})
         if (u !== entry && nf >= 2 && !many) {
           const title = (f.pname || txt(h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] ?? "") || txt(h.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? "").split(/[|｜\-–—]/)[0]).trim();
           const useText = [f.use ?? "", f.kind ?? "", title].join(" ");
-          if ((f.use ? USE_OK.test(f.use) && !USE_NG.test(f.use) : USE_OK.test(useText) && !USE_NG.test(useText))) items.push({ title, url: u, pref: undefined, use: f.use ?? "（用途の記載なし・名前から判断）" });
+          if (!CIVIL.test(f.use ?? "") && !/(ダム|トンネル|橋梁|道路|護岸|堤防|河川|港湾|下水|上水|造成)/.test(title)) items.push({ title, url: u, pref: undefined, use: f.use ?? "（用途の記載なし・名前から判断）" });
           continue; // 詳細ページの先はたどらない
         }
         if (leaf.has(u)) continue; // 入口のフォルダの外のページは、詳細ページでなければ先をたどらない
@@ -698,6 +705,7 @@ const CRAWL_MORE = [
       if (!host.startsWith("www.") && !host.includes(".")) continue;
       if (KNOWN.test(host) || have.has(host) || have.has(host.replace(/^www\./, "")) || have.has("www." + host)) continue;
       if (/(住宅|ハウス|ホーム|リフォーム|道路|舗装|電気|電設|設備|空調|電工|通信|ホールディングス|グループ|不動産|リース|塗装|防水|解体|造園|測量|コンサル|設計)/.test(c.name)) continue;
+      if (NOT_GC.test(c.name)) continue;
       have.add(host);
       SCHEME[host] = new URL(c.site).protocol.replace(":", "");
       CRAWL_MORE.push([c.name, host]);
@@ -936,10 +944,11 @@ async function match(works) {
     return { b, memo };
   };
   for (const [k, w] of Object.entries(works)) {
+    if (NOT_GC.test(w.name)) continue; // 設備・専門工事の会社は元請（施工会社）ではないので使わない
     stats[k] = { name: w.name, total: w.total, totalNote: w.totalNote, officeAll: w.officeAll, kanto: w.kanto, matched: 0, byLocation: 0, memoOnly: 0, renovation: 0, yearMismatch: 0, buildings: new Set() };
     for (const it of w.items) {
       // 対象はオフィス・商業・複合ビル。商業の分類に入っているホテル・住宅・物流は外す（オフィスの分類にあるものは残す）
-      if (!it.keepAll && !/オフィス|事務所|庁舎|官公|office/i.test(it.use ?? "") && /(ホテル|旅館|イン阪急|パークホームズ|レジデンス|レジダンス|パークハウス|マンション|ハウス|ハイツ|シティタワー|GLP|MFLP|ロジ|物流|倉庫|配送|工場)/i.test(it.title)) { stats[k].excluded = (stats[k].excluded ?? 0) + 1; continue; }
+      if (false && !it.keepAll && !/オフィス|事務所|庁舎|官公|office/i.test(it.use ?? "") && /(ホテル|旅館|イン阪急|パークホームズ|レジデンス|レジダンス|パークハウス|マンション|ハウス|ハイツ|シティタワー|GLP|MFLP|ロジ|物流|倉庫|配送|工場)/i.test(it.title)) { stats[k].excluded = (stats[k].excluded ?? 0) + 1; continue; }
       it.builders = it.builders.filter((b) => !/・/.test(b));
       // 「住宅棟:都市再生機構」「…組合(事業協力者:…)」「…組合・丸井」を整える
       it.clients = [...new Set(it.clients.flatMap((c) => { c = c.replace(/^[^:：]{1,8}棟[:：]/, "").replace(/[（(][^）)]*[）)]/g, "").trim(); return /組合・/.test(c) ? c.split("・") : [c]; }).filter((c) => c.length >= 2))];
@@ -974,7 +983,7 @@ async function match(works) {
       }
       // 2026-11-21 ユーザー指示「高さも使って」: 実績の階数（地上○階）と地図の建物の階数を比べる。
       // 候補が複数なら階数の合う（±1）ものに絞り、名前が一致しても階数が大きく違う（3階以上）ときは未確認にする
-      const floors = Number(String(it.scale ?? "").normalize("NFKC").match(/地上\s*(\d+)\s*階|(\d+)\s*階建|B\d+-(\d+)F|(\d+)\s*F\b/)?.slice(1).find(Boolean)) || null;
+      const floors = Number(String(it.scale ?? "").normalize("NFKC").match(/地上\s*(\d+)\s*階|(\d+)\s*階建|B\d+-(\d+)F|(\d+)\s*F\b|造\s*(\d+)\s*階/)?.slice(1).find(Boolean)) || null; // 「RC造14階」も読む
       it._floor = "";
       if (floors && cands.length) {
         const fit = cands.filter((r) => r.levels && Math.abs(r.levels - floors) <= 1);
