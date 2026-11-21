@@ -925,6 +925,16 @@ async function match(works) {
     }
   } catch {}
   try { for (const [cid, b] of Object.entries(JSON.parse(readFileSync(join(ROOT, "data/ingest/hints-full.json"), "utf8")).buildings)) if (b.building_label) hintsLabel[cid] = b.building_label; } catch {}
+  // 名前付き地点（../re-corp-map-work/out/osm-pois.jsonl: [経度, 緯度, 名前, 種類]）。実績名の照合に使うものだけ持つ
+  const POINTS = new Map();
+  {
+    const want = new Set();
+    for (const w of Object.values(works)) for (const it of w.items) { const v = nk(norm(it.title)); if (v.length >= 4) want.add(v); }
+    const pf = process.env.OSM_POIS_FILE ?? join(ROOT, "../re-corp-map-work/out/osm-pois.jsonl");
+    if (existsSync(pf)) for (const l of readFileSync(pf, "utf8").split("\n")) { if (!l) continue; try { const [lng, lat, nm] = JSON.parse(l); const v = nk(norm(nm)); if (want.has(v)) { let a = POINTS.get(v); if (!a) POINTS.set(v, (a = [])); a.push([lng, lat]); } } catch {} }
+    console.error("名前付き地点（照合に使う分）", POINTS.size);
+  }
+  const YAHOO = existsSync(join(TMP, "yahoo-hits.json")) ? JSON.parse(readFileSync(join(TMP, "yahoo-hits.json"), "utf8")) : {};
   const nearby = (ll, m) => { const out = []; const d = Math.ceil(m / 2000) + 1; const [cy, cx] = cell(ll[0], ll[1]).split("_").map(Number); for (let i = -d; i <= d; i++) for (let j = -d; j <= d; j++) for (const r of grid.get(`${cy + i}_${cx + j}`) ?? []) if (dist([r.lng, r.lat], ll) <= m) out.push(r); return out; };
   // 建物の都道府県（関東の行は既知。索引だけの建物は国土地理院の逆ジオコーダで調べる）
   const prefOfRow = async (r) => {
@@ -1025,20 +1035,37 @@ async function match(works) {
           else { const n30 = near.filter((r) => dist([r.lng, r.lat], g.ll) <= 30); if (n30.length === 1) { cands = n30; how = "near-memo"; } }
         }
       }
+      // 2026-11-21: まだ見つからないときは、地図の名前付き地点（店・病院・施設など約73万）で物件名が一致する地点を探し、
+      // 同じ都道府県（市区町村が分かればその15km以内）にあれば、地点から30m以内のいちばん近い建物を「未確認」で付ける
+      // Yahoo!の地域検索で見つかった地点（office-gc-yahoo.mjs の出力。都道府県を指定して検索済み）
+      const yh = YAHOO[`${it.pref}|${norm(it.title)}`];
+      if (!cands.length && yh) {
+        const near = nearby([yh.lng, yh.lat], 30).sort((a, b) => dist([a.lng, a.lat], [yh.lng, yh.lat]) - dist([b.lng, b.lat], [yh.lng, yh.lat]));
+        if (near.length) { cands = [near[0]]; how = "near-memo"; it._poiHit = `Yahoo!の地域検索で「${yh.name}」（${yh.address}）と一致し、その位置の建物`; }
+      }
+      if (!cands.length && n.length >= 4) {
+        const pts = (POINTS.get(nk(n)) ?? []).filter((q) => (g ? dist(q, g.ll) <= 15000 : true));
+        const ok = [];
+        for (const q of pts.slice(0, 5)) { if (g || (await prefOfRow({ lng: q[0], lat: q[1] })) === it.pref) ok.push(q); }
+        if (ok.length && ok.every((q) => dist(q, ok[0]) <= 200)) {
+          const near = nearby(ok[0], 30).sort((a, b) => dist([a.lng, a.lat], ok[0]) - dist([b.lng, b.lat], ok[0]));
+          if (near.length) { cands = [near[0]]; how = "near-memo"; it._poiHit = "地図の名前付き地点（施設名）と一致し、その位置の建物"; }
+        }
+      }
       if (!cands.length) pc[k][it.pref].地図になし++;
       else pc[k][it.pref].対応++;
       if (!cands.length) { unmatched.push({ ...it, why: exact.length || part.length ? "名前は合うが所在地が離れている" : precise ? "所在地の70m以内に名前の合う建物なし" : "地図に同じ名前の建物なし" }); continue; }
       const sure = how === "name" || how === "near-name";
       let renov = !/^新築/.test(it.type);
       const wy = yearOf(it.year);
-      const note = [it.title, it.year && `竣工${String(it.year).replace(/^竣工/, "")}`, it.type, it.jv, it.design && `設計:${it.design}`, it.scale && `規模:${it.scale}`, it.extra, it._floor, it.listOnly && "一覧ページのみ（物件名・所在）", how === "near-name" && "所在地の70m以内・名前の一部一致"].filter(Boolean).join("／");
+      const note = [it.title, it.year && `竣工${String(it.year).replace(/^竣工/, "")}`, it.type, it.jv, it.design && `設計:${it.design}`, it.scale && `規模:${it.scale}`, it.extra, it._floor, it._poiHit, it.listOnly && "一覧ページのみ（物件名・所在）", how === "near-name" && "所在地の70m以内・名前の一部一致"].filter(Boolean).join("／");
       let counted = false;
       for (const r of cands) {
         const { b, memo } = add(r, it, how);
         // 2026-11-21 ユーザー指示: 確かめきれないもの（名前の一部一致・所在地と階数だけ一致）も「未確認」として関係に出す。
         // 改修・増築などは新築と取り違えないよう、これまでどおりメモだけ
         if (!sure && !renov) {
-          const why = how === "near-memo" ? "未確認・所在地の70m以内で階数だけ一致（名前は不一致）" : "未確認・名前の一部一致";
+          const why = how === "near-memo" ? (it._poiHit ? "未確認・施設名の地点の位置の建物" : "未確認・所在地の近くの建物（名前は不一致）") : "未確認・名前の一部一致";
           for (const c of it.builders) { const rel = { role: "general_contractor", company: c, source_url: it.url, note: why + "／" + note }; if (!b.relations.some((x) => x.role === rel.role && x.company === c)) b.relations.push(rel); }
           for (const c of it.clients) { const rel = { role: "developer", company: c, source_url: it.url, note: why + "／建築主（発注者）／" + note }; if (!b.relations.some((x) => x.role === rel.role && x.company === c)) b.relations.push(rel); }
           stats[k].unsureOut = (stats[k].unsureOut ?? 0) + 1;
