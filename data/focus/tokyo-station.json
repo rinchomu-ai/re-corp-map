@@ -1,17 +1,17 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-20T14:24:05.261Z",
+ "measured_at": "2026-11-21T04:19:17.810Z",
  "all": {
   "buildings": 857,
-  "any": 218,
-  "operator_or_owner": 207,
+  "any": 221,
+  "operator_or_owner": 210,
   "general_contractor": 161,
-  "checked_unknown": 43
+  "checked_unknown": 42
  },
  "major": {
   "buildings": 194,
   "any": 139,
-  "operator_or_owner": 133,
+  "operator_or_owner": 134,
   "general_contractor": 123,
   "checked_unknown": 26
  },
@@ -529,7 +529,11 @@
    "major": false,
    "lng": 139.7678303718567,
    "lat": 35.68891226391473,
-   "roles": {},
+   "roles": {
+    "other": [
+     "千代田区"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -836,7 +840,11 @@
    "major": false,
    "lng": 139.76283073425293,
    "lat": 35.675727009799246,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "株式会社読売不動産"
+    ]
+   },
    "share": null,
    "note": "調査済み（2026-11-16）。東京都 地球温暖化対策計画書（2025年度）の事業所「ビックカメラ有楽町店」（東京都千代田区有楽町一丁目11番1号）の所在地のすぐ近く。提出事業者：読売新聞東京本社・ビックカメラ。名前で同じ建物と確かめられないため関係には入れていない。出典 https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00461keikakusyo.pdf"
   },
@@ -1795,6 +1803,10 @@
     ],
     "general_contractor": [
      "清水建設"
+    ],
+    "operator": [
+     "国立文化財機構",
+     "文化庁"
     ]
    },
    "share": null,
@@ -2504,6 +2516,9 @@
    "lng": 139.76214945316315,
    "lat": 35.68847656660374,
    "roles": {
+    "operator": [
+     "株式会社日経プラザ&サービス"
+    ],
     "general_contractor": [
      "清水建設"
     ]
@@ -11659,7 +11674,8 @@
      "アルソシア建設"
     ],
     "operator": [
-     "公益財団法人三井文庫"
+     "公益財団法人三井文庫",
+     "三井文庫"
     ],
     "developer": [
      "三井不動産"
@@ -11907,7 +11923,11 @@
    "major": false,
    "lng": 139.77146208286285,
    "lat": 35.673221303729484,
-   "roles": {},
+   "roles": {
+    "other": [
+     "中央区"
+    ]
+   },
    "share": null,
    "note": null
   },

@@ -13151,7 +13151,7 @@
    ]
   },
   "way/717612132": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-11-21",
    "unknown": [
     "general_contractor"
    ],
@@ -13162,6 +13162,12 @@
      "company": "ダイア建設",
      "source_url": "https://t23m-navi.jp/indexes/d/392593",
      "note": "分譲時の分譲会社（御船蔵町16-43、1993年7月築、16階）。現在の所有者・管理会社ではない"
+    },
+    {
+     "role": "property_manager",
+     "company": "合人社計画研究所",
+     "source_url": "https://t23m-navi.jp/indexes/d/392593",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ],
    "memo": "施工は「ダイアパレス長崎ステーションプラザ 施工会社」で検索、物件ページにも記載なし"
@@ -166428,6 +166434,119 @@
     }
    ],
    "memo": "東京ビルディングの北隣（OSM 高さ115m・名前なし）。旧ビルは地上24階・地下5階・高さ約110.65m（https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E9%8A%80%E8%A1%8C%E6%9C%AC%E5%BA%97_(%E5%BB%BA%E7%AF%89%E7%89%A9)）、2025年1月に解体開始。関係は建て替え後のMUFG本館（高さ159.76m）のもの。高さは建て替えで変わる"
+  },
+  "way/791658199": {
+   "checked_at": "2026-11-21",
+   "unknown": [],
+   "name": "クレアホームズ赤迫ザ・タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大末建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4212615",
+     "note": "2022年9月築・20階（マンションナビ「クレアホームズ赤迫ザ・タワー」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "セントラル総合開発",
+     "source_url": "https://t23m-navi.jp/indexes/d/4212615",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "セントラルライフ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4212615",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1218206196": {
+   "checked_at": "2026-11-21",
+   "unknown": [],
+   "name": "ビバシティ葉山クレアーレ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ビバシティ葉山クレアーレ」（長崎県長崎市岩屋町２１－１１、13階、管理会社 不明・旧分譲主 東栄不動産・施工 谷川建設、https://t23m-navi.jp/indexes/d/4219185）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
+  },
+  "way/848236922": {
+   "checked_at": "2026-11-21",
+   "unknown": [],
+   "name": "グリーンハイツ岩屋",
+   "relations": [],
+   "memo": "位置と階数が近い物件「グリーンハイツ岩屋」（長崎県長崎市岩屋町１７ー１７、5階、管理会社 日立ビルシステム・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4202403）と対応する可能性（推定・距離35m）。名前で確認できないため未登録"
+  },
+  "way/717485580": {
+   "checked_at": "2026-11-21",
+   "unknown": [],
+   "name": "サーパス三芳",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サーパス三芳」（長崎県長崎市三芳町１ー３、12階、管理会社 穴吹コミュニティ・旧分譲主 穴吹工務店・施工 穴吹工務店、https://t23m-navi.jp/indexes/d/4202383）と対応する可能性（推定・距離44m）。名前で確認できないため未登録"
+  },
+  "way/184515452": {
+   "checked_at": "2026-11-21",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ダイアパレスグランデージ文教",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ダイア建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/847039",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/847039",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/606867234": {
+   "checked_at": "2026-11-21",
+   "unknown": [],
+   "name": "エイルマンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/363129",
+     "note": "2007年2月築・15階（マンションナビ「エイルマンション茂里町」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "作州商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/363129",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/363129",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/564508005": {
+   "checked_at": "2026-11-21",
+   "unknown": [],
+   "name": "サーパス宝町",
+   "relations": [],
+   "memo": "位置と階数が近い物件「サーパス宝町」（長崎県長崎市宝町１－１８、14階、管理会社 穴吹コミュニティ・旧分譲主 穴吹工務店・施工 不明、https://t23m-navi.jp/indexes/d/392624）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+  },
+  "way/528421163": {
+   "checked_at": "2026-11-21",
+   "unknown": [],
+   "name": "ビバシティ恵美須",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ビバシティ恵美須」（長崎県長崎市恵美須町７－１１、11階、管理会社 総合システム管理・旧分譲主 東栄不動産・施工 村本建設、https://t23m-navi.jp/indexes/d/4216368）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
+  },
+  "way/1217793974": {
+   "checked_at": "2026-11-21",
+   "unknown": [],
+   "name": "ドゥグラン喜々津ステーションタウン弍番館",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ドゥグラン喜々津ステーションタウン弍番館」（長崎県諫早市多良見町化屋７６０－４、14階、管理会社 合人社計画研究所・旧分譲主 ジスコ不動産株式会社・施工 宅島建設株式会社、https://t23m-navi.jp/indexes/d/4219472）と対応する可能性（推定・距離48m）。名前で確認できないため未登録"
   }
  }
 }

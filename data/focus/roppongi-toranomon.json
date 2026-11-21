@@ -1,10 +1,10 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-19T17:55:04.462Z",
+ "measured_at": "2026-11-21T04:19:21.300Z",
  "all": {
   "buildings": 1362,
-  "any": 232,
-  "operator_or_owner": 215,
+  "any": 238,
+  "operator_or_owner": 218,
   "general_contractor": 162,
   "checked_unknown": 40
  },
@@ -30,6 +30,9 @@
     ],
     "developer": [
      "日本たばこ産業"
+    ],
+    "designer": [
+     "日建設計"
     ],
     "general_contractor": [
      "大成建設",
@@ -559,7 +562,8 @@
      "サントリー"
     ],
     "operator": [
-     "サントリー芸術財団"
+     "サントリー芸術財団",
+     "公益財団法人サントリー芸術財団"
     ]
    },
    "share": null,
@@ -954,6 +958,9 @@
      "清水建設",
      "鹿島建設",
      "東急建設"
+    ],
+    "designer": [
+     "三菱地所設計"
     ],
     "owner": [
      "三菱地所"
@@ -4773,13 +4780,17 @@
   },
   {
    "cid": "way/148449263",
-   "name": "大倉集古館が入る建物",
+   "name": "大倉集古館",
    "levels": 2,
    "height": null,
    "major": false,
    "lng": 139.74339544773102,
    "lat": 35.66718549746917,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "大倉文化財団"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5760,6 +5771,9 @@
     "owner": [
      "住友不動産"
     ],
+    "designer": [
+     "日建設計"
+    ],
     "general_contractor": [
      "鴻池組",
      "アルソシア建設"
@@ -6339,6 +6353,10 @@
    "lng": 139.74371194839478,
    "lat": 35.66117102721148,
    "roles": {
+    "designer": [
+     "山下設計",
+     "森ビル"
+    ],
     "owner": [
      "森ヒルズリート投資法人"
     ],
@@ -6512,13 +6530,17 @@
   },
   {
    "cid": "way/150858347",
-   "name": null,
+   "name": "芝中学校・高等学校",
    "levels": 8,
    "height": null,
    "major": false,
    "lng": 139.7460561990738,
    "lat": 35.66031240283566,
-   "roles": {},
+   "roles": {
+    "other": [
+     "学校法人芝学園"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -7403,7 +7425,11 @@
    "major": false,
    "lng": 139.7348552942276,
    "lat": 35.660865933313076,
-   "roles": {},
+   "roles": {
+    "other": [
+     "港区"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8099,6 +8125,9 @@
    "lng": 139.7361534833908,
    "lat": 35.672672216760986,
    "roles": {
+    "designer": [
+     "久米設計"
+    ],
     "owner": [
      "TBSホールディングス"
     ],
@@ -9421,6 +9450,9 @@
      "大林組",
      "大成建設"
     ],
+    "designer": [
+     "日建設計"
+    ],
     "owner": [
      "住友不動産"
     ],
@@ -9637,13 +9669,17 @@
   },
   {
    "cid": "way/621574883",
-   "name": null,
+   "name": "港区立赤坂小学校",
    "levels": null,
    "height": null,
    "major": false,
    "lng": 139.7311109304428,
    "lat": 35.66901154043787,
-   "roles": {},
+   "roles": {
+    "other": [
+     "港区"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -10363,6 +10399,9 @@
    "lng": 139.74032163619995,
    "lat": 35.66097053706671,
    "roles": {
+    "designer": [
+     "ペリ クラーク ペリ アーキテクツ"
+    ],
     "general_contractor": [
      "銭高組",
      "清水建設"
@@ -13161,6 +13200,9 @@
     "general_contractor": [
      "鹿島建設"
     ],
+    "designer": [
+     "三菱地所設計"
+    ],
     "developer": [
      "西新橋デベロップメント特定目的会社",
      "西新橋デベロップメント"
@@ -13268,6 +13310,9 @@
    "lng": 139.7466892004013,
    "lat": 35.66999209520031,
    "roles": {
+    "designer": [
+     "日本設計"
+    ],
     "owner": [
      "ダイビル"
     ],
@@ -14106,7 +14151,11 @@
    "major": false,
    "lng": 139.74847555160522,
    "lat": 35.66396911973508,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "日本放送協会"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -17371,6 +17420,9 @@
     "owner": [
      "三井不動産"
     ],
+    "designer": [
+     "山下設計"
+    ],
     "general_contractor": [
      "鹿島建設",
      "三井住友建設"
@@ -17475,6 +17527,9 @@
     ],
     "general_contractor": [
      "大林組"
+    ],
+    "designer": [
+     "日本設計"
     ],
     "developer": [
      "森ビル",
@@ -17852,13 +17907,17 @@
   },
   {
    "cid": "way/1033571786",
-   "name": null,
+   "name": "東京慈恵会医科大学",
    "levels": 7,
    "height": null,
    "major": false,
    "lng": 139.7501438856125,
    "lat": 35.66347226934416,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "学校法人慈恵大学"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -18041,6 +18100,9 @@
     "operator": [
      "プリンスホテル",
      "AS富谷特定目的会社"
+    ],
+    "designer": [
+     "鹿島建設"
     ]
    },
    "share": null,

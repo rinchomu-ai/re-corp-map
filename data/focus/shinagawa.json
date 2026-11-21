@@ -1,9 +1,9 @@
 {
  "area": "品川駅周辺（半径1km：港南・高輪）",
- "measured_at": "2026-11-19T17:55:10.273Z",
+ "measured_at": "2026-11-21T04:19:32.118Z",
  "all": {
   "buildings": 507,
-  "any": 91,
+  "any": 93,
   "operator_or_owner": 88,
   "general_contractor": 54,
   "checked_unknown": 22
@@ -335,6 +335,9 @@
    "lng": 139.74037528038025,
    "lat": 35.62792201266414,
    "roles": {
+    "designer": [
+     "日建設計"
+    ],
     "owner": [
      "大東建託"
     ],
@@ -1804,6 +1807,9 @@
    "lng": 139.73320841789246,
    "lat": 35.63587478611515,
    "roles": {
+    "designer": [
+     "http://www.wikidata.org/.well-known/genid/94ab3a34de66adb531f4c9674f742a9e"
+    ],
     "operator": [
      "東京消防庁"
     ],
@@ -3305,7 +3311,11 @@
    "major": false,
    "lng": 139.73223209381104,
    "lat": 35.62299473308105,
-   "roles": {},
+   "roles": {
+    "other": [
+     "品川区"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6198,7 +6208,11 @@
    "major": false,
    "lng": 139.7486686706543,
    "lat": 35.62939577711732,
-   "roles": {},
+   "roles": {
+    "other": [
+     "港区"
+    ]
+   },
    "share": null,
    "note": null
   },

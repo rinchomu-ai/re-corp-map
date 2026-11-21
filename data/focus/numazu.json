@@ -1,10 +1,10 @@
 {
  "area": "沼津市全域（OSMの行政界）",
- "measured_at": "2026-11-19T17:56:17.038Z",
+ "measured_at": "2026-11-21T04:21:09.315Z",
  "all": {
   "buildings": 611,
-  "any": 15,
-  "operator_or_owner": 15,
+  "any": 27,
+  "operator_or_owner": 25,
   "general_contractor": 3,
   "checked_unknown": 77
  },
@@ -340,7 +340,14 @@
    "major": false,
    "lng": 138.7861204147339,
    "lat": 35.14416085630491,
-   "roles": {},
+   "roles": {
+    "other": [
+     "沼津市"
+    ],
+    "operator": [
+     "浮島地区コミュニティ推進委員会"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -908,7 +915,14 @@
    "major": false,
    "lng": 138.81586074829102,
    "lat": 35.121571539710935,
-   "roles": {},
+   "roles": {
+    "other": [
+     "沼津市"
+    ],
+    "operator": [
+     "今沢地区コミュニティ推進委員会"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -1080,7 +1094,14 @@
    "major": false,
    "lng": 138.82275938987732,
    "lat": 35.12924094021074,
-   "roles": {},
+   "roles": {
+    "other": [
+     "沼津市"
+    ],
+    "operator": [
+     "愛鷹地区コミュニティ推進委員会"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -1394,6 +1415,7 @@
    "lat": 35.12035174011989,
    "roles": {
     "operator": [
+     "佐々木興業株式会社",
      "三井不動産"
     ]
    },
@@ -1480,7 +1502,14 @@
    "major": false,
    "lng": 138.82706701755524,
    "lat": 35.111044682264954,
-   "roles": {},
+   "roles": {
+    "other": [
+     "沼津市"
+    ],
+    "operator": [
+     "片浜地区コミュニティ推進委員会"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -1876,7 +1905,14 @@
    "major": false,
    "lng": 138.8611739873886,
    "lat": 35.119658464585896,
-   "roles": {},
+   "roles": {
+    "other": [
+     "沼津市"
+    ],
+    "operator": [
+     "金岡コミュニティ推進委員会"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2291,7 +2327,11 @@
    "major": false,
    "lng": 138.86132419109344,
    "lat": 35.10423375232337,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "佐々木興業株式会社"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3558,7 +3598,11 @@
    "major": false,
    "lng": 138.86308908462524,
    "lat": 35.09604408431299,
-   "roles": {},
+   "roles": {
+    "other": [
+     "沼津市"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3570,7 +3614,14 @@
    "major": false,
    "lng": 138.8657659292221,
    "lat": 35.09590802178776,
-   "roles": {},
+   "roles": {
+    "other": [
+     "沼津市"
+    ],
+    "operator": [
+     "公益財団法人沼津市振興公社"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4354,7 +4405,14 @@
    "major": false,
    "lng": 138.85080993175507,
    "lat": 35.0930155421321,
-   "roles": {},
+   "roles": {
+    "other": [
+     "沼津市"
+    ],
+    "operator": [
+     "第二地区コミュニティ推進委員会"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5062,7 +5120,14 @@
    "major": false,
    "lng": 138.85345995426178,
    "lat": 35.017089707715385,
-   "roles": {},
+   "roles": {
+    "other": [
+     "沼津市"
+    ],
+    "operator": [
+     "西浦コミュニティ推進委員会"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5890,7 +5955,14 @@
    "major": false,
    "lng": 138.8804590702057,
    "lat": 35.11352842357849,
-   "roles": {},
+   "roles": {
+    "other": [
+     "沼津市"
+    ],
+    "operator": [
+     "大岡コミュニティ推進委員会"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6658,7 +6730,11 @@
    "major": false,
    "lng": 138.88609170913696,
    "lat": 35.05115308532381,
-   "roles": {},
+   "roles": {
+    "other": [
+     "沼津市"
+    ]
+   },
    "share": null,
    "note": null
   },
