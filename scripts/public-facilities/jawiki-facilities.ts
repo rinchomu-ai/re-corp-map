@@ -19,10 +19,10 @@ const ROOT = join(import.meta.dirname, "../..");
 const UA = `${process.env.INGEST_USER_AGENT ?? "re-corp-map-ingest/0.1"} (low-volume infobox read)`;
 const TILES = process.env.NATIONAL_TILES_FILE ?? join(ROOT, "../re-corp-map-work/out/japan-buildings.pmtiles");
 const limit = Number(process.argv.find((a) => a.startsWith("--limit="))?.split("=")[1] ?? 0);
-const TEMPLATES = ["博物館", "Infobox 図書館", "体育館", "動物園", "水族館", "公園"];
-const TEMPLATE_RE = /\{\{\s*(博物館|Infobox 図書館|図書館|体育館|動物園|水族館|公園)\s*[|\n]/;
+const TEMPLATES = ["博物館", "Infobox 図書館", "体育館", "動物園", "水族館", "公園", "ホール概要", "野球場情報ボックス", "日本の学校", "病院", "Infobox 日本の学校", "Infobox 病院"];
+const TEMPLATE_RE = /\{\{\s*(博物館|Infobox 図書館|図書館|体育館|動物園|水族館|公園|ホール概要|野球場情報ボックス|日本の学校|Infobox 日本の学校|病院|Infobox 病院)\s*[|\n]/;
 const FIELDS: { re: RegExp; role: string; label: string }[] = [
-  { re: /^(設置者|設置主体|設置)$/, role: "other", label: "設置者" },
+  { re: /^(設置者|設置主体|設置|開設者|開設主体)$/, role: "other", label: "設置者" },
   { re: /^(所有者|所有|所有主体)$/, role: "owner", label: "所有者" },
   { re: /^(運営|運営者|運営主体|運営団体|管理|管理者|管理運営|管理運営者|指定管理者|運営管理)$/, role: "operator", label: "運営・管理" },
   { re: /^施工(者|会社)?$/, role: "general_contractor", label: "施工" },
@@ -33,13 +33,19 @@ const ORG = /(法人|会社|株式|有限|協会|財団|社団|事業団|公社|
 
 async function api(params: string) {
   for (let attempt = 1; attempt <= 6; attempt++) {
-    const res = await fetch(`https://ja.wikipedia.org/w/api.php?format=json&formatversion=2&maxlag=5&${params}`, { headers: { "User-Agent": UA, "Api-User-Agent": "re-corp-map/0.1" } });
-    if (res.ok) {
-      const j = await res.json();
-      if (!j.error) return j;
+    let wait = attempt * 20;
+    try {
+      const res = await fetch(`https://ja.wikipedia.org/w/api.php?format=json&formatversion=2&maxlag=5&${params}`, { headers: { "User-Agent": UA, "Api-User-Agent": "re-corp-map/0.1" } });
+      if (res.ok) {
+        const j = await res.json();
+        if (!j.error) return j;
+      }
+      wait = Number(res.headers.get("retry-after")) || wait;
+      console.error(`jawiki HTTP ${res.status}`);
+    } catch (e) {
+      console.error(`jawiki 通信エラー ${(e as Error).message}`);
     }
-    const wait = Number(res.headers.get("retry-after")) || attempt * 20;
-    console.error(`jawiki HTTP ${res.status}、${wait}秒待って再試行`);
+    console.error(`${wait}秒待って再試行`);
     await new Promise((r) => setTimeout(r, wait * 1000));
   }
   throw new Error("jawiki API failed");
@@ -70,11 +76,20 @@ function companyIds(): Map<string, string> {
 }
 
 async function main() {
-  const titles = await listArticles();
+  // 以前に読んだ記事は読み直さない（結果に追記する）
+  const OUTF = join(ROOT, "data/public-facilities/jawiki-facilities.json");
+  const prev = existsSync(OUTF) ? (JSON.parse(readFileSync(OUTF, "utf8")) as { buildings: { title: string }[]; read_titles?: string[] }) : { buildings: [] };
+  const done = new Set<string>([...(prev.read_titles ?? []), ...prev.buildings.map((b) => b.title)]);
+  const titles = (await listArticles()).filter((t) => !done.has(t));
   console.error(`施設記事 ${titles.length}件`);
   const ids = companyIds();
   const tiles = existsSync(TILES) ? await TileLocator.open(TILES) : null;
-  const out: unknown[] = [];
+  const out: unknown[] = [...prev.buildings];
+  const save = (read: string[]) =>
+    writeFileSync(
+      OUTF,
+      JSON.stringify({ fetched_at: new Date().toISOString(), source: "日本語版ウィキペディア 施設記事の情報欄（CC BY-SA 4.0 の記事から事実情報のみ抽出）", read_titles: [...done, ...read], buildings: out }, null, 1),
+    );
   const st = { articles: titles.length, with_relations: 0, located: 0, building: 0 };
   for (let i = 0; i < titles.length; i += 50) {
     const j = await api(
@@ -131,14 +146,12 @@ async function main() {
         source: "jawiki",
       });
     }
+    if ((i / 50) % 20 === 0) save(titles.slice(0, i + 50));
     if ((i / 50) % 20 === 0) console.error(`  ${Math.min(i + 50, titles.length)}/${titles.length}`, st);
     await new Promise((r) => setTimeout(r, 1500));
   }
   await tiles?.close();
-  writeFileSync(
-    join(ROOT, "data/public-facilities/jawiki-facilities.json"),
-    JSON.stringify({ fetched_at: new Date().toISOString(), source: "日本語版ウィキペディア 施設記事の情報欄（CC BY-SA 4.0 の記事から事実情報のみ抽出）", buildings: out }, null, 1),
-  );
+  save(titles);
   console.log(st);
 }
 
