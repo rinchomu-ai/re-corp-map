@@ -21,7 +21,7 @@ import { LocateControl, PitchToggleControl } from "./viewControls";
 import { HINT_MATCH_COLOR, INFO_COLOR, SELECTED_COLOR } from "../domain/logic";
 import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
 import { DEFAULT_RENDER_HEIGHT_M } from "../components/info";
-import { in3dCids, loadMeasuredHeightsIn, measuredHeightOf } from "../domain/plateau";
+import { in3dTiles, loadMeasuredHeightsIn, measuredHeightOf } from "../domain/plateau";
 import { P3D_MIN_ZOOM, setupPlateau3D, type Plateau3D } from "./plateau3d";
 
 const LOCAL_TAPPABLE = tappableExpression({ building: "building", name: "name", height: "height_m", levels: "levels" });
@@ -409,17 +409,18 @@ export function MapView(p: Props) {
       };
       map.on("moveend", loadHeights);
       loadHeights();
-      // 区の3Dモデル（本物の形・外観写真）。描き始めたら、その地域の建物の箱を隠す
+      // 区の3Dモデル（本物の形・外観写真）。区画の3Dモデルが届いたら、その区画で描かれる建物の箱を隠す
+      // （届く前に消すと空き地に見えるため、区画ごとに切り替える。手放した区画は箱に戻す）
       plateau3d.current = setupPlateau3D(map, {
         beforeId: firstSymbol,
-        onActive: (key) =>
-          in3dCids(key).then((cids) => {
+        onTile: (key, uri, shown) =>
+          in3dTiles(key).then((tiles) => {
             if (mapRef.current !== map) return;
             const nat = !!map.getSource(SRC_NATIONAL);
-            for (const cid of cids) {
-              if (nat) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { p3d: true });
+            for (const cid of tiles[uri] ?? []) {
+              if (nat) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { p3d: shown });
               const fid = fidByCid.get(cid);
-              if (fid !== undefined) map.setFeatureState({ source: SRC, id: fid }, { p3d: true });
+              if (fid !== undefined) map.setFeatureState({ source: SRC, id: fid }, { p3d: shown });
             }
           }),
       });

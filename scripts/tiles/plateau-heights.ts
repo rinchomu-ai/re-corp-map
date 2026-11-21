@@ -125,7 +125,43 @@ const source: Source = {
 const pm = new PMTiles(source);
 const OZ = 14;
 const heights: Record<string, number> = {};
-const in3d: string[] = [];
+/**
+ * 区の3Dモデル（2025年度 LOD2）の区画ごとの、そこで描かれる OSM の建物（区画の URI → cid の一覧）。
+ * scripts/tiles/plateau-centroids.py が書き出した、区画ごとの建物の代表点が OSM の建物の内側にあれば、その区画で描かれるとする
+ * （地図では、その区画の3Dモデルが届いてから OSM の箱を消す）
+ */
+const in3dTiles: Record<string, string[]> = {};
+let in3dCount = 0;
+const centroidFile = join(ROOT, "..", "re-corp-map-work", "plateau", areaKey, "centroids.json");
+const cGrid = new Map<string, { lo: number; la: number; t: number }[]>();
+const tileUris: string[] = [];
+if (existsSync(centroidFile)) {
+  const cs = JSON.parse(readFileSync(centroidFile, "utf8")) as Record<string, [number, number][]>;
+  for (const [uri, pts] of Object.entries(cs)) {
+    const t = tileUris.push(uri) - 1;
+    for (const [lo, la] of pts) {
+      const k = `${Math.floor(lo / CELL)},${Math.floor(la / CELL)}`;
+      const v = cGrid.get(k);
+      if (v) v.push({ lo, la, t });
+      else cGrid.set(k, [{ lo, la, t }]);
+    }
+  }
+} else console.warn(`区画ごとの建物の代表点がありません（${centroidFile}）。先に scripts/tiles/plateau-centroids.py を実行してください`);
+/** OSM の建物（外周）の内側にある3Dモデルの建物が、いちばん多く入っている区画 */
+function tileOf(ring: Ring): number | null {
+  let a = Infinity, b = Infinity, c = -Infinity, d = -Infinity;
+  for (const [lo, la] of ring) {
+    a = Math.min(a, lo); b = Math.min(b, la); c = Math.max(c, lo); d = Math.max(d, la);
+  }
+  const count = new Map<number, number>();
+  for (let gx = Math.floor(a / CELL); gx <= Math.floor(c / CELL); gx++)
+    for (let gy = Math.floor(b / CELL); gy <= Math.floor(d / CELL); gy++)
+      for (const p of cGrid.get(`${gx},${gy}`) ?? [])
+        if (p.lo >= a && p.lo <= c && p.la >= b && p.la <= d && inRing(p.lo, p.la, ring)) count.set(p.t, (count.get(p.t) ?? 0) + 1);
+  let best: number | null = null;
+  for (const [t, n] of count) if (best === null || n > count.get(best)!) best = t;
+  return best;
+}
 let osmCount = 0;
 const seen = new Set<string>();
 for (let x = tileX(minLon, OZ); x <= tileX(maxLon, OZ); x++)
@@ -154,9 +190,13 @@ for (let x = tileX(minLon, OZ); x <= tileX(maxLon, OZ); x++)
       if (lo < minLon || lo > maxLon || la < minLat || la > maxLat) continue;
       osmCount++;
       const pb = buildingAt(lo, la);
-      if (pb) {
-        heights[cid] = Math.round(pb.h * 10) / 10;
-        if (pb.inArea) in3d.push(cid);
+      if (pb) heights[cid] = Math.round(pb.h * 10) / 10;
+      if (cGrid.size) {
+        const t = tileOf(ring.map((p) => [toLon(x + p.x / L.extent, OZ), toLat(y + p.y / L.extent, OZ)] as [number, number]));
+        if (t !== null) {
+          (in3dTiles[tileUris[t]] ??= []).push(cid);
+          in3dCount++;
+        }
       }
     }
   }
@@ -173,8 +213,8 @@ writeFileSync(
     license: "CC BY 4.0",
     created_at: new Date().toISOString().slice(0, 10),
     heights,
-    // 区の3Dモデル（本物の形）で描く建物。地図ではこれらの箱を消して、3Dモデルを見せる
-    in3d,
+    // 区の3Dモデル（本物の形）の区画ごとに、そこで描く建物。地図では区画が届いたらこれらの箱を消す
+    in3dTiles,
   }) + "\n",
 );
-console.log(`OSM 建物 ${osmCount} 棟のうち ${Object.keys(heights).length} 棟に実測の高さを割り当て、うち ${in3d.length} 棟は${area.name}の3Dモデルで描く`);
+console.log(`OSM 建物 ${osmCount} 棟のうち ${Object.keys(heights).length} 棟に実測の高さを割り当て、うち ${in3dCount} 棟は${area.name}の3Dモデル（${Object.keys(in3dTiles).length} 区画）で描く`);

@@ -10,7 +10,8 @@
  */
 import type { Map as MLMap } from "maplibre-gl";
 
-export const P3D_MIN_ZOOM = 15;
+/** これより引くと画面に入る区画が多すぎて重いので、3Dモデルを出さない（地図の箱に戻る） */
+export const P3D_MIN_ZOOM = 16;
 /** 3D Tiles の高さ（楕円体高）と地図（標高0）の差。東京付近のジオイド高 */
 const GEOID_M = 36.7;
 
@@ -18,7 +19,8 @@ export const PLATEAU_3D_AREAS: { key: string; bbox: [number, number, number, num
   {
     key: "shinagawa",
     bbox: [139.692, 35.582, 139.785, 35.641],
-    url: "https://assets.cms.plateau.reearth.io/assets/e3/6b15f6-43f5-442f-abb8-dea27f5b16c3/13109_shinagawa-ku_pref_2025_citygml_1_op_bldg_3dtiles_13109_shinagawa-ku_lod2/tileset.json",
+    // 国の配信（品川区 2025年度 LOD2、計519MB・1区画最大10MB）を scripts/tiles/plateau-optimize.py で軽くして R2 に置いたもの
+    url: "https://pub-af73fea4f1b74bcc9ffbff490c58cd09.r2.dev/plateau/shinagawa-2025-lod2/tileset.json",
   },
 ];
 export const PLATEAU_3D_ATTRIBUTION = "3Dモデル: PLATEAU（国交省, CC BY 4.0）";
@@ -30,6 +32,12 @@ export interface Plateau3D {
   active(): boolean;
 }
 
+/** 区画の URL を tileset.json からの相対（例 data/data72.b3dm）にする */
+function relUri(tilesetUrl: string, contentUrl = ""): string {
+  const base = tilesetUrl.slice(0, tilesetUrl.lastIndexOf("/") + 1);
+  return (contentUrl.startsWith(base) ? contentUrl.slice(base.length) : contentUrl).split("?")[0];
+}
+
 function areasInView(map: MLMap) {
   if (map.getZoom() < P3D_MIN_ZOOM) return [];
   const b = map.getBounds();
@@ -37,10 +45,11 @@ function areasInView(map: MLMap) {
 }
 
 /**
- * 3Dモデルの層を準備する。地域が映ったら deck.gl を読み込んで描き始め、onActive(地域のキー) を呼ぶ
+ * 3Dモデルの層を準備する。地域が映ったら deck.gl を読み込んで描き始める。
+ * 区画（URI。例 data/data72.b3dm）の3Dモデルが届いたら onTile(地域, URI, true)、手放したら onTile(地域, URI, false) を呼ぶ
  * beforeId: この層より下に描く（地名などの文字を3Dモデルの上に残す）
  */
-export function setupPlateau3D(map: MLMap, o: { beforeId?: string; onActive: (key: string) => void }): Plateau3D {
+export function setupPlateau3D(map: MLMap, o: { beforeId?: string; onTile: (key: string, uri: string, shown: boolean) => void }): Plateau3D {
   let overlay: { pickObject(o: { x: number; y: number; radius?: number }): { coordinate?: number[] } | null; setProps(p: unknown): void } | null = null;
   let loading = false;
   const shown = new Set<string>();
@@ -72,12 +81,16 @@ export function setupPlateau3D(map: MLMap, o: { beforeId?: string; onActive: (ke
                 id: `plateau3d-${a.key}`,
                 data: a.url,
                 loader: Tiles3DLoader,
+                // スマホで重くならないよう、手元に残す量（MB）を抑え、遠くの区画は粗いもので済ませる
+                loadOptions: { tileset: { maximumMemoryUsage: 256, maximumScreenSpaceError: 24, maxRequests: 12 } },
                 beforeId: o.beforeId,
                 pickable: true,
                 // ズームを引いたら描かない（地図の箱に戻る）
                 visible: map.getZoom() >= P3D_MIN_ZOOM,
-                onTilesetLoad: () => o.onActive(a.key),
-                onTileLoad: (tile: { content?: Record<string, unknown> & { cartographicOrigin?: number[]; gltf?: { meshes?: { primitives?: { attributes?: Record<string, unknown> }[] }[] } } }) => {
+                onTileUnload: (tile: { contentUrl?: string }) => o.onTile(a.key, relUri(a.url, tile.contentUrl), false),
+                onTileLoad: (tile: { contentUrl?: string; content?: Record<string, unknown> & { cartographicOrigin?: number[]; gltf?: { meshes?: { primitives?: { attributes?: Record<string, unknown> }[] }[] } } }) => {
+                  // 描く前に知らせると箱が一瞬消えるだけなので、次の描画で知らせる
+                  requestAnimationFrame(() => o.onTile(a.key, relUri(a.url, tile.contentUrl), true));
                   const c = tile.content;
                   if (!c) return;
                   // 楕円体高 → 標高
