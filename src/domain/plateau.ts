@@ -39,6 +39,35 @@ export function loadMeasuredHeightsIn(view: [number, number, number, number]): P
   return out;
 }
 
+/** 地図（OSM）にない、PLATEAU の建物（地域ごとのファイル <area>-extra.geojson。properties: id, h） */
+export interface ExtraBuildings {
+  type: "FeatureCollection";
+  features: { type: "Feature"; properties: { id: string; h: number }; geometry: unknown }[];
+}
+const extraRequested = new Set<string>();
+const extraFeatures: ExtraBuildings["features"] = [];
+
+/** 範囲に重なる地域のうち、まだ読んでいないものの「地図にない建物」を読む。読めたら、これまでの分と合わせた全体を返す */
+export function loadExtraBuildingsIn(view: [number, number, number, number]): Promise<ExtraBuildings>[] {
+  const out: Promise<ExtraBuildings>[] = [];
+  for (const a of PLATEAU_AREAS) {
+    const [w, s, e, n] = a.bbox;
+    if (view[2] < w || view[0] > e || view[3] < s || view[1] > n) continue;
+    if (extraRequested.has(a.key)) continue;
+    extraRequested.add(a.key);
+    out.push(
+      fetch(`${import.meta.env.BASE_URL}data/plateau/${a.key}-extra.geojson`)
+        .then((r) => (r.ok ? r.json() : { features: [] }))
+        .catch(() => ({ features: [] }))
+        .then((f: Partial<ExtraBuildings>) => {
+          extraFeatures.push(...(f.features ?? []));
+          return { type: "FeatureCollection", features: [...extraFeatures] } as ExtraBuildings;
+        }),
+    );
+  }
+  return out;
+}
+
 export function measuredHeightOf(cid: string | null | undefined): number | null {
   return (cid && heights.get(cid)) || null;
 }

@@ -21,7 +21,7 @@ import { LocateControl, PitchToggleControl } from "./viewControls";
 import { HINT_MATCH_COLOR, INFO_COLOR, SELECTED_COLOR } from "../domain/logic";
 import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
 import { DEFAULT_RENDER_HEIGHT_M } from "../components/info";
-import { loadMeasuredHeightsIn, measuredHeightOf } from "../domain/plateau";
+import { loadExtraBuildingsIn, loadMeasuredHeightsIn, measuredHeightOf } from "../domain/plateau";
 
 const LOCAL_TAPPABLE = tappableExpression({ building: "building", name: "name", height: "height_m", levels: "levels" });
 const NATIONAL_TAPPABLE = tappableExpression();
@@ -157,6 +157,14 @@ const L_OUTLINE = "bldg-outline";
 const L_NATIONAL = "bldg-national";
 const SRC_NATIONAL = "national";
 const SRC_PINS = "hint-pins";
+/** 地図（OSM）にない、PLATEAU（国の測量）の建物 */
+const SRC_EXTRA = "plateau-extra";
+const L_EXTRA = "plateau-extra-3d";
+const EXTRA_MSG = "今の地図（OpenStreetMap）にない建物です。国の3D都市モデル（PLATEAU）の測量データから足しています。企業情報はまだありません。";
+/** PLATEAU の建物の色：高さ15m以上は建物候補と同じ色、それより低いものは対象外の色 */
+function extraColor(defaultColor: string, nonTarget: string) {
+  return ["case", ["boolean", ["feature-state", "selected"], false], SELECTED_COLOR, [">=", ["get", "h"], 15], defaultColor, nonTarget];
+}
 const L_PIN_DOT = "hint-pin-dot";
 const L_PIN_LABEL = "hint-pin-label";
 const EMPTY_FC = { type: "FeatureCollection", features: [] };
@@ -288,6 +296,23 @@ export function MapView(p: Props) {
         },
         firstSymbol,
       );
+      // 地図（OSM）にない、PLATEAU の建物（その地域が映ったときに読み込む）
+      map.addSource(SRC_EXTRA, { type: "geojson", data: EMPTY_FC as never, promoteId: "id" });
+      map.addLayer(
+        {
+          id: L_EXTRA,
+          type: "fill-extrusion",
+          source: SRC_EXTRA,
+          minzoom: 13,
+          paint: {
+            "fill-extrusion-color": extraColor(latest.current.defaultColor, latest.current.nonTargetColor) as never,
+            "fill-extrusion-height": ["get", "h"],
+            "fill-extrusion-base": 0,
+            "fill-extrusion-opacity": 0.92,
+          },
+        },
+        firstSymbol,
+      );
       // 地面の輪郭線（フィルター該当・選択中は太線。色だけに頼らない識別）
       map.addLayer({
         id: L_OUTLINE,
@@ -367,6 +392,11 @@ export function MapView(p: Props) {
               if (fid !== undefined) map.setFeatureState({ source: SRC, id: fid }, { ph: h });
             }
           });
+        for (const p of loadExtraBuildingsIn([b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]))
+          p.then((fc) => {
+            if (mapRef.current !== map) return;
+            (map.getSource(SRC_EXTRA) as GeoJSONSource | undefined)?.setData(fc as never);
+          });
       };
       map.on("moveend", loadHeights);
       loadHeights();
@@ -380,6 +410,13 @@ export function MapView(p: Props) {
       applyPins();
     });
 
+    /** タップした PLATEAU の建物を選択の色にする（別の場所をタップしたら戻す） */
+    let extraSel: string | null = null;
+    const setExtraSelected = (id: string | null) => {
+      if (extraSel !== null) map.setFeatureState({ source: SRC_EXTRA, id: extraSel }, { selected: false });
+      extraSel = id;
+      if (id !== null) map.setFeatureState({ source: SRC_EXTRA, id }, { selected: true });
+    };
     type QF = { id?: string | number; properties: Record<string, unknown> };
     /** 独自データの建物を選ぶ（対象外なら案内）。near: 近くの建物（候補の一覧用） */
     const selectLocal = (topF: QF, at: { lng: number; lat: number }, near: QF[]) => {
@@ -421,6 +458,7 @@ export function MapView(p: Props) {
     };
     map.on("click", (e) => {
       if (map.getLayer(L_PIN_DOT) && map.queryRenderedFeatures(e.point, { layers: [L_PIN_DOT] }).length) return;
+      setExtraSelected(null);
       const pt = e.point;
       const at = { lng: e.lngLat.lng, lat: e.lngLat.lat };
       const hits = map.getLayer(L_3D) ? map.queryRenderedFeatures(pt, { layers: [L_3D] }) : [];
@@ -435,6 +473,13 @@ export function MapView(p: Props) {
         return selectLocal(hits[0], at, near);
       }
       onSelectRef.current(null, []);
+      // 地図（OSM）にない、PLATEAU の建物：住所と実測の高さを案内に出す
+      const extraHits = map.getLayer(L_EXTRA) ? map.queryRenderedFeatures(pt, { layers: [L_EXTRA] }) : [];
+      if (extraHits.length) {
+        const f = extraHits[0];
+        setExtraSelected(String(f.properties.id));
+        return latest.current.onNotice?.(EXTRA_MSG, at, { height: Number(f.properties.h) || null, levels: null });
+      }
       const natHits = map.getLayer(L_NATIONAL) ? map.queryRenderedFeatures(pt, { layers: [L_NATIONAL] }) : [];
       if (!natHits.length) return;
       if (!map.getSource(SRC_NATIONAL)) return latest.current.onNationalClick?.(at);
@@ -479,6 +524,7 @@ export function MapView(p: Props) {
       }
     }
     for (const id of [L_3D]) map.setPaintProperty(id, "fill-extrusion-color", localColor(defaultColor, nonTargetColor) as never);
+    if (map.getLayer(L_EXTRA)) map.setPaintProperty(L_EXTRA, "fill-extrusion-color", extraColor(defaultColor, nonTargetColor) as never);
     for (const id of [L_NATIONAL])
       if (map.getLayer(id))
         map.setPaintProperty(
