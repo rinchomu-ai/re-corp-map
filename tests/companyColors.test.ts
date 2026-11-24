@@ -32,6 +32,18 @@ describe("建物を会社の色で塗る", () => {
     expect(buildingCompanyColor(b(item("owner", "NTT都市開発")))?.color).toBe(OTHER_COMPANY_COLOR);
     expect(buildingCompanyColor(b())).toBeNull();
   });
+  it("東急不動産（グループ含む）と東急（鉄道系）は分ける", () => {
+    expect(majorOf("東急不動産")?.key).toBe("tokyu");
+    expect(majorOf("東急リゾーツ&ステイ")?.key).toBe("tokyu");
+    expect(majorOf("東急住宅リース")?.key).toBe("tokyu");
+    expect(majorOf("東急")?.key).toBe("tokyu-rail");
+    expect(majorOf("東急電鉄")?.key).toBe("tokyu-rail");
+    expect(majorOf("東京急行電鉄")?.key).toBe("tokyu-rail");
+    expect(majorOf("株式会社東急文化村")?.key).toBe("tokyu-rail");
+    expect(majorOf("東急リアル・エステート投資法人")?.key).toBe("tokyu-rail");
+    expect(majorOf("東急・東日本旅客鉄道・東京地下鉄")?.key).toBe("tokyu-rail");
+    expect(majorOf("東急建設")).toBeNull();
+  });
   it("各社の色はそれぞれ違い、その他の会社の色とも違う", () => {
     const cs = MAJOR_COMPANIES.map((m) => m.color);
     expect(new Set([...cs, OTHER_COMPANY_COLOR]).size).toBe(MAJOR_COMPANIES.length + 1);
