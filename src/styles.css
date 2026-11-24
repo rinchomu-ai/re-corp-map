@@ -40,7 +40,10 @@ button {
   inset: 0;
   overflow: hidden;
 }
-.map {
+/* 地図部品と一緒に後から読まれる maplibre-gl.css の .maplibregl-map { position: relative } に
+   上書きされると高さ0で地図が出なくなるため、詳細度を上げておく */
+.map,
+.map.maplibregl-map {
   position: absolute;
   inset: 0;
 }
