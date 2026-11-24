@@ -1,9 +1,9 @@
 /**
  * 色の見方（旧「不動産会社の色」の常時表示と「凡例」ボタンを1つにまとめたもの）
  *
- * - スマホでは地図を隠さないよう、最初は小さなボタン（色見本の帯つき）だけ出し、押すと開く
- * - パソコンでは最初から開いておく。開閉は端末に覚えさせる
- * - 開くと「建物の色＝どの会社か」を2列で、その下に「ほかの色」（選択中・企業情報なし など）を出す
+ * - 最初から開いておく（ユーザー判断）。ただし地図を隠さないよう、会社の色だけを小さく2列で出す
+ * - 判定の説明と「ほかの色」（選択中・企業情報なし など）は「くわしく」を押したときだけ
+ * - × で畳むと色見本の帯つきの小さなボタンになる。開閉は端末に覚えさせる
  */
 import { useState } from "react";
 import {
@@ -19,7 +19,7 @@ import {
 import { MAJOR_COMPANIES, MAJOR_GCS, OTHER_COMPANY_COLOR } from "../domain/companyColors";
 import { href } from "../router";
 
-const STORE_KEY = "colorkey-open";
+const STORE_KEY = "colorkey-open-v2"; // 既定を「開く」に変えたので、前の版で覚えた開閉は使わない
 
 function initialOpen(): boolean {
   try {
@@ -29,7 +29,7 @@ function initialOpen(): boolean {
   } catch {
     /* 保存できない環境では既定に従う */
   }
-  return typeof matchMedia === "function" && matchMedia("(min-width: 900px)").matches;
+  return true;
 }
 
 function Swatch({ color, className = "" }: { color?: string; className?: string }) {
@@ -38,6 +38,7 @@ function Swatch({ color, className = "" }: { color?: string; className?: string 
 
 export function ColorKey({ mode, colorByGc, hintsActive }: { mode: MapMode["kind"]; colorByGc: boolean; hintsActive: boolean }) {
   const [open, setOpen] = useState(initialOpen);
+  const [more, setMore] = useState(false);
   const toggle = () =>
     setOpen((v) => {
       try {
@@ -75,14 +76,23 @@ export function ColorKey({ mode, colorByGc, hintsActive }: { mode: MapMode["kind
                 {majors.map((m) => (
                   <li key={m.key}>
                     <Swatch color={m.color} />
-                    {m.name.replace("コーポレーション", "")}
+                    {m.name.replace("コーポレーション", "").replace(/（.*）$/, "")}
                   </li>
                 ))}
                 <li>
                   <Swatch color={OTHER_COMPANY_COLOR} />
-                  その他の会社
+                  その他
                 </li>
               </ul>
+            </section>
+          )}
+          {companyColoring && (
+            <button className="colorkey__more" aria-expanded={more} onClick={() => setMore((v) => !v)}>
+              {more ? "くわしくを閉じる ▴" : "くわしく ▾"}
+            </button>
+          )}
+          {companyColoring && more && (
+            <section>
               <p className="colorkey__note">
                 {colorByGc
                   ? "施工会社で色分け。共同企業体は先に載っている大手の色。"
@@ -91,6 +101,7 @@ export function ColorKey({ mode, colorByGc, hintsActive }: { mode: MapMode["kind
               </p>
             </section>
           )}
+          {(!companyColoring || more) && (
           <section>
             <div className="colorkey__head">{companyColoring ? "ほかの色" : "色の見方"}</div>
             <ul className="colorkey__list">
@@ -143,10 +154,13 @@ export function ColorKey({ mode, colorByGc, hintsActive }: { mode: MapMode["kind
               </li>
             </ul>
           </section>
-          <p className="colorkey__links">
-            <a href={href.about()}>データ・出典について</a>
-            <a href={href.trivia()}>豆知識の一覧</a>
-          </p>
+          )}
+          {(!companyColoring || more) && (
+            <p className="colorkey__links">
+              <a href={href.about()}>データ・出典について</a>
+              <a href={href.trivia()}>豆知識の一覧</a>
+            </p>
+          )}
         </div>
       )}
     </aside>
