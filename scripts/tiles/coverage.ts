@@ -87,6 +87,8 @@ for (let x = lon2x(h.minLon); x <= lon2x(h.maxLon); x++)
       add(`種類:${kind}`, cov);
       add(`名前:${t.name ? "あり" : "なし"}`, cov);
       if (lv != null && lv >= 10) add(`10階以上×種類:${kind}`, cov);
+      // 10階以上、または高さ30m以上（2026-11-25 ユーザーの問い）
+      if ((t.levels ?? 0) >= 10 || (t.height ?? 0) >= 30) add("10階以上または高さ30m以上", cov);
       if (inTokyo) {
         add("東京23区", cov);
         add(`東京23区×規模:${size}`, cov);
