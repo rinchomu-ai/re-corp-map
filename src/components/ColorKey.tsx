@@ -118,7 +118,7 @@ export function ColorKey({ mode, colorByGc, hintsActive }: { mode: MapMode["kind
                   {hintsActive && (
                     <li>
                       <Swatch color={INFO_COLOR} />
-                      施工・管理会社などだけ判明（持ち主・運営は不明）
+                      施工・管理会社などだけ判明
                     </li>
                   )}
                   <li>

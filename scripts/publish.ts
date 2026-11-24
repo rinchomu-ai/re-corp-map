@@ -172,6 +172,10 @@ const jwAll = [
   ...read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/company-lists.json", { buildings: [] }).buildings,
   ...read<{ buildings: JwBuilding[] }>("data/ingest/gc-official/works.json", { buildings: [] }).buildings,
   ...read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/focus-by-name.json", { buildings: [] }).buildings,
+  // 施工・管理会社などしか分からない建物の、所有者・運営者・事業主（記事の情報欄と本文から。scripts/focus/nocolor-owner.ts）
+  ...read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/nocolor-owner.json", { buildings: [] }).buildings,
+  // 上のどれでも分からなかった建物の、建物名からの推定（県庁・市立○○、会社名＋本社、ホテル・マンションのブランド。scripts/focus/nocolor-name.ts）
+  ...read<{ buildings: JwBuilding[] }>("data/ingest/name-inferred/nocolor-name.json", { buildings: [] }).buildings,
   ...read<{ buildings: JwBuilding[] }>("data/ingest/developer-offices/buildings.json", { buildings: [] }).buildings,
   // 公共施設（自治体の指定管理者一覧など。scripts/public-facilities/to-map.ts）：設置者と指定管理者。未確認
   ...read<{ buildings: JwBuilding[] }>("data/public-facilities/map-buildings.json", { buildings: [] }).buildings,
@@ -199,7 +203,7 @@ for (const b of jwAll) {
     const key = `${r.role}|${qid}`;
     const existing = items.find((x) => x.key === key);
     if (existing) {
-      if (!existing.reference_urls.includes(b.url)) existing.reference_urls.push(b.url);
+      if (b.url && !existing.reference_urls.includes(b.url)) existing.reference_urls.push(b.url);
       const also = b.source === "official_site" ? "公式サイトにも掲載" : "ウィキペディアにも記載";
       if (existing.source !== (b.source ?? "jawiki") && !existing.flags.includes(also)) existing.flags.push(also);
       continue;
@@ -212,7 +216,7 @@ for (const b of jwAll) {
       company_wikidata: qid,
       valid_from: null,
       valid_to: null,
-      reference_urls: [b.url],
+      reference_urls: b.url ? [b.url] : [],
       flags: [...b.review_flags, ...(r.jv ? [`JV：${r.jv}`] : [])],
       source: b.source ?? "jawiki",
     } as never);
