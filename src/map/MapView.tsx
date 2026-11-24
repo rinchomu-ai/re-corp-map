@@ -212,6 +212,10 @@ export function MapView(p: Props) {
       },
     });
     mapRef.current = map;
+    // 狭い画面では地図の出典（帯）が最初から開いて下側を大きく覆うので、最初は閉じて「i」ボタンだけにする
+    map.once("idle", () => {
+      map.getContainer().querySelector(".maplibregl-ctrl-attrib.maplibregl-compact-show")?.classList.remove("maplibregl-compact-show");
+    });
     if (import.meta.env.DEV) (window as unknown as { __map: MLMap }).__map = map;
     // 右下：現在地（青い丸）・3D/2D 切り替え・ズーム・方位（北に戻す）。どれも何度でも押せる
     const locate = new LocateControl((msg) => latest.current.onNotice?.(msg));

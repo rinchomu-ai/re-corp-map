@@ -1,0 +1,154 @@
+/**
+ * 色の見方（旧「不動産会社の色」の常時表示と「凡例」ボタンを1つにまとめたもの）
+ *
+ * - スマホでは地図を隠さないよう、最初は小さなボタン（色見本の帯つき）だけ出し、押すと開く
+ * - パソコンでは最初から開いておく。開閉は端末に覚えさせる
+ * - 開くと「建物の色＝どの会社か」を2列で、その下に「ほかの色」（選択中・企業情報なし など）を出す
+ */
+import { useState } from "react";
+import {
+  FILTER_HIGHLIGHT_COLOR,
+  HINT_MATCH_COLOR,
+  INFO_COLOR,
+  NEUTRAL_VERIFIED_COLOR,
+  NON_TARGET_COLOR,
+  SELECTED_COLOR,
+  UNVERIFIED_COLOR,
+  type MapMode,
+} from "../domain/logic";
+import { MAJOR_COMPANIES, MAJOR_GCS, OTHER_COMPANY_COLOR } from "../domain/companyColors";
+import { href } from "../router";
+
+const STORE_KEY = "colorkey-open";
+
+function initialOpen(): boolean {
+  try {
+    const v = localStorage.getItem(STORE_KEY);
+    if (v === "1") return true;
+    if (v === "0") return false;
+  } catch {
+    /* 保存できない環境では既定に従う */
+  }
+  return typeof matchMedia === "function" && matchMedia("(min-width: 900px)").matches;
+}
+
+function Swatch({ color, className = "" }: { color?: string; className?: string }) {
+  return <span className={`swatch ${className}`} style={color ? { background: color } : undefined} aria-hidden="true" />;
+}
+
+export function ColorKey({ mode, colorByGc, hintsActive }: { mode: MapMode["kind"]; colorByGc: boolean; hintsActive: boolean }) {
+  const [open, setOpen] = useState(initialOpen);
+  const toggle = () =>
+    setOpen((v) => {
+      try {
+        localStorage.setItem(STORE_KEY, v ? "0" : "1");
+      } catch {
+        /* 無視 */
+      }
+      return !v;
+    });
+
+  const companyColoring = hintsActive && mode === "normal";
+  const majors = colorByGc ? MAJOR_GCS : MAJOR_COMPANIES;
+
+  return (
+    <aside className={`colorkey ${open ? "colorkey--open" : ""}`} aria-label="色の見方">
+      <button className="colorkey__toggle" aria-expanded={open} onClick={toggle}>
+        <span className="colorkey__label">色の見方</span>
+        {!open && companyColoring && (
+          <span className="colorkey__strip" aria-hidden="true">
+            {majors.slice(0, 6).map((m) => (
+              <span key={m.key} style={{ background: m.color }} />
+            ))}
+          </span>
+        )}
+        <span className="colorkey__chev" aria-hidden="true">
+          {open ? "×" : "▴"}
+        </span>
+      </button>
+      {open && (
+        <div className="colorkey__body">
+          {companyColoring && (
+            <section>
+              <div className="colorkey__head">建物の色＝{colorByGc ? "施工した会社" : "持ち主・運営の会社"}</div>
+              <ul className="colorkey__grid">
+                {majors.map((m) => (
+                  <li key={m.key}>
+                    <Swatch color={m.color} />
+                    {m.name.replace("コーポレーション", "")}
+                  </li>
+                ))}
+                <li>
+                  <Swatch color={OTHER_COMPANY_COLOR} />
+                  その他の会社
+                </li>
+              </ul>
+              <p className="colorkey__note">
+                {colorByGc
+                  ? "施工会社で色分け。共同企業体は先に載っている大手の色。"
+                  : "所有 → 開発 → 運営 の順に見て、最初に分かった会社の色（グループ会社を含む）。"}
+                公開情報から集めた未確認の情報を含みます。間違いは建物を開いて指摘できます。
+              </p>
+            </section>
+          )}
+          <section>
+            <div className="colorkey__head">{companyColoring ? "ほかの色" : "色の見方"}</div>
+            <ul className="colorkey__list">
+              {mode === "normal" ? (
+                <>
+                  <li>
+                    <Swatch className="swatch--brand" />
+                    確認済み（主な運営会社の色）
+                  </li>
+                  <li>
+                    <Swatch color={NEUTRAL_VERIFIED_COLOR} />
+                    確認済み・運営会社は不明
+                  </li>
+                  {hintsActive && (
+                    <li>
+                      <Swatch color={INFO_COLOR} />
+                      会社の情報はあるが色が決まらない
+                    </li>
+                  )}
+                  <li>
+                    <Swatch color={UNVERIFIED_COLOR} />
+                    会社の情報なし
+                  </li>
+                  <li>
+                    <Swatch color={NON_TARGET_COLOR} />
+                    対象外（住宅・小さな建物など）
+                  </li>
+                </>
+              ) : (
+                <>
+                  <li>
+                    <Swatch color={FILTER_HIGHLIGHT_COLOR} />
+                    {mode === "gc" ? "施工会社として確認" : mode === "reit" ? "REITが所有" : "選んだ会社が関係"}（✓ピン）
+                  </li>
+                  <li>
+                    <Swatch color={UNVERIFIED_COLOR} />
+                    該当なし・未確認
+                  </li>
+                </>
+              )}
+              {hintsActive && mode !== "normal" && (
+                <li>
+                  <Swatch color={HINT_MATCH_COLOR} />
+                  未確認の情報で該当
+                </li>
+              )}
+              <li>
+                <Swatch color={SELECTED_COLOR} />
+                選んでいる建物
+              </li>
+            </ul>
+          </section>
+          <p className="colorkey__links">
+            <a href={href.about()}>データ・出典について</a>
+            <a href={href.trivia()}>豆知識の一覧</a>
+          </p>
+        </div>
+      )}
+    </aside>
+  );
+}

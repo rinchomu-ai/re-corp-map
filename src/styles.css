@@ -426,47 +426,6 @@ button {
   box-shadow: 0 0 0 4px rgba(47, 107, 255, 0.35);
 }
 
-/* ---- 凡例 ---- */
-.legend {
-  position: absolute;
-  left: 12px;
-  bottom: calc(14px + env(safe-area-inset-bottom));
-  z-index: 4;
-  background: rgba(255, 255, 255, 0.96);
-  border-radius: 14px;
-  box-shadow: var(--shadow);
-  font-size: 13px;
-  /* 開いても画面上部の検索・絞り込みの下に潜らないよう高さを抑え、中身はスクロールさせる */
-  max-height: calc(100dvh - 300px);
-  max-width: calc(100vw - 90px);
-  overflow-y: auto;
-}
-.legend__toggle {
-  /* 閉じるボタンはスクロールしても常に見える位置に */
-  position: sticky;
-  top: 0;
-  z-index: 1;
-  width: 100%;
-  text-align: left;
-  border: 0;
-  background: rgba(255, 255, 255, 0.98);
-  padding: 10px 14px;
-  cursor: pointer;
-  font-weight: 600;
-  border-radius: 14px 14px 0 0;
-}
-.legend__list {
-  list-style: none;
-  margin: 0;
-  padding: 0 14px 12px;
-  display: grid;
-  gap: 6px;
-}
-.legend__note {
-  font-size: 11px;
-  color: var(--muted);
-  max-width: 240px;
-}
 .swatch {
   display: inline-block;
   width: 14px;
@@ -848,11 +807,6 @@ button {
   .card__grip {
     display: none;
   }
-  .legend {
-    left: auto;
-    right: 60px;
-    bottom: 16px;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1085,41 +1039,106 @@ a.iconbtn {
 }
 
 /* ゼネコンタブで常に出す、施工会社の色の見本（画面右端） */
+/* ---- 色の見方（スマホでは最初は小さなボタンだけ。押すと開く） ---- */
 .colorkey {
   position: absolute;
-  right: 10px;
-  top: 50%;
-  transform: translateY(-50%);
+  left: 10px;
+  bottom: calc(12px + env(safe-area-inset-bottom));
   z-index: 4;
-  background: rgba(255, 255, 255, 0.95);
+  background: rgba(255, 255, 255, 0.96);
   border-radius: 12px;
   box-shadow: var(--shadow);
-  padding: 8px 10px;
   font-size: 12px;
-  line-height: 1.5;
-  pointer-events: none;
+  line-height: 1.45;
 }
-.colorkey__title {
+.colorkey--open {
+  width: min(300px, calc(100vw - 80px));
+  /* 開いても画面上部の検索・絞り込みの下に潜らないよう高さを抑え、中身はスクロール */
+  max-height: calc(100dvh - 260px);
+  overflow-y: auto;
+}
+.colorkey__toggle {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  border: 0;
+  background: rgba(255, 255, 255, 0.98);
+  border-radius: 12px;
+  padding: 8px 12px;
+  font: inherit;
   font-weight: 700;
-  margin-bottom: 2px;
+  color: var(--text);
+  cursor: pointer;
 }
-.colorkey ul {
+.colorkey__strip {
+  display: inline-flex;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.colorkey__strip span {
+  width: 9px;
+  height: 12px;
+}
+.colorkey__chev {
+  margin-left: auto;
+  color: var(--muted);
+  font-weight: 400;
+}
+.colorkey__body {
+  padding: 0 12px 10px;
+}
+.colorkey__body section + section {
+  margin-top: 10px;
+}
+.colorkey__head {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.colorkey__grid,
+.colorkey__list {
   list-style: none;
   margin: 0;
   padding: 0;
+  display: grid;
+  gap: 3px 8px;
+}
+.colorkey__grid {
+  grid-template-columns: 1fr 1fr;
+}
+.colorkey li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
 }
 .colorkey .swatch {
-  margin-right: 4px;
+  flex: none;
+  width: 12px;
+  height: 12px;
 }
-@media (max-width: 600px) {
+.colorkey__note {
+  margin: 6px 0 0;
+  font-size: 11px;
+  color: var(--muted);
+}
+.colorkey__links {
+  display: flex;
+  gap: 12px;
+  margin: 10px 0 0;
+  font-size: 11px;
+}
+@media (min-width: 900px) {
+  /* パソコンでは右下（拡大・縮小ボタンの左）に */
   .colorkey {
-    font-size: 11px;
-    padding: 6px 8px;
-    /* 右下は拡大・縮小ボタンと重なるので、狭い画面では左側（絞り込みの下）に出す */
-    right: auto;
-    left: 10px;
-    top: 270px;
-    transform: none;
+    left: auto;
+    right: 60px;
+    bottom: 16px;
   }
 }
 

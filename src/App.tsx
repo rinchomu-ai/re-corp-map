@@ -2,14 +2,8 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { loadBundle, loadCandidates, centroidOfFeature, type CandidateCollection, type DataMode } from "./data/load";
 import {
   DIMMED_COLOR,
-  FILTER_HIGHLIGHT_COLOR,
-  HINT_MATCH_COLOR,
-  NEUTRAL_VERIFIED_COLOR,
   NON_TARGET_COLOR,
-  INFO_COLOR,
-  SELECTED_COLOR,
   todayISO,
-  UNVERIFIED_COLOR,
   type MapMode,
 } from "./domain/logic";
 import type { CandidateLite } from "./domain/search";
@@ -21,7 +15,7 @@ import { NationalCard, NationalDetailPage } from "./components/National";
 import { HINTS_INDEX_URL, useHintIndex } from "./components/Hints";
 import { hintCompaniesAsCompanies, hintCounts, hintMatches, isHintCompanyId, pinLabel } from "./domain/hints";
 import { generalContractorBuildings } from "./domain/logic";
-import { buildingCompanyColor, buildingGcColor, MAJOR_COMPANIES, MAJOR_GCS, OTHER_COMPANY_COLOR } from "./domain/companyColors";
+import { buildingCompanyColor, buildingGcColor } from "./domain/companyColors";
 import { isGeneralContractorCompany } from "./domain/roleGroups";
 import { SearchBox } from "./components/SearchBox";
 import { FilterBar, type FilterTab } from "./components/FilterBar";
@@ -33,6 +27,7 @@ import { AboutPage, BuildingDetailPage, CandidateDetailPage, CompanyDetailPage }
 import { href, useRoute } from "./router";
 import { useViewModel } from "./viewModel";
 import { AddressText } from "./components/Address";
+import { ColorKey } from "./components/ColorKey";
 import { heightText } from "./components/info";
 import { measuredHeightOf, PLATEAU_ATTRIBUTION } from "./domain/plateau";
 import { MatchList } from "./components/MatchList";
@@ -57,7 +52,6 @@ export default function App() {
   const [mapMode, setMapMode] = useState<MapMode>({ kind: "normal" });
   const [selected, setSelected] = useState<{ fid: number; nearby: number[] } | null>(null);
   const [fly, setFly] = useState<FlyRequest | null>(null);
-  const [legendOpen, setLegendOpen] = useState(false);
   // 会社の種類のタブ（ゼネコンタブでは、建物を施工会社の色で塗る）
   const [filterTab, setFilterTab] = useState<FilterTab>("estate");
   const colorByGc = filterTab === "gc";
@@ -483,92 +477,7 @@ export default function App() {
         )}
       </div>
 
-      {hintsActive && mapMode.kind === "normal" && (
-        <aside className="colorkey" aria-label={colorByGc ? "施工会社の色" : "不動産会社の色"}>
-          <div className="colorkey__title">{colorByGc ? "施工会社の色" : "不動産会社の色"}</div>
-          <ul>
-            {(colorByGc ? MAJOR_GCS : MAJOR_COMPANIES).map((m) => (
-              <li key={m.key}>
-                <span className="swatch" style={{ background: m.color }} /> {m.name.replace("コーポレーション", "")}
-              </li>
-            ))}
-            <li>
-              <span className="swatch" style={{ background: OTHER_COMPANY_COLOR }} /> その他
-            </li>
-          </ul>
-        </aside>
-      )}
-      <div className={`legend ${legendOpen ? "legend--open" : ""}`}>
-        <button className="legend__toggle" aria-expanded={legendOpen} onClick={() => setLegendOpen((v) => !v)}>
-          {legendOpen ? "凡例を閉じる ×" : "凡例"}
-        </button>
-        {legendOpen && (
-          <ul className="legend__list">
-            {mapMode.kind === "normal" ? (
-              <>
-                {hintsActive && (
-                  <>
-                    {(colorByGc ? MAJOR_GCS : MAJOR_COMPANIES).map((m) => (
-                      <li key={m.key}>
-                        <span className="swatch" style={{ background: m.color }} /> {m.name}
-                        {colorByGc ? "" : "（グループ含む）"}
-                      </li>
-                    ))}
-                    <li>
-                      <span className="swatch" style={{ background: OTHER_COMPANY_COLOR }} /> {colorByGc ? "その他の施工会社" : "その他の会社"}
-                    </li>
-                    <li className="legend__note">
-                      {colorByGc
-                        ? "施工会社で判定。共同企業体は先に載っている大手の色（未検証の参考情報。色は各社のロゴの色を参考にした識別色）"
-                        : "所有→開発→運営の順で判定（未検証の参考情報。色は各社のロゴの色を参考にした識別色。JRグループは除く）"}
-                    </li>
-                  </>
-                )}
-                <li>
-                  <span className="swatch swatch--brand" /> 主たる運営会社の識別色
-                </li>
-                <li>
-                  <span className="swatch" style={{ background: NEUTRAL_VERIFIED_COLOR }} /> 確認済み・主たる運営会社不明
-                </li>
-                {hintsActive && (
-                  <li>
-                    <span className="swatch" style={{ background: INFO_COLOR }} /> 企業情報あり（未検証の参考情報。会社の色が決まらないもの）
-                  </li>
-                )}
-                <li>
-                  <span className="swatch" style={{ background: UNVERIFIED_COLOR }} /> 企業情報なし（建物候補）
-                </li>
-                <li>
-                  <span className="swatch" style={{ background: NON_TARGET_COLOR }} /> 候補対象外（住宅・小規模等、表示のみ）
-                </li>
-              </>
-            ) : (
-              <>
-                <li>
-                  <span className="swatch" style={{ background: FILTER_HIGHLIGHT_COLOR }} /> {mapMode.kind === "gc" ? "施工会社として確認" : mapMode.kind === "reit" ? "REITが所有" : "選択企業が関係"}（✓ピン）
-                </li>
-                <li>
-                  <span className="swatch" style={{ background: UNVERIFIED_COLOR }} /> 対象外・未確認
-                </li>
-              </>
-            )}
-            {hintsActive && (
-              <li>
-                <span className="swatch" style={{ background: HINT_MATCH_COLOR }} /> 未検証の参考情報で該当（企業で絞り込み中）
-              </li>
-            )}
-            <li>
-              <span className="swatch" style={{ background: SELECTED_COLOR }} /> 選択中
-            </li>
-            <li>
-              <a href={href.about()}>データ・出典について</a>
-            </li>
-            <li>
-              <a href={href.trivia()}>豆知識の一覧</a>
-            </li>
-          </ul>
-        )}
-      </div>
+      <ColorKey mode={mapMode.kind} colorByGc={colorByGc} hintsActive={hintsActive} />
 
       {national && !selected && !notice && route.page === "map" && (
         <NationalCard b={national} onClose={() => setNational(null)} hintsOn={hintsActive} />
