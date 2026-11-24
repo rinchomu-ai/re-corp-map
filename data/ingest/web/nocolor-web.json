@@ -5705,7 +5705,176 @@
     "ウェブ検索「神戸ハーバータワー」で確認：開発・事業主=神鋼不動産（分譲会社（他社と共同））（未確認）"
    ],
    "source": "official_site"
+  },
+  {
+   "title": "ニッセイ池袋ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.71525,
+   "lat": 35.72862,
+   "located_by": "建物名",
+   "osm_cid": "way/155289076",
+   "osm_name": "ニッセイ池袋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "日本生命",
+     "company_id": "web:日本生命",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「ニッセイ池袋ビル」で確認：所有者=日本生命（社名を冠した建物）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "霞が関コモンゲート",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.7485,
+   "lat": 35.6716,
+   "located_by": "建物名",
+   "osm_cid": "way/454872056",
+   "osm_name": "霞が関コモンゲート",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "国",
+     "company_id": "web:国",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「霞が関コモンゲート」で確認：所有者=国（中央合同庁舎第7号館）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "札の辻スクエア",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.74469,
+   "lat": 35.64487,
+   "located_by": "建物名",
+   "osm_cid": "way/1031566625",
+   "osm_name": "札の辻スクエア",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "港区",
+     "company_id": "web:港区",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「札の辻スクエア」で確認：所有者=港区（区の施設）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "日本橋オリーブビル（旧 日本橋サンケイビル）",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.77037,
+   "lat": 35.68758,
+   "located_by": "建物名",
+   "osm_cid": "way/229035549",
+   "osm_name": "日本橋オリーブビル（旧 日本橋サンケイビル）",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "サンケイビル",
+     "company_id": "web:サンケイビル",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「日本橋オリーブビル（旧 日本橋サンケイビル）」で確認：開発・事業主=サンケイビル（旧名から（現在の所有者は未確認））（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "虎ノ門タワーズオフィス",
+   "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_toranomontowersoffice",
+   "wikidata_item": null,
+   "lng": 139.74419,
+   "lat": 35.66553,
+   "located_by": "建物名",
+   "osm_cid": "way/148781436",
+   "osm_name": "虎ノ門タワーズオフィス",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "ケーティービル有限会社",
+     "company_id": "web:ケーティービル有限会社",
+     "jv": null
+    },
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "鹿島建設",
+     "company_id": "web:鹿島建設",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「虎ノ門タワーズオフィス」で確認：所有者=ケーティービル有限会社（東京都トップレベル事業所の資料（2020年時点）。特別目的会社）（未確認）",
+    "ウェブ検索「虎ノ門タワーズオフィス」で確認：運営者=鹿島建設（運営会社（2020年時点））（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "Toyosu Ciel Tower",
+   "url": "https://www.rehouse.co.jp/mansionlibrary/ABM0033217/",
+   "wikidata_item": null,
+   "lng": 139.79596,
+   "lat": 35.6538,
+   "located_by": "建物名",
+   "osm_cid": "relation/9321379",
+   "osm_name": "Toyosu Ciel Tower",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "清水建設",
+     "company_id": "web:清水建設",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「Toyosu Ciel Tower」で確認：開発・事業主=清水建設（分譲会社）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "HSBCビルディング",
+   "url": "https://theedgemalaysia.com/node/813705",
+   "wikidata_item": null,
+   "lng": 139.77352,
+   "lat": 35.67932,
+   "located_by": "建物名",
+   "osm_cid": "way/187643579",
+   "osm_name": "HSBCビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "三菱HCキャピタル",
+     "company_id": "web:三菱HCキャピタル",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「HSBCビルディング」で確認：所有者=三菱HCキャピタル（報道：同社グループが2026年に取得）（未確認）"
+   ],
+   "source": "official_site"
   }
  ],
- "updated_at": "2026-11-24T15:22:31.358Z"
+ "updated_at": "2026-11-24T15:26:46.813Z"
 }
