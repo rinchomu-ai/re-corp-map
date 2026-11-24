@@ -103,11 +103,21 @@ export function buildingGcColor(b: HintBuilding): { color: string; company: stri
 }
 
 /** 建物の色（大手5社の色／その他の会社はピンク／所有・開発・運営の情報がなければ null） */
+/** 運営者がこの数以上載っている建物は、テナントの集まりとみなす */
+const TENANT_LIKE_OPERATORS = 5;
+/** テナントとして入っているだけのことが多い、公共系の色 */
+const PUBLIC_KEYS = new Set(["gov", "zaidan"]);
+
 export function buildingCompanyColor(b: HintBuilding): { color: string; company: string; major: MajorCompany | null } | null {
   // 公共施設の「設置者」（role=other）は所有者の次に見る（所有者とは別の関係として持つ）
   for (const role of ["owner", "establisher", "developer", "operator"] as const) {
     const items = b.items.filter((i) => (role === "establisher" ? i.role === "other" && i.role_label === "設置者" : i.role === role));
-    const major = items.map((i) => majorOf(i.company)).find((m) => m);
+    // 運営者が多い建物（商業ビルのテナントなど）では、自治体・財団・社団はテナントとして入っているだけのことが多いので色の判定に使わない
+    // （例：GINZA SIX の観世会、ゲートシティ大崎の区の施設。2026-11-24 ユーザー指摘）
+    const tenantLike = role === "operator" && items.length >= TENANT_LIKE_OPERATORS;
+    const major = items
+      .map((i) => majorOf(i.company))
+      .find((m) => m && !(tenantLike && PUBLIC_KEYS.has(m.key)));
     if (major) return { color: major.color, company: major.name, major };
   }
   const any = b.items.find((i) => (ROLE_ORDER as readonly string[]).includes(i.role) || (i.role === "other" && i.role_label === "設置者"));

@@ -68,6 +68,16 @@ describe("建物を会社の色で塗る", () => {
 });
 
 describe("公共のまとめ色（都道府県・市区町村・財団法人系）", () => {
+  it("運営者が多い建物では、テナントの自治体・財団で色を決めない（会社の色は今まで通り）", () => {
+    const ops = (...names: string[]) => names.map((n) => item("operator", n));
+    // GINZA SIX のように、運営者がたくさんいて社団法人がテナントとして入っているだけ
+    expect(buildingCompanyColor(b(...ops("一般社団法人観世会", "大丸松坂屋百貨店", "鴻池運輸", "三井住友銀行", "陽栄")))?.color).toBe(OTHER_COMPANY_COLOR);
+    expect(buildingCompanyColor(b(...ops("品川区", "A社", "B社", "C社", "D社")))?.color).toBe(OTHER_COMPANY_COLOR);
+    // 運営者が少なければ今まで通り（美術館の指定管理など）
+    expect(buildingCompanyColor(b(...ops("公益財団法人石橋財団")))?.color).toBe(color("zaidan"));
+    // 大手の会社は運営者が多くても色を付ける
+    expect(buildingCompanyColor(b(...ops("三菱地所", "A社", "B社", "C社", "D社")))?.color).toBe(color("mec"));
+  });
   it("名前が「区」「村」で終わるだけの団体は自治体にしない", () => {
     expect(majorOf("十三湖土地改良区")).toBeNull();
     expect(majorOf("社会福祉法人元気村")).toBeNull();
