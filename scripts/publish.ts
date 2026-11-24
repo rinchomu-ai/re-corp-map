@@ -170,6 +170,8 @@ type JwBuilding = {
 const jwAll = [
   ...read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/building-relations.json", { buildings: [] }).buildings,
   ...read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/company-lists.json", { buildings: [] }).buildings,
+  // 不動産会社の記事の主な物件の一覧（jawiki-company-lists.ts --dev）
+  ...read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/developer-lists.json", { buildings: [] }).buildings,
   ...read<{ buildings: JwBuilding[] }>("data/ingest/gc-official/works.json", { buildings: [] }).buildings,
   ...read<{ buildings: JwBuilding[] }>("data/ingest/jawiki/focus-by-name.json", { buildings: [] }).buildings,
   // 施工・管理会社などしか分からない建物の、所有者・運営者・事業主（記事の情報欄と本文から。scripts/focus/nocolor-owner.ts）

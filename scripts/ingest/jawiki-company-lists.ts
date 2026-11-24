@@ -38,8 +38,17 @@ const KINDS = {
     exclude: /不祥事|脚注|関連|注釈|出典|外部リンク|CM|提供|広告|社長|沿革|グループ|住宅地|団地|土木|ダム|橋|トンネル|鉄道|日本国外|海外/,
     flag: "ゼネコンの記事の施工案件一覧から（JV・一部工事・改修の可能性あり）",
   },
+  // 不動産会社（デベロッパー）の記事の主な物件の一覧（--dev。2026-11-25 追加）
+  dev: {
+    role: "developer",
+    label: "開発・事業主",
+    include: /主な(物件|開発|保有|事業|建物|分譲|ビル|マンション|施設|プロジェクト|実績)|保有物件|開発物件|所有物件|管理物件|運営物件|分譲マンション|主要物件|物件一覧|オフィスビル|商業施設|ホテル|プロジェクト|開発実績|手がけた/,
+    exclude: /売却|譲渡|過去|旧|不祥事|脚注|関連|注釈|出典|外部リンク|CM|提供|広告|社長|沿革|グループ会社|子会社|関係会社|事業所|拠点|支店|営業所|日本国外|海外|住宅地|団地/,
+    flag: "不動産会社の記事の主な物件の一覧から（記事の更新時点。共同事業・売却済みの可能性あり）",
+  },
 } as const;
 type Kind = keyof typeof KINDS;
+const DEV = process.argv.includes("--dev");
 
 async function api(params: string, post = false) {
   for (let attempt = 1; attempt <= 6; attempt++) {
@@ -153,7 +162,12 @@ async function articleInfo(links: string[]): Promise<Map<string, ArticleInfo>> {
 
 async function main() {
   mkdirSync(OUT, { recursive: true });
-  let targets = [...(await reitTargets()), ...(await gcTargets())];
+  let targets: Target[] = DEV
+    ? (JSON.parse(readFileSync(join(ROOT, "data/focus/dev-sources.json"), "utf8")) as [string, string][])
+        .map(([name]) => name.replace(/（.*?）/g, ""))
+        .filter((n, i, a) => a.indexOf(n) === i)
+        .map((n) => ({ kind: "dev" as Kind, title: n, qid: `jw:${n}`, company: n }))
+    : [...(await reitTargets()), ...(await gcTargets())];
   if (only) targets = targets.filter((t) => t.title.includes(decodeURIComponent(only)));
   console.error(`対象 ${targets.length}記事（REIT ${targets.filter((t) => t.kind === "reit").length}、ゼネコン ${targets.filter((t) => t.kind === "gc").length}）`);
 
@@ -233,7 +247,7 @@ async function main() {
   }
   await tiles?.close();
   writeFileSync(
-    join(OUT, "company-lists.json"),
+    join(OUT, DEV ? "developer-lists.json" : "company-lists.json"),
     JSON.stringify({ fetched_at: new Date().toISOString(), source: "日本語版ウィキペディア（J-REIT・ゼネコンの記事の一覧。CC BY-SA 4.0 の記事から事実情報のみ抽出）", per_article: perArticle, buildings: out }, null, 1) + "\n",
   );
   const byKind = (kind: Kind) => out.filter((o) => (o as { relations: { role: string }[] }).relations[0].role === KINDS[kind].role).length;
