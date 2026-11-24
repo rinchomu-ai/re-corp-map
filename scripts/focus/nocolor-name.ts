@@ -15,8 +15,8 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { expandHintsIndex, type HintsIndexFile } from "../../src/domain/hints";
 import { buildingCompanyColor } from "../../src/domain/companyColors";
-// @ts-expect-error JS のモジュール
-import { inferBrandCompany } from "./name-brand-hints.mjs";
+import { existsSync } from "node:fs";
+import { pathToFileURL } from "node:url";
 
 const ROOT = join(import.meta.dirname, "..", "..");
 const OUT = join(ROOT, "data/ingest/name-inferred/nocolor-name.json");
@@ -70,7 +70,16 @@ const HOTEL: [RegExp, string][] = [
 type Rel = { role: string; label: string; company: string; company_id: string; jv: null };
 const rel = (role: "owner" | "operator" | "developer", company: string): Rel => ({ role, label: { owner: "所有者", operator: "運営者", developer: "開発・事業主" }[role], company, company_id: `name:${company}`, jv: null });
 
-function main() {
+/** マンション・商業施設のブランド規則（name-brand-hints.mjs）。ファイルがなければブランドの推定は飛ばす */
+async function loadBrand(): Promise<(name: string) => { company: string; brand: string }> {
+  const p = join(import.meta.dirname, "name-brand-hints.mjs");
+  if (!existsSync(p)) return () => ({ company: "", brand: "" });
+  const m = (await import(pathToFileURL(p).href)) as { inferBrandCompany: (name: string) => { company: string; brand: string } };
+  return m.inferBrandCompany;
+}
+
+async function main() {
+  const inferBrandCompany = await loadBrand();
   const ix = JSON.parse(readFileSync(join(ROOT, "public/data/hints/index.json"), "utf8")) as HintsIndexFile;
   const file = expandHintsIndex(ix);
   // 持ち主・開発・運営として出てくる会社名（施工・設計だけの会社は使わない）。長い名前から当てる
@@ -92,7 +101,7 @@ function main() {
     const rels: Rel[] = [];
     let how = "";
     const hotel = HOTEL.find(([re]) => re.test(name));
-    const brand = inferBrandCompany(name) as { company: string; brand: string };
+    const brand = inferBrandCompany(name);
     const pub = n.match(PUB);
     if (hotel) ((how = "ホテル"), rels.push(rel("operator", hotel[1])));
     else if (brand.company) ((how = "ブランド"), rels.push(rel("developer", brand.company.split(/[（(／]/)[0].trim())));
@@ -117,6 +126,10 @@ function main() {
       review_flags: [`建物名から推定（${how}・未確認）`],
     });
   }
+  // 前回までの結果は残す（publish.ts を通すと色が付いて対象から外れるため、上書きすると前回の結果が消える）
+  const prev = existsSync(OUT) ? (JSON.parse(readFileSync(OUT, "utf8")).buildings as { osm_cid: string }[]) : [];
+  const have = new Set((out as { osm_cid: string }[]).map((x) => x.osm_cid));
+  for (const x of prev) if (!have.has(x.osm_cid)) out.push(x);
   mkdirSync(dirname(OUT), { recursive: true });
   writeFileSync(OUT, JSON.stringify({ generated_at: new Date().toISOString(), buildings: out }, null, 1) + "\n");
   console.log({ 出力: out.length, ...stat });
