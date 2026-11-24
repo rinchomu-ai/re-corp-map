@@ -155,6 +155,21 @@ export function ColorKey({ mode, colorByGc, hintsActive }: { mode: MapMode["kind
             </ul>
           </section>
           )}
+          {companyColoring && more && !colorByGc && (
+            <section>
+              <div className="colorkey__head">名前が似ている会社</div>
+              <dl className="colorkey__about">
+                <dt>東急不動産と東急電鉄系</dt>
+                <dd>
+                  どちらも東急グループですが、別の会社です。東急電鉄系は東急株式会社（旧・東京急行電鉄）とそのグループで、駅・渋谷の再開発・百貨店などを含みます。同じグループなので、同じ緑の濃い・薄いで分けています。
+                </dd>
+                <dt>森ビルと森トラスト</dt>
+                <dd>
+                  もとは同じ森ビルのグループでしたが、創業者の息子の兄弟がそれぞれ率いる会社として、1990年代の終わりに分かれました。今は別の会社です。
+                </dd>
+              </dl>
+            </section>
+          )}
           {(!companyColoring || more) && (
             <p className="colorkey__links">
               <a href={href.about()}>データ・出典について</a>
