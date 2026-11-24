@@ -68,6 +68,15 @@ describe("建物を会社の色で塗る", () => {
 });
 
 describe("公共のまとめ色（都道府県・市区町村・財団法人系）", () => {
+  it("名前が「区」「村」で終わるだけの団体は自治体にしない", () => {
+    expect(majorOf("十三湖土地改良区")).toBeNull();
+    expect(majorOf("社会福祉法人元気村")).toBeNull();
+    expect(majorOf("イエズス会日本管区")).toBeNull();
+    expect(majorOf("クーズ郡空港地区")).toBeNull();
+    expect(majorOf("財団法人世田谷区都市整備公社")?.key).toBe("zaidan");
+    expect(majorOf("千代田区")?.key).toBe("gov");
+    expect(majorOf("会津若松市")?.key).toBe("gov");
+  });
   it("自治体と財団・社団法人を判定する", () => {
     expect(majorOf("東京都")?.key).toBe("gov");
     expect(majorOf("長崎県")?.key).toBe("gov");
