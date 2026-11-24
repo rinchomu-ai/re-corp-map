@@ -29,7 +29,8 @@ export function HintsProvider({ children }: { children: React.ReactNode }) {
   const [details, setDetails] = useState<Map<string, Record<string, HintBuilding>>>(new Map());
   const requested = useRef(new Set<string>());
   useEffect(() => {
-    fetch(HINTS_INDEX_URL)
+    // 数MBあるので、地図の表示に要るもの（アプリ本体・建物候補・地図タイル）の帯域を奪わないよう後回しにする
+    fetch(HINTS_INDEX_URL, { priority: "low" })
       .then((r) => (r.ok ? (r.json() as Promise<HintsIndexFile>) : null))
       .then((ix) => setData(ix ? expandHintsIndex(ix) : null))
       .catch(() => setData(null));

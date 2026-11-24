@@ -68,6 +68,8 @@ describe("参考情報の地域分割", () => {
       ["general_contractor", "乙建設", "Q2", "2020-01-01", "jawiki"],
     ]);
     expect(a.items[0].reference_urls).toEqual([]); // 詳細は索引に含めない
+    expect(a.wikidata_item).toBe(""); // Wikidata の番号も地域ファイルだけ
+    expect(regions.get(hintRegion(139.7, 35.66))!.buildings["way/1"].wikidata_item).toBe("Q9");
     expect(back.company_revenue_million_jpy).toEqual({ Q1: 100 });
     expect(regions.get(hintRegion(139.7, 35.66))!.buildings["way/1"].items[0].reference_urls).toEqual(["https://example.com"]);
     expect(regions.get("x")!.buildings["way/3"]).toBeTruthy();

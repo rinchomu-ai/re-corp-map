@@ -192,7 +192,10 @@ export function splitHints(file: HintsFile): { index: HintsIndexFile; regions: M
       const s = idx(si, i.source ?? "wikidata", () => sources.push(i.source ?? "wikidata"));
       return [c, r, i.valid_to ?? 0, s] as [number, number, string | 0, number];
     });
-    buildings[cid] = [b.building_label, b.wikidata_item, b.lng, b.lat, items];
+    // 起動時に全件読む索引なので軽くする：Wikidata の番号は建物を開いたときの地域ファイルにだけ入れ、
+    // 位置は小数5桁（約1m）に丸める
+    const r5 = (n: number | null) => (n == null ? null : Math.round(n * 1e5) / 1e5);
+    buildings[cid] = [b.building_label, "", r5(b.lng), r5(b.lat), items];
     const key = hintRegion(b.lng, b.lat);
     let reg = regions.get(key);
     if (!reg) regions.set(key, (reg = { buildings: {} }));
