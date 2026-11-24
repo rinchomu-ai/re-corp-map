@@ -28,7 +28,8 @@ export const MAJOR_COMPANIES: MajorCompany[] = [
   { key: "mec", name: "三菱地所", match: /^三菱地所/, color: "#d80008" },
   { key: "mitsui", name: "三井不動産", match: /^三井不動産/, color: "#004098" },
   { key: "sumitomo", name: "住友不動産", match: /^住友不動産/, color: "#f8e000" },
-  { key: "tokyu", name: "東急不動産", match: /^東急不動産/, color: "#4dad30" },
+  // 東急不動産はロゴの緑より濃くした（自治体のオリーブ・財団の青緑と見分けやすくするため。2026-11-24 ユーザー決定）
+  { key: "tokyu", name: "東急不動産", match: /^東急不動産/, color: "#1f7a2e" },
   { key: "nomura", name: "野村不動産", match: /^野村不動産/, color: "#610f7a" },
   { key: "mori", name: "森ビル", match: /^森ビル/, color: "#6b6d6e" },
   // 準大手3社（東京駅周辺に建物が多い。2026-11-08 ユーザー決定で追加）
