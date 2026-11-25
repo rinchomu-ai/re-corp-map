@@ -867,10 +867,18 @@
      "company": "学校法人中央大学",
      "company_id": "web:学校法人中央大学",
      "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "中央大学",
+     "company_id": "web:中央大学",
+     "jv": null
     }
    ],
    "review_flags": [
-    "ウェブ検索「中央大学 駿河台キャンパス」で確認：所有者=学校法人中央大学（よく知られた施設・社名を冠した建物のため検索せず記録）（未確認）"
+    "ウェブ検索「中央大学 駿河台キャンパス」で確認：所有者=学校法人中央大学（よく知られた施設・社名を冠した建物のため検索せず記録）（未確認）",
+    "ウェブ検索「中央大学駿河台キャンパス」で確認：開発・事業主=中央大学（推定：建物名から。出典なし・要確認）（未確認）"
    ],
    "source": "official_site"
   },
@@ -1235,10 +1243,18 @@
      "company": "あいおいニッセイ同和損害保険",
      "company_id": "web:あいおいニッセイ同和損害保険",
      "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "あいおいニッセイ同和損害保険",
+     "company_id": "web:あいおいニッセイ同和損害保険",
+     "jv": null
     }
    ],
    "review_flags": [
-    "ウェブ検索「あいおいニッセイ同和損保新宿ビル」で確認：所有者=あいおいニッセイ同和損害保険（よく知られた施設・社名を冠した建物のため検索せず記録）（未確認）"
+    "ウェブ検索「あいおいニッセイ同和損保新宿ビル」で確認：所有者=あいおいニッセイ同和損害保険（よく知られた施設・社名を冠した建物のため検索せず記録）（未確認）",
+    "ウェブ検索「あいおいニッセイ同和損保新宿ビル」で確認：開発・事業主=あいおいニッセイ同和損害保険（推定：建物名から。出典なし・要確認）（未確認）"
    ],
    "source": "official_site"
   },
@@ -6656,7 +6672,2593 @@
     "ウェブ検索「イヌイビルカチドキ」で確認：所有者=乾汽船（イヌイのビル（旧イヌイ倉庫））（未確認）"
    ],
    "source": "official_site"
+  },
+  {
+   "title": "楽天クリムゾンハウス",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/371854839",
+   "osm_name": "楽天クリムゾンハウス",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "楽天",
+     "company_id": "web:楽天",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「楽天クリムゾンハウス」で確認：開発・事業主=楽天（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "帝京平成大学",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.65838,
+   "lat": 35.70741,
+   "located_by": "建物名",
+   "osm_cid": "relation/14500880",
+   "osm_name": "帝京平成大学",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "帝京平成大学",
+     "company_id": "web:帝京平成大学",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「帝京平成大学」で確認：開発・事業主=帝京平成大学（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "ＮＴＴドコモ中野ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/60794837",
+   "osm_name": "ＮＴＴドコモ中野ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "NTTドコモ",
+     "company_id": "web:NTTドコモ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「ＮＴＴドコモ中野ビル」で確認：開発・事業主=NTTドコモ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "丸井グループ本社",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.6643,
+   "lat": 35.7097,
+   "located_by": "建物名",
+   "osm_cid": "way/155828707",
+   "osm_name": "丸井グループ本社",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "丸井グループ",
+     "company_id": "web:丸井グループ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「丸井グループ本社」で確認：開発・事業主=丸井グループ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "中野マルイ",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/155828709",
+   "osm_name": "中野マルイ",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "丸井グループ",
+     "company_id": "web:丸井グループ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「中野マルイ」で確認：開発・事業主=丸井グループ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "明治大学",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.65878,
+   "lat": 35.70653,
+   "located_by": "建物名",
+   "osm_cid": "way/240751518",
+   "osm_name": "明治大学",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "明治大学",
+     "company_id": "web:明治大学",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「明治大学」で確認：開発・事業主=明治大学（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "日土地西新宿ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.69061,
+   "lat": 35.69478,
+   "located_by": "建物名",
+   "osm_cid": "relation/12426478",
+   "osm_name": "日土地西新宿ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "日本土地建物",
+     "company_id": "web:日本土地建物",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「日土地西新宿ビル」で確認：開発・事業主=日本土地建物（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "アパホテル新宿歌舞伎町タワー",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.70118,
+   "lat": 35.69608,
+   "located_by": "建物名",
+   "osm_cid": "way/153129248",
+   "osm_name": "アパホテル新宿歌舞伎町タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アパ",
+     "company_id": "web:アパ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「アパホテル新宿歌舞伎町タワー」で確認：開発・事業主=アパ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産新宿セントラルパークタワー",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.68765,
+   "lat": 35.6932,
+   "located_by": "建物名",
+   "osm_cid": "way/571960032",
+   "osm_name": "住友不動産新宿セントラルパークタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産新宿セントラルパークタワー」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "東京医科大学病院",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.69284,
+   "lat": 35.69392,
+   "located_by": "建物名",
+   "osm_cid": "way/750019658",
+   "osm_name": "東京医科大学病院",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京医科大学",
+     "company_id": "web:東京医科大学",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「東京医科大学病院」で確認：開発・事業主=東京医科大学（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "東京都庁舎 第二本庁舎",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.69229,
+   "lat": 35.68759,
+   "located_by": "建物名",
+   "osm_cid": "way/89877420",
+   "osm_name": "東京都庁舎 第二本庁舎",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都",
+     "company_id": "web:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「東京都庁舎 第二本庁舎」で確認：開発・事業主=東京都（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "京王プラザホテル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.69444,
+   "lat": 35.68989,
+   "located_by": "建物名",
+   "osm_cid": "way/116596175",
+   "osm_name": "京王プラザホテル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "京王",
+     "company_id": "web:京王",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "京王電鉄",
+     "company_id": "web:京王電鉄",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「京王プラザホテル」で確認：開発・事業主=京王（推定：建物名から。出典なし・要確認）（未確認）",
+    "ウェブ検索「京王プラザホテル」で確認：開発・事業主=京王電鉄（推定：建物名・名称から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "ヒューリック新宿ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.70192,
+   "lat": 35.69268,
+   "located_by": "建物名",
+   "osm_cid": "way/137626288",
+   "osm_name": "ヒューリック新宿ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "ヒューリック",
+     "company_id": "web:ヒューリック",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「ヒューリック新宿ビル」で確認：開発・事業主=ヒューリック（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "京王プレッソイン",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.69247,
+   "lat": 35.6858,
+   "located_by": "建物名",
+   "osm_cid": "way/153156155",
+   "osm_name": "京王プレッソイン",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "京王",
+     "company_id": "web:京王",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "京王電鉄",
+     "company_id": "web:京王電鉄",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「京王プレッソイン」で確認：開発・事業主=京王（推定：建物名から。出典なし・要確認）（未確認）",
+    "ウェブ検索「京王プレッソイン」で確認：開発・事業主=京王電鉄（推定：建物名・名称から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "工学院大学新宿キャンパス",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.69543,
+   "lat": 35.69066,
+   "located_by": "建物名",
+   "osm_cid": "way/170267606",
+   "osm_name": "工学院大学新宿キャンパス",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "工学院大学",
+     "company_id": "web:工学院大学",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「工学院大学新宿キャンパス」で確認：開発・事業主=工学院大学（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "ロッテ本社ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.68589,
+   "lat": 35.68388,
+   "located_by": "建物名",
+   "osm_cid": "way/202054590",
+   "osm_name": "ロッテ本社ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "ロッテ",
+     "company_id": "web:ロッテ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「ロッテ本社ビル」で確認：開発・事業主=ロッテ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "Ａ館（文化学園大学）",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.69394,
+   "lat": 35.68583,
+   "located_by": "建物名",
+   "osm_cid": "way/380472357",
+   "osm_name": "Ａ館（文化学園大学）",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "Ａ館（文化学園大学",
+     "company_id": "web:Ａ館（文化学園大学",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "文化学園",
+     "company_id": "web:文化学園",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「Ａ館（文化学園大学）」で確認：開発・事業主=Ａ館（文化学園大学（推定：建物名から。出典なし・要確認）（未確認）",
+    "ウェブ検索「Ａ館（文化学園大学）」で確認：開発・事業主=文化学園（推定：建物名・名称から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "アパホテル＆リゾート〈西新宿五丁目駅タワー〉（地図上は名前なし）",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.68356,
+   "lat": 35.68985,
+   "located_by": "建物名",
+   "osm_cid": "way/1557731643",
+   "osm_name": "アパホテル＆リゾート〈西新宿五丁目駅タワー〉（地図上は名前なし）",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アパ",
+     "company_id": "web:アパ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「アパホテル＆リゾート〈西新宿五丁目駅タワー〉（地図上は名前なし）」で確認：開発・事業主=アパ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産西新宿ビル6号館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.68235,
+   "lat": 35.68932,
+   "located_by": "建物名",
+   "osm_cid": "way/1557731963",
+   "osm_name": "住友不動産西新宿ビル6号館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産西新宿ビル6号館」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "ザ・パークハビオ板橋区役所前",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/528328304",
+   "osm_name": "ザ・パークハビオ板橋区役所前",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三菱地所レジデンス",
+     "company_id": "web:三菱地所レジデンス",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「ザ・パークハビオ板橋区役所前」で確認：開発・事業主=三菱地所レジデンス（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "ドーミーイン池袋",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.71917,
+   "lat": 35.73197,
+   "located_by": "建物名",
+   "osm_cid": "way/204907988",
+   "osm_name": "ドーミーイン池袋",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "共立メンテナンス",
+     "company_id": "web:共立メンテナンス",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「ドーミーイン池袋」で確認：開発・事業主=共立メンテナンス（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "相鉄グランドフレッサ 高田馬場",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/97822989",
+   "osm_name": "相鉄グランドフレッサ 高田馬場",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "相鉄",
+     "company_id": "web:相鉄",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「相鉄グランドフレッサ 高田馬場」で確認：開発・事業主=相鉄（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産池袋東ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.71739,
+   "lat": 35.72812,
+   "located_by": "建物名",
+   "osm_cid": "way/1244775958",
+   "osm_name": "住友不動産池袋東ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産池袋東ビル」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "アパホテル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.70282,
+   "lat": 35.69572,
+   "located_by": "建物名",
+   "osm_cid": "way/852000377",
+   "osm_name": "アパホテル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アパ",
+     "company_id": "web:アパ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「アパホテル」で確認：開発・事業主=アパ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "アパホテル東新宿歌舞伎町タワー",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.70366,
+   "lat": 35.69777,
+   "located_by": "建物名",
+   "osm_cid": "way/852000384",
+   "osm_name": "アパホテル東新宿歌舞伎町タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アパ",
+     "company_id": "web:アパ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「アパホテル東新宿歌舞伎町タワー」で確認：開発・事業主=アパ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "伊勢丹 新宿店メンズ館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "relation/16521288",
+   "osm_name": "伊勢丹 新宿店メンズ館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三越伊勢丹",
+     "company_id": "web:三越伊勢丹",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「伊勢丹 新宿店メンズ館」で確認：開発・事業主=三越伊勢丹（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "伊勢丹 新宿店本館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.70465,
+   "lat": 35.69156,
+   "located_by": "建物名",
+   "osm_cid": "relation/16543147",
+   "osm_name": "伊勢丹 新宿店本館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三越伊勢丹",
+     "company_id": "web:三越伊勢丹",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「伊勢丹 新宿店本館」で確認：開発・事業主=三越伊勢丹（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "伊勢丹会館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "relation/16561176",
+   "osm_name": "伊勢丹会館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三越伊勢丹",
+     "company_id": "web:三越伊勢丹",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「伊勢丹会館」で確認：開発・事業主=三越伊勢丹（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "ドコモ代々木タワー",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.70325,
+   "lat": 35.68436,
+   "located_by": "建物名",
+   "osm_cid": "way/137189971",
+   "osm_name": "ドコモ代々木タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "NTTドコモ",
+     "company_id": "web:NTTドコモ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「ドコモ代々木タワー」で確認：開発・事業主=NTTドコモ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "ドコモ代々木第二ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.70257,
+   "lat": 35.68523,
+   "located_by": "建物名",
+   "osm_cid": "way/1246223424",
+   "osm_name": "ドコモ代々木第二ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "NTTドコモ",
+     "company_id": "web:NTTドコモ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「ドコモ代々木第二ビル」で確認：開発・事業主=NTTドコモ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産新宿南口ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.7039,
+   "lat": 35.68685,
+   "located_by": "建物名",
+   "osm_cid": "way/1302384376",
+   "osm_name": "住友不動産新宿南口ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産新宿南口ビル」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産青山通ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.70592,
+   "lat": 35.6606,
+   "located_by": "建物名",
+   "osm_cid": "way/96368993",
+   "osm_name": "住友不動産青山通ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産青山通ビル」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "渋谷警察署",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.70392,
+   "lat": 35.65775,
+   "located_by": "建物名",
+   "osm_cid": "way/109037638",
+   "osm_name": "渋谷警察署",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都",
+     "company_id": "web:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「渋谷警察署」で確認：開発・事業主=東京都（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "セコム本社ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/139078638",
+   "osm_name": "セコム本社ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "セコム",
+     "company_id": "web:セコム",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「セコム本社ビル」で確認：開発・事業主=セコム（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "実践女子大学 渋谷キャンパス（地図上は名前なし）",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.70998,
+   "lat": 35.65803,
+   "located_by": "建物名",
+   "osm_cid": "way/626082656",
+   "osm_name": "実践女子大学 渋谷キャンパス（地図上は名前なし）",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "実践女子大学",
+     "company_id": "web:実践女子大学",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "実践女子学園",
+     "company_id": "web:実践女子学園",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「実践女子大学 渋谷キャンパス（地図上は名前なし）」で確認：開発・事業主=実践女子大学（推定：建物名から。出典なし・要確認）（未確認）",
+    "ウェブ検索「実践女子大学 渋谷キャンパス（地図上は名前なし）」で確認：開発・事業主=実践女子学園（推定：建物名・名称から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "レジディア恵比寿Ⅱ",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.70564,
+   "lat": 35.64647,
+   "located_by": "建物名",
+   "osm_cid": "way/141906557",
+   "osm_name": "レジディア恵比寿Ⅱ",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "伊藤忠アーバンコミュニティ",
+     "company_id": "web:伊藤忠アーバンコミュニティ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「レジディア恵比寿Ⅱ」で確認：開発・事業主=伊藤忠アーバンコミュニティ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "レジディアタワー目黒不動前",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.71868,
+   "lat": 35.62617,
+   "located_by": "建物名",
+   "osm_cid": "way/382705189",
+   "osm_name": "レジディアタワー目黒不動前",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "伊藤忠アーバンコミュニティ",
+     "company_id": "web:伊藤忠アーバンコミュニティ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「レジディアタワー目黒不動前」で確認：開発・事業主=伊藤忠アーバンコミュニティ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "アパホテル〈山手大塚駅タワー〉",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.72612,
+   "lat": 35.73157,
+   "located_by": "建物名",
+   "osm_cid": "way/733266155",
+   "osm_name": "アパホテル〈山手大塚駅タワー〉",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アパ",
+     "company_id": "web:アパ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「アパホテル〈山手大塚駅タワー〉」で確認：開発・事業主=アパ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "二松学舎大学 九段1号館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/144483549",
+   "osm_name": "二松学舎大学 九段1号館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "二松学舎大学",
+     "company_id": "web:二松学舎大学",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「二松学舎大学 九段1号館」で確認：開発・事業主=二松学舎大学（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産麹町ガーデンタワー",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.73462,
+   "lat": 35.68327,
+   "located_by": "建物名",
+   "osm_cid": "way/1150949172",
+   "osm_name": "住友不動産麹町ガーデンタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産麹町ガーデンタワー」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "アパホテルプライド国会議事堂前",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.74098,
+   "lat": 35.67476,
+   "located_by": "建物名",
+   "osm_cid": "way/145497917",
+   "osm_name": "アパホテルプライド国会議事堂前",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アパ",
+     "company_id": "web:アパ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「アパホテルプライド国会議事堂前」で確認：開発・事業主=アパ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "アパホテルプライド〈国会議事堂前〉（地図上は名前なし）",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.74094,
+   "lat": 35.67439,
+   "located_by": "建物名",
+   "osm_cid": "way/145497932",
+   "osm_name": "アパホテルプライド〈国会議事堂前〉（地図上は名前なし）",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アパ",
+     "company_id": "web:アパ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「アパホテルプライド〈国会議事堂前〉（地図上は名前なし）」で確認：開発・事業主=アパ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "アパホテル＆リゾート六本木駅東",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.73755,
+   "lat": 35.66181,
+   "located_by": "建物名",
+   "osm_cid": "way/161726589",
+   "osm_name": "アパホテル＆リゾート六本木駅東",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アパ",
+     "company_id": "web:アパ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「アパホテル＆リゾート六本木駅東」で確認：開発・事業主=アパ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "損保ジャパン霞が関ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.74446,
+   "lat": 35.67161,
+   "located_by": "建物名",
+   "osm_cid": "way/1018456290",
+   "osm_name": "損保ジャパン霞が関ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "損保ジャパン",
+     "company_id": "web:損保ジャパン",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「損保ジャパン霞が関ビル」で確認：開発・事業主=損保ジャパン（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産麻布十番ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.742,
+   "lat": 35.65351,
+   "located_by": "建物名",
+   "osm_cid": "way/1057899285",
+   "osm_name": "住友不動産麻布十番ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産麻布十番ビル」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産東京三田ガーデンタワー",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.74279,
+   "lat": 35.64514,
+   "located_by": "建物名",
+   "osm_cid": "way/1159024397",
+   "osm_name": "住友不動産東京三田ガーデンタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産東京三田ガーデンタワー」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "NTT Docomo",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.74179,
+   "lat": 35.63313,
+   "located_by": "建物名",
+   "osm_cid": "way/34288307",
+   "osm_name": "NTT Docomo",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "NTT",
+     "company_id": "web:NTT",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「NTT Docomo」で確認：開発・事業主=NTT（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産高輪パークタワー",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.73059,
+   "lat": 35.62539,
+   "located_by": "建物名",
+   "osm_cid": "way/162656845",
+   "osm_name": "住友不動産高輪パークタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産高輪パークタワー」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "都営北品川第2アパート2号棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.7415,
+   "lat": 35.62438,
+   "located_by": "建物名",
+   "osm_cid": "way/163562810",
+   "osm_name": "都営北品川第2アパート2号棟",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都",
+     "company_id": "web:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「都営北品川第2アパート2号棟」で確認：開発・事業主=東京都（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "都営北品川第2アパート1号棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.74115,
+   "lat": 35.6243,
+   "located_by": "建物名",
+   "osm_cid": "way/163562837",
+   "osm_name": "都営北品川第2アパート1号棟",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都",
+     "company_id": "web:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「都営北品川第2アパート1号棟」で確認：開発・事業主=東京都（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "NTT DATA 品川ビル 別館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.74107,
+   "lat": 35.63042,
+   "located_by": "建物名",
+   "osm_cid": "way/188352866",
+   "osm_name": "NTT DATA 品川ビル 別館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "NTT",
+     "company_id": "web:NTT",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「NTT DATA 品川ビル 別館」で確認：開発・事業主=NTT（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "アパホテル〈品川 泉岳寺駅前〉",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.73937,
+   "lat": 35.63794,
+   "located_by": "建物名",
+   "osm_cid": "way/1302871658",
+   "osm_name": "アパホテル〈品川 泉岳寺駅前〉",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アパ",
+     "company_id": "web:アパ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「アパホテル〈品川 泉岳寺駅前〉」で確認：開発・事業主=アパ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産品川ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.74585,
+   "lat": 35.60707,
+   "located_by": "建物名",
+   "osm_cid": "way/222771609",
+   "osm_name": "住友不動産品川ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産品川ビル」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "日立製作所大森第二別館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/92831637",
+   "osm_name": "日立製作所大森第二別館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "日立",
+     "company_id": "web:日立",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「日立製作所大森第二別館」で確認：開発・事業主=日立（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "東横イン羽田空港1",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.74214,
+   "lat": 35.55199,
+   "located_by": "建物名",
+   "osm_cid": "way/158818364",
+   "osm_name": "東横イン羽田空港1",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東横イン",
+     "company_id": "web:東横イン",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「東横イン羽田空港1」で確認：開発・事業主=東横イン（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "東横イン羽田空港2",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.74165,
+   "lat": 35.55207,
+   "located_by": "建物名",
+   "osm_cid": "way/158819062",
+   "osm_name": "東横イン羽田空港2",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東横イン",
+     "company_id": "web:東横イン",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「東横イン羽田空港2」で確認：開発・事業主=東横イン（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "都営駒込二丁目アパート 4号棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/176618245",
+   "osm_name": "都営駒込二丁目アパート 4号棟",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都",
+     "company_id": "web:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「都営駒込二丁目アパート 4号棟」で確認：開発・事業主=東京都（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "東京大学医学部附属病院新入院棟B",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/463106590",
+   "osm_name": "東京大学医学部附属病院新入院棟B",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京大学",
+     "company_id": "web:東京大学",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「東京大学医学部附属病院新入院棟B」で確認：開発・事業主=東京大学（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産御茶ノ水ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.76773,
+   "lat": 35.70006,
+   "located_by": "建物名",
+   "osm_cid": "way/46240404",
+   "osm_name": "住友不動産御茶ノ水ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産御茶ノ水ビル」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "三井住友海上 駿河台ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.7643,
+   "lat": 35.6969,
+   "located_by": "建物名",
+   "osm_cid": "way/143027632",
+   "osm_name": "三井住友海上 駿河台ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三井住友",
+     "company_id": "web:三井住友",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「三井住友海上 駿河台ビル」で確認：開発・事業主=三井住友（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "レジディア文京本郷Ⅳ",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.76257,
+   "lat": 35.70763,
+   "located_by": "建物名",
+   "osm_cid": "way/170407149",
+   "osm_name": "レジディア文京本郷Ⅳ",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "伊藤忠アーバンコミュニティ",
+     "company_id": "web:伊藤忠アーバンコミュニティ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「レジディア文京本郷Ⅳ」で確認：開発・事業主=伊藤忠アーバンコミュニティ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "順天堂大学A棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.76041,
+   "lat": 35.70231,
+   "located_by": "建物名",
+   "osm_cid": "way/181579883",
+   "osm_name": "順天堂大学A棟",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "順天堂大学",
+     "company_id": "web:順天堂大学",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "順天堂",
+     "company_id": "web:順天堂",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「順天堂大学A棟」で確認：開発・事業主=順天堂大学（推定：建物名から。出典なし・要確認）（未確認）",
+    "ウェブ検索「順天堂大学A棟」で確認：開発・事業主=順天堂（推定：建物名・名称から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産神田ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.76534,
+   "lat": 35.69334,
+   "located_by": "建物名",
+   "osm_cid": "way/187756658",
+   "osm_name": "住友不動産神田ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産神田ビル」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "順天堂大学医学部付属順天堂医院B棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.76117,
+   "lat": 35.70264,
+   "located_by": "建物名",
+   "osm_cid": "way/374896295",
+   "osm_name": "順天堂大学医学部付属順天堂医院B棟",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "順天堂大学",
+     "company_id": "web:順天堂大学",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "順天堂",
+     "company_id": "web:順天堂",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「順天堂大学医学部付属順天堂医院B棟」で確認：開発・事業主=順天堂大学（推定：建物名から。出典なし・要確認）（未確認）",
+    "ウェブ検索「順天堂大学医学部付属順天堂医院B棟」で確認：開発・事業主=順天堂（推定：建物名・名称から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "専修大学10号館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.75316,
+   "lat": 35.69624,
+   "located_by": "建物名",
+   "osm_cid": "way/932445182",
+   "osm_name": "専修大学10号館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "専修大学",
+     "company_id": "web:専修大学",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「専修大学10号館」で確認：開発・事業主=専修大学（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "警視庁丸の内警察署庁舎",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.76018,
+   "lat": 35.67546,
+   "located_by": "建物名",
+   "osm_cid": "way/145394378",
+   "osm_name": "警視庁丸の内警察署庁舎",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都",
+     "company_id": "web:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「警視庁丸の内警察署庁舎」で確認：開発・事業主=東京都（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "日本生命大手町ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.76187,
+   "lat": 35.68439,
+   "located_by": "建物名",
+   "osm_cid": "way/342446073",
+   "osm_name": "日本生命大手町ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "日本生命",
+     "company_id": "web:日本生命",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「日本生命大手町ビル」で確認：開発・事業主=日本生命（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "三井住友銀行東館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.76318,
+   "lat": 35.68443,
+   "located_by": "建物名",
+   "osm_cid": "way/363563583",
+   "osm_name": "三井住友銀行東館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三井住友",
+     "company_id": "web:三井住友",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「三井住友銀行東館」で確認：開発・事業主=三井住友（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産御成門タワー",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.75212,
+   "lat": 35.66036,
+   "located_by": "建物名",
+   "osm_cid": "way/139085564",
+   "osm_name": "住友不動産御成門タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産御成門タワー」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "帝国ホテル本館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.75891,
+   "lat": 35.67213,
+   "located_by": "建物名",
+   "osm_cid": "way/145403144",
+   "osm_name": "帝国ホテル本館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "帝国ホテル",
+     "company_id": "web:帝国ホテル",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「帝国ホテル本館」で確認：開発・事業主=帝国ホテル（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "帝国ホテルタワー",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.75927,
+   "lat": 35.67228,
+   "located_by": "建物名",
+   "osm_cid": "way/145403151",
+   "osm_name": "帝国ホテルタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "帝国ホテル",
+     "company_id": "web:帝国ホテル",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「帝国ホテルタワー」で確認：開発・事業主=帝国ホテル（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "相鉄フレッサイン",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.7562,
+   "lat": 35.66482,
+   "located_by": "建物名",
+   "osm_cid": "way/151345854",
+   "osm_name": "相鉄フレッサイン",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "相鉄",
+     "company_id": "web:相鉄",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「相鉄フレッサイン」で確認：開発・事業主=相鉄（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産汐留ウイング",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.75928,
+   "lat": 35.66481,
+   "located_by": "建物名",
+   "osm_cid": "way/151481823",
+   "osm_name": "住友不動産汐留ウイング",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産汐留ウイング」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産汐留浜離宮ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.764,
+   "lat": 35.66422,
+   "located_by": "建物名",
+   "osm_cid": "way/261651835",
+   "osm_name": "住友不動産汐留浜離宮ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産汐留浜離宮ビル」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産田町ビル東館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.749,
+   "lat": 35.64191,
+   "located_by": "建物名",
+   "osm_cid": "way/103272499",
+   "osm_name": "住友不動産田町ビル東館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産田町ビル東館」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "東芝本社",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.75767,
+   "lat": 35.6515,
+   "located_by": "建物名",
+   "osm_cid": "way/111594582",
+   "osm_name": "東芝本社",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東芝",
+     "company_id": "web:東芝",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「東芝本社」で確認：開発・事業主=東芝（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "アパホテル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.7501,
+   "lat": 35.64832,
+   "located_by": "建物名",
+   "osm_cid": "way/158822993",
+   "osm_name": "アパホテル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アパ",
+     "company_id": "web:アパ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「アパホテル」で確認：開発・事業主=アパ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産芝大門二丁目ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.75363,
+   "lat": 35.65389,
+   "located_by": "建物名",
+   "osm_cid": "way/1212961270",
+   "osm_name": "住友不動産芝大門二丁目ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産芝大門二丁目ビル」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "野村不動産天王洲ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.75123,
+   "lat": 35.62041,
+   "located_by": "建物名",
+   "osm_cid": "way/155144019",
+   "osm_name": "野村不動産天王洲ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "野村不動産",
+     "company_id": "web:野村不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「野村不動産天王洲ビル」で確認：開発・事業主=野村不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "都営東品川第五アパート１１号棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/162947694",
+   "osm_name": "都営東品川第五アパート１１号棟",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都",
+     "company_id": "web:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「都営東品川第五アパート１１号棟」で確認：開発・事業主=東京都（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "都営東品川第五アパート１２号棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/162947707",
+   "osm_name": "都営東品川第五アパート１２号棟",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都",
+     "company_id": "web:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「都営東品川第五アパート１２号棟」で確認：開発・事業主=東京都（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "日立ソリューションズタワーB",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/168966369",
+   "osm_name": "日立ソリューションズタワーB",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "日立",
+     "company_id": "web:日立",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「日立ソリューションズタワーB」で確認：開発・事業主=日立（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "日立ソリューションズタワーA",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.74897,
+   "lat": 35.61005,
+   "located_by": "建物名",
+   "osm_cid": "way/168966370",
+   "osm_name": "日立ソリューションズタワーA",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "日立",
+     "company_id": "web:日立",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「日立ソリューションズタワーA」で確認：開発・事業主=日立（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "都営町屋五丁目第３アパート３号棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/185258040",
+   "osm_name": "都営町屋五丁目第３アパート３号棟",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都",
+     "company_id": "web:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「都営町屋五丁目第３アパート３号棟」で確認：開発・事業主=東京都（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "アパホテル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.77281,
+   "lat": 35.7115,
+   "located_by": "建物名",
+   "osm_cid": "way/175407647",
+   "osm_name": "アパホテル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アパ",
+     "company_id": "web:アパ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「アパホテル」で確認：開発・事業主=アパ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "警視庁 下谷警察署",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/236662422",
+   "osm_name": "警視庁 下谷警察署",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都",
+     "company_id": "web:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「警視庁 下谷警察署」で確認：開発・事業主=東京都（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産秋葉原北ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.77499,
+   "lat": 35.70302,
+   "located_by": "建物名",
+   "osm_cid": "way/175536070",
+   "osm_name": "住友不動産秋葉原北ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産秋葉原北ビル」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産神田ビル2号館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.76921,
+   "lat": 35.69708,
+   "located_by": "建物名",
+   "osm_cid": "way/208431972",
+   "osm_name": "住友不動産神田ビル2号館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産神田ビル2号館」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産上野御徒町ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.78512,
+   "lat": 35.70735,
+   "located_by": "建物名",
+   "osm_cid": "way/555586289",
+   "osm_name": "住友不動産上野御徒町ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産上野御徒町ビル」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "ヒューリック八丁堀ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.78104,
+   "lat": 35.67546,
+   "located_by": "建物名",
+   "osm_cid": "way/171730108",
+   "osm_name": "ヒューリック八丁堀ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "ヒューリック",
+     "company_id": "web:ヒューリック",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「ヒューリック八丁堀ビル」で確認：開発・事業主=ヒューリック（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "損保ジャパン日本興亜日本橋ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.77254,
+   "lat": 35.68186,
+   "located_by": "建物名",
+   "osm_cid": "way/449619429",
+   "osm_name": "損保ジャパン日本興亜日本橋ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "損保ジャパン",
+     "company_id": "web:損保ジャパン",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「損保ジャパン日本興亜日本橋ビル」で確認：開発・事業主=損保ジャパン（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "相鉄グランドフレッサ東京ベイ有明",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.7895,
+   "lat": 35.63217,
+   "located_by": "建物名",
+   "osm_cid": "way/184604678",
+   "osm_name": "相鉄グランドフレッサ東京ベイ有明",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "相鉄",
+     "company_id": "web:相鉄",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「相鉄グランドフレッサ東京ベイ有明」で確認：開発・事業主=相鉄（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "アパホテル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.79398,
+   "lat": 35.6974,
+   "located_by": "建物名",
+   "osm_cid": "way/1194869646",
+   "osm_name": "アパホテル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アパ",
+     "company_id": "web:アパ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「アパホテル」で確認：開発・事業主=アパ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "芝浦工業大学 豊洲キャンパス 本部棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.79474,
+   "lat": 35.6604,
+   "located_by": "建物名",
+   "osm_cid": "way/1290592795",
+   "osm_name": "芝浦工業大学 豊洲キャンパス 本部棟",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "芝浦工業大学",
+     "company_id": "web:芝浦工業大学",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「芝浦工業大学 豊洲キャンパス 本部棟」で確認：開発・事業主=芝浦工業大学（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "昭和医科大学江東豊洲病院",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.79621,
+   "lat": 35.65085,
+   "located_by": "建物名",
+   "osm_cid": "way/325867763",
+   "osm_name": "昭和医科大学江東豊洲病院",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "昭和医科大学",
+     "company_id": "web:昭和医科大学",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「昭和医科大学江東豊洲病院」で確認：開発・事業主=昭和医科大学（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友不動産亀戸ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.82285,
+   "lat": 35.6968,
+   "located_by": "建物名",
+   "osm_cid": "way/172655273",
+   "osm_name": "住友不動産亀戸ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友不動産亀戸ビル」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "ロッテシティホテル錦糸町",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.8152,
+   "lat": 35.69754,
+   "located_by": "建物名",
+   "osm_cid": "way/434687415",
+   "osm_name": "ロッテシティホテル錦糸町",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "ロッテ",
+     "company_id": "web:ロッテ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「ロッテシティホテル錦糸町」で確認：開発・事業主=ロッテ（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "都営東陽三丁目アパート",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/746827020",
+   "osm_name": "都営東陽三丁目アパート",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都",
+     "company_id": "web:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「都営東陽三丁目アパート」で確認：開発・事業主=東京都（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "都営東陽三丁目アパート",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/746827021",
+   "osm_name": "都営東陽三丁目アパート",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都",
+     "company_id": "web:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「都営東陽三丁目アパート」で確認：開発・事業主=東京都（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "NECソリューションイノベータ本社",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/129219182",
+   "osm_name": "NECソリューションイノベータ本社",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "NEC",
+     "company_id": "web:NEC",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「NECソリューションイノベータ本社」で確認：開発・事業主=NEC（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "都営亀戸九丁目住宅1号棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1568959603",
+   "osm_name": "都営亀戸九丁目住宅1号棟",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京都",
+     "company_id": "web:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「都営亀戸九丁目住宅1号棟」で確認：開発・事業主=東京都（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "新宿高野ビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "relation/16270010",
+   "osm_name": "新宿高野ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "高野",
+     "company_id": "web:高野",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「新宿高野ビル」で確認：開発・事業主=高野（推定：建物名・名称から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "Ｂ館（文化服装学院）",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.69398,
+   "lat": 35.68556,
+   "located_by": "建物名",
+   "osm_cid": "way/153155972",
+   "osm_name": "Ｂ館（文化服装学院）",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "文化学園",
+     "company_id": "web:文化学園",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「Ｂ館（文化服装学院）」で確認：開発・事業主=文化学園（推定：建物名・名称から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "渋谷Parco",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.69876,
+   "lat": 35.662,
+   "located_by": "建物名",
+   "osm_cid": "way/451564412",
+   "osm_name": "渋谷Parco",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "パルコ",
+     "company_id": "web:パルコ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「渋谷Parco」で確認：開発・事業主=パルコ（推定：建物名・名称から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "SANKYO本社",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.70369,
+   "lat": 35.65604,
+   "located_by": "建物名",
+   "osm_cid": "way/121680673",
+   "osm_name": "SANKYO本社",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "SANKYO",
+     "company_id": "web:SANKYO",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「SANKYO本社」で確認：開発・事業主=SANKYO（推定：建物名・名称から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "SANKYO東京本社ビル（別の部分）",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.704,
+   "lat": 35.65573,
+   "located_by": "建物名",
+   "osm_cid": "way/904666532",
+   "osm_name": "SANKYO東京本社ビル（別の部分）",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "SANKYO",
+     "company_id": "web:SANKYO",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「SANKYO東京本社ビル（別の部分）」で確認：開発・事業主=SANKYO（推定：建物名・名称から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "東京ドームホテル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.754,
+   "lat": 35.7036,
+   "located_by": "建物名",
+   "osm_cid": "way/152621679",
+   "osm_name": "東京ドームホテル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東京ドーム",
+     "company_id": "web:東京ドーム",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「東京ドームホテル」で確認：開発・事業主=東京ドーム（推定：建物名・名称から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "文京シビックセンター",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.75242,
+   "lat": 35.70787,
+   "located_by": "建物名",
+   "osm_cid": "way/322358860",
+   "osm_name": "文京シビックセンター",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "文京区",
+     "company_id": "web:文京区",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「文京シビックセンター」で確認：開発・事業主=文京区（推定：建物名・名称から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "住友セントラルパークビル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.68874,
+   "lat": 35.69291,
+   "located_by": "建物名",
+   "osm_cid": "way/199584168",
+   "osm_name": "住友セントラルパークビル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "web:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「住友セントラルパークビル」で確認：開発・事業主=住友不動産（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
+  },
+  {
+   "title": "日本青年館・日本スポーツ振興センタービル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.71553,
+   "lat": 35.67452,
+   "located_by": "建物名",
+   "osm_cid": "way/967270344",
+   "osm_name": "日本青年館・日本スポーツ振興センタービル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "日本青年館",
+     "company_id": "web:日本青年館",
+     "jv": null
+    },
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "日本スポーツ振興センター",
+     "company_id": "web:日本スポーツ振興センター",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "ウェブ検索「日本青年館・日本スポーツ振興センタービル」で確認：開発・事業主=日本青年館（推定：建物名から。出典なし・要確認）（未確認）",
+    "ウェブ検索「日本青年館・日本スポーツ振興センタービル」で確認：開発・事業主=日本スポーツ振興センター（推定：建物名から。出典なし・要確認）（未確認）"
+   ],
+   "source": "official_site"
   }
  ],
- "updated_at": "2026-11-24T15:32:35.248Z"
+ "updated_at": "2026-11-25T11:48:15.138Z"
 }

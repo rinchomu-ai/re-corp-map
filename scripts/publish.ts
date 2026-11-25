@@ -195,7 +195,9 @@ const jwAll = [
 const PUBLIC_FACILITY = /公共施設の公表資料|施設記事の情報欄|Wikidata の施設項目/;
 for (const b of jwAll) {
   const badBuilding = !b.osm_cid || b.review_flags.some((f) => /一致しない|建物の外/.test(f));
-  const asPin = badBuilding && b.lng != null && b.lat != null && b.review_flags.some((f) => PUBLIC_FACILITY.test(f));
+  // 公共施設に加えて、地図に建物がないだけ（名前の不一致ではない）で位置が分かるものもピンで出す（2026-11-25 ユーザー指示「埋め込める情報は全部」）
+  const noBuildingOnly = !b.osm_cid && !b.review_flags.some((f) => /一致しない|建物の外/.test(f));
+  const asPin = badBuilding && b.lng != null && b.lat != null && (b.review_flags.some((f) => PUBLIC_FACILITY.test(f)) || noBuildingOnly);
   if (badBuilding && !asPin) continue;
   if (asPin) b.review_flags = [...b.review_flags.filter((f) => !/一致しない|建物の外|建物がない|特定できず/.test(f)), "地図の建物は特定できず、記事の座標・住所の位置にピンで表示"];
   const cid = asPin ? `pt:${b.lng!.toFixed(5)},${b.lat!.toFixed(5)}` : b.osm_cid!;
