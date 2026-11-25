@@ -166,6 +166,24 @@
     "buildings": 2299,
     "relations": 4325
    }
+  },
+  "2026-11-25": {
+   "buildings": 29511,
+   "with_relations": 14535,
+   "relations": 33065,
+   "by_role": {
+    "developer": 10295,
+    "owner": 571,
+    "operator": 2045,
+    "property_manager": 5546,
+    "general_contractor": 12968
+   },
+   "checked_not_found": 654,
+   "commit": "a8bba77",
+   "pending": {
+    "buildings": 46,
+    "relations": 125
+   }
   }
  }
 }

@@ -1,11 +1,11 @@
 {
  "area": "長崎駅周辺（半径1.2km：大黒町・出島・浜町の一部）",
- "measured_at": "2026-11-21T09:43:59.387Z",
+ "measured_at": "2026-11-25T11:56:59.873Z",
  "all": {
   "buildings": 262,
-  "any": 33,
-  "operator_or_owner": 29,
-  "general_contractor": 10,
+  "any": 36,
+  "operator_or_owner": 35,
+  "general_contractor": 16,
   "checked_unknown": 10
  },
  "major": {
@@ -101,10 +101,13 @@
    "roles": {
     "operator": [
      "JR長崎シティ"
+    ],
+    "general_contractor": [
+     "九鉄工業"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-10）：施工・所有は公開資料で確認できず。施工は「アミュプラザ長崎 施工 竣工 2000年」で検索したが確認できず"
+   "note": "調査済み（2026-11-25）：所有は公開資料で確認できず。施工は「アミュプラザ長崎 施工 竣工 2000年」で検索したが確認できず"
   },
   {
    "cid": "way/248199328",
@@ -184,13 +187,20 @@
   },
   {
    "cid": "way/517135526",
-   "name": "業務スーパーが入る建物",
+   "name": "タワーシティ長崎",
    "levels": 6,
    "height": null,
    "major": false,
    "lng": 129.86524879932404,
    "lat": 32.750864006384965,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "developer": [
+     "宅島・大石"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -465,10 +475,13 @@
    "roles": {
     "owner": [
      "長崎県"
+    ],
+    "general_contractor": [
+     "鹿島建設"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-09）：施工は公開資料で確認できず。施工は「長崎県警察本部庁舎 施工 建設工事」で検索したが確認できず。設計は山下設計・建友社設計・有馬建築設計事務所の共同企業体"
+   "note": "調査済み（2026-11-25）。施工は「長崎県警察本部庁舎 施工 建設工事」で検索したが確認できず。設計は山下設計・建友社設計・有馬建築設計事務所の共同企業体"
   },
   {
    "cid": "way/562677239",
@@ -995,6 +1008,9 @@
     ],
     "owner": [
      "九州旅客鉄道"
+    ],
+    "developer": [
+     "九州旅客鉄道"
     ]
    },
    "share": null,
@@ -1011,6 +1027,9 @@
    "roles": {
     "general_contractor": [
      "フジタ"
+    ],
+    "owner": [
+     "長崎放送"
     ]
    },
    "share": null,
@@ -1135,6 +1154,9 @@
     ],
     "owner": [
      "長崎市"
+    ],
+    "developer": [
+     "ながさきMICE"
     ]
    },
    "share": null,
@@ -1302,6 +1324,9 @@
    "roles": {
     "operator": [
      "JR長崎シティ"
+    ],
+    "general_contractor": [
+     "九鉄工業"
     ]
    },
    "share": null,
@@ -3044,6 +3069,17 @@
     ],
     "other": [
      "長崎市"
+    ],
+    "general_contractor": [
+     "鹿島建設"
+    ],
+    "designer": [
+     "三菱地所",
+     "安井建築設計事務所"
+    ],
+    "developer": [
+     "長崎クロスライブラリー",
+     "長崎市"
     ]
    },
    "share": null,
@@ -3069,7 +3105,14 @@
    "major": false,
    "lng": 129.87142324447632,
    "lat": 32.748062233210185,
-   "roles": {},
+   "roles": {
+    "designer": [
+     "日鉄興和不動産（オフィス）"
+    ],
+    "developer": [
+     "日鉄興和不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3081,7 +3124,18 @@
    "major": false,
    "lng": 129.87679302692413,
    "lat": 32.74810735102865,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "東急建設"
+    ],
+    "designer": [
+     "メイ建築研究所"
+    ],
+    "developer": [
+     "医療法人衆和会",
+     "社会福祉法人照善会"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3244,6 +3298,12 @@
    "roles": {
     "general_contractor": [
      "大成建設"
+    ],
+    "operator": [
+     "地方独立行政法人長崎市立病院機構"
+    ],
+    "developer": [
+     "長崎市立病院機構"
     ]
    },
    "share": null,
@@ -3260,6 +3320,15 @@
    "roles": {
     "general_contractor": [
      "大成建設"
+    ],
+    "operator": [
+     "医療法人重工記念長崎病院"
+    ],
+    "designer": [
+     "大成建設"
+    ],
+    "developer": [
+     "医療法人重工記念長崎病院"
     ]
    },
    "share": null,

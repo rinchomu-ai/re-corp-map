@@ -1,0 +1,5245 @@
+[
+ {
+  "cid": "relation/3603909",
+  "name": "本殿",
+  "levels": null,
+  "height": null,
+  "lng": 139.69984,
+  "lat": 35.67601,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138670856",
+  "name": "社務所",
+  "levels": null,
+  "height": null,
+  "lng": 139.70093,
+  "lat": 35.67623,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138670858",
+  "name": "国立オリンピック記念青少年総合センター",
+  "levels": 6,
+  "height": null,
+  "lng": 139.69354,
+  "lat": 35.67487,
+  "have": [
+   "developer",
+   "operator",
+   "general_contractor",
+   "designer"
+  ],
+  "missing": [
+   "owner",
+   "property_manager"
+  ],
+  "researched": true,
+  "score": 38
+ },
+ {
+  "cid": "way/138670860",
+  "name": "長殿",
+  "levels": null,
+  "height": null,
+  "lng": 139.69987,
+  "lat": 35.67559,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138670874",
+  "name": "祓舎",
+  "levels": null,
+  "height": null,
+  "lng": 139.69969,
+  "lat": 35.67487,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138670876",
+  "name": "客殿",
+  "levels": null,
+  "height": null,
+  "lng": 139.699,
+  "lat": 35.67526,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138670905",
+  "name": null,
+  "levels": 8,
+  "height": null,
+  "lng": 139.6942,
+  "lat": 35.67597,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 24
+ },
+ {
+  "cid": "way/138698478",
+  "name": "本殿詰所",
+  "levels": null,
+  "height": null,
+  "lng": 139.69955,
+  "lat": 35.67521,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/439181099",
+  "name": "神楽殿",
+  "levels": null,
+  "height": null,
+  "lng": 139.69984,
+  "lat": 35.67601,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/1133797261",
+  "name": "車祓所",
+  "levels": null,
+  "height": null,
+  "lng": 139.70043,
+  "lat": 35.67581,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/101925760",
+  "name": "代々木第一体育館",
+  "levels": 3,
+  "height": 30.2,
+  "lng": 139.70138,
+  "lat": 35.66777,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 59.2
+ },
+ {
+  "cid": "way/102123743",
+  "name": "NHKホール",
+  "levels": 4,
+  "height": 30.7,
+  "lng": 139.69726,
+  "lat": 35.66701,
+  "have": [
+   "operator",
+   "general_contractor"
+  ],
+  "missing": [
+   "developer",
+   "owner",
+   "property_manager",
+   "designer"
+  ],
+  "researched": true,
+  "score": 62.7
+ },
+ {
+  "cid": "way/135233096",
+  "name": "フォレスト テラス 明治神宮",
+  "levels": null,
+  "height": null,
+  "lng": 139.70249,
+  "lat": 35.67284,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": true,
+  "score": 20
+ },
+ {
+  "cid": "way/138382985",
+  "name": "NAMIKI BLD.",
+  "levels": null,
+  "height": null,
+  "lng": 139.69378,
+  "lat": 35.66557,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138670894",
+  "name": "手水舎",
+  "levels": null,
+  "height": null,
+  "lng": 139.69932,
+  "lat": 35.67482,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138696510",
+  "name": "隔雲亭",
+  "levels": null,
+  "height": null,
+  "lng": 139.7003,
+  "lat": 35.67296,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/297177502",
+  "name": "Parks",
+  "levels": null,
+  "height": null,
+  "lng": 139.69981,
+  "lat": 35.66909,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/469908912",
+  "name": "大鳥居",
+  "levels": null,
+  "height": 12,
+  "lng": 139.70131,
+  "lat": 35.67418,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 32
+ },
+ {
+  "cid": "way/542472442",
+  "name": "原宿駅臨時口（明治神宮口）",
+  "levels": null,
+  "height": null,
+  "lng": 139.70237,
+  "lat": 35.67109,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/655138746",
+  "name": "jing",
+  "levels": 2,
+  "height": null,
+  "lng": 139.70249,
+  "lat": 35.66863,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 26
+ },
+ {
+  "cid": "way/823006849",
+  "name": "原宿駅",
+  "levels": 2,
+  "height": null,
+  "lng": 139.70249,
+  "lat": 35.6704,
+  "have": [
+   "general_contractor"
+  ],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "designer"
+  ],
+  "researched": false,
+  "score": 26
+ },
+ {
+  "cid": "way/1131528485",
+  "name": "四阿",
+  "levels": null,
+  "height": null,
+  "lng": 139.69867,
+  "lat": 35.67367,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/1131545680",
+  "name": "四阿",
+  "levels": null,
+  "height": null,
+  "lng": 139.70104,
+  "lat": 35.67229,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/1131545682",
+  "name": "御釣台",
+  "levels": null,
+  "height": null,
+  "lng": 139.70047,
+  "lat": 35.67235,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/1135849071",
+  "name": "明治神宮ミュージアム",
+  "levels": null,
+  "height": null,
+  "lng": 139.70203,
+  "lat": 35.67262,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/1146545795",
+  "name": "御苑受付",
+  "levels": null,
+  "height": null,
+  "lng": 139.70029,
+  "lat": 35.67375,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/1540722162",
+  "name": null,
+  "levels": 11,
+  "height": 40.1,
+  "lng": 139.69331,
+  "lat": 35.66623,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": true,
+  "score": 73.1
+ },
+ {
+  "cid": "way/1550588413",
+  "name": "Café「杜のテラス」",
+  "levels": null,
+  "height": null,
+  "lng": 139.70181,
+  "lat": 35.66969,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/1550588417",
+  "name": "南詰所",
+  "levels": null,
+  "height": null,
+  "lng": 139.70178,
+  "lat": 35.66977,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/1551060192",
+  "name": "崇敬会本部",
+  "levels": null,
+  "height": null,
+  "lng": 139.70249,
+  "lat": 35.67456,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/1551060193",
+  "name": "参集殿",
+  "levels": null,
+  "height": null,
+  "lng": 139.7024,
+  "lat": 35.6744,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/1553659414",
+  "name": "奉献酒樽",
+  "levels": null,
+  "height": null,
+  "lng": 139.70196,
+  "lat": 35.67353,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/1553659415",
+  "name": "奉献葡萄酒樽",
+  "levels": null,
+  "height": null,
+  "lng": 139.70171,
+  "lat": 35.6735,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "relation/2069103",
+  "name": "ライオンズマンション原宿３",
+  "levels": null,
+  "height": null,
+  "lng": 139.70422,
+  "lat": 35.67677,
+  "have": [
+   "developer"
+  ],
+  "missing": [
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138698489",
+  "name": "明治神宮会館",
+  "levels": 3,
+  "height": 32.2,
+  "lng": 139.70348,
+  "lat": 35.67625,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 61.2
+ },
+ {
+  "cid": "way/153185044",
+  "name": null,
+  "levels": 6,
+  "height": 23.4,
+  "lng": 139.70424,
+  "lat": 35.67902,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": true,
+  "score": 41.4
+ },
+ {
+  "cid": "way/153282564",
+  "name": "渋谷区立千駄谷小学校",
+  "levels": null,
+  "height": null,
+  "lng": 139.70698,
+  "lat": 35.67533,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/153282571",
+  "name": "創英パーク原宿",
+  "levels": null,
+  "height": null,
+  "lng": 139.70489,
+  "lat": 35.6763,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/153282647",
+  "name": "モーリーズイン原宿",
+  "levels": null,
+  "height": null,
+  "lng": 139.7048,
+  "lat": 35.67566,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/153282656",
+  "name": null,
+  "levels": 7,
+  "height": null,
+  "lng": 139.70656,
+  "lat": 35.67658,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": true,
+  "score": 21
+ },
+ {
+  "cid": "way/153282701",
+  "name": "渋谷区立千駄谷幼稚園",
+  "levels": null,
+  "height": null,
+  "lng": 139.70704,
+  "lat": 35.67518,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/153282721",
+  "name": "グリーンパーク原宿",
+  "levels": null,
+  "height": null,
+  "lng": 139.70477,
+  "lat": 35.67602,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/153282763",
+  "name": null,
+  "levels": 8,
+  "height": null,
+  "lng": 139.70642,
+  "lat": 35.67707,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 24
+ },
+ {
+  "cid": "way/153282772",
+  "name": "プリマハウス原宿",
+  "levels": null,
+  "height": null,
+  "lng": 139.70473,
+  "lat": 35.67615,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/153282833",
+  "name": null,
+  "levels": 10,
+  "height": null,
+  "lng": 139.70651,
+  "lat": 35.67679,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 30
+ },
+ {
+  "cid": "way/153341671",
+  "name": "SKY COURT渋谷北参道",
+  "levels": null,
+  "height": null,
+  "lng": 139.70448,
+  "lat": 35.67746,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/153341675",
+  "name": null,
+  "levels": 5,
+  "height": 19.4,
+  "lng": 139.70443,
+  "lat": 35.67699,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 34.4
+ },
+ {
+  "cid": "way/153341753",
+  "name": "全自交会館",
+  "levels": 3,
+  "height": 13.9,
+  "lng": 139.70431,
+  "lat": 35.67742,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 42.9
+ },
+ {
+  "cid": "way/153341836",
+  "name": "パーク ピジョン",
+  "levels": null,
+  "height": null,
+  "lng": 139.70912,
+  "lat": 35.67747,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/153341844",
+  "name": "原宿東急アパートメント",
+  "levels": 3,
+  "height": 15.2,
+  "lng": 139.70435,
+  "lat": 35.67727,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 44.2
+ },
+ {
+  "cid": "way/153341846",
+  "name": "株式会社 セラビ",
+  "levels": null,
+  "height": null,
+  "lng": 139.7087,
+  "lat": 35.67752,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/153341903",
+  "name": "Urbanex Harajuku",
+  "levels": 6,
+  "height": 20.8,
+  "lng": 139.70414,
+  "lat": 35.67761,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 58.8
+ },
+ {
+  "cid": "way/153341955",
+  "name": "ハイツ 千駄ヶ谷",
+  "levels": null,
+  "height": null,
+  "lng": 139.70901,
+  "lat": 35.67746,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/153341957",
+  "name": "将棋会館",
+  "levels": null,
+  "height": null,
+  "lng": 139.70933,
+  "lat": 35.67735,
+  "have": [
+   "operator"
+  ],
+  "missing": [
+   "developer",
+   "owner",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/153341968",
+  "name": null,
+  "levels": 5,
+  "height": 19.8,
+  "lng": 139.70397,
+  "lat": 35.67873,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 34.8
+ },
+ {
+  "cid": "way/153341971",
+  "name": "秀和第二神宮レジデンス",
+  "levels": 7,
+  "height": 29.7,
+  "lng": 139.70435,
+  "lat": 35.67632,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 70.7
+ },
+ {
+  "cid": "way/153341975",
+  "name": null,
+  "levels": 5,
+  "height": 21.2,
+  "lng": 139.70415,
+  "lat": 35.67801,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 36.2
+ },
+ {
+  "cid": "way/153500380",
+  "name": "ピッコロオペラ",
+  "levels": 3,
+  "height": null,
+  "lng": 139.70448,
+  "lat": 35.67579,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 29
+ },
+ {
+  "cid": "way/153500391",
+  "name": null,
+  "levels": 5,
+  "height": 15.6,
+  "lng": 139.70421,
+  "lat": 35.67523,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 30.6
+ },
+ {
+  "cid": "way/153500400",
+  "name": "ペルセンプレ原宿",
+  "levels": 3,
+  "height": 12.9,
+  "lng": 139.70425,
+  "lat": 35.67546,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 41.9
+ },
+ {
+  "cid": "way/153500404",
+  "name": "司マンション",
+  "levels": 3,
+  "height": 14.7,
+  "lng": 139.70422,
+  "lat": 35.67573,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 43.7
+ },
+ {
+  "cid": "way/153500415",
+  "name": "メゾンテラ",
+  "levels": 3,
+  "height": 14.5,
+  "lng": 139.70425,
+  "lat": 35.6756,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 43.5
+ },
+ {
+  "cid": "way/153500420",
+  "name": "メゾンゼルコバ",
+  "levels": 3,
+  "height": 14.6,
+  "lng": 139.70421,
+  "lat": 35.67601,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 43.6
+ },
+ {
+  "cid": "way/153500444",
+  "name": "SSKビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70447,
+  "lat": 35.67624,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/153500445",
+  "name": "PELANGI神宮",
+  "levels": 4,
+  "height": 16,
+  "lng": 139.70422,
+  "lat": 35.67587,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 48
+ },
+ {
+  "cid": "way/153500452",
+  "name": "ベルエポック美容専門学校 第ニ校舎",
+  "levels": 3,
+  "height": 13.5,
+  "lng": 139.70435,
+  "lat": 35.67503,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 42.5
+ },
+ {
+  "cid": "way/1192971605",
+  "name": "KKYビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70867,
+  "lat": 35.67611,
+  "have": [
+   "developer"
+  ],
+  "missing": [
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": true,
+  "score": 20
+ },
+ {
+  "cid": "way/28009908",
+  "name": "住友不動産原宿ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70759,
+  "lat": 35.67406,
+  "have": [
+   "developer",
+   "owner",
+   "operator",
+   "general_contractor",
+   "designer"
+  ],
+  "missing": [
+   "property_manager"
+  ],
+  "researched": true,
+  "score": 20
+ },
+ {
+  "cid": "way/96350566",
+  "name": "サーブコープ青山パラシオタワー",
+  "levels": 9,
+  "height": null,
+  "lng": 139.71156,
+  "lat": 35.66535,
+  "have": [
+   "operator"
+  ],
+  "missing": [
+   "developer",
+   "owner",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": true,
+  "score": 47
+ },
+ {
+  "cid": "way/96354425",
+  "name": "double 4",
+  "levels": 2,
+  "height": null,
+  "lng": 139.71074,
+  "lat": 35.66431,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 26
+ },
+ {
+  "cid": "way/96354436",
+  "name": "北青山本田ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.71035,
+  "lat": 35.66394,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/96354455",
+  "name": "Kita Aoyama Bldg.",
+  "levels": null,
+  "height": null,
+  "lng": 139.71047,
+  "lat": 35.66413,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/96354459",
+  "name": "SHOZO TOKYO STORE CAFE & GROCERY",
+  "levels": null,
+  "height": null,
+  "lng": 139.71044,
+  "lat": 35.664,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/96354463",
+  "name": "北青山フラッツ",
+  "levels": null,
+  "height": null,
+  "lng": 139.71039,
+  "lat": 35.66459,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/96356668",
+  "name": "First church of christ, scientist, Tokyo",
+  "levels": null,
+  "height": null,
+  "lng": 139.70857,
+  "lat": 35.66616,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/96356682",
+  "name": "NIKI Bldg.",
+  "levels": null,
+  "height": null,
+  "lng": 139.70923,
+  "lat": 35.66534,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/96369982",
+  "name": null,
+  "levels": 8,
+  "height": null,
+  "lng": 139.71048,
+  "lat": 35.66593,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 24
+ },
+ {
+  "cid": "way/96369994",
+  "name": "ゆまにてビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.71009,
+  "lat": 35.6652,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/96370303",
+  "name": "セントグレース大聖堂",
+  "levels": null,
+  "height": null,
+  "lng": 139.70957,
+  "lat": 35.66454,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/96371453",
+  "name": "イズミビル",
+  "levels": 4,
+  "height": null,
+  "lng": 139.70998,
+  "lat": 35.664,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 32
+ },
+ {
+  "cid": "way/96377734",
+  "name": "表参道 けやきビル",
+  "levels": 8,
+  "height": null,
+  "lng": 139.71037,
+  "lat": 35.66597,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 44
+ },
+ {
+  "cid": "way/96377758",
+  "name": "TODS",
+  "levels": 6,
+  "height": null,
+  "lng": 139.71031,
+  "lat": 35.66587,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 38
+ },
+ {
+  "cid": "way/96377764",
+  "name": null,
+  "levels": 5,
+  "height": null,
+  "lng": 139.71006,
+  "lat": 35.66612,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 15
+ },
+ {
+  "cid": "way/96378066",
+  "name": null,
+  "levels": 6,
+  "height": null,
+  "lng": 139.70883,
+  "lat": 35.6667,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 18
+ },
+ {
+  "cid": "way/96378067",
+  "name": "バーバリー",
+  "levels": 5,
+  "height": null,
+  "lng": 139.70963,
+  "lat": 35.66633,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 35
+ },
+ {
+  "cid": "way/96378070",
+  "name": null,
+  "levels": 6,
+  "height": null,
+  "lng": 139.70989,
+  "lat": 35.66621,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 18
+ },
+ {
+  "cid": "way/96378071",
+  "name": null,
+  "levels": 5,
+  "height": null,
+  "lng": 139.70978,
+  "lat": 35.66626,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 15
+ },
+ {
+  "cid": "way/96378078",
+  "name": "Hermesが入る建物",
+  "levels": 7,
+  "height": null,
+  "lng": 139.70871,
+  "lat": 35.66666,
+  "have": [
+   "general_contractor"
+  ],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "designer"
+  ],
+  "researched": true,
+  "score": 41
+ },
+ {
+  "cid": "way/96378087",
+  "name": "荒川技研工業／TIERS GALLERY",
+  "levels": 3,
+  "height": null,
+  "lng": 139.70896,
+  "lat": 35.66636,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 29
+ },
+ {
+  "cid": "way/96378347",
+  "name": null,
+  "levels": 5,
+  "height": null,
+  "lng": 139.70841,
+  "lat": 35.66691,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 15
+ },
+ {
+  "cid": "way/96378352",
+  "name": null,
+  "levels": 8,
+  "height": null,
+  "lng": 139.70798,
+  "lat": 35.66669,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 24
+ },
+ {
+  "cid": "way/96378363",
+  "name": null,
+  "levels": 6,
+  "height": null,
+  "lng": 139.70785,
+  "lat": 35.66716,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 18
+ },
+ {
+  "cid": "way/138670878",
+  "name": "桃林荘",
+  "levels": 1,
+  "height": 17.6,
+  "lng": 139.70293,
+  "lat": 35.67422,
+  "have": [
+   "general_contractor"
+  ],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "designer"
+  ],
+  "researched": true,
+  "score": 40.6
+ },
+ {
+  "cid": "way/138865014",
+  "name": "コープオリンピア",
+  "levels": 7,
+  "height": null,
+  "lng": 139.70379,
+  "lat": 35.66889,
+  "have": [
+   "developer",
+   "general_contractor",
+   "designer"
+  ],
+  "missing": [
+   "owner",
+   "operator",
+   "property_manager"
+  ],
+  "researched": true,
+  "score": 41
+ },
+ {
+  "cid": "way/138917017",
+  "name": "宮崎ビル",
+  "levels": 6,
+  "height": null,
+  "lng": 139.70412,
+  "lat": 35.66724,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 38
+ },
+ {
+  "cid": "way/138917098",
+  "name": null,
+  "levels": 7,
+  "height": null,
+  "lng": 139.70391,
+  "lat": 35.66809,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 21
+ },
+ {
+  "cid": "way/138932245",
+  "name": null,
+  "levels": 12,
+  "height": null,
+  "lng": 139.70382,
+  "lat": 35.66872,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 36
+ },
+ {
+  "cid": "way/138932251",
+  "name": null,
+  "levels": 5,
+  "height": 22.9,
+  "lng": 139.70356,
+  "lat": 35.66856,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 37.9
+ },
+ {
+  "cid": "way/138932344",
+  "name": "原宿表参道ビル",
+  "levels": 4,
+  "height": 16,
+  "lng": 139.70385,
+  "lat": 35.66831,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 48
+ },
+ {
+  "cid": "way/138932467",
+  "name": "eatrip",
+  "levels": null,
+  "height": null,
+  "lng": 139.70427,
+  "lat": 35.6685,
+  "have": [
+   "developer",
+   "general_contractor"
+  ],
+  "missing": [
+   "owner",
+   "operator",
+   "property_manager",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138932697",
+  "name": "ザラ原宿店",
+  "levels": 9,
+  "height": null,
+  "lng": 139.70433,
+  "lat": 35.66879,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 47
+ },
+ {
+  "cid": "way/138958731",
+  "name": "wjk",
+  "levels": null,
+  "height": null,
+  "lng": 139.70695,
+  "lat": 35.66697,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138958854",
+  "name": "清明荘",
+  "levels": 2,
+  "height": null,
+  "lng": 139.70655,
+  "lat": 35.66626,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 26
+ },
+ {
+  "cid": "way/138960215",
+  "name": "小花ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70515,
+  "lat": 35.66654,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138960224",
+  "name": "Omotesando Branch",
+  "levels": null,
+  "height": null,
+  "lng": 139.7053,
+  "lat": 35.66669,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138960271",
+  "name": "Harry's Sandwich Company",
+  "levels": null,
+  "height": null,
+  "lng": 139.70646,
+  "lat": 35.66697,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138960277",
+  "name": "RAGTAG 原宿店",
+  "levels": 3,
+  "height": null,
+  "lng": 139.70574,
+  "lat": 35.66646,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 29
+ },
+ {
+  "cid": "way/138963936",
+  "name": "富貴ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70527,
+  "lat": 35.66718,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138963939",
+  "name": "アヴニール表参道",
+  "levels": null,
+  "height": null,
+  "lng": 139.705,
+  "lat": 35.66713,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138963946",
+  "name": "美鈴ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70538,
+  "lat": 35.66728,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138963947",
+  "name": "原宿山田ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70452,
+  "lat": 35.66699,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138963965",
+  "name": "神宮前六郵便局",
+  "levels": null,
+  "height": null,
+  "lng": 139.70511,
+  "lat": 35.66672,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138963976",
+  "name": "神宮前堺ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70517,
+  "lat": 35.66726,
+  "have": [
+   "owner"
+  ],
+  "missing": [
+   "developer",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138963980",
+  "name": "メゾン神宮前",
+  "levels": null,
+  "height": null,
+  "lng": 139.70506,
+  "lat": 35.66719,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138963984",
+  "name": "T・FRAME原宿",
+  "levels": null,
+  "height": null,
+  "lng": 139.70521,
+  "lat": 35.66687,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138963997",
+  "name": "秋田ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.7044,
+  "lat": 35.66682,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138964001",
+  "name": "和秀ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70533,
+  "lat": 35.66689,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138964060",
+  "name": "ネスト原宿6",
+  "levels": null,
+  "height": null,
+  "lng": 139.70582,
+  "lat": 35.66658,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138964942",
+  "name": "和光ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70562,
+  "lat": 35.66748,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138964957",
+  "name": "和光ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.7055,
+  "lat": 35.66743,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138964970",
+  "name": null,
+  "levels": 8,
+  "height": null,
+  "lng": 139.70494,
+  "lat": 35.66761,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 24
+ },
+ {
+  "cid": "way/138964976",
+  "name": null,
+  "levels": 7,
+  "height": null,
+  "lng": 139.70501,
+  "lat": 35.66736,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 21
+ },
+ {
+  "cid": "way/138964992",
+  "name": "YOビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70575,
+  "lat": 35.66732,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/138964994",
+  "name": null,
+  "levels": 8,
+  "height": null,
+  "lng": 139.70484,
+  "lat": 35.66746,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 24
+ },
+ {
+  "cid": "way/138964995",
+  "name": "アイズビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70566,
+  "lat": 35.6667,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139043534",
+  "name": null,
+  "levels": 6,
+  "height": null,
+  "lng": 139.70465,
+  "lat": 35.66903,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 18
+ },
+ {
+  "cid": "way/139043538",
+  "name": "東京中央教会",
+  "levels": null,
+  "height": null,
+  "lng": 139.70535,
+  "lat": 35.66943,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139043543",
+  "name": "東急プラザ表参道「オモカド」",
+  "levels": 7,
+  "height": null,
+  "lng": 139.7061,
+  "lat": 35.66858,
+  "have": [
+   "owner",
+   "operator",
+   "general_contractor",
+   "designer"
+  ],
+  "missing": [
+   "developer",
+   "property_manager"
+  ],
+  "researched": true,
+  "score": 41
+ },
+ {
+  "cid": "way/139043545",
+  "name": "ラフォーレ原宿",
+  "levels": 7,
+  "height": null,
+  "lng": 139.70525,
+  "lat": 35.66938,
+  "have": [
+   "developer",
+   "owner",
+   "operator"
+  ],
+  "missing": [
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 41
+ },
+ {
+  "cid": "way/139043549",
+  "name": "MOGA・BROOK",
+  "levels": null,
+  "height": null,
+  "lng": 139.70476,
+  "lat": 35.66966,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139043552",
+  "name": null,
+  "levels": 5,
+  "height": 20,
+  "lng": 139.70316,
+  "lat": 35.66982,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 35
+ },
+ {
+  "cid": "way/139043580",
+  "name": null,
+  "levels": 8,
+  "height": null,
+  "lng": 139.70661,
+  "lat": 35.66809,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 24
+ },
+ {
+  "cid": "way/139043587",
+  "name": "原宿デュエット",
+  "levels": null,
+  "height": null,
+  "lng": 139.70436,
+  "lat": 35.67003,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139043602",
+  "name": null,
+  "levels": 8,
+  "height": null,
+  "lng": 139.70726,
+  "lat": 35.66722,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 24
+ },
+ {
+  "cid": "way/139043650",
+  "name": null,
+  "levels": 5,
+  "height": 18.3,
+  "lng": 139.70346,
+  "lat": 35.67024,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": true,
+  "score": 33.3
+ },
+ {
+  "cid": "way/139043669",
+  "name": "エッグスンシングス 原宿店",
+  "levels": null,
+  "height": null,
+  "lng": 139.70617,
+  "lat": 35.66859,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139043676",
+  "name": "Nike",
+  "levels": null,
+  "height": null,
+  "lng": 139.70382,
+  "lat": 35.66941,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139043712",
+  "name": "威辺利亜ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.7052,
+  "lat": 35.66795,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139043728",
+  "name": "Snow Peak 表参道",
+  "levels": null,
+  "height": null,
+  "lng": 139.70593,
+  "lat": 35.6676,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139043731",
+  "name": "#FR2梅",
+  "levels": null,
+  "height": null,
+  "lng": 139.70638,
+  "lat": 35.66854,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139043732",
+  "name": null,
+  "levels": 6,
+  "height": 20,
+  "lng": 139.70305,
+  "lat": 35.66994,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 38
+ },
+ {
+  "cid": "way/139043736",
+  "name": "太田記念美術館",
+  "levels": null,
+  "height": null,
+  "lng": 139.70491,
+  "lat": 35.66952,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139043763",
+  "name": null,
+  "levels": 7,
+  "height": null,
+  "lng": 139.70532,
+  "lat": 35.66811,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 21
+ },
+ {
+  "cid": "way/139043768",
+  "name": "田園詩ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70412,
+  "lat": 35.66996,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139043771",
+  "name": null,
+  "levels": 5,
+  "height": 33.3,
+  "lng": 139.70302,
+  "lat": 35.67,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 48.3
+ },
+ {
+  "cid": "way/139043779",
+  "name": "神崎ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70658,
+  "lat": 35.66935,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139043782",
+  "name": null,
+  "levels": 5,
+  "height": 20.7,
+  "lng": 139.70325,
+  "lat": 35.66972,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 35.7
+ },
+ {
+  "cid": "way/139043789",
+  "name": "YMスクウェア原宿",
+  "levels": 6,
+  "height": null,
+  "lng": 139.70625,
+  "lat": 35.66888,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 38
+ },
+ {
+  "cid": "way/139043792",
+  "name": "ジャイル",
+  "levels": 5,
+  "height": 29.95,
+  "lng": 139.70697,
+  "lat": 35.6671,
+  "have": [
+   "general_contractor",
+   "designer"
+  ],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager"
+  ],
+  "researched": true,
+  "score": 64.95
+ },
+ {
+  "cid": "way/139043794",
+  "name": "カスケード原宿",
+  "levels": 3,
+  "height": 18.3,
+  "lng": 139.70378,
+  "lat": 35.67005,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 47.3
+ },
+ {
+  "cid": "way/139070526",
+  "name": "渋谷区立神宮前小学校",
+  "levels": null,
+  "height": null,
+  "lng": 139.70783,
+  "lat": 35.66823,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139070531",
+  "name": "表参道ヒルズゼルコバテラスウエスト",
+  "levels": null,
+  "height": null,
+  "lng": 139.70743,
+  "lat": 35.66787,
+  "have": [
+   "operator"
+  ],
+  "missing": [
+   "developer",
+   "owner",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139070534",
+  "name": "表参道ヒルズ",
+  "levels": null,
+  "height": null,
+  "lng": 139.70965,
+  "lat": 35.66672,
+  "have": [
+   "developer",
+   "operator",
+   "general_contractor"
+  ],
+  "missing": [
+   "owner",
+   "property_manager",
+   "designer"
+  ],
+  "researched": true,
+  "score": 20
+ },
+ {
+  "cid": "way/139072514",
+  "name": "渋谷区立原宿外苑中学校",
+  "levels": 4,
+  "height": 23,
+  "lng": 139.70525,
+  "lat": 35.67336,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 55
+ },
+ {
+  "cid": "way/139072515",
+  "name": "はらじゅくアッシュ",
+  "levels": 7,
+  "height": 35.3,
+  "lng": 139.70321,
+  "lat": 35.67184,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 76.3
+ },
+ {
+  "cid": "way/139072529",
+  "name": null,
+  "levels": 8,
+  "height": 34.2,
+  "lng": 139.70303,
+  "lat": 35.67111,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 58.2
+ },
+ {
+  "cid": "way/139072530",
+  "name": null,
+  "levels": 5,
+  "height": 25,
+  "lng": 139.7034,
+  "lat": 35.67156,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 40
+ },
+ {
+  "cid": "way/139072536",
+  "name": "Le Ponte",
+  "levels": null,
+  "height": 5.9,
+  "lng": 139.70332,
+  "lat": 35.6715,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 25.9
+ },
+ {
+  "cid": "way/139072541",
+  "name": "ヒンメルブラウ",
+  "levels": 3,
+  "height": 19.3,
+  "lng": 139.70338,
+  "lat": 35.67171,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 48.3
+ },
+ {
+  "cid": "way/139072549",
+  "name": null,
+  "levels": 8,
+  "height": 36.5,
+  "lng": 139.70309,
+  "lat": 35.67137,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 60.5
+ },
+ {
+  "cid": "way/139072558",
+  "name": "原宿アルタ",
+  "levels": null,
+  "height": null,
+  "lng": 139.70426,
+  "lat": 35.67132,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139072559",
+  "name": "DESSERT CAFE 雪のはな 東京原宿店",
+  "levels": 3,
+  "height": 13.3,
+  "lng": 139.70406,
+  "lat": 35.67107,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 42.3
+ },
+ {
+  "cid": "way/139072563",
+  "name": "サンキュービル",
+  "levels": 8,
+  "height": 36.5,
+  "lng": 139.70346,
+  "lat": 35.67218,
+  "have": [
+   "property_manager"
+  ],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": true,
+  "score": 80.5
+ },
+ {
+  "cid": "way/139072573",
+  "name": null,
+  "levels": 6,
+  "height": 26,
+  "lng": 139.70339,
+  "lat": 35.67149,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 44
+ },
+ {
+  "cid": "way/139072575",
+  "name": null,
+  "levels": 5,
+  "height": 20.7,
+  "lng": 139.70487,
+  "lat": 35.6732,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 35.7
+ },
+ {
+  "cid": "way/139072593",
+  "name": null,
+  "levels": 5,
+  "height": 20.8,
+  "lng": 139.70343,
+  "lat": 35.67208,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 35.8
+ },
+ {
+  "cid": "way/139072599",
+  "name": null,
+  "levels": 7,
+  "height": 36.7,
+  "lng": 139.70338,
+  "lat": 35.67104,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 57.7
+ },
+ {
+  "cid": "way/139076504",
+  "name": "mochida BLDG",
+  "levels": null,
+  "height": null,
+  "lng": 139.70499,
+  "lat": 35.6711,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139078314",
+  "name": "SoLaDo原宿",
+  "levels": null,
+  "height": null,
+  "lng": 139.70588,
+  "lat": 35.67028,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139078625",
+  "name": "東郷記念館",
+  "levels": 4,
+  "height": null,
+  "lng": 139.70621,
+  "lat": 35.67177,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 32
+ },
+ {
+  "cid": "way/139078638",
+  "name": "セコム本社ビル",
+  "levels": 18,
+  "height": null,
+  "lng": 139.70676,
+  "lat": 35.67114,
+  "have": [
+   "developer"
+  ],
+  "missing": [
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": true,
+  "score": 74
+ },
+ {
+  "cid": "way/139078664",
+  "name": "ジュネスビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70491,
+  "lat": 35.67123,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139079057",
+  "name": "神門",
+  "levels": null,
+  "height": null,
+  "lng": 139.70574,
+  "lat": 35.67139,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139079058",
+  "name": "水舎",
+  "levels": null,
+  "height": null,
+  "lng": 139.70567,
+  "lat": 35.67136,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139079452",
+  "name": "オンデンフラット",
+  "levels": null,
+  "height": null,
+  "lng": 139.7047,
+  "lat": 35.67045,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139079456",
+  "name": "原宿コーポ別館",
+  "levels": null,
+  "height": null,
+  "lng": 139.70476,
+  "lat": 35.67023,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139079460",
+  "name": null,
+  "levels": 9,
+  "height": null,
+  "lng": 139.70518,
+  "lat": 35.67234,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": true,
+  "score": 27
+ },
+ {
+  "cid": "way/139079462",
+  "name": null,
+  "levels": 9,
+  "height": null,
+  "lng": 139.70462,
+  "lat": 35.67221,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 27
+ },
+ {
+  "cid": "way/139079485",
+  "name": null,
+  "levels": 5,
+  "height": 21.4,
+  "lng": 139.7042,
+  "lat": 35.67024,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 36.4
+ },
+ {
+  "cid": "way/139079492",
+  "name": "セリジェ神宮前",
+  "levels": 3,
+  "height": 14.3,
+  "lng": 139.70427,
+  "lat": 35.67047,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 43.3
+ },
+ {
+  "cid": "way/139079814",
+  "name": "フォンテーヌ原宿ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.7049,
+  "lat": 35.67005,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139079816",
+  "name": "パークアクシス明治神宮前",
+  "levels": 7,
+  "height": null,
+  "lng": 139.7049,
+  "lat": 35.67035,
+  "have": [
+   "developer",
+   "owner"
+  ],
+  "missing": [
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": true,
+  "score": 41
+ },
+ {
+  "cid": "way/139079820",
+  "name": "神宮前タワービルディング",
+  "levels": null,
+  "height": null,
+  "lng": 139.70446,
+  "lat": 35.67079,
+  "have": [
+   "developer",
+   "operator",
+   "general_contractor"
+  ],
+  "missing": [
+   "owner",
+   "property_manager",
+   "designer"
+  ],
+  "researched": true,
+  "score": 20
+ },
+ {
+  "cid": "way/139079827",
+  "name": "原宿リープレックスイーズ",
+  "levels": 2,
+  "height": 14.5,
+  "lng": 139.70405,
+  "lat": 35.67061,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 40.5
+ },
+ {
+  "cid": "way/139079829",
+  "name": "シャトーヒロ新館",
+  "levels": 4,
+  "height": 16.8,
+  "lng": 139.70386,
+  "lat": 35.67058,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 48.8
+ },
+ {
+  "cid": "way/139079830",
+  "name": "シャトーヒロ",
+  "levels": 5,
+  "height": 22.4,
+  "lng": 139.70391,
+  "lat": 35.67074,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 57.4
+ },
+ {
+  "cid": "way/139079847",
+  "name": null,
+  "levels": 6,
+  "height": null,
+  "lng": 139.70584,
+  "lat": 35.66926,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 18
+ },
+ {
+  "cid": "way/139079853",
+  "name": "原宿RUIDO",
+  "levels": null,
+  "height": null,
+  "lng": 139.70462,
+  "lat": 35.67077,
+  "have": [
+   "operator"
+  ],
+  "missing": [
+   "developer",
+   "owner",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139085669",
+  "name": "WES表参道ビル",
+  "levels": 2,
+  "height": null,
+  "lng": 139.71096,
+  "lat": 35.66644,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 26
+ },
+ {
+  "cid": "way/139085672",
+  "name": null,
+  "levels": 8,
+  "height": null,
+  "lng": 139.7111,
+  "lat": 35.66604,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 24
+ },
+ {
+  "cid": "way/139085673",
+  "name": null,
+  "levels": 8,
+  "height": null,
+  "lng": 139.71152,
+  "lat": 35.66611,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 24
+ },
+ {
+  "cid": "way/139085674",
+  "name": null,
+  "levels": 7,
+  "height": null,
+  "lng": 139.71154,
+  "lat": 35.66583,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 21
+ },
+ {
+  "cid": "way/139085887",
+  "name": null,
+  "levels": 9,
+  "height": null,
+  "lng": 139.71043,
+  "lat": 35.66636,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 27
+ },
+ {
+  "cid": "way/139085892",
+  "name": null,
+  "levels": 10,
+  "height": null,
+  "lng": 139.71022,
+  "lat": 35.66669,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 30
+ },
+ {
+  "cid": "way/139085898",
+  "name": null,
+  "levels": 5,
+  "height": null,
+  "lng": 139.71018,
+  "lat": 35.66647,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 15
+ },
+ {
+  "cid": "way/139228634",
+  "name": "善光寺",
+  "levels": null,
+  "height": null,
+  "lng": 139.71239,
+  "lat": 35.66641,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139397370",
+  "name": "神宮前柴田ビル",
+  "levels": 4,
+  "height": null,
+  "lng": 139.71141,
+  "lat": 35.6676,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 32
+ },
+ {
+  "cid": "way/139397397",
+  "name": "神宮前フォレストビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.71249,
+  "lat": 35.66794,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139486998",
+  "name": "セピア原宿",
+  "levels": null,
+  "height": null,
+  "lng": 139.71202,
+  "lat": 35.66804,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139487021",
+  "name": "タネダビル",
+  "levels": 3,
+  "height": null,
+  "lng": 139.71201,
+  "lat": 35.66826,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 29
+ },
+ {
+  "cid": "way/139487029",
+  "name": "すみれアパート",
+  "levels": 2,
+  "height": null,
+  "lng": 139.71223,
+  "lat": 35.66813,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 26
+ },
+ {
+  "cid": "way/139495711",
+  "name": "AURORA GRAN表参道SHOP",
+  "levels": null,
+  "height": null,
+  "lng": 139.70785,
+  "lat": 35.66882,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139495766",
+  "name": null,
+  "levels": 8,
+  "height": null,
+  "lng": 139.7066,
+  "lat": 35.66979,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": true,
+  "score": 24
+ },
+ {
+  "cid": "way/139500079",
+  "name": "武山ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.7079,
+  "lat": 35.67117,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139500103",
+  "name": "原宿CSハウス",
+  "levels": null,
+  "height": null,
+  "lng": 139.70798,
+  "lat": 35.67078,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139500106",
+  "name": "インザストリームビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70776,
+  "lat": 35.67107,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139500122",
+  "name": "エイト",
+  "levels": null,
+  "height": null,
+  "lng": 139.70851,
+  "lat": 35.67126,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139500126",
+  "name": "神宮前Tビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70743,
+  "lat": 35.67061,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139500168",
+  "name": "KINGLY MASK 原宿本店",
+  "levels": 1,
+  "height": null,
+  "lng": 139.70769,
+  "lat": 35.67085,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 23
+ },
+ {
+  "cid": "way/139500175",
+  "name": "とびたビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.7075,
+  "lat": 35.67076,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139500202",
+  "name": "吉野マンション",
+  "levels": null,
+  "height": null,
+  "lng": 139.70795,
+  "lat": 35.67066,
+  "have": [
+   "owner"
+  ],
+  "missing": [
+   "developer",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139500211",
+  "name": "エナザビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70732,
+  "lat": 35.67062,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139500215",
+  "name": "原宿パレス",
+  "levels": null,
+  "height": null,
+  "lng": 139.70779,
+  "lat": 35.67063,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139500246",
+  "name": "ベルウッド原宿",
+  "levels": null,
+  "height": null,
+  "lng": 139.70777,
+  "lat": 35.6709,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139500260",
+  "name": "斉藤ビル",
+  "levels": null,
+  "height": null,
+  "lng": 139.70697,
+  "lat": 35.67023,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139503180",
+  "name": "The Share",
+  "levels": null,
+  "height": null,
+  "lng": 139.70856,
+  "lat": 35.67192,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139503186",
+  "name": "UR Castle",
+  "levels": null,
+  "height": null,
+  "lng": 139.70916,
+  "lat": 35.66952,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139503254",
+  "name": "Lewis Leathers Japan",
+  "levels": null,
+  "height": null,
+  "lng": 139.70855,
+  "lat": 35.67169,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139670607",
+  "name": null,
+  "levels": 5,
+  "height": null,
+  "lng": 139.71177,
+  "lat": 35.66895,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 15
+ },
+ {
+  "cid": "way/139709540",
+  "name": "LE REVE",
+  "levels": null,
+  "height": null,
+  "lng": 139.71328,
+  "lat": 35.66966,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139712014",
+  "name": "ワタリウム美術館",
+  "levels": null,
+  "height": null,
+  "lng": 139.71332,
+  "lat": 35.67081,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139712051",
+  "name": "長安寺",
+  "levels": null,
+  "height": null,
+  "lng": 139.7127,
+  "lat": 35.67077,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/139715758",
+  "name": null,
+  "levels": 7,
+  "height": 33.4,
+  "lng": 139.70343,
+  "lat": 35.67229,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 54.4
+ },
+ {
+  "cid": "way/139715762",
+  "name": null,
+  "levels": 5,
+  "height": 23.3,
+  "lng": 139.70387,
+  "lat": 35.67279,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 38.3
+ },
+ {
+  "cid": "way/139715783",
+  "name": "Westビル",
+  "levels": 4,
+  "height": 15.9,
+  "lng": 139.70353,
+  "lat": 35.67253,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 47.9
+ },
+ {
+  "cid": "way/139715800",
+  "name": null,
+  "levels": 5,
+  "height": 24.3,
+  "lng": 139.7036,
+  "lat": 35.67243,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 39.3
+ },
+ {
+  "cid": "way/153189825",
+  "name": "Via Bosphorus",
+  "levels": null,
+  "height": null,
+  "lng": 139.71123,
+  "lat": 35.67375,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/153282562",
+  "name": null,
+  "levels": 8,
+  "height": null,
+  "lng": 139.70609,
+  "lat": 35.67431,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 24
+ },
+ {
+  "cid": "way/153282796",
+  "name": null,
+  "levels": 7,
+  "height": null,
+  "lng": 139.70619,
+  "lat": 35.67467,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 21
+ },
+ {
+  "cid": "way/153282797",
+  "name": "SCC 千駄ヶ谷コミュニティセンター",
+  "levels": null,
+  "height": null,
+  "lng": 139.7066,
+  "lat": 35.67394,
+  "have": [
+   "general_contractor"
+  ],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "designer"
+  ],
+  "researched": true,
+  "score": 20
+ },
+ {
+  "cid": "way/153500384",
+  "name": "グランデフォレスタ",
+  "levels": 7,
+  "height": 31.5,
+  "lng": 139.70374,
+  "lat": 35.67296,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 72.5
+ },
+ {
+  "cid": "way/153500385",
+  "name": null,
+  "levels": 7,
+  "height": 24.8,
+  "lng": 139.70471,
+  "lat": 35.67425,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": true,
+  "score": 45.8
+ },
+ {
+  "cid": "way/153500405",
+  "name": null,
+  "levels": 6,
+  "height": 18.8,
+  "lng": 139.7043,
+  "lat": 35.67347,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 36.8
+ },
+ {
+  "cid": "way/153500408",
+  "name": null,
+  "levels": 7,
+  "height": 31.2,
+  "lng": 139.70441,
+  "lat": 35.6733,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 52.2
+ },
+ {
+  "cid": "way/153500417",
+  "name": null,
+  "levels": 5,
+  "height": 22.3,
+  "lng": 139.70503,
+  "lat": 35.67403,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 37.3
+ },
+ {
+  "cid": "way/153500428",
+  "name": null,
+  "levels": 6,
+  "height": 11.8,
+  "lng": 139.70435,
+  "lat": 35.67337,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 29.8
+ },
+ {
+  "cid": "way/153500435",
+  "name": null,
+  "levels": 7,
+  "height": 26.3,
+  "lng": 139.70362,
+  "lat": 35.67303,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 47.3
+ },
+ {
+  "cid": "way/153500439",
+  "name": null,
+  "levels": 5,
+  "height": 18.1,
+  "lng": 139.70374,
+  "lat": 35.67339,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 33.1
+ },
+ {
+  "cid": "way/153500446",
+  "name": null,
+  "levels": 5,
+  "height": 17.7,
+  "lng": 139.70426,
+  "lat": 35.67292,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 32.7
+ },
+ {
+  "cid": "way/153500451",
+  "name": null,
+  "levels": 8,
+  "height": 30.3,
+  "lng": 139.705,
+  "lat": 35.67381,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 54.3
+ },
+ {
+  "cid": "way/153500454",
+  "name": null,
+  "levels": 9,
+  "height": 24,
+  "lng": 139.70426,
+  "lat": 35.67369,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 51
+ },
+ {
+  "cid": "way/153500461",
+  "name": "QUEST-COURT HARAJUKU",
+  "levels": null,
+  "height": null,
+  "lng": 139.70424,
+  "lat": 35.67373,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/153500462",
+  "name": null,
+  "levels": 7,
+  "height": 25.1,
+  "lng": 139.70426,
+  "lat": 35.67326,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 46.1
+ },
+ {
+  "cid": "way/153502421",
+  "name": "トルコ大使館",
+  "levels": null,
+  "height": null,
+  "lng": 139.70838,
+  "lat": 35.67314,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/153502476",
+  "name": "ファミリーマート",
+  "levels": null,
+  "height": null,
+  "lng": 139.70888,
+  "lat": 35.67228,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/209692980",
+  "name": "Ao",
+  "levels": 19,
+  "height": null,
+  "lng": 139.71025,
+  "lat": 35.66373,
+  "have": [
+   "developer",
+   "general_contractor"
+  ],
+  "missing": [
+   "owner",
+   "operator",
+   "property_manager",
+   "designer"
+  ],
+  "researched": true,
+  "score": 77
+ },
+ {
+  "cid": "way/209694692",
+  "name": "Portofino",
+  "levels": null,
+  "height": null,
+  "lng": 139.70942,
+  "lat": 35.66456,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/209969076",
+  "name": "神宮前タワービルディング",
+  "levels": null,
+  "height": null,
+  "lng": 139.70666,
+  "lat": 35.67028,
+  "have": [
+   "developer",
+   "general_contractor"
+  ],
+  "missing": [
+   "owner",
+   "operator",
+   "property_manager",
+   "designer"
+  ],
+  "researched": true,
+  "score": 20
+ },
+ {
+  "cid": "way/209969132",
+  "name": "原宿警察署",
+  "levels": 12,
+  "height": 45,
+  "lng": 139.7078,
+  "lat": 35.67189,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 101
+ },
+ {
+  "cid": "way/209969229",
+  "name": "パークコート神宮前",
+  "levels": null,
+  "height": null,
+  "lng": 139.70698,
+  "lat": 35.67189,
+  "have": [
+   "developer"
+  ],
+  "missing": [
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/209969287",
+  "name": "神宮前M-Square",
+  "levels": null,
+  "height": null,
+  "lng": 139.70794,
+  "lat": 35.6723,
+  "have": [
+   "owner"
+  ],
+  "missing": [
+   "developer",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": true,
+  "score": 20
+ },
+ {
+  "cid": "way/209969916",
+  "name": "ビラビアンカ",
+  "levels": null,
+  "height": null,
+  "lng": 139.70829,
+  "lat": 35.67358,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/220339997",
+  "name": "塔の家",
+  "levels": 5,
+  "height": null,
+  "lng": 139.71323,
+  "lat": 35.67126,
+  "have": [
+   "general_contractor"
+  ],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "designer"
+  ],
+  "researched": false,
+  "score": 35
+ },
+ {
+  "cid": "way/355228915",
+  "name": "東武ビル",
+  "levels": 9,
+  "height": null,
+  "lng": 139.70385,
+  "lat": 35.66688,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 47
+ },
+ {
+  "cid": "way/355228916",
+  "name": "キュープラザ原宿",
+  "levels": 10,
+  "height": null,
+  "lng": 139.70402,
+  "lat": 35.66718,
+  "have": [
+   "owner",
+   "property_manager"
+  ],
+  "missing": [
+   "developer",
+   "operator",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": true,
+  "score": 50
+ },
+ {
+  "cid": "way/373388728",
+  "name": "本殿",
+  "levels": null,
+  "height": null,
+  "lng": 139.70601,
+  "lat": 35.67176,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/444272010",
+  "name": "和楽殿",
+  "levels": null,
+  "height": null,
+  "lng": 139.70567,
+  "lat": 35.67214,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/444272012",
+  "name": "境内霊社 海の宮",
+  "levels": null,
+  "height": null,
+  "lng": 139.70564,
+  "lat": 35.67163,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/448586398",
+  "name": null,
+  "levels": 10,
+  "height": null,
+  "lng": 139.70606,
+  "lat": 35.67398,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 30
+ },
+ {
+  "cid": "way/518134177",
+  "name": "Chums",
+  "levels": null,
+  "height": null,
+  "lng": 139.70892,
+  "lat": 35.66558,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/520424697",
+  "name": "Charmant Scena Tokyo",
+  "levels": null,
+  "height": null,
+  "lng": 139.7116,
+  "lat": 35.6678,
+  "have": [
+   "general_contractor"
+  ],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "designer"
+  ],
+  "researched": true,
+  "score": 20
+ },
+ {
+  "cid": "way/520427223",
+  "name": "第八蛸華丸 原宿表参道店",
+  "levels": null,
+  "height": null,
+  "lng": 139.70614,
+  "lat": 35.66665,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/521431349",
+  "name": "New Balance",
+  "levels": 4,
+  "height": null,
+  "lng": 139.70673,
+  "lat": 35.66994,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 32
+ },
+ {
+  "cid": "way/521431350",
+  "name": "神宮前タワービルディング",
+  "levels": 23,
+  "height": 115.3,
+  "lng": 139.70643,
+  "lat": 35.67048,
+  "have": [
+   "developer",
+   "general_contractor",
+   "designer"
+  ],
+  "missing": [
+   "owner",
+   "operator",
+   "property_manager"
+  ],
+  "researched": true,
+  "score": 204.3
+ },
+ {
+  "cid": "way/542472441",
+  "name": "原宿駅竹下口",
+  "levels": null,
+  "height": null,
+  "lng": 139.70294,
+  "lat": 35.6718,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/548694425",
+  "name": "WITH HARAJUKU",
+  "levels": null,
+  "height": null,
+  "lng": 139.70349,
+  "lat": 35.67125,
+  "have": [
+   "developer",
+   "operator",
+   "general_contractor",
+   "designer"
+  ],
+  "missing": [
+   "owner",
+   "property_manager"
+  ],
+  "researched": true,
+  "score": 20
+ },
+ {
+  "cid": "way/621673510",
+  "name": "A＊G神宮前",
+  "levels": 3,
+  "height": null,
+  "lng": 139.71034,
+  "lat": 35.67406,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 29
+ },
+ {
+  "cid": "way/621694888",
+  "name": "FLAG",
+  "levels": 3,
+  "height": null,
+  "lng": 139.7087,
+  "lat": 35.67164,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 29
+ },
+ {
+  "cid": "way/621796035",
+  "name": "表参道ヒルズゼルコバテラスイースト",
+  "levels": null,
+  "height": null,
+  "lng": 139.70868,
+  "lat": 35.66732,
+  "have": [
+   "operator"
+  ],
+  "missing": [
+   "developer",
+   "owner",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/822792711",
+  "name": "ののあおやま民活棟",
+  "levels": 25,
+  "height": 99.9,
+  "lng": 139.71316,
+  "lat": 35.66769,
+  "have": [
+   "developer",
+   "operator",
+   "general_contractor",
+   "designer"
+  ],
+  "missing": [
+   "owner",
+   "property_manager"
+  ],
+  "researched": true,
+  "score": 194.9
+ },
+ {
+  "cid": "way/822792712",
+  "name": null,
+  "levels": 20,
+  "height": 70,
+  "lng": 139.71259,
+  "lat": 35.66705,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 130
+ },
+ {
+  "cid": "way/870850711",
+  "name": "Bottega Veneta",
+  "levels": null,
+  "height": null,
+  "lng": 139.71017,
+  "lat": 35.66608,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 20
+ },
+ {
+  "cid": "way/1073294162",
+  "name": "東急プラザ原宿",
+  "levels": 7,
+  "height": null,
+  "lng": 139.70485,
+  "lat": 35.66803,
+  "have": [
+   "operator"
+  ],
+  "missing": [
+   "developer",
+   "owner",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 41
+ },
+ {
+  "cid": "way/1435848709",
+  "name": "表参道山田ビル",
+  "levels": 4,
+  "height": null,
+  "lng": 139.70909,
+  "lat": 35.66549,
+  "have": [],
+  "missing": [
+   "developer",
+   "owner",
+   "operator",
+   "property_manager",
+   "general_contractor",
+   "designer"
+  ],
+  "researched": false,
+  "score": 32
+ }
+]

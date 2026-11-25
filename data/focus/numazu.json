@@ -1,11 +1,11 @@
 {
  "area": "沼津市全域（OSMの行政界）",
- "measured_at": "2026-11-21T09:43:57.266Z",
+ "measured_at": "2026-11-25T11:56:54.376Z",
  "all": {
   "buildings": 611,
-  "any": 27,
-  "operator_or_owner": 25,
-  "general_contractor": 3,
+  "any": 28,
+  "operator_or_owner": 26,
+  "general_contractor": 4,
   "checked_unknown": 77
  },
  "major": {
@@ -2669,6 +2669,9 @@
     ],
     "developer": [
      "大和ハウス工業"
+    ],
+    "property_manager": [
+     "大和ライフネクスト"
     ]
    },
    "share": null,
@@ -4964,7 +4967,14 @@
    "major": false,
    "lng": 138.86454284191132,
    "lat": 35.09578512640852,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "developer": [
+     "沼津NEXT"
+    ]
+   },
    "share": null,
    "note": null
   },
