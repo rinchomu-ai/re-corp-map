@@ -180,6 +180,8 @@ const jwAll = [
   ...read<{ buildings: JwBuilding[] }>("data/ingest/name-inferred/nocolor-name.json", { buildings: [] }).buildings,
   // それでも分からなかった建物を、1棟ずつウェブ検索で調べた結果（scripts/focus/nocolor-web-add.mjs で記録）
   ...read<{ buildings: JwBuilding[] }>("data/ingest/web/nocolor-web.json", { buildings: [] }).buildings,
+  // ゼネコン施工実績のうち、位置は分かるが地図の建物を特定できない実績（ピンで表示。2026-11-26 別セッション作成）
+  ...read<{ buildings: JwBuilding[] }>("data/ingest/gc-pins/gc-pins.json", { buildings: [] }).buildings,
   ...read<{ buildings: JwBuilding[] }>("data/ingest/developer-offices/buildings.json", { buildings: [] }).buildings,
   // 公共施設（自治体の指定管理者一覧など。scripts/public-facilities/to-map.ts）：設置者と指定管理者。未確認
   ...read<{ buildings: JwBuilding[] }>("data/public-facilities/map-buildings.json", { buildings: [] }).buildings,

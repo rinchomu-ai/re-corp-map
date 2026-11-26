@@ -1,6 +1,1458 @@
 {
- "generated_at": "2026-11-24T16:00:13.644Z",
+ "generated_at": "2026-11-25T11:56:27.000Z",
  "buildings": [
+  {
+   "title": "敦賀市立博物館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 136.06875,
+   "lat": 35.6565,
+   "located_by": "建物名",
+   "osm_cid": "pt:136.06875,35.65650",
+   "osm_name": "敦賀市立博物館",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "敦賀市",
+     "company_id": "name:敦賀市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "オークランド・シビック・シアター",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 174.76417,
+   "lat": -36.85111,
+   "located_by": "建物名",
+   "osm_cid": "pt:174.76417,-36.85111",
+   "osm_name": "オークランド・シビック・シアター",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "ホテルオークラ",
+     "company_id": "name:ホテルオークラ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ホテル・未確認）"
+   ]
+  },
+  {
+   "title": "棚倉町立図書館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.38319,
+   "lat": 37.03522,
+   "located_by": "建物名",
+   "osm_cid": "pt:140.38319,37.03522",
+   "osm_name": "棚倉町立図書館",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "棚倉町",
+     "company_id": "name:棚倉町",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "ザ・パークハウス渋谷南平台",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.69735,
+   "lat": 35.65578,
+   "located_by": "建物名",
+   "osm_cid": "way/140637517",
+   "osm_name": "ザ・パークハウス渋谷南平台",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三菱地所レジデンス",
+     "company_id": "name:三菱地所レジデンス",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "パークホームズ東陽町キャナルアリーナ",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.81694,
+   "lat": 35.66494,
+   "located_by": "建物名",
+   "osm_cid": "way/1572470258",
+   "osm_name": "パークホームズ東陽町キャナルアリーナ",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三井不動産レジデンシャル",
+     "company_id": "name:三井不動産レジデンシャル",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "クレヴィア豊洲",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.80068,
+   "lat": 35.6479,
+   "located_by": "建物名",
+   "osm_cid": "way/1239550774",
+   "osm_name": "クレヴィア豊洲",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "伊藤忠都市開発",
+     "company_id": "name:伊藤忠都市開発",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "ブランズ中野南台",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.66938,
+   "lat": 35.68456,
+   "located_by": "建物名",
+   "osm_cid": "way/201892771",
+   "osm_name": "ブランズ中野南台",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "東急不動産",
+     "company_id": "name:東急不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "パークホームズ亀有ガーデンズコート",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.84738,
+   "lat": 35.76979,
+   "located_by": "建物名",
+   "osm_cid": "way/1329673342",
+   "osm_name": "パークホームズ亀有ガーデンズコート",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三井不動産レジデンシャル",
+     "company_id": "name:三井不動産レジデンシャル",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "ライオンズガーデン田無本町",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.54385,
+   "lat": 35.73093,
+   "located_by": "建物名",
+   "osm_cid": "way/396917056",
+   "osm_name": "ライオンズガーデン田無本町",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大京",
+     "company_id": "name:大京",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "パークホームズ金沢八景ステーションベイフロント",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.6211,
+   "lat": 35.33207,
+   "located_by": "建物名",
+   "osm_cid": "way/554844898",
+   "osm_name": "パークホームズ金沢八景ステーションベイフロント",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三井不動産レジデンシャル",
+     "company_id": "name:三井不動産レジデンシャル",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "パークシティ新浦安A棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.92338,
+   "lat": 35.64108,
+   "located_by": "建物名",
+   "osm_cid": "way/120159598",
+   "osm_name": "パークシティ新浦安A棟",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三井不動産レジデンシャル",
+     "company_id": "name:三井不動産レジデンシャル",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "リビオ住吉大社駅前",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1222770467",
+   "osm_name": "リビオ住吉大社駅前",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "日鉄興和不動産",
+     "company_id": "name:日鉄興和不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "パークシティ南千里丘",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/799258867",
+   "osm_name": "パークシティ南千里丘",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三井不動産レジデンシャル",
+     "company_id": "name:三井不動産レジデンシャル",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "パークホームズ名城公園",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1315663565",
+   "osm_name": "パークホームズ名城公園",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三井不動産レジデンシャル",
+     "company_id": "name:三井不動産レジデンシャル",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "グランドメゾン川名ウエストレジデンス",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1308702828",
+   "osm_name": "グランドメゾン川名ウエストレジデンス",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "積水ハウス",
+     "company_id": "name:積水ハウス",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "プラウド小幡",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1322438443",
+   "osm_name": "プラウド小幡",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "野村不動産",
+     "company_id": "name:野村不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "プラウド上社",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1278649492",
+   "osm_name": "プラウド上社",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "野村不動産",
+     "company_id": "name:野村不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "シティハウス八事",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1304065292",
+   "osm_name": "シティハウス八事",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "name:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "エステート・モア箱崎2",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/661626457",
+   "osm_name": "エステート・モア箱崎2",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "エステート",
+     "company_id": "name:エステート",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（会社名・未確認）"
+   ]
+  },
+  {
+   "title": "大地みらい信用金庫本店",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/243626767",
+   "osm_name": "大地みらい信用金庫本店",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "大地みらい信用金庫",
+     "company_id": "name:大地みらい信用金庫",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（会社名・未確認）"
+   ]
+  },
+  {
+   "title": "青梅市立総合病院",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.28127,
+   "lat": 35.78259,
+   "located_by": "建物名",
+   "osm_cid": "relation/16806275",
+   "osm_name": "青梅市立総合病院",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "青梅市",
+     "company_id": "name:青梅市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "東急ステイメルキュール広島",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1509807562",
+   "osm_name": "東急ステイメルキュール広島",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "東急ホテルズ",
+     "company_id": "name:東急ホテルズ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ホテル・未確認）"
+   ]
+  },
+  {
+   "title": "江戸川区立小岩小学校",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1181043561",
+   "osm_name": "江戸川区立小岩小学校",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "江戸川区",
+     "company_id": "name:江戸川区",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "新潟県立植物園",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/339681425",
+   "osm_name": "新潟県立植物園",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "新潟県",
+     "company_id": "name:新潟県",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "新潟県庁",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/168955795",
+   "osm_name": "新潟県庁",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "新潟県",
+     "company_id": "name:新潟県",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "プレミスト金沢駅西本町",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1530057074",
+   "osm_name": "プレミスト金沢駅西本町",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大和ハウス工業",
+     "company_id": "name:大和ハウス工業",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "ホテルルートイン鳥栖駅前",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/394223623",
+   "osm_name": "ホテルルートイン鳥栖駅前",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "ルートインジャパン",
+     "company_id": "name:ルートインジャパン",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ホテル・未確認）"
+   ]
+  },
+  {
+   "title": "NX商事(株)小樽LPガス事業所",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/954436279",
+   "osm_name": "NX商事(株)小樽LPガス事業所",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "NX商事",
+     "company_id": "name:NX商事",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（会社名・未確認）"
+   ]
+  },
+  {
+   "title": "創価学会(新)釜石文化会館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/929966561",
+   "osm_name": "創価学会(新)釜石文化会館",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "創価学会",
+     "company_id": "name:創価学会",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（会社名・未確認）"
+   ]
+  },
+  {
+   "title": "新苫小牧プリンスホテル和",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/555342543",
+   "osm_name": "新苫小牧プリンスホテル和",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "プリンスホテル",
+     "company_id": "name:プリンスホテル",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ホテル・未確認）"
+   ]
+  },
+  {
+   "title": "北海道立総合体育センター(北海きたえーる)",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/161620009",
+   "osm_name": "北海道立総合体育センター(北海きたえーる)",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "北海道",
+     "company_id": "name:北海道",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "埼玉県警察学校",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/890525956",
+   "osm_name": "埼玉県警察学校",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "埼玉県",
+     "company_id": "name:埼玉県",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "府中市立上下保育所",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/366109754",
+   "osm_name": "府中市立上下保育所",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "府中市",
+     "company_id": "name:府中市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "甲斐市役所 竜王庁舎",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/169851579",
+   "osm_name": "甲斐市役所 竜王庁舎",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "甲斐市",
+     "company_id": "name:甲斐市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "ニッコースタイル名古屋",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/54177384",
+   "osm_name": "ニッコースタイル名古屋",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "オークラ ニッコー ホテルマネジメント",
+     "company_id": "name:オークラ ニッコー ホテルマネジメント",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ホテル・未確認）"
+   ]
+  },
+  {
+   "title": "川西市消防本部",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1134053488",
+   "osm_name": "川西市消防本部",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "川西市",
+     "company_id": "name:川西市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "印西市立牧の原小学校",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/785737089",
+   "osm_name": "印西市立牧の原小学校",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "印西市",
+     "company_id": "name:印西市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "足立区立東綾瀬中学校",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.82682,
+   "lat": 35.76641,
+   "located_by": "建物名",
+   "osm_cid": "way/1552731852",
+   "osm_name": "足立区立東綾瀬中学校",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "足立区",
+     "company_id": "name:足立区",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "足立区立鹿浜五色桜小学校",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1560463952",
+   "osm_name": "足立区立鹿浜五色桜小学校",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "足立区",
+     "company_id": "name:足立区",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "ホテルグレイスリー大阪なんば",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/224958684",
+   "osm_name": "ホテルグレイスリー大阪なんば",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "藤田観光",
+     "company_id": "name:藤田観光",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ホテル・未確認）"
+   ]
+  },
+  {
+   "title": "十津川村立十津川第二小学校",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/295990656",
+   "osm_name": "十津川村立十津川第二小学校",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "十津川村",
+     "company_id": "name:十津川村",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "大和高田市立総合体育館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1202903879",
+   "osm_name": "大和高田市立総合体育館",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "大和高田市",
+     "company_id": "name:大和高田市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "北海道支店",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/447438393",
+   "osm_name": "北海道支店",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "北海道",
+     "company_id": "name:北海道",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（会社名・未確認）"
+   ]
+  },
+  {
+   "title": "パークシティ新川崎",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/309518894",
+   "osm_name": "パークシティ新川崎",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "三井不動産レジデンシャル",
+     "company_id": "name:三井不動産レジデンシャル",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
+  {
+   "title": "マックス(株)仙台支店",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/991414913",
+   "osm_name": "マックス(株)仙台支店",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "マックス",
+     "company_id": "name:マックス",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（会社名・未確認）"
+   ]
+  },
+  {
+   "title": "ルートイン彦根",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1381330321",
+   "osm_name": "ルートイン彦根",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "ルートインジャパン",
+     "company_id": "name:ルートインジャパン",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ホテル・未確認）"
+   ]
+  },
+  {
+   "title": "札幌市立栄中学校",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1118176312",
+   "osm_name": "札幌市立栄中学校",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "札幌市",
+     "company_id": "name:札幌市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "札幌市立栄西小学校",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/155408368",
+   "osm_name": "札幌市立栄西小学校",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "札幌市",
+     "company_id": "name:札幌市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "北海道立羽幌病院",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "relation/14390988",
+   "osm_name": "北海道立羽幌病院",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "北海道",
+     "company_id": "name:北海道",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "留萌市立病院",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/544304161",
+   "osm_name": "留萌市立病院",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "留萌市",
+     "company_id": "name:留萌市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "BRIGHTON",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1384469090",
+   "osm_name": "BRIGHTON",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "BRI",
+     "company_id": "name:BRI",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（会社名・未確認）"
+   ]
+  },
+  {
+   "title": "大田区立安方中学校(大田区)",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/732619293",
+   "osm_name": "大田区立安方中学校(大田区)",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "大田区",
+     "company_id": "name:大田区",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "大田区立嶺町小学校(大田区)",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/263296885",
+   "osm_name": "大田区立嶺町小学校(大田区)",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "大田区",
+     "company_id": "name:大田区",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "大田区立入新井保育園(大田区)",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/724368128",
+   "osm_name": "大田区立入新井保育園(大田区)",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "大田区",
+     "company_id": "name:大田区",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "日産プリンス長野販売 北長野店(長野市)",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/737649187",
+   "osm_name": "日産プリンス長野販売 北長野店(長野市)",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "プリンスホテル",
+     "company_id": "name:プリンスホテル",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ホテル・未確認）"
+   ]
+  },
+  {
+   "title": "世田谷区立平和資料館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1370529589",
+   "osm_name": "世田谷区立平和資料館",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "世田谷区",
+     "company_id": "name:世田谷区",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "港区立芝公園多目的運動場",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1537662707",
+   "osm_name": "港区立芝公園多目的運動場",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "港区",
+     "company_id": "name:港区",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "高崎市立新町第一小学校",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1429215827",
+   "osm_name": "高崎市立新町第一小学校",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "高崎市",
+     "company_id": "name:高崎市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "横浜市立二俣川小学校",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/514533812",
+   "osm_name": "横浜市立二俣川小学校",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "横浜市",
+     "company_id": "name:横浜市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "静岡市立清水桜が丘高等学校",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/389309785",
+   "osm_name": "静岡市立清水桜が丘高等学校",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "静岡市",
+     "company_id": "name:静岡市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "海老名市消防署西分署",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1099659072",
+   "osm_name": "海老名市消防署西分署",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "海老名市",
+     "company_id": "name:海老名市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "浜松市立鴨江保育園",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/944600950",
+   "osm_name": "浜松市立鴨江保育園",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "浜松市",
+     "company_id": "name:浜松市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "プリンスハイツ北3条",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/286667238",
+   "osm_name": "プリンスハイツ北3条",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "プリンスホテル",
+     "company_id": "name:プリンスホテル",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ホテル・未確認）"
+   ]
+  },
+  {
+   "title": "サンプリンス武庫川",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/584863464",
+   "osm_name": "サンプリンス武庫川",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "プリンスホテル",
+     "company_id": "name:プリンスホテル",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ホテル・未確認）"
+   ]
+  },
+  {
+   "title": "デ・リード府庁前",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/538631661",
+   "osm_name": "デ・リード府庁前",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有者",
+     "company": "デ・リード府",
+     "company_id": "name:デ・リード府",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（公共・未確認）"
+   ]
+  },
+  {
+   "title": "レ・ジェイド浜大津",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/1349485429",
+   "osm_name": "レ・ジェイド浜大津",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "日本エスコン",
+     "company_id": "name:日本エスコン",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名から推定（ブランド・未確認）"
+   ]
+  },
   {
    "title": "任天堂本社",
    "url": "",

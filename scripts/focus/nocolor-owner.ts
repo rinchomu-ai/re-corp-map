@@ -145,8 +145,10 @@ function infoboxRelations(wikitext: string): Rel[] {
 // ---- 取得 ----
 async function post(url: string, body: string) {
   for (let attempt = 1; attempt <= 5; attempt++) {
-    const res = await fetch(url, { method: "POST", headers: { "User-Agent": UA, "Content-Type": "application/x-www-form-urlencoded" }, body: `format=json&formatversion=2&${body}` });
-    if (res.ok) return res.json();
+    // 通信が切れても止まらず、待ってやり直す（2026-11-26 ECONNRESET で止まったため）
+    const res = await fetch(url, { method: "POST", headers: { "User-Agent": UA, "Content-Type": "application/x-www-form-urlencoded" }, body: `format=json&formatversion=2&${body}` }).catch(() => null);
+    if (res?.ok) return res.json();
+    if (!res) { await sleep(attempt * 10_000); continue; }
     await sleep((Number(res.headers.get("retry-after")) || attempt * 20) * 1000);
   }
   throw new Error(`API failed: ${url}`);
