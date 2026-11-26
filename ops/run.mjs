@@ -53,7 +53,8 @@ function sh(cmd, args = [], env = {}, outFile = null) {
   appendFileSync(LOG, `\n$ ${line}\n`);
   const fdOut = outFile ? openSync(outFile, "w") : openSync(LOG, "a");
   const fdErr = openSync(LOG, "a");
-  const r = spawnSync(line, { cwd: ROOT, shell: true, stdio: ["ignore", fdOut, fdErr], env: { ...process.env, ...env } });
+  // 窓のない裏の処理（split-condo など）から起動すると、shell の cmd ごとに空の窓が開くため隠す
+  const r = spawnSync(line, { cwd: ROOT, shell: true, windowsHide: true, stdio: ["ignore", fdOut, fdErr], env: { ...process.env, ...env } });
   closeSync(fdOut);
   closeSync(fdErr);
   return r.status === 0;
