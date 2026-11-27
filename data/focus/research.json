@@ -474792,6 +474792,188 @@
    ],
    "name": "高倉第一コーポ",
    "relations": []
+  },
+  "way/382363937": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "中銀稲荷山公園マンシオン",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "松井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/137280",
+     "note": "1990年1月築・10階（マンションナビ「中銀稲荷山公園マンシオン」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "中銀マンシオン",
+     "source_url": "https://t23m-navi.jp/indexes/d/137280",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京建物アメニティサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/137280",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/382864864": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "中銀第2稲荷山公園マンシオン",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "松井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/164090",
+     "note": "1993年2月築・8階（マンションナビ「中銀第2稲荷山公園マンシオン」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "中銀マンシオン",
+     "source_url": "https://t23m-navi.jp/indexes/d/164090",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京建物アメニティサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/164090",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1305546980": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "コスモ狭山富士見",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "小川建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/106974",
+     "note": "1991年1月築・10階（マンションナビ「コスモ狭山富士見」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "リクルートコスモス",
+     "source_url": "https://t23m-navi.jp/indexes/d/106974",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/106974",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1305160964": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "シーアイマンション狭山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/111964",
+     "note": "1993年2月築・6階（マンションナビ「シーアイマンション狭山」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/111964",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伊藤忠アーバンコミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/111964",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1435960667": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ライオンズステーションプラザ新狭山",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ライオンズステーションプラザ新狭山」（埼玉県狭山市新狭山２丁目７－１、13階、管理会社 大京アステージ・旧分譲主 大京・施工 不明、https://t23m-navi.jp/indexes/d/159814）と対応する可能性（推定・距離64m）。名前で確認できないため未登録"
+  },
+  "way/965135947": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "プライディア新狭山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/164203",
+     "note": "2001年2月築・8階（マンションナビ「プライディア新狭山」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "リブラン",
+     "source_url": "https://t23m-navi.jp/indexes/d/164203",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "イノーヴ",
+     "source_url": "https://t23m-navi.jp/indexes/d/164203",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1304437414": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "コートアドヴァンス新狭山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西武建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/169426",
+     "note": "1994年2月築・8階（マンションナビ「コートアドヴァンス新狭山」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "西武不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/169426",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三興管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/169426",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1435960666": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ライオンズプラザ新狭山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大豊建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/315465",
+     "note": "1997年3月築・7階（マンションナビ「ライオンズプラザ新狭山」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/315465",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/315465",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
   }
  }
 }
