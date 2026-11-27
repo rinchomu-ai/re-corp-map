@@ -1,19 +1,19 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-27T07:24:15.174Z",
+ "measured_at": "2026-11-27T13:29:49.546Z",
  "all": {
   "buildings": 857,
-  "any": 309,
-  "operator_or_owner": 294,
+  "any": 319,
+  "operator_or_owner": 304,
   "general_contractor": 199,
-  "checked_unknown": 100
+  "checked_unknown": 99
  },
  "major": {
   "buildings": 194,
-  "any": 149,
-  "operator_or_owner": 146,
+  "any": 150,
+  "operator_or_owner": 147,
   "general_contractor": 129,
-  "checked_unknown": 33
+  "checked_unknown": 32
  },
  "rows": [
   {
@@ -2544,7 +2544,11 @@
    "major": false,
    "lng": 139.76638197898865,
    "lat": 35.68988386034755,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "南特許ビルヂング"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4958,7 +4962,11 @@
    "major": false,
    "lng": 139.77051258087158,
    "lat": 35.67829364279861,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "三栄ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5447,9 +5455,13 @@
    "major": true,
    "lng": 139.77080762386322,
    "lat": 35.67863353028283,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "モリイチ"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-09）：施工・所有は公開資料で確認できず。再調査（2026-11-09）：「モリイチビル 京橋 所有」、建物記録サイトに絞った「モリイチビル 施工」で検索したが確認できず"
+   "note": "調査済み（2026-11-27）：施工は公開資料で確認できず。再調査（2026-11-09）：「モリイチビル 京橋 所有」、建物記録サイトに絞った「モリイチビル 施工」で検索したが確認できず"
   },
   {
    "cid": "way/149144214",
@@ -5471,7 +5483,11 @@
    "major": false,
    "lng": 139.77110266685486,
    "lat": 35.67930458593685,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "越前屋"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5861,10 +5877,13 @@
     ],
     "operator": [
      "日本橋プラザ"
+    ],
+    "owner": [
+     "日本橋プラザ"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-08）：所有は公開資料で確認できず"
+   "note": null
   },
   {
    "cid": "way/187598451",
@@ -6139,7 +6158,11 @@
    "major": false,
    "lng": 139.7730177640915,
    "lat": 35.683714239841905,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "親和不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6316,7 +6339,11 @@
    "major": false,
    "lng": 139.7739726305008,
    "lat": 35.683492020031764,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "ニホンバシ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6368,7 +6395,11 @@
    "major": false,
    "lng": 139.77554440498352,
    "lat": 35.680040997660015,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "ムツミ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6519,7 +6550,11 @@
    "major": false,
    "lng": 139.77588772773743,
    "lat": 35.68034166084759,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "アスカ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9552,7 +9587,11 @@
    "major": false,
    "lng": 139.77145671844482,
    "lat": 35.679910274181616,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "メルクロス"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -11743,7 +11782,11 @@
    "major": false,
    "lng": 139.77331280708313,
    "lat": 35.68398003135094,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "昭和西川"
+    ]
+   },
    "share": null,
    "note": null
   },

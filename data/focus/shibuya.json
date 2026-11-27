@@ -1,17 +1,17 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-27T07:24:21.408Z",
+ "measured_at": "2026-11-27T13:29:55.624Z",
  "all": {
   "buildings": 1742,
-  "any": 274,
-  "operator_or_owner": 248,
+  "any": 293,
+  "operator_or_owner": 267,
   "general_contractor": 173,
   "checked_unknown": 58
  },
  "major": {
   "buildings": 316,
-  "any": 147,
-  "operator_or_owner": 139,
+  "any": 149,
+  "operator_or_owner": 141,
   "general_contractor": 111,
   "checked_unknown": 29
  },
@@ -526,7 +526,11 @@
    "major": false,
    "lng": 139.69926238059998,
    "lat": 35.6606000648225,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "江島屋"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2331,7 +2335,11 @@
    "major": false,
    "lng": 139.6990317106247,
    "lat": 35.65926199193153,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "岩崎興産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2551,7 +2559,11 @@
    "major": false,
    "lng": 139.6991389989853,
    "lat": 35.65913995159446,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "藤山恒産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2763,7 +2775,11 @@
    "major": false,
    "lng": 139.69751358032227,
    "lat": 35.658595126386274,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "世界堂"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3159,7 +3175,11 @@
    "major": false,
    "lng": 139.6977549791336,
    "lat": 35.65915738593975,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "道玄坂センタービル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3927,7 +3947,11 @@
    "major": false,
    "lng": 139.69891905784607,
    "lat": 35.6604693095024,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "センター建物"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4155,7 +4179,11 @@
    "major": false,
    "lng": 139.69965934753418,
    "lat": 35.66013370320079,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "センター建物"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4207,7 +4235,11 @@
    "major": false,
    "lng": 139.6993750333786,
    "lat": 35.660739536927935,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "渋谷ブラザービル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4780,7 +4812,11 @@
    "major": false,
    "lng": 139.7009575366974,
    "lat": 35.66132793219104,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "サンクス"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -7019,7 +7055,11 @@
    "major": false,
    "lng": 139.7014832496643,
    "lat": 35.66460979067521,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "丸栄"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -7395,7 +7435,11 @@
    "major": false,
    "lng": 139.70244884490967,
    "lat": 35.661162310259144,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "Ｋｉ合同会社"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8528,7 +8572,11 @@
    "major": false,
    "lng": 139.69898879528046,
    "lat": 35.65965862173889,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "玉久"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9681,7 +9729,11 @@
    "major": false,
    "lng": 139.69469726085663,
    "lat": 35.66284030604633,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "トツネ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -11502,7 +11554,11 @@
    "major": false,
    "lng": 139.701070189476,
    "lat": 35.65596247860653,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "二宮"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14552,7 +14608,11 @@
    "major": false,
    "lng": 139.70338225364685,
    "lat": 35.658625636696186,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "名取不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14631,7 +14691,11 @@
    "major": true,
    "lng": 139.70330715179443,
    "lat": 35.65841642290844,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "タキザワ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -15210,7 +15274,11 @@
    "major": false,
    "lng": 139.70441222190857,
    "lat": 35.66092695218602,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "渋谷地所"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -17553,7 +17621,11 @@
    "major": true,
    "lng": 139.71053838729858,
    "lat": 35.66280108057332,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "塩田ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -20100,6 +20172,9 @@
     ],
     "developer": [
      "東急リロケーション"
+    ],
+    "owner": [
+     "野村不動産"
     ]
    },
    "share": null,
@@ -22785,7 +22860,11 @@
    "major": false,
    "lng": 139.7088861465454,
    "lat": 35.6513682132017,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "魚竹"
+    ]
+   },
    "share": null,
    "note": null
   },

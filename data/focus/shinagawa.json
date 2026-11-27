@@ -1,19 +1,19 @@
 {
  "area": "品川駅周辺（半径1km：港南・高輪）",
- "measured_at": "2026-11-27T07:24:27.937Z",
+ "measured_at": "2026-11-27T13:30:02.146Z",
  "all": {
   "buildings": 507,
-  "any": 129,
-  "operator_or_owner": 125,
+  "any": 131,
+  "operator_or_owner": 127,
   "general_contractor": 72,
-  "checked_unknown": 42
+  "checked_unknown": 41
  },
  "major": {
   "buildings": 90,
-  "any": 76,
-  "operator_or_owner": 76,
+  "any": 77,
+  "operator_or_owner": 77,
   "general_contractor": 61,
-  "checked_unknown": 8
+  "checked_unknown": 7
  },
  "rows": [
   {
@@ -2731,7 +2731,11 @@
    "major": false,
    "lng": 139.73908245563507,
    "lat": 35.63619741482794,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "合同会社高輪建物"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4767,9 +4771,13 @@
    "major": true,
    "lng": 139.73785400390625,
    "lat": 35.63180693670287,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "前川"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-09）：施工・所有は公開資料で確認できず。旧「アベニュー高輪前川ビル」（高輪三丁目）は東京建物が建て替え、2026年に地上10階の「Ave.Takanawa」として開業（https://www.watch.impress.co.jp/docs/news/2088878.html）。地図の建物（14階）は建替え前のものとみられ、建物の範囲が違うため関係は登録していない。施工は「前川ビル 高輪 港区 施工」で検索"
+   "note": "調査済み（2026-11-27）：施工は公開資料で確認できず。旧「アベニュー高輪前川ビル」（高輪三丁目）は東京建物が建て替え、2026年に地上10階の「Ave.Takanawa」として開業（https://www.watch.impress.co.jp/docs/news/2088878.html）。地図の建物（14階）は建替え前のものとみられ、建物の範囲が違うため関係は登録していない。施工は「前川ビル 高輪 港区 施工」で検索"
   },
   {
    "cid": "way/216963118",

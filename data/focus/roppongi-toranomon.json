@@ -1,19 +1,19 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-27T07:24:18.295Z",
+ "measured_at": "2026-11-27T13:29:52.590Z",
  "all": {
   "buildings": 1362,
-  "any": 292,
-  "operator_or_owner": 270,
+  "any": 304,
+  "operator_or_owner": 282,
   "general_contractor": 204,
-  "checked_unknown": 34
+  "checked_unknown": 33
  },
  "major": {
   "buildings": 218,
-  "any": 154,
-  "operator_or_owner": 146,
+  "any": 156,
+  "operator_or_owner": 148,
   "general_contractor": 135,
-  "checked_unknown": 14
+  "checked_unknown": 13
  },
  "rows": [
   {
@@ -4263,7 +4263,11 @@
    "major": true,
    "lng": 139.74033772945404,
    "lat": 35.672341019620276,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "白亜"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6997,7 +7001,11 @@
    "major": false,
    "lng": 139.73369657993317,
    "lat": 35.662870814734234,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "エルサ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -7412,7 +7420,11 @@
    "major": false,
    "lng": 139.73491966724396,
    "lat": 35.66247420088215,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "ユア六本木"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8906,7 +8918,11 @@
    "major": false,
    "lng": 139.73523080348969,
    "lat": 35.65701729161383,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "深尾興産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -13370,7 +13386,11 @@
    "major": false,
    "lng": 139.75264370441437,
    "lat": 35.66965652892619,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "柏屋"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -13776,6 +13796,9 @@
      "日鉄興和不動産",
      "東京建物",
      "安田信託銀行"
+    ],
+    "owner": [
+     "虎ノ門興産"
     ]
    },
    "share": null,
@@ -14278,7 +14301,11 @@
    "major": false,
    "lng": 139.7491353750229,
    "lat": 35.66826195267409,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "双葉地所"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14477,7 +14504,11 @@
    "major": false,
    "lng": 139.7503638267517,
    "lat": 35.6688241441568,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "森谷不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14710,7 +14741,11 @@
    "major": false,
    "lng": 139.7492802143097,
    "lat": 35.6647971968491,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "愛宕小西"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -15621,7 +15656,11 @@
    "major": false,
    "lng": 139.75341618061066,
    "lat": 35.668309891637094,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "白井"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -15972,7 +16011,11 @@
    "major": false,
    "lng": 139.75139379501343,
    "lat": 35.66797867639588,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "河野ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -16280,7 +16323,11 @@
    "major": false,
    "lng": 139.7535341978073,
    "lat": 35.668645463572126,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "一景"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -17535,6 +17582,9 @@
    "roles": {
     "operator": [
      "東電不動産"
+    ],
+    "owner": [
+     "東新不動産"
     ]
    },
    "share": null,
@@ -18141,6 +18191,9 @@
     ],
     "general_contractor": [
      "清水建設"
+    ],
+    "owner": [
+     "留園"
     ]
    },
    "share": null,
@@ -18978,9 +19031,13 @@
    "major": true,
    "lng": 139.75210189819336,
    "lat": 35.656951911047315,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "寺田"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-27）：所有・施工は公開資料で確認できず。芝公園2-3-3、1990年竣工・8階（officee.jp）。所有・施工は検索で確認できず"
+   "note": "調査済み（2026-11-27）：施工は公開資料で確認できず。芝公園2-3-3、1990年竣工・8階（officee.jp）。所有・施工は検索で確認できず"
   },
   {
    "cid": "way/134192212",

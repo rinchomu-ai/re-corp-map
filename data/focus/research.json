@@ -2341,10 +2341,8 @@
    ]
   },
   "way/187598448": {
-   "checked_at": "2026-11-08",
-   "unknown": [
-    "owner"
-   ],
+   "checked_at": "2026-11-27",
+   "unknown": [],
    "name": "日本橋プラザビル",
    "relations": [
     {
@@ -2376,6 +2374,12 @@
      "company": "日本橋プラザ",
      "source_url": "https://nihonbashiplaza.co.jp/company/",
      "note": "ビル運営（中央区・みずほ信託銀行・三井不動産・東京建物などが出資する第三セクター。土地は中央区）"
+    },
+    {
+     "role": "owner",
+     "company": "日本橋プラザ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010001062680",
+     "note": "未確認：ビル名と同じ名前の法人（日本橋プラザ株式会社・法人番号2010001062680）の本店が同じ町（中央区日本橋２丁目３番４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ]
   },
@@ -6152,6 +6156,12 @@
      "company": "安田信託銀行",
      "source_url": "https://bb-building.net/tokyo/deta/1175.html",
      "note": "建築主 東京建物・安田信託銀行。東京虎ノ門ビル（1967年・地上9階・地下1階）bb-building。照合:名前一致・63m"
+    },
+    {
+     "role": "owner",
+     "company": "虎ノ門興産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010401181566",
+     "note": "未確認：ビル名と同じ名前の法人（虎ノ門興産株式会社・法人番号4010401181566）の本店が同じ町（港区虎ノ門３丁目１４番１－２６０８号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ],
    "completed_year": 1967
@@ -12240,13 +12250,19 @@
    "memo": "再調査（2026-11-09）：「ステイト大手町 施工会社」「ステイト大手町 所有者」で検索したが確認できず"
   },
   "way/149144211": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-27",
    "unknown": [
-    "general_contractor",
-    "owner"
+    "general_contractor"
    ],
    "name": "モリイチビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "モリイチ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010001059074",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社モリイチ・法人番号2010001059074）の本店が同じ町（中央区京橋１丁目３番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ],
    "memo": "再調査（2026-11-09）：「モリイチビル 京橋 所有」、建物記録サイトに絞った「モリイチビル 施工」で検索したが確認できず"
   },
   "way/140483998": {
@@ -12837,7 +12853,7 @@
    "relations": []
   },
   "way/154329531": {
-   "checked_at": "2026-11-08",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "留園ビル",
    "relations": [
@@ -12846,6 +12862,12 @@
      "company": "清水建設",
      "source_url": "https://office.sumitomo-rd.co.jp/building/detail/minato/ryuuen",
      "note": "1989年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "留園",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8010401031585",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社留園・法人番号8010401031585）の本店が同じ町（港区芝公園１丁目３番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ]
   },
@@ -15169,13 +15191,19 @@
    "memo": "再調査（2026-11-09）：「KOITO BLDG 西新宿 小糸ビル 施工」で検索したが確認できず"
   },
   "way/157660752": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-27",
    "unknown": [
-    "general_contractor",
-    "owner"
+    "general_contractor"
    ],
    "name": "廣川ビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "廣川",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3011102010734",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社廣川・法人番号3011102010734）の本店が同じ町（新宿区西新宿３丁目１番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ],
    "memo": "再調査（2026-11-09）：「廣川ビルディング 西新宿 所有」で検索したが確認できず"
   },
   "way/140910270": {
@@ -15712,13 +15740,19 @@
    "memo": "施工は「長崎市役所 新庁舎 施工会社」「長崎市新庁舎建設工事 共同企業体 落札」「長崎市新庁舎 竣工 施工者 設計者 建築概要」「長崎市新市庁舎建設工事 請負契約の締結 議案」「長崎市役所 新庁舎 ゼネコン JV 着工」で検索したが確認できず"
   },
   "way/216963115": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-11-27",
    "unknown": [
-    "general_contractor",
-    "owner"
+    "general_contractor"
    ],
    "name": "前川ビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "前川",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010401027764",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社前川・法人番号9010401027764）の本店が同じ町（港区高輪３丁目２５番２９号Ａｖｅ．Ｔａｋａｎａｗａ５階）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ],
    "memo": "旧「アベニュー高輪前川ビル」（高輪三丁目）は東京建物が建て替え、2026年に地上10階の「Ave.Takanawa」として開業（https://www.watch.impress.co.jp/docs/news/2088878.html）。地図の建物（14階）は建替え前のものとみられ、建物の範囲が違うため関係は登録していない。施工は「前川ビル 高輪 港区 施工」で検索"
   },
   "way/215743252": {
@@ -30114,12 +30148,19 @@
    ]
   },
   "way/119909747": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-11-27",
    "unknown": [
     "general_contractor"
    ],
    "name": "三田ステーションビル",
-   "relations": []
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三田ステーションビル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5010401028691",
+     "note": "未確認：ビル名と同じ名前の法人（三田ステーションビル株式会社・法人番号5010401028691）の本店が同じ町（港区芝５丁目３１番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
   },
   "way/1031406361": {
    "checked_at": "2026-11-11",
@@ -31199,12 +31240,19 @@
    ]
   },
   "way/169777659": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-11-27",
    "unknown": [
     "general_contractor"
    ],
    "name": "ニュー末広ビル",
-   "relations": []
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ニュー末広",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8010001103289",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社ニュー末広・法人番号8010001103289）の本店が同じ町（千代田区外神田１丁目１６番１０号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
   },
   "way/175987700": {
    "checked_at": "2026-11-11",
@@ -40588,7 +40636,7 @@
    ]
   },
   "way/95793043": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [
     "general_contractor"
    ],
@@ -40599,6 +40647,12 @@
      "company": "KDDI",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00794keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「KDDI株式会社 KDDIビル」（東京都新宿区西新宿二丁目3番2号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「KDDI株式会社」"
+    },
+    {
+     "role": "owner",
+     "company": "ＫＤＤＩ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9011101031552",
+     "note": "未確認：ビル名と同じ名前の法人（ＫＤＤＩ株式会社・法人番号9011101031552）の本店が同じ町（新宿区西新宿２丁目３番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ]
   },
@@ -106913,7 +106967,7 @@
    ]
   },
   "way/656118187": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "吉祥寺ビル",
    "relations": [
@@ -106928,6 +106982,12 @@
      "company": "小田急バス",
      "source_url": "https://www.fujita.co.jp/works/1339/",
      "note": "建築主（発注者）／小田急バス吉祥寺ビル／竣工2011年04月／新築（ページに工事種別の明記なし）／設計:大和小田急建設株式会社一級建築士事務所／規模:S B1～5F"
+    },
+    {
+     "role": "owner",
+     "company": "吉祥寺不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2012402020449",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社吉祥寺不動産・法人番号2012402020449）の本店が同じ町（武蔵野市吉祥寺本町２丁目２０番９号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ]
   },
@@ -107341,6 +107401,12 @@
      "company": "大東京信用組合",
      "source_url": "https://bb-building.net/tokyo/deta/166.html",
      "note": "大東京信用組合本店ビル"
+    },
+    {
+     "role": "owner",
+     "company": "大東京不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010401016609",
+     "note": "未確認：ビル名と同じ名前の法人（大東京不動産株式会社・法人番号2010401016609）の本店が同じ町（港区東新橋２丁目６番１０号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 大林組の実績「小野薬品工業 東京ビル」（https://www.obayashi.co.jp/works/detail/work_2277.html）。施工:大林組 発注:小野薬品工業。",
@@ -109493,10 +109559,17 @@
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 大成建設の実績「三田国際ビルヂング」（https://www.taisei.co.jp/works/00374.html）。施工:大成建設 発注:三菱地所。"
   },
   "way/187797220": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "樋口本店ビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "樋口本店",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010001054943",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社樋口本店・法人番号1010001054943）の本店が同じ町（中央区日本橋茅場町１丁目１２番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 大成建設の実績「富士銀行本店ビル」（https://www.taisei.co.jp/works/00200.html）。施工:大成建設 発注:富士銀行。"
   },
   "way/157656402": {
@@ -110604,6 +110677,12 @@
      "company": "小学館不動産",
      "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal12_02.pdf",
      "note": "日本エレベーター協会 Elevator Journal クローズアップ「小学館ビル」・所在地 東京都千代田区一ツ橋二丁目1番1号・竣工 2016年9月30日・建築主・照合：所在地（東京都千代田区一ツ橋二丁目１番）から240m以内で名前が一致"
+    },
+    {
+     "role": "owner",
+     "company": "小学館",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010001018919",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社小学館・法人番号6010001018919）の本店が同じ町（千代田区一ツ橋２丁目３番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ]
   },
@@ -112160,7 +112239,7 @@
    ]
   },
   "way/190375726": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "清水ビル",
    "relations": [
@@ -112169,6 +112248,12 @@
      "company": "清水建設",
      "source_url": "https://www.shimz.co.jp/works/jp_off_201701_takarachoshimizu.html",
      "note": "未確認・名前の一部一致／宝町清水ビル／竣工2017年／新築（ページに工事種別の明記なし）／設計:清水建設株式会社／規模:S造、SRC造 B1-9F／階数一致（9階）"
+    },
+    {
+     "role": "owner",
+     "company": "清水",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010001018600",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社清水・法人番号2010001018600）の本店が同じ町（千代田区神田岩本町１番地）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「宝町清水ビル」（https://www.shimz.co.jp/works/jp_off_201701_takarachoshimizu.html）。施工:清水建設。"
@@ -114428,7 +114513,7 @@
    "completed_year": 2000
   },
   "way/137626168": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "新宿サブナードビル",
    "relations": [
@@ -114437,6 +114522,12 @@
      "company": "新宿サブナード",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00308keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「新宿サブナード」（東京都新宿区歌舞伎町一丁目2番2号）・主たる用途 駐車場・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「新宿サブナード株式会社」"
+    },
+    {
+     "role": "owner",
+     "company": "新宿サブナード",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9011101009846",
+     "note": "未確認：ビル名と同じ名前の法人（新宿サブナード株式会社・法人番号9011101009846）の本店が同じ町（新宿区歌舞伎町１丁目２番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ]
   },
@@ -119556,7 +119647,7 @@
    ]
   },
   "way/884071202": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "丸紅ビル",
    "relations": [
@@ -119565,6 +119656,12 @@
      "company": "丸紅",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02482keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「丸紅ビル」（東京都千代田区大手町一丁目4番2号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「丸紅株式会社」"
+    },
+    {
+     "role": "owner",
+     "company": "丸紅",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010001008776",
+     "note": "未確認：ビル名と同じ名前の法人（丸紅株式会社・法人番号9010001008776）の本店が同じ町（千代田区大手町１丁目４番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ]
   },
@@ -121243,10 +121340,17 @@
    "memo": "対応する可能性：東急リアル・エステート投資法人の「シグマ八丁堀ビル」（東京都中央区八丁堀二丁目7番1号、住所の位置から29m。名前で確認できず関係は入れていない）出典 https://www.tokyu-reit.co.jp/ir/detail?id=188&file=pdf"
   },
   "way/686375012": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "扇家ビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "扇家",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011502001126",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社扇家・法人番号4011502001126）の本店が同じ町（北区西ケ原１丁目６３番１２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ],
    "memo": "対応する可能性：ユナイテッド・アーバン投資法人の「Madeleine駒込」（東京都北区西ヶ原一丁目49番3号、住所の位置から37m。名前で確認できず関係は入れていない）出典 https://www.united-reit.co.jp/file/news-20b68c0222f47f6f569b44999c9541b6166ea429.pdf"
   },
   "way/129619919": {
@@ -121693,10 +121797,17 @@
    "memo": "対応する可能性：平和不動産リート投資法人の「DJR 北新宿」（東京都新宿区北新宿一丁目29番10号、住所の位置から10m。名前で確認できず関係は入れていない）出典 https://www.heiwa-re.co.jp/file/press_1179729725080_pdf0.pdf"
   },
   "way/468324380": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "石倉ビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "石倉不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010001036663",
+     "note": "未確認：ビル名と同じ名前の法人（石倉不動産株式会社・法人番号7010001036663）の本店が同じ町（中央区日本橋大伝馬町２番５号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ],
    "memo": "対応する可能性：平和不動産リート投資法人の「日本橋第一ビル」（東京都中央区日本橋大伝馬町2番7号、住所の位置から38m。名前で確認できず関係は入れていない）出典 https://www.heiwa-re.co.jp/file/press_1141715379913_pdf0.pdf"
   },
   "way/216556505": {
@@ -121836,10 +121947,17 @@
    ]
   },
   "way/288015024": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "中島第二ビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "中島不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6011302006760",
+     "note": "未確認：ビル名と同じ名前の法人（中島不動産有限会社・法人番号6011302006760）の本店が同じ町（杉並区荻窪５丁目２７番６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ],
    "memo": "対応する可能性：大和証券オフィス投資法人の「荻窪TMビル 新宿ウエストビル」（東京都杉並区荻窪五丁目26番13号東京都新宿区西新宿八丁目2番5号、住所の位置から23m。名前で確認できず関係は入れていない）出典 https://www.daiwa-office.co.jp/file/news-tmp-hZsbZ.pdf"
   },
   "way/475429655": {
@@ -130564,7 +130682,7 @@
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 東急建設の実績「もとまちユニオン本店」（https://www.tokyu-cnst.co.jp/works/371.html）。施工:東急建設 発注:京浜急行電鉄。"
   },
   "way/287963203": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "町田センタービル",
    "relations": [
@@ -130591,6 +130709,12 @@
      "company": "アール・アイ・エー",
      "source_url": "https://www.tokyu-cnst.co.jp/works/1.html",
      "note": "設計／町田センタービル／竣工東京都／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:アール・アイ・エー"
+    },
+    {
+     "role": "owner",
+     "company": "町田センタービル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5012301003023",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社町田センタービル・法人番号5012301003023）の本店が同じ町（町田市原町田６丁目８番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ]
   },
@@ -183637,11 +183761,17 @@
    "checked_at": "2026-11-27",
    "unknown": [
     "general_contractor",
-    "developer",
-    "owner"
+    "developer"
    ],
    "name": "新宿高野ビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "新宿高野",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7011101012380",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社新宿高野・法人番号7011101012380）の本店が同じ町（新宿区新宿３丁目２６番１１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ],
    "memo": [
     "新宿高野ビル 施工"
    ]
@@ -266391,7 +266521,7 @@
    ]
   },
   "way/93185604": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "野村ビル",
    "relations": [
@@ -266406,6 +266536,12 @@
      "company": "東急リロケーション",
      "source_url": "https://www.tokyu-cnst.co.jp/works/46.html",
      "note": "未確認・施設名の地点の位置の建物／建築主（発注者）／東急ステイ渋谷新南口／竣工2003年／新築（ページに工事種別の明記なし）／設計:種田建築研究所プラス1設計室／地図の名前付き地点（施設名）と一致し、その位置の建物"
+    },
+    {
+     "role": "owner",
+     "company": "野村不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8011002009582",
+     "note": "未確認：ビル名と同じ名前の法人（野村不動産有限会社・法人番号8011002009582）の本店が同じ町（渋谷区渋谷３丁目２６番１７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ]
   },
@@ -296803,7 +296939,7 @@
    ]
   },
   "way/146179385": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "金松堂ビル",
    "relations": [
@@ -296818,6 +296954,12 @@
      "company": "東京放送",
      "source_url": "https://www.obayashi.co.jp/works/detail/work_1071.html",
      "note": "未確認・施設名の地点の位置の建物／建築主（発注者）／赤坂サカス／竣工2008／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:久米設計／Yahoo!の地域検索で「カラオケ館 赤坂サカス前店」（東京都港区赤坂3-15-7）と一致し、その位置の建物"
+    },
+    {
+     "role": "owner",
+     "company": "合資会社金松堂",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5010403000541",
+     "note": "未確認：ビル名と同じ名前の法人（合資会社金松堂・法人番号5010403000541）の本店が同じ町（港区赤坂５丁目１番３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ]
   },
@@ -340240,7 +340382,7 @@
    ]
   },
   "way/653013165": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "中野駅前ビル",
    "relations": [
@@ -340249,6 +340391,12 @@
      "company": "住友不動産",
      "source_url": "https://office.sumitomo-rd.co.jp/building/detail/nakano/nakanoekimae",
      "note": "未確認・名前の一部一致／建築主（発注者）／住友不動産中野駅前ビル／竣工2024/02／新築（ページに工事種別の明記なし）／規模:地上20階、地下2階／階数が合わない（実績20階・地図6階）"
+    },
+    {
+     "role": "owner",
+     "company": "中野駅前ビル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5011201003918",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社中野駅前ビル・法人番号5011201003918）の本店が同じ町（中野区中野５丁目６３番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ]
   },
@@ -340370,7 +340518,7 @@
    ]
   },
   "way/144483567": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "九段ビル",
    "relations": [
@@ -340379,6 +340527,12 @@
      "company": "住友不動産",
      "source_url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/kudan",
      "note": "未確認・名前の一部一致／建築主（発注者）／住友不動産九段ビル／竣工2006/06／新築（ページに工事種別の明記なし）／規模:地上15階、地下1階／階数が合わない（実績15階・地図10階）"
+    },
+    {
+     "role": "owner",
+     "company": "九段不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8011101085797",
+     "note": "未確認：ビル名と同じ名前の法人（九段不動産株式会社・法人番号8011101085797）の本店が同じ町（千代田区九段南４丁目７番２２－４０４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ]
   },
@@ -340409,7 +340563,7 @@
    ]
   },
   "way/155260771": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "西新宿ビル",
    "relations": [
@@ -340418,6 +340572,12 @@
      "company": "住友不動産",
      "source_url": "https://office.sumitomo-rd.co.jp/building/detail/shinjyuku/nishishinjuku",
      "note": "建築主（発注者）／住友不動産西新宿ビル／竣工2009/04／新築（ページに工事種別の明記なし）／規模:地上33階、地下2階"
+    },
+    {
+     "role": "owner",
+     "company": "西新宿",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011102009619",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社西新宿・法人番号4011102009619）の本店が同じ町（新宿区西新宿１丁目１５番４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ]
   },
@@ -361955,10 +362115,17 @@
    ]
   },
   "way/149582564": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "新宿高野第2ビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "新宿高野",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7011101012380",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社新宿高野・法人番号7011101012380）の本店が同じ町（新宿区新宿３丁目２６番１１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ],
    "memo": "対応する可能性：日本プライムリアルティ投資法人の「新宿三丁目イーストビル」（東京都新宿区新宿三丁目、住所の位置から10m。名前で確認できず関係は入れていない）出典 https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf"
   },
   "way/1245757416": {
@@ -449341,11 +449508,17 @@
   "way/134192210": {
    "checked_at": "2026-11-27",
    "unknown": [
-    "owner",
     "general_contractor"
    ],
    "name": "寺田ビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "寺田",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010401018922",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社寺田・法人番号7010401018922）の本店が同じ町（港区芝公園２丁目３番３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ],
    "memo": "芝公園2-3-3、1990年竣工・8階（officee.jp）。所有・施工は検索で確認できず",
    "completed_year": 1990
   },
@@ -449441,11 +449614,17 @@
   "way/151482968": {
    "checked_at": "2026-11-27",
    "unknown": [
-    "owner",
     "general_contractor"
    ],
    "name": "芝柳生ビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "芝柳生",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010402006453",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社芝柳生・法人番号9010402006453）の本店が同じ町（港区芝大門２丁目１２番３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ],
    "memo": "検索で施工・所有・竣工を確認できず"
   },
   "way/151482976": {
@@ -450079,7 +450258,14 @@
     "general_contractor"
    ],
    "name": "新橋第一ビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "新橋建物合同会社",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8010403024273",
+     "note": "未確認：ビル名と同じ名前の法人（新橋建物合同会社・法人番号8010403024273）の本店が同じ町（港区新橋１丁目４－４ＦＡＤ１５ビル）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ],
    "memo": "新橋6-9-2、1987年竣工（TCC2）。施工は検索で確認できず",
    "completed_year": 1987
   },
@@ -450774,6 +450960,12 @@
      "company": "日本プレスセンター",
      "source_url": "https://bb-building.net/tokyo/deta/184.html",
      "note": "建築主 日本プレスセンター。日本プレスセンタービル（1976年・11階）bb-building。照合:名前一致・33m"
+    },
+    {
+     "role": "owner",
+     "company": "日本プレスセンター",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010001033674",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社日本プレスセンター・法人番号1010001033674）の本店が同じ町（千代田区内幸町２丁目２番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ],
    "completed_year": 1976
@@ -451392,11 +451584,17 @@
   "way/887445117": {
    "checked_at": "2026-11-27",
    "unknown": [
-    "general_contractor",
-    "owner"
+    "general_contractor"
    ],
    "name": "ヴィア・パルコビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ヴィア・パルコ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5010402024954",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社ヴィア・パルコ・法人番号5010402024954）の本店が同じ町（港区東新橋２丁目９番４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ],
    "memo": "東新橋2-9-4、2003〜2004年竣工・地上9階（仲介サイト）。施工・建築主は検索で確認できず"
   },
   "way/151367213": {
@@ -453552,11 +453750,17 @@
    "checked_at": "2026-11-27",
    "unknown": [
     "general_contractor",
-    "developer",
-    "owner"
+    "developer"
    ],
    "name": "武蔵野ビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "武蔵野",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011101020824",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社武蔵野・法人番号4011101020824）の本店が同じ町（新宿区新宿２丁目１３番１０号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ],
    "memo": [
     "武蔵野ビル 新宿三丁目 施工"
    ]
@@ -453822,11 +454026,17 @@
    "checked_at": "2026-11-27",
    "unknown": [
     "general_contractor",
-    "developer",
-    "owner"
+    "developer"
    ],
    "name": "東海苑ビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東海苑",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011101013902",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社東海苑・法人番号4011101013902）の本店が同じ町（新宿区歌舞伎町１丁目６番３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ],
    "memo": [
     "東海苑ビル 歌舞伎町 施工：賃貸情報のみ"
    ]
@@ -455887,6 +456097,2944 @@
    ],
    "name": "出島交流会館",
    "relations": []
+  },
+  "way/792556332": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "東海商事ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東海商事",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7013102000579",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社東海商事・法人番号7013102000579）の本店が同じ町（羽村市小作台１丁目７番地２）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/351908098": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "サカヤビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "サカヤ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2013101000601",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社サカヤ・法人番号2013101000601）の本店が同じ町（羽村市五ノ神１丁目２番地の１）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/279553594": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "こもれびビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "こもれび",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4020001086479",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社こもれび・法人番号4020001086479）の本店が同じ町（八王子市旭町１２番１２）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/153947163": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "立川中央ビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "立川中央ビルディング",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4012801000842",
+     "note": "未確認：ビル名と同じ名前の法人（立川中央ビルディング株式会社・法人番号4012801000842）の本店が同じ町（立川市曙町１丁目２５番１２号オリンピック曙町ビル５０９号室）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/179391232": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "一清ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "一清",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6012801000147",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社一清・法人番号6012801000147）の本店が同じ町（立川市曙町１丁目１８番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/186156872": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "小杉ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "小杉",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6012801000477",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社小杉・法人番号6012801000477）の本店が同じ町（立川市曙町２丁目３４番６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/186156894": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "イノタケビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イノタケ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8012801000161",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社イノタケ・法人番号8012801000161）の本店が同じ町（立川市曙町２丁目１７番５号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/265113884": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "コアビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "コア",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8012801008733",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社コア・法人番号8012801008733）の本店が同じ町（立川市曙町２丁目３４番６号８Ｆ）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/267000468": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "内野第一ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "内野",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7013102003615",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社内野・法人番号7013102003615）の本店が同じ町（立川市曙町１丁目３７番６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/267059083": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "テクノビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "テクノ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3012801009430",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社テクノ・法人番号3012801009430）の本店が同じ町（立川市曙町２丁目１６番６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/839602906": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "壽屋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "壽屋",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7012801000492",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社壽屋・法人番号7012801000492）の本店が同じ町（立川市緑町４番地５）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/277753827": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "興進ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "興進",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8013401001087",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社興進・法人番号8013401001087）の本店が同じ町（多摩市関戸２丁目４０番地２）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/311087157": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "マサダヤビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "マサダヤ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6012301002395",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社マサダヤ・法人番号6012301002395）の本店が同じ町（町田市原町田６丁目２４番１５号ウィンディーニ１階１０２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/311087220": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "中野屋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "中野屋",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4012301001820",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社中野屋・法人番号4012301001820）の本店が同じ町（町田市原町田４丁目４番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/464463977": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ジークレフビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ジー・クレフ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8012402001261",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社ジー・クレフ・法人番号8012402001261）の本店が同じ町（府中市府中町２丁目２番地の４）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/464463955": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "フィレスビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "フィレス",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2012402002315",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社フィレス・法人番号2012402002315）の本店が同じ町（府中市府中町２丁目６番地１３）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/184213384": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "正育堂ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "正育堂",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8012701002877",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社正育堂・法人番号8012701002877）の本店が同じ町（西東京市ひばりが丘北３丁目３番１４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/293407731": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "真光書店ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "真光書店",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4012401007825",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社真光書店・法人番号4012401007825）の本店が同じ町（調布市布田１丁目３６番地８）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/380170452": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "正栄ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "正栄",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2012401012587",
+     "note": "未確認：ビル名と同じ名前の法人（正栄株式会社・法人番号2012401012587）の本店が同じ町（三鷹市下連雀３丁目２７番１３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/389526151": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "KSビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ＫＳ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4012401038696",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社ＫＳ・法人番号4012401038696）の本店が同じ町（武蔵野市吉祥寺本町１丁目２０番１３号ウェルビーズ吉祥寺１階ＣｏＢＲＥＷ内）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/161009260": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "スターテングビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "スターテング",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8011301024811",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社スターテング・法人番号8011301024811）の本店が同じ町（杉並区桃井４丁目４番４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/123570042": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "メイショウビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "メイショウ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011301007035",
+     "note": "未確認：ビル名と同じ名前の法人（メイショウ株式会社・法人番号4011301007035）の本店が同じ町（杉並区桃井１丁目３番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/123569668": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ヤマキ産業ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ヤマキ産業",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011301007217",
+     "note": "未確認：ビル名と同じ名前の法人（ヤマキ産業株式会社・法人番号4011301007217）の本店が同じ町（杉並区上荻１丁目２５番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/135416330": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "喜屋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "喜屋",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9011302009752",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社喜屋・法人番号9011302009752）の本店が同じ町（杉並区上荻１丁目１６番１６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/142269453": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ユアビル1",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユア",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9011301007286",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社ユア・法人番号9011301007286）の本店が同じ町（杉並区上荻１丁目１６番１６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/288015019": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "中島第一ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "中島不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6011302006760",
+     "note": "未確認：ビル名と同じ名前の法人（中島不動産有限会社・法人番号6011302006760）の本店が同じ町（杉並区荻窪５丁目２７番６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/288015020": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "増田ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "増田",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9011301006627",
+     "note": "未確認：ビル名と同じ名前の法人（増田株式会社・法人番号9011301006627）の本店が同じ町（杉並区荻窪５丁目２６番１０号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/307559331": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "東洋時計ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東洋時計",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5011301004972",
+     "note": "未確認：ビル名と同じ名前の法人（東洋時計株式会社・法人番号5011301004972）の本店が同じ町（杉並区荻窪４丁目３２番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/307658382": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "共栄ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "共栄興産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6430001052834",
+     "note": "未確認：ビル名と同じ名前の法人（共栄興産株式会社・法人番号6430001052834）の本店が同じ町（杉並区上荻１丁目１３番１０号共栄ビル）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/690602458": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "浅賀ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "浅賀",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3011301000239",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社浅賀・法人番号3011301000239）の本店が同じ町（杉並区上荻２丁目３１番１７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/310926325": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "三津元ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三津元",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8010901011707",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社三津元・法人番号8010901011707）の本店が同じ町（世田谷区桜上水４丁目１５番１６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/146695941": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "大橋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "合資会社大橋",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9011203000026",
+     "note": "未確認：ビル名と同じ名前の法人（合資会社大橋・法人番号9011203000026）の本店が同じ町（中野区中野３丁目３４番３１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/146695947": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ニュークリアビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ニュークリアビル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2011201004299",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社ニュークリアビル・法人番号2011201004299）の本店が同じ町（中野区中野３丁目３６番１５号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/133341222": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "佐藤ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "佐藤",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1011002005051",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社佐藤・法人番号1011002005051）の本店が同じ町（渋谷区上原２丁目３０番５号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/137626270": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "大河原ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大河原",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7011101003784",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社大河原・法人番号7011101003784）の本店が同じ町（新宿区歌舞伎町１丁目１５番１２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/155260766": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "新銘ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "新銘",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8011101009161",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社新銘・法人番号8011101009161）の本店が同じ町（新宿区西新宿７丁目７番３３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/155278801": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "西新宿752ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "西新宿",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011102009619",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社西新宿・法人番号4011102009619）の本店が同じ町（新宿区西新宿１丁目１５番４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/157671434": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "西新宿ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "西新宿",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011102009619",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社西新宿・法人番号4011102009619）の本店が同じ町（新宿区西新宿１丁目１５番４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/158466152": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "YSビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "Ｙｓ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8011101087091",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社Ｙｓ・法人番号8011101087091）の本店が同じ町（新宿区西新宿６丁目１５番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/170267860": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "日銀物産ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "日銀物産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5011101015757",
+     "note": "未確認：ビル名と同じ名前の法人（日銀物産株式会社・法人番号5011101015757）の本店が同じ町（新宿区新宿３丁目２１番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/230621405": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "STビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ＳＴ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7011101107569",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社ＳＴ・法人番号7011101107569）の本店が同じ町（新宿区西新宿８丁目１５番１６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/362065422": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "山本ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "合同会社山本",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1011103017986",
+     "note": "未確認：ビル名と同じ名前の法人（合同会社山本・法人番号1011103017986）の本店が同じ町（新宿区西新宿３丁目３番１３号西新宿水間ビル２Ｆ）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/138522523": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "中島第二ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "中島建物",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5011001016715",
+     "note": "未確認：ビル名と同じ名前の法人（中島建物株式会社・法人番号5011001016715）の本店が同じ町（渋谷区代々木２丁目６番地）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/144093548": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "今佐ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "今佐",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5011101002160",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社今佐・法人番号5011101002160）の本店が同じ町（新宿区西新宿１丁目１３番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/157656388": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "三丸ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三丸",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011101008126",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社三丸・法人番号4011101008126）の本店が同じ町（新宿区西新宿１丁目１９番１０号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/157656391": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "山本ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "合同会社山本",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1011103017986",
+     "note": "未確認：ビル名と同じ名前の法人（合同会社山本・法人番号1011103017986）の本店が同じ町（新宿区西新宿３丁目３番１３号西新宿水間ビル２Ｆ）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/157656405": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "セイコービル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "セイコー",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6011102007083",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社セイコー・法人番号6011102007083）の本店が同じ町（新宿区西新宿１丁目１５番４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/164420143": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "タキカワビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "タキカワ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011102016755",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社タキカワ・法人番号4011102016755）の本店が同じ町（新宿区西新宿５丁目２５番６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/129061808": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "江島屋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "江島屋",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2011002002072",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社江島屋・法人番号2011002002072）の本店が同じ町（渋谷区宇田川町２５番１１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/136587721": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "岩崎ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "岩崎興産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8011001002761",
+     "note": "未確認：ビル名と同じ名前の法人（岩崎興産株式会社・法人番号8011001002761）の本店が同じ町（渋谷区道玄坂２丁目６番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/136587775": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "藤山恒産第一ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "藤山恒産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5011001020667",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社藤山恒産・法人番号5011001020667）の本店が同じ町（渋谷区道玄坂２丁目６番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/136587837": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "世界堂ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "世界堂",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5011001012301",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社世界堂・法人番号5011001012301）の本店が同じ町（渋谷区道玄坂２丁目１０番１０号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/136609033": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "道玄坂センタービル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "道玄坂センタービル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3011001015322",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社道玄坂センタービル・法人番号3011001015322）の本店が同じ町（渋谷区道玄坂２丁目２９番８号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/136691344": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "センタービル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "センター建物",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6011002011656",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社センター建物・法人番号6011002011656）の本店が同じ町（渋谷区宇田川町２５番５号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/136691379": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "センター244ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "センター建物",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6011002011656",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社センター建物・法人番号6011002011656）の本店が同じ町（渋谷区宇田川町２５番５号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/136691383": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "渋谷ブラザービル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "渋谷ブラザービル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8011002006290",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社渋谷ブラザービル・法人番号8011002006290）の本店が同じ町（渋谷区宇田川町１７番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/136730007": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "サンクスビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "サンクス",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011001101212",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社サンクス・法人番号4011001101212）の本店が同じ町（渋谷区神南１丁目８番１０－４０３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/138576874": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "丸栄ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "丸栄",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7011002015292",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社丸栄・法人番号7011002015292）の本店が同じ町（渋谷区神南１丁目９番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/138594024": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "KIビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "Ｋｉ合同会社",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5011003019708",
+     "note": "未確認：ビル名と同じ名前の法人（Ｋｉ合同会社・法人番号5011003019708）の本店が同じ町（渋谷区渋谷２丁目１９－１５宮益坂ビルディング６０９）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/671085515": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "玉久ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "玉久",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9011002007412",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社玉久・法人番号9011002007412）の本店が同じ町（渋谷区道玄坂２丁目３０番４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/1528064917": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "トツネビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "トツネ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9011002008559",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社トツネ・法人番号9011002008559）の本店が同じ町（渋谷区宇田川町３７番１８号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/140507721": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "二宮ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "二宮",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6011001017349",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社二宮・法人番号6011001017349）の本店が同じ町（渋谷区桜丘町１８番４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/126868424": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "赤羽商事ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "赤羽商事",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9011501000157",
+     "note": "未確認：ビル名と同じ名前の法人（赤羽商事株式会社・法人番号9011501000157）の本店が同じ町（北区赤羽１丁目８番４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/221614003": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "丸久ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "丸久",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6011501004433",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社丸久・法人番号6011501004433）の本店が同じ町（北区赤羽１丁目５番４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/247993205": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "かのやビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "かのや",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7011501001033",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社かのや・法人番号7011501001033）の本店が同じ町（北区赤羽２丁目１２番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/758992234": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ノイリビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ノイリ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9011502004594",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社ノイリ・法人番号9011502004594）の本店が同じ町（北区赤羽西１丁目１７番８号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/250532828": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ブラックストンビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ブラックストン",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8011502005255",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社ブラックストン・法人番号8011502005255）の本店が同じ町（北区上十条１丁目１４番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/99289018": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "東池ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東池建物",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8013302012976",
+     "note": "未確認：ビル名と同じ名前の法人（東池建物有限会社・法人番号8013302012976）の本店が同じ町（豊島区東池袋１丁目２番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/165165429": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "真下ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "真下",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5013301011651",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社真下・法人番号5013301011651）の本店が同じ町（豊島区東池袋１丁目１５番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/182534375": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "菊邑 91 ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "菊邑",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5013302002625",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社菊邑・法人番号5013302002625）の本店が同じ町（豊島区東池袋１丁目４１番６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/214001982": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "メロス学園ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "メロス学園",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8013301011780",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社メロス学園・法人番号8013301011780）の本店が同じ町（豊島区東池袋２丁目４５番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/293744722": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "KYビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ＫＹ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7013301033685",
+     "note": "未確認：ビル名と同じ名前の法人（ＫＹ株式会社・法人番号7013301033685）の本店が同じ町（豊島区東池袋１丁目４４番１０－９０２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/553713552": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "富士ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "富士",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2013301010508",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社富士・法人番号2013301010508）の本店が同じ町（豊島区南池袋１丁目２３番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/102645261": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "稲門ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "稲門",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9011101014276",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社稲門・法人番号9011101014276）の本店が同じ町（新宿区高田馬場２丁目１８番１１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/155278547": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "サンフラワービル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "サンフラワー",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8011101008072",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社サンフラワー・法人番号8011101008072）の本店が同じ町（新宿区高田馬場１丁目３３番１４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/155279521": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "花川ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "花川",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7011101017470",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社花川・法人番号7011101017470）の本店が同じ町（新宿区高田馬場４丁目８番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/155571657": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "島幸ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "島幸",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9013302014014",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社島幸・法人番号9013302014014）の本店が同じ町（豊島区目白３丁目４番１２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/170268256": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ＦＳビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "合同会社ＦＳ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8011103007898",
+     "note": "未確認：ビル名と同じ名前の法人（合同会社ＦＳ・法人番号8011103007898）の本店が同じ町（新宿区新宿２丁目１２番１３号新宿アントレサロンビル２階）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/186839831": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "三朝庵ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三朝庵",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3011102005486",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社三朝庵・法人番号3011102005486）の本店が同じ町（新宿区馬場下町６２番地）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/96373164": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "秋月ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "秋月ビル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010401013797",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社秋月ビル・法人番号9010401013797）の本店が同じ町（港区北青山３丁目１２番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/138589830": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "名取ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "名取不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5011001016863",
+     "note": "未確認：ビル名と同じ名前の法人（名取不動産株式会社・法人番号5011001016863）の本店が同じ町（渋谷区渋谷２丁目２２番８号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/138589844": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "タキザワビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "タキザワ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2011001013599",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社タキザワ・法人番号2011001013599）の本店が同じ町（渋谷区渋谷２丁目２２番１０号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/138594126": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "渋谷111ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "渋谷地所",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9011001054967",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社渋谷地所・法人番号9011001054967）の本店が同じ町（渋谷区渋谷１丁目１３番８号サカエビル３０１号－Ｂ）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/139228639": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "はる木ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "はる木",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010401024486",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社はる木・法人番号3010401024486）の本店が同じ町（港区北青山３丁目５番１７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/139400517": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "エイジービル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "エイジービル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010401004031",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社エイジービル・法人番号6010401004031）の本店が同じ町（港区南青山３丁目１８番１７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/139486843": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "AY building",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ＡＹ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010401196878",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社ＡＹ・法人番号4010401196878）の本店が同じ町（港区北青山１丁目３－３三橋ビル３階）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/139717503": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "塩田ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "塩田ビル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010401076616",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社塩田ビル・法人番号6010401076616）の本店が同じ町（港区南青山５丁目１０番１９号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/139855865": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "川越屋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "川越屋",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010402003646",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社川越屋・法人番号3010402003646）の本店が同じ町（港区西麻布２丁目１３番１１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/139855918": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "早野ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "早野ビル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010401024421",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社早野ビル・法人番号2010401024421）の本店が同じ町（港区西麻布２丁目１３番１２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/140008976": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "アイサワビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "アイサワ興産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5020001066546",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社アイサワ興産・法人番号5020001066546）の本店が同じ町（港区南青山５丁目９番１２号－６０３）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/140116564": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "南青山3ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "合同会社南青山",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010403015129",
+     "note": "未確認：ビル名と同じ名前の法人（合同会社南青山・法人番号3010403015129）の本店が同じ町（港区南青山２丁目２２番２号ＮＯＢＵビル２Ｆ）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/140349514": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "南青山426ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "合同会社南青山",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010403015129",
+     "note": "未確認：ビル名と同じ名前の法人（合同会社南青山・法人番号3010403015129）の本店が同じ町（港区南青山２丁目２２番２号ＮＯＢＵビル２Ｆ）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/146584208": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "川上ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "川上",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2020001149477",
+     "note": "未確認：ビル名と同じ名前の法人（川上株式会社・法人番号2020001149477）の本店が同じ町（港区南青山７丁目１番５－４１０号アンドカーム南青山）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/142664188": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "いとうビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "いとう",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3011002009810",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社いとう・法人番号3011002009810）の本店が同じ町（渋谷区恵比寿４丁目６番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/259860066": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "中田ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "中田",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5011001016797",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社中田・法人番号5011001016797）の本店が同じ町（渋谷区恵比寿西２丁目６番６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/623681572": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "魚竹ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "魚竹",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011002021608",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社魚竹・法人番号4011002021608）の本店が同じ町（渋谷区東２丁目２４番６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/187654845": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "高木ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "高木",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010701005773",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社高木・法人番号2010701005773）の本店が同じ町（品川区上大崎２丁目１５番１４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/172293177": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "旺栄ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "旺栄",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3011501000765",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社旺栄・法人番号3011501000765）の本店が同じ町（北区王子本町１丁目４番１３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/527274526": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "大貫ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大貫",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3011501000831",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社大貫・法人番号3011501000831）の本店が同じ町（北区王子１丁目１９番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/653310090": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "北法ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "北・法",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3011502015102",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社北・法・法人番号3011502015102）の本店が同じ町（北区王子本町１丁目１８番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/176152568": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "十一屋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "十一屋",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3013301005498",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社十一屋・法人番号3013301005498）の本店が同じ町（豊島区巣鴨１丁目１８番１１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/176200630": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "桃花源ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "桃花源",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4013301008434",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社桃花源・法人番号4013301008434）の本店が同じ町（豊島区巣鴨３丁目２８番９号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/176200643": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "プリマービル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "プリマー",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3013302010035",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社プリマー・法人番号3013302010035）の本店が同じ町（豊島区巣鴨３丁目２８番８号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/176206098": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "クリエイトビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "クリエイト",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1013302012173",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社クリエイト・法人番号1013302012173）の本店が同じ町（豊島区巣鴨２丁目４番１３号日東ビル）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/176418622": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "冠城園ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "冠城園",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1013301002489",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社冠城園・法人番号1013301002489）の本店が同じ町（豊島区巣鴨１丁目１２番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/176484934": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "永信ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "永信",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6013301001354",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社永信・法人番号6013301001354）の本店が同じ町（豊島区北大塚１丁目１９番１２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/176627073": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ラウンドブリッジビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ラウンドブリッジ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8013302010690",
+     "note": "未確認：ビル名と同じ名前の法人（ラウンドブリッジ有限会社・法人番号8013302010690）の本店が同じ町（豊島区駒込４丁目２番３５号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/177659971": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "アルカディア篠ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "合同会社アルカディア篠",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1013303004095",
+     "note": "未確認：ビル名と同じ名前の法人（合同会社アルカディア篠・法人番号1013303004095）の本店が同じ町（豊島区巣鴨３丁目３１番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/1354916572": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "子野ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "子野",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010601055378",
+     "note": "未確認：ビル名と同じ名前の法人（子野株式会社・法人番号6010601055378）の本店が同じ町（豊島区巣鴨１丁目１７番３号子野ビル）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/181774716": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "桐山ビル新館",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "桐山",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010001144607",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社桐山・法人番号7010001144607）の本店が同じ町（文京区小石川４丁目１６番１３－１７０４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/400387524": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "桐山ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "桐山",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010001144607",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社桐山・法人番号7010001144607）の本店が同じ町（文京区小石川４丁目１６番１３－１７０４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/145230911": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "名倉ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "名倉",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010002013109",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社名倉・法人番号7010002013109）の本店が同じ町（千代田区平河町１丁目９番３号名倉ビル）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/145233402": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ふじビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ふじ不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010002013983",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社ふじ不動産・法人番号7010002013983）の本店が同じ町（千代田区平河町２丁目１２番４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/145661209": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "サカタニビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "サカタニ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5010402005467",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社サカタニ・法人番号5010402005467）の本店が同じ町（港区赤坂３丁目９番４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/157403182": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "三宅ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三宅",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5011101098455",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社三宅・法人番号5011101098455）の本店が同じ町（新宿区四谷３丁目１３番地ＳＥＡＢＩＲＤビル２階）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/157403209": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "有明家ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "有明家",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4011101001254",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社有明家・法人番号4011101001254）の本店が同じ町（新宿区四谷１丁目９番地）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/157403254": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "伊藤ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "伊藤ビル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5011102001153",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社伊藤ビル・法人番号5011102001153）の本店が同じ町（新宿区四谷１丁目２番地）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/148435297": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "白亜ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "白亜",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010401023968",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社白亜・法人番号2010401023968）の本店が同じ町（港区赤坂２丁目４番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/161724933": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "エルサビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "エルサ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010402002562",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社エルサ・法人番号6010402002562）の本店が同じ町（港区六本木３丁目１３番１２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/161725064": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ユア六本木ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユア六本木",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010402013331",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社ユア六本木・法人番号3010402013331）の本店が同じ町（港区六本木３丁目１４番９号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/218873565": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "深尾ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "深尾興産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010401025853",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社深尾興産・法人番号6010401025853）の本店が同じ町（港区麻布十番１丁目４番５号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/1050920518": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "一点張ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "一点張",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010402001404",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社一点張・法人番号1010402001404）の本店が同じ町（港区赤坂３丁目７番９号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/120944750": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "大坂家ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大坂家",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010401005778",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社大坂家・法人番号9010401005778）の本店が同じ町（港区三田３丁目１番９号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/137539222": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "サダカタビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "サダカタ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8010402029505",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社サダカタ・法人番号8010402029505）の本店が同じ町（港区芝５丁目１３番１３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/172281507": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "高輪第一ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "合同会社高輪建物",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010403026793",
+     "note": "未確認：ビル名と同じ名前の法人（合同会社高輪建物・法人番号4010403026793）の本店が同じ町（港区高輪３丁目１４番２７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/187644048": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "トキワビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "トキワ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010701007103",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社トキワ・法人番号9010701007103）の本店が同じ町（品川区大崎３丁目６番４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/208497091": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "福島屋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "福島屋",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010802017721",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社福島屋・法人番号7010802017721）の本店が同じ町（大田区山王２丁目５番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/1254335282": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "守央ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "守央",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010801011905",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社守央・法人番号9010801011905）の本店が同じ町（大田区大森北１丁目８番１４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/174315901": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "クミアイ化学工業ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "クミアイ化学工業",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010501016022",
+     "note": "未確認：ビル名と同じ名前の法人（クミアイ化学工業株式会社・法人番号1010501016022）の本店が同じ町（台東区池之端１丁目４番２６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/150601418": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "倉田ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "倉田",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010001014963",
+     "note": "未確認：ビル名と同じ名前の法人（倉田株式会社・法人番号1010001014963）の本店が同じ町（千代田区神田神保町１丁目１番地）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/150609455": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "須田ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "須田ビル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010001020160",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社須田ビル・法人番号1010001020160）の本店が同じ町（千代田区神田小川町３丁目１番地５）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/170407872": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "南江堂ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "南江堂",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010001005687",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社南江堂・法人番号4010001005687）の本店が同じ町（文京区本郷３丁目４２番６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/170598604": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "医学書院ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "医学書院",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010001000561",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社医学書院・法人番号7010001000561）の本店が同じ町（文京区本郷１丁目２８番２３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/171941866": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ショウエイビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ショウエイ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010001105363",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社ショウエイ・法人番号4010001105363）の本店が同じ町（文京区本郷３丁目２３番１４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/172028766": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "桝水ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "桝水",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8010001007300",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社桝水・法人番号8010001007300）の本店が同じ町（文京区本郷２丁目２５番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/176091064": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ネクストビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ネクスト",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010001112253",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社ネクスト・法人番号3010001112253）の本店が同じ町（文京区本郷１丁目３５番１１号文京ＹＦビル８階）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/190730274": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "小宮ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "小宮",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010001002843",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社小宮・法人番号2010001002843）の本店が同じ町（文京区湯島１丁目１２番４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/231665109": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "東酒類ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東酒類",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010001009151",
+     "note": "未確認：ビル名と同じ名前の法人（東酒類株式会社・法人番号4010001009151）の本店が同じ町（千代田区神田淡路町２丁目９番地の１１）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/231665496": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "二引ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "二引",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010001025864",
+     "note": "未確認：ビル名と同じ名前の法人（二引株式会社・法人番号7010001025864）の本店が同じ町（千代田区神田淡路町１丁目５番地）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/274202744": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "かねやすビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "かねやす",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010002001596",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社かねやす・法人番号2010002001596）の本店が同じ町（文京区本郷２丁目４０番１１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/532956164": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "二木ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "二木",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010002004529",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社二木・法人番号7010002004529）の本店が同じ町（文京区本郷６丁目６番３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/572846213": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ユニテビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユニテ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010001031613",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社ユニテ・法人番号9010001031613）の本店が同じ町（文京区本郷２丁目１４番１４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/231540784": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "村田ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "村田興産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010001030512",
+     "note": "未確認：ビル名と同じ名前の法人（村田興産株式会社・法人番号4010001030512）の本店が同じ町（千代田区内神田３丁目２０番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/231540866": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "南特許ビルヂング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "南特許ビルヂング",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8010001120953",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社南特許ビルヂング・法人番号8010001120953）の本店が同じ町（千代田区内神田１丁目６番３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/1304284684": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ATS BLDG.",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ＡＴＳ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010001076585",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社ＡＴＳ・法人番号7010001076585）の本店が同じ町（千代田区内神田１丁目２番８号楠本第２ビル４階）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/1305090181": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "楠本ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "楠本",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010001015050",
+     "note": "未確認：ビル名と同じ名前の法人（楠本株式会社・法人番号4010001015050）の本店が同じ町（千代田区内神田１丁目１１番１３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/134192203": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "三和ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三和",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010401072114",
+     "note": "未確認：ビル名と同じ名前の法人（三和株式会社・法人番号3010401072114）の本店が同じ町（港区芝大門２丁目９番１８号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/145660815": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "柏屋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "柏屋",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010401006783",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社柏屋・法人番号1010401006783）の本店が同じ町（港区西新橋１丁目６番１３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/148693427": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "双葉ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "双葉地所",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010401096153",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社双葉地所・法人番号4010401096153）の本店が同じ町（港区虎ノ門５丁目１２番８号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/148784256": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "森谷ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "森谷不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010401029655",
+     "note": "未確認：ビル名と同じ名前の法人（森谷不動産株式会社・法人番号7010401029655）の本店が同じ町（港区虎ノ門１丁目１１番５号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/149380569": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "トミタビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "トミタ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8010001052494",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社トミタ・法人番号8010001052494）の本店が同じ町（中央区銀座８丁目３番１０号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/149712253": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "愛宕小西ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "愛宕小西",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010401001592",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社愛宕小西・法人番号3010401001592）の本店が同じ町（港区愛宕１丁目６番８号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/150885060": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "白井ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "白井",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010402006831",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社白井・法人番号2010402006831）の本店が同じ町（港区西新橋１丁目１２番６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/150885142": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "河野ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "河野ビル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8010401007412",
+     "note": "未確認：ビル名と同じ名前の法人（河野ビル株式会社・法人番号8010401007412）の本店が同じ町（港区西新橋１丁目２３番９号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/150885204": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "一景ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "一景",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010401002949",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社一景・法人番号9010401002949）の本店が同じ町（港区西新橋１丁目１２番１０号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/151312167": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "東新ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東新不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010401081976",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社東新不動産・法人番号9010401081976）の本店が同じ町（港区西新橋１丁目１６番１２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/119909755": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "サンシャイン5ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "サンシャイン",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010401011340",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社サンシャイン・法人番号7010401011340）の本店が同じ町（港区芝５丁目３１番１０号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/174248515": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "古市ビル3",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "古市ビルディング",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010501035897",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社古市ビルディング・法人番号1010501035897）の本店が同じ町（台東区松が谷４丁目２４番１０号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/175058757": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "光和ビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "光和",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010501008257",
+     "note": "未確認：ビル名と同じ名前の法人（光和株式会社・法人番号3010501008257）の本店が同じ町（台東区東上野３丁目３９番１０号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/175363112": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "浅間ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "浅間興産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010502000039",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社浅間興産・法人番号4010502000039）の本店が同じ町（台東区上野７丁目１５番７０号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/175407649": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "タツミビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "タツミ不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010501007815",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社タツミ不動産・法人番号9010501007815）の本店が同じ町（台東区上野４丁目１０番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/229411886": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "三栄ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三栄地所",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010502004462",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社三栄地所・法人番号2010502004462）の本店が同じ町（台東区東上野５丁目５番２１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/231210568": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "上野第2ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "上野不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010501010108",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社上野不動産・法人番号1010501010108）の本店が同じ町（台東区東上野１丁目１５番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/87148126": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "MYビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ｍｙ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010001235690",
+     "note": "未確認：ビル名と同じ名前の法人（ｍｙ株式会社・法人番号2010001235690）の本店が同じ町（千代田区外神田４丁目１４番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/88982664": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "丸和ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "丸和ビル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010001137495",
+     "note": "未確認：ビル名と同じ名前の法人（丸和ビル株式会社・法人番号6010001137495）の本店が同じ町（千代田区外神田１丁目８番６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/88982669": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "イサミヤ第三ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イサミヤ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010001010902",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社イサミヤ・法人番号4010001010902）の本店が同じ町（千代田区外神田３丁目８番５号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/88984268": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "イサミヤ第8ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イサミヤ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010001010902",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社イサミヤ・法人番号4010001010902）の本店が同じ町（千代田区外神田３丁目８番５号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/89023080": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "山本無線ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "山本無線",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010001031124",
+     "note": "未確認：ビル名と同じ名前の法人（山本無線株式会社・法人番号2010001031124）の本店が同じ町（千代田区外神田１丁目１４番２号ラジオセンター）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/89182746": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "松孝商事ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "松孝商事",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010001029327",
+     "note": "未確認：ビル名と同じ名前の法人（松孝商事株式会社・法人番号9010001029327）の本店が同じ町（千代田区外神田４丁目５番８号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/89183346": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "石川興産ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "石川興産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010001010662",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社石川興産・法人番号4010001010662）の本店が同じ町（千代田区外神田４丁目７番５号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/89183805": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "フェニックスビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "フェニックス",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010001108441",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社フェニックス・法人番号3010001108441）の本店が同じ町（千代田区外神田５丁目６番１０号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/143144107": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "川初ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "川初",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010002008785",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社川初・法人番号7010002008785）の本店が同じ町（千代田区神田佐久間町１丁目１５番地）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/160438996": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "大東ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大東ビルディング",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010001021517",
+     "note": "未確認：ビル名と同じ名前の法人（大東ビルディング株式会社・法人番号7010001021517）の本店が同じ町（千代田区神田練塀町３番地）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/160439144": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "西川パーキングビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "西川パーキングビル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010002013131",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社西川パーキングビル・法人番号9010002013131）の本店が同じ町（千代田区神田和泉町１番地）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/160439159": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "永井第一ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "合同会社永井不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010003004355",
+     "note": "未確認：ビル名と同じ名前の法人（合同会社永井不動産・法人番号6010003004355）の本店が同じ町（千代田区外神田２丁目１５番８号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/161968135": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "モリタビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "モリタ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5290802006533",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社モリタ・法人番号5290802006533）の本店が同じ町（台東区上野桜木２丁目１８番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/170415749": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ツナシマ第1ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ツナシマ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8010001004958",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社ツナシマ・法人番号8010001004958）の本店が同じ町（文京区湯島２丁目２６番８号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/170461477": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "金子ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "金子建物",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010002018589",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社金子建物・法人番号4010002018589）の本店が同じ町（台東区上野６丁目１番６－７０２号上床方）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/170537299": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "MYビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ＭＹ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5010501052336",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社ＭＹ・法人番号5010501052336）の本店が同じ町（台東区上野５丁目２２番１２－２０１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/170540108": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "マツダビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "マツダ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5010002005677",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社マツダ・法人番号5010002005677）の本店が同じ町（文京区湯島３丁目４番１３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/170540112": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "三勇ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三勇地所",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010001017242",
+     "note": "未確認：ビル名と同じ名前の法人（三勇地所株式会社・法人番号7010001017242）の本店が同じ町（千代田区外神田６丁目３番５号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/170739871": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "日本マテリアルビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "日本マテリアル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010501010603",
+     "note": "未確認：ビル名と同じ名前の法人（日本マテリアル株式会社・法人番号1010501010603）の本店が同じ町（千代田区外神田５丁目３番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/170739992": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "藤井ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "藤井不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010501011648",
+     "note": "未確認：ビル名と同じ名前の法人（藤井不動産株式会社・法人番号4010501011648）の本店が同じ町（台東区上野４丁目８番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/170740099": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "山光堂ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "山光堂",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010501004578",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社山光堂・法人番号3010501004578）の本店が同じ町（台東区上野１丁目１８番１１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/174393162": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "千住第2ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "千住",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010001020802",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社千住・法人番号4010001020802）の本店が同じ町（千代田区外神田４丁目９番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/174456726": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "平井ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平井建物",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8010002013644",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社平井建物・法人番号8010002013644）の本店が同じ町（千代田区外神田６丁目９番１２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/174460953": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "石塚ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "石塚",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010002000525",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社石塚・法人番号1010002000525）の本店が同じ町（文京区湯島１丁目２番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/175403757": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "青邦ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "青邦",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010502006151",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社青邦・法人番号4010502006151）の本店が同じ町（台東区上野３丁目７番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/175406594": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ヒカリ興業ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ヒカリ興業",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010501011483",
+     "note": "未確認：ビル名と同じ名前の法人（ヒカリ興業株式会社・法人番号3010501011483）の本店が同じ町（台東区上野３丁目２１番８号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/175406598": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ReAxesBldg.",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "Ｒｅ　Ａｘｅｓ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6011301022569",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社Ｒｅ　Ａｘｅｓ・法人番号6011301022569）の本店が同じ町（台東区上野３丁目２２番１号ＲｅＡｘｅｓＢｌｄｇ．４Ｆ）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/175406661": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "宝島ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "宝島",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8030001035233",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社宝島・法人番号8030001035233）の本店が同じ町（台東区上野５丁目２６番４号オフィスＲビル６階）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/175407603": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "コムロBLDG",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "コムロ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010501004505",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社コムロ・法人番号2010501004505）の本店が同じ町（台東区上野４丁目７番３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/175536062": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "山田ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "山田ビル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010501014081",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社山田ビル・法人番号3010501014081）の本店が同じ町（台東区上野６丁目１４番６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/175536157": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "サスガ第2ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "サスガビル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8010501007568",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社サスガビル・法人番号8010501007568）の本店が同じ町（台東区上野５丁目２１番３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/217954982": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "興亜第一ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "興亜",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010001016124",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社興亜・法人番号3010001016124）の本店が同じ町（千代田区神田東松下町１９番地）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/229785733": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "小川ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "小川",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010501032539",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社小川・法人番号2010501032539）の本店が同じ町（台東区浅草橋１丁目９番１１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/229788059": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "海原ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "海原",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010501002343",
+     "note": "未確認：ビル名と同じ名前の法人（海原株式会社・法人番号2010501002343）の本店が同じ町（台東区浅草橋１丁目２２番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/229788205": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "杉木立ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "杉木立",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010501006146",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社杉木立・法人番号2010501006146）の本店が同じ町（台東区浅草橋１丁目２４番３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/229969751": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "オカジマビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "オカジマ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010501002060",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社オカジマ・法人番号4010501002060）の本店が同じ町（台東区浅草橋２丁目２３番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/231439559": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "比護ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "比護",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010501011476",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社比護・法人番号2010501011476）の本店が同じ町（台東区台東４丁目７番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/231523942": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "三好ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三好",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5010001030081",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社三好・法人番号5010001030081）の本店が同じ町（千代田区神田多町２丁目７番地３）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/237806306": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "スリーセブン第２ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "スリーセブン",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010001020538",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社スリーセブン・法人番号4010001020538）の本店が同じ町（千代田区岩本町３丁目９番１７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/237806619": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "サトケイビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "サトケイ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010001018062",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社サトケイ・法人番号3010001018062）の本店が同じ町（千代田区岩本町３丁目１１番１１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/250303456": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "伸共ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "伸共",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010001018739",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社伸共・法人番号4010001018739）の本店が同じ町（千代田区外神田５丁目１番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/506592478": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "千住ビル5",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "千住",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010001020802",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社千住・法人番号4010001020802）の本店が同じ町（千代田区外神田４丁目９番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/509832074": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "株式会社スリーセブンビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "スリーセブン",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010001020538",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社スリーセブン・法人番号4010001020538）の本店が同じ町（千代田区岩本町３丁目９番１７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/583250486": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "花岡ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "花岡興産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5010001119825",
+     "note": "未確認：ビル名と同じ名前の法人（花岡興産株式会社・法人番号5010001119825）の本店が同じ町（千代田区岩本町３丁目９番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/583250492": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "スヂノビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "スヂノ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8010001020410",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社スヂノ・法人番号8010001020410）の本店が同じ町（千代田区岩本町３丁目７番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/583250508": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "早川ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "早川不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010001026365",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社早川不動産・法人番号9010001026365）の本店が同じ町（千代田区岩本町２丁目１２番５号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/145412785": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "三栄ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三栄ビル",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5010001266931",
+     "note": "未確認：ビル名と同じ名前の法人（三栄ビル株式会社・法人番号5010001266931）の本店が同じ町（中央区京橋１丁目５番８号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/149144231": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "越前屋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "越前屋",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3010001039001",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社越前屋・法人番号3010001039001）の本店が同じ町（中央区京橋１丁目１番６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/171730152": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ゼロワンビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ゼロワン合同会社",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5010003019809",
+     "note": "未確認：ビル名と同じ名前の法人（ゼロワン合同会社・法人番号5010003019809）の本店が同じ町（中央区新川１丁目２７番７－８０１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/187598500": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "親和ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "親和不動産",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5010401118071",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社親和不動産・法人番号5010401118071）の本店が同じ町（中央区日本橋蛎殻町１丁目６番１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/187598538": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ニホンバシビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ニホンバシ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3011801029562",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社ニホンバシ・法人番号3011801029562）の本店が同じ町（中央区日本橋蛎殻町１丁目３６番９号ブロードシティ東京１７０３号室）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/187600860": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ムツミビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ムツミ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010001048429",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社ムツミ・法人番号6010001048429）の本店が同じ町（中央区日本橋兜町１１番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/187600899": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "アスカビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "アスカ",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8010001131827",
+     "note": "未確認：ビル名と同じ名前の法人（アスカ株式会社・法人番号8010001131827）の本店が同じ町（中央区日本橋堀留町１丁目５番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/187797832": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "メルクロスビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "メルクロス",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010001058963",
+     "note": "未確認：ビル名と同じ名前の法人（メルクロス株式会社・法人番号7010001058963）の本店が同じ町（中央区日本橋３丁目３番９号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/231715704": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "新千代田ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "新千代田",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010001018443",
+     "note": "未確認：ビル名と同じ名前の法人（新千代田株式会社・法人番号2010001018443）の本店が同じ町（千代田区内神田３丁目４番４号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/690604343": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "昭和西川ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "昭和西川",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010001045563",
+     "note": "未確認：ビル名と同じ名前の法人（昭和西川株式会社・法人番号9010001045563）の本店が同じ町（中央区日本橋１丁目１番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/229403016": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ユニオンビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユニオン",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010501015230",
+     "note": "未確認：ビル名と同じ名前の法人（株式会社ユニオン・法人番号1010501015230）の本店が同じ町（台東区西浅草２丁目２２番６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/800642601": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "原戸ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "原戸",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7010501010647",
+     "note": "未確認：ビル名と同じ名前の法人（原戸株式会社・法人番号7010501010647）の本店が同じ町（台東区花川戸２丁目３番１１号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/448070284": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "照国ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "照国",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010602012438",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社照国・法人番号4010602012438）の本店が同じ町（墨田区両国１丁目１７番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/887410465": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "石黒ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "石黒合資会社",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010603002060",
+     "note": "未確認：ビル名と同じ名前の法人（石黒合資会社・法人番号1010603002060）の本店が同じ町（墨田区江東橋５丁目８番７号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/1270574393": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "田中ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "合同会社田中",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010603005740",
+     "note": "未確認：ビル名と同じ名前の法人（合同会社田中・法人番号1010603005740）の本店が同じ町（墨田区江東橋２丁目１１番５号河口ビル二階）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/511518633": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "浅井第五ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "浅井",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=4010602001283",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社浅井・法人番号4010602001283）の本店が同じ町（江東区住吉１丁目１３番２号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
+  },
+  "way/742981810": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "西本ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "西本",
+     "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1010602005485",
+     "note": "未確認：ビル名と同じ名前の法人（有限会社西本・法人番号1010602005485）の本店が同じ町（江東区東陽４丁目８番１０号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    }
+   ]
   }
  }
 }
