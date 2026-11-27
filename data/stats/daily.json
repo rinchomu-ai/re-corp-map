@@ -398,6 +398,37 @@
      "other": 55958
     }
    }
+  },
+  "2026-11-28": {
+   "buildings": 32206,
+   "with_relations": 16822,
+   "relations": 38004,
+   "by_role": {
+    "developer": 11564,
+    "owner": 1293,
+    "operator": 2280,
+    "property_manager": 5672,
+    "general_contractor": 14824
+   },
+   "checked_not_found": 752,
+   "commit": "16d5cce",
+   "pending": {
+    "buildings": 2,
+    "relations": 3
+   },
+   "map": {
+    "buildings": 93489,
+    "relations": 132002,
+    "by_role": {
+     "operator": 26339,
+     "general_contractor": 18308,
+     "developer": 16519,
+     "owner": 5828,
+     "property_manager": 5649,
+     "designer": 3401,
+     "other": 55958
+    }
+   }
   }
  }
 }
