@@ -33,11 +33,21 @@ function count(db) {
 /** 地図全体（公開データ public/data/hints/index.json）の件数：地図に出る建物と、関係（参考情報を含む）の数 */
 function mapCount(idx) {
   const bs = Object.values(idx?.buildings ?? {});
+  // 役割ごと（運営・施工など）。索引の roles の並びで、各関係の2番目がその番号
+  const roleKeys = (idx?.roles ?? []).map((r) => r[0]);
+  const by_role = Object.fromEntries(MAP_ROLES.map((r) => [r, 0]));
   let items = 0;
-  for (const b of bs) items += Array.isArray(b?.[4]) ? b[4].length : 0;
-  return { buildings: bs.length, relations: items };
+  for (const b of bs)
+    for (const it of Array.isArray(b?.[4]) ? b[4] : []) {
+      items++;
+      const k = roleKeys[it?.[1]]; // [会社, 役割, 期限, 出典]
+      if (k in by_role) by_role[k]++;
+    }
+  return { buildings: bs.length, relations: items, by_role };
 }
 const MAP_INDEX = "public/data/hints/index.json";
+const MAP_ROLES = ["operator", "general_contractor", "developer", "owner", "property_manager", "designer", "other"];
+const MAP_ROLE_JA = { operator: "運営", general_contractor: "施工", developer: "開発", owner: "所有", property_manager: "管理", designer: "設計", other: "設置者ほか" };
 
 function pendingEstimate(db) {
   // data/focus/pending の保留データのうち、research.json と重ならない関係の数（合流すれば増える見込み）
@@ -67,15 +77,15 @@ function save(hist) {
   hist.days = Object.fromEntries(Object.entries(hist.days).sort(([a], [b]) => a.localeCompare(b)));
   writeFileSync(OUT, JSON.stringify(hist, null, 1) + "\n");
   const days = Object.entries(hist.days);
-  const head = `| 日付 | 地図の建物 | 地図の関係 | 地図の前日比 | 調べた建物 | 関係のある建物 | 関係の数 | 前日比 | ${ROLES.map((r) => ROLE_JA[r]).join(" | ")} | 未合流の見込み |`;
-  const sep = "|" + " --- |".repeat(9 + ROLES.length);
+  const head = `| 日付 | 地図の建物 | 地図の関係 | 地図の前日比 | ${MAP_ROLES.map((r) => "地図の" + MAP_ROLE_JA[r]).join(" | ")} | 調べた建物 | 関係のある建物 | 関係の数 | 前日比 | ${ROLES.map((r) => ROLE_JA[r]).join(" | ")} | 未合流の見込み |`;
+  const sep = "|" + " --- |".repeat(9 + MAP_ROLES.length + ROLES.length);
   const rows = days.map(([d, s], i) => {
     const prev = i ? days[i - 1][1].relations : null;
     const diff = prev == null ? "" : (s.relations - prev >= 0 ? "+" : "") + (s.relations - prev);
     const mp = i ? days[i - 1][1].map?.relations : null;
     const mdiff = mp == null || !s.map ? "" : (s.map.relations - mp >= 0 ? "+" : "") + (s.map.relations - mp);
     const pend = s.pending ? `${s.pending.relations}件（${s.pending.buildings}棟）` : "";
-    return `| ${d} | ${s.map?.buildings ?? ""} | ${s.map?.relations ?? ""} | ${mdiff} | ${s.buildings} | ${s.with_relations} | ${s.relations} | ${diff} | ${ROLES.map((r) => s.by_role[r]).join(" | ")} | ${pend} |`;
+    return `| ${d} | ${s.map?.buildings ?? ""} | ${s.map?.relations ?? ""} | ${mdiff} | ${MAP_ROLES.map((r) => s.map?.by_role?.[r] ?? "").join(" | ")} | ${s.buildings} | ${s.with_relations} | ${s.relations} | ${diff} | ${ROLES.map((r) => s.by_role[r]).join(" | ")} | ${pend} |`;
   });
   writeFileSync(MD, `# データ件数の推移\n\n\`node scripts/stats/daily.mjs\` で記録（毎日1回）。「地図の建物・地図の関係」は公開データ（public/data/hints/index.json）の、地図全体に出る建物と関係（参考情報を含む）の数。それより右は、調べた結果を記録した data/focus/research.json の数。どちらもその日の最後の状態。「未合流の見込み」は data/focus/pending の保留データのうち重ならない関係（テナントを除く）で、記録した日の分だけ。\n\n${head}\n${sep}\n${rows.join("\n")}\n`);
 }
