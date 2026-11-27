@@ -462272,6 +462272,64 @@
      "note": "管理会社（マンションナビ物件概要）"
     }
    ]
+  },
+  "way/566259725": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "グランプレステージ加古川２",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前川建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/433269",
+     "note": "1998年2月築・9階（マンションナビ「グランプレステージ加古川2」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本住宅管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/433269",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/673311033": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "加古川駅前スカイハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「加古川駅前スカイハイツ」（兵庫県加古川市加古川町篠原町８３－２、6階、管理会社 長谷工コミュニティ・旧分譲主 長谷川工務店・施工 不明、https://t23m-navi.jp/indexes/d/444023）と対応する可能性（推定・距離64m）。名前で確認できないため未登録"
+  },
+  "way/437655357": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ロイヤルシャトー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/573178",
+     "note": "1996年1月築・7階（マンションナビ「ロイヤルシャトー東加古川」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/573178",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大和ライフネクスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/573178",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1468617142": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "アルファステイツ三田駅前",
+   "relations": [],
+   "memo": "位置と階数が近い物件「アルファステイツ三田駅前」（兵庫県三田市中町１５－１６、8階、管理会社 穴吹ハウジングサービス・旧分譲主 穴吹興産・施工 大末建設、https://t23m-navi.jp/indexes/d/318214）と対応する可能性（推定・距離61m）。名前で確認できないため未登録"
   }
  }
 }
