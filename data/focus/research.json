@@ -184854,7 +184854,7 @@
    ]
   },
   "way/1229998380": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "デュオステージ海老名",
    "relations": [
@@ -184863,6 +184863,18 @@
      "company": "日神不動産",
      "source_url": "https://www.pref.kanagawa.jp/documents/90866/gaiyouitiran_r4.pdf",
      "note": "未確認（名前の一部一致・指摘で直します）。神奈川県 建築物温暖化対策計画書（CASBEEかながわ）（2022年度受付）・建築物「デュオステージ海老名」（神奈川県海老名市中央1丁目209番5）・建築主（新築・増改築時）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「日神不動産株式会社」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "カシワバラ・コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4217994",
+     "note": "2024年4月築・10階（マンションナビ「デュオステージ海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "日神管財",
+     "source_url": "https://t23m-navi.jp/indexes/d/4217994",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -185129,7 +185141,7 @@
    ]
   },
   "way/561279343": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "プラウド海老名",
    "relations": [
@@ -185138,6 +185150,24 @@
      "company": "野村不動産株式会社住宅事業本部",
      "source_url": "https://www.pref.kanagawa.jp/documents/32731/gaiyouitiranr30.pdf",
      "note": "未確認（名前の一部一致・指摘で直します）。神奈川県 建築物温暖化対策計画書（CASBEEかながわ）（2018年度受付）・建築物「プラウド海老名」（神奈川県海老名市中央1丁目211-1）・建築主（新築・増改築時）・資料上の名称「野 村 不 動 産 株 式 会 社 住 宅 事 業 本部」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206948",
+     "note": "2020年2月築・15階（マンションナビ「プラウド海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206948",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4206948",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -185309,8 +185339,11 @@
    ]
   },
   "way/689342183": {
-   "checked_at": "2026-11-25",
-   "unknown": [],
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
    "name": "ファインスクェア海老名",
    "relations": [
     {
@@ -185506,7 +185539,7 @@
    ]
   },
   "way/767427591": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "海老名ザ・レジデンス",
    "relations": [
@@ -185515,6 +185548,24 @@
      "company": "サンケイビル 常務執行役員 佐々木 ゆかり",
      "source_url": "https://www.pref.kanagawa.jp/docs/ap4/cnt/f6675/p1072733.html",
      "note": "未確認（名前の一部一致・指摘で直します）。神奈川県 建築物温暖化対策計画書（CASBEEかながわ）（2015年度受付）・建築物「海老名 ザ・レジデンス」（神奈川県海老名市泉二丁目2046番5）・建築主（新築・増改築時）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「株式会社サンケイビル 常務執行役員 佐々木 ゆかり」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204067",
+     "note": "2018年1月築・15階（マンションナビ「海老名ザ・レジデンス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "サンケイビル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204067",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4204067",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -185602,8 +185653,10 @@
    ]
   },
   "way/845371941": {
-   "checked_at": "2026-11-25",
-   "unknown": [],
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "property_manager"
+   ],
    "name": "レーベン海老名Platinuly",
    "relations": [
     {
@@ -185611,6 +185664,12 @@
      "company": "タカラレーベン",
      "source_url": "https://www.pref.kanagawa.jp/docs/ap4/cnt/f6675/p835423.html",
      "note": "未確認（名前の一部一致・指摘で直します）。神奈川県 建築物温暖化対策計画書（CASBEEかながわ）（2014年度受付）・建築物「レーベン海老名中央新築工事」（神奈川県海老名市中央3丁目1446番1）・建築主（新築・増改築時）・未確認（地図との対応は、所在地から70m以内で名前の一部「レベン海老名」が一致したことによる）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「株式会社タカラレーベン」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "風越建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189343",
+     "note": "2014年11月築・14階（マンションナビ「レーベン海老名Platinuly」）。出典はこの1件のみ"
     }
    ]
   },
@@ -185732,7 +185791,7 @@
    ]
   },
   "way/831105788": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-27",
    "unknown": [],
    "name": "グレーシア海老名さがみ野",
    "relations": [
@@ -185741,6 +185800,24 @@
      "company": "相鉄不動産",
      "source_url": "https://www.pref.kanagawa.jp/docs/ap4/cnt/f6675/p795933.html",
      "note": "未確認（名前の一部一致・指摘で直します）。神奈川県 建築物温暖化対策計画書（CASBEEかながわ）（2013年度受付）・建築物「グレーシア海老名さがみ野」（神奈川県海老名市東柏ヶ谷5丁目1436番1他）・建築主（新築・増改築時）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「相鉄不動産株式会社」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "川村工営",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210752",
+     "note": "2017年8月築・12階（マンションナビ「グレーシア海老名さがみ野2」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "相鉄不動産販売",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210108",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "相鉄リビングサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/4210108",
+     "note": "管理会社（マンションナビ物件概要）"
     }
    ]
   },
@@ -185849,8 +185926,10 @@
    ]
   },
   "way/255587988": {
-   "checked_at": "2026-11-25",
-   "unknown": [],
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "property_manager"
+   ],
    "name": "日神パレステージ海老名",
    "relations": [
     {
@@ -185858,6 +185937,12 @@
      "company": "日神不動産",
      "source_url": "https://www.pref.kanagawa.jp/docs/ap4/cnt/f6675/p360947.html",
      "note": "未確認（名前の一部一致・指摘で直します）。神奈川県 建築物温暖化対策計画書（CASBEEかながわ）（2011年度受付）・建築物「日神パレステージ海老名」（神奈川県海老名市中央3丁目1389-3）・建築主（新築・増改築時）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「日神不動産株式会社」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東亜建設工業首都圏建築事業部",
+     "source_url": "https://t23m-navi.jp/indexes/d/4189405",
+     "note": "2012年2月築・14階（マンションナビ「日神パレステージ海老名」）。出典はこの1件のみ"
     }
    ]
   },
@@ -462443,6 +462528,1433 @@
    "name": "エクアスつくば",
    "relations": [],
    "memo": "位置と階数が近い物件「エクアスつくば」（茨城県つくば市二の宮４丁目１４－１、10階、管理会社 野村不動産パートナーズ・旧分譲主 さくらリアルエステイト・施工 不明、https://t23m-navi.jp/indexes/d/391128）と対応する可能性（推定・距離47m）。名前で確認できないため未登録"
+  },
+  "way/911886242": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ライオンズガーデン海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新井組",
+     "source_url": "https://t23m-navi.jp/indexes/d/146317",
+     "note": "1993年1月築・6階（マンションナビ「ライオンズガーデン海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/146317",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/146317",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1066661751": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "シュロス海老名かしわ台",
+   "relations": [],
+   "memo": "位置と階数が近い物件「シュロス海老名かしわ台」（神奈川県海老名市上今泉５丁目２６－１、5階、管理会社 クラシテ・旧分譲主 興和地所・施工 戸田建設、https://t23m-navi.jp/indexes/d/171070）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+  },
+  "way/1050040445": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "パークホームズ海老名ブライトプレミア",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/4205228",
+     "note": "2019年5月築・11階（マンションナビ「パークホームズ海老名ブライトプレミア」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://t23m-navi.jp/indexes/d/4205228",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4205228",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/627985384": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "海老名スカイハイツ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/124002",
+     "note": "1979年11月築・11階（マンションナビ「海老名スカイハイツ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/124002",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "合人社計画研究所",
+     "source_url": "https://t23m-navi.jp/indexes/d/124002",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/696641560": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "メイツ海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/166880",
+     "note": "1996年3月築・6階（マンションナビ「メイツ海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "名鉄不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/166880",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/166880",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/690881698": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "サーパス海老名第2",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "穴吹工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/846858",
+     "note": "1996年2月築・9階（マンションナビ「サーパス海老名第2」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "穴吹工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/846858",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "穴吹コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/846858",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/583090839": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "えびな国分団地5号",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "日本総合住生活",
+     "source_url": "https://t23m-navi.jp/indexes/d/1414735",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1023467352": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "シティホームズ海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "新井組",
+     "source_url": "https://t23m-navi.jp/indexes/d/183421",
+     "note": "1990年10月築・6階（マンションナビ「シティホームズ海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "浅源商店",
+     "source_url": "https://t23m-navi.jp/indexes/d/183421",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/183421",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/583090840": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "えびな国分団地6号",
+   "relations": []
+  },
+  "way/583090836": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "name": "えびな国分団地4号",
+   "relations": []
+  },
+  "way/255587985": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ライオンズマンション海老名第3",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://t23m-navi.jp/indexes/d/161678",
+     "note": "1992年2月築・14階（マンションナビ「ライオンズマンション海老名第3」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/161678",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/161678",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/255705118": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ビナマークスイースト",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "小田急電鉄",
+     "source_url": "https://t23m-navi.jp/indexes/d/347695",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "小田急ハウジング",
+     "source_url": "https://t23m-navi.jp/indexes/d/347695",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/255587566": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ライオンズマンション海老名第2",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/122392",
+     "note": "1990年9月築・11階（マンションナビ「ライオンズマンション海老名第2」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/122392",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/122392",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/193808147": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "グリーンコート海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "馬淵建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/174332",
+     "note": "1998年2月築・14階（マンションナビ「グリーンコート海老名3番館」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三協企業",
+     "source_url": "https://t23m-navi.jp/indexes/d/174332",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/174332",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/255590874": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ダイアパレス海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三平建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/137322",
+     "note": "1997年3月築・14階（マンションナビ「ダイアパレス海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ダイア建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/137322",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ユニオン・シティサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/137322",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/211551455": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "モラーダ海老名ディア・ステージ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "馬淵建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/155633",
+     "note": "2002年9月築・7階（マンションナビ「モラーダ海老名ディアステージ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "扇矢ハウジング",
+     "source_url": "https://t23m-navi.jp/indexes/d/155633",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/155633",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/255588735": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ライオンズマンション海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/122501",
+     "note": "1990年7月築・11階（マンションナビ「ライオンズマンション海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/122501",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/122501",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/255587987": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "レクセル海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東洋建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/221832",
+     "note": "1995年8月築・12階（マンションナビ「レクセル海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "扶桑レクセル",
+     "source_url": "https://t23m-navi.jp/indexes/d/221832",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/221832",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1229998379": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "サンクレイドル海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "上滝",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213740",
+     "note": "2024年6月築・14階（マンションナビ「サンクレイドル海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "アーネストワン",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213740",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伏見管理サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213740",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/193808146": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "グリーンコート海老名2番館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/152360",
+     "note": "1997年2月築・13階（マンションナビ「グリーンコート海老名2番館」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "三協企業",
+     "source_url": "https://t23m-navi.jp/indexes/d/152360",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://t23m-navi.jp/indexes/d/152360",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/193808152": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ヴィザージュ海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日広建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/156964",
+     "note": "1999年2月築・12階（マンションナビ「ヴィザージュ海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "飛栄産業",
+     "source_url": "https://t23m-navi.jp/indexes/d/156964",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/156964",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/188868308": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "小田急コアロード海老名4",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/161920",
+     "note": "2001年3月築・6階（マンションナビ「小田急コアロード海老名4」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "小田急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/161920",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "小田急ハウジング",
+     "source_url": "https://t23m-navi.jp/indexes/d/161920",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/592389769": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "モナークマンション海老名2",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "飛鳥建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/124018",
+     "note": "1998年10月築・8階（マンションナビ「モナークマンション海老名2」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "アクトワンプラス",
+     "source_url": "https://t23m-navi.jp/indexes/d/124018",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "relation/14249331": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "リーフィアタワー海老名 ブリスコート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4207038",
+     "note": "2020年10月築・31階（マンションナビ「リーフィアタワー海老名ブリスコート」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "小田急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4207038",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "小田急ハウジング",
+     "source_url": "https://t23m-navi.jp/indexes/d/4207038",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1284638761": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "海老名コーポラスA棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「海老名コーポラスA棟」（神奈川県海老名市中新田１丁目１４、8階、管理会社 日本ハウズイング・旧分譲主 ニチモプレハブ・施工 ニチモプレハブ、https://t23m-navi.jp/indexes/d/1201008）と対応する可能性（推定・距離50m）。名前で確認できないため未登録"
+  },
+  "way/1284638764": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "海老名コーポラスB棟",
+   "relations": [],
+   "memo": "位置と階数が近い物件「海老名コーポラスB棟」（神奈川県海老名市中新田１丁目１４、5階、管理会社 日本ハウズイング・旧分譲主 ニチモプレハブ・施工 ニチモプレハブ、https://t23m-navi.jp/indexes/d/443483）と対応する可能性（推定・距離49m）。名前で確認できないため未登録"
+  },
+  "way/442716676": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "25号棟",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/697586",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/442716684": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "27号棟",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/182071",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/442716688": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "26号棟",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/1412594",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/442716701": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "海老名プラーザ17号棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急プレハブ",
+     "source_url": "https://t23m-navi.jp/indexes/d/123986",
+     "note": "1973年9月築・5階（マンションナビ「東急ドエル海老名プラーザ17号棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/123986",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/123986",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/282652537": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "14号棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急プレハブ",
+     "source_url": "https://t23m-navi.jp/indexes/d/369939",
+     "note": "1973年9月築・5階（マンションナビ「東急ドエル海老名プラーザ14号棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/369939",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/282652521": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "property_manager"
+   ],
+   "name": "12号棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急プレハブ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221346",
+     "note": "1973年9月築・5階（マンションナビ「東急ドエル海老名プラーザ12号棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221346",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/282652528": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "property_manager"
+   ],
+   "name": "13号棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急プレハブ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221347",
+     "note": "1973年9月築・5階（マンションナビ「東急ドエル海老名プラーザ13号棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221347",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/282652525": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "15号棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急プレハブ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221375",
+     "note": "1973年9月築・5階（マンションナビ「東急ドエル海老名プラーザ15号棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221375",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221375",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/442716694": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "18号棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急プレハブ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221382",
+     "note": "1973年9月築・5階（マンションナビ「東急ドエル海老名プラーザ18号棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221382",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221382",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/442716675": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "19号棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急プレハブ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221386",
+     "note": "1973年9月築・5階（マンションナビ「東急ドエル海老名プラーザ19号棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221386",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221386",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/442716682": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "property_manager"
+   ],
+   "name": "20号棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急プレハブ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221388",
+     "note": "1973年9月築・5階（マンションナビ「東急ドエル海老名プラーザ20号棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221388",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/291427412": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "10号棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急プレハブ",
+     "source_url": "https://t23m-navi.jp/indexes/d/290874",
+     "note": "1973年9月築・7階（マンションナビ「東急ドエル海老名プラーザ10号棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/290874",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/290874",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/442716707": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "16号棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急プレハブ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193009",
+     "note": "1973年9月築・7階（マンションナビ「東急ドエル海老名プラーザ16号棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193009",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "source_url": "https://t23m-navi.jp/indexes/d/4193009",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/291427410": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "property_manager"
+   ],
+   "name": "11号棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急プレハブ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221345",
+     "note": "1973年9月築・7階（マンションナビ「東急ドエル海老名プラーザ11号棟」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4221345",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/1186443261": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ファーストリンクレジデンス",
+   "relations": [],
+   "memo": "位置と階数が近い物件「ファーストリンクレジデンス」（神奈川県海老名市河原口１丁目２６、14階、管理会社 長谷工コミュニティ・旧分譲主 マリモ・施工 長谷工・馬淵建設共同企業体、https://t23m-navi.jp/indexes/d/4211940）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+  },
+  "way/1184670664": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "スターフィールド海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/131157",
+     "note": "1999年2月築・11階（マンションナビ「スターフィールド海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/131157",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/131157",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/442716705": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "セザールグラン海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "不動建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/151719",
+     "note": "2001年3月築・8階（マンションナビ「セザールグラン海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "セザール",
+     "source_url": "https://t23m-navi.jp/indexes/d/151719",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "穴吹ハウジングサービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/151719",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/462042015": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ルアンジュ海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://t23m-navi.jp/indexes/d/158942",
+     "note": "1997年6月築・10階（マンションナビ「ルアンジュ海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "神奈川県住宅供給公社",
+     "source_url": "https://t23m-navi.jp/indexes/d/158942",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "かながわ土地建物保全協会",
+     "source_url": "https://t23m-navi.jp/indexes/d/158942",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/462042014": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ハイホーム厚木",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "住友建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/409176",
+     "note": "1981年3月築・5階（マンションナビ「ハイホーム厚木」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "角栄建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/409176",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ハウズイング",
+     "source_url": "https://t23m-navi.jp/indexes/d/409176",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/674455220": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "グレーシアハイム海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/122396",
+     "note": "2006年9月築・7階（マンションナビ「グレーシアハイム海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "相鉄不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/122396",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "相鉄リビングサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/122396",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/841492099": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "厚木駅前ダイヤモンドマンション",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "馬淵建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/1366267",
+     "note": "2006年11月築・10階（マンションナビ「厚木駅前ダイヤモンドマンション」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ダイヤモンド地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/1366267",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "国土管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/1366267",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/674455216": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "オリエンタル厚木",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奈良建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/163211",
+     "note": "1990年1月築・6階（マンションナビ「オリエンタル厚木」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "オリエンタル建物",
+     "source_url": "https://t23m-navi.jp/indexes/d/163211",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "国土管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/163211",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/593078467": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "グレーシア海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "不二建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4194762",
+     "note": "2015年12月築・9階（マンションナビ「グレーシア海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "相鉄不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/4194762",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "相鉄リビングサポート",
+     "source_url": "https://t23m-navi.jp/indexes/d/4194762",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1172791210": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "メイツ海老名門沢橋リバーマークス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/114185",
+     "note": "2008年5月築・9階（マンションナビ「メイツ海老名門沢橋リバーマークス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "名鉄不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/114185",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "名鉄不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/114185",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/949456493": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "シティコープ海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成プレハブ",
+     "source_url": "https://t23m-navi.jp/indexes/d/155670",
+     "note": "1996年3月築・8階（マンションナビ「シティコープ海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "丸井産業",
+     "source_url": "https://t23m-navi.jp/indexes/d/155670",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "ハリマビステム",
+     "source_url": "https://t23m-navi.jp/indexes/d/155670",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/622952156": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "モアステージ海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷川工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/123714",
+     "note": "1988年1月築・8階（マンションナビ「モアステージ海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工不動産",
+     "source_url": "https://t23m-navi.jp/indexes/d/123714",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/123714",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/201596898": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "グランステイツかしわ台",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "和同建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/138140",
+     "note": "2003年7月築・10階（マンションナビ「グランステイツかしわ台」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "和同建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/138140",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "住友不動産建物サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/138140",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1242578566": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "クリオかしわ台",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "明和地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/357933",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "明和地所コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/357933",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/193811264": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ルネ・エアズヒル3番館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/130271",
+     "note": "2003年8月築・12階（マンションナビ「ルネエアズヒル3番館」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "総合地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/130271",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/130271",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/193811266": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ルネ・エアズヒル4番館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/188904",
+     "note": "2003年8月築・11階（マンションナビ「ルネエアズヒル4番館」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "総合地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/188904",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/188904",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/193811263": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ルネ・エアズヒル2番館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/157238",
+     "note": "2003年8月築・12階（マンションナビ「ルネエアズヒル2番館」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "総合地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/157238",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/157238",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/193811268": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ルネ・エアズヒル1番館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/167080",
+     "note": "2003年8月築・12階（マンションナビ「ルネエアズヒル1番館」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "総合地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/167080",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/167080",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/193811267": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ルネ・エアズヒル5番館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://t23m-navi.jp/indexes/d/464916",
+     "note": "2003年8月築・10階（マンションナビ「ルネエアズヒル5番館」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "総合地所",
+     "source_url": "https://t23m-navi.jp/indexes/d/464916",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "長谷工コミュニティ",
+     "source_url": "https://t23m-navi.jp/indexes/d/464916",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/211551477": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "チサンマンション海老名",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://t23m-navi.jp/indexes/d/186535",
+     "note": "1974年12月築・6階（マンションナビ「チサンマンション海老名」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "地産",
+     "source_url": "https://t23m-navi.jp/indexes/d/186535",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "興栄商事",
+     "source_url": "https://t23m-navi.jp/indexes/d/186535",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/558699727": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ライオンズマンション海老名国分",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "小俣組",
+     "source_url": "https://t23m-navi.jp/indexes/d/439761",
+     "note": "1994年3月築・6階（マンションナビ「ライオンズマンション海老名国分」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://t23m-navi.jp/indexes/d/439761",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://t23m-navi.jp/indexes/d/439761",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/101885853": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ルアンジュさがみ野イースト・リーフ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://t23m-navi.jp/indexes/d/129045",
+     "note": "2000年8月築・13階（マンションナビ「ルアンジュさがみ野イーストリーフ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "神奈川県住宅供給公社",
+     "source_url": "https://t23m-navi.jp/indexes/d/129045",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "かながわ土地建物保全協会",
+     "source_url": "https://t23m-navi.jp/indexes/d/129045",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/101885857": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "ルアンジュさがみ野ウエスト・リーフ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://t23m-navi.jp/indexes/d/360388",
+     "note": "2000年8月築・13階（マンションナビ「ルアンジュさがみ野ウエストリーフ」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "神奈川県住宅供給公社",
+     "source_url": "https://t23m-navi.jp/indexes/d/360388",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "かながわ土地建物保全協会",
+     "source_url": "https://t23m-navi.jp/indexes/d/360388",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/1264806196": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "さがみのパークハイツ",
+   "relations": [],
+   "memo": "位置と階数が近い物件「さがみのパークハイツ」（神奈川県海老名市東柏ケ谷６丁目２３－２４、13階、管理会社 東急コミュニティー・旧分譲主 東和土地建物・施工 東海興業、https://t23m-navi.jp/indexes/d/146158）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+  },
+  "way/1324626435": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "サンクレイドルさがみ野",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺川組",
+     "source_url": "https://t23m-navi.jp/indexes/d/4212745",
+     "note": "2023年3月築・6階（マンションナビ「サンクレイドルさがみ野」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "アーネストワン",
+     "source_url": "https://t23m-navi.jp/indexes/d/4212745",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "伏見管理サービス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4212745",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
   }
  }
 }
