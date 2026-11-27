@@ -1,11 +1,11 @@
 {
  "area": "沼津市全域（OSMの行政界）",
- "measured_at": "2026-11-25T11:56:54.376Z",
+ "measured_at": "2026-11-27T03:39:55.682Z",
  "all": {
   "buildings": 611,
-  "any": 28,
+  "any": 29,
   "operator_or_owner": 26,
-  "general_contractor": 4,
+  "general_contractor": 5,
   "checked_unknown": 77
  },
  "major": {
@@ -1689,7 +1689,11 @@
    "major": false,
    "lng": 138.84461402893066,
    "lat": 35.11897395890317,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "石井組"
+    ]
+   },
    "share": null,
    "note": null
   },
