@@ -1,0 +1,8300 @@
+{
+ "center": [
+  139.7577,
+  35.6959
+ ],
+ "radiusKm": 0.8,
+ "total": 675,
+ "gaps": [
+  {
+   "cid": "way/105430980",
+   "name": "九段第3合同庁舎",
+   "levels": 23,
+   "height": null,
+   "building": "public",
+   "area": 2952,
+   "lng": 139.75358,
+   "lat": 35.69398,
+   "have": [
+    "operator",
+    "general_contractor"
+   ],
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "operator": [
+     "財務省",
+     "千代田区"
+    ]
+   }
+  },
+  {
+   "cid": "way/152617880",
+   "name": "新お茶の水ビル オフィスタワー",
+   "levels": 22,
+   "height": 97,
+   "building": "commercial",
+   "area": 1458,
+   "lng": 139.76515,
+   "lat": 35.69881,
+   "have": [
+    "operator",
+    "general_contractor"
+   ],
+   "roles": {
+    "operator": [
+     "日販グループホールディングス",
+     "SOB商事"
+    ],
+    "general_contractor": [
+     "鹿島建設",
+     "清水建設",
+     "安藤建設",
+     "三井建設"
+    ]
+   }
+  },
+  {
+   "cid": "way/374896295",
+   "name": "順天堂大学医学部付属順天堂医院B棟",
+   "levels": 21,
+   "height": 99.72,
+   "building": "hospital",
+   "area": 2731,
+   "lng": 139.76147,
+   "lat": 35.70238,
+   "have": [
+    "developer",
+    "general_contractor"
+   ],
+   "roles": {
+    "developer": [
+     "順天堂大学",
+     "順天堂"
+    ],
+    "general_contractor": [
+     "清水建設"
+    ]
+   }
+  },
+  {
+   "cid": "way/341313362",
+   "name": "錦町トラッドスクエア",
+   "levels": null,
+   "height": 73,
+   "building": "yes",
+   "area": 1027,
+   "lng": 139.76083,
+   "lat": 35.69334,
+   "have": [
+    "general_contractor"
+   ],
+   "roles": {
+    "general_contractor": [
+     "五洋建設"
+    ]
+   }
+  },
+  {
+   "cid": "way/369318438",
+   "name": "テラススクエア",
+   "levels": 17,
+   "height": 89.57,
+   "building": "commercial",
+   "area": 2988,
+   "lng": 139.76007,
+   "lat": 35.69338,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "テラススクエア管理組合",
+     "博報堂",
+     "住友商事",
+     "大修館A.S.",
+     "安田不動産",
+     "パシフィックコンサルタンツ",
+     "イオンフィナンシャルサービス"
+    ]
+   }
+  },
+  {
+   "cid": "relation/4844825",
+   "name": null,
+   "levels": 16,
+   "height": null,
+   "building": "office",
+   "area": 1795,
+   "lng": 139.76359,
+   "lat": 35.69886,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/932445182",
+   "name": "専修大学10号館",
+   "levels": 16,
+   "height": 78.94,
+   "building": "university",
+   "area": 1014,
+   "lng": 139.75342,
+   "lat": 35.69613,
+   "have": [
+    "developer",
+    "general_contractor"
+   ],
+   "roles": {
+    "developer": [
+     "専修大学"
+    ],
+    "general_contractor": [
+     "鹿島建設"
+    ]
+   }
+  },
+  {
+   "cid": "way/105430987",
+   "name": "共立女子学園本館",
+   "levels": 15,
+   "height": null,
+   "building": "yes",
+   "area": 2096,
+   "lng": 139.75811,
+   "lat": 35.69346,
+   "have": [
+    "operator",
+    "general_contractor"
+   ],
+   "roles": {
+    "operator": [
+     "学校法人共立女子学園"
+    ],
+    "general_contractor": [
+     "戸田建設"
+    ],
+    "other": [
+     "学校法人共立女子学園"
+    ]
+   }
+  },
+  {
+   "cid": "way/105430978",
+   "name": "九段合同庁舎",
+   "levels": 14,
+   "height": null,
+   "building": "public",
+   "area": 2024,
+   "lng": 139.75528,
+   "lat": 35.69335,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/105430988",
+   "name": "九段第2合同庁舎",
+   "levels": 14,
+   "height": null,
+   "building": "public",
+   "area": 2226,
+   "lng": 139.7545,
+   "lat": 35.69368,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144351903",
+   "name": null,
+   "levels": 14,
+   "height": null,
+   "building": "apartments",
+   "area": 104,
+   "lng": 139.75065,
+   "lat": 35.69671,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144505748",
+   "name": "日建設計 東京ビル",
+   "levels": 14,
+   "height": null,
+   "building": "office",
+   "area": 1589,
+   "lng": 139.7511,
+   "lat": 35.69945,
+   "have": [
+    "owner",
+    "general_contractor"
+   ],
+   "roles": {
+    "owner": [
+     "日建設計"
+    ],
+    "general_contractor": [
+     "奥村組"
+    ]
+   }
+  },
+  {
+   "cid": "way/175987700",
+   "name": null,
+   "levels": 14,
+   "height": null,
+   "building": "yes",
+   "area": 277,
+   "lng": 139.75981,
+   "lat": 35.69728,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/545834046",
+   "name": null,
+   "levels": 14,
+   "height": null,
+   "building": "yes",
+   "area": 899,
+   "lng": 139.757,
+   "lat": 35.69891,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144481828",
+   "name": "九段坂病院",
+   "levels": 13,
+   "height": null,
+   "building": "yes",
+   "area": 2753,
+   "lng": 139.75207,
+   "lat": 35.69381,
+   "have": [
+    "operator",
+    "general_contractor"
+   ],
+   "roles": {
+    "general_contractor": [
+     "戸田建設"
+    ],
+    "operator": [
+     "国家公務員共済組合連合会"
+    ]
+   }
+  },
+  {
+   "cid": "way/144505830",
+   "name": "大和ハウス九段ビル",
+   "levels": 13,
+   "height": null,
+   "building": "yes",
+   "area": 1374,
+   "lng": 139.75127,
+   "lat": 35.69913,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510793",
+   "name": null,
+   "levels": 13,
+   "height": null,
+   "building": "apartments",
+   "area": 403,
+   "lng": 139.75027,
+   "lat": 35.69844,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/181579883",
+   "name": "順天堂大学A棟",
+   "levels": 13,
+   "height": 66.65,
+   "building": "university",
+   "area": 1979,
+   "lng": 139.76067,
+   "lat": 35.70249,
+   "have": [
+    "developer",
+    "operator"
+   ],
+   "roles": {
+    "developer": [
+     "順天堂大学",
+     "順天堂"
+    ],
+    "operator": [
+     "学校法人 順天堂"
+    ]
+   }
+  },
+  {
+   "cid": "way/231779223",
+   "name": null,
+   "levels": 13,
+   "height": null,
+   "building": "apartments",
+   "area": 394,
+   "lng": 139.75618,
+   "lat": 35.69509,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779233",
+   "name": "エルヴァージュ神田神保町",
+   "levels": 13,
+   "height": null,
+   "building": "yes",
+   "area": 294,
+   "lng": 139.75591,
+   "lat": 35.69541,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/955212085",
+   "name": "ピアース千代田淡路町",
+   "levels": 13,
+   "height": null,
+   "building": "apartments",
+   "area": 362,
+   "lng": 139.76612,
+   "lat": 35.69394,
+   "have": [
+    "developer",
+    "general_contractor"
+   ],
+   "roles": {
+    "general_contractor": [
+     "森本組"
+    ],
+    "developer": [
+     "モリモト"
+    ]
+   }
+  },
+  {
+   "cid": "way/1060301006",
+   "name": "10号館",
+   "levels": 13,
+   "height": null,
+   "building": "yes",
+   "area": 637,
+   "lng": 139.76029,
+   "lat": 35.70233,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "relation/4080920",
+   "name": "明治大学12号館",
+   "levels": 12,
+   "height": null,
+   "building": "university",
+   "area": 847,
+   "lng": 139.76219,
+   "lat": 35.69836,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/43896730",
+   "name": "日本武道館",
+   "levels": null,
+   "height": 42,
+   "building": "stadium",
+   "area": 7789,
+   "lng": 139.74987,
+   "lat": 35.69336,
+   "have": [
+    "operator",
+    "general_contractor"
+   ],
+   "roles": {
+    "general_contractor": [
+     "竹中工務店"
+    ],
+    "operator": [
+     "公益財団法人日本武道館"
+    ]
+   }
+  },
+  {
+   "cid": "way/144481823",
+   "name": null,
+   "levels": 12,
+   "height": null,
+   "building": "yes",
+   "area": 159,
+   "lng": 139.75446,
+   "lat": 35.69505,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144505765",
+   "name": "大塚商会 本社ビル",
+   "levels": 12,
+   "height": null,
+   "building": "yes",
+   "area": 1571,
+   "lng": 139.75092,
+   "lat": 35.69976,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144505831",
+   "name": null,
+   "levels": 12,
+   "height": null,
+   "building": "apartments",
+   "area": 153,
+   "lng": 139.74991,
+   "lat": 35.69861,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/216955895",
+   "name": "龍名館本店ビル",
+   "levels": 12,
+   "height": null,
+   "building": "hotel",
+   "area": 596,
+   "lng": 139.7657,
+   "lat": 35.6964,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144505841",
+   "name": null,
+   "levels": 11,
+   "height": null,
+   "building": "garages",
+   "area": 57,
+   "lng": 139.74977,
+   "lat": 35.69873,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510725",
+   "name": "グランドメゾン九段",
+   "levels": 11,
+   "height": null,
+   "building": "apartments",
+   "area": 285,
+   "lng": 139.75204,
+   "lat": 35.69585,
+   "have": [
+    "developer"
+   ],
+   "roles": {
+    "developer": [
+     "積水ハウス"
+    ]
+   }
+  },
+  {
+   "cid": "way/170334938",
+   "name": "アルベルコお茶の水",
+   "levels": 11,
+   "height": null,
+   "building": "apartments",
+   "area": 705,
+   "lng": 139.76262,
+   "lat": 35.69966,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231540975",
+   "name": null,
+   "levels": 11,
+   "height": null,
+   "building": "yes",
+   "area": 1095,
+   "lng": 139.76296,
+   "lat": 35.69074,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144384861",
+   "name": null,
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 856,
+   "lng": 139.75255,
+   "lat": 35.69518,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144481764",
+   "name": null,
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 148,
+   "lng": 139.75525,
+   "lat": 35.69508,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144481812",
+   "name": null,
+   "levels": 10,
+   "height": null,
+   "building": "apartments",
+   "area": 145,
+   "lng": 139.75353,
+   "lat": 35.69494,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510614",
+   "name": null,
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 80,
+   "lng": 139.75165,
+   "lat": 35.69573,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510624",
+   "name": "九段下東急真サクラビル",
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 170,
+   "lng": 139.75149,
+   "lat": 35.69586,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510644",
+   "name": "ASN BLDG",
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 65,
+   "lng": 139.75128,
+   "lat": 35.69641,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510728",
+   "name": null,
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 107,
+   "lng": 139.75217,
+   "lat": 35.69582,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150507037",
+   "name": "厳松堂ビル",
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 116,
+   "lng": 139.75912,
+   "lat": 35.69575,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150507044",
+   "name": null,
+   "levels": 10,
+   "height": null,
+   "building": "commercial",
+   "area": 79,
+   "lng": 139.7592,
+   "lat": 35.69579,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150507055",
+   "name": "岩波神保町ビル",
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 979,
+   "lng": 139.75777,
+   "lat": 35.69559,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "形態は同ビル管理会社の一部門としての管理"
+    ]
+   }
+  },
+  {
+   "cid": "way/150609455",
+   "name": "須田ビル",
+   "levels": 10,
+   "height": null,
+   "building": "office",
+   "area": 143,
+   "lng": 139.76208,
+   "lat": 35.69462,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150620194",
+   "name": null,
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 145,
+   "lng": 139.76635,
+   "lat": 35.69468,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171673482",
+   "name": "三井住友銀行神保町ビル",
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 675,
+   "lng": 139.76055,
+   "lat": 35.69638,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687396",
+   "name": "出版クラブビル",
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 706,
+   "lng": 139.75788,
+   "lat": 35.69712,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778722",
+   "name": "Sunlight Bld.",
+   "levels": 10,
+   "height": null,
+   "building": "retail",
+   "area": 211,
+   "lng": 139.75499,
+   "lat": 35.69611,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778841",
+   "name": "山田ビル",
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 71,
+   "lng": 139.75882,
+   "lat": 35.69619,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "山田ビル"
+    ]
+   }
+  },
+  {
+   "cid": "way/231778960",
+   "name": null,
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 45,
+   "lng": 139.75427,
+   "lat": 35.69563,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779093",
+   "name": "相鉄フレッサイン お茶の水神保町",
+   "levels": 10,
+   "height": null,
+   "building": "hotel",
+   "area": 294,
+   "lng": 139.76047,
+   "lat": 35.69524,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "相鉄ホテルマネジメント"
+    ]
+   }
+  },
+  {
+   "cid": "way/231779127",
+   "name": null,
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 116,
+   "lng": 139.75905,
+   "lat": 35.69575,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779214",
+   "name": "ニュー徳栄ビル",
+   "levels": 10,
+   "height": null,
+   "building": "office",
+   "area": 150,
+   "lng": 139.75397,
+   "lat": 35.69561,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779227",
+   "name": "神保町SKビル",
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 256,
+   "lng": 139.75593,
+   "lat": 35.69555,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779249",
+   "name": null,
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 514,
+   "lng": 139.75441,
+   "lat": 35.69553,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779250",
+   "name": "住友不動産九段下ビル",
+   "levels": 10,
+   "height": null,
+   "building": "office",
+   "area": 499,
+   "lng": 139.75374,
+   "lat": 35.69549,
+   "have": [
+    "owner",
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "住友不動産"
+    ],
+    "owner": [
+     "住友不動産"
+    ]
+   }
+  },
+  {
+   "cid": "way/498471904",
+   "name": "寿ビルディング",
+   "levels": 10,
+   "height": null,
+   "building": "commercial",
+   "area": 162,
+   "lng": 139.75992,
+   "lat": 35.69549,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/538754172",
+   "name": "小川町パークビル",
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 94,
+   "lng": 139.76162,
+   "lat": 35.69593,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1188791493",
+   "name": "NABOCUL TOWER",
+   "levels": 10,
+   "height": null,
+   "building": "office",
+   "area": 285,
+   "lng": 139.75467,
+   "lat": 35.69667,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1217287767",
+   "name": null,
+   "levels": 10,
+   "height": null,
+   "building": "yes",
+   "area": 497,
+   "lng": 139.75449,
+   "lat": 35.69456,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/67027571",
+   "name": "杏雲堂病院",
+   "levels": 9,
+   "height": 35,
+   "building": "hospital",
+   "area": 1297,
+   "lng": 139.76295,
+   "lat": 35.69838,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/139090378",
+   "name": "神田神保町ビル",
+   "levels": 9,
+   "height": null,
+   "building": "commercial",
+   "area": 616,
+   "lng": 139.75795,
+   "lat": 35.69507,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/143027636",
+   "name": "井口ビル",
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 277,
+   "lng": 139.76392,
+   "lat": 35.69889,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144481792",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 168,
+   "lng": 139.75524,
+   "lat": 35.69472,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144481824",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 124,
+   "lng": 139.75471,
+   "lat": 35.69504,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144481849",
+   "name": "株式会社集英社",
+   "levels": 9,
+   "height": null,
+   "building": "commercial",
+   "area": 1220,
+   "lng": 139.75511,
+   "lat": 35.69534,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510606",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 338,
+   "lng": 139.75228,
+   "lat": 35.69701,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510618",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 169,
+   "lng": 139.75174,
+   "lat": 35.69578,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510649",
+   "name": "京王プレッソイン",
+   "levels": 9,
+   "height": null,
+   "building": "hotel",
+   "area": 351,
+   "lng": 139.7519,
+   "lat": 35.69701,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510750",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 48,
+   "lng": 139.7513,
+   "lat": 35.69634,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510751",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 451,
+   "lng": 139.75243,
+   "lat": 35.69609,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510788",
+   "name": "東栄九段ビル",
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 91,
+   "lng": 139.75124,
+   "lat": 35.69654,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510791",
+   "name": "東建ニューハイツ九段",
+   "levels": 9,
+   "height": null,
+   "building": "apartments",
+   "area": 648,
+   "lng": 139.75182,
+   "lat": 35.69656,
+   "have": [
+    "developer",
+    "general_contractor"
+   ],
+   "roles": {
+    "general_contractor": [
+     "大木建設"
+    ],
+    "developer": [
+     "東京建物"
+    ]
+   }
+  },
+  {
+   "cid": "way/171673485",
+   "name": "神田駿河台ビル",
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 290,
+   "lng": 139.7617,
+   "lat": 35.69583,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175989682",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 1028,
+   "lng": 139.75967,
+   "lat": 35.69855,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175993820",
+   "name": "ミレーネ神保町ビル",
+   "levels": 9,
+   "height": null,
+   "building": "commercial",
+   "area": 848,
+   "lng": 139.75761,
+   "lat": 35.69626,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/188158814",
+   "name": "オームビル",
+   "levels": 9,
+   "height": null,
+   "building": "commercial",
+   "area": 58,
+   "lng": 139.76128,
+   "lat": 35.69274,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/215359170",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "commercial",
+   "area": 651,
+   "lng": 139.76483,
+   "lat": 35.69515,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/222772552",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 107,
+   "lng": 139.75335,
+   "lat": 35.69552,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/222772555",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 179,
+   "lng": 139.75344,
+   "lat": 35.69546,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231541004",
+   "name": "寿ビル",
+   "levels": 9,
+   "height": null,
+   "building": "commercial",
+   "area": 434,
+   "lng": 139.76135,
+   "lat": 35.6931,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231715925",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "office",
+   "area": 159,
+   "lng": 139.76241,
+   "lat": 35.69505,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778822",
+   "name": "IVYビル",
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 144,
+   "lng": 139.75849,
+   "lat": 35.69619,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778894",
+   "name": "よりたてビル",
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 58,
+   "lng": 139.75452,
+   "lat": 35.69528,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778917",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 81,
+   "lng": 139.76105,
+   "lat": 35.69484,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778948",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 70,
+   "lng": 139.76105,
+   "lat": 35.69477,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779026",
+   "name": "神田1丁目ビル",
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 109,
+   "lng": 139.75823,
+   "lat": 35.69644,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779190",
+   "name": "武蔵屋ビル",
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 72,
+   "lng": 139.75571,
+   "lat": 35.6957,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/442722247",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 1386,
+   "lng": 139.75639,
+   "lat": 35.69388,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/543504315",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "apartments",
+   "area": 54,
+   "lng": 139.76004,
+   "lat": 35.6981,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/635091910",
+   "name": "警視庁神田警察署庁舎",
+   "levels": 9,
+   "height": 40,
+   "building": "yes",
+   "area": 469,
+   "lng": 139.76051,
+   "lat": 35.69276,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1189132383",
+   "name": "丸元ビル",
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 237,
+   "lng": 139.75402,
+   "lat": 35.69605,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1189132386",
+   "name": "九段ロイヤルビル",
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 318,
+   "lng": 139.75418,
+   "lat": 35.6961,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1189318146",
+   "name": "昭和ビル",
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 43,
+   "lng": 139.75572,
+   "lat": 35.69562,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1190947111",
+   "name": "YNビル",
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 43,
+   "lng": 139.75479,
+   "lat": 35.69605,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1190947113",
+   "name": "高橋ビル",
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 220,
+   "lng": 139.75474,
+   "lat": 35.6961,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1395887120",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 214,
+   "lng": 139.76184,
+   "lat": 35.69547,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/145409084",
+   "name": null,
+   "levels": 9,
+   "height": null,
+   "building": "yes",
+   "area": 175,
+   "lng": 139.75953,
+   "lat": 35.69184,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/188158787",
+   "name": "安田シーケンスタワー",
+   "levels": 9,
+   "height": null,
+   "building": "commercial",
+   "area": 646,
+   "lng": 139.76234,
+   "lat": 35.69247,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/222772556",
+   "name": "ニュー九段ビル",
+   "levels": null,
+   "height": 30,
+   "building": "yes",
+   "area": 576,
+   "lng": 139.75328,
+   "lat": 35.69539,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1189132385",
+   "name": "ACN神保町ビル",
+   "levels": null,
+   "height": 30,
+   "building": "yes",
+   "area": 92,
+   "lng": 139.75427,
+   "lat": 35.69603,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "relation/4081004",
+   "name": "明治大学創立１００周年記念大学会館",
+   "levels": 8,
+   "height": null,
+   "building": "university",
+   "area": 1335,
+   "lng": 139.76205,
+   "lat": 35.69809,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/137827901",
+   "name": "ニュー駿河台ビル",
+   "levels": 8,
+   "height": null,
+   "building": "office",
+   "area": 441,
+   "lng": 139.7626,
+   "lat": 35.69899,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/143027652",
+   "name": null,
+   "levels": 8,
+   "height": 23,
+   "building": "office",
+   "area": 199,
+   "lng": 139.76555,
+   "lat": 35.6977,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144384793",
+   "name": null,
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 82,
+   "lng": 139.75224,
+   "lat": 35.69533,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144481758",
+   "name": null,
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 750,
+   "lng": 139.75556,
+   "lat": 35.69448,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144481780",
+   "name": "集英社アネックスビル",
+   "levels": 8,
+   "height": null,
+   "building": "office",
+   "area": 1139,
+   "lng": 139.755,
+   "lat": 35.69498,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144481794",
+   "name": "日本教育会館",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 1466,
+   "lng": 139.75629,
+   "lat": 35.69428,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144481803",
+   "name": null,
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 299,
+   "lng": 139.75542,
+   "lat": 35.69501,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144481811",
+   "name": null,
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 143,
+   "lng": 139.75425,
+   "lat": 35.69505,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144481813",
+   "name": null,
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 163,
+   "lng": 139.75425,
+   "lat": 35.69489,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144481814",
+   "name": "金星ビル",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 90,
+   "lng": 139.75397,
+   "lat": 35.69507,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144481833",
+   "name": "集英社神保町３丁目共同ビル",
+   "levels": 8,
+   "height": null,
+   "building": "office",
+   "area": 473,
+   "lng": 139.75552,
+   "lat": 35.69471,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510622",
+   "name": null,
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 251,
+   "lng": 139.7519,
+   "lat": 35.69586,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510701",
+   "name": null,
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 179,
+   "lng": 139.75143,
+   "lat": 35.69622,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510712",
+   "name": null,
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 197,
+   "lng": 139.75146,
+   "lat": 35.69614,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510785",
+   "name": "大橋ビル",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 112,
+   "lng": 139.75152,
+   "lat": 35.69573,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510804",
+   "name": "井門九段下ビル",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 144,
+   "lng": 139.75116,
+   "lat": 35.69682,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150601416",
+   "name": null,
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 517,
+   "lng": 139.76183,
+   "lat": 35.69563,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150601418",
+   "name": "倉田ビル",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 54,
+   "lng": 139.76097,
+   "lat": 35.69551,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/170401318",
+   "name": "お茶の水CRビル",
+   "levels": 8,
+   "height": null,
+   "building": "retail",
+   "area": 93,
+   "lng": 139.76288,
+   "lat": 35.70007,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171673466",
+   "name": "内外地図ビル",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 161,
+   "lng": 139.76181,
+   "lat": 35.69644,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171673473",
+   "name": "中北ビル",
+   "levels": 8,
+   "height": null,
+   "building": "office",
+   "area": 161,
+   "lng": 139.76173,
+   "lat": 35.69614,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171673483",
+   "name": "メアリヒト御茶ノ水ビル",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 122,
+   "lng": 139.76167,
+   "lat": 35.69604,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171673484",
+   "name": "第2龍名館ビル",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 554,
+   "lng": 139.76141,
+   "lat": 35.69673,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175987689",
+   "name": "タキイ東京ビル",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 1072,
+   "lng": 139.75937,
+   "lat": 35.69639,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175994001",
+   "name": null,
+   "levels": 8,
+   "height": null,
+   "building": "apartments",
+   "area": 366,
+   "lng": 139.75993,
+   "lat": 35.69887,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/208498664",
+   "name": "三省堂書店ビル",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 1554,
+   "lng": 139.7606,
+   "lat": 35.69561,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231540731",
+   "name": "錦三ビル",
+   "levels": 8,
+   "height": null,
+   "building": "commercial",
+   "area": 710,
+   "lng": 139.76139,
+   "lat": 35.69329,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779080",
+   "name": null,
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 55,
+   "lng": 139.75914,
+   "lat": 35.69619,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779099",
+   "name": "たちばなやビル",
+   "levels": 8,
+   "height": null,
+   "building": "commercial",
+   "area": 51,
+   "lng": 139.7614,
+   "lat": 35.69451,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779122",
+   "name": null,
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 47,
+   "lng": 139.75597,
+   "lat": 35.69492,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779145",
+   "name": "東京堂神保町第3ビルディング",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 267,
+   "lng": 139.76032,
+   "lat": 35.6955,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779192",
+   "name": null,
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 85,
+   "lng": 139.75307,
+   "lat": 35.69605,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779212",
+   "name": null,
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 342,
+   "lng": 139.76008,
+   "lat": 35.69552,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779240",
+   "name": "マツシタビル",
+   "levels": 8,
+   "height": null,
+   "building": "commercial",
+   "area": 193,
+   "lng": 139.76145,
+   "lat": 35.69484,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/232719468",
+   "name": "タニグチビル",
+   "levels": 8,
+   "height": null,
+   "building": "office",
+   "area": 119,
+   "lng": 139.76263,
+   "lat": 35.69804,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/372672185",
+   "name": "千代田印刷会館",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 221,
+   "lng": 139.76246,
+   "lat": 35.69295,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1189132382",
+   "name": "第3東ビル",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 137,
+   "lng": 139.75393,
+   "lat": 35.69616,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1189132389",
+   "name": "東京建物神保町ビル",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 1048,
+   "lng": 139.7556,
+   "lat": 35.69621,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "東京建物"
+    ]
+   }
+  },
+  {
+   "cid": "way/1189403646",
+   "name": "りそな九段ビル",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 832,
+   "lng": 139.7518,
+   "lat": 35.69512,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1189403648",
+   "name": "住友神保町ビル",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 747,
+   "lng": 139.75418,
+   "lat": 35.69462,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "住友不動産"
+    ]
+   }
+  },
+  {
+   "cid": "way/1189403650",
+   "name": null,
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 128,
+   "lng": 139.75398,
+   "lat": 35.69461,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1189403651",
+   "name": "清和ビル",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 188,
+   "lng": 139.75385,
+   "lat": 35.6947,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1395887117",
+   "name": null,
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 200,
+   "lng": 139.76223,
+   "lat": 35.69519,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1395887129",
+   "name": "大栄堂ビル",
+   "levels": 8,
+   "height": null,
+   "building": "yes",
+   "area": 207,
+   "lng": 139.76214,
+   "lat": 35.69525,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/139090379",
+   "name": "一ツ橋ビル",
+   "levels": null,
+   "height": 25,
+   "building": "yes",
+   "area": 1310,
+   "lng": 139.75627,
+   "lat": 35.69459,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144481836",
+   "name": "住友不動産一ツ橋ビル",
+   "levels": null,
+   "height": 25,
+   "building": "yes",
+   "area": 632,
+   "lng": 139.75552,
+   "lat": 35.69425,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "住友不動産"
+    ]
+   }
+  },
+  {
+   "cid": "way/1189132384",
+   "name": "田村ビル",
+   "levels": null,
+   "height": 25,
+   "building": "yes",
+   "area": 264,
+   "lng": 139.75436,
+   "lat": 35.69615,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1189132387",
+   "name": "Daiwa神保町ビル",
+   "levels": null,
+   "height": 25,
+   "building": "yes",
+   "area": 366,
+   "lng": 139.75449,
+   "lat": 35.69612,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "大和証券オフィス投資法人"
+    ]
+   }
+  },
+  {
+   "cid": "way/137827903",
+   "name": "近江兄弟社ビル",
+   "levels": 7,
+   "height": null,
+   "building": "retail",
+   "area": 166,
+   "lng": 139.76274,
+   "lat": 35.69908,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510603",
+   "name": "Green Oak",
+   "levels": 7,
+   "height": null,
+   "building": "yes",
+   "area": 457,
+   "lng": 139.75113,
+   "lat": 35.69701,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175987665",
+   "name": "タイロ猿楽町ビル",
+   "levels": 7,
+   "height": null,
+   "building": "yes",
+   "area": 59,
+   "lng": 139.75961,
+   "lat": 35.69751,
+   "have": [
+    "developer"
+   ],
+   "roles": {
+    "developer": [
+     "住友不動産"
+    ]
+   }
+  },
+  {
+   "cid": "way/231716186",
+   "name": "アイピー第一ビル",
+   "levels": 7,
+   "height": null,
+   "building": "yes",
+   "area": 112,
+   "lng": 139.76018,
+   "lat": 35.69622,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778785",
+   "name": "和田ビル",
+   "levels": 7,
+   "height": null,
+   "building": "yes",
+   "area": 68,
+   "lng": 139.75859,
+   "lat": 35.69619,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779215",
+   "name": "辛保ビル",
+   "levels": 7,
+   "height": null,
+   "building": "yes",
+   "area": 350,
+   "lng": 139.75411,
+   "lat": 35.69531,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779267",
+   "name": "レジディア九段下",
+   "levels": 7,
+   "height": null,
+   "building": "yes",
+   "area": 433,
+   "lng": 139.7561,
+   "lat": 35.69498,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "アドバンス・レジデンス投資法人"
+    ]
+   }
+  },
+  {
+   "cid": "way/327519001",
+   "name": "樋谷ビル",
+   "levels": 7,
+   "height": null,
+   "building": "yes",
+   "area": 22,
+   "lng": 139.75958,
+   "lat": 35.69619,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/327519004",
+   "name": "神保町サンビルディング",
+   "levels": 7,
+   "height": null,
+   "building": "yes",
+   "area": 283,
+   "lng": 139.75941,
+   "lat": 35.69621,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/372672183",
+   "name": "ランドステージお茶の水",
+   "levels": 7,
+   "height": null,
+   "building": "yes",
+   "area": 457,
+   "lng": 139.76213,
+   "lat": 35.69327,
+   "have": [
+    "developer",
+    "general_contractor"
+   ],
+   "roles": {
+    "general_contractor": [
+     "ナカノフドー建設"
+    ],
+    "developer": [
+     "青山メインランド"
+    ]
+   }
+  },
+  {
+   "cid": "way/374799929",
+   "name": "ヒルクレスト御茶ノ水",
+   "levels": 7,
+   "height": null,
+   "building": "office",
+   "area": 469,
+   "lng": 139.76282,
+   "lat": 35.69944,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1188791503",
+   "name": "宏正ビル",
+   "levels": 7,
+   "height": null,
+   "building": "yes",
+   "area": 515,
+   "lng": 139.75352,
+   "lat": 35.69701,
+   "have": [
+    "developer",
+    "general_contractor"
+   ],
+   "roles": {
+    "general_contractor": [
+     "西松建設"
+    ],
+    "developer": [
+     "学校法人専修大学"
+    ]
+   }
+  },
+  {
+   "cid": "way/144510686",
+   "name": "伊藤ビル",
+   "levels": 6,
+   "height": null,
+   "building": "yes",
+   "area": 25,
+   "lng": 139.75127,
+   "lat": 35.69648,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510705",
+   "name": "九段下清新ビル",
+   "levels": 6,
+   "height": null,
+   "building": "yes",
+   "area": 103,
+   "lng": 139.75146,
+   "lat": 35.69597,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/152617888",
+   "name": "ティピリエ",
+   "levels": 6,
+   "height": null,
+   "building": "commercial",
+   "area": 40,
+   "lng": 139.76476,
+   "lat": 35.69945,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231540728",
+   "name": "浜田ビル",
+   "levels": 6,
+   "height": null,
+   "building": "commercial",
+   "area": 63,
+   "lng": 139.76151,
+   "lat": 35.69302,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231540869",
+   "name": "ほぼ日神田ビル",
+   "levels": 6,
+   "height": null,
+   "building": "commercial",
+   "area": 342,
+   "lng": 139.7614,
+   "lat": 35.69345,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231716113",
+   "name": "TKビル",
+   "levels": 6,
+   "height": null,
+   "building": "yes",
+   "area": 84,
+   "lng": 139.75986,
+   "lat": 35.69662,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778793",
+   "name": "神保町YMUビル",
+   "levels": 6,
+   "height": null,
+   "building": "yes",
+   "area": 112,
+   "lng": 139.76142,
+   "lat": 35.6947,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778899",
+   "name": "三光堂ビル",
+   "levels": 6,
+   "height": null,
+   "building": "yes",
+   "area": 98,
+   "lng": 139.75898,
+   "lat": 35.69575,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778918",
+   "name": "友田三和ビル",
+   "levels": 6,
+   "height": null,
+   "building": "yes",
+   "area": 264,
+   "lng": 139.75989,
+   "lat": 35.69477,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/369261533",
+   "name": "振天堂ビル",
+   "levels": 6,
+   "height": null,
+   "building": "yes",
+   "area": 53,
+   "lng": 139.76144,
+   "lat": 35.69646,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/369317664",
+   "name": "オオタビル",
+   "levels": 6,
+   "height": null,
+   "building": "yes",
+   "area": 57,
+   "lng": 139.76123,
+   "lat": 35.69586,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/540710796",
+   "name": "元町館",
+   "levels": 6,
+   "height": null,
+   "building": "yes",
+   "area": 97,
+   "lng": 139.75928,
+   "lat": 35.7027,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1189132381",
+   "name": "昭文館ビル",
+   "levels": 6,
+   "height": null,
+   "building": "yes",
+   "area": 250,
+   "lng": 139.75387,
+   "lat": 35.69626,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210425285",
+   "name": "日本大学理工学部 駿河台校舎1号館",
+   "levels": null,
+   "height": 20,
+   "building": "yes",
+   "area": 1572,
+   "lng": 139.76361,
+   "lat": 35.69761,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/137828514",
+   "name": "日本大学理工学部8号館",
+   "levels": null,
+   "height": 18,
+   "building": "yes",
+   "area": 604,
+   "lng": 139.76136,
+   "lat": 35.69878,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/105430989",
+   "name": "共立女子中学高等学校",
+   "levels": 5,
+   "height": null,
+   "building": "yes",
+   "area": 4317,
+   "lng": 139.75753,
+   "lat": 35.69314,
+   "have": [],
+   "roles": {
+    "other": [
+     "学校法人共立女子学園"
+    ]
+   }
+  },
+  {
+   "cid": "way/171673454",
+   "name": "OGAWAMACHI HIKARI BLDG.",
+   "levels": 5,
+   "height": null,
+   "building": "yes",
+   "area": 67,
+   "lng": 139.76081,
+   "lat": 35.69636,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171673481",
+   "name": "紫紺館",
+   "levels": 5,
+   "height": null,
+   "building": "office",
+   "area": 495,
+   "lng": 139.76189,
+   "lat": 35.69658,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171673486",
+   "name": "ミズノ株式会社",
+   "levels": 5,
+   "height": null,
+   "building": "commercial",
+   "area": 897,
+   "lng": 139.76223,
+   "lat": 35.69646,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175987633",
+   "name": "新日貿ビル",
+   "levels": 5,
+   "height": null,
+   "building": "yes",
+   "area": 675,
+   "lng": 139.75997,
+   "lat": 35.69758,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175989685",
+   "name": "千代田ビル",
+   "levels": 5,
+   "height": null,
+   "building": "yes",
+   "area": 924,
+   "lng": 139.75985,
+   "lat": 35.69822,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210425256",
+   "name": "瀬川ビル",
+   "levels": 5,
+   "height": null,
+   "building": "office",
+   "area": 1445,
+   "lng": 139.76426,
+   "lat": 35.69926,
+   "have": [
+    "developer",
+    "general_contractor"
+   ],
+   "roles": {
+    "general_contractor": [
+     "三井建設"
+    ],
+    "developer": [
+     "日鉄興和不動産"
+    ]
+   }
+  },
+  {
+   "cid": "way/210425266",
+   "name": "レモン画翠",
+   "levels": 5,
+   "height": null,
+   "building": "retail",
+   "area": 64,
+   "lng": 139.76441,
+   "lat": 35.69954,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210425272",
+   "name": "第87東京ビル",
+   "levels": 5,
+   "height": null,
+   "building": "retail",
+   "area": 97,
+   "lng": 139.76425,
+   "lat": 35.69958,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210425273",
+   "name": "中茂ビル",
+   "levels": 5,
+   "height": null,
+   "building": "retail",
+   "area": 69,
+   "lng": 139.76433,
+   "lat": 35.69876,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665369",
+   "name": "日経タイプビル",
+   "levels": 5,
+   "height": null,
+   "building": "yes",
+   "area": 186,
+   "lng": 139.76588,
+   "lat": 35.6939,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778802",
+   "name": "U Biz 神田神保町",
+   "levels": 5,
+   "height": null,
+   "building": "yes",
+   "area": 49,
+   "lng": 139.75623,
+   "lat": 35.69679,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778850",
+   "name": "アキモトビル",
+   "levels": 5,
+   "height": null,
+   "building": "yes",
+   "area": 53,
+   "lng": 139.76143,
+   "lat": 35.69493,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "アキモトビル"
+    ]
+   }
+  },
+  {
+   "cid": "way/231778940",
+   "name": "帆刈ビル",
+   "levels": 5,
+   "height": null,
+   "building": "yes",
+   "area": 96,
+   "lng": 139.75825,
+   "lat": 35.69631,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779049",
+   "name": "K-Village",
+   "levels": 5,
+   "height": null,
+   "building": "yes",
+   "area": 80,
+   "lng": 139.75865,
+   "lat": 35.69619,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779070",
+   "name": "清田ビル",
+   "levels": 5,
+   "height": null,
+   "building": "commercial",
+   "area": 56,
+   "lng": 139.75912,
+   "lat": 35.69522,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779224",
+   "name": "三村ビル",
+   "levels": 5,
+   "height": null,
+   "building": "yes",
+   "area": 150,
+   "lng": 139.75919,
+   "lat": 35.69751,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/257902951",
+   "name": "ウィーンビル",
+   "levels": 5,
+   "height": null,
+   "building": "retail",
+   "area": 188,
+   "lng": 139.76387,
+   "lat": 35.69946,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1126067719",
+   "name": "小川町細野ビル",
+   "levels": 5,
+   "height": null,
+   "building": "yes",
+   "area": 56,
+   "lng": 139.76177,
+   "lat": 35.69638,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "relation/4844870",
+   "name": "日本大学歯学部総合歯学研究所１号館",
+   "levels": null,
+   "height": 15,
+   "building": "yes",
+   "area": 1720,
+   "lng": 139.76321,
+   "lat": 35.69777,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "日本大学"
+    ]
+   }
+  },
+  {
+   "cid": "way/144481793",
+   "name": "山屋ビル",
+   "levels": 4,
+   "height": null,
+   "building": "yes",
+   "area": 56,
+   "lng": 139.75471,
+   "lat": 35.69487,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/152617887",
+   "name": "友利ビル",
+   "levels": 4,
+   "height": null,
+   "building": "retail",
+   "area": 75,
+   "lng": 139.76484,
+   "lat": 35.69942,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171673445",
+   "name": "駿河台ヤギビル",
+   "levels": 4,
+   "height": null,
+   "building": "yes",
+   "area": 385,
+   "lng": 139.76185,
+   "lat": 35.69595,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171673450",
+   "name": "第一万水ビル",
+   "levels": 4,
+   "height": null,
+   "building": "yes",
+   "area": 105,
+   "lng": 139.76118,
+   "lat": 35.69652,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171673467",
+   "name": "漢陽ビル",
+   "levels": 4,
+   "height": null,
+   "building": "yes",
+   "area": 69,
+   "lng": 139.76096,
+   "lat": 35.6964,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175987662",
+   "name": "武藤ビル",
+   "levels": 4,
+   "height": null,
+   "building": "yes",
+   "area": 59,
+   "lng": 139.75891,
+   "lat": 35.69657,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687431",
+   "name": "千石屋ビル",
+   "levels": 4,
+   "height": null,
+   "building": "yes",
+   "area": 185,
+   "lng": 139.75913,
+   "lat": 35.69662,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/217745106",
+   "name": "お茶の水鎌倉ビル",
+   "levels": 4,
+   "height": null,
+   "building": "office",
+   "area": 68,
+   "lng": 139.76307,
+   "lat": 35.69879,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231715979",
+   "name": "大栄堂ビル2",
+   "levels": 4,
+   "height": null,
+   "building": "retail",
+   "area": 33,
+   "lng": 139.76285,
+   "lat": 35.69546,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231716167",
+   "name": "糸原ビル",
+   "levels": 4,
+   "height": null,
+   "building": "yes",
+   "area": 47,
+   "lng": 139.75968,
+   "lat": 35.69685,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778882",
+   "name": "漢陽商事ビル",
+   "levels": 4,
+   "height": null,
+   "building": "yes",
+   "area": 139,
+   "lng": 139.75901,
+   "lat": 35.69631,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778976",
+   "name": "英光ビル",
+   "levels": 4,
+   "height": null,
+   "building": "yes",
+   "area": 94,
+   "lng": 139.75723,
+   "lat": 35.69557,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779098",
+   "name": "神田モーリビル",
+   "levels": 4,
+   "height": null,
+   "building": "yes",
+   "area": 61,
+   "lng": 139.7608,
+   "lat": 35.69529,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779241",
+   "name": "第3野口ビル",
+   "levels": 4,
+   "height": null,
+   "building": "yes",
+   "area": 54,
+   "lng": 139.75899,
+   "lat": 35.69646,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/374514469",
+   "name": "御茶の水美術学院",
+   "levels": 4,
+   "height": null,
+   "building": "college",
+   "area": 254,
+   "lng": 139.76204,
+   "lat": 35.70037,
+   "have": [],
+   "roles": {
+    "other": [
+     "学校法人服部学園"
+    ]
+   }
+  },
+  {
+   "cid": "way/171215879",
+   "name": "日本大学経済学部 7号館",
+   "levels": 3,
+   "height": null,
+   "building": "yes",
+   "area": 967,
+   "lng": 139.75517,
+   "lat": 35.70047,
+   "have": [
+    "general_contractor"
+   ],
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ]
+   }
+  },
+  {
+   "cid": "way/175987621",
+   "name": "日商第二ビル",
+   "levels": 3,
+   "height": null,
+   "building": "yes",
+   "area": 143,
+   "lng": 139.75955,
+   "lat": 35.69655,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175987629",
+   "name": "助六ビル",
+   "levels": 3,
+   "height": null,
+   "building": "yes",
+   "area": 22,
+   "lng": 139.75883,
+   "lat": 35.69658,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175987681",
+   "name": "confort.K",
+   "levels": 3,
+   "height": null,
+   "building": "yes",
+   "area": 111,
+   "lng": 139.75962,
+   "lat": 35.69645,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231540883",
+   "name": "神田近藤ビル",
+   "levels": 3,
+   "height": null,
+   "building": "commercial",
+   "area": 61,
+   "lng": 139.76144,
+   "lat": 35.69303,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/236952894",
+   "name": "SKビル",
+   "levels": 3,
+   "height": null,
+   "building": "retail",
+   "area": 118,
+   "lng": 139.7635,
+   "lat": 35.69961,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/373392412",
+   "name": "ローヤル錦町ビル",
+   "levels": 3,
+   "height": null,
+   "building": "yes",
+   "area": 177,
+   "lng": 139.762,
+   "lat": 35.69351,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/933887566",
+   "name": "専修大学",
+   "levels": 3,
+   "height": null,
+   "building": "yes",
+   "area": 2991,
+   "lng": 139.75383,
+   "lat": 35.69676,
+   "have": [],
+   "roles": {
+    "other": [
+     "学校法人専修大学"
+    ]
+   }
+  },
+  {
+   "cid": "way/1178572936",
+   "name": "藤本ビル",
+   "levels": 3,
+   "height": null,
+   "building": "yes",
+   "area": 27,
+   "lng": 139.76061,
+   "lat": 35.69531,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/236952892",
+   "name": "神田警察署お茶の水交番",
+   "levels": 2,
+   "height": null,
+   "building": "public",
+   "area": 31,
+   "lng": 139.76323,
+   "lat": 35.69993,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/269569486",
+   "name": "ADONYS-Tokyo",
+   "levels": 2,
+   "height": null,
+   "building": "yes",
+   "area": 60,
+   "lng": 139.76257,
+   "lat": 35.69792,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/327519003",
+   "name": "石井スポーツ",
+   "levels": 2,
+   "height": null,
+   "building": "roof",
+   "area": 28,
+   "lng": 139.75966,
+   "lat": 35.69618,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/374225372",
+   "name": "お茶の水サンクレール",
+   "levels": 2,
+   "height": null,
+   "building": "retail",
+   "area": 747,
+   "lng": 139.76493,
+   "lat": 35.6991,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/236704253",
+   "name": "新御茶ノ水駅前郵便局",
+   "levels": 1,
+   "height": null,
+   "building": "office",
+   "area": 312,
+   "lng": 139.7646,
+   "lat": 35.69631,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "relation/4079199",
+   "name": "記念文庫",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 4647,
+   "lng": 139.76137,
+   "lat": 35.69738,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "明治大学"
+    ]
+   }
+  },
+  {
+   "cid": "relation/4080915",
+   "name": "アカデミーコモン",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 3891,
+   "lng": 139.76207,
+   "lat": 35.69865,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "relation/4080936",
+   "name": "ニコライ堂",
+   "levels": null,
+   "height": null,
+   "building": "cathedral",
+   "area": 965,
+   "lng": 139.7655,
+   "lat": 35.69802,
+   "have": [
+    "owner",
+    "general_contractor"
+   ],
+   "roles": {
+    "owner": [
+     "日本ハリストス正教会"
+    ],
+    "general_contractor": [
+     "清水建設"
+    ]
+   }
+  },
+  {
+   "cid": "relation/4080979",
+   "name": "明治大学",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 1328,
+   "lng": 139.761,
+   "lat": 35.69755,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "relation/4852779",
+   "name": "日本大学理工学部工業化学科",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 1168,
+   "lng": 139.76122,
+   "lat": 35.69848,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "relation/4852811",
+   "name": "コトー駿河台",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 515,
+   "lng": 139.76111,
+   "lat": 35.69885,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "relation/7904427",
+   "name": "㈶日本ハリストス正教会教團府主教庁宗務総局",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 677,
+   "lng": 139.76484,
+   "lat": 35.69827,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "relation/9323173",
+   "name": "千代田ファーストビル西館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 2054,
+   "lng": 139.75304,
+   "lat": 35.69828,
+   "have": [
+    "developer",
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "住友不動産"
+    ],
+    "developer": [
+     "住友不動産"
+    ]
+   }
+  },
+  {
+   "cid": "way/43935790",
+   "name": "清水門",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 268,
+   "lng": 139.75262,
+   "lat": 35.6928,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "日本国",
+     "文部科学省"
+    ]
+   }
+  },
+  {
+   "cid": "way/46986182",
+   "name": "東京都医師会館",
+   "levels": null,
+   "height": null,
+   "building": "hospital",
+   "area": 843,
+   "lng": 139.7613,
+   "lat": 35.69944,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/46986520",
+   "name": "日本大学 法学部",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 2944,
+   "lng": 139.75425,
+   "lat": 35.69973,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/86867129",
+   "name": "10号館",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 871,
+   "lng": 139.76064,
+   "lat": 35.6983,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/86867131",
+   "name": "14号館",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 1112,
+   "lng": 139.7604,
+   "lat": 35.69861,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/112307863",
+   "name": "神田古書センタービル",
+   "levels": null,
+   "height": null,
+   "building": "retail",
+   "area": 216,
+   "lng": 139.75739,
+   "lat": 35.69566,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/137827902",
+   "name": "お茶の水クリスチャンセンター",
+   "levels": null,
+   "height": null,
+   "building": "office",
+   "area": 873,
+   "lng": 139.76269,
+   "lat": 35.69924,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/139090371",
+   "name": "神保町101ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 449,
+   "lng": 139.75883,
+   "lat": 35.69473,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/139090385",
+   "name": "集英社神保町ビル",
+   "levels": null,
+   "height": null,
+   "building": "office",
+   "area": 902,
+   "lng": 139.75802,
+   "lat": 35.6947,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/143027620",
+   "name": "日本大学理工学部10号館",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 256,
+   "lng": 139.76595,
+   "lat": 35.6975,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144351881",
+   "name": "ヒューリック九段ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 1875,
+   "lng": 139.75043,
+   "lat": 35.69629,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "ヒューリック"
+    ]
+   }
+  },
+  {
+   "cid": "way/144384735",
+   "name": "九段坂上KSビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 2113,
+   "lng": 139.74933,
+   "lat": 35.6957,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144384757",
+   "name": "皇警宿舎1号館",
+   "levels": null,
+   "height": null,
+   "building": "apartments",
+   "area": 25,
+   "lng": 139.75362,
+   "lat": 35.69273,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144384894",
+   "name": "築土神社",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 187,
+   "lng": 139.74998,
+   "lat": 35.69605,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144481819",
+   "name": "都ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 166,
+   "lng": 139.75459,
+   "lat": 35.69505,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144505884",
+   "name": "東京レジデンス",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 1202,
+   "lng": 139.75142,
+   "lat": 35.69884,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510661",
+   "name": "九段河合ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 46,
+   "lng": 139.75139,
+   "lat": 35.69657,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510668",
+   "name": "サンブリッジ九段ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 139,
+   "lng": 139.75096,
+   "lat": 35.69732,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510674",
+   "name": "吉助九段北ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 131,
+   "lng": 139.75156,
+   "lat": 35.69657,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510731",
+   "name": "カントー本社ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 316,
+   "lng": 139.75134,
+   "lat": 35.69684,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144510811",
+   "name": "VORT九段下brooks",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 220,
+   "lng": 139.75144,
+   "lat": 35.69635,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150507045",
+   "name": "源興號ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 100,
+   "lng": 139.7593,
+   "lat": 35.69579,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150507046",
+   "name": "NSE BLDG.",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 28,
+   "lng": 139.75936,
+   "lat": 35.69579,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150601422",
+   "name": "神田靖国通りビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 283,
+   "lng": 139.76146,
+   "lat": 35.69504,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150609441",
+   "name": "M&Cビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 422,
+   "lng": 139.76443,
+   "lat": 35.69403,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150609442",
+   "name": "Miyajima BLD",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 142,
+   "lng": 139.76259,
+   "lat": 35.69425,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150609443",
+   "name": "オプティックスビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 245,
+   "lng": 139.76237,
+   "lat": 35.69434,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150609444",
+   "name": "兼七ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 81,
+   "lng": 139.76455,
+   "lat": 35.69421,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150609445",
+   "name": "加藤ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 185,
+   "lng": 139.76343,
+   "lat": 35.69412,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150609459",
+   "name": "とみん神田ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 571,
+   "lng": 139.76179,
+   "lat": 35.69477,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150609460",
+   "name": "松岡小川町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 179,
+   "lng": 139.76464,
+   "lat": 35.69419,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150609461",
+   "name": "温恭堂ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 107,
+   "lng": 139.76451,
+   "lat": 35.69415,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "温恭堂ビル"
+    ]
+   }
+  },
+  {
+   "cid": "way/150609462",
+   "name": "紀陽東京ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 360,
+   "lng": 139.76301,
+   "lat": 35.69416,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/150610338",
+   "name": "NBF小川町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 838,
+   "lng": 139.76607,
+   "lat": 35.69449,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "日本ビルファンド投資法人"
+    ]
+   }
+  },
+  {
+   "cid": "way/152620300",
+   "name": "Century Tower",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 1720,
+   "lng": 139.75977,
+   "lat": 35.70231,
+   "have": [
+    "owner",
+    "general_contractor"
+   ],
+   "roles": {
+    "owner": [
+     "学校法人順天堂"
+    ],
+    "general_contractor": [
+     "大林組"
+    ]
+   }
+  },
+  {
+   "cid": "way/152620306",
+   "name": "NPC24H",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 1294,
+   "lng": 139.75741,
+   "lat": 35.70219,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "日本パーキング"
+    ]
+   }
+  },
+  {
+   "cid": "way/170334937",
+   "name": "お茶の水廣田ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 331,
+   "lng": 139.76278,
+   "lat": 35.69977,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/170401326",
+   "name": "お茶の水高木ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 151,
+   "lng": 139.76297,
+   "lat": 35.70003,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215824",
+   "name": "日本大学法学部10号館",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 833,
+   "lng": 139.75384,
+   "lat": 35.7006,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215825",
+   "name": "東急ステイ水道橋",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 468,
+   "lng": 139.75656,
+   "lat": 35.70086,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215833",
+   "name": "庭のホテル",
+   "levels": null,
+   "height": null,
+   "building": "hotel",
+   "area": 835,
+   "lng": 139.75669,
+   "lat": 35.70061,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215850",
+   "name": "山田ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 83,
+   "lng": 139.75423,
+   "lat": 35.70015,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215864",
+   "name": "プライム水道橋ビル",
+   "levels": null,
+   "height": null,
+   "building": "office",
+   "area": 472,
+   "lng": 139.75346,
+   "lat": 35.70157,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215867",
+   "name": "東京歯科大学 南棟",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 552,
+   "lng": 139.755,
+   "lat": 35.7009,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215883",
+   "name": "三崎町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 1322,
+   "lng": 139.75598,
+   "lat": 35.70085,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215888",
+   "name": "石川ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 155,
+   "lng": 139.75324,
+   "lat": 35.70174,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215891",
+   "name": "水道橋ニッカビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 67,
+   "lng": 139.75393,
+   "lat": 35.70149,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215909",
+   "name": "日本大学法学部11号館",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 99,
+   "lng": 139.75412,
+   "lat": 35.70014,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215911",
+   "name": "鳳ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 98,
+   "lng": 139.7553,
+   "lat": 35.70079,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215913",
+   "name": "MCビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 685,
+   "lng": 139.75609,
+   "lat": 35.70063,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215918",
+   "name": "八木ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 273,
+   "lng": 139.75318,
+   "lat": 35.70161,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215925",
+   "name": "ダイナミックビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 130,
+   "lng": 139.75398,
+   "lat": 35.70009,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215928",
+   "name": "東京歯科大学",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 303,
+   "lng": 139.755,
+   "lat": 35.7011,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "other": [
+     "学校法人東京歯科大学"
+    ],
+    "operator": [
+     "東京歯科大学"
+    ]
+   }
+  },
+  {
+   "cid": "way/171215936",
+   "name": "スキャネット",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 46,
+   "lng": 139.75405,
+   "lat": 35.70013,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215964",
+   "name": "オリックス水道橋ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 441,
+   "lng": 139.754,
+   "lat": 35.70164,
+   "have": [
+    "owner",
+    "general_contractor"
+   ],
+   "roles": {
+    "owner": [
+     "オリックス不動産投資法人"
+    ],
+    "general_contractor": [
+     "東洋建設"
+    ]
+   }
+  },
+  {
+   "cid": "way/171215967",
+   "name": "第2石川ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 178,
+   "lng": 139.75329,
+   "lat": 35.70184,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215971",
+   "name": "三崎町TSビル",
+   "levels": null,
+   "height": null,
+   "building": "retail",
+   "area": 157,
+   "lng": 139.75524,
+   "lat": 35.70093,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215974",
+   "name": "矢野ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 118,
+   "lng": 139.75412,
+   "lat": 35.70157,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215980",
+   "name": "水道橋西口会館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 856,
+   "lng": 139.75276,
+   "lat": 35.7018,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215981",
+   "name": "TDCビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 1807,
+   "lng": 139.75483,
+   "lat": 35.7014,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171215984",
+   "name": "日本大学法学部6号館",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 277,
+   "lng": 139.75382,
+   "lat": 35.70013,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171477341",
+   "name": "東光電気工事ビル工事 別館",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 187,
+   "lng": 139.75702,
+   "lat": 35.69921,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171477344",
+   "name": "神田女学園中学校・高等学校",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 1291,
+   "lng": 139.75808,
+   "lat": 35.69954,
+   "have": [],
+   "roles": {
+    "other": [
+     "学校法人神田女学園"
+    ]
+   }
+  },
+  {
+   "cid": "way/171477351",
+   "name": "日本大学経済学部 8号館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 828,
+   "lng": 139.758,
+   "lat": 35.7,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171477361",
+   "name": "東光電気工事ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 1190,
+   "lng": 139.75711,
+   "lat": 35.69972,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480284",
+   "name": "駿河台サンライズビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 216,
+   "lng": 139.75868,
+   "lat": 35.70051,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480285",
+   "name": "アテネ・フランセ",
+   "levels": null,
+   "height": null,
+   "building": "college",
+   "area": 573,
+   "lng": 139.75844,
+   "lat": 35.70073,
+   "have": [],
+   "roles": {
+    "other": [
+     "学校法人アテネ"
+    ]
+   }
+  },
+  {
+   "cid": "way/171480287",
+   "name": "公益社団法人 東京都教職員互助会 三楽病院",
+   "levels": null,
+   "height": null,
+   "building": "hospital",
+   "area": 1464,
+   "lng": 139.76126,
+   "lat": 35.70013,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "公益社団法人 東京都教職員互助会"
+    ]
+   }
+  },
+  {
+   "cid": "way/171480288",
+   "name": "OGAビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 379,
+   "lng": 139.75866,
+   "lat": 35.69987,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480289",
+   "name": "平田ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 563,
+   "lng": 139.75704,
+   "lat": 35.70112,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480292",
+   "name": "竹森ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 118,
+   "lng": 139.75728,
+   "lat": 35.70079,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480298",
+   "name": "駿台予備学校 お茶の水校 3号館",
+   "levels": null,
+   "height": null,
+   "building": "retail",
+   "area": 595,
+   "lng": 139.76045,
+   "lat": 35.7003,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480299",
+   "name": "廣瀬お茶の水ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 319,
+   "lng": 139.76198,
+   "lat": 35.69976,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480302",
+   "name": "私立東京歯科大学水道橋キャンパスさいかち坂校舎",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 374,
+   "lng": 139.75902,
+   "lat": 35.70095,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480303",
+   "name": "21号館",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 932,
+   "lng": 139.76093,
+   "lat": 35.70081,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480307",
+   "name": "レジデンス茗芳",
+   "levels": null,
+   "height": null,
+   "building": "dormitory",
+   "area": 762,
+   "lng": 139.76099,
+   "lat": 35.70108,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480310",
+   "name": "明治大学 グローバルフロント",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 2399,
+   "lng": 139.76221,
+   "lat": 35.69927,
+   "have": [
+    "owner",
+    "general_contractor"
+   ],
+   "roles": {
+    "general_contractor": [
+     "戸田建設"
+    ],
+    "owner": [
+     "学校法人明治大学"
+    ]
+   }
+  },
+  {
+   "cid": "way/171480314",
+   "name": "KDX御茶ノ水ビル",
+   "levels": null,
+   "height": null,
+   "building": "office",
+   "area": 966,
+   "lng": 139.76003,
+   "lat": 35.70057,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "KDX不動産投資法人"
+    ]
+   }
+  },
+  {
+   "cid": "way/171480320",
+   "name": "葵ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 73,
+   "lng": 139.75829,
+   "lat": 35.70011,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480325",
+   "name": "中央労働金庫",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 688,
+   "lng": 139.7602,
+   "lat": 35.69986,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480333",
+   "name": "駿台予備学校 お茶の水校 2号館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 707,
+   "lng": 139.76182,
+   "lat": 35.69943,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480337",
+   "name": "BS11ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 954,
+   "lng": 139.76101,
+   "lat": 35.69979,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480346",
+   "name": "ヒューリック御茶ノ水ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 870,
+   "lng": 139.76045,
+   "lat": 35.70102,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "ヒューリック"
+    ]
+   }
+  },
+  {
+   "cid": "way/171480354",
+   "name": "池坊東京会館",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 782,
+   "lng": 139.76005,
+   "lat": 35.7011,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480356",
+   "name": "駿台5号館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 345,
+   "lng": 139.75883,
+   "lat": 35.70097,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480366",
+   "name": "住友不動産猿楽町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 1214,
+   "lng": 139.75788,
+   "lat": 35.70074,
+   "have": [
+    "owner",
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "住友不動産"
+    ],
+    "owner": [
+     "住友不動産"
+    ]
+   }
+  },
+  {
+   "cid": "way/171480368",
+   "name": "KM駿河台ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 773,
+   "lng": 139.75951,
+   "lat": 35.7002,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480371",
+   "name": "22号館",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 767,
+   "lng": 139.76141,
+   "lat": 35.70088,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171480378",
+   "name": "御茶ノ水安田ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 819,
+   "lng": 139.76224,
+   "lat": 35.69984,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171673449",
+   "name": "木邑ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 51,
+   "lng": 139.76126,
+   "lat": 35.69637,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171673451",
+   "name": "第三大丸ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 128,
+   "lng": 139.76232,
+   "lat": 35.69634,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171673465",
+   "name": "新駿河台ビルヂング",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 559,
+   "lng": 139.76101,
+   "lat": 35.69607,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/171673469",
+   "name": "稗田ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 109,
+   "lng": 139.7613,
+   "lat": 35.69656,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175987609",
+   "name": "吉川ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 42,
+   "lng": 139.75846,
+   "lat": 35.69737,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175987613",
+   "name": "清和寮",
+   "levels": null,
+   "height": null,
+   "building": "dormitory",
+   "area": 264,
+   "lng": 139.75814,
+   "lat": 35.69722,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175987623",
+   "name": "KOSANビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 309,
+   "lng": 139.75772,
+   "lat": 35.6974,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175987628",
+   "name": "カンダハー本店",
+   "levels": null,
+   "height": null,
+   "building": "retail",
+   "area": 123,
+   "lng": 139.75938,
+   "lat": 35.69727,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175987632",
+   "name": "HISAYA bldg.",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 69,
+   "lng": 139.75819,
+   "lat": 35.69711,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175987641",
+   "name": "高瀬ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 115,
+   "lng": 139.75863,
+   "lat": 35.69749,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175987676",
+   "name": "やまかわビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 136,
+   "lng": 139.75839,
+   "lat": 35.69743,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175987695",
+   "name": "南部ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 56,
+   "lng": 139.7585,
+   "lat": 35.69725,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175987699",
+   "name": "日商第一ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 315,
+   "lng": 139.75974,
+   "lat": 35.69635,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175987704",
+   "name": "冨田屋ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 117,
+   "lng": 139.75969,
+   "lat": 35.69747,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175993816",
+   "name": "専修大学学生会館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 385,
+   "lng": 139.75428,
+   "lat": 35.69717,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175993818",
+   "name": "日本弘道会ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 675,
+   "lng": 139.75376,
+   "lat": 35.69749,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175993822",
+   "name": "昭和ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 938,
+   "lng": 139.75625,
+   "lat": 35.69771,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175993824",
+   "name": "太平電業ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 695,
+   "lng": 139.75611,
+   "lat": 35.69626,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175993887",
+   "name": "IKビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 59,
+   "lng": 139.7575,
+   "lat": 35.69685,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175993900",
+   "name": "内田ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 45,
+   "lng": 139.75962,
+   "lat": 35.69766,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175993902",
+   "name": "阿久澤ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 63,
+   "lng": 139.75685,
+   "lat": 35.69639,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175993904",
+   "name": "スリースタービル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 74,
+   "lng": 139.75414,
+   "lat": 35.6973,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175993909",
+   "name": "印章会館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 141,
+   "lng": 139.7563,
+   "lat": 35.69619,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175993926",
+   "name": "三鈴印刷ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 126,
+   "lng": 139.75587,
+   "lat": 35.69746,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175993936",
+   "name": "麺業会館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 211,
+   "lng": 139.7563,
+   "lat": 35.69634,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175993959",
+   "name": "魚住ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 65,
+   "lng": 139.75765,
+   "lat": 35.6966,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175993970",
+   "name": "5号館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 469,
+   "lng": 139.7539,
+   "lat": 35.69716,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175993976",
+   "name": "新世界ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 183,
+   "lng": 139.75742,
+   "lat": 35.69617,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175993981",
+   "name": "千代田ファーストビル東館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 2306,
+   "lng": 139.7537,
+   "lat": 35.69842,
+   "have": [
+    "developer",
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "住友不動産"
+    ],
+    "developer": [
+     "住友不動産"
+    ]
+   }
+  },
+  {
+   "cid": "way/175993992",
+   "name": "亀山ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 123,
+   "lng": 139.75776,
+   "lat": 35.6964,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175994006",
+   "name": "研数学館B館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 322,
+   "lng": 139.75565,
+   "lat": 35.69912,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175994019",
+   "name": "ALPHA BLDG.",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 45,
+   "lng": 139.75953,
+   "lat": 35.69763,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175994032",
+   "name": "北村ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 124,
+   "lng": 139.75976,
+   "lat": 35.69774,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175994042",
+   "name": "六一書房",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 42,
+   "lng": 139.75678,
+   "lat": 35.69639,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175994059",
+   "name": "殖栗ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 36,
+   "lng": 139.75597,
+   "lat": 35.6961,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175994073",
+   "name": "神保町ひまわり館",
+   "levels": null,
+   "height": null,
+   "building": "public",
+   "area": 438,
+   "lng": 139.75535,
+   "lat": 35.6977,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175994090",
+   "name": "日本大学法学部14号館",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 203,
+   "lng": 139.75532,
+   "lat": 35.69945,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175994101",
+   "name": "神田神保町2丁目ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 213,
+   "lng": 139.75706,
+   "lat": 35.69618,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175994103",
+   "name": "サンエスビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 101,
+   "lng": 139.7574,
+   "lat": 35.6964,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175994105",
+   "name": "矢野ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 57,
+   "lng": 139.75634,
+   "lat": 35.69609,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175994115",
+   "name": "キグナスハウス神田神保町",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 99,
+   "lng": 139.75847,
+   "lat": 35.69772,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175994126",
+   "name": "千代田ファーストビル南館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 962,
+   "lng": 139.7533,
+   "lat": 35.69744,
+   "have": [
+    "developer",
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "住友不動産"
+    ],
+    "developer": [
+     "住友不動産"
+    ]
+   }
+  },
+  {
+   "cid": "way/175994147",
+   "name": "大原学園美空高等学校",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 322,
+   "lng": 139.75594,
+   "lat": 35.69795,
+   "have": [],
+   "roles": {
+    "other": [
+     "学校法人大原学園"
+    ]
+   }
+  },
+  {
+   "cid": "way/175994150",
+   "name": "太平電業第2ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 487,
+   "lng": 139.75652,
+   "lat": 35.69619,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175994153",
+   "name": "共同ビル神保町",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 679,
+   "lng": 139.75726,
+   "lat": 35.69626,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175994163",
+   "name": "SP神保町ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 504,
+   "lng": 139.75741,
+   "lat": 35.69663,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/175996399",
+   "name": "昭和第一高等学校",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 546,
+   "lng": 139.75729,
+   "lat": 35.70251,
+   "have": [],
+   "roles": {
+    "other": [
+     "学校法人昭和一高学園"
+    ]
+   }
+  },
+  {
+   "cid": "way/176046339",
+   "name": "彌生慰霊堂",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 27,
+   "lng": 139.74976,
+   "lat": 35.69429,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/176046390",
+   "name": "田安門",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 496,
+   "lng": 139.7493,
+   "lat": 35.69406,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "日本国"
+    ]
+   }
+  },
+  {
+   "cid": "way/190849307",
+   "name": "第2教育棟",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 589,
+   "lng": 139.75868,
+   "lat": 35.70301,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/196960853",
+   "name": "竹橋 3-3 ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 166,
+   "lng": 139.76084,
+   "lat": 35.69277,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210372594",
+   "name": "明治大学米沢嘉博記念図書館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 114,
+   "lng": 139.75973,
+   "lat": 35.69901,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210425258",
+   "name": "日本大学歯学部",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 337,
+   "lng": 139.76413,
+   "lat": 35.69845,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210425274",
+   "name": "書店会館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 171,
+   "lng": 139.76293,
+   "lat": 35.6967,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210425280",
+   "name": "駿台予備学校 お茶の水校 1号館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 913,
+   "lng": 139.76408,
+   "lat": 35.69861,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687361",
+   "name": "エクセル神田",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 41,
+   "lng": 139.75817,
+   "lat": 35.69751,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687367",
+   "name": "渡辺ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 58,
+   "lng": 139.75796,
+   "lat": 35.69743,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687385",
+   "name": "ミナミ神保町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 102,
+   "lng": 139.75836,
+   "lat": 35.69696,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687403",
+   "name": "宮嵜ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 60,
+   "lng": 139.75809,
+   "lat": 35.69748,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687410",
+   "name": "ミツワ神保町ビル",
+   "levels": null,
+   "height": null,
+   "building": "retail",
+   "area": 72,
+   "lng": 139.75797,
+   "lat": 35.69685,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687411",
+   "name": "ベルジューレ神保町",
+   "levels": null,
+   "height": null,
+   "building": "apartments",
+   "area": 118,
+   "lng": 139.75828,
+   "lat": 35.69755,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687415",
+   "name": "五十嵐ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 173,
+   "lng": 139.75807,
+   "lat": 35.69758,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687417",
+   "name": "豊明ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 126,
+   "lng": 139.75784,
+   "lat": 35.6975,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687425",
+   "name": "山田ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 82,
+   "lng": 139.75671,
+   "lat": 35.69968,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687426",
+   "name": "村上ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 55,
+   "lng": 139.75821,
+   "lat": 35.69778,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687441",
+   "name": "栗原ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 73,
+   "lng": 139.7583,
+   "lat": 35.69738,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687444",
+   "name": "ミツワ自動車整備工場",
+   "levels": null,
+   "height": null,
+   "building": "retail",
+   "area": 78,
+   "lng": 139.75807,
+   "lat": 35.69688,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687453",
+   "name": "石福ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 145,
+   "lng": 139.75685,
+   "lat": 35.69946,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687461",
+   "name": "ヴィラフォンテーヌ神保町",
+   "levels": null,
+   "height": null,
+   "building": "hotel",
+   "area": 320,
+   "lng": 139.7585,
+   "lat": 35.69702,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210687465",
+   "name": "集英社STUDIO",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 324,
+   "lng": 139.75808,
+   "lat": 35.69786,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210689660",
+   "name": "ニチレイ水道橋ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 837,
+   "lng": 139.75255,
+   "lat": 35.70034,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210689663",
+   "name": "高野ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 84,
+   "lng": 139.75214,
+   "lat": 35.7014,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210689666",
+   "name": "神保町YTビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 135,
+   "lng": 139.75764,
+   "lat": 35.69852,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210689676",
+   "name": "東京質屋会館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 105,
+   "lng": 139.75613,
+   "lat": 35.69838,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210689684",
+   "name": "山田ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 45,
+   "lng": 139.75232,
+   "lat": 35.7012,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210689687",
+   "name": "TKiビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 177,
+   "lng": 139.75278,
+   "lat": 35.70008,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210689693",
+   "name": "日本大学法学部3号館",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 306,
+   "lng": 139.75477,
+   "lat": 35.6996,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210689703",
+   "name": "関川ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 218,
+   "lng": 139.75202,
+   "lat": 35.70128,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210689709",
+   "name": "三大ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 103,
+   "lng": 139.75211,
+   "lat": 35.70145,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210689719",
+   "name": "赤石第一ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 177,
+   "lng": 139.75756,
+   "lat": 35.69863,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210689723",
+   "name": "水道橋フロント",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 188,
+   "lng": 139.75219,
+   "lat": 35.70133,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210689739",
+   "name": "Daiwa三崎町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 489,
+   "lng": 139.75489,
+   "lat": 35.69981,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "大和証券オフィス投資法人"
+    ]
+   }
+  },
+  {
+   "cid": "way/210689753",
+   "name": "東京経営大学",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 483,
+   "lng": 139.75566,
+   "lat": 35.69873,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "other": [
+     "学校法人大原学園"
+    ],
+    "operator": [
+     "学校法人大原学園"
+    ]
+   }
+  },
+  {
+   "cid": "way/210906908",
+   "name": "矢嶋ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 86,
+   "lng": 139.75255,
+   "lat": 35.70143,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210906917",
+   "name": "BACHビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 111,
+   "lng": 139.75184,
+   "lat": 35.70121,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210907058",
+   "name": "ニチレイ水道橋ビルアネックス",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 778,
+   "lng": 139.75239,
+   "lat": 35.70061,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "住友不動産"
+    ]
+   }
+  },
+  {
+   "cid": "way/210907174",
+   "name": "村上ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 84,
+   "lng": 139.75264,
+   "lat": 35.70127,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210907267",
+   "name": "宇田川第一ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 55,
+   "lng": 139.75261,
+   "lat": 35.70133,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210907321",
+   "name": "日本大学法学部5号館",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 439,
+   "lng": 139.75366,
+   "lat": 35.69978,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210907362",
+   "name": "出井ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 69,
+   "lng": 139.75177,
+   "lat": 35.70118,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/210907398",
+   "name": "中ノ郷信用組合 三崎町支店",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 159,
+   "lng": 139.75311,
+   "lat": 35.70144,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/215357619",
+   "name": "小川町北ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 200,
+   "lng": 139.76575,
+   "lat": 35.69506,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/217745095",
+   "name": "出版健保会館",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 671,
+   "lng": 139.76084,
+   "lat": 35.69926,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/217745103",
+   "name": "國井ビル",
+   "levels": null,
+   "height": null,
+   "building": "office",
+   "area": 39,
+   "lng": 139.76299,
+   "lat": 35.69879,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/217745104",
+   "name": "淡路町MHアネックス",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 190,
+   "lng": 139.7665,
+   "lat": 35.69624,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/217745114",
+   "name": "日本雑誌会館",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 295,
+   "lng": 139.76081,
+   "lat": 35.699,
+   "have": [
+    "developer",
+    "general_contractor"
+   ],
+   "roles": {
+    "developer": [
+     "野村不動産"
+    ],
+    "general_contractor": [
+     "竹中工務店"
+    ]
+   }
+  },
+  {
+   "cid": "way/219182358",
+   "name": "新御茶ノ水アーバントリニティ",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 635,
+   "lng": 139.76543,
+   "lat": 35.696,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/219877271",
+   "name": "日本大学病院",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 2548,
+   "lng": 139.76267,
+   "lat": 35.69736,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "日本大学"
+    ]
+   }
+  },
+  {
+   "cid": "way/230293255",
+   "name": "LEMON II",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 151,
+   "lng": 139.76135,
+   "lat": 35.69906,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231540636",
+   "name": "アーク錦町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 113,
+   "lng": 139.76401,
+   "lat": 35.69362,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231540834",
+   "name": "神田変電所",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 525,
+   "lng": 139.76401,
+   "lat": 35.69284,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "東京電力パワーグリッド"
+    ]
+   }
+  },
+  {
+   "cid": "way/231540903",
+   "name": "KT 第 2 ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 66,
+   "lng": 139.76164,
+   "lat": 35.693,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231540960",
+   "name": "ミツワ小川町ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 657,
+   "lng": 139.76151,
+   "lat": 35.69431,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231541005",
+   "name": "ヒューリック錦町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 202,
+   "lng": 139.76458,
+   "lat": 35.69274,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "ヒューリック"
+    ]
+   }
+  },
+  {
+   "cid": "way/231541013",
+   "name": "神田竹尾ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 357,
+   "lng": 139.76178,
+   "lat": 35.69303,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231664970",
+   "name": "日本大学理工学部御茶ノ水校舎",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 3276,
+   "lng": 139.76235,
+   "lat": 35.6969,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665062",
+   "name": "CODEN Bldg.",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 167,
+   "lng": 139.76436,
+   "lat": 35.6938,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665081",
+   "name": "風雲堂別館ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 113,
+   "lng": 139.76653,
+   "lat": 35.69549,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665090",
+   "name": "神田KMビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 103,
+   "lng": 139.76599,
+   "lat": 35.69363,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665115",
+   "name": "ONOビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 100,
+   "lng": 139.76576,
+   "lat": 35.69554,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665128",
+   "name": "神田淡路町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 93,
+   "lng": 139.76642,
+   "lat": 35.69608,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665130",
+   "name": "日宝神田淡路町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 152,
+   "lng": 139.76577,
+   "lat": 35.69365,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665152",
+   "name": "全電通労働会館",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 888,
+   "lng": 139.76584,
+   "lat": 35.69684,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665163",
+   "name": "ニチヨビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 73,
+   "lng": 139.76606,
+   "lat": 35.6936,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665165",
+   "name": "淡路町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 34,
+   "lng": 139.76638,
+   "lat": 35.69602,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665172",
+   "name": "神田錦町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 90,
+   "lng": 139.76422,
+   "lat": 35.69382,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665278",
+   "name": "立花日英ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 145,
+   "lng": 139.76446,
+   "lat": 35.6938,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665409",
+   "name": "日鉱ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 40,
+   "lng": 139.76645,
+   "lat": 35.69614,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665436",
+   "name": "アクセスお茶の水",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 91,
+   "lng": 139.76632,
+   "lat": 35.69702,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665443",
+   "name": "保坂ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 138,
+   "lng": 139.76534,
+   "lat": 35.69549,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665497",
+   "name": "市村ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 38,
+   "lng": 139.764,
+   "lat": 35.69378,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665555",
+   "name": "Kimura Bldg",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 205,
+   "lng": 139.76476,
+   "lat": 35.69419,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231665818",
+   "name": "昇龍館ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 216,
+   "lng": 139.76301,
+   "lat": 35.69621,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231715654",
+   "name": "UIビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 113,
+   "lng": 139.76454,
+   "lat": 35.69468,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231715660",
+   "name": "藤掛ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 41,
+   "lng": 139.76594,
+   "lat": 35.69594,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231715790",
+   "name": "お茶の水アースビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 76,
+   "lng": 139.766,
+   "lat": 35.69605,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231715810",
+   "name": "駿台電子情報＆ビジネス専門学校",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 324,
+   "lng": 139.76319,
+   "lat": 35.69561,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231715819",
+   "name": "Ogawamachi B5 Bld.",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 111,
+   "lng": 139.76479,
+   "lat": 35.69477,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231715833",
+   "name": "和栗ハトヤビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 205,
+   "lng": 139.7601,
+   "lat": 35.69634,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231715862",
+   "name": "佐藤ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 37,
+   "lng": 139.7643,
+   "lat": 35.69604,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231715912",
+   "name": "長谷川ビル",
+   "levels": null,
+   "height": null,
+   "building": "office",
+   "area": 56,
+   "lng": 139.76424,
+   "lat": 35.69604,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231715913",
+   "name": "ニュー駿河台ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 102,
+   "lng": 139.76016,
+   "lat": 35.69672,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231715938",
+   "name": "サンジュ共和十番館",
+   "levels": null,
+   "height": null,
+   "building": "office",
+   "area": 215,
+   "lng": 139.76381,
+   "lat": 35.69604,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231715976",
+   "name": "新興ビル",
+   "levels": null,
+   "height": null,
+   "building": "office",
+   "area": 76,
+   "lng": 139.76365,
+   "lat": 35.6961,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231716073",
+   "name": "Rainbow Bldg",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 85,
+   "lng": 139.76474,
+   "lat": 35.69475,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231716075",
+   "name": "神田第八KMビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 116,
+   "lng": 139.76184,
+   "lat": 35.69448,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231716081",
+   "name": "水野ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 100,
+   "lng": 139.7599,
+   "lat": 35.69657,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231716082",
+   "name": "シャンブリーズ御茶ノ水",
+   "levels": null,
+   "height": null,
+   "building": "apartments",
+   "area": 103,
+   "lng": 139.76334,
+   "lat": 35.69509,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231716086",
+   "name": "田辺ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 102,
+   "lng": 139.76002,
+   "lat": 35.69644,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231716153",
+   "name": "中山ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 98,
+   "lng": 139.76022,
+   "lat": 35.69665,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231716216",
+   "name": "VORT神田小川町",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 113,
+   "lng": 139.76543,
+   "lat": 35.69505,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231716226",
+   "name": "アパホテル〈神田神保町駅東〉",
+   "levels": null,
+   "height": null,
+   "building": "hotel",
+   "area": 235,
+   "lng": 139.76212,
+   "lat": 35.69453,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "アパホテル"
+    ]
+   }
+  },
+  {
+   "cid": "way/231716230",
+   "name": "三東ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 362,
+   "lng": 139.76325,
+   "lat": 35.69548,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231716249",
+   "name": "昇龍館",
+   "levels": null,
+   "height": null,
+   "building": "hotel",
+   "area": 241,
+   "lng": 139.76276,
+   "lat": 35.69562,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231716252",
+   "name": "ラフィネお茶の水",
+   "levels": null,
+   "height": null,
+   "building": "apartments",
+   "area": 500,
+   "lng": 139.76315,
+   "lat": 35.69576,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231716255",
+   "name": "カスタリアお茶の水",
+   "levels": null,
+   "height": null,
+   "building": "apartments",
+   "area": 485,
+   "lng": 139.76248,
+   "lat": 35.69582,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "大和ハウスリート投資法人"
+    ]
+   }
+  },
+  {
+   "cid": "way/231778720",
+   "name": "HF神田小川町ビルディング",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 347,
+   "lng": 139.76164,
+   "lat": 35.69492,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778763",
+   "name": "渡辺ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 67,
+   "lng": 139.75975,
+   "lat": 35.69495,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778775",
+   "name": "成城石井",
+   "levels": null,
+   "height": null,
+   "building": "retail",
+   "area": 51,
+   "lng": 139.75461,
+   "lat": 35.69565,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778782",
+   "name": "駿河台ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 65,
+   "lng": 139.75803,
+   "lat": 35.6981,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778794",
+   "name": "東京堂神保町第2ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 409,
+   "lng": 139.75998,
+   "lat": 35.695,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778809",
+   "name": "神保町藤和ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 230,
+   "lng": 139.75723,
+   "lat": 35.69541,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778820",
+   "name": "イッカクビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 88,
+   "lng": 139.75807,
+   "lat": 35.69802,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778825",
+   "name": "東京堂神保町第1ビルディング",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 436,
+   "lng": 139.75998,
+   "lat": 35.69522,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778829",
+   "name": "一誠堂書店別館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 252,
+   "lng": 139.75912,
+   "lat": 35.69565,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778842",
+   "name": "サンサイド神保町ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 76,
+   "lng": 139.75918,
+   "lat": 35.69522,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778846",
+   "name": "FUNDES",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 150,
+   "lng": 139.75897,
+   "lat": 35.69619,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "阪急阪神リート投資法人"
+    ]
+   }
+  },
+  {
+   "cid": "way/231778852",
+   "name": "天下一第2ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 85,
+   "lng": 139.75855,
+   "lat": 35.69546,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778857",
+   "name": "B-Wall神保町",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 152,
+   "lng": 139.75975,
+   "lat": 35.69476,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778858",
+   "name": "安富ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 127,
+   "lng": 139.75689,
+   "lat": 35.69659,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778869",
+   "name": "ベラージュおとわ",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 113,
+   "lng": 139.76064,
+   "lat": 35.69522,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778871",
+   "name": "クロスデジデンス神田神保町",
+   "levels": null,
+   "height": null,
+   "building": "apartments",
+   "area": 140,
+   "lng": 139.75894,
+   "lat": 35.69548,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "オリックス不動産投資法人"
+    ]
+   }
+  },
+  {
+   "cid": "way/231778875",
+   "name": "神保町一丁目 TSビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 79,
+   "lng": 139.75954,
+   "lat": 35.69525,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778876",
+   "name": "Suzuki Bld.",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 60,
+   "lng": 139.75714,
+   "lat": 35.69662,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778887",
+   "name": "山口ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 77,
+   "lng": 139.7568,
+   "lat": 35.69657,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778895",
+   "name": "叶ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 40,
+   "lng": 139.7603,
+   "lat": 35.69496,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778911",
+   "name": "開拓社ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 137,
+   "lng": 139.75621,
+   "lat": 35.69564,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778913",
+   "name": "灘屋・ノムラビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 189,
+   "lng": 139.7595,
+   "lat": 35.69514,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778926",
+   "name": "楠ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 15,
+   "lng": 139.75534,
+   "lat": 35.6963,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778927",
+   "name": "久菱ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 149,
+   "lng": 139.75578,
+   "lat": 35.69655,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778938",
+   "name": "日建神保町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 133,
+   "lng": 139.75505,
+   "lat": 35.69565,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778953",
+   "name": "サクラホテル神保町",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 120,
+   "lng": 139.75645,
+   "lat": 35.69499,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "Sakura Group"
+    ]
+   }
+  },
+  {
+   "cid": "way/231778962",
+   "name": "吉川ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 33,
+   "lng": 139.75902,
+   "lat": 35.69639,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778968",
+   "name": "太陽堂ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 136,
+   "lng": 139.75855,
+   "lat": 35.69635,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231778980",
+   "name": "阿部ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 66,
+   "lng": 139.75983,
+   "lat": 35.695,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779032",
+   "name": "住友商事神保町ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 922,
+   "lng": 139.75678,
+   "lat": 35.6954,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779036",
+   "name": "MF BUILD.",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 238,
+   "lng": 139.75744,
+   "lat": 35.69542,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779039",
+   "name": "越路第3ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 50,
+   "lng": 139.75869,
+   "lat": 35.6973,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779064",
+   "name": "芳賀書店ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 98,
+   "lng": 139.75581,
+   "lat": 35.69571,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779066",
+   "name": "祥宏ビル",
+   "levels": null,
+   "height": null,
+   "building": "office",
+   "area": 286,
+   "lng": 139.75918,
+   "lat": 35.69497,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779096",
+   "name": "木下第二ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 139,
+   "lng": 139.75911,
+   "lat": 35.69516,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779102",
+   "name": "FUJIビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 73,
+   "lng": 139.75887,
+   "lat": 35.69619,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779105",
+   "name": "SY FORME JIMBOCHO",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 138,
+   "lng": 139.75875,
+   "lat": 35.69738,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779108",
+   "name": "神保町センタービル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 100,
+   "lng": 139.75656,
+   "lat": 35.69569,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779129",
+   "name": "コレクションケース神保町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 53,
+   "lng": 139.75902,
+   "lat": 35.69554,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779148",
+   "name": "早川・青砥ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 121,
+   "lng": 139.75566,
+   "lat": 35.69654,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779150",
+   "name": "千代田区立神田一橋中学校",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 1789,
+   "lng": 139.75679,
+   "lat": 35.69414,
+   "have": [],
+   "roles": {
+    "other": [
+     "Tokyo.svg 千代田区",
+     "千代田区"
+    ]
+   }
+  },
+  {
+   "cid": "way/231779162",
+   "name": "小学館すずらん通りビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 255,
+   "lng": 139.75927,
+   "lat": 35.69519,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779177",
+   "name": "三井のリパーク",
+   "levels": null,
+   "height": null,
+   "building": "parking",
+   "area": 79,
+   "lng": 139.75661,
+   "lat": 35.69513,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "三井不動産リアルティ"
+    ]
+   }
+  },
+  {
+   "cid": "way/231779185",
+   "name": "神保町会館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 169,
+   "lng": 139.76063,
+   "lat": 35.69503,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779191",
+   "name": "ウィンド西神田ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 102,
+   "lng": 139.75379,
+   "lat": 35.69741,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779194",
+   "name": "綿徳ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 99,
+   "lng": 139.75706,
+   "lat": 35.69657,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779203",
+   "name": "久月神田ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 251,
+   "lng": 139.75542,
+   "lat": 35.69635,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779207",
+   "name": "第2宇田川ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 215,
+   "lng": 139.75366,
+   "lat": 35.69528,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779208",
+   "name": "いちご神保町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 300,
+   "lng": 139.75844,
+   "lat": 35.69548,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779209",
+   "name": "風間ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 162,
+   "lng": 139.75905,
+   "lat": 35.69748,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779225",
+   "name": "神保町スリービル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 297,
+   "lng": 139.75488,
+   "lat": 35.69628,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779228",
+   "name": "市瀬ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 132,
+   "lng": 139.75937,
+   "lat": 35.69499,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779234",
+   "name": "ミヤタビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 152,
+   "lng": 139.75973,
+   "lat": 35.69551,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779239",
+   "name": "松沢ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 452,
+   "lng": 139.75634,
+   "lat": 35.69562,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779242",
+   "name": "御茶ノ水S.C.ハウス",
+   "levels": null,
+   "height": null,
+   "building": "apartments",
+   "area": 242,
+   "lng": 139.76151,
+   "lat": 35.69455,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779253",
+   "name": "メゾンドヴィレ神田神保町",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 253,
+   "lng": 139.75632,
+   "lat": 35.69538,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779256",
+   "name": "岩波書店アネックス",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 238,
+   "lng": 139.75754,
+   "lat": 35.69567,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231779261",
+   "name": "片桐ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 103,
+   "lng": 139.75483,
+   "lat": 35.69735,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/232719470",
+   "name": "SRDビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 531,
+   "lng": 139.75986,
+   "lat": 35.70001,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/327521897",
+   "name": "お茶の水ビルⅠ",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 49,
+   "lng": 139.7599,
+   "lat": 35.69781,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/327521898",
+   "name": "お茶の水ビルⅡ",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 68,
+   "lng": 139.75989,
+   "lat": 35.69789,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/327524336",
+   "name": "STAGE FIRST 水道橋",
+   "levels": null,
+   "height": null,
+   "building": "apartments",
+   "area": 159,
+   "lng": 139.75707,
+   "lat": 35.70096,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/327524346",
+   "name": "韓国YMCA",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 670,
+   "lng": 139.75853,
+   "lat": 35.70002,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/342785243",
+   "name": "信用金庫健保会館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 534,
+   "lng": 139.75989,
+   "lat": 35.70029,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/372672186",
+   "name": "藤和神田錦町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 252,
+   "lng": 139.76244,
+   "lat": 35.69315,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "日本リート投資法人"
+    ]
+   }
+  },
+  {
+   "cid": "way/372672187",
+   "name": "御茶ノ水 駿河台参番館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 282,
+   "lng": 139.76244,
+   "lat": 35.69326,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/373390091",
+   "name": "文営小川町ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 54,
+   "lng": 139.76138,
+   "lat": 35.69428,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/373391043",
+   "name": "AIR 3331 Studio",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 89,
+   "lng": 139.76137,
+   "lat": 35.69375,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/373391045",
+   "name": "五十嵐ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 135,
+   "lng": 139.76154,
+   "lat": 35.69374,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/373391046",
+   "name": "（仮称）神田錦町 3 丁目プロジェクト",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 159,
+   "lng": 139.76132,
+   "lat": 35.69363,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "大和ハウス工業株式会社"
+    ]
+   }
+  },
+  {
+   "cid": "way/373391048",
+   "name": "内藤医院",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 32,
+   "lng": 139.76131,
+   "lat": 35.69355,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/373392417",
+   "name": "錦町スクウェアビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 118,
+   "lng": 139.76257,
+   "lat": 35.69372,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/373392419",
+   "name": "石澤ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 55,
+   "lng": 139.76262,
+   "lat": 35.69375,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/373392420",
+   "name": "山城第三ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 253,
+   "lng": 139.76255,
+   "lat": 35.69361,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/373392421",
+   "name": "共同ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 294,
+   "lng": 139.76245,
+   "lat": 35.69347,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/373392422",
+   "name": "御茶ノ水 駿河台弐番館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 129,
+   "lng": 139.76255,
+   "lat": 35.69341,
+   "have": [
+    "developer",
+    "general_contractor"
+   ],
+   "roles": {
+    "general_contractor": [
+     "大林組"
+    ],
+    "developer": [
+     "住友商事"
+    ]
+   }
+  },
+  {
+   "cid": "way/373392427",
+   "name": "木村ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 53,
+   "lng": 139.76232,
+   "lat": 35.69394,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/374040535",
+   "name": "塩谷ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 218,
+   "lng": 139.75481,
+   "lat": 35.70018,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/374040539",
+   "name": "エコービル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 130,
+   "lng": 139.75468,
+   "lat": 35.70014,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/374040540",
+   "name": "日本大学法学部4号館",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 274,
+   "lng": 139.75454,
+   "lat": 35.70009,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/374040543",
+   "name": "YOANIビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 203,
+   "lng": 139.75456,
+   "lat": 35.69994,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/374395797",
+   "name": "住友不動産千代田ファーストウィング",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 1182,
+   "lng": 139.755,
+   "lat": 35.69726,
+   "have": [
+    "developer",
+    "owner",
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "住友不動産"
+    ],
+    "owner": [
+     "住友不動産"
+    ],
+    "developer": [
+     "住友不動産"
+    ]
+   }
+  },
+  {
+   "cid": "way/374400706",
+   "name": "パトリス神保町",
+   "levels": null,
+   "height": null,
+   "building": "apartments",
+   "area": 275,
+   "lng": 139.75587,
+   "lat": 35.69629,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/374514474",
+   "name": "鈴木ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 159,
+   "lng": 139.75977,
+   "lat": 35.70115,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/374798713",
+   "name": "パーク・ノヴァお茶の水",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 158,
+   "lng": 139.76309,
+   "lat": 35.69997,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/374800470",
+   "name": "お茶の水日毛健ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 134,
+   "lng": 139.76346,
+   "lat": 35.69955,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/374800477",
+   "name": "藤沢ビル",
+   "levels": null,
+   "height": null,
+   "building": "retail",
+   "area": 47,
+   "lng": 139.76369,
+   "lat": 35.69957,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/374800480",
+   "name": "サンロイヤルビル",
+   "levels": null,
+   "height": null,
+   "building": "retail",
+   "area": 204,
+   "lng": 139.76376,
+   "lat": 35.69949,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/374800483",
+   "name": "MEIJI SHOBO BUILDING",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 59,
+   "lng": 139.76379,
+   "lat": 35.69934,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/374801086",
+   "name": "キントービル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 140,
+   "lng": 139.76338,
+   "lat": 35.69924,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/374918233",
+   "name": "日本大学歯学部",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 3300,
+   "lng": 139.76358,
+   "lat": 35.6982,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/375475514",
+   "name": "SLビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 58,
+   "lng": 139.75896,
+   "lat": 35.69523,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/375475517",
+   "name": "第5ノムラビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 117,
+   "lng": 139.75892,
+   "lat": 35.69512,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/427170013",
+   "name": "住友不動産水道橋西口ビル",
+   "levels": null,
+   "height": null,
+   "building": "office",
+   "area": 454,
+   "lng": 139.75307,
+   "lat": 35.70176,
+   "have": [
+    "owner",
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "住友不動産"
+    ],
+    "owner": [
+     "住友不動産"
+    ]
+   }
+  },
+  {
+   "cid": "way/494811489",
+   "name": "プリザイドお茶の水ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 81,
+   "lng": 139.7661,
+   "lat": 35.69773,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/540710795",
+   "name": "第3教育棟",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 694,
+   "lng": 139.75904,
+   "lat": 35.7026,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/607460138",
+   "name": "木下ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 80,
+   "lng": 139.76045,
+   "lat": 35.69551,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "木下ビル"
+    ]
+   }
+  },
+  {
+   "cid": "way/933887567",
+   "name": "ウェルスクエア神保町",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 127,
+   "lng": 139.75339,
+   "lat": 35.69793,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1122824615",
+   "name": "専修大学6号館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 203,
+   "lng": 139.75425,
+   "lat": 35.69738,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1123224639",
+   "name": "花井ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 85,
+   "lng": 139.75441,
+   "lat": 35.69724,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1123224640",
+   "name": "松晃ビル",
+   "levels": null,
+   "height": null,
+   "building": "office",
+   "area": 103,
+   "lng": 139.75434,
+   "lat": 35.69732,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1128000073",
+   "name": "CLAIR 三崎町",
+   "levels": null,
+   "height": null,
+   "building": "apartments",
+   "area": 38,
+   "lng": 139.75234,
+   "lat": 35.69898,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1128000074",
+   "name": "神田三崎町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 79,
+   "lng": 139.75232,
+   "lat": 35.69904,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1128000075",
+   "name": "宝栄三崎町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 91,
+   "lng": 139.75228,
+   "lat": 35.69911,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1128000076",
+   "name": "Mitezza 千代田三崎町",
+   "levels": null,
+   "height": null,
+   "building": "apartments",
+   "area": 141,
+   "lng": 139.7522,
+   "lat": 35.69925,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1182803403",
+   "name": "いちご九段ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 646,
+   "lng": 139.75487,
+   "lat": 35.6976,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1182803404",
+   "name": "多幸ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 46,
+   "lng": 139.75474,
+   "lat": 35.69747,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1182803407",
+   "name": "岩田ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 75,
+   "lng": 139.75506,
+   "lat": 35.69772,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1182803408",
+   "name": "東久ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 422,
+   "lng": 139.75551,
+   "lat": 35.69779,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1182803415",
+   "name": "小野水道橋ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 169,
+   "lng": 139.75415,
+   "lat": 35.70247,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1182803416",
+   "name": "梅澤ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 131,
+   "lng": 139.75443,
+   "lat": 35.70242,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1182803417",
+   "name": "TK-EAST",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 195,
+   "lng": 139.75471,
+   "lat": 35.70235,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1188791487",
+   "name": "宝栄ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 96,
+   "lng": 139.75444,
+   "lat": 35.69713,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1188791489",
+   "name": "大行ビル",
+   "levels": null,
+   "height": null,
+   "building": "office",
+   "area": 122,
+   "lng": 139.75449,
+   "lat": 35.69705,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1188791490",
+   "name": "共立ビル",
+   "levels": null,
+   "height": null,
+   "building": "office",
+   "area": 340,
+   "lng": 139.75442,
+   "lat": 35.69696,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1188791491",
+   "name": "７号館",
+   "levels": null,
+   "height": null,
+   "building": "university",
+   "area": 456,
+   "lng": 139.75455,
+   "lat": 35.69681,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1188791492",
+   "name": "本ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 33,
+   "lng": 139.75451,
+   "lat": 35.69663,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1189403643",
+   "name": "エイム東京九段ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 100,
+   "lng": 139.75211,
+   "lat": 35.69636,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1189403652",
+   "name": "能楽書院ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 237,
+   "lng": 139.75345,
+   "lat": 35.69645,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1189403654",
+   "name": "ヤスノビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 118,
+   "lng": 139.75412,
+   "lat": 35.69863,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1189403655",
+   "name": "大原学園11号館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 195,
+   "lng": 139.75417,
+   "lat": 35.69853,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1189403657",
+   "name": "専修大学9号館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 248,
+   "lng": 139.75468,
+   "lat": 35.69627,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1189403658",
+   "name": "山瀬ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 21,
+   "lng": 139.75458,
+   "lat": 35.69634,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1190947107",
+   "name": "アオキビスポークビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 89,
+   "lng": 139.75427,
+   "lat": 35.69627,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1190947109",
+   "name": "塚本ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 114,
+   "lng": 139.75413,
+   "lat": 35.69626,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1190947114",
+   "name": "ナルミビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 101,
+   "lng": 139.75534,
+   "lat": 35.69726,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1190947115",
+   "name": "PHONIX​神保町​ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 40,
+   "lng": 139.7553,
+   "lat": 35.69733,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1190947119",
+   "name": "神保町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 89,
+   "lng": 139.75516,
+   "lat": 35.69754,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1190947120",
+   "name": "山本ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 45,
+   "lng": 139.7552,
+   "lat": 35.69748,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1191953819",
+   "name": "泰明ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 116,
+   "lng": 139.75555,
+   "lat": 35.69735,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1192973608",
+   "name": "堀内神保町ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 93,
+   "lng": 139.75886,
+   "lat": 35.69548,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1228965061",
+   "name": "大庄ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 58,
+   "lng": 139.75241,
+   "lat": 35.70168,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1228965064",
+   "name": "杉山ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 52,
+   "lng": 139.75266,
+   "lat": 35.70158,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1228965065",
+   "name": "MMビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 72,
+   "lng": 139.75275,
+   "lat": 35.70156,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1228965066",
+   "name": "大曽根ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 90,
+   "lng": 139.75285,
+   "lat": 35.70153,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1228965068",
+   "name": "三崎町MKビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 209,
+   "lng": 139.75258,
+   "lat": 35.7015,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1240446167",
+   "name": "第一鈴木ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 59,
+   "lng": 139.75288,
+   "lat": 35.70014,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1240446168",
+   "name": "第二鈴木ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 48,
+   "lng": 139.75291,
+   "lat": 35.70009,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1240446171",
+   "name": "アーバンクリスタル九段下",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 235,
+   "lng": 139.75315,
+   "lat": 35.69667,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1245420700",
+   "name": "M.Oビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 180,
+   "lng": 139.76208,
+   "lat": 35.69583,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1245420701",
+   "name": "千代田三信ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 160,
+   "lng": 139.75695,
+   "lat": 35.69618,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1302967843",
+   "name": "東方會館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 448,
+   "lng": 139.75485,
+   "lat": 35.6979,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1372981732",
+   "name": "水戸興産ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 72,
+   "lng": 139.75605,
+   "lat": 35.6961,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1378267182",
+   "name": "白揚ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 325,
+   "lng": 139.76066,
+   "lat": 35.69911,
+   "have": [
+    "owner"
+   ],
+   "roles": {
+    "owner": [
+     "白揚ビルディング"
+    ]
+   }
+  },
+  {
+   "cid": "way/1383405481",
+   "name": "ワダビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 92,
+   "lng": 139.76345,
+   "lat": 35.69386,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1412505484",
+   "name": "サンエスビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 40,
+   "lng": 139.7656,
+   "lat": 35.6951,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1544704753",
+   "name": "劉劉ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 44,
+   "lng": 139.7607,
+   "lat": 35.69958,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/1544727993",
+   "name": "ACN御茶ノビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 201,
+   "lng": 139.75997,
+   "lat": 35.69961,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "relation/4251479",
+   "name": "旧気象庁本庁舎",
+   "levels": null,
+   "height": null,
+   "building": "public",
+   "area": 4276,
+   "lng": 139.76161,
+   "lat": 35.6897,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/43934323",
+   "name": "国立公文書館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 1120,
+   "lng": 139.75388,
+   "lat": 35.69026,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "独立行政法人国立公文書館"
+    ]
+   }
+  },
+  {
+   "cid": "way/43934324",
+   "name": "東京国立近代美術館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 2710,
+   "lng": 139.7546,
+   "lat": 35.69051,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "国立美術館",
+     "独立行政法人国立美術館"
+    ]
+   }
+  },
+  {
+   "cid": "way/93325437",
+   "name": "一橋総合ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 2164,
+   "lng": 139.75704,
+   "lat": 35.6917,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/93325454",
+   "name": "住友商事竹橋ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 2237,
+   "lng": 139.75656,
+   "lat": 35.69206,
+   "have": [
+    "operator"
+   ],
+   "roles": {
+    "operator": [
+     "NTTドコモビジネス",
+     "住友商事"
+    ]
+   }
+  },
+  {
+   "cid": "way/105430528",
+   "name": "如水会館",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 1362,
+   "lng": 139.75844,
+   "lat": 35.69193,
+   "have": [
+    "developer",
+    "general_contractor"
+   ],
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "developer": [
+     "如水会館"
+    ]
+   }
+  },
+  {
+   "cid": "way/144384726",
+   "name": "警視庁第一機動隊",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 854,
+   "lng": 139.75481,
+   "lat": 35.69145,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144384810",
+   "name": "皇警宿舎2号館",
+   "levels": null,
+   "height": null,
+   "building": "apartments",
+   "area": 513,
+   "lng": 139.75367,
+   "lat": 35.69243,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/144384887",
+   "name": "メゾン北の丸",
+   "levels": null,
+   "height": null,
+   "building": "apartments",
+   "area": 1138,
+   "lng": 139.75387,
+   "lat": 35.69224,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/145397122",
+   "name": "楠本第3ビル",
+   "levels": null,
+   "height": null,
+   "building": "commercial",
+   "area": 135,
+   "lng": 139.75931,
+   "lat": 35.69143,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/145397138",
+   "name": "ちよだプラットフォームスクウェア",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 724,
+   "lng": 139.76189,
+   "lat": 35.69143,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/145397145",
+   "name": "ヒロセ2ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 412,
+   "lng": 139.76044,
+   "lat": 35.69149,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/184216421",
+   "name": "平川門",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 467,
+   "lng": 139.75783,
+   "lat": 35.68964,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/188158785",
+   "name": "島津製作所",
+   "levels": null,
+   "height": null,
+   "building": "office",
+   "area": 912,
+   "lng": 139.76393,
+   "lat": 35.69232,
+   "have": [
+    "owner",
+    "general_contractor"
+   ],
+   "roles": {
+    "general_contractor": [
+     "清水建設"
+    ],
+    "owner": [
+     "島津製作所"
+    ]
+   }
+  },
+  {
+   "cid": "way/188158811",
+   "name": "東京電機大学",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 378,
+   "lng": 139.76515,
+   "lat": 35.69221,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/188158826",
+   "name": "竹橋スクエアビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 1530,
+   "lng": 139.76285,
+   "lat": 35.69243,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231540955",
+   "name": "アシスト竹橋ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 75,
+   "lng": 139.76249,
+   "lat": 35.69192,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/231540998",
+   "name": "TG安田ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 715,
+   "lng": 139.76239,
+   "lat": 35.69095,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/343806546",
+   "name": "代官町住宅",
+   "levels": null,
+   "height": null,
+   "building": "apartments",
+   "area": 1499,
+   "lng": 139.75424,
+   "lat": 35.69187,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/372668526",
+   "name": "Bella Vista Takebashi",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 191,
+   "lng": 139.75961,
+   "lat": 35.69207,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/372668533",
+   "name": "廣瀬ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 436,
+   "lng": 139.76069,
+   "lat": 35.6919,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/372668538",
+   "name": "NMF竹橋ビル",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 960,
+   "lng": 139.76074,
+   "lat": 35.69225,
+   "have": [],
+   "roles": {}
+  },
+  {
+   "cid": "way/374402166",
+   "name": "千代田区土木事務所",
+   "levels": null,
+   "height": null,
+   "building": "yes",
+   "area": 35,
+   "lng": 139.75858,
+   "lat": 35.69145,
+   "have": [],
+   "roles": {}
+  }
+ ]
+}

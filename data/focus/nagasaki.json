@@ -1,12 +1,12 @@
 {
  "area": "長崎駅周辺（半径1.2km：大黒町・出島・浜町の一部）",
- "measured_at": "2026-11-27T03:39:58.993Z",
+ "measured_at": "2026-11-27T07:25:43.118Z",
  "all": {
   "buildings": 262,
-  "any": 54,
-  "operator_or_owner": 53,
-  "general_contractor": 17,
-  "checked_unknown": 27
+  "any": 56,
+  "operator_or_owner": 55,
+  "general_contractor": 18,
+  "checked_unknown": 32
  },
  "major": {
   "buildings": 36,
@@ -38,7 +38,7 @@
    "lat": 32.752997987053696,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-27）：運営は公開資料で確認できず"
   },
   {
    "cid": "relation/13532750",
@@ -508,7 +508,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-27）：運営・施工は公開資料で確認できず"
   },
   {
    "cid": "way/562693282",
@@ -520,7 +520,7 @@
    "lat": 32.75303859084136,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-27）：運営・施工は公開資料で確認できず"
   },
   {
    "cid": "way/562693287",
@@ -612,7 +612,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-27）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/564179124",
@@ -866,7 +866,14 @@
    "major": false,
    "lng": 129.87104773521423,
    "lat": 32.75790639968673,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "栗原建設"
+    ],
+    "developer": [
+     "地産トーカン"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -1826,7 +1833,7 @@
    "lat": 32.7421696497558,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-27）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/469897125",
@@ -1988,9 +1995,13 @@
    "major": false,
    "lng": 129.86845672130585,
    "lat": 32.74676283023254,
-   "roles": {},
+   "roles": {
+    "operator": [
+     "PORT NAGASAKI クリエイティブ パートナーズ"
+    ]
+   },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-27）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/523562607",
@@ -3250,7 +3261,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-27）：運営・施工は公開資料で確認できず"
   },
   {
    "cid": "way/714962950",
@@ -3346,7 +3357,7 @@
    "lat": 32.74891946785361,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-27）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/716714692",
@@ -3358,7 +3369,7 @@
    "lat": 32.74649211889328,
    "roles": {},
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-27）：運営は公開資料で確認できず"
   },
   {
    "cid": "way/720923759",
@@ -3520,7 +3531,7 @@
     ]
    },
    "share": null,
-   "note": null
+   "note": "調査済み（2026-11-27）：施工は公開資料で確認できず"
   },
   {
    "cid": "way/715187189",

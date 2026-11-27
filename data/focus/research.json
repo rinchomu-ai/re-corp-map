@@ -455778,6 +455778,115 @@
      "note": "駒井ハルテック技報 主な施工実績「多摩センタービル新築工事」・所在地 東京都多摩市鶴牧三丁目5番・照合：所在地（東京都多摩市鶴牧三丁目）から263m以内で名前が一致"
     }
    ]
+  },
+  "way/715288899": {
+   "checked_at": "2026-11-27",
+   "unknown": [],
+   "name": "トーカンマンション長崎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "栗原建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/417645",
+     "note": "未確認：不動産情報サイトの物件データ（1980年築）のみ"
+    },
+    {
+     "role": "developer",
+     "company": "地産トーカン",
+     "source_url": "https://t23m-navi.jp/indexes/d/417645",
+     "note": "未確認：旧分譲主として記載（不動産情報サイト）"
+    }
+   ]
+  },
+  "way/523562604": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "長崎港ターミナルビル駐車場",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "PORT NAGASAKI クリエイティブ パートナーズ",
+     "source_url": "https://www.pref.nagasaki.jp/shared/uploads/2025/11/1764121203-6.pdf",
+     "note": "長崎県の令和6年度事業評価調書に、ターミナルビル・元船ターミナル駐車場の指定管理者として記載"
+    }
+   ]
+  },
+  "way/563174735": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アルファステイツ長崎駅",
+   "relations": []
+  },
+  "way/562693282": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "operator",
+    "general_contractor"
+   ],
+   "name": "コルサントホテル 長崎駅Ⅱ",
+   "relations": []
+  },
+  "way/562677239": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "operator",
+    "general_contractor"
+   ],
+   "name": "ホテルクオーレ長崎駅前",
+   "relations": []
+  },
+  "way/715187252": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "松翁軒 本店｜創業天和元年・カステラ元祖",
+   "relations": []
+  },
+  "way/720923529": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "operator"
+   ],
+   "name": "VIVACITY 曙",
+   "relations": []
+  },
+  "way/716714692": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "operator"
+   ],
+   "name": "めがね橋LOGIC Ⅱ",
+   "relations": []
+  },
+  "way/714962929": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "operator",
+    "general_contractor"
+   ],
+   "name": "メルカ築町",
+   "relations": []
+  },
+  "way/544058294": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "長崎市民会館",
+   "relations": []
+  },
+  "way/469897086": {
+   "checked_at": "2026-11-27",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "出島交流会館",
+   "relations": []
   }
  }
 }
