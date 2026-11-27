@@ -358,6 +358,12 @@ button {
   cursor: pointer;
   min-height: 32px;
 }
+.role__count {
+  margin-left: 4px;
+  font-size: 0.85em;
+  opacity: 0.75;
+  font-variant-numeric: tabular-nums;
+}
 .role--on {
   background: #1d2b53;
   color: #fff;

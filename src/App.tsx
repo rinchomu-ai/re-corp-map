@@ -136,6 +136,20 @@ export default function App() {
     if (hintsActive) for (const c of hintIndex.companies.values()) for (const role of c.byRole.keys()) add(c.id, role);
     return m;
   }, [vm, hintsActive, hintIndex]);
+  // 会社ごと・役割ごとの建物（役割ボタンの件数用）。確認済みの関係と、参考情報（表示中のとき）を合わせる
+  const companyRoleBuildings = useMemo(() => {
+    const m = new Map<string, Map<string, Set<string>>>();
+    const add = (id: string, role: string, b: string) => {
+      let r = m.get(id);
+      if (!r) m.set(id, (r = new Map()));
+      let s = r.get(role);
+      if (!s) r.set(role, (s = new Set()));
+      s.add(b);
+    };
+    for (const r of vm?.bundle.relationships ?? []) add(r.company_id, r.role, r.building_id);
+    if (hintsActive) for (const c of hintIndex.companies.values()) for (const [role, cids] of c.byRole) for (const cid of cids) add(c.id, role, cid);
+    return m;
+  }, [vm, hintsActive, hintIndex]);
   // 不動産会社とゼネコンの振り分け（施工の建物数がそれ以外以上ならゼネコン）
   const gcCompanyIds = useMemo(() => {
     const other = new Map<string, Set<string>>();
@@ -447,6 +461,7 @@ export default function App() {
             matchedCount={vm.matchedBuildingIds ? vm.matchedBuildingIds.size + (hintMatched?.size ?? 0) : null}
             matchedUnverified={hintMatched?.size ?? 0}
             companyRoles={companyRoles}
+            companyRoleBuildings={companyRoleBuildings}
             gcCompanyIds={gcCompanyIds}
             onChange={changeMapMode}
             onTabChange={setFilterTab}

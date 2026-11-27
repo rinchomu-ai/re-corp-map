@@ -26,6 +26,8 @@ interface Props {
   matchedUnverified?: number;
   /** 会社ごとにデータがある役割（ボタンを必要な分だけ出すため） */
   companyRoles?: Map<string, Set<string>>;
+  /** 会社ごと・役割ごとの建物（役割ボタンに件数を出す） */
+  companyRoleBuildings?: Map<string, Map<string, Set<string>>>;
   onChange: (m: MapMode) => void;
   /** タブを切り替えたとき（ゼネコンタブでは建物をゼネコンの色で塗るため） */
   onTabChange?: (t: FilterTab) => void;
@@ -47,6 +49,7 @@ export function FilterBar({
   matchedCount,
   matchedUnverified = 0,
   companyRoles,
+  companyRoleBuildings,
   onChange,
   onTabChange,
 }: Props) {
@@ -158,14 +161,20 @@ export function FilterBar({
             <div className="roles" role="group" aria-label="対象とする役割">
               {groups.map((g) => {
                 const on = isGroupOn(g, roles);
+                // そのまとまりの役割のどれかで関わっている建物の数（重ねて数えない）
+                const byRole = companyRoleBuildings?.get(mode.companyId);
+                const n = byRole ? new Set(g.roles.flatMap((r) => [...(byRole.get(r) ?? [])])).size : null;
                 return (
                   <button
                     key={g.id}
                     className={`role ${on ? "role--on" : ""}`}
                     aria-pressed={on}
+                    aria-label={g.label}
+                    title={n != null ? `${g.label}：${n.toLocaleString()}棟` : g.label}
                     onClick={() => mode.kind === "company" && onChange({ ...mode, roles: toggleGroup(g, roles, groups) })}
                   >
                     {g.label}
+                    {n != null && <span className="role__count">{n.toLocaleString()}</span>}
                   </button>
                 );
               })}
