@@ -1,10 +1,10 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-27T15:37:41.705Z",
+ "measured_at": "2026-11-27T15:40:34.146Z",
  "all": {
   "buildings": 1742,
-  "any": 293,
-  "operator_or_owner": 267,
+  "any": 296,
+  "operator_or_owner": 270,
   "general_contractor": 173,
   "checked_unknown": 58
  },
@@ -2867,13 +2867,19 @@
   },
   {
    "cid": "way/136608985",
-   "name": null,
+   "name": "道玄坂二丁目南地区第一種市街地再開発事業 (高層棟)",
    "levels": 9,
    "height": 30.5,
    "major": false,
    "lng": 139.69806611537933,
    "lat": 35.659366597786274,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "三菱地所",
+     "東急",
+     "アパホーム"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6491,7 +6497,8 @@
    "lat": 35.66417831897468,
    "roles": {
     "developer": [
-     "三井不動産"
+     "三井不動産",
+     "原宿パーク・マンション管理組合法人"
     ],
     "general_contractor": [
      "大林組",
@@ -7268,13 +7275,17 @@
   },
   {
    "cid": "way/138578194",
-   "name": null,
+   "name": "KCA渋谷プロジェクト",
    "levels": 6,
    "height": 14,
    "major": false,
    "lng": 139.70071077346802,
    "lat": 35.66481898823612,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "片倉コープアグリ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9381,7 +9392,11 @@
    "major": false,
    "lng": 139.69553411006927,
    "lat": 35.66345047758958,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "NHKビジネスクリエイト"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -15249,6 +15264,9 @@
    "roles": {
     "owner": [
      "テーオーシー"
+    ],
+    "developer": [
+     "アンド"
     ]
    },
    "share": null,
@@ -15277,6 +15295,9 @@
    "roles": {
     "owner": [
      "渋谷地所"
+    ],
+    "developer": [
+     "東急不動産"
     ]
    },
    "share": null,
@@ -20067,6 +20088,9 @@
     ],
     "designer": [
      "竹中工務店"
+    ],
+    "developer": [
+     "関電不動産開発"
     ]
    },
    "share": null,

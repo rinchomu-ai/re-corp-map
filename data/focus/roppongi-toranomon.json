@@ -1,10 +1,10 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-27T15:37:38.903Z",
+ "measured_at": "2026-11-27T15:40:31.397Z",
  "all": {
   "buildings": 1362,
-  "any": 304,
-  "operator_or_owner": 282,
+  "any": 306,
+  "operator_or_owner": 284,
   "general_contractor": 204,
   "checked_unknown": 33
  },
@@ -5035,7 +5035,8 @@
      "鹿島建設"
     ],
     "developer": [
-     "日本消防協会"
+     "日本消防協会",
+     "公益財団法人日本消防協会"
     ],
     "designer": [
      "三菱地所設計"
@@ -6316,7 +6317,11 @@
    "major": false,
    "lng": 139.7461473941803,
    "lat": 35.66439623426639,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "野村不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14929,13 +14934,18 @@
   },
   {
    "cid": "way/149712470",
-   "name": null,
+   "name": "シティタワー虎ノ門",
    "levels": 5,
    "height": null,
    "major": false,
    "lng": 139.7473382949829,
    "lat": 35.66446160873792,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "住友不動産",
+     "宗教法人攝取院"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -18223,7 +18233,8 @@
      "三井不動産",
      "霞会館",
      "日鉄興和不動産",
-     "霞が関7号館PFI"
+     "霞が関7号館PFI",
+     "損害保険ジャパン"
     ],
     "operator": [
      "一般社団法人 霞会館",

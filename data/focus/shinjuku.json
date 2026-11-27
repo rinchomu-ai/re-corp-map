@@ -1,10 +1,10 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-27T15:37:44.474Z",
+ "measured_at": "2026-11-27T15:40:36.888Z",
  "all": {
   "buildings": 2878,
-  "any": 300,
-  "operator_or_owner": 277,
+  "any": 301,
+  "operator_or_owner": 278,
   "general_contractor": 185,
   "checked_unknown": 131
  },
@@ -12373,6 +12373,9 @@
     "owner": [
      "オカダヤアークス",
      "東和不動産"
+    ],
+    "developer": [
+     "オカダヤアークス"
     ]
    },
    "share": null,
@@ -18418,6 +18421,9 @@
      "小田急電鉄",
      "小田急SCディベロップメント",
      "ルミネ"
+    ],
+    "developer": [
+     "小田急電鉄"
     ]
    },
    "share": null,
@@ -21914,13 +21920,17 @@
   },
   {
    "cid": "way/202054423",
-   "name": null,
+   "name": "Brillia ist 渋谷本町",
    "levels": 6,
    "height": 25.3,
    "major": false,
    "lng": 139.6814203262329,
    "lat": 35.68633290117673,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "東京建物"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -23552,6 +23562,9 @@
      "東日本旅客鉄道"
     ],
     "operator": [
+     "東日本旅客鉄道"
+    ],
+    "developer": [
      "東日本旅客鉄道"
     ]
    },
