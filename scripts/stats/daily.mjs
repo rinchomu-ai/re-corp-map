@@ -30,6 +30,15 @@ function count(db) {
   return { buildings: bs.length, with_relations: withRel, relations: rel, by_role: role, checked_not_found: unknownOnly };
 }
 
+/** 地図全体（公開データ public/data/hints/index.json）の件数：地図に出る建物と、関係（参考情報を含む）の数 */
+function mapCount(idx) {
+  const bs = Object.values(idx?.buildings ?? {});
+  let items = 0;
+  for (const b of bs) items += Array.isArray(b?.[4]) ? b[4].length : 0;
+  return { buildings: bs.length, relations: items };
+}
+const MAP_INDEX = "public/data/hints/index.json";
+
 function pendingEstimate(db) {
   // data/focus/pending の保留データのうち、research.json と重ならない関係の数（合流すれば増える見込み）
   const dir = join(ROOT, "data", "focus", "pending");
@@ -58,15 +67,17 @@ function save(hist) {
   hist.days = Object.fromEntries(Object.entries(hist.days).sort(([a], [b]) => a.localeCompare(b)));
   writeFileSync(OUT, JSON.stringify(hist, null, 1) + "\n");
   const days = Object.entries(hist.days);
-  const head = `| 日付 | 調べた建物 | 関係のある建物 | 関係の数 | 前日比 | ${ROLES.map((r) => ROLE_JA[r]).join(" | ")} | 未合流の見込み |`;
-  const sep = "|" + " --- |".repeat(6 + ROLES.length);
+  const head = `| 日付 | 地図の建物 | 地図の関係 | 地図の前日比 | 調べた建物 | 関係のある建物 | 関係の数 | 前日比 | ${ROLES.map((r) => ROLE_JA[r]).join(" | ")} | 未合流の見込み |`;
+  const sep = "|" + " --- |".repeat(9 + ROLES.length);
   const rows = days.map(([d, s], i) => {
     const prev = i ? days[i - 1][1].relations : null;
     const diff = prev == null ? "" : (s.relations - prev >= 0 ? "+" : "") + (s.relations - prev);
+    const mp = i ? days[i - 1][1].map?.relations : null;
+    const mdiff = mp == null || !s.map ? "" : (s.map.relations - mp >= 0 ? "+" : "") + (s.map.relations - mp);
     const pend = s.pending ? `${s.pending.relations}件（${s.pending.buildings}棟）` : "";
-    return `| ${d} | ${s.buildings} | ${s.with_relations} | ${s.relations} | ${diff} | ${ROLES.map((r) => s.by_role[r]).join(" | ")} | ${pend} |`;
+    return `| ${d} | ${s.map?.buildings ?? ""} | ${s.map?.relations ?? ""} | ${mdiff} | ${s.buildings} | ${s.with_relations} | ${s.relations} | ${diff} | ${ROLES.map((r) => s.by_role[r]).join(" | ")} | ${pend} |`;
   });
-  writeFileSync(MD, `# データ件数の推移\n\n\`node scripts/stats/daily.mjs\` で記録（毎日1回）。数字は data/focus/research.json のその日の最後の状態。「未合流の見込み」は data/focus/pending の保留データのうち重ならない関係（テナントを除く）で、記録した日の分だけ。\n\n${head}\n${sep}\n${rows.join("\n")}\n`);
+  writeFileSync(MD, `# データ件数の推移\n\n\`node scripts/stats/daily.mjs\` で記録（毎日1回）。「地図の建物・地図の関係」は公開データ（public/data/hints/index.json）の、地図全体に出る建物と関係（参考情報を含む）の数。それより右は、調べた結果を記録した data/focus/research.json の数。どちらもその日の最後の状態。「未合流の見込み」は data/focus/pending の保留データのうち重ならない関係（テナントを除く）で、記録した日の分だけ。\n\n${head}\n${sep}\n${rows.join("\n")}\n`);
 }
 
 const hist = load();
@@ -81,9 +92,21 @@ if (process.argv.includes("--backfill")) {
     const db = JSON.parse(git("show", `${h}:data/focus/research.json`));
     hist.days[d] = { ...count(db), commit: h.slice(0, 7), ...(hist.days[d]?.pending ? { pending: hist.days[d].pending } : {}) };
   }
+  // 地図全体の件数も、その日の最後のコミットの公開データから数える
+  const mlog = git("log", "--format=%H %ad", "--date=format:%Y-%m-%d", "--", MAP_INDEX).trim().split(String.fromCharCode(10));
+  const mLast = new Map();
+  for (const line of mlog) {
+    const [h, d] = line.split(" ");
+    if (!mLast.has(d)) mLast.set(d, h);
+  }
+  for (const [d, h] of mLast) {
+    let idx;
+    try { idx = JSON.parse(git("show", h + ":" + MAP_INDEX)); } catch { continue; }
+    if (hist.days[d]) hist.days[d].map = mapCount(idx);
+  }
 }
 const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); // 日本時間の日付
 const db = JSON.parse(readFileSync(join(ROOT, "data", "focus", "research.json"), "utf8"));
-hist.days[today] = { ...count(db), commit: git("rev-parse", "--short", "HEAD").trim(), pending: pendingEstimate(db) };
+hist.days[today] = { ...count(db), commit: git("rev-parse", "--short", "HEAD").trim(), pending: pendingEstimate(db), ...(existsSync(join(ROOT, MAP_INDEX)) ? { map: mapCount(JSON.parse(readFileSync(join(ROOT, MAP_INDEX), "utf8"))) } : {}) };
 save(hist);
 console.log(Object.entries(hist.days).map(([d, s]) => `${d} 関係${s.relations} 建物${s.with_relations}`).join("\n"));

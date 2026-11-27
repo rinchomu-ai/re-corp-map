@@ -13,7 +13,11 @@
     "general_contractor": 397
    },
    "checked_not_found": 20,
-   "commit": "af84845"
+   "commit": "af84845",
+   "map": {
+    "buildings": 22021,
+    "relations": 27276
+   }
   },
   "2026-11-09": {
    "buildings": 788,
@@ -27,7 +31,11 @@
     "general_contractor": 615
    },
    "checked_not_found": 160,
-   "commit": "afbe3cc"
+   "commit": "afbe3cc",
+   "map": {
+    "buildings": 22774,
+    "relations": 28214
+   }
   },
   "2026-11-10": {
    "buildings": 981,
@@ -41,7 +49,11 @@
     "general_contractor": 725
    },
    "checked_not_found": 247,
-   "commit": "51415a2"
+   "commit": "51415a2",
+   "map": {
+    "buildings": 22764,
+    "relations": 28564
+   }
   },
   "2026-11-11": {
    "buildings": 1401,
@@ -55,7 +67,11 @@
     "general_contractor": 944
    },
    "checked_not_found": 267,
-   "commit": "1c7896c"
+   "commit": "1c7896c",
+   "map": {
+    "buildings": 23154,
+    "relations": 29205
+   }
   },
   "2026-11-12": {
    "buildings": 1657,
@@ -69,7 +85,11 @@
     "general_contractor": 991
    },
    "checked_not_found": 268,
-   "commit": "d4ff950"
+   "commit": "d4ff950",
+   "map": {
+    "buildings": 23236,
+    "relations": 29406
+   }
   },
   "2026-11-15": {
    "buildings": 3711,
@@ -83,7 +103,11 @@
     "general_contractor": 1425
    },
    "checked_not_found": 362,
-   "commit": "67e4d70"
+   "commit": "67e4d70",
+   "map": {
+    "buildings": 23584,
+    "relations": 30579
+   }
   },
   "2026-11-16": {
    "buildings": 8922,
@@ -97,7 +121,11 @@
     "general_contractor": 1839
    },
    "checked_not_found": 388,
-   "commit": "594f563"
+   "commit": "594f563",
+   "map": {
+    "buildings": 23980,
+    "relations": 31812
+   }
   },
   "2026-11-17": {
    "buildings": 10694,
@@ -111,7 +139,11 @@
     "general_contractor": 2716
    },
    "checked_not_found": 355,
-   "commit": "e971dfd"
+   "commit": "e971dfd",
+   "map": {
+    "buildings": 24452,
+    "relations": 34257
+   }
   },
   "2026-11-19": {
    "buildings": 10894,
@@ -125,28 +157,36 @@
     "general_contractor": 2718
    },
    "checked_not_found": 361,
-   "commit": "c0556ec",
+   "commit": "ebc864b",
    "pending": {
     "buildings": 336,
     "relations": 531
+   },
+   "map": {
+    "buildings": 24625,
+    "relations": 34557
    }
   },
   "2026-11-20": {
-   "buildings": 13174,
-   "with_relations": 4753,
-   "relations": 11953,
+   "buildings": 13176,
+   "with_relations": 4757,
+   "relations": 11971,
    "by_role": {
-    "developer": 3546,
-    "owner": 536,
+    "developer": 3547,
+    "owner": 540,
     "operator": 1592,
     "property_manager": 2423,
-    "general_contractor": 3856
+    "general_contractor": 3865
    },
-   "checked_not_found": 412,
-   "commit": "1f7e5de",
+   "checked_not_found": 410,
+   "commit": "7784b60",
    "pending": {
     "buildings": 113,
     "relations": 175
+   },
+   "map": {
+    "buildings": 27897,
+    "relations": 42114
    }
   },
   "2026-11-21": {
@@ -161,10 +201,14 @@
     "general_contractor": 4764
    },
    "checked_not_found": 509,
-   "commit": "9b97fb8",
+   "commit": "2ae6d4e",
    "pending": {
     "buildings": 2299,
     "relations": 4325
+   },
+   "map": {
+    "buildings": 83021,
+    "relations": 105541
    }
   },
   "2026-11-25": {
@@ -179,10 +223,32 @@
     "general_contractor": 12968
    },
    "checked_not_found": 654,
-   "commit": "a8bba77",
+   "commit": "91b0394",
    "pending": {
     "buildings": 46,
     "relations": 125
+   },
+   "map": {
+    "buildings": 90233,
+    "relations": 124506
+   }
+  },
+  "2026-11-26": {
+   "buildings": 30917,
+   "with_relations": 15838,
+   "relations": 35687,
+   "by_role": {
+    "developer": 11142,
+    "owner": 571,
+    "operator": 2045,
+    "property_manager": 5546,
+    "general_contractor": 14373
+   },
+   "checked_not_found": 651,
+   "commit": "921581d",
+   "map": {
+    "buildings": 92633,
+    "relations": 129664
    }
   },
   "2026-11-27": {
@@ -197,10 +263,14 @@
     "general_contractor": 14821
    },
    "checked_not_found": 755,
-   "commit": "fa6accc",
+   "commit": "72508ef",
    "pending": {
     "buildings": 1,
     "relations": 2
+   },
+   "map": {
+    "buildings": 93241,
+    "relations": 131727
    }
   }
  }
