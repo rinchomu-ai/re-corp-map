@@ -105,6 +105,13 @@ async function geocode(addr) {
 }
 
 // 3. 対応づけ
+const TILE_FILE = join(ROOT, "../re-corp-map-work/out/japan-buildings.pmtiles");
+let tiles = null;
+try {
+  if (existsSync(TILE_FILE)) tiles = (await import("../lib/locate.ts")).TileLocator && (await (await import("../lib/locate.ts")).TileLocator.open(TILE_FILE));
+} catch {
+  console.error("全国の建物の形は使わない（npx tsx で動かすと使える）");
+}
 const out = {};
 let i = 0, byName = 0, byPos = 0, noGeo = 0, noOwner = 0;
 for (const b of byNo.values()) {
@@ -120,6 +127,16 @@ for (const b of byNo.values()) {
   if (!hit) {
     const close = cands.filter(({ d }) => d <= 30);
     if (close.length === 1 && !close[0].r.name) { hit = close[0].r; how = "位置"; }
+  }
+  // 5階建て以上の一覧で見つからなければ、全国の建物の形（地図が描いている建物そのもの）で、所在地の点を含む建物を引く
+  //（2026-11-28：低い建物も結び付けるため。tsx で動かすときだけ使える）
+  if (!hit && tiles) {
+    const t = await tiles.at(pt[0], pt[1], 0);
+    if (t?.exact && t.cid) {
+      const same = t.name && key.length >= 2 && (norm(t.name).includes(key) || key.includes(norm(t.name)));
+      hit = { cid: t.cid, name: t.name ?? null };
+      how = same ? "名前" : "位置";
+    }
   }
   if (!hit) continue;
   how === "名前" ? byName++ : byPos++;
