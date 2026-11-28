@@ -1,10 +1,10 @@
 {
  "area": "品川駅周辺（半径1km：港南・高輪）",
- "measured_at": "2026-11-28T10:50:40.804Z",
+ "measured_at": "2026-11-28T12:24:26.847Z",
  "all": {
   "buildings": 507,
-  "any": 131,
-  "operator_or_owner": 127,
+  "any": 133,
+  "operator_or_owner": 129,
   "general_contractor": 72,
   "checked_unknown": 41
  },
@@ -4170,7 +4170,12 @@
    "major": false,
    "lng": 139.73767161369324,
    "lat": 35.63707809738713,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "東急不動産",
+     "東日本旅客鉄道"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5992,7 +5997,11 @@
    "major": false,
    "lng": 139.73980128765106,
    "lat": 35.63479353444651,
-   "roles": {},
+   "roles": {
+    "developer": [
+     "東日本旅客鉄道"
+    ]
+   },
    "share": null,
    "note": null
   },
