@@ -400,31 +400,31 @@
    }
   },
   "2026-11-28": {
-   "buildings": 33471,
-   "with_relations": 17905,
-   "relations": 40142,
+   "buildings": 33473,
+   "with_relations": 17907,
+   "relations": 40152,
    "by_role": {
-    "developer": 12280,
+    "developer": 12283,
     "owner": 1665,
     "operator": 2280,
-    "property_manager": 6235,
-    "general_contractor": 15278
+    "property_manager": 6238,
+    "general_contractor": 15282
    },
    "checked_not_found": 764,
-   "commit": "61e6512",
+   "commit": "f02ea96",
    "pending": {
     "buildings": 13,
     "relations": 17
    },
    "map": {
-    "buildings": 94394,
-    "relations": 133983,
+    "buildings": 94396,
+    "relations": 133993,
     "by_role": {
      "operator": 26341,
-     "general_contractor": 18760,
-     "developer": 17082,
+     "general_contractor": 18764,
+     "developer": 17085,
      "owner": 6193,
-     "property_manager": 6212,
+     "property_manager": 6215,
      "designer": 3437,
      "other": 55958
     }

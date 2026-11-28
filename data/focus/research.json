@@ -482799,6 +482799,80 @@
      "note": "未確認：ビル名と同じ名前の法人（七福トータルサポート株式会社・法人番号1480001001948）の本店が同じ町（徳島市新町橋２丁目２５番地）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
     }
    ]
+  },
+  "way/477293437": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ベラジオ烏丸御池",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "水野建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4195326",
+     "note": "2005年3月築・11階（マンションナビ「ベラジオ烏丸御池2」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "日本ホールディングス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4195326",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本ベラジスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/4195326",
+     "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "かねわ工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/404203",
+     "note": "2001年12月築・11階（マンションナビ「ベラジオ烏丸御池」）。出典はこの1件のみ"
+    },
+    {
+     "role": "property_manager",
+     "company": "合人社計画研究所",
+     "source_url": "https://t23m-navi.jp/indexes/d/404203",
+     "note": "管理会社（マンションナビ物件概要）"
+    }
+   ]
+  },
+  "way/534587157": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ラ・アトレ レジデンス京都",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大和ハウス工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213659",
+     "note": "2024年1月築・11階（マンションナビ「ラ・アトレレジデンス京都」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213659",
+     "note": "旧分譲主"
+    },
+    {
+     "role": "property_manager",
+     "company": "田丸産業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213659",
+     "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "かねわ工務店",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213995",
+     "note": "2024年1月築・11階（マンションナビ「ラ・アトレ レジデンス京都」）。出典はこの1件のみ"
+    },
+    {
+     "role": "developer",
+     "company": "ラ・アトレ",
+     "source_url": "https://t23m-navi.jp/indexes/d/4213995",
+     "note": "旧分譲主"
+    }
+   ]
   }
  }
 }
