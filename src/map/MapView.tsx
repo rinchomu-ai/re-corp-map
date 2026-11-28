@@ -426,6 +426,8 @@ export function MapView(p: Props) {
     const selectLocal = (topF: QF, at: { lng: number; lat: number }, near: QF[]) => {
       const ok = (f: QF) =>
         latest.current.colorByFid.has(Number(f.id)) ||
+        // 会社の色が付いている建物（関係のデータがある）は、低い・名前がなくても選べる
+        !!latest.current.companyColorByCid?.has(String(f.properties.candidate_id ?? "").replace(/^osm:/, "")) ||
         isTappableCandidate({
           building: (f.properties.building as string) ?? null,
           name: (f.properties.name as string) ?? null,
@@ -456,7 +458,7 @@ export function MapView(p: Props) {
         height: typeof pr.height === "number" ? pr.height : null,
         levels: typeof pr.levels === "number" ? pr.levels : null,
       };
-      if (!isTappableCandidate({ ...tags, height: tags.height ?? measuredHeightOf(String(pr.cid)) }))
+      if (!latest.current.companyColorByCid?.has(String(pr.cid)) && !isTappableCandidate({ ...tags, height: tags.height ?? measuredHeightOf(String(pr.cid)) }))
         return latest.current.onNotice?.(NOT_TARGET_MSG, at, { height: tags.height, levels: tags.levels, cid: String(pr.cid) });
       latest.current.onNationalSelect?.({ cid: String(pr.cid), ...tags, lng: at.lng, lat: at.lat });
     };
