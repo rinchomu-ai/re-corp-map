@@ -1,10 +1,10 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-28T13:00:28.775Z",
+ "measured_at": "2026-11-28T17:06:51.753Z",
  "all": {
   "buildings": 1742,
-  "any": 310,
-  "operator_or_owner": 284,
+  "any": 312,
+  "operator_or_owner": 286,
   "general_contractor": 173,
   "checked_unknown": 57
  },
@@ -6811,7 +6811,11 @@
    "major": false,
    "lng": 139.69958424568176,
    "lat": 35.662034000783564,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "造園会館"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -12646,7 +12650,11 @@
    "major": false,
    "lng": 139.69936966896057,
    "lat": 35.65382665754097,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "塗装会館"
+    ]
+   },
    "share": null,
    "note": null
   },

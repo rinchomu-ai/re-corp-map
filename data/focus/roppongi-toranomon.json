@@ -1,10 +1,10 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-28T13:00:24.774Z",
+ "measured_at": "2026-11-28T17:06:48.248Z",
  "all": {
   "buildings": 1362,
-  "any": 323,
-  "operator_or_owner": 302,
+  "any": 326,
+  "operator_or_owner": 305,
   "general_contractor": 204,
   "checked_unknown": 33
  },
@@ -6748,7 +6748,11 @@
    "major": false,
    "lng": 139.7441464662552,
    "lat": 35.66000730565661,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "光輪会館"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -13237,7 +13241,11 @@
    "major": false,
    "lng": 139.7505784034729,
    "lat": 35.670327660063755,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "虎ノ門実業会館"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -19028,7 +19036,11 @@
    "major": false,
    "lng": 139.7487062215805,
    "lat": 35.65683858460521,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "増上寺"
+    ]
+   },
    "share": null,
    "note": null
   },
