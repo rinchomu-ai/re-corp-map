@@ -1,10 +1,10 @@
 {
  "area": "六本木・虎ノ門（半径1.2km）",
- "measured_at": "2026-11-28T12:27:25.165Z",
+ "measured_at": "2026-11-28T13:00:24.774Z",
  "all": {
   "buildings": 1362,
-  "any": 309,
-  "operator_or_owner": 287,
+  "any": 323,
+  "operator_or_owner": 302,
   "general_contractor": 204,
   "checked_unknown": 33
  },
@@ -923,7 +923,11 @@
    "major": false,
    "lng": 139.73216772079468,
    "lat": 35.66363788648468,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "リラ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3299,7 +3303,11 @@
    "major": false,
    "lng": 139.73246276378632,
    "lat": 35.66887208278221,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "富岳"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3419,7 +3427,11 @@
    "major": false,
    "lng": 139.7364753484726,
    "lat": 35.668449350274905,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "川本ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3721,7 +3733,11 @@
    "major": false,
    "lng": 139.74289655685425,
    "lat": 35.67059349616194,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "橋本ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4561,7 +4577,11 @@
    "major": false,
    "lng": 139.7400265932083,
    "lat": 35.66856701831105,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "アヅマ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6154,7 +6174,11 @@
    "major": false,
    "lng": 139.74226355552673,
    "lat": 35.66040393176207,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "霊友会"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -6914,7 +6938,11 @@
    "major": false,
    "lng": 139.73443150520325,
    "lat": 35.66310616707769,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "じゃるだん"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -7030,7 +7058,11 @@
    "major": false,
    "lng": 139.7351986169815,
    "lat": 35.66262238650797,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "アリエス"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -13177,7 +13209,11 @@
    "major": false,
    "lng": 139.75406527519226,
    "lat": 35.66811377751549,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "中川"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14063,7 +14099,11 @@
    "major": false,
    "lng": 139.74887251853943,
    "lat": 35.669259948783534,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "一般社団法人日本ガス協会"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -14461,7 +14501,11 @@
    "major": false,
    "lng": 139.74878668785095,
    "lat": 35.66881542804,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "名和"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -15182,7 +15226,11 @@
    "major": false,
    "lng": 139.74884569644928,
    "lat": 35.66164174122519,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "美濃富"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -15673,7 +15721,11 @@
    "major": false,
    "lng": 139.75284218788147,
    "lat": 35.66904640481373,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "日美"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -17667,7 +17719,11 @@
    "major": false,
    "lng": 139.75414037704468,
    "lat": 35.66631386318654,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "新橋建物合同会社"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -17878,6 +17934,9 @@
    "roles": {
     "general_contractor": [
      "大成ユーレック"
+    ],
+    "owner": [
+     "山崎建物"
     ]
    },
    "share": null,

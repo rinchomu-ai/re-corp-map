@@ -1,10 +1,10 @@
 {
  "area": "品川駅周辺（半径1km：港南・高輪）",
- "measured_at": "2026-11-28T12:27:37.146Z",
+ "measured_at": "2026-11-28T13:00:36.759Z",
  "all": {
   "buildings": 507,
-  "any": 133,
-  "operator_or_owner": 129,
+  "any": 134,
+  "operator_or_owner": 130,
   "general_contractor": 72,
   "checked_unknown": 41
  },
@@ -4054,7 +4054,11 @@
    "major": false,
    "lng": 139.7383689880371,
    "lat": 35.636245373038925,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "コシダ"
+    ]
+   },
    "share": null,
    "note": null
   },

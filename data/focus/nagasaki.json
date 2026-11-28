@@ -1,10 +1,10 @@
 {
  "area": "長崎駅周辺（半径1.2km：大黒町・出島・浜町の一部）",
- "measured_at": "2026-11-28T12:29:11.649Z",
+ "measured_at": "2026-11-28T13:02:14.443Z",
  "all": {
   "buildings": 262,
-  "any": 56,
-  "operator_or_owner": 55,
+  "any": 57,
+  "operator_or_owner": 56,
   "general_contractor": 18,
   "checked_unknown": 32
  },
@@ -3050,7 +3050,11 @@
    "major": false,
    "lng": 129.87712025642395,
    "lat": 32.74419103929702,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "有川"
+    ]
+   },
    "share": null,
    "note": null
   },

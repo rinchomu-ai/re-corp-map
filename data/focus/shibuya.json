@@ -1,10 +1,10 @@
 {
  "area": "渋谷駅周辺（半径1km）",
- "measured_at": "2026-11-28T12:27:29.168Z",
+ "measured_at": "2026-11-28T13:00:28.775Z",
  "all": {
   "buildings": 1742,
-  "any": 302,
-  "operator_or_owner": 276,
+  "any": 310,
+  "operator_or_owner": 284,
   "general_contractor": 173,
   "checked_unknown": 57
  },
@@ -1887,7 +1887,11 @@
    "major": false,
    "lng": 139.69448268413544,
    "lat": 35.65939710780143,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "松藤"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2453,7 +2457,11 @@
    "major": false,
    "lng": 139.69698250293732,
    "lat": 35.65886971875582,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "高葉屋"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2553,7 +2561,11 @@
    "major": false,
    "lng": 139.69660699367523,
    "lat": 35.658438216036906,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "花菱"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -2843,7 +2855,11 @@
    "major": false,
    "lng": 139.69677329063416,
    "lat": 35.65879998110062,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "都路"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -3369,7 +3385,11 @@
    "major": false,
    "lng": 139.69776034355164,
    "lat": 35.6599157762756,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "さすがや"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -5973,7 +5993,11 @@
    "major": false,
    "lng": 139.69492256641388,
    "lat": 35.662356523865746,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "サン・エルサ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -17251,7 +17275,11 @@
    "major": false,
    "lng": 139.7056943178177,
    "lat": 35.665769086927234,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "ＦＦＦ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -21411,7 +21439,11 @@
    "major": false,
    "lng": 139.70485746860504,
    "lat": 35.65570967011368,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "祐真"
+    ]
+   },
    "share": null,
    "note": null
   },

@@ -1,12 +1,12 @@
 {
  "area": "東京駅周辺（半径1km：丸の内・大手町・八重洲・日本橋の一部）",
- "measured_at": "2026-11-28T12:27:21.237Z",
+ "measured_at": "2026-11-28T13:00:20.722Z",
  "all": {
   "buildings": 857,
-  "any": 325,
-  "operator_or_owner": 311,
+  "any": 347,
+  "operator_or_owner": 333,
   "general_contractor": 199,
-  "checked_unknown": 98
+  "checked_unknown": 97
  },
  "major": {
   "buildings": 194,
@@ -2483,7 +2483,11 @@
    "major": false,
    "lng": 139.76748704910278,
    "lat": 35.69019755711688,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "信交会"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4011,7 +4015,11 @@
    "major": false,
    "lng": 139.76464927196503,
    "lat": 35.67307749560285,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "江戸常"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -4402,7 +4410,11 @@
    "major": false,
    "lng": 139.768248796463,
    "lat": 35.673338964731286,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "ヨネイ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -7273,7 +7285,11 @@
    "major": false,
    "lng": 139.7765690088272,
    "lat": 35.68193210668819,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "ときわ木"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -7968,7 +7984,11 @@
    "major": false,
    "lng": 139.77338790893555,
    "lat": 35.67968368631175,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "内藤"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8302,7 +8322,11 @@
    "major": false,
    "lng": 139.77298021316528,
    "lat": 35.675713936754335,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "ヨシザワ"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8380,7 +8404,11 @@
    "major": false,
    "lng": 139.77351129055023,
    "lat": 35.67658546839404,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "三栄ビル"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -8684,7 +8712,11 @@
    "major": false,
    "lng": 139.77160692214966,
    "lat": 35.681117279491815,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "日本橋長門"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9308,7 +9340,11 @@
    "major": false,
    "lng": 139.77182686328888,
    "lat": 35.681966965420074,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "古室ビルディング"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -9877,7 +9913,11 @@
    "major": false,
    "lng": 139.77107048034668,
    "lat": 35.68027629938145,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "いづみや"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -10029,7 +10069,11 @@
    "major": false,
    "lng": 139.77546393871307,
    "lat": 35.68589718977764,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "日本橋鮒佐"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -10065,7 +10109,11 @@
    "major": false,
    "lng": 139.77460026741028,
    "lat": 35.685796975819244,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "昇賢"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -10524,9 +10572,13 @@
    "major": false,
    "lng": 139.76935923099518,
    "lat": 35.68645925703735,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "ＪＦＥ商事"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-27）：施工・所有は公開資料で確認できず。検索語：「JFE商事ビル 大手町 竣工 施工会社」"
+   "note": "調査済み（2026-11-28）：施工は公開資料で確認できず。検索語：「JFE商事ビル 大手町 竣工 施工会社」"
   },
   {
    "cid": "way/231523521",
@@ -10673,7 +10725,11 @@
    "major": false,
    "lng": 139.7690910100937,
    "lat": 35.689957927751564,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "朝陽"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -10720,7 +10776,11 @@
    "major": false,
    "lng": 139.77170884609222,
    "lat": 35.68873798527591,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "室町殖産"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -11021,7 +11081,11 @@
    "major": false,
    "lng": 139.77157473564148,
    "lat": 35.67583595175685,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "東信商事"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -11184,6 +11248,9 @@
    "roles": {
     "developer": [
      "東京建物"
+    ],
+    "owner": [
+     "ブリリアン"
     ]
    },
    "share": null,
@@ -11758,7 +11825,11 @@
    "major": false,
    "lng": 139.7732162475586,
    "lat": 35.68336565947153,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "三根"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -11917,7 +11988,11 @@
    "major": false,
    "lng": 139.77717518806458,
    "lat": 35.682886358975566,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "伊藤"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -12259,7 +12334,11 @@
    "major": false,
    "lng": 139.7713977098465,
    "lat": 35.679722903489115,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "中川"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -13072,7 +13151,11 @@
    "major": false,
    "lng": 139.77084517478943,
    "lat": 35.674628866561854,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "東信地所"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -13140,7 +13223,11 @@
    "major": false,
    "lng": 139.77093636989594,
    "lat": 35.67311671602671,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "三鈴"
+    ]
+   },
    "share": null,
    "note": null
   },
@@ -13212,7 +13299,11 @@
    "major": false,
    "lng": 139.77148354053497,
    "lat": 35.67388368933106,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "太平不動産"
+    ]
+   },
    "share": null,
    "note": null
   },
