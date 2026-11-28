@@ -1,10 +1,10 @@
 {
  "area": "西新宿・新宿駅周辺（半径1.2km）",
- "measured_at": "2026-11-28T12:24:22.831Z",
+ "measured_at": "2026-11-28T12:27:33.146Z",
  "all": {
   "buildings": 2878,
-  "any": 302,
-  "operator_or_owner": 279,
+  "any": 303,
+  "operator_or_owner": 280,
   "general_contractor": 185,
   "checked_unknown": 130
  },
@@ -8800,13 +8800,17 @@
   },
   {
    "cid": "way/842355110",
-   "name": null,
+   "name": "Re-105 HF中野坂上レジデンス",
    "levels": 5,
    "height": 15.3,
    "major": false,
    "lng": 139.68573331832886,
    "lat": 35.6989152195643,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "平和不動産リート投資法人"
+    ]
+   },
    "share": null,
    "note": null
   },

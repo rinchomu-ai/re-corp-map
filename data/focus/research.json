@@ -21985,7 +21985,7 @@
    ]
   },
   "way/146166973": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": "赤坂ガーデンシティ",
    "relations": [
@@ -22024,6 +22024,12 @@
      "company": "鹿島建設株式会社",
      "source_url": "https://www.excellent-reit.co.jp/file/2007-0316-00001.pdf",
      "note": "物件名「赤坂ガーデンシティ(物件番号:I-7)」。ジャパンエクセレント投資法人の開示「資産の取得に関するお知らせ（赤坂ガーデンシティ・西本町三井ビルディング・海老名プライムタワー）」（2007-03-16）の施工者欄。設計者：株式会社日本設計。地図との対応付け：名前一致・住所（東京都港区赤坂四丁目15番1号）の位置から44m。"
+    },
+    {
+     "role": "property_manager",
+     "company": "第一ビルディング",
+     "source_url": "https://www.excellent-reit.co.jp/file/tmp-Kk9WC.pdf",
+     "note": "物件名「赤坂ガーデンシティ」。ジャパンエクセレント投資法人の開示（取得日 2017-08-10）。PM会社欄（取得時点）。"
     }
    ],
    "memo": "ジャパンエクセレント投資法人が保有していたが 2017-12-13 に譲渡（開示 https://www.excellent-reit.co.jp/file/tmp-YtkfD.pdf）。譲渡後の所有者は出していない。"
@@ -119690,7 +119696,7 @@
    ]
   },
   "way/390949465": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": "虎ノ門ヒルズ森タワー",
    "relations": [
@@ -119813,6 +119819,18 @@
      "company": "日本設計",
      "source_url": "https://bb-building.net/tokyo/deta/1203.html",
      "note": "設計 日本設計。虎ノ門ヒルズ森タワー（2014年・52階／最高部高さ255.5m）bb-building。照合:名前一致・61m"
+    },
+    {
+     "role": "developer",
+     "company": "施行者:東京都",
+     "source_url": "https://www.united-reit.co.jp/file/news-51f6b71dc4c2730c77427fdbab810fbf69d892ed.pdf",
+     "note": "物件名「虎ノ門ヒルズ森タワー」。ユナイテッド・アーバン投資法人の開示（開示 2020-11-05）。建築主欄。"
+    },
+    {
+     "role": "developer",
+     "company": "特定建築者:森ビル",
+     "source_url": "https://www.united-reit.co.jp/file/news-51f6b71dc4c2730c77427fdbab810fbf69d892ed.pdf",
+     "note": "物件名「虎ノ門ヒルズ森タワー」。ユナイテッド・アーバン投資法人の開示（開示 2020-11-05）。建築主欄。"
     }
    ],
    "completed_year": 2014
@@ -121941,7 +121959,7 @@
    "memo": "対応する可能性：ジャパンリアルエステイト投資法人の「大森東京海上ビルディング」（東京都大田区大森北一丁目5番1号、住所の位置から29m。名前で確認できず関係は入れていない）出典 https://www.j-re.co.jp/file/20071221_101018PL0Y.pdf"
   },
   "way/149707652": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": "TOKYU REIT 虎ノ門ビル",
    "relations": [
@@ -121980,6 +121998,12 @@
      "company": "同和工営株式会社",
      "source_url": "https://www.tokyu-reit.co.jp/ir/detail?id=293&file=pdf",
      "note": "物件名「TOKYU REIT 虎ノ門ビル」。東急リアル・エステート投資法人の開示「2007/09/20 物件 資産の取得に関するお知らせ（追加取得）」（2007-09-21）の施工者欄。記載全体：株式会社大林組、日本国土開発株式会社、同和工営株式会社。取得日 2007-09-21。地図との対応付け：名前一致・住所（東京都港区虎ノ門三丁目17番1号(住居表示)）の位置から23m。"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京急行電鉄",
+     "source_url": "https://www.tokyu-reit.co.jp/ir/detail?id=307&file=pdf",
+     "note": "物件名「TOKYU REIT 虎ノ門ビル(追加取得)」。東急リアル・エステート投資法人の開示（取得日 2007-10-26）。PM会社欄（取得時点）。"
     }
    ],
    "memo": "東急リアル・エステート投資法人が保有していたが 2025-03-17 に譲渡（開示 https://www.tokyu-reit.co.jp/ir/detail?id=1198&file=pdf）。譲渡後の所有者は出していない。"
@@ -122466,10 +122490,17 @@
    "memo": "対応する可能性：平和不動産リート投資法人の「Of-24 シグマ湯島ビル」（東京都港区西新橋二丁目17番2号、住所の位置から18m。名前で確認できず関係は入れていない）出典 https://www.heiwa-re.co.jp/file/press_1203485022644_pdf0.pdf"
   },
   "way/161976501": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": null,
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/tmp-Dq8hh.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Of-10 HF新横浜ビルディング」。平和不動産リート投資法人の開示（取得日 2017-12-15）。所有者欄。取得時点の情報。"
+    }
+   ],
    "memo": "対応する可能性：平和不動産リート投資法人の「Of-10 HF新横浜ビルディング」（神奈川県横浜市港北区新横浜二丁目17番19号、住所の位置から6m。名前で確認できず関係は入れていない）出典 https://www.heiwa-re.co.jp/file/tmp-Dq8hh.pdf／対応する可能性：平和不動産リート投資法人の「日総第 15 ビル」（神奈川県横浜市港北区新横浜二丁目17番19号、住所の位置から6m。名前で確認できず関係は入れていない）出典 https://www.heiwa-re.co.jp/file/press_1126847662861_pdf0.pdf"
   },
   "way/231665413": {
@@ -144714,7 +144745,7 @@
    ]
   },
   "way/609505942": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": "イオンモール都城駅前",
    "relations": [
@@ -144735,6 +144766,12 @@
      "company": "野村不動産コマース敷金・保証金-",
      "source_url": "https://www.aeon-jreit.co.jp/file/news-deaff7250f2f6794304a911964710f908c8a7cef.pdf",
      "note": "物件名「イオンモール都城駅前 区分(物件番号) RSC(RSC-39)」。イオンリート投資法人の開示「国内資産の取得及び貸借に関するお知らせ」（2023-01-16）のPM会社欄。取得時点（2023-02-01）のPM会社。取得日 2023-02-01。地図との対応付け：住所（宮崎県都城市栄町4672番地5）の位置から38mで、名前の一部「イオンモル都城」が一致。"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店九州",
+     "source_url": "https://www.aeon-jreit.co.jp/file/news-deaff7250f2f6794304a911964710f908c8a7cef.pdf",
+     "note": "物件名「イオンモール都城駅前 区分(物件番号) RSC(RSC-39)」。イオンリート投資法人の開示（取得日 2023-02-01）。設計者欄。"
     }
    ]
   },
@@ -145754,7 +145791,7 @@
    ]
   },
   "way/88370193": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": "NU関内ビル",
    "relations": [
@@ -145763,6 +145800,12 @@
      "company": "トーセイ・リート投資法人",
      "source_url": "https://tosei-reit.co.jp/file/term-65a51c439e2a4af0de41d88902b95544f4d8c30b.pdf",
      "note": "物件名「NU関内ビル」。トーセイ・リート投資法人の開示「有価証券報告書（2025-10-31時点）」（2025-10-31）の所有者欄。有価証券報告書（2025-10-31時点）の保有物件一覧に記載（2025-10-31時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（神奈川県横浜市）の位置から1098m。"
+    },
+    {
+     "role": "owner",
+     "company": "NTT都市開発リート投資法人",
+     "source_url": "https://nud-reit.co.jp/file/tmp-FFKZJ.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「関内ビル」。NTT都市開発リート投資法人の開示（取得日 2011-11-18）。所有者欄。取得時点の情報。"
     }
    ]
   },
@@ -146104,7 +146147,7 @@
    ]
   },
   "way/143827439": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": "イオンモール成田",
    "relations": [
@@ -146113,6 +146156,24 @@
      "company": "イオンリート投資法人",
      "source_url": "https://www.aeon-jreit.co.jp/file/ir_library_term-f57a297e3aaeaee00c6935f97eea245108e5894c.pdf",
      "note": "物件名「イオンモール成田」。イオンリート投資法人の開示「有価証券報告書（2026-01-31時点）」（2026-01-31）の所有者欄。有価証券報告書（2026-01-31時点）の保有物件一覧に記載（2026-01-31時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（千葉県成田市）の位置から2048m。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "福田組東京本店稼働率100.0%",
+     "source_url": "https://www.aeon-jreit.co.jp/file/news-6effd4a471b50eba662de0ad3620e5dcb3ecb1b4.pdf",
+     "note": "物件名「イオンモール成田 区分(物件番号) RSC(RSC-35)」。イオンリート投資法人の開示（取得日 2021-08-04）。施工者欄。"
+    },
+    {
+     "role": "designer",
+     "company": "福田組東京本社",
+     "source_url": "https://www.aeon-jreit.co.jp/file/news-6effd4a471b50eba662de0ad3620e5dcb3ecb1b4.pdf",
+     "note": "物件名「イオンモール成田 区分(物件番号) RSC(RSC-35)」。イオンリート投資法人の開示（取得日 2021-08-04）。設計者欄。"
+    },
+    {
+     "role": "property_manager",
+     "company": "プライムプレイス敷金・保証金-",
+     "source_url": "https://www.aeon-jreit.co.jp/file/news-6effd4a471b50eba662de0ad3620e5dcb3ecb1b4.pdf",
+     "note": "物件名「イオンモール成田 区分(物件番号) RSC(RSC-35)」。イオンリート投資法人の開示（取得日 2021-08-04）。PM会社欄（取得時点）。"
     }
    ]
   },
@@ -285479,7 +285540,7 @@
    ]
   },
   "way/207824028": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": "nORBESA",
    "relations": [
@@ -285488,6 +285549,12 @@
      "company": "清水建設",
      "source_url": "https://www.shimz.co.jp/works/jp_com_200603_norbesa.html",
      "note": "未確認・施設名の地点の位置の建物／NORBESA（ノルベサ）／竣工2006年／新築（ページに工事種別の明記なし）／設計:清水建設／規模:S造 7F／Yahoo!の地域検索で「nORBESA」（北海道札幌市中央区南三条西5-1-1）と一致し、その位置の建物"
+    },
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-845bd5f22ebaddc0bf097cb2d5fc8f2f22df5b85.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「nORBESA」。野村不動産マスターファンド投資法人の開示（開示 2017-02-21）。所有者欄。取得時点の情報。"
     }
    ]
   },
@@ -287735,6 +287802,12 @@
      "company": "TBSホールディングス",
      "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
      "note": "未確認（位置だけで対応・名前の確認なし）。東京都 建築物環境計画書の建築主（建物番号230406・「（仮称）赤坂二・六丁目地区開発計画（東棟）」・変更・竣工2028.11・延べ167642.59㎡）"
+    },
+    {
+     "role": "owner",
+     "company": "大和証券オフィス投資法人",
+     "source_url": "https://www.daiwa-office.co.jp/file/news-tmp-UFt9P.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「赤坂ビジネスプレイス」。大和証券オフィス投資法人の開示（取得日 2013-08-09）。所有者欄。取得時点の情報。"
     }
    ]
   },
@@ -303611,7 +303684,7 @@
    ]
   },
   "way/171030013": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": "コナミスポーツクラブ香里ヶ丘",
    "relations": [
@@ -303620,6 +303693,12 @@
      "company": "大豊建設",
      "source_url": "https://www.daiho.co.jp/case/1478/",
      "note": "未確認・施設名の地点の位置の建物／コナミスポーツクラブ香里ケ丘／新築（ページに工事種別の明記なし）／Yahoo!の地域検索で「コナミスポーツクラブ香里ケ丘」（大阪府枚方市香里ケ丘３丁目３－１）と一致し、その位置の建物／一覧ページのみ（物件名・所在）"
+    },
+    {
+     "role": "owner",
+     "company": "ユナイテッド・アーバン投資法人",
+     "source_url": "https://www.united-reit.co.jp/file/press_1183021638559.pdf",
+     "note": "物件名「コナミスポーツクラブ香里ヶ丘」。ユナイテッド・アーバン投資法人の開示（取得日 2007-06-29）。所有者欄。取得時点の情報。"
     }
    ]
   },
@@ -340252,7 +340331,7 @@
    ]
   },
   "way/1155807625": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": "JA共済ビル",
    "relations": [
@@ -340267,6 +340346,12 @@
      "company": "日鉄興和不動産",
      "source_url": "https://office.nskre.co.jp/search/area/04/jakyosai/",
      "note": "未確認・所在地の近くの建物（名前は不一致）／建築主（発注者）／JA共済ビル／竣工2011年2月／新築（ページに工事種別の明記なし）／設計:日本設計／規模:地上21階・地下2階"
+    },
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-c5245beb05dc8ae17b37e0ab0b5b32f323a5935b.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「PMO平河町」。野村不動産マスターファンド投資法人の開示（開示 2017-09-26）。所有者欄。取得時点の情報。"
     }
    ]
   },
@@ -343538,7 +343623,7 @@
    ]
   },
   "way/174757573": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": "中央区立常盤幼稚園",
    "relations": [
@@ -343553,6 +343638,12 @@
      "company": "日本橋室町三丁目地区市街地再開発組合",
      "source_url": "https://www.satokogyo.co.jp/works/detail.php?id=500",
      "note": "未確認・施設名の地点の位置の建物／建築主（発注者）／中央区立常盤小学校（常盤グリーンテラス）／竣工平成31（2019）年4月／新築（ページに工事種別の明記なし）／設計:佐藤工業株式会社一級建築士事務所／規模:RC／Yahoo!の地域検索で「中央区立常盤小学校」（東京都中央区日本橋本石町4丁目4-26）と一致し、その位置の建物"
+    },
+    {
+     "role": "owner",
+     "company": "大和証券オフィス投資法人",
+     "source_url": "https://www.daiwa-office.co.jp/file/news-tmp-abHXw.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「日本橋本石町トーセイビル」。大和証券オフィス投資法人の開示（開示 2012-05-09）。所有者欄。取得時点の情報。"
     }
    ]
   },
@@ -423735,7 +423826,7 @@
    "memo": "平和不動産リート投資法人が保有していたが 2017-07-26 に譲渡（開示 https://www.heiwa-re.co.jp/file/tmp-E9xN6.pdf）。譲渡先は開示に記載の「リストデベロップメント株式会社」。"
   },
   "way/1223637763": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": "LOGI’Q柏",
    "relations": [
@@ -423750,6 +423841,12 @@
      "company": "東急不動産",
      "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/logistics/logiq.html",
      "note": "未確認・所在地の近くの建物（名前は不一致）／建築主（発注者）／(仮称)LOGI’Q柏新築工事／竣工2023年／新築工事／設計:西松建設株式会社一級建築士事務所／規模:倉庫業を営む倉庫／構造：鉄骨造／階数：地上４階／敷地面積：13,691.93㎡／建築面積：9,557.99㎡／延床面積：33,954.68㎡"
+    },
+    {
+     "role": "owner",
+     "company": "アクティビア・プロパティーズ投資法人",
+     "source_url": "https://www.activia-reit.co.jp/file/news-56547313e78b6bb4fac4b46e66dedc318d32c9db.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「LOGI'Q 柏」。アクティビア・プロパティーズ投資法人の開示（取得日 2025-03-27）。所有者欄。取得時点の情報。"
     }
    ]
   },
@@ -486046,6 +486143,12 @@
      "company": "レジデンス・ビルディングマネジメント",
      "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
      "note": "未確認（位置だけで対応・名前の確認なし）。東京都 建築物環境計画書の建築主（建物番号200037・「ＲＢＭ神田ビル」・完了・竣工2022.3・延べ4343.31㎡）"
+    },
+    {
+     "role": "owner",
+     "company": "One リート投資法人",
+     "source_url": "https://one-reit.com/file/news-c2c95f8d44ef3889f592a5f3f84729ab94495550.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「D'sVARIE 神田ビル」。One リート投資法人の開示（取得日 2021-03-30）。所有者欄。取得時点の情報。"
     }
    ]
   },
@@ -487340,6 +487443,12 @@
      "company": "野村不動産",
      "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
      "note": "未確認（位置だけで対応・名前の確認なし）。東京都 建築物環境計画書の建築主（建物番号220386・「プラウドフラット日本橋馬喰町」・完了・竣工2025.1・延べ3459.44㎡）"
+    },
+    {
+     "role": "owner",
+     "company": "大和証券オフィス投資法人",
+     "source_url": "https://www.daiwa-office.co.jp/file/news-tmp-nbfFa.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「日本橋馬喰町一丁目開発用地(土地)」。大和証券オフィス投資法人の開示（取得日 2020-11-20）。所有者欄。取得時点の情報。"
     }
    ]
   },
@@ -488002,6 +488111,12 @@
      "company": "日鉄興和不動産",
      "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
      "note": "未確認（位置だけで対応・名前の確認なし）。東京都 建築物環境計画書の建築主（建物番号210200・「（仮称）港区芝５丁目計画 新築工事」・変更・竣工2023.3・延べ3754.47㎡）"
+    },
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/news-1ed75e79203e6bf13978cc5c02ca5f5655c22bbb.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Re-86 HF三田レジデンスII」。平和不動産リート投資法人の開示（取得日 2018-12-14）。所有者欄。取得時点の情報。"
     }
    ]
   },
@@ -488054,6 +488169,12 @@
      "company": "モリモト",
      "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
      "note": "未確認（位置だけで対応・名前の確認なし）。東京都 建築物環境計画書の建築主（建物番号210256・「ピアース西荻窪レジデンス」・完了・竣工2022.12・延べ2178.19㎡）"
+    },
+    {
+     "role": "owner",
+     "company": "大和証券オフィス投資法人",
+     "source_url": "https://www.daiwa-office.co.jp/file/news-tmp-hT9A2.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「インテグラルタワー」。大和証券オフィス投資法人の開示（取得日 2014-05-29）。所有者欄。取得時点の情報。"
     }
    ]
   },
@@ -488214,6 +488335,12 @@
      "company": "原一平商会",
      "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
      "note": "未確認（位置だけで対応・名前の確認なし）。東京都 建築物環境計画書の建築主（建物番号230181・「グランフィールド麻布霞町」・変更・竣工2025.2・延べ2985.76㎡）"
+    },
+    {
+     "role": "owner",
+     "company": "NTT都市開発リート投資法人",
+     "source_url": "https://nud-reit.co.jp/file/tmp-5mCAj.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「ホーマットウッドビル」。NTT都市開発リート投資法人の開示（取得日 2015-05-15）。所有者欄。取得時点の情報。"
     }
    ]
   },
@@ -488279,6 +488406,12 @@
      "company": "住友商事",
      "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
      "note": "未確認（位置だけで対応・名前の確認なし）。東京都 建築物環境計画書の建築主（建物番号210350・「浜松町PREX」・完了・竣工2023.1・延べ2503.05㎡）"
+    },
+    {
+     "role": "owner",
+     "company": "大和証券オフィス投資法人",
+     "source_url": "https://www.daiwa-office.co.jp/file/news-3e5790123177fe65e2cd9c4577037c57fa66500d.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「浜松町PREX」。大和証券オフィス投資法人の開示（開示 2026-03-24）。所有者欄。取得時点の情報。"
     }
    ]
   },
@@ -491716,6 +491849,12 @@
      "company": "野村不動産",
      "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
      "note": "未確認（位置だけで対応・名前の確認なし）。東京都 建築物環境計画書の建築主（建物番号230337・「H¹O浜松町」・完了・竣工2025.7・延べ7651.16㎡）"
+    },
+    {
+     "role": "owner",
+     "company": "ユナイテッド・アーバン投資法人",
+     "source_url": "https://www.united-reit.co.jp/file/press_1097651924054.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「スカイコート芝大門」。ユナイテッド・アーバン投資法人の開示（取得日 2004-10-15）。所有者欄。取得時点の情報。"
     }
    ]
   },
@@ -491858,6 +491997,12 @@
      "company": "阪急阪神不動産",
      "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
      "note": "未確認（位置だけで対応・名前の確認なし）。東京都 建築物環境計画書の建築主（建物番号230400・「（仮称）港区白金台３丁目計画 新築工事」・計画・竣工2025.4・延べ2255.18㎡）"
+    },
+    {
+     "role": "owner",
+     "company": "スターアジア不動産投資法人",
+     "source_url": "https://starasia-reit.com/file/news-1b7627ad9386cef19b223bb423cfe4bdd18894e4.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「The Royal Garden Residence 白金台」。スターアジア不動産投資法人の開示（取得日 2018-12-26）。所有者欄。取得時点の情報。"
     }
    ]
   },
@@ -492941,6 +493086,12 @@
      "company": "エヌ・ティ・ティ都市開発",
      "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
      "note": "未確認（位置だけで対応・名前の確認なし）。東京都 建築物環境計画書の建築主（建物番号240049・「（仮称）新宿区払方町共同住宅 新築工事」・計画・竣工2026.3・延べ5450.01㎡）"
+    },
+    {
+     "role": "owner",
+     "company": "NTT都市開発リート投資法人",
+     "source_url": "https://nud-reit.co.jp/file/tmp-8CE8j.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「アーバンコート市ヶ谷」。NTT都市開発リート投資法人の開示（開示 2013-10-18）。所有者欄。持分：共有持分比率(86.4915%（出典のまま）。取得時点の情報。"
     }
    ]
   },
@@ -493427,6 +493578,12 @@
      "company": "積水ハウス",
      "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
      "note": "未確認（位置だけで対応・名前の確認なし）。東京都 建築物環境計画書の建築主（建物番号240292・「（仮称）渋谷区南平台町計画 新築工事」・計画・竣工2026.12・延べ3617.6㎡）"
+    },
+    {
+     "role": "owner",
+     "company": "大和証券オフィス投資法人",
+     "source_url": "https://www.daiwa-office.co.jp/file/news-tmp-vHxM3.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「グラスシティ渋谷」。大和証券オフィス投資法人の開示（取得日 2015-06-02）。所有者欄。取得時点の情報。"
     }
    ]
   },
@@ -494347,6 +494504,1633 @@
      "company": "武蔵野市",
      "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
      "note": "未確認（位置だけで対応・名前の確認なし）。東京都 建築物環境計画書の建築主（建物番号240762・「武蔵野市障害者福祉センター改築工事」・計画・竣工2028.3・延べ2220.16㎡）"
+    }
+   ]
+  },
+  "way/568802789": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "西新宿三井ビルディング(追加取得)",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "日本ビルファンド投資法人",
+     "source_url": "https://www.nbf-m.com/file/news-dbb3e54ee42920e0ffe2e6e7266a622b2de999f0.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「西新宿三井ビルディング(追加取得)」。日本ビルファンド投資法人の開示（取得日 2026-04-28）。所有者欄。持分：共有持分に属しており、その持分割合は約5.32%（出典のまま）。取得時点の情報。"
+    }
+   ]
+  },
+  "way/150885151": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "興和西新橋ビルB棟(追加取得)",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "日本ビルファンド投資法人",
+     "source_url": "https://www.nbf-m.com/file/news-f499f6bbef6507d766a8119e76ed6d513857105f.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「興和西新橋ビルB棟(追加取得)」。日本ビルファンド投資法人の開示（取得日 2024-10-31）。所有者欄。持分：共有持分10.00%（出典のまま）。取得時点の情報。"
+    }
+   ]
+  },
+  "way/281478388": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "シーノ大宮ノースウイング(業務棟)",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "日本ビルファンド投資法人",
+     "source_url": "https://www.nbf-m.com/file/release168.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「シーノ大宮ノースウイング(業務棟)」。日本ビルファンド投資法人の開示（取得日 2004-10-01）。所有者欄。持分：共有持分 64.34852%（出典のまま）。取得時点の情報。"
+    }
+   ]
+  },
+  "way/393407139": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "恵比寿CSビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "日本ビルファンド投資法人",
+     "source_url": "https://www.nbf-m.com/file/release192.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「恵比寿CSビルディング」。日本ビルファンド投資法人の開示（取得日 2004-05-14）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/231540994": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "神田橋パークビルヂング(追加取得)(持分割合:28.68%)",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ジャパンリアルエステイト投資法人",
+     "source_url": "https://www.j-re.co.jp/file/news-19306b1969061c44806708ef438f28cc2e3c94d2.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「神田橋パークビルヂング(追加取得)(持分割合:28.68%)」。ジャパンリアルエステイト投資法人の開示（取得日 2026-01-21）。所有者欄。持分：持分割合:28.68%（出典のまま）。取得時点の情報。"
+    }
+   ]
+  },
+  "way/206612480": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "コスモ金杉橋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ジャパンリアルエステイト投資法人",
+     "source_url": "https://www.j-re.co.jp/file/20071221_101150AAe2.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「コスモ金杉橋ビル」。ジャパンリアルエステイト投資法人の開示（取得日 2001-09-25）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/238812297": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "川崎砂子第一生命ビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ジャパンリアルエステイト投資法人",
+     "source_url": "https://www.j-re.co.jp/file/20071221_101150AAe2.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「川崎砂子第一生命ビルディング」。ジャパンリアルエステイト投資法人の開示（取得日 2001-09-25）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/725794713": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ウエリスアイビー門戸厄神",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "NTT都市開発リート投資法人",
+     "source_url": "https://nud-reit.co.jp/file/news-b37f07697cdf01f4f57b769d4483f33228838830.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「ウエリスアイビー門戸厄神」。NTT都市開発リート投資法人の開示（取得日 2025-02-28）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/669039505": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "NTT",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "NTT都市開発リート投資法人",
+     "source_url": "https://nud-reit.co.jp/file/news-b37f07697cdf01f4f57b769d4483f33228838830.pdf",
+     "note": "物件名「NTTクレド岡山ビル」。NTT都市開発リート投資法人の開示（取得日 2025-02-28）。所有者欄。持分：準共有持分(60%（出典のまま）。取得時点の情報。"
+    }
+   ]
+  },
+  "way/713419396": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "サンパレス南麻布",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "NTT都市開発リート投資法人",
+     "source_url": "https://nud-reit.co.jp/file/tmp-5mCAj.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「サンパレス南麻布」。NTT都市開発リート投資法人の開示（取得日 2015-05-15）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/242897843": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "アーバンネット入船ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "NTT都市開発リート投資法人",
+     "source_url": "https://nud-reit.co.jp/file/tmp-SqzgA.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「アーバンネット入船ビル」。NTT都市開発リート投資法人の開示（開示 2013-05-02）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/229408475": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "上野トーセイビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "NTT都市開発リート投資法人",
+     "source_url": "https://nud-reit.co.jp/file/tmp-FFKZJ.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「上野トーセイビル」。NTT都市開発リート投資法人の開示（取得日 2011-11-18）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/732620982": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "スタイリオ蒲田II",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東急リアル・エステート投資法人",
+     "source_url": "https://www.tokyu-reit.co.jp/ir/detail?id=1230&file=pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「スタイリオ蒲田II」。東急リアル・エステート投資法人の開示（開示 2026-03-31）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/731101337": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "スタイリオ蒲田 CROSS",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東急リアル・エステート投資法人",
+     "source_url": "https://www.tokyu-reit.co.jp/ir/detail?id=1230&file=pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「スタイリオ蒲田 CROSS」。東急リアル・エステート投資法人の開示（開示 2026-03-31）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/987209872": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "スタイリオフィット武蔵小杉",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東急リアル・エステート投資法人",
+     "source_url": "https://www.tokyu-reit.co.jp/ir/detail?id=1064&file=pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「スタイリオフィット武蔵小杉」。東急リアル・エステート投資法人の開示（取得日 2021-01-20）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/879275266": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "スタイリオフィット武蔵小杉",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東急リアル・エステート投資法人",
+     "source_url": "https://www.tokyu-reit.co.jp/ir/detail?id=1064&file=pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「スタイリオフィット武蔵小杉」。東急リアル・エステート投資法人の開示（取得日 2021-01-20）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/860003676": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "TOKYU REIT 木場ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東急リアル・エステート投資法人",
+     "source_url": "https://www.tokyu-reit.co.jp/ir/detail?id=988&file=pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「TOKYU REIT 木場ビル」。東急リアル・エステート投資法人の開示（取得日 2010-10-29）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/187797457": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "シグマ八丁堀ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東急リアル・エステート投資法人",
+     "source_url": "https://www.tokyu-reit.co.jp/ir/detail?id=188&file=pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「シグマ八丁堀ビル」。東急リアル・エステート投資法人の開示（開示 2006-09-25）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/1185927621": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Madeleine駒込",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユナイテッド・アーバン投資法人",
+     "source_url": "https://www.united-reit.co.jp/file/news-20b68c0222f47f6f569b44999c9541b6166ea429.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Madeleine駒込」。ユナイテッド・アーバン投資法人の開示（取得日 2026-03-27）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/728336205": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ザ・レジデンス 駒込染井",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユナイテッド・アーバン投資法人",
+     "source_url": "https://www.united-reit.co.jp/file/news-20b68c0222f47f6f569b44999c9541b6166ea429.pdf",
+     "note": "物件名「ザ・レジデンス駒込染井」。ユナイテッド・アーバン投資法人の開示（取得日 2026-03-27）。所有者欄。取得時点の情報。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "ライト工業",
+     "source_url": "https://www.united-reit.co.jp/file/news-20b68c0222f47f6f569b44999c9541b6166ea429.pdf",
+     "note": "物件名「ザ・レジデンス駒込染井」。ユナイテッド・アーバン投資法人の開示（取得日 2026-03-27）。施工者欄。"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工不動産",
+     "source_url": "https://www.united-reit.co.jp/file/news-20b68c0222f47f6f569b44999c9541b6166ea429.pdf",
+     "note": "物件名「ザ・レジデンス駒込染井」。ユナイテッド・アーバン投資法人の開示（取得日 2026-03-27）。建築主欄。"
+    }
+   ]
+  },
+  "way/748989280": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "DeLCCS板橋South",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユナイテッド・アーバン投資法人",
+     "source_url": "https://www.united-reit.co.jp/file/news-20b68c0222f47f6f569b44999c9541b6166ea429.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「DeLCCS板橋South」。ユナイテッド・アーバン投資法人の開示（取得日 2026-03-27）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/1297586317": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "東松戸ショッピングセンター",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユナイテッド・アーバン投資法人",
+     "source_url": "https://www.united-reit.co.jp/file/news-5ccd74ed68755c513c40e4bc2c4954b01916edde.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「東松戸ショッピングセンター」。ユナイテッド・アーバン投資法人の開示（開示 2023-05-11）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/434840857": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "アムール横浜",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユナイテッド・アーバン投資法人",
+     "source_url": "https://www.united-reit.co.jp/file/news-11595e791c1a4844b518f5f7ffc238c6a735e74a.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「アムール横浜」。ユナイテッド・アーバン投資法人の開示（開示 2022-10-20）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/208353008": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "スマイルホテルプレミアム札幌すすきの",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユナイテッド・アーバン投資法人",
+     "source_url": "https://www.united-reit.co.jp/file/news-3ab30cd1861879d8808d3967d3b1c7d49880faad.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「スマイルホテルプレミアム札幌すすきの」。ユナイテッド・アーバン投資法人の開示（開示 2019-01-15）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/161725020": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ザ・ビー六本木 同左",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユナイテッド・アーバン投資法人",
+     "source_url": "https://www.united-reit.co.jp/file/news-27e8f59e62195069bacf74cb50c6629c18a2b722.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「ザ・ビー六本木 同左」。ユナイテッド・アーバン投資法人の開示（開示 2018-12-13）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/169514102": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ホテルJALシティ那覇",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユナイテッド・アーバン投資法人",
+     "source_url": "https://www.united-reit.co.jp/file/tmp-qA9PB.pdf",
+     "note": "物件名「ホテル JAL シティ那覇」。ユナイテッド・アーバン投資法人の開示（開示 2011-09-30）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/88530122": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ホテルルートイン横浜馬車道",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユナイテッド・アーバン投資法人",
+     "source_url": "https://www.united-reit.co.jp/file/press_1212391859459.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「ホテルルートイン横浜馬車道」。ユナイテッド・アーバン投資法人の開示（取得日 2008-06-30）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/692756240": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "取得先",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユナイテッド・アーバン投資法人",
+     "source_url": "https://www.united-reit.co.jp/file/press_1072060636076.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「取得先」。ユナイテッド・アーバン投資法人の開示（取得日 2003-12-22）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/151313044": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "仙台 MT ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "森トラストリート投資法人",
+     "source_url": "https://www.mt-reit.jp/file/news-aee2b2868478b0fe22bfd4164571d0312fd90a95.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「仙台 MT ビル」。森トラストリート投資法人の開示（取得日 2023-02-28）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/158746143": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Of-64 HF上野稲荷町ビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/news-dbdcf2ae1ab3a548176370513a09266633bd8c4c.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Of-64 HF上野稲荷町ビルディング」。平和不動産リート投資法人の開示（開示 2026-05-18）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/226990505": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Re-120 HF綾瀬レジデンス",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/news-2750a2080984ec8d967b81161d1af441771835a7.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Re-120 HF綾瀬レジデンス」。平和不動産リート投資法人の開示（開示 2025-12-10）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/446296458": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Re-117 HF大森レジデンス",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/news-04ebddda26702c5afad9a922cf9c2b0667f402aa.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Re-117 HF大森レジデンス」。平和不動産リート投資法人の開示（開示 2025-07-08）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/1538966196": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Re-114 HF両国レジデンスEAST",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/news-01bd57a93b6daea13c7a2d92b2b894c5f21db3ad.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Re-114 HF両国レジデンスEAST」。平和不動産リート投資法人の開示（開示 2025-04-03）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/842355110": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Re-105 HF中野坂上レジデンス",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/news-9447ddc411e500f346cf924d2b9134c07bc6dace.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Re-105 HF中野坂上レジデンス」。平和不動産リート投資法人の開示（開示 2022-12-23）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/156962091": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "錦糸町スクエアビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/news-fe7647f74dc265852fa0f7365d07f4702bc04e78.pdf",
+     "note": "物件名「Of-44 錦糸町スクエアビル」。平和不動産リート投資法人の開示（取得日 2019-09-20）。所有者欄。取得時点の情報。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "フジタ工業",
+     "source_url": "https://www.heiwa-re.co.jp/file/news-fe7647f74dc265852fa0f7365d07f4702bc04e78.pdf",
+     "note": "物件名「Of-44 錦糸町スクエアビル」。平和不動産リート投資法人の開示（取得日 2019-09-20）。施工者欄。"
+    },
+    {
+     "role": "designer",
+     "company": "フジタ工業東京支店",
+     "source_url": "https://www.heiwa-re.co.jp/file/news-fe7647f74dc265852fa0f7365d07f4702bc04e78.pdf",
+     "note": "物件名「Of-44 錦糸町スクエアビル」。平和不動産リート投資法人の開示（取得日 2019-09-20）。設計者欄。"
+    },
+    {
+     "role": "developer",
+     "company": "日本生命保険相互会社",
+     "source_url": "https://www.heiwa-re.co.jp/file/news-fe7647f74dc265852fa0f7365d07f4702bc04e78.pdf",
+     "note": "物件名「Of-44 錦糸町スクエアビル」。平和不動産リート投資法人の開示（取得日 2019-09-20）。建築主欄。"
+    },
+    {
+     "role": "property_manager",
+     "company": "大星ビル管理",
+     "source_url": "https://www.heiwa-re.co.jp/file/news-fe7647f74dc265852fa0f7365d07f4702bc04e78.pdf",
+     "note": "物件名「Of-44 錦糸町スクエアビル」。平和不動産リート投資法人の開示（取得日 2019-09-20）。PM会社欄（取得時点）。"
+    }
+   ]
+  },
+  "relation/19014000": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Of-42 サザンスカイタワー八王子",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/news-ffd85de4adb4afd2332fd82a708ebba20cc6f12f.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Of-42 サザンスカイタワー八王子」。平和不動産リート投資法人の開示（取得日 2018-08-31）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/148449245": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Of-40 アーク森ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/tmp-RGyNX.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Of-40 アーク森ビル」。平和不動産リート投資法人の開示（取得日 2018-03-28）。所有者欄。持分：準共有持分割合 30%（出典のまま）。取得時点の情報。"
+    },
+    {
+     "role": "owner",
+     "company": "森ヒルズリート投資法人",
+     "source_url": "https://www.mori-hills-reit.co.jp/file/20110729_3.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「アーク 森ビル」。森ヒルズリート投資法人の開示（取得日 2011-08-01）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/151179547": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Of-22 HF虎ノ門ビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/tmp-RGyNX.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Of-22 HF虎ノ門ビルディング」。平和不動産リート投資法人の開示（取得日 2018-03-28）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/354587815": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Re-77 HF晩翠通レジデンス",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/tmp-GkpAR.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Re-77 HF晩翠通レジデンス」。平和不動産リート投資法人の開示（取得日 2015-10-29）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/175536210": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "台和上野ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/tmp-WkkEs.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「台和上野ビル」。平和不動産リート投資法人の開示（取得日 2014-12-04）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/995065811": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "HF仙台レジデンスEAST",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/tmp-WkkEs.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「HF仙台レジデンスEAST」。平和不動産リート投資法人の開示（取得日 2014-12-04）。所有者欄。持分：共有持分3.85%（出典のまま）。取得時点の情報。"
+    }
+   ]
+  },
+  "way/984616769": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "(Re-33) アドバンス亀戸",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/press_1204178738328_pdf0.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「(Re-33) アドバンス亀戸」。平和不動産リート投資法人の開示（取得日 2008-02-29）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/691485365": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "(Re-31) グレンパーク学芸大学",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/press_1182298596323_pdf0.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「(Re-31) グレンパーク学芸大学」。平和不動産リート投資法人の開示（開示 2007-05-29）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/161966924": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "(Re-26) グレンパーク新横浜",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/press_1179729482523_pdf0.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「(Re-26) グレンパーク新横浜」。平和不動産リート投資法人の開示（開示 2007-05-21）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/678830317": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "(Re-17) エルミタージュ東神田",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/press_1120094388576_pdf0.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「(Re-17) エルミタージュ東神田」。平和不動産リート投資法人の開示（開示 2005-03-28）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/678828950": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "区分",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "平和不動産リート投資法人",
+     "source_url": "https://www.heiwa-re.co.jp/file/press_1202186181792_pdf0.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「区分」。平和不動産リート投資法人の開示（取得日 2005-06-30）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/153184865": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "プライム千駄ヶ谷ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大和証券オフィス投資法人",
+     "source_url": "https://www.daiwa-office.co.jp/file/news-3e5790123177fe65e2cd9c4577037c57fa66500d.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「プライム千駄ヶ谷ビル」。大和証券オフィス投資法人の開示（開示 2026-03-24）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/1222533296": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Daiwa神保町ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大和証券オフィス投資法人",
+     "source_url": "https://www.daiwa-office.co.jp/file/news-tmp-TW3t3.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Daiwa神保町ビル」。大和証券オフィス投資法人の開示（取得日 2020-05-21）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/844495198": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Daiwa中野坂上ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大和証券オフィス投資法人",
+     "source_url": "https://www.daiwa-office.co.jp/file/news-tmp-cV6Dy.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Daiwa中野坂上ビル」。大和証券オフィス投資法人の開示（取得日 2019-12-13）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/591107200": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "北品川御殿山ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大和証券オフィス投資法人",
+     "source_url": "https://www.daiwa-office.co.jp/file/news-tmp-JB6PC.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「北品川御殿山ビル」。大和証券オフィス投資法人の開示（開示 2018-09-13）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/141478917": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "スクエア代官山ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大和証券オフィス投資法人",
+     "source_url": "https://www.daiwa-office.co.jp/file/news-tmp-v66Sr.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「スクエア代官山ビル」。大和証券オフィス投資法人の開示（取得日 2016-06-29）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/228936637": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "平和東日本橋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大和証券オフィス投資法人",
+     "source_url": "https://www.daiwa-office.co.jp/file/news-tmp-DeuCa.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「平和東日本橋ビル」。大和証券オフィス投資法人の開示（取得日 2016-06-01）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/139486847": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "コンセプト青山",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大和証券オフィス投資法人",
+     "source_url": "https://www.daiwa-office.co.jp/file/news-tmp-jSXCA.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「コンセプト青山」。大和証券オフィス投資法人の開示（取得日 2015-03-02）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/146193807": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "赤坂ビジネスプレイス",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大和証券オフィス投資法人",
+     "source_url": "https://www.daiwa-office.co.jp/file/news-tmp-UFt9P.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「赤坂ビジネスプレイス」。大和証券オフィス投資法人の開示（取得日 2013-08-09）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/199946669": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "本州名駅ビル 上大岡アイマークビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大和証券オフィス投資法人",
+     "source_url": "https://www.daiwa-office.co.jp/file/news-tmp-jSCtm.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「本州名駅ビル 上大岡アイマークビル」。大和証券オフィス投資法人の開示（取得日 2013-02-01）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/139089204": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "JEI浜松 町ビル(物件番号:I-3)",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ジャパンエクセレント投資法人",
+     "source_url": "https://www.excellent-reit.co.jp/file/news-ba05a2d990fa71fbee424b0fa219ad4ae5add9e5.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「JEI浜松 町ビル(物件番号:I-3)」。ジャパンエクセレント投資法人の開示（取得日 2025-04-15）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/88530145": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "横浜弁天通第一生命ビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ジャパンエクセレント投資法人",
+     "source_url": "https://www.excellent-reit.co.jp/file/tmp-BwxGn.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「横浜弁天通第一生命ビルディング」。ジャパンエクセレント投資法人の開示（取得日 2018-06-15）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/222862410": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "川崎日進町ビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ジャパンエクセレント投資法人",
+     "source_url": "https://www.excellent-reit.co.jp/file/tmp-b9JYu.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「川崎日進町ビルディング」。ジャパンエクセレント投資法人の開示（取得日 2013-04-17）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/146151489": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ベストウェスタンホテルフィーノ東京赤坂",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-b8297ed0a96e94f7ce43ed16f4cf0017896f6d8f.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「ベストウェスタンホテルフィーノ東京赤坂」。野村不動産マスターファンド投資法人の開示（開示 2026-08-18）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/372668542": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "NMF 竹橋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-26a9af260e84a75c93f3b49284bef4296cb8878c.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「NMF 竹橋ビル」。野村不動産マスターファンド投資法人の開示（開示 2025-08-27）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/144866057": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "麹町ミレニアムガーデン",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-46cd982da76399ff8774a27a7bb3c5722006e7f4.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「麹町ミレニアムガーデン」。野村不動産マスターファンド投資法人の開示（開示 2024-04-23）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/1314866208": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "NMF 天神南ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-725811c5bfc9741dd56d267af63455d63424d834.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「NMF 天神南ビル」。野村不動産マスターファンド投資法人の開示（開示 2023-03-14）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/817834616": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "プラウドフラット錦糸町II",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-df4e8b8cbee1d5b89d75df7986fd36e0eb1ebe0b.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「プラウドフラット錦糸町II」。野村不動産マスターファンド投資法人の開示（開示 2023-02-28）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/1026998008": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "MEFULL茶屋町",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-df4e8b8cbee1d5b89d75df7986fd36e0eb1ebe0b.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「MEFULL 茶屋町」。野村不動産マスターファンド投資法人の開示（開示 2023-02-28）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/150728147": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "プライムアーバン鶴舞",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-a82836982b1908179d48f801f5d7015d487bb6b7.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「プライムアーバン鶴舞」。野村不動産マスターファンド投資法人の開示（開示 2022-10-18）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/154287792": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "PMO 浜松町II",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-60f79bce3375ab1c5dcf1e3fcd9173f732a93bc5.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「PMO 浜松町II」。野村不動産マスターファンド投資法人の開示（開示 2022-01-27）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/154287780": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "PMO 浜松町",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-f963a5b18789498879e46e08ef7ad0c648c4a53a.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「PMO 浜松町」。野村不動産マスターファンド投資法人の開示（開示 2019-12-05）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/1023900382": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Landport 東習志野",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-f963a5b18789498879e46e08ef7ad0c648c4a53a.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Landport 東習志野」。野村不動産マスターファンド投資法人の開示（開示 2019-12-05）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/133979196": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "プラウドフラット渋谷富ヶ谷",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-f963a5b18789498879e46e08ef7ad0c648c4a53a.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「プラウドフラット渋谷富ヶ谷」。野村不動産マスターファンド投資法人の開示（開示 2019-12-05）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/143027619": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "PMO 御茶ノ水",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-a084be0deda680018cd959a2c467318c8e61dfe6.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「PMO 御茶ノ水」。野村不動産マスターファンド投資法人の開示（開示 2019-02-07）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/151331542": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "GEMS 新橋",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-a084be0deda680018cd959a2c467318c8e61dfe6.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「GEMS 新橋」。野村不動産マスターファンド投資法人の開示（開示 2019-02-07）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/183296553": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Landport 八王子II",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-dae55173e864c38ef525f3ec785360f594ffe094.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Landport 八王子II」。野村不動産マスターファンド投資法人の開示（開示 2018-02-01）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/541683909": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Landport 岩槻",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-dae55173e864c38ef525f3ec785360f594ffe094.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Landport 岩槻」。野村不動産マスターファンド投資法人の開示（開示 2018-02-01）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/750971763": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "プラウドフラット中落合",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-dae55173e864c38ef525f3ec785360f594ffe094.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「プラウドフラット中落合」。野村不動産マスターファンド投資法人の開示（開示 2018-02-01）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/207823809": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ウォーターマークホテル札幌",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-98d8f24c6dd980f44ee9c484fbd9e29c6e6b7ef5.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「ウォーターマークホテル札幌」。野村不動産マスターファンド投資法人の開示（開示 2017-12-19）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/1253822032": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Landport 柏沼南I",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-a622cd947698fa7a48bb9e7d55d1a01d8ad8d6e9.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Landport 柏沼南I」。野村不動産マスターファンド投資法人の開示（開示 2017-03-21）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/147837587": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "NOF 溜池ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-2ff7f1a50226ed7e0e6869399febc539e6832dc6.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「NOF 溜池ビル」。野村不動産マスターファンド投資法人の開示（開示 2016-05-09）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/371677482": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "横浜大通り公園ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-2ff7f1a50226ed7e0e6869399febc539e6832dc6.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「横浜大通り公園ビル」。野村不動産マスターファンド投資法人の開示（開示 2016-05-09）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/1381832426": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "枚方樟葉ロジスティクスセンター",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "野村不動産マスターファンド投資法人",
+     "source_url": "https://www.nre-mf.co.jp/file/news-37634b791fa80583945bc2af02348368e3da3b48.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「枚方樟葉ロジスティクスセンター」。野村不動産マスターファンド投資法人の開示（開示 2016-03-29）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/187658772": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ヒューリック五反田ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ヒューリックリート投資法人",
+     "source_url": "https://www.hulic-reit.co.jp/file/news-f5b8d68324bd53144ebdc687233b85a7ccccde5d.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「ヒューリック五反田ビル」。ヒューリックリート投資法人の開示（取得日 2022-10-28）。所有者欄。持分：準共有持分 90.0%（出典のまま）。取得時点の情報。"
+    }
+   ]
+  },
+  "way/181966217": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "KSS五反田ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ヒューリックリート投資法人",
+     "source_url": "https://www.hulic-reit.co.jp/file/news-00a93e19f67198105bb6095bb285a7a18075dd74.pdf",
+     "note": "物件名「KSS五反田ビル」。ヒューリックリート投資法人の開示（取得日 2018-10-01）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/145665340": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "センチュリオンホテルグランド赤坂",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "スターアジア不動産投資法人",
+     "source_url": "https://starasia-reit.com/file/news-8fdb1d0726ef9d3df23b8064a00130daa480fed9.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「センチュリオンホテルグランド赤坂」。スターアジア不動産投資法人の開示（取得日 2024-12-26）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/166401041": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "KOKO HOTEL Residence 浅草かっぱ橋",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "スターアジア不動産投資法人",
+     "source_url": "https://starasia-reit.com/file/news-47e4d2eea0a6689612e46d39aa4a895ef7e046e1.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「KOKO HOTEL Residence 浅草かっぱ橋」。スターアジア不動産投資法人の開示（取得日 2024-08-30）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/159492987": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "アーバンパーク難波",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "スターアジア不動産投資法人",
+     "source_url": "https://starasia-reit.com/file/news-520b3a1c17389b1d11123851f443e7a0e56451e1.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「アーバンパーク難波」。スターアジア不動産投資法人の開示（取得日 2024-08-19）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/200411481": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "アーバンセンター博多",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "スターアジア不動産投資法人",
+     "source_url": "https://starasia-reit.com/file/news-65ddc6cd551a41da48d629030f3b5927b73b8571.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「アーバンセンター博多」。スターアジア不動産投資法人の開示（取得日 2021-08-19）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/385197547": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "アーバンパーク宮前平",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "スターアジア不動産投資法人",
+     "source_url": "https://starasia-reit.com/file/news-65ddc6cd551a41da48d629030f3b5927b73b8571.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「アーバンパーク宮前平」。スターアジア不動産投資法人の開示（取得日 2021-08-19）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/1258922058": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "アーバンパーク柏",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "スターアジア不動産投資法人",
+     "source_url": "https://starasia-reit.com/file/news-d68708e5e196bf2a9847fb6d294c471446644c6e.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「アーバンパーク柏」。スターアジア不動産投資法人の開示（開示 2016-08-31）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/386124124": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ベストウェスタン横浜",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "スターアジア不動産投資法人",
+     "source_url": "https://starasia-reit.com/file/news-d68708e5e196bf2a9847fb6d294c471446644c6e.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「ベストウェスタン横浜」。スターアジア不動産投資法人の開示（開示 2016-08-31）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/1290618168": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "S-GATE 赤坂",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "サンケイリアルエステート投資法人",
+     "source_url": "https://www.s-reit.co.jp/file/news-b81486218d41031abac41b57976381ed18a77de2.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「S-GATE 赤坂」。サンケイリアルエステート投資法人の開示（取得日 2023-03-31）。所有者欄。持分：準共有持分 20%（出典のまま）。取得時点の情報。"
+    }
+   ]
+  },
+  "way/157568845": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "グリーンスターハイツ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "トーセイ・リート投資法人",
+     "source_url": "https://tosei-reit.co.jp/file/news-1976e39c9ce32aea7ccb033aab0dc4330ef76230.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「グリーンスターハイツ」。トーセイ・リート投資法人の開示（開示 2021-12-15）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/1564138004": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "マイルストン東久留米",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "トーセイ・リート投資法人",
+     "source_url": "https://tosei-reit.co.jp/file/news-6b971be5d72c7bc4f76e7f66ceca2ad7550ea5b4.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「マイルストン東久留米」。トーセイ・リート投資法人の開示（取得日 2017-06-15）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/143576513": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "神楽坂プラザビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "One リート投資法人",
+     "source_url": "https://one-reit.com/file/news-92daff53bfaf6038b0e54c11b4bb2971db45ad93.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「神楽坂プラザビル」。One リート投資法人の開示（取得日 2026-03-19）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/319825793": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "クインテッサホテル福岡博多 Relax&Sleep",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "One リート投資法人",
+     "source_url": "https://one-reit.com/file/news-92daff53bfaf6038b0e54c11b4bb2971db45ad93.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「クインテッサホテル福岡博多 Relax&Sleep」。One リート投資法人の開示（取得日 2026-03-19）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/879768755": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "(物件番号) カンデオホテルズ京都烏丸六角(H-2)",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "One リート投資法人",
+     "source_url": "https://one-reit.com/file/news-acbc41fec824b5c245b6d112427612f8aecb6457.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「(物件番号) カンデオホテルズ京都烏丸六角(H-2)」。One リート投資法人の開示（取得日 2025-12-18）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/200266581": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "コンフォートイン名古屋栄駅前",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "One リート投資法人",
+     "source_url": "https://one-reit.com/file/news-5f2b08cb76148e5b50a111ab52ecfc4657f95bae.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「コンフォートイン名古屋栄駅前」。One リート投資法人の開示（取得日 2025-03-21）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/170598633": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "文京シビックホール",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "One リート投資法人",
+     "source_url": "https://one-reit.com/file/news-c2c95f8d44ef3889f592a5f3f84729ab94495550.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「(物件番号)」。One リート投資法人の開示（取得日 2021-03-26）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/174323684": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "(物件番号) 西五反田 102 ビル(OT-20)",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "One リート投資法人",
+     "source_url": "https://one-reit.com/file/news-a23f73b6b72a1deb6a8ec0a598013f2a3052d003.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「(物件番号) 西五反田 102 ビル(OT-20)」。One リート投資法人の開示（取得日 2019-10-31）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/588001920": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "One リート投資法人",
+     "source_url": "https://one-reit.com/file/news-a23f73b6b72a1deb6a8ec0a598013f2a3052d003.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「ビル」。One リート投資法人の開示（取得日 2019-10-31）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/285649544": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "大同生命大宮ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "One リート投資法人",
+     "source_url": "https://one-reit.com/file/news-22f76f9f2762358fba60d040588dabda65dbf0fd.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「大同生命大宮ビル」。One リート投資法人の開示（開示 2016-05-20）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/154709035": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "前所有者・信託受益者 前々所有者",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "マリモ地方創生リート投資法人",
+     "source_url": "https://www.marimo-reit.co.jp/file/news-27a613932e52f62203a24999874bc001473cb34b.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「前所有者・信託受益者 前々所有者」。マリモ地方創生リート投資法人の開示（取得日 2025-07-01）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/1430811913": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "アルティザ熊本新町 分類 レジデンス",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "マリモ地方創生リート投資法人",
+     "source_url": "https://www.marimo-reit.co.jp/file/news-9f75c6b9c91cf9f759bec88b974d2bde7568dd96.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「アルティザ熊本新町 分類 レジデンス」。マリモ地方創生リート投資法人の開示（取得日 2022-07-05）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/952725355": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ネストホテル那覇",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "アクティビア・プロパティーズ投資法人",
+     "source_url": "https://www.activia-reit.co.jp/file/news-59b6484171339b806caccc6fcfd0a5b7e2fd62ad.pdf",
+     "note": "物件名「ネストホテル那覇久茂地」。アクティビア・プロパティーズ投資法人の開示（取得日 2026-05-29）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/138567310": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "COERU 渋谷公園通り",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "アクティビア・プロパティーズ投資法人",
+     "source_url": "https://www.activia-reit.co.jp/file/news-c54ead92c59f42db956104d3d0978bbf9f92855e.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「COERU 渋谷公園通り」。アクティビア・プロパティーズ投資法人の開示（取得日 2025-04-03）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/205418594": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "御宿野乃京都七条",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "アクティビア・プロパティーズ投資法人",
+     "source_url": "https://www.activia-reit.co.jp/file/news-8ec2bdd1f450eb69bcaac352949905edd66aa7e9.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「御宿野乃京都七条」。アクティビア・プロパティーズ投資法人の開示（取得日 2024-10-28）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/145495622": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "霞が関東急ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "アクティビア・プロパティーズ投資法人",
+     "source_url": "https://www.activia-reit.co.jp/file/news-1d7921986700a96b1c083057b21dc64a323a58ab.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「霞が関東急ビル」。アクティビア・プロパティーズ投資法人の開示（取得日 2023-04-05）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/228635482": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "田町イーストビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "アクティビア・プロパティーズ投資法人",
+     "source_url": "https://www.activia-reit.co.jp/file/news-1eafa49488ad0df27e362dd7f176d70b85351376.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「田町イーストビル」。アクティビア・プロパティーズ投資法人の開示（取得日 2021-10-29）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/223292266": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "EDGE心斎橋",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "アクティビア・プロパティーズ投資法人",
+     "source_url": "https://www.activia-reit.co.jp/file/news-549842fa6c268e0d7240af16d6e5e8ebadca7ea8.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「EDGE心斎橋」。アクティビア・プロパティーズ投資法人の開示（開示 2018-11-30）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/145889773": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "- F L A G 赤 坂",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "アクティビア・プロパティーズ投資法人",
+     "source_url": "https://www.activia-reit.co.jp/file/news-549842fa6c268e0d7240af16d6e5e8ebadca7ea8.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「- F L A G 赤 坂」。アクティビア・プロパティーズ投資法人の開示（開示 2018-11-30）。所有者欄。持分：準共有持分 50%（出典のまま）。取得時点の情報。"
+    }
+   ]
+  },
+  "way/141610283": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "- F L A G 代 官 山ウエスト",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "アクティビア・プロパティーズ投資法人",
+     "source_url": "https://www.activia-reit.co.jp/file/tmp-D4wSW.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「- F L A G 代 官 山ウエスト」。アクティビア・プロパティーズ投資法人の開示（取得日 2016-11-14）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/236042360": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "イオンモール高崎",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イオンリート投資法人",
+     "source_url": "https://www.aeon-jreit.co.jp/file/news-6effd4a471b50eba662de0ad3620e5dcb3ecb1b4.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「イオンモール高崎 区分(物件番号) RSC(RSC-34)」。イオンリート投資法人の開示（取得日 2021-08-04）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/546991406": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "イオンモール",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イオンリート投資法人",
+     "source_url": "https://www.aeon-jreit.co.jp/file/news-6effd4a471b50eba662de0ad3620e5dcb3ecb1b4.pdf",
+     "note": "物件名「イオンモール佐賀大和 区分(物件番号) RSC(RSC-37)」。イオンリート投資法人の開示（取得日 2021-08-04）。所有者欄。取得時点の情報。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "浅沼・さとうべネック建設工",
+     "source_url": "https://www.aeon-jreit.co.jp/file/news-6effd4a471b50eba662de0ad3620e5dcb3ecb1b4.pdf",
+     "note": "物件名「イオンモール佐賀大和 区分(物件番号) RSC(RSC-37)」。イオンリート投資法人の開示（取得日 2021-08-04）。施工者欄。"
+    },
+    {
+     "role": "designer",
+     "company": "浅沼・さとうべネック建設工",
+     "source_url": "https://www.aeon-jreit.co.jp/file/news-6effd4a471b50eba662de0ad3620e5dcb3ecb1b4.pdf",
+     "note": "物件名「イオンモール佐賀大和 区分(物件番号) RSC(RSC-37)」。イオンリート投資法人の開示（取得日 2021-08-04）。設計者欄。"
+    }
+   ]
+  },
+  "way/113484353": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "イオン南大阪 RDC",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イオンリート投資法人",
+     "source_url": "https://www.aeon-jreit.co.jp/file/news-ARP-M5Od.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「イオン南大阪 RDC」。イオンリート投資法人の開示（開示 2017-02-01）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/631724908": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ダイエー川崎プロセスセンター",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イオンリート投資法人",
+     "source_url": "https://www.aeon-jreit.co.jp/file/news-ARP-2mEY.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「ダイエー川崎プロセスセンター」。イオンリート投資法人の開示（開示 2016-01-18）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/249145903": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "エスティメゾン赤羽II",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "積水ハウス・リート投資法人",
+     "source_url": "https://www2.jpx.co.jp/disc/33090/140120231221506887.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「エスティメゾン赤羽II」。積水ハウス・リート投資法人の開示（取得日 2023-12-21）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/1510183730": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "愛広苑壱番館ビル 分類 介護付有料老人ホーム",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ヘルスケア&メディカル投資法人",
+     "source_url": "https://www2.jpx.co.jp/disc/34550/140120170112472406.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「愛広苑壱番館ビル 分類 介護付有料老人ホーム」。ヘルスケア&メディカル投資法人の開示（取得日 2017-03-03）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/625736552": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "SOMPOケア ラヴィーレ浜川崎 分類 介護付有料老人ホーム",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ヘルスケア&メディカル投資法人",
+     "source_url": "https://www2.jpx.co.jp/disc/34550/140120190111459208.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「SOMPOケア ラヴィーレ浜川崎 分類 介護付有料老人ホーム」。ヘルスケア&メディカル投資法人の開示（取得日 2019-02-01）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/290614922": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "JMF レジデンス大阪野田",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "日本都市ファンド投資法人",
+     "source_url": "https://www2.jpx.co.jp/disc/89530/140120221019546400.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「JMF レジデンス大阪野田」。日本都市ファンド投資法人の開示（開示 2022-10-19）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/429786219": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "品川キャナルビル(追加取得分:4.6%)",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "日本プライムリアルティ投資法人",
+     "source_url": "https://www2.jpx.co.jp/disc/89550/140120190214476962.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「品川キャナルビル(追加取得分:4.6%)」。日本プライムリアルティ投資法人の開示（開示 2019-02-14）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/208043020": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "五反田ファーストビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "日本プライムリアルティ投資法人",
+     "source_url": "https://www2.jpx.co.jp/disc/89550/140120221221581756.pdf",
+     "note": "物件名「五反田ファーストビル」。日本プライムリアルティ投資法人の開示（開示 2022-12-21）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/621936747": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "FUNDES 天神西通り",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "日本プライムリアルティ投資法人",
+     "source_url": "https://www2.jpx.co.jp/disc/89550/140120221221581756.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「FUNDES 天神西通り」。日本プライムリアルティ投資法人の開示（開示 2022-12-21）。所有者欄。取得時点の情報。"
+    }
+   ]
+  },
+  "way/196464880": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "いちご中目黒ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "いちごオフィスリート投資法人",
+     "source_url": "https://www2.jpx.co.jp/disc/89750/140120200129452526.pdf",
+     "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「いちご中目黒ビル」。いちごオフィスリート投資法人の開示（取得日 2020-04-14）。所有者欄。取得時点の情報。"
     }
    ]
   }
