@@ -1240,7 +1240,9 @@ def match(round2=False):
                 keep.append(x)
                 rel_count[x["role"]] = rel_count.get(x["role"], 0) + 1
             v["relations"] = keep
-            old_memo = (db.get(cid, {}).get("memo") or "") + (prev.get(cid, {}).get("memo") or "")
+            # メモが文字列でなく配列で入っている記録もあるので、文字列にそろえてから比べる
+            as_text = lambda m: "／".join(map(str, m)) if isinstance(m, list) else (m or "")
+            old_memo = as_text(db.get(cid, {}).get("memo")) + as_text(prev.get(cid, {}).get("memo"))
             v["memo"] = "／".join(m for m in v["memo"].split("／") if m and m[:40] not in old_memo)
             if not v["relations"] and not v["memo"]:
                 del out[cid]

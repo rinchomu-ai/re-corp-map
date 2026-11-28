@@ -85,8 +85,13 @@ async function reverse(r) {
     return null;
   }
 }
-const muni = JSON.parse(readFileSync(join(ROOT, "data/focus/muni-codes-tokyo.json"), "utf8")).codes;
-const cityOf = Object.fromEntries(Object.entries(muni).map(([k, v]) => [v, k.replace(/^東京都/, "")]));
+// 市区町村コード → 市区町村名（都道府県名を除く。政令市は「札幌市中央区」の形で、法人番号CSVの市区町村欄と同じ）
+const cityOf = {};
+for (const f of ["muni-codes-tokyo.json", "muni-codes-kanto.json", "muni-codes-japan.json"]) {
+  const p = join(ROOT, "data/focus", f);
+  if (!existsSync(p)) continue;
+  for (const [k, v] of Object.entries(JSON.parse(readFileSync(p, "utf8")).codes)) cityOf[v] ??= k.replace(/^(東京都|北海道|京都府|大阪府|.{2,3}県)/, "");
+}
 
 const out = {};
 let n = 0, skipped = 0;
