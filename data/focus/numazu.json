@@ -1,12 +1,12 @@
 {
  "area": "沼津市全域（OSMの行政界）",
- "measured_at": "2026-11-28T09:57:14.318Z",
+ "measured_at": "2026-11-28T09:59:23.962Z",
  "all": {
   "buildings": 611,
-  "any": 29,
-  "operator_or_owner": 26,
+  "any": 30,
+  "operator_or_owner": 27,
   "general_contractor": 5,
-  "checked_unknown": 77
+  "checked_unknown": 76
  },
  "major": {
   "buildings": 15,
@@ -3652,9 +3652,13 @@
    "major": false,
    "lng": 138.85907113552094,
    "lat": 35.097654871791676,
-   "roles": {},
+   "roles": {
+    "owner": [
+     "沼津トラスト"
+    ]
+   },
    "share": null,
-   "note": "調査済み（2026-11-09）：所有は公開資料で確認できず。「沼津トラストビル 所有」で検索したが確認できず（建物内にOSMの沼津信用金庫営業統括部の地点あり）"
+   "note": "調査済み（2026-11-28）。「沼津トラストビル 所有」で検索したが確認できず（建物内にOSMの沼津信用金庫営業統括部の地点あり）"
   },
   {
    "cid": "way/280228020",
