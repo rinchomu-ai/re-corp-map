@@ -135462,7 +135462,7 @@
    ]
   },
   "way/171243906": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": "つくば市役所",
    "relations": [
@@ -135477,6 +135477,18 @@
      "company": "山下設計・つくば建築設計事務所設計共同体",
      "source_url": "https://www.shimz.co.jp/works/jp_off_201003_tsukuba.html",
      "note": "設計／つくば市新庁舎／竣工2010年／新築（ページに工事種別の明記なし）／設計:山下設計・つくば建築設計事務所設計共同体／規模:PC造（一部S造） 7F"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社コスモス薬品",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: （仮称）コスモスさくらの森店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社コメリ",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: さくらの杜ショッピングセンター"
     }
    ]
   },
@@ -140111,7 +140123,7 @@
    "memo": "[ゼネコン実績・改修工事] 大林組が改修工事を担当（京都駅ビル 改修工事、https://www.obayashi.co.jp/works/detail/work_2375.html）。新築の施工会社ではない。発注:京都駅ビル開発。"
   },
   "way/161844530": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": "中野市役所",
    "relations": [
@@ -140132,6 +140144,12 @@
      "company": "大林組",
      "source_url": "https://www.obayashi.co.jp/works/detail/work_2332.html",
      "note": "設計（施工会社自身）／中野市新庁舎／竣工2018／新築（ページに工事種別の明記なし）／設計:大林組"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社マツヤ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 高井富士ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ"
     }
    ]
   },
@@ -141059,7 +141077,7 @@
    ]
   },
   "way/174642905": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": "アリオ 上田",
    "relations": [
@@ -141080,6 +141098,12 @@
      "company": "大林組",
      "source_url": "https://www.obayashi.co.jp/works/detail/work_1492.html",
      "note": "設計（施工会社自身）／アリオ 上田／竣工2011／新築（ページに工事種別の明記なし）／設計:大林組"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社イトーヨーカ堂",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｱﾘｵ上田"
     }
    ]
   },
@@ -145799,7 +145823,7 @@
    ]
   },
   "way/111051431": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": "イオン",
    "relations": [
@@ -145808,6 +145832,18 @@
      "company": "イオンリート投資法人",
      "source_url": "https://www.aeon-jreit.co.jp/file/ir_library_term-f57a297e3aaeaee00c6935f97eea245108e5894c.pdf",
      "note": "物件名「イオンモール土浦」。イオンリート投資法人の開示「有価証券報告書（2026-01-31時点）」（2026-01-31）の所有者欄。有価証券報告書（2026-01-31時点）の保有物件一覧に記載（2026-01-31時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（茨城県土浦市）の位置から2265m。"
+    },
+    {
+     "role": "owner",
+     "company": "イオンリテール株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: イオンモール土浦"
+    },
+    {
+     "role": "owner",
+     "company": "三井住友信託銀行株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: イオンモール土浦"
     }
    ]
   },
@@ -353296,7 +353332,7 @@
    ]
   },
   "way/90003427": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-11-28",
    "unknown": [],
    "name": "茨城県庁",
    "relations": [
@@ -353305,6 +353341,18 @@
      "company": "鈴縫工業",
      "source_url": "https://www.suzunui.co.jp/corporate/biz/works.html#%E8%8C%A8%E5%9F%8E%E7%9C%8C%E5%BA%81%E8%AD%B0%E4%BC%9A%E6%A3",
      "note": "未確認・施設名の地点の位置の建物／茨城県庁議会棟／新築（ページに工事種別の明記なし）／公式の施工実績一覧から取得（詳細ページは未読）／Yahoo!の地域検索で「茨城県庁議会事務局総務課」（茨城県水戸市笠原町９７８−６）と一致し、その位置の建物／一覧ページのみ（物件名・所在）"
+    },
+    {
+     "role": "owner",
+     "company": "ケーズホールディングス",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: ケーズデンキ水戸内原店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社コスモス薬品",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: コスモス陣場店"
     }
    ]
   },
@@ -482871,6 +482919,2550 @@
      "company": "ラ・アトレ",
      "source_url": "https://t23m-navi.jp/indexes/d/4213995",
      "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/133907871": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "MIDORI",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東日本旅客鉄道株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: MIDORI長野"
+    }
+   ]
+  },
+  "way/736315394": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "信濃の里ｼｮｯﾋﾟﾝｸﾞﾀｳﾝ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ケーヨー",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 信濃の里ｼｮｯﾋﾟﾝｸﾞﾀｳﾝ"
+    }
+   ]
+  },
+  "way/738422675": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ﾏﾂﾔ南川中島店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社マツヤ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾏﾂﾔ南川中島店"
+    }
+   ]
+  },
+  "way/481754665": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "西友三本柳店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社西友",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 西友三本柳店"
+    }
+   ]
+  },
+  "way/736376027": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ﾌﾟﾗｻﾞM",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社宮坂総合寝装",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾌﾟﾗｻﾞM"
+    }
+   ]
+  },
+  "way/738277347": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ﾏｯｸｽﾊﾞﾘｭ長野東店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "マックスバリュ長野株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾏｯｸｽﾊﾞﾘｭ長野東店"
+    }
+   ]
+  },
+  "way/219089733": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "西友",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社西友",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 西友西尾張部店"
+    }
+   ]
+  },
+  "way/220539742": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ナカジマ 会館 ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ウェストプラザ長野",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｳｴｽﾄﾌﾟﾗｻﾞ長野"
+    }
+   ]
+  },
+  "way/618237242": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "長野市役所第一庁舎",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "共栄建物株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 長野ﾎﾘﾃﾞｲｽｸｴｱ"
+    },
+    {
+     "role": "owner",
+     "company": "長野市問御所町市街地再開発組合",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 長野銀座A-1地区"
+    },
+    {
+     "role": "owner",
+     "company": "長野D-1再開発株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 長野銀座D-1地区"
+    },
+    {
+     "role": "owner",
+     "company": "グリーン長野農業協同組合",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｱｸﾞﾘ南長野"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社しみず屋",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: AGAIN（ｱｹﾞｲﾝ）"
+    },
+    {
+     "role": "owner",
+     "company": "イオンタウン株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｲｵﾝﾀｳﾝ長野三輪"
+    },
+    {
+     "role": "owner",
+     "company": "合同会社西友",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｼｮｯﾋﾟﾝｸﾞﾀｳﾝ川中島"
+    },
+    {
+     "role": "owner",
+     "company": "東日本旅客鉄道株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 長野ｽﾃ-ｼｮﾝﾋﾞﾙ"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社ケーヨー",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 信濃の里ｼｮｯﾋﾟﾝｸﾞﾀｳﾝ"
+    },
+    {
+     "role": "owner",
+     "company": "かねいち株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 北長野駅前B3地区再開発ﾋﾞﾙ"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社綿半ホームエイド",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 綿半スーパーセンター長池店"
+    },
+    {
+     "role": "owner",
+     "company": "前川産業株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: Sports MAllof 長野"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社東京インテリア家具",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 東京ｲﾝﾃﾘｱ家具長野店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社ニトリ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾆﾄﾘ長野店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社ヤマダ電機",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾔﾏﾀﾞ電機ﾃｯｸﾗﾝﾄﾞ長野SBC通り店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社マツヤショッピングモール",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾏﾂﾔｼｮｯﾋﾟﾝｸﾞﾓｰﾙ"
+    },
+    {
+     "role": "owner",
+     "company": "アークランドサカモト株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: （仮称）ﾎｰﾑｾﾝﾀｰﾑｻｼ長野水沢店・（仮称）ｱｰｸﾌﾟﾛ資材館"
+    }
+   ]
+  },
+  "way/749225833": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "家具のﾀｷｻﾞﾜｲﾝﾃﾘｱ館",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "滝澤家具株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 家具のﾀｷｻﾞﾜｲﾝﾃﾘｱ館"
+    }
+   ]
+  },
+  "way/737781433": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ﾔﾏﾀﾞ電機ﾃｯｸﾗﾝﾄﾞ長野SBC通り店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ヤマダ電機",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾔﾏﾀﾞ電機ﾃｯｸﾗﾝﾄﾞ長野SBC通り店"
+    }
+   ]
+  },
+  "way/739856483": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ﾂﾙﾔ長野中央店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ツルヤ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾂﾙﾔ長野中央店"
+    }
+   ]
+  },
+  "way/605971360": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "デリシア",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社デリシア",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾃﾞﾘｼｱ寿店"
+    }
+   ]
+  },
+  "way/641873928": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ツルヤ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三菱HCキャピタル株式会社(株)ノジマ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: オフハウス松本平田店　ツルヤ平田店"
+    }
+   ]
+  },
+  "way/558873489": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "梓川ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社梓川ショッピングセンター",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 梓川ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ"
+    }
+   ]
+  },
+  "way/524925234": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "カインズホーム",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カインズ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｶｲﾝｽﾞﾎｰﾑ上田店"
+    }
+   ]
+  },
+  "way/812655897": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ｶﾜﾁ薬品丸子店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社上田交通",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｶﾜﾁ薬品丸子店"
+    }
+   ]
+  },
+  "way/1553590109": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "しまむら",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "長野ステンレス商事株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾏﾙ井ﾎｰﾑﾌｧｯｼｮﾝ㈱上田店"
+    }
+   ]
+  },
+  "way/1276102099": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "JA信州うえだ国分産業団地",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "信州うえだ農業協同組合外",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: JA信州うえだ国分産業団地"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社北越ケーズ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｹｰｽﾞﾃﾞﾝｷ上田店"
+    }
+   ]
+  },
+  "way/810078458": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "デリシア上丸子店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "昭和建物株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾃﾞﾘｼｱ上丸子店"
+    }
+   ]
+  },
+  "way/693954833": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ホームセンター　ムサシ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "アークランズ株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾎｰﾑｾﾝﾀｰﾑｻｼ上田店"
+    }
+   ]
+  },
+  "way/1215915332": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "西友岡谷北店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社西友",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 西友岡谷北店"
+    }
+   ]
+  },
+  "way/221351987": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "（仮称）飯田駅前プラザ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "飯田駅前プラザ株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: （仮称）飯田駅前プラザ"
+    }
+   ]
+  },
+  "way/988482838": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "キラヤ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社キラヤ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 飯田ｲﾝﾀｰｼｮｯﾋﾟﾝｸﾞﾌﾟﾗｻﾞ・ｷﾗﾔ伊賀良店・ｸｽﾘのｻﾝﾛｰﾄﾞ飯田店"
+    }
+   ]
+  },
+  "way/1527527743": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "業務スーパー飯田店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社平安堂",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 業務スーパー飯田店"
+    }
+   ]
+  },
+  "way/1411919980": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ダイソー",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社大創産業",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｻﾞ･100円ｼｮｯﾌﾟﾀﾞｲｿｰ飯田店"
+    }
+   ]
+  },
+  "way/281478865": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "イオン",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イオンリテール株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｱｯﾌﾟﾙﾀｳﾝ"
+    }
+   ]
+  },
+  "way/637496291": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "綿半ホームエイド",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "綿半ホールディングス株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 綿半ﾎｰﾑｴｲﾄﾞｱｯﾌﾟﾙﾛ-ﾄﾞ店"
+    }
+   ]
+  },
+  "way/977748201": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ｱﾋﾟﾀ飯田店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユニー株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｱﾋﾟﾀ飯田店"
+    }
+   ]
+  },
+  "way/546248265": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "イオン",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "丸武鉄工株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 南信ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ"
+    }
+   ]
+  },
+  "way/988478376": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ディーシーエム",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "DCM株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: DCM飯田上郷店"
+    }
+   ]
+  },
+  "way/1358669795": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "カワチ薬品",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カワチ薬品",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 株式会社ｶﾜﾁ薬品　飯田店"
+    }
+   ]
+  },
+  "way/438215723": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ﾆﾄﾘ諏訪店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社井口",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾆﾄﾘ諏訪店"
+    }
+   ]
+  },
+  "way/740163356": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "須坂ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰﾋﾞﾙ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "須坂ショッピングセンター(協)",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 須坂ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰﾋﾞﾙ"
+    },
+    {
+     "role": "owner",
+     "company": "田中殖産有限会社外",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾌｧｯｼｮﾝﾓｰﾙ｢ｼﾙｷｰ｣"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社ツルヤ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾂﾙﾔ須坂西ｼｮｯﾋﾟﾝｸﾞﾊﾟｰｸ"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社西友",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 西友須坂店"
+    }
+   ]
+  },
+  "way/475913273": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "長電ｼｮｯﾋﾟﾝｸﾞﾌﾟﾗｻﾞ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "長野電鉄株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 長電ｼｮｯﾋﾟﾝｸﾞﾌﾟﾗｻﾞ"
+    },
+    {
+     "role": "owner",
+     "company": "須坂ショッピングセンター(協)",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 須坂ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰﾋﾞﾙ"
+    },
+    {
+     "role": "owner",
+     "company": "寿住宅株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 本久ﾃﾞｲﾂｰ須坂ｲﾝﾀｰ店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社綿半ホームエイド",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 綿半ﾎｰﾑｴｲﾄﾞ須坂店"
+    }
+   ]
+  },
+  "way/654193586": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ｹｰﾖｰﾃﾞｲﾂｰ須坂ｲﾝﾀｰ店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "寿住宅株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｹｰﾖｰﾃﾞｲﾂｰ須坂ｲﾝﾀｰ店"
+    }
+   ]
+  },
+  "way/734704640": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "綿半スーパーセンター 須坂店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社綿半ホームエイド",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 綿半ﾎｰﾑｴｲﾄﾞ須坂店"
+    }
+   ]
+  },
+  "way/769170924": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "スポーツデポ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "リコーリース株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: アクロスプラザ小諸御影"
+    }
+   ]
+  },
+  "way/439277683": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "伊那市役所",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ニシザワ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾆｼｻﾞﾜｼｮｯﾊﾟｰｽﾞ双葉店"
+    },
+    {
+     "role": "owner",
+     "company": "カゴメ株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 綿半ﾎｰﾑｴｲﾄﾞ伊那店"
+    },
+    {
+     "role": "owner",
+     "company": "掛川商事株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 伊那福島ショッピングパーク"
+    }
+   ]
+  },
+  "way/434854217": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "伊那中央病院",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ニシザワ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾆｼｻﾞﾜｼｮｯﾊﾟｰｽﾞ高遠店"
+    }
+   ]
+  },
+  "way/1482519679": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ケーズデンキ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ギガス",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｹｰｽﾞﾃﾞﾝｷ伊那店"
+    }
+   ]
+  },
+  "way/749341163": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ﾂﾙﾔ赤穂店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ツルヤ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾂﾙﾔ赤穂店"
+    }
+   ]
+  },
+  "way/160910355": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "イオン新中野店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イオンリテール株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｲｵﾝ中野ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ"
+    }
+   ]
+  },
+  "way/790628859": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ホームプラザナフコ 信州中野店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ナフコ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾎｰﾑﾌﾟﾗｻﾞﾅﾌｺ中野店"
+    }
+   ]
+  },
+  "way/805219034": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ｶｲﾝｽﾞﾎｰﾑ中野店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カインズ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｶｲﾝｽﾞﾎｰﾑ中野店"
+    }
+   ]
+  },
+  "way/690994040": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "西友",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "有限会社イリハチ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 西友大町店"
+    }
+   ]
+  },
+  "way/358197332": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ベイシアスーパーセンター",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ベイシア",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾍﾞｲｼｱｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ飯山店"
+    }
+   ]
+  },
+  "way/389214099": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "飯山市役所",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社モリキ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｱﾒﾘｶﾝﾄﾞﾗｯｸﾞ飯山本町店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社ケーヨー",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 飯山ｼｮｯﾋﾟﾝｸﾞﾀｳﾝ"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社ベイシア",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾍﾞｲｼｱｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ飯山店"
+    }
+   ]
+  },
+  "way/274786457": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "アルペン",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社OPA",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 諏訪ｽﾃｰｼｮﾝﾊﾟｰｸ2"
+    }
+   ]
+  },
+  "way/274256644": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "（仮称）ツルヤ茅野店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ツルヤ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・〇）。届出の店舗名: （仮称）ツルヤ茅野店"
+    }
+   ]
+  },
+  "way/375417430": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ｶﾝﾘｳｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "カンリウ工業株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｶﾝﾘｳｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ"
+    }
+   ]
+  },
+  "way/637358153": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "カインズホーム",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カインズ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｶｲﾝｽﾞﾎｰﾑ塩尻店"
+    }
+   ]
+  },
+  "way/375417417": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "綿半ｽｰﾊﾟｰｾﾝﾀｰ塩尻店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "綿半ホールディングス株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 綿半ｽｰﾊﾟｰｾﾝﾀｰ塩尻店"
+    }
+   ]
+  },
+  "way/1312556728": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ﾀﾞｲﾚｯｸｽ佐久ｲﾝﾀｰ店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カインズ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾀﾞｲﾚｯｸｽ佐久ｲﾝﾀｰ店"
+    }
+   ]
+  },
+  "way/1312556396": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "佐久小田井ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社タカサワマテリアル",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 佐久小田井ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ"
+    }
+   ]
+  },
+  "way/1307021186": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ケーズデンキ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社北越ケーズ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ケーズデンキ佐久平店"
+    }
+   ]
+  },
+  "relation/21005662": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ヤマダデンキ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カインズ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: テックランドＮｅｗ佐久店"
+    }
+   ]
+  },
+  "way/1270296725": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ﾂﾙﾔ佐久中央店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ツルヤ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾂﾙﾔ佐久中央店"
+    }
+   ]
+  },
+  "way/1307021046": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "カインズ新佐久平店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カインズ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: カインズ新佐久平店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社フォレストモール",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: フォレストモール佐久平"
+    }
+   ]
+  },
+  "way/225863281": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "カインズホーム",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社一休さんのはなおか",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｶｲﾝｽﾞﾎｰﾑ更埴店"
+    }
+   ]
+  },
+  "way/493634789": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ディーシーエム",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社千曲社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 千曲ｼｮｯﾋﾟﾝｸﾞﾀｳﾝ"
+    }
+   ]
+  },
+  "way/369238780": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Aコープ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ながの農業協同組合",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: A・ｺｰﾌﾟあんず店"
+    }
+   ]
+  },
+  "way/1217680959": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "西友上山田店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社西友",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 西友上山田店"
+    }
+   ]
+  },
+  "way/1222412112": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ﾀﾞｲﾚｯｸｽ千曲店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ダイレックス株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾀﾞｲﾚｯｸｽ千曲店"
+    }
+   ]
+  },
+  "way/840201754": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ベイシア",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ベイシア",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾍﾞｲｼｱ東御店"
+    }
+   ]
+  },
+  "way/842379378": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "コメリPRO",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社コメリ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｺﾒﾘﾎｰﾑｾﾝﾀｰ東部店資材館"
+    }
+   ]
+  },
+  "way/439354221": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "イオン",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イオンリテール株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 豊科ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ"
+    }
+   ]
+  },
+  "way/544117888": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "カインズホーム",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カインズ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｼｮｯﾋﾟﾝｸﾞﾀｳﾝとよしな"
+    }
+   ]
+  },
+  "way/557830699": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "BIG",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社安曇野ビルディング",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 安曇野ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ"
+    }
+   ]
+  },
+  "way/461421125": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ﾍﾞｲｼｱ堀金店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ベイシア",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ﾍﾞｲｼｱ堀金店"
+    }
+   ]
+  },
+  "way/625009648": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "（仮称）クスリのアオキ立科店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社クスリのアオキ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: （仮称）クスリのアオキ立科店"
+    }
+   ]
+  },
+  "way/1239268736": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "箕輪町役場",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社綿半ホームエイド",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 綿半ｽｰﾊﾟｰｾﾝﾀｰ箕輪店"
+    },
+    {
+     "role": "owner",
+     "company": "イオンリテール株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 箕輪ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ"
+    },
+    {
+     "role": "owner",
+     "company": "合同会社西友",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｼｮｯﾋﾟﾝｸﾞﾀｳﾝ箕輪"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社ニシザワ・ホールディングス",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾆｼｻﾞﾜ箕輪三日町ｼｮｯﾋﾟﾝｸﾞﾀｳﾝ"
+    }
+   ]
+  },
+  "relation/6535271": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "南箕輪村役場",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社フォルテ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 南みのわｼｮｯﾋﾟﾝｸﾞﾀｳﾝ"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社プラスワン",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: （仮称）ﾌﾟﾗｽﾜﾝ箕輪店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社吉川屋",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 伊那ｲﾝﾀｰｼｮｯﾋﾟﾝｸﾞﾓｰﾙ"
+    }
+   ]
+  },
+  "way/187902354": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "花井家具ｾﾝﾀｰ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社花井木工製作所",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 花井家具ｾﾝﾀｰ"
+    },
+    {
+     "role": "owner",
+     "company": "上伊那農業協同組合",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: A・ｺｰﾌﾟ宮田店"
+    }
+   ]
+  },
+  "way/890573061": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "喬木村役場",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "みなみ信州農業協同組合",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: A・ｺｰﾌﾟたかぎ店"
+    }
+   ]
+  },
+  "way/548999667": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ｲｵﾝ木曽福島店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イオンリテール株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｲｵﾝ木曽福島店"
+    }
+   ]
+  },
+  "way/769901249": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "山形村役場",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イオンタウン株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｲｵﾝﾀｳﾝ信州山形　北棟"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社井上",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: I CITY 21"
+    }
+   ]
+  },
+  "way/437534362": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "西友松川店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社西友",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: 西友松川店"
+    }
+   ]
+  },
+  "way/611516915": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "デリシア白馬店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "有限会社わだん",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: デリシア白馬店"
+    }
+   ]
+  },
+  "way/229615247": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "イオン",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イオンリテール株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・○）。届出の店舗名: ｼﾞｬｽｺ新白馬店"
+    }
+   ]
+  },
+  "way/374959884": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "松本市役所",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ステーションビルMIDORI",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 駅ﾋﾞﾙMIDORI松本店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社井上",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 井上百貨店本店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社高原社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 東松本ｼﾙｸﾌﾟﾗｻﾞ"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社サンリツ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｻﾝﾘﾂﾌﾟﾗｻﾞ松本"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社綿半ホームエイド",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 綿半ﾎｰﾑｴｲﾄﾞ松本芳川店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社ツルヤ他2",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾂﾙﾔなぎさ店\nｴｲﾃﾞﾝ松本店\nﾂﾀﾔ北松本店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社アルペン",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｽﾎﾟｰﾂﾃﾞﾎﾟ･ｺﾞﾙﾌ5南松本店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社ツルヤ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾉｼﾞﾏ松本店\nﾂﾙﾔ平田店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社カインズ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｶｲﾝｽﾞﾎｰﾑ梓川店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社ニトリ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾆﾄﾘ松本店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社アップルランド他2",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 庄内ｼｮｯﾋﾟﾝｸﾞﾀｳﾝA街区"
+    },
+    {
+     "role": "owner",
+     "company": "中央三井信託銀行株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｽｰﾊﾟｰｽﾎﾟｰﾂｾﾞﾋﾞｵ松本店"
+    }
+   ]
+  },
+  "way/625078721": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ﾘｳﾞｨﾝ上田店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "合同会社西友",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾘｳﾞｨﾝ上田店"
+    },
+    {
+     "role": "owner",
+     "company": "長野計器株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 上田ｼｮｯﾋﾟﾝｸﾞﾀｳﾝ"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社カインズ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｶｲﾝｽﾞﾎｰﾑ上田店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社ケーヨー",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 本久ﾃﾞｰﾂｰ上田神畑店"
+    },
+    {
+     "role": "owner",
+     "company": "イオンタウン株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｲｵﾝﾀｳﾝしおだ野"
+    },
+    {
+     "role": "owner",
+     "company": "柳屋建設株式会社他",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｸﾞﾘｰﾝﾊﾟｰｸしおだ野"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社ツルヤ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾂﾙﾔ山口ｼｮｯﾋﾟﾝｸﾞﾊﾟｰｸ"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社ヤマダ電機",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾔﾏﾀﾞ電機ﾃｯｸﾗﾝﾄﾞ新上田店"
+    },
+    {
+     "role": "owner",
+     "company": "信州うえだ農業協同組合外",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: JA信州うえだ国分産業団地"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社北越ケーズ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: （仮称）ｹｰｽﾞﾃﾞﾝｷ上田店"
+    },
+    {
+     "role": "owner",
+     "company": "オリックス株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: （仮称）オリックス上田ＳＣ"
+    }
+   ]
+  },
+  "way/1213194618": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "岡谷市役所",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "諏訪バス株式会社外9",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾗﾗｵｶﾔ"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社サンリツ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｻﾝﾘﾂﾌﾟﾗｻﾞ長地"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社フォレスト",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾌｫﾚｽﾄﾓｰﾙ岡谷"
+    }
+   ]
+  },
+  "way/505918948": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "飯田市役所",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユニー株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾋﾟｱｺﾞ飯田駅前店"
+    }
+   ]
+  },
+  "way/233643268": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "諏訪ｽﾃ-ｼｮﾝﾊﾟｰｸ1",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社OPA",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 諏訪ｽﾃ-ｼｮﾝﾊﾟｰｸ1"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社Jマート",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: Jﾏｰﾄ・ｵｷﾞﾉ諏訪店"
+    }
+   ]
+  },
+  "way/508466994": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "小諸市役所",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カインズ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｶｲﾝｽﾞﾎｰﾑ小諸店"
+    }
+   ]
+  },
+  "way/1184667336": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ｶｲﾝｽﾞﾎｰﾑ大町店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カインズ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｶｲﾝｽﾞﾎｰﾑ大町店"
+    },
+    {
+     "role": "owner",
+     "company": "イオンリテール株式会社他1",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 大町南ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ"
+    }
+   ]
+  },
+  "way/288999843": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "茅野市役所",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ケーヨー",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 茅野ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰﾒﾘｰﾊﾟｰｸ"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社OPA",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 諏訪ｽﾃｰｼｮﾝﾊﾟｰｸ2"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社マツヤ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 前宮前ショッピングセンター"
+    }
+   ]
+  },
+  "way/355874558": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "塩尻市役所",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社アップルランド",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｺﾐｭﾆﾃｨﾏｰｹｯﾄﾌﾟﾚｲｽGAZA"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社カインズ",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｶｲﾝｽﾞﾎｰﾑ塩尻店"
+    }
+   ]
+  },
+  "way/822707784": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "千曲市役所",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社いせや",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾍﾞｲｼｱｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ更埴店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社千曲社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 千曲ｼｮｯﾋﾟﾝｸﾞﾀｳﾝ"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社綿半ホームエイド",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 綿半ｽｰﾊﾟｰｾﾝﾀｰ千曲店"
+    }
+   ]
+  },
+  "way/436816703": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "東御市市役所",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ベイシア",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ﾍﾞｲｼｱ東御店"
+    }
+   ]
+  },
+  "way/439354219": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "安曇野市役所",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ダイワハウス工業株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ｽﾜﾝｶﾞｰﾃﾞﾝ安曇野B区"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社穂高ショッピングセンター",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 穂高ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ"
+    },
+    {
+     "role": "owner",
+     "company": "イオンリテール株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 穂高西ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ（本館)"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社安曇野ビルディング",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 安曇野ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ"
+    }
+   ]
+  },
+  "way/815799299": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "下諏訪町役場",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イオンリテール株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 昭栄諏訪ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ"
+    }
+   ]
+  },
+  "way/555205369": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "辰野町役場",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社三公グローバル",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: ときめきの街"
+    }
+   ]
+  },
+  "way/490853500": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "池田町役場",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イオンリテール株式会社",
+     "source_url": "https://www.pref.nagano.lg.jp/ritti-it/sangyo/shokogyo/keiei/kouryu/ritchiho/documents/ichiran.xls",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点）。届出の店舗名: 池田ｼｮｯﾋﾟﾝｸﾞｾﾝﾀｰ"
+    }
+   ]
+  },
+  "way/134014303": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "デイズタウン",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "秋谷建物有限会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・既存）。届出の店舗名: 筑波ショッピングセンタービル"
+    }
+   ]
+  },
+  "way/681047144": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ヒタチエ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三菱UFJ信託銀行株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・既存）。届出の店舗名: 日立駅前ショッピングタウン"
+    },
+    {
+     "role": "owner",
+     "company": "三菱UFJ信託銀行",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: イトーヨーカドー日立店"
+    }
+   ]
+  },
+  "way/1281946038": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "下妻市役所",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東宝不動産",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・既存）。届出の店舗名: 下館建物"
+    },
+    {
+     "role": "owner",
+     "company": "下館市",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・既存）。届出の店舗名: 下館スピカ"
+    }
+   ]
+  },
+  "way/93051787": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "カスミ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ケーズホールディングス",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・既存）。届出の店舗名: カスミ龍ヶ岡店"
+    }
+   ]
+  },
+  "way/799307886": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "グリーンショッピングセンター",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "グリーンショッピングセンター",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・既存）。届出の店舗名: グリーンショッピングセンター"
+    }
+   ]
+  },
+  "way/104121029": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "North water garden",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社八ヶ岳モールマネージメント",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: 大洗リゾートアウトレットモール"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社Oaraiクリエイティブマネジメント",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: 大洗シーサイドステーション"
+    }
+   ]
+  },
+  "way/226048338": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "マルト",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "マルトグループホールディングス",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: マルトＳＣ森山"
+    }
+   ]
+  },
+  "way/605787054": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ダイソー",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三菱UFJ信託銀行株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: カスミ鮎川店"
+    },
+    {
+     "role": "owner",
+     "company": "三菱UFJ信託銀行",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: カスミ鮎川店"
+    }
+   ]
+  },
+  "way/91566171": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "パンプ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "協同組合江戸崎ショッピングセンター",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・既存）。届出の店舗名: 江戸崎ショッピングセンター"
+    },
+    {
+     "role": "owner",
+     "company": "(協)江戸崎ショッピングセンター",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: 江戸崎ショッピングセンター"
+    }
+   ]
+  },
+  "way/460253545": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ゲオ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ケーズホールディングス",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・既存）。届出の店舗名: ヒマラヤ日立店"
+    }
+   ]
+  },
+  "way/377137591": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ケーズデンキひたち野うしく本店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ケーズホールディングス",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: ケーズデンキひたち野うしく本店"
+    }
+   ]
+  },
+  "way/469350057": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "いばらきコープ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "いばらきコープ生活協同組合",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: コープ水戸店"
+    }
+   ]
+  },
+  "way/765853497": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "新下妻ショッピングセンター",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "有限会社近未来クリエイト",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: 新下妻ショッピングセンター"
+    }
+   ]
+  },
+  "way/199042462": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ケーズデンキ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ケーズホールディングス",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: （仮称）ウェルサイトひたちなか"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社ケーズホールディングス",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: ウェルサイトひたちなか"
+    }
+   ]
+  },
+  "way/762183696": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "うしぼりショッピングセンター",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ララルー協同組合",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・既存）。届出の店舗名: うしぼりショッピングセンター"
+    }
+   ]
+  },
+  "way/586628509": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "（仮称）テックランド下妻店・（仮称）ウエルシア下妻新古沢店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ヤマダ電機・ウエルシア薬局(株)",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: （仮称）テックランド下妻店・（仮称）ウエルシア下妻新古沢店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社ヤマダ電機",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: カスミ下妻吉沢店・ウエルシア新古沢店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社山新",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: 山新下妻店"
+    }
+   ]
+  },
+  "relation/2673365": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ジョイフル本田ニューポートひたちなか",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ジョイフル本田",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: ジョイフル本田ニューポートひたちなか"
+    }
+   ]
+  },
+  "way/218842341": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "エスカード牛久",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社牛久都市開発",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: エスカード牛久ショッピングセンター"
+    }
+   ]
+  },
+  "way/681292508": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "(仮称)ドン・キホーテ日立店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "オリックス株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: (仮称)ドン・キホーテ日立店"
+    }
+   ]
+  },
+  "way/544029456": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "山新グランステージ水戸",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社山新",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: 山新グランステージ水戸"
+    }
+   ]
+  },
+  "relation/6953318": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ジョイフル本田",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ジョイフル本田",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: ジョイフル本田守谷店"
+    }
+   ]
+  },
+  "way/804485700": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "カスミ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カスミ",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: カスミ常澄店"
+    }
+   ]
+  },
+  "way/979817428": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "(仮称)ベルク古河駒羽根店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ベルク",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: (仮称)ベルク古河駒羽根店"
+    }
+   ]
+  },
+  "way/105231752": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "カスミ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カスミ",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: カスミ日立豊浦店"
+    }
+   ]
+  },
+  "way/361916703": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "カスミ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カスミ",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: カスミ結城店"
+    }
+   ]
+  },
+  "way/1190100200": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ケーズデンキ日立本店・ワンダーグー日立中央店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社日立ライフ",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: ケーズデンキ日立本店・ワンダーグー日立中央店"
+    }
+   ]
+  },
+  "way/1328175718": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Pia city 小川",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カスミ",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: Pia city 小川"
+    }
+   ]
+  },
+  "way/380007139": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ジョイフーズ牛久さくら台店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社マルヤ",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: ランドロームフードマーケット牛久店"
+    }
+   ]
+  },
+  "way/700685777": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "（仮称）研究学園貸店舗",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社イエローハット",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: （仮称）研究学園貸店舗"
+    }
+   ]
+  },
+  "way/802956348": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Ｍoriya  Ｔerrace",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社新都市ライフホールディングス",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: Ｍoriya  Ｔerrace"
+    }
+   ]
+  },
+  "way/546484122": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "カスミ水海道栄町店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "青野産業株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: カスミ水海道栄町店"
+    }
+   ]
+  },
+  "way/829051459": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "かわねや 木崎本店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "常洋水産株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: かわねや木崎店"
+    }
+   ]
+  },
+  "way/798196360": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "カスミ筑波店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カスミ",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: カスミ筑波店"
+    }
+   ]
+  },
+  "way/1150180754": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "カスミ津田店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カスミ",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: カスミ津田店"
+    }
+   ]
+  },
+  "way/498023116": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ジョイフル本田古河店リフォーム館",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ジョイフル本田",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: ジョイフル本田古河店リフォーム館"
+    },
+    {
+     "role": "owner",
+     "company": "ダイワロイヤル株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: （仮称）古河西牛谷複合店舗"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社しまむら",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: （仮称）総和ファッションモール"
+    }
+   ]
+  },
+  "way/464669489": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ウエルシア薬局",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ウエルシア薬局株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: ウエルシア阿見岡崎店"
+    }
+   ]
+  },
+  "way/808704495": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ウエルシア 古河鴻巣店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "淵岡商事株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: 古河鴻巣ショッピングプラザ"
+    }
+   ]
+  },
+  "way/375755041": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ウエルシア境町ショッピングセンター",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ウエルシア薬局株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: ウエルシア境町ショッピングセンター"
+    }
+   ]
+  },
+  "way/1255336588": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "（仮称）土浦中神立ＳＣ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カスミ",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: （仮称）土浦中神立ＳＣ"
+    }
+   ]
+  },
+  "way/1570339267": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "（仮称）ドラッグストアセキ境町店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社セキ薬品",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: （仮称）ドラッグストアセキ境町店"
+    }
+   ]
+  },
+  "way/215372833": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "山新グランステージ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社山新",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: 山新グランステージつくば"
+    }
+   ]
+  },
+  "way/1250181836": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "カスミ新牛久ししこ店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "DCMホーマック株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: カスミ新牛久ししこ店"
+    }
+   ]
+  },
+  "way/469656799": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "（仮称）トライアルbox水戸南店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "日榮産業株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: （仮称）トライアルbox水戸南店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社カワチ薬品",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: 茨城町ショッピングセンター"
+    }
+   ]
+  },
+  "way/138322703": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "Food Square Kasumi",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "有限会社新陽",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: カスミ大穂店"
+    }
+   ]
+  },
+  "way/1067079031": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "BLΛNDE",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カスミ",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: （仮称）つくば並木ＳＣ"
+    },
+    {
+     "role": "owner",
+     "company": "第一リース株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: つくば並木ＳＣ"
+    }
+   ]
+  },
+  "way/759788745": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "（仮称）カスミ神栖土合店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "青野産業株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: （仮称）カスミ神栖土合店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社コメリ",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: （仮称）コメリ神栖土合店"
+    }
+   ]
+  },
+  "way/849636787": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ヤマダデンキ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社日立ライフ",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: （仮称）日立市東滑川ＳＣ"
+    }
+   ]
+  },
+  "way/93062308": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "北竜台Ｄ街区商業施設",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "筑波都市整備株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: 北竜台Ｄ街区商業施設"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社新都市ライフホールディングス",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: 北竜台Ｄ街区商業施設"
+    }
+   ]
+  },
+  "way/93062303": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "カインズホーム",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "筑波都市整備株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: サプラスクエア　アネックス　カインズ龍ケ崎店"
+    }
+   ]
+  },
+  "way/133876545": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "CREO",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三井住友信託銀行株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: クレオ"
+    }
+   ]
+  },
+  "way/264456571": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ヨークベニマル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ダイワロイヤル株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: （仮称）ヨークベニマル牛久上柏田店"
+    }
+   ]
+  },
+  "way/497793526": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "八千代町役場",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社クスリのアオキ",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: （仮称）クスリのアオキ八千代店"
+    }
+   ]
+  },
+  "way/664697073": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "東海中央ＳＣ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社カスミ",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: 東海中央ＳＣ"
+    },
+    {
+     "role": "owner",
+     "company": "日榮産業株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: ツルハドラッグ東海中央店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社薬王堂",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: 薬王堂茨城東海店"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社コスモス薬品",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: ドラッグコスモス東海村店"
+    }
+   ]
+  },
+  "way/344021939": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "イオン",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "イオンリテール株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: イオン高萩店"
+    }
+   ]
+  },
+  "way/91047249": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "イオンモール",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "三菱UFJ信託銀行株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: イオンモール水戸内原"
+    }
+   ]
+  },
+  "way/607073244": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "日立市役所",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社コスモス薬品",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: ドラッグコスモス常陸太田店"
+    }
+   ]
+  },
+  "way/441352626": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "古河市役所",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ヨークベニマル",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: （仮称）古河駅東部計画"
+    },
+    {
+     "role": "owner",
+     "company": "株式会社セブン・フィナンシャルサービス",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: 古河駅東部計画"
+    }
+   ]
+  },
+  "way/93062339": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "イトーヨーカドー",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社新都市ライフホールディングス",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: サプラスクエア　サプラ"
+    }
+   ]
+  },
+  "way/788115669": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "荒川沖ショッピングプラザ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ウエルシア薬局株式会社",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・変更）。届出の店舗名: 荒川沖ショッピングプラザ"
+    }
+   ]
+  },
+  "way/1226377721": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "薬王堂鉾田大洋店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社薬王堂",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・新設）。届出の店舗名: 薬王堂鉾田大洋店"
+    }
+   ]
+  },
+  "way/106234890": {
+   "checked_at": "2026-11-28",
+   "unknown": [],
+   "name": "ベイシア",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "株式会社ベイシア",
+     "source_url": "https://www.pref.ibaraki.jp/shokorodo/chusho/shogyo/daiten/documents/hp-todokedeitiran.xlsx",
+     "note": "未確認（位置だけで対応）。大規模小売店舗立地法の建物設置者（届出時点・既存）。届出の店舗名: 高萩モール"
     }
    ]
   }
