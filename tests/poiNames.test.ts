@@ -34,3 +34,9 @@ describe("名前のない建物の呼び名（中の施設名から）", () => {
     expect(poiPriority("shop=convenience")).toBe(2);
   });
 });
+
+describe("資料の物件名（name:出典）", () => {
+  it("中の施設より優先して建物名にし、出典を返す", () => {
+    expect(poiLabel([["セブン-イレブン", "shop=convenience"], ["パークハウス〇〇", "name:マンションナビ"]])).toEqual({ label: "パークハウス〇〇", asName: true, source: "マンションナビ" });
+  });
+});

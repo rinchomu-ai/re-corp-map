@@ -201,7 +201,19 @@ async function main() {
   geo.save();
   await tiles?.close();
   mkdirSync(join(ROOT, "data/ingest/developer-offices"), { recursive: true });
-  writeFileSync(join(ROOT, "data/ingest/developer-offices/buildings.json"), JSON.stringify({ fetched_at: new Date().toISOString(), per_company: per, buildings: out }, null, 1) + "\n");
+  // 前回の結果を残す（2026-11-29）：--only で回さなかった会社と、今回0件になった会社（回線切れ・サイトの作りの変化）は前回分を使う
+  const OUT_FILE = join(ROOT, "data/ingest/developer-offices/buildings.json");
+  const prev = existsSync(OUT_FILE) ? JSON.parse(readFileSync(OUT_FILE, "utf8")) : { per_company: [], buildings: [] };
+  const companyOf = (b: any) => b.relations?.[0]?.company;
+  for (const p of prev.per_company ?? []) {
+    const now = per.find((x) => x.company === p.company);
+    if (now && now.matched > 0) continue;
+    if (now) console.error(`${p.company}: 今回0件のため前回分（${p.matched}件）を残す`);
+    out.push(...(prev.buildings ?? []).filter((b: any) => companyOf(b) === p.company));
+    if (now) Object.assign(now, { ...p, kept_previous: true });
+    else per.push(p);
+  }
+  writeFileSync(OUT_FILE, JSON.stringify({ fetched_at: new Date().toISOString(), per_company: per, buildings: out }, null, 1) + "\n");
   console.log(per);
 }
 

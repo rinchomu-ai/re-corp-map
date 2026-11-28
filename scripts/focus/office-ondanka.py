@@ -929,7 +929,9 @@ def relation2(f, c, hit_word, n_bld, multi_name):
             base += "（届出者が賃貸ししている建築物。所有か転貸かは記載なし）"
     else:
         base += "・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
-    if hit_word == "@近接":
+    if hit_word == "@形":
+        base += "・未確認（地図との対応は、所在地の点を含む建物の形による。地図の建物に名前がなく、名前では確かめていない）"
+    elif hit_word == "@近接":
         base += f"・未確認（地図との対応は、所在地の{MEMO_RADIUS}m以内にある4階以上の建物が1棟だけだったことによる。名前では確かめていない）"
     elif hit_word:
         base += f"・未確認（地図との対応は、所在地から{NEAR}m以内で名前の一部「{hit_word}」が一致したことによる）"
@@ -1213,6 +1215,20 @@ def build2():
             for r in b.get("relations", []):
                 have.add((cid, r["role"], r["company"]))
     grid = national_grid()
+    # 全国の建物の形（2026-11-29 追加）：ONDANKA_TILES=1 のとき、所在地の点を含む建物をまとめて引き、名前で対応できなかった事業所に使う
+    tile = {}
+    if os.environ.get("ONDANKA_TILES"):
+        import subprocess
+        pts = []
+        for f in todo:
+            if f["addr"] and re.search(r"\d|[一二三四五六七八九十]+(丁目|番)", f["addr"]):
+                g = geocode(f["addr"])
+                if g:
+                    pts.append([g[0], g[1]])
+        (WORK / "tiles-in.json").write_text(json.dumps(pts), "utf-8")
+        subprocess.run(["npx", "tsx", "scripts/focus/tiles-at.ts", str(WORK / "tiles-in.json"), str(WORK / "tiles-out.json")], cwd=ROOT, shell=os.name == "nt", check=True)
+        for pt, t in zip(pts, json.loads((WORK / "tiles-out.json").read_text("utf-8"))):
+            tile[(pt[0], pt[1])] = t
     out, log = {}, []
     for f in todo:
         cos = [c for c in f["companies"] if c["kind"] != "tenant" and is_org(c["raw"])]
@@ -1248,6 +1264,12 @@ def build2():
                 if len(close) == 1:
                     hits = close
                     word = "@近接"
+        t = tile.get((g[0], g[1])) if not hits else None
+        if t:
+            if t["name"] and match_score(f["name"], t["name"], cn) >= NAME_OK:
+                hits, word = [{"cid": t["cid"], "name": t["name"]}], ""
+            elif not t["name"]:
+                hits, word = [{"cid": t["cid"], "name": f["name"]}], "@形"
         rec["hits"] = [h["cid"] for h in hits]
         rec["word"] = word
         multi = bool(re.search(r"[・、]|及び|棟", f["name"])) and f["src"] == "tokyo" and len(hits) == 1

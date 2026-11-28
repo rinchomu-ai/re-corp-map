@@ -22,6 +22,8 @@ const MIDDLE = [/^amenity=(bank|post_office|clinic|doctors|dentist|theatre|cinem
 
 /** 呼び名に使う優先度（小さいほど建物を代表しやすい） */
 export function poiPriority(kind: string): number {
+  // 資料の物件名（"name:マンションナビ" など。scripts/ingest/extra-names.ts）は建物そのものの名前なので最優先
+  if (kind.startsWith("name:")) return -1;
   if (BUILDING_LEVEL.some((r) => r.test(kind))) return 0;
   if (MIDDLE.some((r) => r.test(kind))) return 1;
   return 2;
@@ -40,12 +42,15 @@ export interface PoiLabel {
   label: string;
   /** 建物名として使ったか（false なら「〜が入る建物」） */
   asName: boolean;
+  /** 資料の物件名を使ったときの出典名（"マンションナビ" など） */
+  source?: string;
 }
 
 /** 名前のない建物の呼び名。施設がなければ null */
 export function poiLabel(pois: Poi[] | null | undefined): PoiLabel | null {
   const r = rankPois(pois ?? []);
   if (!r.length) return null;
+  if (r[0][1].startsWith("name:")) return { label: r[0][0], asName: true, source: r[0][1].slice(5) };
   const buildingLevel = r.filter(([, k]) => poiPriority(k) === 0);
   if (buildingLevel.length === 1 && r.length <= 3) return { label: buildingLevel[0][0], asName: true };
   const head = r.slice(0, 2).map(([n]) => n).join("・");

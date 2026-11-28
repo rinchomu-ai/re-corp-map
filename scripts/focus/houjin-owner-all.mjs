@@ -12,7 +12,9 @@ import { createReadStream, readFileSync, writeFileSync, readdirSync, existsSync,
 import { createInterface } from "node:readline";
 import { join } from "node:path";
 
-const [csvDir, outArg] = process.argv.slice(2);
+// --wide：「〇〇ビル」以外の名前（〇〇本社・〇〇本店・〇〇社屋・〇〇工場・〇〇会館・〇〇センター）を対象にする（2026-11-29 追加）
+const WIDE = process.argv.includes("--wide");
+const [csvDir, outArg] = process.argv.slice(2).filter((a) => a !== "--wide");
 if (!csvDir) {
   console.error("使い方: node scripts/focus/houjin-owner-all.mjs <CSVのフォルダ> [出力]");
   process.exit(1);
@@ -33,17 +35,26 @@ const hints = JSON.parse(readFileSync(join(ROOT, "public/data/hints/index.json")
 const ownerRole = hints.roles.findIndex((r) => r[0] === "owner");
 const hasOwner = new Set(Object.entries(hints.buildings).filter(([, b]) => (b[4] ?? []).some((it) => it[1] === ownerRole)).map(([c]) => c));
 for (const [c, b] of Object.entries(JSON.parse(readFileSync(join(ROOT, "data/focus/research.json"), "utf8")).buildings)) if ((b.relations ?? []).some((r) => r.role === "owner")) hasOwner.add(c);
+const WIDE_RE = /(第?[0-9]+)?(本社|本店|社屋|工場|会館|センター)(本館|新館|別館|[東西南北]館)?$/;
 const keyToBuildings = new Map();
 let nb = 0;
 for (const [name, list] of Object.entries(index)) {
   const full = strip(name);
-  if (!/(ビル|building|bldg)/i.test(full)) continue;
-  const core = full.replace(SUFFIX, "");
-  if (core.length < 2) continue;
+  let keys;
+  if (WIDE) {
+    if (/(ビル|building|bldg)/i.test(full) || !WIDE_RE.test(full)) continue;
+    const core = full.replace(WIDE_RE, "").replace(/(第?[0-9]+)$/, "");
+    keys = [full, ...(core.length >= 2 ? [core] : [])];
+  } else {
+    if (!/(ビル|building|bldg)/i.test(full)) continue;
+    const core = full.replace(SUFFIX, "");
+    if (core.length < 2) continue;
+    keys = [full, core, core + "ビル", core + "ビルディング", core + "不動産", core + "興産", core + "地所", core + "建物"];
+  }
   const bs = list.filter((b) => !hasOwner.has(b.cid));
   if (!bs.length) continue;
   nb += bs.length;
-  for (const k of new Set([full, core, core + "ビル", core + "ビルディング", core + "不動産", core + "興産", core + "地所", core + "建物"])) {
+  for (const k of new Set(keys)) {
     const e = keyToBuildings.get(k) ?? keyToBuildings.set(k, []).get(k);
     for (const b of bs) e.push({ ...b, name });
   }
@@ -128,7 +139,7 @@ for (const { b, corps } of cand.values()) {
       role: "owner",
       company: k.name.replace(/株式会社|有限会社/g, "").trim(),
       source_url: `https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=${k.no}`,
-      note: `未確認：ビル名と同じ名前の法人（${k.name}・法人番号${k.no}）の本店が同じ町（${k.pref}${city}${k.street}）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト`,
+      note: `未確認：${WIDE ? "建物名" : "ビル名"}と同じ名前の法人（${k.name}・法人番号${k.no}）の本店が同じ町（${k.pref}${city}${k.street}）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト`,
     }],
     unknown: [],
   };

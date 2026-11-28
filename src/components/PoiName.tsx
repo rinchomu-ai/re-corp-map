@@ -68,5 +68,6 @@ export function useHintName(cid: string | null | undefined, lng: number | null |
 
 /** カードなどで使う小さな注記 */
 export function PoiNote({ label }: { label: PoiLabel }) {
+  if (label.source) return <span className="muted poi-note">（地図に建物名なし。{label.source}の物件名を位置から推定・未確認）</span>;
   return <span className="muted poi-note">（建物名は未登録。{label.asName ? "中の施設名から推定" : "入っている施設"}・OSM）</span>;
 }

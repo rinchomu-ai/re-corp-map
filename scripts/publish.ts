@@ -483,6 +483,15 @@ console.log(buildTrivia(ROOT));
     if (!m) byRegion.set(key, (m = {}));
     m[cid] = b.pois.slice(0, 5);
   }
+  // 資料の物件名（位置から推定。scripts/ingest/extra-names.ts の出力）を先頭に足す
+  const en = read<{ buildings: Record<string, { lng: number; lat: number; names: [string, string][] }> }>("data/ingest/osm/extra-names.json", { buildings: {} });
+  for (const [cid, b] of Object.entries(en.buildings)) {
+    const key = `${Math.floor(b.lat * 4)}_${Math.floor(b.lng * 4)}`;
+    let m = byRegion.get(key);
+    if (!m) byRegion.set(key, (m = {}));
+    m[cid] = [...b.names.slice(0, 1), ...(m[cid] ?? [])].slice(0, 5);
+  }
+  console.log({ extra_named_buildings: Object.keys(en.buildings).length });
   for (const [key, m] of byRegion) write(`public/data/names/r/${key}.json`, m);
   console.log({ poi_named_buildings: Object.keys(pn.buildings).length, poi_regions: byRegion.size });
 }
