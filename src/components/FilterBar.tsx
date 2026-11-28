@@ -10,6 +10,10 @@ type Tab = FilterTab;
 const MAX_CHIPS = 40;
 /** 未検証の会社は、関係建物がこの数以上のときだけボタンに出す（それ以外は検索から選べる） */
 const MIN_BUILDINGS_UNVERIFIED = 3;
+/** 不動産会社の列に出す役割（開発・所有・管理） */
+const ESTATE_ROLES = ["developer", "owner", "property_manager"];
+/** 自治体・国の機関（「〇〇市」「〇〇県」「〇〇省」「〇〇地方整備局」など） */
+const PUBLIC_BODY = /^(.{2,4}[都道府県])?.{1,8}[市区町村]$|^(東京都|北海道|京都府|大阪府|.{2,3}県)$|^(国|日本国)$|省|庁|地方整備局|地方航空局|財務局|運輸局/;
 
 interface Props {
   companies: ChipCompany[];
@@ -69,7 +73,17 @@ export function FilterBar({
     (counts.get(b.company_id) ?? 0) - (counts.get(a.company_id) ?? 0);
 
   const enough = (c: ChipCompany, counts: Map<string, number>) => (counts.get(c.company_id) ?? 0) >= (c.is_unverified ? MIN_BUILDINGS_UNVERIFIED : 1);
-  const estate = companies.filter((c) => !isGc(c) && !reitIds.has(c.company_id) && enough(c, companyCounts)).sort(sortBy(companyCounts, true));
+  // 不動産会社の列は、開発・所有・管理で出てくる会社だけ（2026-11-29 ユーザー指定）。店・鉄道・ホテルの運営会社や、
+  // 自治体・国の機関（公共施設の設置者・所有者）は列に出さない（建物のカードと検索には出る）。UR・住宅供給公社などは残す
+  const estateCounts = new Map<string, number>();
+  for (const [id, byRole] of companyRoleBuildings ?? []) {
+    const s = new Set<string>();
+    for (const r of ESTATE_ROLES) byRole.get(r)?.forEach((b) => s.add(b));
+    estateCounts.set(id, s.size);
+  }
+  const estate = companies
+    .filter((c) => !isGc(c) && !reitIds.has(c.company_id) && !PUBLIC_BODY.test(c.name) && enough(c, companyRoleBuildings ? estateCounts : companyCounts))
+    .sort(sortBy(companyCounts, true));
   // REIT は所有している棟数の多い順
   const reits = companies
     .filter((c) => reitIds.has(c.company_id) && (companyCounts.get(c.company_id) ?? 0) >= 1)
