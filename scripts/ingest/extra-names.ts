@@ -68,5 +68,12 @@ for (const [cid, names] of cand) {
   const name = [...names].sort((a, b) => a.length - b.length)[0];
   out[cid] = { lng: p[0], lat: p[1], names: [[name, "name:マンションナビ"]] };
 }
+// 国土地理院の地図の注記（scripts/ingest/gsi-anno.ts。マンションナビの名前がない建物だけ）
+const gsi = join(ROOT, "data/ingest/osm/gsi-names.json");
+let nGsi = 0;
+if (existsSync(gsi))
+  for (const [cid, b] of Object.entries<any>(JSON.parse(readFileSync(gsi, "utf8")).buildings))
+    if (!out[cid] && !named.has(cid)) { out[cid] = b; nGsi++; }
+console.log(`国土地理院の注記から ${nGsi}棟`);
 writeFileSync(join(ROOT, "data/ingest/osm/extra-names.json"), JSON.stringify({ generated_at: new Date().toISOString(), buildings: out }) + "\n");
 console.log(`物件名を付けた建物 ${Object.keys(out).length}棟（別名が重なって使わなかった ${multi}・位置なし ${noPos}）`);

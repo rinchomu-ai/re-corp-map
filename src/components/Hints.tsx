@@ -29,11 +29,24 @@ export function HintsProvider({ children }: { children: React.ReactNode }) {
   const [details, setDetails] = useState<Map<string, Record<string, HintBuilding>>>(new Map());
   const requested = useRef(new Set<string>());
   useEffect(() => {
-    // 数MBあるので、地図の表示に要るもの（アプリ本体・建物候補・地図タイル）の帯域を奪わないよう後回しにする
-    fetch(HINTS_INDEX_URL, { priority: "low" })
-      .then((r) => (r.ok ? (r.json() as Promise<HintsIndexFile>) : null))
-      .then((ix) => setData(ix ? expandHintsIndex(ix) : null))
-      .catch(() => setData(null));
+    // 数MBあるので、地図の表示に要るもの（アプリ本体・建物候補・地図の描画プログラム・地図タイル）の帯域を奪わないよう、
+    // 地図が描けてから読む（MapView が "rcm:map-ready" を出す）。地図が出ないときも8秒で読み始める
+    let started = false;
+    const start = () => {
+      if (started) return;
+      started = true;
+      fetch(HINTS_INDEX_URL, { priority: "low" })
+        .then((r) => (r.ok ? (r.json() as Promise<HintsIndexFile>) : null))
+        .then((ix) => setData(ix ? expandHintsIndex(ix) : null))
+        .catch(() => setData(null));
+    };
+    if ((window as { __rcmMapReady?: boolean }).__rcmMapReady) start();
+    window.addEventListener("rcm:map-ready", start, { once: true });
+    const timer = setTimeout(start, 8000);
+    return () => {
+      window.removeEventListener("rcm:map-ready", start);
+      clearTimeout(timer);
+    };
   }, []);
   const load = useCallback((region: string) => {
     if (requested.current.has(region)) return;

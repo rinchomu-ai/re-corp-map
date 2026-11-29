@@ -376,7 +376,7 @@ export function MapView(p: Props) {
         paint: { "text-color": "#2b2f36", "text-halo-color": "#ffffff", "text-halo-width": 1.6 },
       });
       // 建物名のラベル。地図の元データの名前は濃い文字、資料から推定した名前（位置だけで結び付けたものを含む）は灰色の文字
-      map.addSource(SRC_NAMES, { type: "geojson", data: EMPTY_FC as never });
+      map.addSource(SRC_NAMES, { type: "geojson", data: EMPTY_FC as never, attribution: '建物名の一部：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院（地理院タイルの注記を加工して作成）</a>' });
       map.addLayer(
         {
           id: L_NAME_LABEL,
@@ -466,6 +466,9 @@ export function MapView(p: Props) {
       if (latest.current.autoLocate) locate.locate({ silent: true, accept: isInJapan });
       // 「読み込み中」は地図が描ける時点で消す（idle まで待つと周辺タイルを全部読むまで消えず、スマホで数十秒かかる）
       latest.current.onReady?.();
+      // 会社の情報（数MB）は地図が描けてから読む（components/Hints.tsx）
+      (window as { __rcmMapReady?: boolean }).__rcmMapReady = true;
+      window.dispatchEvent(new Event("rcm:map-ready"));
       applyStates();
       applyPoi();
       applyPins();
