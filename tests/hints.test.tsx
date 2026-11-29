@@ -25,7 +25,7 @@ const file = {
 };
 
 describe("未検証の参考情報", () => {
-  it("該当建物では『未検証』の注記付きで表示する", async () => {
+  it("該当建物では公開資料から集めた情報として表示する（資料に書いてあるものには推定の印を付けない）", async () => {
     // 起動時は索引、建物を表示すると、その地域の詳細ファイルを読む
     const { index, regions } = splitHints(file as HintsFile);
     const [[region, detail]] = [...regions];
@@ -37,7 +37,8 @@ describe("未検証の参考情報", () => {
       </HintsProvider>,
     );
     await waitFor(() => expect(screen.getByText("テスト社")).toBeTruthy());
-    expect(screen.getByText("未検証")).toBeTruthy();
+    expect(screen.getByText(/公開資料から集めた情報/)).toBeTruthy();
+    expect(screen.queryByText("推定")).toBeNull();
     expect(screen.getByText(/人の確認を行っていない/)).toBeTruthy();
     await waitFor(() => expect(screen.getByRole("link", { name: /出典1/ }).getAttribute("href")).toBe("https://example.com/a"));
     // 参考情報の索引 → その地域の詳細、の順で読む（会社名の補足データなど他のファイルは対象外）
@@ -141,5 +142,16 @@ describe("未検証の参考情報", () => {
     );
     await new Promise((r) => setTimeout(r, 0));
     expect(container.textContent).toBe("");
+  });
+});
+
+import { isEstimatedItem } from "../src/domain/hints";
+describe("推定の見分け", () => {
+  it("位置だけ・同名の法人・ブランドから推したものだけ推定にする", () => {
+    expect(isEstimatedItem({ source: "research", flags: ["個別調査：未確認（位置だけで対応・名前の確認なし）。"] })).toBe(true);
+    expect(isEstimatedItem({ source: "research", flags: ["個別調査：未確認：ビル名と同じ名前の法人（…）"] })).toBe(true);
+    expect(isEstimatedItem({ source: "brand", flags: [] })).toBe(true);
+    expect(isEstimatedItem({ source: "official_site", flags: ["大林組の公式サイトの施工実績から（2021年竣工）"] })).toBe(false);
+    expect(isEstimatedItem({ source: "jawiki", flags: ["ウィキペディアの施設記事の情報欄から自動取得（未確認）"] })).toBe(false);
   });
 });

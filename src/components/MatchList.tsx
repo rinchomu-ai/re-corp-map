@@ -44,7 +44,6 @@ export function MatchList({ rows, resetKey, byDistance, selectedKey, onPick, onE
     setOpen(!open);
   }
 
-  const unverified = rows.filter((r) => !r.verified).length;
   const visible = rows.slice(0, shown);
 
   return (
@@ -52,7 +51,7 @@ export function MatchList({ rows, resetKey, byDistance, selectedKey, onPick, onE
       <button className="matchlist__toggle" aria-expanded={open} onClick={toggle}>
         <span>
           建物の一覧 <strong>{rows.length}棟</strong>
-          {unverified > 0 && <small>（うち未検証 {unverified}）</small>}
+          
         </span>
         <span className="matchlist__chev" aria-hidden="true">
           {open ? "▲ 閉じる" : "▼ 開く"}
@@ -70,7 +69,7 @@ export function MatchList({ rows, resetKey, byDistance, selectedKey, onPick, onE
                   <>
                     <span className="matchlist__name">
                       {r.label}
-                      {!r.verified && <span className="tag-unverified">未検証</span>}
+                      
                     </span>
                     <span className="matchlist__meta">
                       <span className="matchlist__roles">{r.roles.join("・")}</span>

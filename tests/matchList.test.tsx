@@ -177,14 +177,13 @@ function row(i: number, over: Partial<MatchRow> = {}): MatchRow {
 }
 
 describe("MatchList（一覧の表示）", () => {
-  it("件数と未検証の印を出し、行をタップすると onPick", () => {
+  it("件数を出し（未検証の印は出さない）、行をタップすると onPick", () => {
     const onPick = vi.fn();
     render(
       <MatchList rows={[row(1), row(2, { key: "h:way/2", verified: false, fid: undefined, buildingId: undefined, cid: "way/2", roles: ["所有", "運営"] })]} resetKey="a" byDistance onPick={onPick} />,
     );
     expect(screen.getByText("2棟")).toBeTruthy();
-    expect(screen.getByText(/うち未検証 1/)).toBeTruthy();
-    expect(screen.getAllByText("未検証")).toHaveLength(1);
+    expect(screen.queryByText("未検証")).toBeNull();
     expect(screen.getByText("所有・運営")).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: /ビル2/ }));
     expect(onPick).toHaveBeenCalledWith(expect.objectContaining({ cid: "way/2" }));

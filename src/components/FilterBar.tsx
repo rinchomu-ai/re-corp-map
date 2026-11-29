@@ -51,7 +51,6 @@ export function FilterBar({
   gcCompanyIds,
   mode,
   matchedCount,
-  matchedUnverified = 0,
   companyRoles,
   companyRoleBuildings,
   onChange,
@@ -147,7 +146,7 @@ export function FilterBar({
           <button
             key={c.company_id}
             className={`chip ${selectedId === c.company_id ? "chip--on" : ""} ${c.is_unverified ? "chip--unverified" : ""}`}
-            title={c.is_unverified ? "未検証の参考情報（Wikidata）による企業" : undefined}
+            
             aria-pressed={selectedId === c.company_id}
             onClick={() => pick(c)}
           >
@@ -165,7 +164,7 @@ export function FilterBar({
           <div className="filterbar__head">
             <strong>{label(nameOf(mode.companyId))}</strong> が関係する建物
             <span className="filterbar__count">
-              該当 {matchedCount ?? 0}棟{matchedUnverified > 0 && <small>（うち未検証 {matchedUnverified}）</small>}
+              該当 {matchedCount ?? 0}棟
             </span>
             <button className="btn btn--small" onClick={() => onChange({ kind: "normal" })}>
               解除
@@ -201,7 +200,7 @@ export function FilterBar({
           <div className="filterbar__head">
             <strong>REIT（投資法人）</strong> が所有する建物
             <span className="filterbar__count">
-              該当 {matchedCount ?? 0}棟{matchedUnverified > 0 && <small>（うち未検証 {matchedUnverified}）</small>}
+              該当 {matchedCount ?? 0}棟
             </span>
             <button className="btn btn--small" onClick={() => onChange({ kind: "normal" })}>
               解除
@@ -214,7 +213,7 @@ export function FilterBar({
           <div className="filterbar__head">
             <strong>{label(nameOf(mode.companyId))}</strong> が建てた建物
             <span className="filterbar__count">
-              {matchedCount ?? 0}棟{matchedUnverified > 0 && <small>（うち未検証 {matchedUnverified}）</small>}
+              {matchedCount ?? 0}棟
             </span>
             <button className="btn btn--small" onClick={() => onChange({ kind: "normal" })}>
               解除

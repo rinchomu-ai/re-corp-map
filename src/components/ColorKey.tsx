@@ -97,7 +97,7 @@ export function ColorKey({ mode, colorByGc, hintsActive }: { mode: MapMode["kind
                 {colorByGc
                   ? "施工会社で色分け。共同企業体は先に載っている大手の色。"
                   : "所有 → 開発 → 運営 の順に見て、最初に分かった会社の色（グループ会社を含む）。"}
-                公開情報から集めた未確認の情報を含みます。間違いは建物を開いて指摘できます。
+                位置や名前から推した情報（「推定」の印）を含みます。間違いは建物を開いて指摘できます。
               </p>
             </section>
           )}
@@ -145,7 +145,7 @@ export function ColorKey({ mode, colorByGc, hintsActive }: { mode: MapMode["kind
               {hintsActive && mode !== "normal" && (
                 <li>
                   <Swatch color={HINT_MATCH_COLOR} />
-                  未確認の情報で該当
+                  公開資料から集めた情報で該当
                 </li>
               )}
               <li>

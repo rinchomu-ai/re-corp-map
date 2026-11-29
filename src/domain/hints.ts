@@ -15,6 +15,8 @@ export interface HintItem {
   valid_to: string | null;
   reference_urls: string[];
   flags: string[];
+  /** 推定（位置だけで結び付けた・名前の一部だけ合った・同名の法人やブランドから推した）。画面では「推定」の印を付ける */
+  estimated?: boolean;
   /** 情報源：wikidata / official_site（公式サイトの物件一覧） */
   source?: "wikidata" | "official_site" | "jawiki" | "osm" | "brand" | "research" | "houjin";
   /**
@@ -142,6 +144,13 @@ export function pinLabel(b: HintBuilding): { company: string; role_label: string
   return est ? { company: est.company, role_label: est.role_label } : null;
 }
 
+// ---- 推定の見分け ----
+// 資料にその建物の名前で書いてある情報は印なし。位置だけ・名前の一部・同名の法人・ブランドから推したものだけ「推定」（2026-11-29 ユーザー決定）
+const ESTIMATED = /位置だけ|名前がなく|名前は不一致|近くの建物|名前の一部一致|同じ名前の法人|同名の法人|から推定|^推定|隣の建物|施設名の地点の位置|所在地の点を含む|@近接/;
+export function isEstimatedItem(i: Pick<HintItem, "source" | "flags">): boolean {
+  return i.source === "brand" || i.source === "houjin" || (i.flags ?? []).some((f) => ESTIMATED.test(f));
+}
+
 // ---- 地域分割配信 ----
 // 起動時は軽い索引（hints/index.json：会社・役割・建物の位置と名前だけ）を読み、
 // 出典URL・注意書きなどの詳細は、建物を開いたときにその地域のファイル（hints/r/{地域}.json）だけを読む。
@@ -152,8 +161,8 @@ export function hintRegion(lng: number | null, lat: number | null): string {
   return `${Math.floor(lat * 4)}_${Math.floor(lng * 4)}`;
 }
 
-/** 索引の建物：[名前, WikidataID, 経度, 緯度, [[会社番号, 役割番号, 終了日|0, 情報源番号], …]] */
-export type HintIndexBuilding = [string, string, number | null, number | null, [number, number, string | 0, number][]];
+/** 索引の建物：[名前, WikidataID, 経度, 緯度, [[会社番号, 役割番号, 終了日|0, 情報源番号, 推定なら1], …]] */
+export type HintIndexBuilding = [string, string, number | null, number | null, ([number, number, string | 0, number] | [number, number, string | 0, number, 1])[]];
 export interface HintsIndexFile {
   generated_at: string;
   company_revenue_million_jpy?: Record<string, number>;
@@ -190,7 +199,7 @@ export function splitHints(file: HintsFile): { index: HintsIndexFile; regions: M
       const c = idx(ci, i.company_wikidata, () => companies.push([i.company_wikidata, i.company]));
       const r = idx(ri, i.role, () => roles.push([i.role, i.role_label]));
       const s = idx(si, i.source ?? "wikidata", () => sources.push(i.source ?? "wikidata"));
-      return [c, r, i.valid_to ?? 0, s] as [number, number, string | 0, number];
+      return (isEstimatedItem(i) ? [c, r, i.valid_to ?? 0, s, 1] : [c, r, i.valid_to ?? 0, s]) as [number, number, string | 0, number];
     });
     // 起動時に全件読む索引なので軽くする：Wikidata の番号は建物を開いたときの地域ファイルにだけ入れ、
     // 位置は小数5桁（約1m）に丸める
@@ -216,7 +225,7 @@ export function expandHintsIndex(ix: HintsIndexFile): HintsFile {
       wikidata_item: wd,
       lng,
       lat,
-      items: items.map(([c, r, to, s], n) => ({
+      items: items.map(([c, r, to, s, est], n) => ({
         key: `${ix.roles[r][0]}|${ix.companies[c][0]}|${n}`,
         role: ix.roles[r][0],
         role_label: ix.roles[r][1],
@@ -227,6 +236,7 @@ export function expandHintsIndex(ix: HintsIndexFile): HintsFile {
         reference_urls: [],
         flags: [],
         source: ix.sources[s] as HintItem["source"],
+        estimated: est === 1,
       })),
     };
   return { generated_at: ix.generated_at, company_revenue_million_jpy: ix.company_revenue_million_jpy, company_real_estate: ix.company_real_estate, buildings };

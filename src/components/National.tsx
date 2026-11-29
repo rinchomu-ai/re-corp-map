@@ -7,7 +7,7 @@ import { href } from "../router";
 import { BuildingGlyph } from "./BuildingCard";
 import { heightText, UNKNOWN } from "./info";
 import { useMeasuredHeight } from "../domain/plateau";
-import { HintFields, HintsSection } from "./Hints";
+import { HintFields, HintsSection, useHints } from "./Hints";
 import { AddressText } from "./Address";
 import { PoiNote, useHintName, usePoiLabel } from "./PoiName";
 import { ReportIssue } from "./ReportIssue";
@@ -20,6 +20,8 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
   const poi = usePoiLabel(b.cid, b.lng, b.lat, !b.name && !hintName);
   const name = b.name ?? hintName ?? poi?.label ?? "名称未登録の建物";
   const measured = useMeasuredHeight(b.cid);
+  // 公開資料から集めた会社の情報があれば「企業関係未確認」は出さない（情報がない建物だけに出す。「関係なし」とは区別）
+  const hasInfo = !!useHints(b.cid)?.items.length;
   return (
     <section className="card" aria-label={`${name} の概要`}>
       <div className="card__grip" aria-hidden="true" />
@@ -37,7 +39,7 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
           </h2>
           {!b.name && !hintName && poi && <PoiNote label={poi} />}
           <div className="badges">
-            <span className="badge badge--status badge--warn">企業関係未確認</span>
+            {!hasInfo && <span className="badge badge--status badge--warn">企業関係未確認</span>}
           </div>
           <dl className="kv">
             <dt>所在地</dt>

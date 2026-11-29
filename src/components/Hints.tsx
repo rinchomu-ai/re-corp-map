@@ -6,7 +6,7 @@
  *   （確認済みの赤とは別のオレンジで表示。運営会社の色分けには使わない）
  */
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
-import { buildHintIndex, expandHintsIndex, hintRegion, type HintBuilding, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
+import { buildHintIndex, expandHintsIndex, hintRegion, isEstimatedItem, type HintBuilding, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
 
 import { useCompanyLabel } from "./CompanyNotes";
 import { findSponsor, isPublishableSponsor, leadShareholders, reitNames, sortedShareholders, totalPct, type ReitSponsor, type ReitSponsorsFile } from "../domain/reitSponsors";
@@ -91,14 +91,13 @@ export function HintsSection({ cid, compact = false }: { cid: string | null | un
   if (!h) return null;
   const items = compact ? h.items.slice(0, 4) : h.items;
   return (
-    <section className="hints" aria-label="未検証の参考情報">
-      <div className="hints__head">
-        <span className="badge badge--warn">未検証</span> 参考情報（自動取得）
-      </div>
+    <section className="hints" aria-label="公開資料から集めた情報">
+      <div className="hints__head">公開資料から集めた情報（自動取得）</div>
       <ul className="hints__list">
         {items.map((i) => (
           <li key={i.key}>
             <span className="hints__role">{i.role_label}</span> {label(i.company)}
+            {(i.estimated || isEstimatedItem(i)) && <span className="tag-unverified" title="位置や名前から推した情報です。間違いは指摘できます">推定</span>}
             <span className="muted"> ・{i.source === "official_site" ? "公式サイト" : i.source === "jawiki" ? "ウィキペディア" : i.source === "osm" ? "OSM" : i.source === "brand" ? "建物名から推定" : i.source === "research" ? "個別調査" : i.source === "houjin" ? "同名法人から推定" : "Wikidata"}</span>
             {i.flags.some((f) => f === "Wikidataと一致" || f === "公式サイトの物件一覧にも掲載" || f === "ウィキペディアにも記載" || f === "OSMのタグにも記載" || f === "建物名のブランドとも一致" || f === "公式サイトにも掲載" || f === "個別調査でも確認") ? <span className="badge badge--ok">2つの情報源で一致</span> : null}
             {i.valid_to && <span className="muted">（〜{i.valid_to}）</span>}
@@ -233,7 +232,7 @@ const FIELD_ROLES: { role: string; label: string }[] = [
 ];
 
 /**
- * 概要カード用：参考情報の会社を役割の欄に「未検証」の印付きで表示する。
+ * 概要カード用：参考情報の会社を役割の欄に表示する。位置や名前から推したものだけ「推定」の印を付ける。
  * skipRoles には確認済みの関係で既に表示している役割を渡す（確認済みを優先し、重ねて出さない）。
  */
 export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: string | null | undefined; skipRoles?: string[]; reitsAlso?: string[] }) {
@@ -241,7 +240,13 @@ export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: strin
   const label = useCompanyLabel();
   if (!h) return reitsAlso.length ? <ReitSponsors reits={reitNames(reitsAlso)} compact /> : null;
   const rows = FIELD_ROLES.filter((r) => !skipRoles.includes(r.role))
-    .map((r) => ({ ...r, names: [...new Set(h.items.filter((i) => i.role === r.role).map((i) => i.company))] }))
+    .map((r) => {
+      const its = h.items.filter((i) => i.role === r.role);
+      const names = [...new Set(its.map((i) => i.company))];
+      // 同じ会社が推定と資料の両方にあれば、資料のほう（印なし）を優先
+      const est = new Set(names.filter((n) => its.filter((i) => i.company === n).every((i) => i.estimated || isEstimatedItem(i))));
+      return { ...r, names, est };
+    })
     .filter((r) => r.names.length);
   // REIT（投資法人）が所有・運営などで関わっていれば、役割を問わず運用会社の株主（スポンサー）を出す。確認済みの欄に出ている REIT も含める
   const reits = reitNames([...reitsAlso, ...h.items.map((i) => i.company)]);
@@ -259,8 +264,13 @@ export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: strin
           <div key={r.role} style={{ display: "contents" }}>
             <dt>{r.label}</dt>
             <dd>
-              {r.names.map(label).join("、")}
-              <span className="tag-unverified">未検証</span>
+              {r.names.map((n, k) => (
+                <span key={n}>
+                  {k > 0 && "、"}
+                  {label(n)}
+                  {r.est.has(n) && <span className="tag-unverified" title="位置や名前から推した情報です。間違いは指摘できます">推定</span>}
+                </span>
+              ))}
             </dd>
           </div>
         ))}
@@ -276,7 +286,7 @@ export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: strin
         </p>
       )}
       <ReitSponsors reits={reits} compact />
-      <p className="hints__note">「未検証」はWikidata・ウィキペディア・各社公式サイトから自動取得した、人の確認前の情報です。</p>
+      {rows.some((r) => r.est.size) && <p className="hints__note">「推定」は、位置や名前から推した情報です。間違いは建物ごとに指摘できます。</p>}
     </div>
   );
 }
