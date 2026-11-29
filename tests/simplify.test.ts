@@ -47,3 +47,13 @@ describe("竣工年・高さ・階数は数字だけ", () => {
     expect(validateReport([{ field: "levels", action: "change", before: "20", after: "25" }], "")).toBeNull();
   });
 });
+
+import { formatCompletion } from "../src/data/overrides";
+describe("竣工年は年だけでも、月まででもよい", () => {
+  it("2017 も 2017-04 も送れて、表示は 2017年・2017年4月", () => {
+    expect(validateReport([{ field: "completion_year", action: "add", after: "2017-04" }], "")).toBeNull();
+    expect(validateReport([{ field: "completion_year", action: "add", after: "2017-13" }], "")).not.toBeNull();
+    expect(formatCompletion("2017")).toBe("2017年");
+    expect(formatCompletion("2017-04")).toBe("2017年4月");
+  });
+});

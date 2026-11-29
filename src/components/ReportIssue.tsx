@@ -11,7 +11,7 @@
  */
 import { useMemo, useState } from "react";
 import { AUTH_CONFIGURED, supabase, useAuth } from "../auth/auth";
-import { ROLE_OPTIONS } from "../data/overrides";
+import { formatCompletion, ROLE_OPTIONS } from "../data/overrides";
 import { visitorId } from "../plan/quota";
 import { companyKey, rankCompanies, useHintIndex, useHints } from "./Hints";
 
@@ -49,8 +49,11 @@ export function validateReport(changes: ReportChange[], message: string): string
     if (c.action === "remove") continue;
     const v = (c.after ?? "").trim();
     if (!v) return "修正後の内容を入れてください";
-    if (NUMERIC.includes(c.field) && !/^\d+$/.test(v)) return "竣工年・高さ・階数は数字だけで入れてください";
-    if (c.field === "completion_year" && (Number(v) < 1800 || Number(v) > 2100)) return "竣工年は西暦の4けた（例：2017）で入れてください";
+    if (c.field === "completion_year") {
+      const m = v.match(/^(\d{4})(?:-(\d{1,2}))?$/);
+      if (!m || Number(m[1]) < 1800 || Number(m[1]) > 2100) return "竣工年は西暦の4けた（例：2017）で入れてください";
+      if (m[2] && (Number(m[2]) < 1 || Number(m[2]) > 12)) return "竣工の月は1〜12で選んでください";
+    } else if (NUMERIC.includes(c.field) && !/^\d+$/.test(v)) return "高さ・階数は数字だけで入れてください";
   }
   if (message.trim().length > 2000) return "詳細は2000字以内で書いてください";
   return null;
@@ -106,6 +109,26 @@ export function CompanyInput({ value, onChange, label }: { value: string; onChan
   );
 }
 
+/** 竣工年の入力欄：年（数字4けた）＋月（任意）。値は "2017" または "2017-04" */
+function YearMonthInput({ value, onChange, label }: { value: string; onChange: (v: string) => void; label: string }) {
+  const [y, mo] = value.split("-");
+  const set = (yy: string, mm: string) => onChange(mm ? `${yy}-${mm.padStart(2, "0")}` : yy);
+  return (
+    <span className="report__num">
+      <input type="text" inputMode="numeric" pattern="[0-9]*" value={y ?? ""} maxLength={4} placeholder="例：2017" aria-label={`${label}（年）`} onChange={(e) => set(onlyDigits(e.target.value), mo ?? "")} />
+      <span className="muted">年</span>
+      <select value={mo ? String(Number(mo)) : ""} aria-label={`${label}（月・任意）`} onChange={(e) => set(y ?? "", e.target.value)}>
+        <option value="">月（任意）</option>
+        {Array.from({ length: 12 }, (_, i) => (
+          <option key={i + 1} value={String(i + 1)}>
+            {i + 1}月
+          </option>
+        ))}
+      </select>
+    </span>
+  );
+}
+
 /** 数字だけの入力欄 */
 function NumberInput({ value, onChange, field, label }: { value: string; onChange: (v: string) => void; field: Field; label: string }) {
   return (
@@ -156,7 +179,7 @@ export function ReportIssue({
   const facts: Fact[] = useMemo(() => {
     const fs: Fact[] = [
       { id: "name", label: "建物名", field: "name", value: buildingName ?? "" },
-      { id: "completion_year", label: "竣工年", field: "completion_year", value: onlyDigits(completionYear ?? "") },
+      { id: "completion_year", label: "竣工年", field: "completion_year", value: completionYear ?? "" },
       { id: "height", label: "高さ", field: "height", value: height && Number.isFinite(Number(height)) ? String(Math.round(Number(height))) : "" },
       { id: "levels", label: "階数", field: "levels", value: levels ?? "" },
     ];
@@ -306,7 +329,9 @@ export function ReportIssue({
                           <label className="report__fact">
                             <input type="checkbox" checked={!!p} onChange={() => toggle(f)} />
                             <span className="report__label">{f.label}</span>
-                            <span className="report__before">{f.value ? `${f.value}${f.field === "company" || f.field === "name" ? "" : UNIT[f.field]}` : "（不明）"}</span>
+                            <span className="report__before">
+                              {f.value ? (f.field === "completion_year" ? formatCompletion(f.value) : `${f.value}${f.field === "company" || f.field === "name" ? "" : UNIT[f.field]}`) : "（不明）"}
+                            </span>
                           </label>
                           {p && (
                             <div className="report__edit">
@@ -316,6 +341,8 @@ export function ReportIssue({
                                     <CompanyInput value={p.after} label={`${f.label}の修正後`} onChange={(v) => setPick(f.id, { after: v })} />
                                     <input type="text" value={p.floors} maxLength={60} placeholder="関わる階（任意。例：1〜3階）" aria-label="関わる階" onChange={(e) => setPick(f.id, { floors: e.target.value })} />
                                   </>
+                                ) : f.field === "completion_year" ? (
+                                  <YearMonthInput value={p.after} label={`${f.label}の修正後`} onChange={(v) => setPick(f.id, { after: v })} />
                                 ) : NUMERIC.includes(f.field) ? (
                                   <NumberInput value={p.after} field={f.field} label={`${f.label}の修正後`} onChange={(v) => setPick(f.id, { after: v })} />
                                 ) : (
@@ -345,7 +372,9 @@ export function ReportIssue({
                             </option>
                           ))}
                         </select>
-                        {numeric ? (
+                        {a.kind === "completion_year" ? (
+                          <YearMonthInput value={a.value} label="竣工年" onChange={(v) => setAdd({ value: v })} />
+                        ) : numeric ? (
                           <NumberInput value={a.value} field={a.kind as Field} label="追加する内容" onChange={(v) => setAdd({ value: v })} />
                         ) : (
                           <>

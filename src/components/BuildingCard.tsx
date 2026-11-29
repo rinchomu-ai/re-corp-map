@@ -12,7 +12,7 @@ import { ReportIssue } from "./ReportIssue";
 import { useMeasuredHeight } from "../domain/plateau";
 import { TriviaSection } from "./Trivia";
 import { useLocked } from "../plan/quota";
-import { useBuildingOverride } from "../data/overrides";
+import { formatCompletion, useBuildingOverride } from "../data/overrides";
 import { QuotaLock } from "../plan/QuotaUI";
 
 interface Props {
@@ -90,7 +90,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
             {(ov?.completion_year || b?.completion_year) && (
               <>
                 <dt>竣工</dt>
-                <dd>{ov?.completion_year ?? b?.completion_year}</dd>
+                <dd>{ov?.completion_year ? formatCompletion(ov.completion_year) : b?.completion_year}</dd>
               </>
             )}
             <dt>高さ</dt>

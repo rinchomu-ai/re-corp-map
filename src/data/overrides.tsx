@@ -112,3 +112,11 @@ export function useBuildingOverride(cid: string | null | undefined): BuildingOve
   const m = useContext(Ctx);
   return cid ? (m.get(cid.replace(/^osm:/, "")) ?? null) : null;
 }
+
+/** 竣工年の表示（"2017" → 2017年、"2017-04" → 2017年4月。ほかはそのまま） */
+export function formatCompletion(v: string | null | undefined): string {
+  if (!v) return "";
+  const m = v.match(/^(\d{4})-(\d{1,2})$/);
+  if (m) return `${m[1]}年${Number(m[2])}月`;
+  return /^\d{4}$/.test(v) ? `${v}年` : v;
+}

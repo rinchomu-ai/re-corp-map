@@ -3,7 +3,7 @@
  * - 利用者の指摘で反映された情報（建物名・竣工年・会社）があれば出す
  * - 「この建物の情報を送る」：建物名・竣工年・会社を足して送れる（管理ページで反映すると、ここに出る）
  */
-import { useBuildingOverride } from "../data/overrides";
+import { formatCompletion, useBuildingOverride } from "../data/overrides";
 import { ReportIssue } from "./ReportIssue";
 
 export function NotTargetInfo({ cid }: { cid: string }) {
@@ -12,7 +12,7 @@ export function NotTargetInfo({ cid }: { cid: string }) {
   return (
     <span className="notice__extra">
       {ov?.name && <span className="notice__addr">建物名：{ov.name}（利用者の情報）</span>}
-      {ov?.completion_year && <span className="notice__addr">竣工：{ov.completion_year}</span>}
+      {ov?.completion_year && <span className="notice__addr">竣工：{formatCompletion(ov.completion_year)}</span>}
       {companies.map((c) => (
         <span key={c.id} className="notice__addr">
           {roleText(c.role)}：{c.after}

@@ -9,7 +9,7 @@ import { heightText, UNKNOWN } from "./info";
 import { useMeasuredHeight } from "../domain/plateau";
 import { HintFields, HintsSection, useHints } from "./Hints";
 import { useLocked } from "../plan/quota";
-import { useBuildingOverride } from "../data/overrides";
+import { formatCompletion, useBuildingOverride } from "../data/overrides";
 import { QuotaLock } from "../plan/QuotaUI";
 import { AddressText } from "./Address";
 import { PoiNote, useHintName, usePoiLabel } from "./PoiName";
@@ -54,7 +54,7 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
             {ov?.completion_year && (
               <>
                 <dt>竣工</dt>
-                <dd>{ov.completion_year}</dd>
+                <dd>{formatCompletion(ov.completion_year)}</dd>
               </>
             )}
             <dt>高さ</dt>

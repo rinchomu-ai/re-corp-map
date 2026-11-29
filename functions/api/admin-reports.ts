@@ -41,7 +41,12 @@ export function overrideRows(buildingKey: string, reportId: number, changes: Cha
     .filter((c) => c.include !== false)
     .filter((c) => ["name", "completion_year", "company", "height", "levels"].includes(c.field) && ["change", "add", "remove"].includes(c.action))
     // 竣工年・高さ・階数は数字だけ
-    .filter((c) => !["completion_year", "height", "levels"].includes(c.field) || c.action === "remove" || /^\d+$/.test(String(c.after ?? "").normalize("NFKC").trim()))
+    .filter((c) => {
+      if (c.action === "remove") return true;
+      const v = String(c.after ?? "").normalize("NFKC").trim();
+      if (c.field === "completion_year") return /^\d{4}(-\d{1,2})?$/.test(v);
+      return !["height", "levels"].includes(c.field) || /^\d+$/.test(v);
+    })
     .filter((c) => c.action === "remove" || clip(c.after))
     .map((c) => ({
       building_key: buildingKey.replace(/^osm:/, "").slice(0, 200),
