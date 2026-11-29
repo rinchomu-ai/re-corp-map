@@ -6,6 +6,7 @@
  *   （確認済みの赤とは別のオレンジで表示。運営会社の色分けには使わない）
  */
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
+import { applyOverrides, useBuildingOverride } from "../data/overrides";
 import { buildHintIndex, expandHintsIndex, hintRegion, isEstimatedItem, type HintBuilding, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
 
 import { useCompanyLabel } from "./CompanyNotes";
@@ -81,8 +82,10 @@ export function useHints(cid: string | null | undefined) {
   useEffect(() => {
     if (region) load(region);
   }, [region, load]);
-  if (!light) return null;
-  return (region && details.get(region)?.[key]) || light;
+  // 管理者が反映した修正（建物名・会社の変更・追加・削除）を重ねる
+  const ov = useBuildingOverride(key);
+  const base = light ? (region && details.get(region)?.[key]) || light : null;
+  return useMemo(() => (base && ov ? applyOverrides(base, ov) : base), [base, ov]);
 }
 
 export function HintsSection({ cid, compact = false }: { cid: string | null | undefined; compact?: boolean }) {

@@ -4,6 +4,9 @@
  */
 import { configured, currentUser, json, LIVE_STATUSES, stripe, subscriptionOf, type Ctx } from "./_lib";
 
+/** 初回の無料期間（日数） */
+export const TRIAL_DAYS = 30;
+
 export async function onRequestPost({ request, env }: Ctx) {
   if (!configured(env)) return json({ error: "支払いの設定がまだです" }, 503);
   const user = await currentUser(request, env);
@@ -21,6 +24,8 @@ export async function onRequestPost({ request, env }: Ctx) {
       client_reference_id: user.id,
       "metadata[user_id]": user.id,
       "subscription_data[metadata][user_id]": user.id,
+      // 初めて申し込む人は最初の1か月を無料にする（お試し期間。カードは登録してもらい、終わると自動で課金）
+      ...(current ? {} : { "subscription_data[trial_period_days]": String(TRIAL_DAYS) }),
       ...(customer ? { customer } : user.email ? { customer_email: user.email } : {}),
       locale: "ja",
       // Stripe が販売者になって各国の税を扱う仕組み（Managed Payments）は使わない。国内向けの月額プランなので自分で販売する

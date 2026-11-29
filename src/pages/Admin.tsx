@@ -6,6 +6,7 @@ import { Fragment, useEffect, useRef, useState } from "react";
 import { supabase, useAuth } from "../auth/auth";
 import { href } from "../router";
 import { monthKey } from "../plan/quota";
+import { ReportsPanel } from "./AdminReports";
 
 type Stat = { people: number; views: number };
 type Row = { guest: Stat; free: Stat; paid: Stat };
@@ -344,6 +345,7 @@ export function AdminPage() {
   const [memberId, setMemberId] = useState<string | null>(null);
   const [reload, setReload] = useState(0);
   const [openDay, setOpenDay] = useState<string | null>(null);
+  const [tab, setTab] = useState<"stats" | "reports">("stats");
 
   useEffect(() => {
     if (!auth.userId) return;
@@ -384,6 +386,18 @@ export function AdminPage() {
           </p>
         ) : (
           <>
+            <div className="admin__tabs" role="tablist">
+              <button role="tab" aria-selected={tab === "stats"} className={tab === "stats" ? "btn btn--primary" : "btn"} onClick={() => setTab("stats")}>
+                利用状況と会員
+              </button>
+              <button role="tab" aria-selected={tab === "reports"} className={tab === "reports" ? "btn btn--primary" : "btn"} onClick={() => setTab("reports")}>
+                指摘
+              </button>
+            </div>
+            {tab === "reports" ? (
+              <ReportsPanel />
+            ) : (
+            <>
             <label className="admin__month">
               集計する月{" "}
               <input type="month" value={month} max={monthKey()} onChange={(e) => e.target.value && setMonth(e.target.value)} />
@@ -535,6 +549,8 @@ export function AdminPage() {
                   </dd>
                 </dl>
               </>
+            )}
+            </>
             )}
           </>
         )}

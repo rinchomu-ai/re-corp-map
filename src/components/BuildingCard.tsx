@@ -12,6 +12,7 @@ import { ReportIssue } from "./ReportIssue";
 import { useMeasuredHeight } from "../domain/plateau";
 import { TriviaSection } from "./Trivia";
 import { useLocked } from "../plan/quota";
+import { useBuildingOverride } from "../data/overrides";
 import { QuotaLock } from "../plan/QuotaUI";
 
 interface Props {
@@ -41,7 +42,8 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
   const hasName = !!(b?.name ?? f.properties.name);
   const poi = usePoiLabel(f.properties.candidate_id, center?.[0], center?.[1], !hasName);
   const measured = useMeasuredHeight(f.properties.candidate_id);
-  const name = b?.name ?? f.properties.name ?? poi?.label ?? "名称未登録の建物";
+  const ov = useBuildingOverride(f.properties.candidate_id);
+  const name = ov?.name ?? b?.name ?? f.properties.name ?? poi?.label ?? "名称未登録の建物";
   const detailHref = b ? href.building(b.building_id) : href.candidate(fid);
   const others = nearby.filter((x) => x !== fid);
   // 会社の情報（確認済みの関係、または参考情報）がある建物だけ、無料の件数に数える
@@ -85,6 +87,12 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
             ))}
             <dt>所在地</dt>
             <dd>{b?.address ?? f.properties.address ?? (center ? <AddressText lng={center[0]} lat={center[1]} /> : UNKNOWN)}</dd>
+            {(ov?.completion_year || b?.completion_year) && (
+              <>
+                <dt>竣工</dt>
+                <dd>{ov?.completion_year ?? b?.completion_year}</dd>
+              </>
+            )}
             <dt>高さ</dt>
             <dd>
               {heightText(f.properties.height_m, f.properties.levels, measured)}
@@ -118,7 +126,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
         <a className="btn btn--primary" href={detailHref}>
           詳細を見る
         </a>
-        <ReportIssue buildingId={b?.building_id ?? f.properties.candidate_id ?? fid} buildingName={name} />
+        <ReportIssue buildingId={b?.building_id ?? f.properties.candidate_id ?? fid} buildingName={name} cid={f.properties.candidate_id} completionYear={ov?.completion_year ?? (b?.completion_year ? String(b.completion_year) : null)} />
       </div>
       {others.length > 0 && (
         <div className="nearby">

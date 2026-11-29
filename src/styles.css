@@ -1600,3 +1600,103 @@ a.iconbtn {
   padding-top: 16px;
   border-top: 1px solid var(--line);
 }
+
+/* 誤りの指摘（項目ごとの修正前→修正後） */
+.report__facts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+.report__facts li {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 6px 10px;
+}
+.report__facts li.is-on {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+.report__fact {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  cursor: pointer;
+}
+.report__label {
+  flex: none;
+  min-width: 5em;
+  color: var(--muted);
+  font-size: 13px;
+}
+.report__before {
+  word-break: break-all;
+}
+.report__edit,
+.report__add {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 6px;
+}
+.report__edit input[type="text"],
+.report__add input[type="text"] {
+  flex: 1;
+  min-width: 160px;
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font: inherit;
+}
+.report__add {
+  margin: 6px 0;
+}
+.report__change-before {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+.admin__tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.admin__report {
+  margin: 10px 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.admin__report input[type="text"] {
+  width: 100%;
+  min-width: 120px;
+  padding: 4px 6px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: inherit;
+}
+.report label.report__fact {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 8px;
+}
+.report label.report__fact input,
+.report .report__edit label input {
+  width: auto;
+  flex: none;
+}
+.report .report__edit label {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+}
+.card__actions {
+  flex-wrap: wrap;
+}
+.card__actions .report {
+  flex: 1 1 100%;
+}

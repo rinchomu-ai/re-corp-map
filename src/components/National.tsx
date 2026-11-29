@@ -9,6 +9,7 @@ import { heightText, UNKNOWN } from "./info";
 import { useMeasuredHeight } from "../domain/plateau";
 import { HintFields, HintsSection, useHints } from "./Hints";
 import { useLocked } from "../plan/quota";
+import { useBuildingOverride } from "../data/overrides";
 import { QuotaLock } from "../plan/QuotaUI";
 import { AddressText } from "./Address";
 import { PoiNote, useHintName, usePoiLabel } from "./PoiName";
@@ -20,7 +21,8 @@ const osmUrl = (cid: string) => `https://www.openstreetmap.org/${cid}`;
 export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuilding; onClose: () => void; hintsOn?: boolean }) {
   const hintName = useHintName(b.cid, b.lng, b.lat, !b.name);
   const poi = usePoiLabel(b.cid, b.lng, b.lat, !b.name && !hintName);
-  const name = b.name ?? hintName ?? poi?.label ?? "名称未登録の建物";
+  const ov = useBuildingOverride(b.cid);
+  const name = ov?.name ?? b.name ?? hintName ?? poi?.label ?? "名称未登録の建物";
   const measured = useMeasuredHeight(b.cid);
   // 公開資料から集めた会社の情報があれば「企業関係未確認」は出さない（情報がない建物だけに出す。「関係なし」とは区別）
   const hasInfo = !!useHints(b.cid)?.items.length;
@@ -49,6 +51,12 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
             <dd>
               <AddressText lng={b.lng} lat={b.lat} />
             </dd>
+            {ov?.completion_year && (
+              <>
+                <dt>竣工</dt>
+                <dd>{ov.completion_year}</dd>
+              </>
+            )}
             <dt>高さ</dt>
             <dd>
               {heightText(b.height, b.levels, measured)}
@@ -63,7 +71,7 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
         <a className="btn btn--primary" href={href.national(b.cid)}>
           詳細を見る
         </a>
-        <ReportIssue buildingId={b.cid} buildingName={name} />
+        <ReportIssue buildingId={b.cid} buildingName={name} cid={b.cid} completionYear={ov?.completion_year ?? null} />
       </div>
     </section>
   );

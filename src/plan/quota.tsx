@@ -102,6 +102,8 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
   const [limits, setLimits] = useState<FreeLimits>(DEFAULT_LIMITS);
   const [seen, setSeen] = useState<Set<string>>(new Set());
   const [ready, setReady] = useState(false);
+  // 未会員：同じ接続元（IPアドレス）からの上限に届いたか（サーバーが判定。別のブラウザで回避されないように）
+  const [ipBlocked, setIpBlocked] = useState(false);
   const member = !!auth.userId;
   const unlimited = !auth.configured || auth.paid;
 
@@ -163,6 +165,20 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
           writeGuest(month, next);
           const vid = visitorId();
           if (vid) void sb?.from("guest_views").insert({ visitor_id: vid, month, building_key: key }).then(() => {});
+          // 接続元ごとの上限もサーバーで確かめ、超えていたらこの建物も隠す
+          void fetch("/api/guest-view", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ key }) })
+            .then((r) => (r.ok ? r.json() : { allowed: true }))
+            .then((j: { allowed?: boolean }) => {
+              if (j.allowed !== false) return;
+              setIpBlocked(true);
+              setSeen((p2) => {
+                const n2 = new Set(p2);
+                n2.delete(key);
+                writeGuest(month, n2);
+                return n2;
+              });
+            })
+            .catch(() => {});
         }
         return next;
       });
@@ -179,14 +195,14 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
       limit,
       memberLimit: limits.member,
       used: Math.min(seen.size, limit),
-      remaining: Math.max(0, limit - seen.size),
+      remaining: ipBlocked && !auth.userId ? 0 : Math.max(0, limit - seen.size),
       ready,
-      canView: (key) => !ready || canView(seen, key, limit, false),
+      canView: (key) => !ready || (ipBlocked && !auth.userId ? seen.has(key) : canView(seen, key, limit, false)),
       hasSeen: (key) => seen.has(key),
       seenKeys: seenList,
       record,
     };
-  }, [unlimited, auth.configured, member, limit, limits.member, seen, seenList, ready, record]);
+  }, [unlimited, auth.configured, auth.userId, ipBlocked, member, limit, limits.member, seen, seenList, ready, record]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
 

@@ -5,6 +5,7 @@ import { useQuota } from "../plan/quota";
 import { PLAN_PRICE_TEXT } from "../plan/QuotaUI";
 import { fetchAdmin } from "./Admin";
 import { LegalLinks } from "./Legal";
+import { REWARD_COUNT } from "../components/ReportIssue";
 
 type Mode = "login" | "signup" | "reset";
 
@@ -22,6 +23,27 @@ export function AccountPage() {
   const { userId, paid, planLoaded, refreshPlan } = auth;
   // 管理者なら管理ページへのリンクを出す（判定はサーバー側）
   const [isAdmin, setIsAdmin] = useState(false);
+  // 今月送った指摘のうち採用された数（5件で翌月無料）
+  const [adopted, setAdopted] = useState<number | null>(null);
+  useEffect(() => {
+    const sb = supabase();
+    if (!sb || !userId) return setAdopted(null);
+    let alive = true;
+    const now = new Date(Date.now() + 9 * 3600_000);
+    const from = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1) - 9 * 3600_000).toISOString();
+    void sb
+      .from("building_reports")
+      .select("status")
+      .eq("user_id", userId)
+      .gte("created_at", from)
+      .then(({ data, error }) => {
+        if (!alive) return;
+        setAdopted(error ? null : ((data ?? []) as { status: string }[]).filter((x) => x.status === "applied" || x.status === "partial").length);
+      });
+    return () => {
+      alive = false;
+    };
+  }, [userId]);
   useEffect(() => {
     if (!userId) return setIsAdmin(false);
     let alive = true;
@@ -93,6 +115,14 @@ export function AccountPage() {
               <dd>{auth.email}</dd>
               <dt>プラン</dt>
               <dd>{auth.grantUntil && !auth.planStatus ? `有料プラン（無料で付与・${auth.grantUntil === "none" ? "期限なし" : `${auth.grantUntil}まで`}）` : auth.paid ? "有料プラン（契約中）" : auth.planStatus ? `無料（有料プランは${auth.planStatus === "canceled" ? "解約済み" : "停止中"}）` : "無料"}</dd>
+              {adopted !== null && (
+                <>
+                  <dt>今月採用された指摘</dt>
+                  <dd>
+                    {adopted} / {REWARD_COUNT}件（{REWARD_COUNT}件で翌月の有料プランが無料）
+                  </dd>
+                </>
+              )}
               {!quota.unlimited && quota.ready && (
                 <>
                   <dt>今月の利用</dt>
@@ -115,7 +145,7 @@ export function AccountPage() {
               ) : null}
               {!auth.paid && (
                 <button className="btn" onClick={async () => { const e = await openBilling("checkout"); setMsg(e ? { tone: "err", text: e } : null); }}>
-                  有料プランにする（{PLAN_PRICE_TEXT}・無制限）
+                  {auth.planStatus ? `有料プランにする（${PLAN_PRICE_TEXT}・無制限）` : `有料プランを試す（初回1か月無料・その後${PLAN_PRICE_TEXT}）`}
                 </button>
               )}
               {!auth.paid && (
