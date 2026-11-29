@@ -40,7 +40,8 @@ export function HintsProvider({ children }: { children: React.ReactNode }) {
         .then((ix) => setData(ix ? expandHintsIndex(ix) : null))
         .catch(() => setData(null));
     };
-    if ((window as { __rcmMapReady?: boolean }).__rcmMapReady) start();
+    // テスト（地図なし）ではすぐ読む
+    if ((window as { __rcmMapReady?: boolean }).__rcmMapReady || import.meta.env.MODE === "test") start();
     window.addEventListener("rcm:map-ready", start, { once: true });
     const timer = setTimeout(start, 8000);
     return () => {
