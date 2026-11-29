@@ -59,4 +59,8 @@ describe("会社をまとめる表（2026-11-30 利用者がまとめた一覧�
     expect(companyKey("医療法人社団慈恵会")).not.toBe(companyKey("社会福祉法人慈恵会"));
     expect(companyKey("東急不動産")).not.toBe(companyKey("東急電鉄"));
   });
+  it("REIT（投資法人）はスポンサーの会社に寄せない", () => {
+    expect(canonicalCompany("ヒューリックリート投資法人")).toBe("ヒューリックリート投資法人");
+    expect(canonicalCompany("野村不動産マスターファンド投資法人")).toBe("野村不動産マスターファンド投資法人");
+  });
 });

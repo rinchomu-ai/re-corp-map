@@ -3,6 +3,7 @@
  * - もと：data/company-merge/merged.json（1行が1社。同じ行に並んだ会社は、いちばん左の会社にまとめる）
  *   candidates.json を利用者が手でまとめ、残りを「明らかに同じもの」（自治体の部局・大学の学部・地名や店舗の違い・同じグループ・書き方違い）だけ足したもの（2026-11-30）
  * - 出力：{ まとめられる会社の鍵: 本体の会社名 }。鍵は companyName.ts の nameKey と同じ作り方
+ * - REIT（投資法人）はスポンサーの会社に寄せない（REITの絞り込み・スポンサー表示のため）
  * 使い方：npx tsx scripts/company-merge-build.ts
  */
 import { readFileSync, writeFileSync } from "node:fs";
@@ -18,6 +19,8 @@ for (const g of groups) {
   for (const name of g.slice(1)) {
     const k = nameKey(baseCanonical(name));
     if (!k || k === repKey) continue;
+    // REIT（投資法人）はスポンサーの会社に寄せない（REITの絞り込み・スポンサー表示から消えないように）
+    if (/投資法人/.test(name) && !/投資法人/.test(rep)) continue;
     map[k] = rep;
     n++;
   }
