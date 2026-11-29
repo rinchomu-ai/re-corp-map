@@ -18,7 +18,8 @@ let pmtilesRegistered = false;
 import type { CandidateCollection } from "../data/load";
 import { INITIAL_VIEW, isInJapan } from "../domain/area";
 import { LocateControl, PitchToggleControl } from "./viewControls";
-import { HINT_MATCH_COLOR, INFO_COLOR, SELECTED_COLOR } from "../domain/logic";
+import { HINT_MATCH_COLOR, INFO_COLOR, NAMED_COLOR, SELECTED_COLOR } from "../domain/logic";
+import { loadPoiRegion } from "../components/PoiName";
 import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
 import { DEFAULT_RENDER_HEIGHT_M } from "../components/info";
 import { loadExtraBuildingsIn, loadMeasuredHeightsIn, measuredHeightOf } from "../domain/plateau";
@@ -77,6 +78,8 @@ function nationalColor(defaultColor: string, nonTarget: string) {
     ["feature-state", "company"],
     ["boolean", ["feature-state", "info"], false],
     INFO_COLOR,
+    ["boolean", ["feature-state", "named"], false],
+    NAMED_COLOR,
     NATIONAL_TAPPABLE,
     defaultColor,
     nonTarget,
@@ -187,6 +190,8 @@ export function MapView(p: Props) {
   const onSelectRef = useRef(p.onSelect);
   onSelectRef.current = p.onSelect;
   const latest = useRef(p);
+  /** 建物名だけ判明している全国の建物（中の施設の名前がある cid）。色付けと「押せるか」に使う */
+  const namedCids = useRef(new Set<string>());
   latest.current = p;
   const locateRef = useRef<LocateControl | null>(null);
 
@@ -446,6 +451,15 @@ export function MapView(p: Props) {
             const key = `${y}_${x}`;
             if (nameRegions.has(key)) continue;
             nameRegions.add(key);
+            // 建物ごとの名前（中の施設の名前）がある建物に「建物名だけ判明」の色を付け、押せるようにする
+            void loadPoiRegion(key).then((m) => {
+              if (mapRef.current !== map || !map.getSource(SRC_NATIONAL)) return;
+              for (const cid of Object.keys(m)) {
+                if (namedCids.current.has(cid)) continue;
+                namedCids.current.add(cid);
+                map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { named: true });
+              }
+            });
             jobs.push(
               fetch(`${import.meta.env.BASE_URL}data/names/l/${key}.json`)
                 .then((r) => (r.ok ? (r.json() as Promise<[number, number, string, number][]>) : []))
@@ -520,7 +534,7 @@ export function MapView(p: Props) {
         height: typeof pr.height === "number" ? pr.height : null,
         levels: typeof pr.levels === "number" ? pr.levels : null,
       };
-      if (!latest.current.companyColorByCid?.has(String(pr.cid)) && !isTappableCandidate({ ...tags, height: tags.height ?? measuredHeightOf(String(pr.cid)) }))
+      if (!latest.current.companyColorByCid?.has(String(pr.cid)) && !namedCids.current.has(String(pr.cid)) && !isTappableCandidate({ ...tags, height: tags.height ?? measuredHeightOf(String(pr.cid)) }))
         return latest.current.onNotice?.(NOT_TARGET_MSG, at, { height: tags.height, levels: tags.levels, cid: String(pr.cid) });
       latest.current.onNationalSelect?.({ cid: String(pr.cid), ...tags, lng: at.lng, lat: at.lat });
     };

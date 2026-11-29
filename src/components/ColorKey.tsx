@@ -10,6 +10,7 @@ import {
   FILTER_HIGHLIGHT_COLOR,
   HINT_MATCH_COLOR,
   INFO_COLOR,
+  NAMED_COLOR,
   NEUTRAL_VERIFIED_COLOR,
   NON_TARGET_COLOR,
   SELECTED_COLOR,
@@ -121,6 +122,10 @@ export function ColorKey({ mode, colorByGc, hintsActive }: { mode: MapMode["kind
                       施工・管理会社などだけ判明
                     </li>
                   )}
+                  <li>
+                    <Swatch color={NAMED_COLOR} />
+                    建物名だけ判明（押して会社などの情報を送れます）
+                  </li>
                   <li>
                     <Swatch color={UNVERIFIED_COLOR} />
                     会社の情報なし

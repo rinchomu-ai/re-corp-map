@@ -7,7 +7,8 @@ import { hintRegion } from "../domain/hints";
 import { poiLabel, type Poi, type PoiLabel } from "../domain/poiNames";
 
 const cache = new Map<string, Promise<Record<string, Poi[]>>>();
-function loadRegion(region: string) {
+/** 地域（0.25度格子）の「建物ごとの名前」（cid → 中の施設の名前）。地図の色付けでも使う */
+export function loadPoiRegion(region: string) {
   let p = cache.get(region);
   if (!p) {
     p = fetch(`${import.meta.env.BASE_URL}data/names/r/${region}.json`)
@@ -26,7 +27,7 @@ export function usePoiLabel(cid: string | null | undefined, lng: number | null |
   useEffect(() => {
     if (!enabled || !key || !region) return;
     let alive = true;
-    loadRegion(region).then((m) => alive && setState({ key, label: poiLabel(m[key]) }));
+    loadPoiRegion(region).then((m) => alive && setState({ key, label: poiLabel(m[key]) }));
     return () => {
       alive = false;
     };
