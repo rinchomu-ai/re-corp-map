@@ -34,8 +34,10 @@ export interface AuthState {
   userId: string | null;
   /** 契約の状態を読み直す */
   refreshPlan: () => void;
+  /** 管理者が無料で付けた有料プランの期限（YYYY-MM-DD）。期限なしは "none"、付けていなければ null */
+  grantUntil: string | null;
 }
-const Ctx = createContext<AuthState>({ configured: false, loading: false, email: null, paid: false, planStatus: null, planLoaded: true, userId: null, refreshPlan: () => {} });
+const Ctx = createContext<AuthState>({ configured: false, loading: false, email: null, paid: false, planStatus: null, planLoaded: true, userId: null, refreshPlan: () => {}, grantUntil: null });
 export const useAuth = () => useContext(Ctx);
 
 export function AuthProvider({ children }: { children: React.ReactNode }) {
@@ -54,20 +56,25 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [planStatus, setPlanStatus] = useState<string | null>(null);
   const [planFor, setPlanFor] = useState<string | null>(null);
   const [planNonce, setPlanNonce] = useState(0);
+  const [grant, setGrant] = useState<{ until: string | null } | null>(null);
   const userId = session?.user.id ?? null;
   useEffect(() => {
     const sb = supabase();
-    if (!sb || !userId) return setPlanStatus(null);
+    if (!sb || !userId) {
+      setGrant(null);
+      return setPlanStatus(null);
+    }
     let alive = true;
-    sb.from("subscriptions")
-      .select("status")
-      .eq("user_id", userId)
-      .maybeSingle()
-      .then(({ data }) => {
-        if (!alive) return;
-        setPlanStatus((data as { status?: string } | null)?.status ?? null);
-        setPlanFor(userId);
-      });
+    void Promise.all([
+      sb.from("subscriptions").select("status").eq("user_id", userId).maybeSingle(),
+      // 管理者が無料で付けた有料プラン（表がまだなければ付与なし）
+      sb.from("plan_grants").select("until").eq("user_id", userId).maybeSingle(),
+    ]).then(([s, g]) => {
+      if (!alive) return;
+      setPlanStatus((s.data as { status?: string } | null)?.status ?? null);
+      setGrant(g.error || !g.data ? null : { until: (g.data as { until: string | null }).until ?? null });
+      setPlanFor(userId);
+    });
     return () => {
       alive = false;
     };
@@ -77,15 +84,21 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       configured: AUTH_CONFIGURED,
       loading,
       email: session?.user.email ?? null,
-      paid: isPaidStatus(planStatus),
+      paid: isPaidStatus(planStatus) || (!!grant && grantActive(grant.until)),
       planStatus,
       planLoaded: !userId || planFor === userId,
       userId,
       refreshPlan: () => setPlanNonce((n) => n + 1),
+      grantUntil: grant && grantActive(grant.until) ? (grant.until ?? "none") : null,
     }),
-    [loading, session, planStatus, planFor, userId],
+    [loading, session, planStatus, planFor, userId, grant],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
+}
+
+/** 無料で付けた有料プランが今日有効か（until は日本時間の日付。null は期限なし） */
+export function grantActive(until: string | null, now = Date.now()): boolean {
+  return until === null || until >= new Date(now + 9 * 3600_000).toISOString().slice(0, 10);
 }
 
 /** 有料として扱う契約の状態（Stripe の active・trialing） */

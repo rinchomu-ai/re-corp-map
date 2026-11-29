@@ -6,13 +6,12 @@
  * 数えるもの：建物の会社の情報を開いた件数（同じ建物は月に1件）。未会員は端末ごと、会員はアカウントごと。
  * 有料・無料の区別は今の契約状態で行う（過去の月も今の状態で分ける）
  */
-import { currentUser, json, type Ctx, type Env } from "./_lib";
+import { grantActive, json, requireAdmin, sbHeaders, type Ctx, type Env } from "./_lib";
 
 type View = { kind: "member" | "guest"; who: string; day: string; n: number };
 type Kind = "guest" | "free" | "paid";
 
 const monthKeyJst = (now = Date.now()) => new Date(now + 9 * 3600_000).toISOString().slice(0, 7);
-const sbHeaders = (env: Env) => ({ apikey: env.SUPABASE_SERVICE_ROLE_KEY!, authorization: `Bearer ${env.SUPABASE_SERVICE_ROLE_KEY}` });
 
 /** Supabase の表を全部読む（1回1000行ずつ） */
 async function fetchAll<T>(env: Env, path: string): Promise<T[]> {
@@ -28,12 +27,13 @@ async function fetchAll<T>(env: Env, path: string): Promise<T[]> {
 
 /** 登録している会員の一覧（Supabase Auth の管理用 API） */
 async function listUsers(env: Env) {
-  const out: { id: string; email: string | null; created_at: string; last_sign_in_at: string | null }[] = [];
+  const out: { id: string; email: string | null; created_at: string; last_sign_in_at: string | null; email_confirmed_at: string | null; banned_until: string | null }[] = [];
   for (let page = 1; ; page++) {
     const r = await fetch(`${env.SUPABASE_URL}/auth/v1/admin/users?page=${page}&per_page=1000`, { headers: sbHeaders(env) });
     if (!r.ok) throw new Error(`Supabase Auth ${r.status} ${await r.text()}`);
     const users = ((await r.json()) as { users?: any[] }).users ?? [];
-    for (const u of users) out.push({ id: u.id, email: u.email ?? null, created_at: u.created_at, last_sign_in_at: u.last_sign_in_at ?? null });
+    for (const u of users)
+      out.push({ id: u.id, email: u.email ?? null, created_at: u.created_at, last_sign_in_at: u.last_sign_in_at ?? null, email_confirmed_at: u.email_confirmed_at ?? null, banned_until: u.banned_until ?? null });
     if (users.length < 1000) return out;
   }
 }
@@ -59,24 +59,24 @@ export function summarize(views: View[], kindOf: (v: View) => Kind, keyOf: (day:
 }
 
 export async function onRequestGet({ request, env }: Ctx) {
-  if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) return json({ error: "設定がまだです" }, 503);
-  const user = await currentUser(request, env);
-  if (!user) return json({ error: "ログインしてください" }, 401);
-  const admins = (env.ADMIN_EMAILS ?? "").split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
-  if (!user.email || !admins.includes(user.email.toLowerCase())) return json({ error: "管理者ではありません" }, 403);
+  const admin = await requireAdmin(request, env);
+  if (admin instanceof Response) return admin;
   const url = new URL(request.url);
   if (url.searchParams.has("check")) return json({ admin: true });
   const qm = url.searchParams.get("month") ?? "";
   const month = /^\d{4}-\d{2}$/.test(qm) ? qm : monthKeyJst();
 
   try {
-    const [views, subs, users] = await Promise.all([
+    const [views, subs, users, grants] = await Promise.all([
       fetchAll<View>(env, "admin_daily_views?select=kind,who,day,n"),
       fetchAll<{ user_id: string; status: string }>(env, "subscriptions?select=user_id,status"),
       listUsers(env),
+      // 無料で付けた有料プラン（表がまだなければ空として続ける）
+      fetchAll<{ user_id: string; until: string | null }>(env, "plan_grants?select=user_id,until").catch(() => []),
     ]);
     const statusOf = new Map(subs.map((s) => [s.user_id, s.status]));
-    const isPaid = (id: string) => ["active", "trialing"].includes(statusOf.get(id) ?? "");
+    const grantOf = new Map(grants.map((g) => [g.user_id, g.until]));
+    const isPaid = (id: string) => ["active", "trialing"].includes(statusOf.get(id) ?? "") || grantActive(grantOf.get(id));
     const kindOf = (v: View): Kind => (v.kind === "guest" ? "guest" : isPaid(v.who) ? "paid" : "free");
 
     // 日ごと（選んだ月の1日〜末日）
@@ -106,7 +106,11 @@ export async function onRequestGet({ request, env }: Ctx) {
     }
     const accounts = users
       .map((u) => ({
+        id: u.id,
         email: u.email,
+        email_confirmed: !!u.email_confirmed_at,
+        banned: !!u.banned_until && Date.parse(u.banned_until) > Date.now(),
+        grant: grantOf.has(u.id) ? { until: grantOf.get(u.id) ?? null, active: grantActive(grantOf.get(u.id)) } : null,
         plan: isPaid(u.id) ? "paid" : "free",
         status: statusOf.get(u.id) ?? null,
         month_views: monthViews.get(u.id) ?? 0,

@@ -1504,3 +1504,68 @@ a.iconbtn {
 .admin-table--left th {
   text-align: left;
 }
+.admin__toolbar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.admin__toolbar input,
+.admin__action-row input {
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font: inherit;
+}
+.admin__toolbar input {
+  flex: 1;
+  min-width: 200px;
+}
+.admin__member {
+  margin: 8px 0 20px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.admin__member-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.admin__member-head h2 {
+  margin: 0;
+  font-size: 17px;
+  word-break: break-all;
+}
+.admin__actions {
+  display: grid;
+  gap: 10px;
+}
+.admin__action-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.admin__scroll--short {
+  max-height: 320px;
+  overflow-y: auto;
+}
+.admin__row.is-on td {
+  background: var(--primary-soft);
+}
+.linkbtn {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--primary);
+  font: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+.btn--danger {
+  color: var(--danger);
+  border-color: var(--danger);
+}

@@ -91,7 +91,7 @@ export function AccountPage() {
               <dt>メールアドレス</dt>
               <dd>{auth.email}</dd>
               <dt>プラン</dt>
-              <dd>{auth.paid ? "有料プラン（契約中）" : auth.planStatus ? `無料（有料プランは${auth.planStatus === "canceled" ? "解約済み" : "停止中"}）` : "無料"}</dd>
+              <dd>{auth.grantUntil && !auth.planStatus ? `有料プラン（無料で付与・${auth.grantUntil === "none" ? "期限なし" : `${auth.grantUntil}まで`}）` : auth.paid ? "有料プラン（契約中）" : auth.planStatus ? `無料（有料プランは${auth.planStatus === "canceled" ? "解約済み" : "停止中"}）` : "無料"}</dd>
               {!quota.unlimited && quota.ready && (
                 <>
                   <dt>今月の利用</dt>
@@ -107,7 +107,7 @@ export function AccountPage() {
               </p>
             )}
             <div className="account__billing">
-              {auth.paid || auth.planStatus ? (
+              {auth.planStatus ? (
                 <button className="btn" onClick={async () => { const e = await openBilling("portal"); setMsg(e ? { tone: "err", text: e } : null); }}>
                   支払いの管理（カードの変更・解約）
                 </button>

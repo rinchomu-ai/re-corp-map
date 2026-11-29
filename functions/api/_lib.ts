@@ -37,10 +37,10 @@ export async function currentUser(req: Request, env: Env): Promise<{ id: string;
 /** Stripe の API の版を固定する（アカウント側の既定の版が変わっても返り値の形が変わらないように） */
 export const STRIPE_API_VERSION = "2025-03-31.basil";
 
-/** Stripe の API（SDK を使わず form 形式で呼ぶ）。params なしは読み出し（GET） */
-export async function stripe(env: Env, path: string, params?: Record<string, string>): Promise<any> {
+/** Stripe の API（SDK を使わず form 形式で呼ぶ）。params なしは読み出し（GET）。method で DELETE も使える */
+export async function stripe(env: Env, path: string, params?: Record<string, string>, method?: "DELETE"): Promise<any> {
   const r = await fetch(`https://api.stripe.com/v1/${path}`, {
-    method: params ? "POST" : "GET",
+    method: method ?? (params ? "POST" : "GET"),
     headers: {
       authorization: `Bearer ${env.STRIPE_SECRET_KEY}`,
       "stripe-version": STRIPE_API_VERSION,
@@ -103,3 +103,23 @@ export function subscriptionRow(sub: any): Record<string, unknown> | null {
 }
 
 export const configured = (env: Env) => !!(env.STRIPE_SECRET_KEY && env.STRIPE_PRICE_ID && env.SUPABASE_URL && env.SUPABASE_ANON_KEY && env.SUPABASE_SERVICE_ROLE_KEY);
+
+/** サーバー側（service_role キー）で Supabase を呼ぶときのヘッダー */
+export const sbHeaders = (env: Env) => ({ apikey: env.SUPABASE_SERVICE_ROLE_KEY!, authorization: `Bearer ${env.SUPABASE_SERVICE_ROLE_KEY}` });
+
+/** 管理者（Cloudflare の ADMIN_EMAILS にメールがある会員）か確かめる。管理者でなければ返すべき応答を返す */
+export async function requireAdmin(request: Request, env: Env): Promise<{ id: string; email: string } | Response> {
+  if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) return json({ error: "設定がまだです" }, 503);
+  const user = await currentUser(request, env);
+  if (!user) return json({ error: "ログインしてください" }, 401);
+  const admins = (env.ADMIN_EMAILS ?? "").split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
+  if (!user.email || !admins.includes(user.email.toLowerCase())) return json({ error: "管理者ではありません" }, 403);
+  return { id: user.id, email: user.email };
+}
+
+/** 無料で付けた有料プランが今日有効か（until は日本時間の日付。null は期限なし） */
+export function grantActive(until: string | null | undefined, now = Date.now()): boolean {
+  if (until === undefined) return false;
+  if (until === null) return true;
+  return until >= new Date(now + 9 * 3600_000).toISOString().slice(0, 10);
+}
