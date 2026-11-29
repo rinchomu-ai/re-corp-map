@@ -74,6 +74,21 @@ const [pi, pn] = partArg.split("/").map(Number);
 cities = cities.filter((_, i) => i % pn === pi - 1);
 console.error(`当たり済みの物件 ${done.size}件／市区町村 ${cities.length}（${partArg}）`);
 
+// サイトの一覧は、郡の町村を「神奈川県高座郡寒川町」のように郡名付きで持つ（郡名なしの URL は一覧の先頭に転送される）。
+// 県のページ（/list/<都道府県>）の一覧から、郡名付きの名前を引く（2026-11-29：これまで郡の町村は0件になっていた）
+const prefLinks = new Map<string, string[]>();
+async function siteName(city: string, pref: string): Promise<string> {
+  if (!prefLinks.has(pref)) {
+    let html = "";
+    try { html = await get(`https://t23m-navi.jp/list/${encodeURIComponent(pref)}`); } catch { /* */ }
+    prefLinks.set(pref, [...new Set([...html.matchAll(/href="(?:https:\/\/t23m-navi\.jp)?\/list\/([^"?#]+)"/g)].map((m) => { try { return decodeURIComponent(m[1]); } catch { return ""; } }))]);
+  }
+  const links = prefLinks.get(pref)!;
+  if (links.includes(city)) return city;
+  const rest = city.slice(pref.length);
+  return links.find((x) => x.startsWith(pref) && /郡/.test(x) && x.endsWith(rest) && x.slice(pref.length).replace(/^[^郡]+郡/, "") === rest) ?? city;
+}
+
 const tiles = await TileLocator.open(join(ROOT, "../re-corp-map-work/out/japan-buildings.pmtiles"));
 const STATUS = join(outDir, `status-${pi}.json`);
 let tot = { cities: 0, items: 0, inShape: 0, buildings: 0, relations: 0 };
@@ -85,9 +100,10 @@ for (const city of cities) {
   if (!pref) continue;
   // 1. 市区町村まるごとの一覧（/list/<市区町村>?page=N、30件ずつ）。町ごとに引くより漏れが少なく、3〜4階建てしかない町も入る
   const items = new Map<string, { id: string; name: string; addr: string }>();
+  const listName = await siteName(city, pref);
   for (let p = 1; p <= 1000; p++) {
     let html = "";
-    try { html = await get(`https://t23m-navi.jp/list/${encodeURIComponent(city)}${p > 1 ? `?page=${p}` : ""}`); } catch { break; }
+    try { html = await get(`https://t23m-navi.jp/list/${encodeURIComponent(listName)}${p > 1 ? `?page=${p}` : ""}`); } catch { break; }
     const re = /<h4 class="apartment-name"><a href="\/indexes\/d\/(\d+)">([^<]+)<\/a>[\s\S]*?<p class="apartment-address">([^<]+)<\/p>/g;
     let m, n = 0;
     while ((m = re.exec(html))) { n++; items.set(m[1], { id: m[1], name: m[2].trim(), addr: m[3].trim() }); }
