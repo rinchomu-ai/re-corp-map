@@ -58,7 +58,7 @@ function writeGuest(month: string, seen: Set<string>) {
 }
 
 /** この端末の番号（未会員の閲覧を端末ごとに数えるため。名前やメールとは結び付かない） */
-function visitorId(): string {
+export function visitorId(): string {
   try {
     let id = localStorage.getItem("rcm-visitor");
     if (!id) {

@@ -7,7 +7,7 @@
  */
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { applyOverrides, useBuildingOverride } from "../data/overrides";
-import { buildHintIndex, expandHintsIndex, hintRegion, isEstimatedItem, type HintBuilding, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
+import { buildHintIndex, expandHintsIndex, hintRegion, isEstimatedItem, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
 
 import { useCompanyLabel } from "./CompanyNotes";
 import { findSponsor, isPublishableSponsor, leadShareholders, reitNames, sortedShareholders, totalPct, type ReitSponsor, type ReitSponsorsFile } from "../domain/reitSponsors";
@@ -85,8 +85,22 @@ export function useHints(cid: string | null | undefined) {
   // 管理者が反映した修正（建物名・会社の変更・追加・削除）を重ねる
   const ov = useBuildingOverride(key);
   const base = light ? (region && details.get(region)?.[key]) || light : null;
-  return useMemo(() => (base && ov ? applyOverrides(base, ov) : base), [base, ov]);
+  return useMemo(() => {
+    if (!base) return base;
+    const b = tenantsApart(base);
+    return ov ? applyOverrides(b, ov) : b;
+  }, [base, ov]);
 }
+
+/**
+ * 東京都の地球温暖化対策計画書で「特定テナント等事業者（事業所＝テナント区画）」とされた会社は、ビルの運営ではなく入居しているテナント。
+ * 「運営」から外して「入居（テナント）」に分ける（全建物にあてはめる。2026-11-29 の指摘の傾向から）。建物カードには出さず、詳細ページで見られる
+ */
+export function tenantsApart(b: HintBuilding): HintBuilding {
+  if (!b.items.some((i) => isTenantItem(i))) return b;
+  return { ...b, items: b.items.map((i) => (isTenantItem(i) ? { ...i, role: "tenant", role_label: "入居（テナント）" } : i)) };
+}
+export const isTenantItem = (i: HintItem) => i.role === "operator" && (i.flags ?? []).some((f) => f.includes("特定テナント等事業者"));
 
 export function HintsSection({ cid, compact = false }: { cid: string | null | undefined; compact?: boolean }) {
   const h = useHints(cid);
@@ -241,11 +255,12 @@ const FIELD_ROLES: { role: string; label: string }[] = [
 export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: string | null | undefined; skipRoles?: string[]; reitsAlso?: string[] }) {
   const h = useHints(cid);
   const label = useCompanyLabel();
+  const [openRoles, setOpenRoles] = useState<Set<string>>(new Set());
   if (!h) return reitsAlso.length ? <ReitSponsors reits={reitNames(reitsAlso)} compact /> : null;
   const rows = FIELD_ROLES.filter((r) => !skipRoles.includes(r.role))
     .map((r) => {
       const its = h.items.filter((i) => i.role === r.role);
-      const names = [...new Set(its.map((i) => i.company))];
+      const names = rankCompanies(its);
       // 同じ会社が推定と資料の両方にあれば、資料のほう（印なし）を優先
       const est = new Set(names.filter((n) => its.filter((i) => i.company === n).every((i) => i.estimated || isEstimatedItem(i))));
       return { ...r, names, est };
@@ -267,13 +282,30 @@ export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: strin
           <div key={r.role} style={{ display: "contents" }}>
             <dt>{r.label}</dt>
             <dd>
-              {r.names.map((n, k) => (
+              {(openRoles.has(r.role) ? r.names : r.names.slice(0, 1)).map((n, k) => (
                 <span key={n}>
                   {k > 0 && "、"}
                   {label(n)}
                   {r.est.has(n) && <span className="tag-unverified" title="位置や名前から推した情報です。間違いは指摘できます">推定</span>}
                 </span>
               ))}
+              {r.names.length > 1 && (
+                <button
+                  type="button"
+                  className="linkbtn hintfields__more"
+                  aria-expanded={openRoles.has(r.role)}
+                  onClick={() =>
+                    setOpenRoles((s) => {
+                      const n = new Set(s);
+                      if (n.has(r.role)) n.delete(r.role);
+                      else n.add(r.role);
+                      return n;
+                    })
+                  }
+                >
+                  {openRoles.has(r.role) ? "閉じる" : `ほか${r.names.length - 1}社`}
+                </button>
+              )}
             </dd>
           </div>
         ))}
@@ -292,4 +324,30 @@ export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: strin
       {rows.some((r) => r.est.size) && <p className="hints__note">「推定」は、位置や名前から推した情報です。間違いは建物ごとに指摘できます。</p>}
     </div>
   );
+}
+
+/** 情報源の確かさ（小さいほど確か）。利用者の指摘で直したものを最優先 */
+const SOURCE_RANK: Record<string, number> = { official_site: 1, wikidata: 2, jawiki: 3, research: 4, houjin: 5, osm: 6, brand: 7 };
+/** 会社名の書き方違いをそろえる（同じ会社を1社にまとめるため） */
+export function companyKey(name: string): string {
+  return name
+    .normalize("NFKC")
+    .replace(/株式会社|有限会社|合同会社|（株）|\(株\)/g, "")
+    .replace(/^JR/i, "ジェイアール")
+    .replace(/\s/g, "")
+    .toLowerCase();
+}
+/** 役割の中の会社を確かな順に並べ、書き方違いの同じ会社をまとめる（先に出た書き方を使う） */
+export function rankCompanies(items: HintItem[]): string[] {
+  const score = (i: HintItem) => (i.flags?.includes("利用者の指摘で修正") ? 0 : 10) + (i.estimated || isEstimatedItem(i) ? 20 : 0) + (SOURCE_RANK[i.source ?? ""] ?? 8);
+  const sorted = items.map((i, n) => ({ i, n, s: score(i) })).sort((a, b) => a.s - b.s || a.n - b.n);
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const { i } of sorted) {
+    const k = companyKey(i.company);
+    if (seen.has(k)) continue;
+    seen.add(k);
+    out.push(i.company);
+  }
+  return out;
 }

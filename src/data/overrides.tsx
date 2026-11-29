@@ -10,15 +10,19 @@ import type { HintBuilding, HintItem } from "../domain/hints";
 export interface OverrideRow {
   id: number;
   building_key: string;
-  field: "name" | "completion_year" | "company";
+  field: "name" | "completion_year" | "company" | "height" | "levels";
   role: string | null;
   action: "change" | "add" | "remove";
   before: string | null;
   after: string | null;
+  /** 会社が関わる階（例：22階以上）。あれば会社名のあとに出す */
+  floors?: string | null;
 }
 export interface BuildingOverride {
   name?: string;
   completion_year?: string;
+  height?: string;
+  levels?: string;
   companies: OverrideRow[];
 }
 
@@ -43,6 +47,8 @@ export function groupOverrides(rows: OverrideRow[]): Map<string, BuildingOverrid
     if (!o) m.set(key, (o = { companies: [] }));
     if (r.field === "name" && r.after) o.name = r.after;
     else if (r.field === "completion_year" && r.after) o.completion_year = r.after;
+    else if (r.field === "height" && r.after) o.height = r.after;
+    else if (r.field === "levels" && r.after) o.levels = r.after;
     else if (r.field === "company") o.companies.push(r);
   }
   return m;
@@ -53,14 +59,16 @@ export function applyCompanyOverrides(items: HintItem[], ops: OverrideRow[]): Hi
   let out = [...items];
   for (const op of ops) {
     const same = (i: HintItem) => i.role === op.role && i.company === op.before;
+    // 階があれば会社名のあとに付ける（例：アスコットジャパン（22階以上））
+    const shown = op.after ? (op.floors ? `${op.after}（${op.floors}）` : op.after) : null;
     if (op.action === "remove") out = out.filter((i) => !same(i));
-    else if (op.action === "change" && out.some(same)) out = out.map((i) => (same(i) ? { ...i, company: op.after ?? i.company, estimated: false } : i));
-    else if (op.after && !out.some((i) => i.role === op.role && i.company === op.after))
+    else if (op.action === "change" && out.some(same)) out = out.map((i) => (same(i) ? { ...i, company: shown ?? i.company, estimated: false, flags: ["利用者の指摘で修正"] } : i));
+    else if (shown && !out.some((i) => i.role === op.role && i.company === shown))
       out.push({
         key: `override:${op.id}`,
         role: op.role ?? "other",
         role_label: roleLabel(op.role),
-        company: op.after,
+        company: shown,
         company_wikidata: "",
         valid_from: null,
         valid_to: null,
@@ -86,7 +94,7 @@ export function OverridesProvider({ children }: { children: React.ReactNode }) {
     let alive = true;
     void sb
       .from("building_overrides")
-      .select("id,building_key,field,role,action,before,after")
+      .select("id,building_key,field,role,action,before,after,floors")
       .order("id")
       .limit(10000)
       .then(({ data }) => alive && data && setMap(groupOverrides(data as OverrideRow[])));

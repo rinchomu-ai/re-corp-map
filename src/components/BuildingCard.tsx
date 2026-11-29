@@ -95,8 +95,17 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
             )}
             <dt>高さ</dt>
             <dd>
-              {heightText(f.properties.height_m, f.properties.levels, measured)}
-              {(f.properties.height_m !== null || measured !== null) && f.properties.levels !== null && `（${f.properties.levels}階）`}
+              {ov?.height || ov?.levels ? (
+                <>
+                  {ov?.height ? `${ov.height} m` : heightText(f.properties.height_m, null, measured)}
+                  {(ov?.levels ?? f.properties.levels) !== null && `（${ov?.levels ?? f.properties.levels}階）`}
+                </>
+              ) : (
+                <>
+                  {heightText(f.properties.height_m, f.properties.levels, measured)}
+                  {(f.properties.height_m !== null || measured !== null) && f.properties.levels !== null && `（${f.properties.levels}階）`}
+                </>
+              )}
             </dd>
             {checked && (
               <>
@@ -126,7 +135,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
         <a className="btn btn--primary" href={detailHref}>
           詳細を見る
         </a>
-        <ReportIssue buildingId={b?.building_id ?? f.properties.candidate_id ?? fid} buildingName={name} cid={f.properties.candidate_id} completionYear={ov?.completion_year ?? (b?.completion_year ? String(b.completion_year) : null)} />
+        <ReportIssue buildingId={b?.building_id ?? f.properties.candidate_id ?? fid} buildingName={name} cid={f.properties.candidate_id} completionYear={ov?.completion_year ?? (b?.completion_year ? String(b.completion_year) : null)} height={ov?.height ?? (f.properties.height_m ?? measured)?.toString() ?? null} levels={ov?.levels ?? f.properties.levels?.toString() ?? null} />
       </div>
       {others.length > 0 && (
         <div className="nearby">

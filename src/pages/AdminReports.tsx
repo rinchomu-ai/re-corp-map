@@ -7,12 +7,13 @@ import { supabase } from "../auth/auth";
 import { href } from "../router";
 
 interface Change {
-  field: "name" | "completion_year" | "company";
+  field: "name" | "completion_year" | "company" | "height" | "levels";
   role?: string | null;
   role_label?: string | null;
   action: "change" | "add" | "remove";
   before?: string | null;
   after?: string | null;
+  floors?: string | null;
   include?: boolean;
 }
 interface Report {
@@ -28,10 +29,12 @@ interface Report {
   admin_note: string | null;
   email: string | null;
   user_id: string | null;
+  visitor_id: string | null;
 }
 
 const STATUS_LABEL: Record<Report["status"], string> = { new: "新着", hold: "保留", applied: "反映済み", partial: "一部反映", discarded: "破棄" };
-const FIELD_LABEL = (c: Change) => (c.field === "name" ? "建物名" : c.field === "completion_year" ? "竣工年" : `${c.role_label ?? c.role ?? ""}（会社）`);
+const FIELD_LABEL = (c: Change) =>
+  c.field === "name" ? "建物名" : c.field === "completion_year" ? "竣工年" : c.field === "height" ? "高さ（m）" : c.field === "levels" ? "階数" : `${c.role_label ?? c.role ?? ""}（会社）${c.floors ? `・${c.floors}` : ""}`;
 const ACTION_LABEL = { change: "変更", add: "追加", remove: "削除" } as const;
 
 async function api(path: string, init: RequestInit = {}) {
@@ -92,6 +95,7 @@ function ReportCard({ r, onDone }: { r: Report; onDone: () => void }) {
       </div>
       <p className="muted small">
         {new Date(r.created_at).toLocaleString("ja-JP")}・{r.email ?? (r.user_id ? "（削除済みの会員）" : "未会員")}
+        {r.visitor_id && <>・端末 {r.visitor_id.slice(0, 8)}</>}
       </p>
       {rows.length > 0 ? (
         <div className="admin__scroll">

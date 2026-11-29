@@ -59,8 +59,8 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
             )}
             <dt>高さ</dt>
             <dd>
-              {heightText(b.height, b.levels, measured)}
-              {(b.height !== null || measured !== null) && b.levels !== null && `（${b.levels}階）`}
+              {ov?.height ? `${ov.height} m` : heightText(b.height, ov?.levels ? null : b.levels, measured)}
+              {(ov?.levels ?? b.levels) !== null && (ov?.height || ov?.levels || b.height !== null || measured !== null) && `（${ov?.levels ?? b.levels}階）`}
             </dd>
           </dl>
         </div>
@@ -71,7 +71,7 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
         <a className="btn btn--primary" href={href.national(b.cid)}>
           詳細を見る
         </a>
-        <ReportIssue buildingId={b.cid} buildingName={name} cid={b.cid} completionYear={ov?.completion_year ?? null} />
+        <ReportIssue buildingId={b.cid} buildingName={name} cid={b.cid} completionYear={ov?.completion_year ?? null} height={ov?.height ?? (b.height ?? measured)?.toString() ?? null} levels={ov?.levels ?? b.levels?.toString() ?? null} />
       </div>
     </section>
   );

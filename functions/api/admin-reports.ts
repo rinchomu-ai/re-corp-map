@@ -16,12 +16,13 @@ export const REWARD_COUNT = 5;
 export const MONTH_PRICE_JPY = 980;
 
 export interface Change {
-  field: "name" | "completion_year" | "company";
+  field: "name" | "completion_year" | "company" | "height" | "levels";
   role?: string | null;
   role_label?: string | null;
   action: "change" | "add" | "remove";
   before?: string | null;
   after?: string | null;
+  floors?: string | null;
   include?: boolean;
 }
 
@@ -38,7 +39,9 @@ const clip = (s: unknown, n = 200) => (s === null || s === undefined ? null : St
 export function overrideRows(buildingKey: string, reportId: number, changes: Change[]) {
   return changes
     .filter((c) => c.include !== false)
-    .filter((c) => ["name", "completion_year", "company"].includes(c.field) && ["change", "add", "remove"].includes(c.action))
+    .filter((c) => ["name", "completion_year", "company", "height", "levels"].includes(c.field) && ["change", "add", "remove"].includes(c.action))
+    // 竣工年・高さ・階数は数字だけ
+    .filter((c) => !["completion_year", "height", "levels"].includes(c.field) || c.action === "remove" || /^\d+$/.test(String(c.after ?? "").normalize("NFKC").trim()))
     .filter((c) => c.action === "remove" || clip(c.after))
     .map((c) => ({
       building_key: buildingKey.replace(/^osm:/, "").slice(0, 200),
@@ -46,7 +49,8 @@ export function overrideRows(buildingKey: string, reportId: number, changes: Cha
       role: c.field === "company" ? clip(c.role, 40) : null,
       action: c.action,
       before: clip(c.before),
-      after: c.action === "remove" ? null : clip(c.after),
+      after: c.action === "remove" ? null : clip(String(c.after ?? "").normalize("NFKC")),
+      floors: c.field === "company" && c.action !== "remove" ? clip(c.floors, 60) : null,
       report_id: reportId,
     }));
 }
