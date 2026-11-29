@@ -13,6 +13,8 @@ alter table public.subscriptions enable row level security;
 
 -- 本人は自分の契約だけ読める。書き込みのポリシーは作らない（service_role キーのサーバー側だけが書く）
 grant select on table public.subscriptions to authenticated;
+-- サーバー側（service_role キー）が契約状態を書き込めるようにする。新しい Supabase では SQL で作った表に自動では付かない
+grant select, insert, update on table public.subscriptions to service_role;
 drop policy if exists "read own subscription" on public.subscriptions;
 create policy "read own subscription"
 on public.subscriptions
