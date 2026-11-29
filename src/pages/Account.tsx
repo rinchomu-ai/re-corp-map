@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { authErrorMessage, openBilling, supabase, useAuth, validateCredentials } from "../auth/auth";
+import { useEffect, useState } from "react";
+import { authErrorMessage, openBilling, supabase, syncPlan, useAuth, validateCredentials } from "../auth/auth";
 import { href } from "../router";
 import { useQuota } from "../plan/quota";
 import { PLAN_PRICE_TEXT } from "../plan/QuotaUI";
@@ -15,6 +15,21 @@ export function AccountPage() {
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ tone: "ok" | "err"; text: string } | null>(null);
   const redirect = `${location.origin}${location.pathname}#/account`;
+
+  // 有料でない会員がマイページを開いたら、Stripe に契約を問い合わせ直す（支払い直後に通知より先に戻ってきた場合など）
+  const { userId, paid, planLoaded, refreshPlan } = auth;
+  useEffect(() => {
+    if (!userId || !planLoaded || paid) return;
+    let alive = true;
+    void syncPlan().then((err) => {
+      if (!alive) return;
+      if (err) setMsg({ tone: "err", text: `契約の確認：${err}` });
+      else refreshPlan();
+    });
+    return () => {
+      alive = false;
+    };
+  }, [userId, planLoaded, paid]); // eslint-disable-line react-hooks/exhaustive-deps
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();

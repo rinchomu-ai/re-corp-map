@@ -32,8 +32,10 @@ export interface AuthState {
   planLoaded: boolean;
   /** ログイン中の利用者のID。ログインしていなければ null */
   userId: string | null;
+  /** 契約の状態を読み直す */
+  refreshPlan: () => void;
 }
-const Ctx = createContext<AuthState>({ configured: false, loading: false, email: null, paid: false, planStatus: null, planLoaded: true, userId: null });
+const Ctx = createContext<AuthState>({ configured: false, loading: false, email: null, paid: false, planStatus: null, planLoaded: true, userId: null, refreshPlan: () => {} });
 export const useAuth = () => useContext(Ctx);
 
 export function AuthProvider({ children }: { children: React.ReactNode }) {
@@ -51,6 +53,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   }, []);
   const [planStatus, setPlanStatus] = useState<string | null>(null);
   const [planFor, setPlanFor] = useState<string | null>(null);
+  const [planNonce, setPlanNonce] = useState(0);
   const userId = session?.user.id ?? null;
   useEffect(() => {
     const sb = supabase();
@@ -68,7 +71,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     return () => {
       alive = false;
     };
-  }, [userId]);
+  }, [userId, planNonce]);
   const value = useMemo(
     () => ({
       configured: AUTH_CONFIGURED,
@@ -78,6 +81,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       planStatus,
       planLoaded: !userId || planFor === userId,
       userId,
+      refreshPlan: () => setPlanNonce((n) => n + 1),
     }),
     [loading, session, planStatus, planFor, userId],
   );
@@ -102,6 +106,23 @@ export async function openBilling(kind: "checkout" | "portal"): Promise<string |
     return null;
   } catch {
     return "支払いの画面を開けませんでした（回線を確かめてください）";
+  }
+}
+
+/**
+ * 契約をサーバーから Stripe に問い合わせ直して表に書き直してもらう（通知が届かない・遅れたときの取り直し）。
+ * 失敗したらエラーの文を返す
+ */
+export async function syncPlan(): Promise<string | null> {
+  const token = (await supabase()?.auth.getSession())?.data.session?.access_token;
+  if (!token) return "ログインしてください";
+  try {
+    const r = await fetch("/api/sync", { method: "POST", headers: { authorization: `Bearer ${token}` } });
+    if (r.ok) return null;
+    const j = (await r.json().catch(() => ({}))) as { error?: string };
+    return j.error ?? "契約の確認に失敗しました";
+  } catch {
+    return "契約の確認に失敗しました（回線を確かめてください）";
   }
 }
 
