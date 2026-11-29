@@ -3,7 +3,7 @@
  * - その建物に今出している情報（建物名・竣工年・役割ごとの会社）を並べ、直したいものにチェックを入れて「修正前 → 修正後」を書く
  * - 新しい情報（竣工年・会社）も足せる。会社は「この会社は関わっていない」（削除）も選べる
  * - 送り先は Supabase の building_reports 表（kind = "edit"、changes に項目ごとの修正）。管理ページで反映・一部修正・保留・破棄を選ぶ
- * - 送るのは 建物ID・建物名・修正の項目・補足・出典URL だけ（ログイン中なら利用者ID）。メールアドレス等は送らない
+ * - 送るのは 建物ID・建物名・修正の項目・詳細・出典URL だけ（ログイン中なら利用者ID）。メールアドレス等は送らない
  * - ログインして送った指摘が、その月に5件採用されると翌月の有料プランが無料になる
  */
 import { useState } from "react";
@@ -33,9 +33,9 @@ interface Fact {
 }
 
 export function validateReport(changes: ReportChange[], message: string): string | null {
-  if (!changes.length && !message.trim()) return "直したい項目にチェックを入れるか、補足を書いてください";
+  if (!changes.length && !message.trim()) return "直したい項目にチェックを入れるか、詳細を書いてください";
   for (const c of changes) if (c.action !== "remove" && !(c.after ?? "").trim()) return "修正後の内容を入れてください";
-  if (message.trim().length > 2000) return "補足は2000字以内で書いてください";
+  if (message.trim().length > 2000) return "詳細は2000字以内で書いてください";
   return null;
 }
 
@@ -44,11 +44,14 @@ export function ReportIssue({
   buildingName,
   cid,
   completionYear = null,
+  label = "誤りを指摘",
 }: {
   buildingId: string | number;
   buildingName: string | null;
   cid?: string | null;
   completionYear?: string | null;
+  /** 開くボタンの文字（対象外の建物では「この建物の情報を送る」） */
+  label?: string;
 }) {
   const auth = useAuth();
   const hints = useHints(cid);
@@ -63,7 +66,7 @@ export function ReportIssue({
   if (!open) {
     return (
       <button type="button" className="btn" onClick={() => setOpen(true)}>
-        誤りを指摘
+        {label}
       </button>
     );
   }
@@ -106,6 +109,7 @@ export function ReportIssue({
     const cs = changes();
     const v = validateReport(cs, message);
     if (v) return setErr(v);
+    if (!window.confirm(cs.length ? `${cs.length}項目の内容で送信しますか？` : "この内容で送信しますか？")) return;
     const sb = supabase();
     if (!sb) return;
     setState("sending");
@@ -201,7 +205,7 @@ export function ReportIssue({
         <input type="url" value={source} maxLength={500} placeholder="https://" onChange={(e) => setSource(e.target.value)} />
       </label>
       <label>
-        補足（任意。個人名・連絡先は書かないでください）
+        詳細（任意。個人名・連絡先は書かないでください）
         <textarea value={message} maxLength={2000} rows={2} onChange={(e) => setMessage(e.target.value)} />
       </label>
       <p className="muted small">

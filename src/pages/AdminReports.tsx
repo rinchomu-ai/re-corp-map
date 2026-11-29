@@ -59,6 +59,12 @@ function ReportCard({ r, onDone }: { r: Report; onDone: () => void }) {
   const done = r.status === "applied" || r.status === "partial" || r.status === "discarded";
 
   async function act(action: "apply" | "hold" | "discard") {
+    // 保留以外は、押し間違えないよう確認する
+    if (action === "apply") {
+      const n = rows.filter((c) => c.include !== false).length;
+      if (!window.confirm(`チェックした${n}項目を反映しますか？反映すると、すぐにサイトの表示に出ます。`)) return;
+    }
+    if (action === "discard" && !window.confirm("この指摘を破棄しますか？")) return;
     setBusy(true);
     setMsg(null);
     const res = await api("/api/admin-reports", { method: "POST", body: JSON.stringify({ id: r.id, action, changes: rows, note }) });
@@ -136,7 +142,7 @@ function ReportCard({ r, onDone }: { r: Report; onDone: () => void }) {
       ) : (
         <p className="muted small">項目ごとの修正はありません（以前の形式の指摘です）。</p>
       )}
-      {r.message && <p>補足：{r.message}</p>}
+      {r.message && <p>詳細：{r.message}</p>}
       {r.source_url && (
         <p className="small">
           出典：

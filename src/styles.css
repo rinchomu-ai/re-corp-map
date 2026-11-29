@@ -1700,3 +1700,14 @@ a.iconbtn {
 .card__actions .report {
   flex: 1 1 100%;
 }
+.notice__extra {
+  display: block;
+}
+.notice__report {
+  display: block;
+  margin-top: 8px;
+}
+.notice__report .report {
+  max-height: 50vh;
+  overflow-y: auto;
+}

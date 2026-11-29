@@ -26,6 +26,7 @@ import { useAuth } from "./auth/auth";
 import { FilterLimitNote, FREE_FILTER_LIMIT, QuotaBadge } from "./plan/QuotaUI";
 import { useQuota } from "./plan/quota";
 import { AdminPage } from "./pages/Admin";
+import { NotTargetInfo } from "./components/NotTargetInfo";
 import { LegalPage } from "./pages/Legal";
 import { AboutPage, BuildingDetailPage, CandidateDetailPage, CompanyDetailPage } from "./pages/Pages";
 import { href, useRoute } from "./router";
@@ -560,6 +561,8 @@ export default function App() {
                 {noticeSize.levels !== null && (noticeSize.height !== null || measuredHeightOf(noticeSize.cid) !== null) && <>（{noticeSize.levels}階）</>}
               </span>
             )}
+            {/* 対象外の建物でも、利用者の情報（反映済み）を出し、建物名や会社を送れるようにする */}
+            {noticeSize?.cid && <NotTargetInfo key={noticeSize.cid} cid={noticeSize.cid.replace(/^osm:/, "")} />}
           </span>
           <button className="card__close notice__close" aria-label="閉じる" onClick={() => setNotice(null)}>
             ×

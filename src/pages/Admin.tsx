@@ -232,11 +232,15 @@ function MemberPanel({ id, onClose, onChanged }: { id: string; onClose: () => vo
                 <input type="date" value={until} onChange={(e) => setUntil(e.target.value)} aria-label="無料付与の期限（空なら期限なし）" />
               </label>
               <input type="text" value={note} placeholder="メモ（例：取引先の◯◯さん）" maxLength={200} onChange={(e) => setNote(e.target.value)} aria-label="無料付与のメモ" />
-              <button className="btn" disabled={busy} onClick={() => void act("grant", { until: until || null, note }, "有料プランを無料で付けました")}>
+              <button className="btn" disabled={busy} onClick={() => {
+                  if (window.confirm(`${m.email} に有料プランを無料で付けますか？（期限：${until || "なし"}）`)) void act("grant", { until: until || null, note }, "有料プランを無料で付けました");
+                }}>
                 有料プランを無料で付ける
               </button>
               {m.grant && (
-                <button className="btn" disabled={busy} onClick={() => void act("revoke", {}, "無料付与を外しました")}>
+                <button className="btn" disabled={busy} onClick={() => {
+                    if (window.confirm(`${m.email} の無料付与を外しますか？`)) void act("revoke", {}, "無料付与を外しました");
+                  }}>
                   無料付与を外す
                 </button>
               )}
@@ -244,7 +248,9 @@ function MemberPanel({ id, onClose, onChanged }: { id: string; onClose: () => vo
             {!m.is_self && (
               <div className="admin__action-row">
                 {banned ? (
-                  <button className="btn" disabled={busy} onClick={() => void act("unban", {}, "利用停止を解きました")}>
+                  <button className="btn" disabled={busy} onClick={() => {
+                      if (window.confirm(`${m.email} の利用停止を解きますか？`)) void act("unban", {}, "利用停止を解きました");
+                    }}>
                     利用停止を解く
                   </button>
                 ) : (

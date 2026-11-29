@@ -44,7 +44,7 @@ const NATIONAL_BASE = ["case", [">", ["to-number", ["feature-state", "ph"], 0], 
 const LOCAL_HEIGHT = ["case", [">", ["to-number", ["feature-state", "ph"], 0], 0], ["to-number", ["feature-state", "ph"]], ["get", "render_height"]];
 const LOCAL_BASE = ["case", [">", ["to-number", ["feature-state", "ph"], 0], 0], 0, ["get", "render_min_height"]];
 
-const NOT_TARGET_MSG = "建物候補の対象外の建物です（住宅・小規模な建物・学校など）。企業情報は調べていません。";
+const NOT_TARGET_MSG = "建物候補の対象外の建物です（住宅・小規模な建物・学校など）。企業情報は調べていません。建物名や会社を知っていれば、下の「この建物の情報を送る」から教えてください。";
 
 /** 独自GeoJSON：選択中 > 建物レコードの色 > 候補（対象）> 対象外 */
 function localColor(defaultColor: string, nonTarget: string) {
