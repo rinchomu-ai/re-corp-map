@@ -70,11 +70,13 @@ export interface QuotaState {
   /** 記録を読み終えたか（読み終えるまでは隠さない・数えない） */
   ready: boolean;
   canView: (key: string) => boolean;
+  /** 今月もう会社の情報を開いた建物か（有料なら常に true） */
+  hasSeen: (key: string) => boolean;
   /** 見たことを記録する（上限内で、まだ数えていない建物だけ） */
   record: (key: string) => void;
 }
 
-const UNLIMITED: QuotaState = { unlimited: true, member: false, limit: Infinity, memberLimit: Infinity, used: 0, remaining: Infinity, ready: true, canView: () => true, record: () => {} };
+const UNLIMITED: QuotaState = { unlimited: true, member: false, limit: Infinity, memberLimit: Infinity, used: 0, remaining: Infinity, ready: true, canView: () => true, hasSeen: () => true, record: () => {} };
 const Ctx = createContext<QuotaState>(UNLIMITED);
 export const useQuota = () => useContext(Ctx);
 
@@ -155,6 +157,7 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
       remaining: Math.max(0, limit - seen.size),
       ready,
       canView: (key) => !ready || canView(seen, key, limit, false),
+      hasSeen: (key) => seen.has(key),
       record,
     };
   }, [unlimited, member, limit, limits.member, seen, ready, record]);

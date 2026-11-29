@@ -15,6 +15,8 @@ interface Props {
   onPick: (row: MatchRow) => void;
   /** 畳んだ一覧を開いたとき（スマホ幅で概要カードと重ならないよう閉じるため）。narrow = スマホ幅か */
   onExpand?: (narrow: boolean) => void;
+  /** 一覧の最後に出すもの（無料プランで件数を切ったときの案内など） */
+  footer?: React.ReactNode;
 }
 
 function isNarrow(): boolean {
@@ -26,7 +28,7 @@ function isNarrow(): boolean {
 }
 
 /** 絞り込み中に強調されている建物の一覧。行をタップすると地図がその建物へ移動して選択する */
-export function MatchList({ rows, resetKey, byDistance, selectedKey, onPick, onExpand }: Props) {
+export function MatchList({ rows, resetKey, byDistance, selectedKey, onPick, onExpand, footer }: Props) {
   const [open, setOpen] = useState(true);
   const [shown, setShown] = useState(LIST_PAGE);
   useEffect(() => {
@@ -103,6 +105,7 @@ export function MatchList({ rows, resetKey, byDistance, selectedKey, onPick, onE
               もっと見る（残り {rows.length - shown}棟）
             </button>
           )}
+          {footer}
         </>
       )}
     </section>

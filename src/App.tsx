@@ -23,7 +23,8 @@ import { BuildingCard } from "./components/BuildingCard";
 import { TriviaListPage } from "./components/Trivia";
 import { AccountPage } from "./pages/Account";
 import { useAuth } from "./auth/auth";
-import { QuotaBadge } from "./plan/QuotaUI";
+import { FilterLimitNote, FREE_FILTER_LIMIT, QuotaBadge } from "./plan/QuotaUI";
+import { useQuota } from "./plan/quota";
 import { AboutPage, BuildingDetailPage, CandidateDetailPage, CompanyDetailPage } from "./pages/Pages";
 import { href, useRoute } from "./router";
 import { useViewModel } from "./viewModel";
@@ -69,6 +70,8 @@ export default function App() {
   const showHints = true;
   const hintIndex = useHintIndex();
   const auth = useAuth();
+  const quota = useQuota();
+  const [filterNoteClosed, setFilterNoteClosed] = useState<string | null>(null);
   const route = useRoute();
   const today = useMemo(() => todayISO(), []);
 
@@ -168,6 +171,34 @@ export default function App() {
     return ids;
   }, [vm, hintsActive, hintIndex, gcCounts]);
   const hintMatched = useMemo(() => (hintsActive ? hintMatches(hintIndex, mapMode, today) : null), [hintsActive, hintIndex, mapMode, today]);
+  const listRowsBase = useMemo(() => {
+    if (!vm || !isListMode(mapMode)) return null;
+    return matchRows({
+      mode: mapMode,
+      buildingById: vm.buildingById,
+      relationships: vm.bundle.relationships,
+      fidsByBuilding: vm.fidsByBuilding,
+      positionOfFid: (fid) => {
+        const f = vm.featureByFid.get(fid);
+        return f ? centroidOfFeature(f) : null;
+      },
+      hints: hintsActive ? hintIndex : null,
+      today,
+    });
+  }, [vm, mapMode, hintsActive, hintIndex, today]);
+  // 無料プランでは、会社の絞り込みで地図に出す建物を FREE_FILTER_LIMIT 件までにする（今月もう開いた建物を優先）
+  const seenCid = useCallback((cid: string) => quota.hasSeen(`osm:${cid}`) || quota.hasSeen(cid), [quota]);
+  // 選ぶ10件は、絞り込んだときに見ていた場所から近い順（地図を動かしても入れ替わらないよう、その時点の中心で固定）
+  const filterCenter = useMemo(() => mapCenter, [mapMode]); // eslint-disable-line react-hooks/exhaustive-deps
+  const hintMatchedShown = useMemo(() => {
+    if (!hintMatched || quota.unlimited || hintMatched.size <= FREE_FILTER_LIMIT) return hintMatched;
+    const near = listRowsBase ? sortRows(listRowsBase, filterCenter).map((r) => r.cid).filter((c): c is string => !!c && hintMatched.has(c)) : [];
+    const nearSet = new Set(near);
+    const ordered = [...near, ...[...hintMatched].filter((c) => !nearSet.has(c))];
+    // 今月もう開いた建物を先に（並べ替えは安定なので、それ以外は近い順のまま）
+    ordered.sort((a, b) => Number(seenCid(b)) - Number(seenCid(a)));
+    return new Set(ordered.slice(0, FREE_FILTER_LIMIT));
+  }, [hintMatched, quota.unlimited, seenCid, listRowsBase, filterCenter]);
   // 建物全体を会社の色で塗る（通常表示のときだけ。フィルター中は該当の強調を優先）
   const companyColorByCid = useMemo(() => {
     const m = new Map<string, string>();
@@ -185,17 +216,20 @@ export default function App() {
     if (hintsActive)
       for (const [cid, b] of hintIndex.byCid) {
         if (b.lng === null || b.lat === null) continue;
-        if (hintMatched && !hintMatched.has(cid)) continue;
+        if (hintMatchedShown && !hintMatchedShown.has(cid)) continue;
         const l = pinLabel(b);
         if (!l) continue;
+        // 地図上の会社名は、有料プランと今月もう開いた建物だけ。ほかは建物名を出す
+        const label = quota.unlimited || seenCid(cid) ? l.company : b.building_label;
+        if (!label) continue;
         features.push({
           type: "Feature",
           geometry: { type: "Point", coordinates: [b.lng, b.lat] },
-          properties: { cid, label: l.company, match: !!hintMatched },
+          properties: { cid, label, match: !!hintMatched },
         });
       }
     return { type: "FeatureCollection" as const, features };
-  }, [hintsActive, hintIndex, hintMatched]);
+  }, [hintsActive, hintIndex, hintMatched, hintMatchedShown, quota.unlimited, seenCid]);
 
   const candidateLites: CandidateLite[] = useMemo(() => {
     if (!vm) return [];
@@ -267,22 +301,13 @@ export default function App() {
   );
 
   // 特定の1社・1つの REIT を選んだときの建物一覧（地図の強調と同じ判定）。並び替えは中心が動いたときだけ
-  const listRowsBase = useMemo(() => {
-    if (!vm || !isListMode(mapMode)) return null;
-    return matchRows({
-      mode: mapMode,
-      buildingById: vm.buildingById,
-      relationships: vm.bundle.relationships,
-      fidsByBuilding: vm.fidsByBuilding,
-      positionOfFid: (fid) => {
-        const f = vm.featureByFid.get(fid);
-        return f ? centroidOfFeature(f) : null;
-      },
-      hints: hintsActive ? hintIndex : null,
-      today,
-    });
-  }, [vm, mapMode, hintsActive, hintIndex, today]);
   const listRows = useMemo(() => (listRowsBase ? sortRows(listRowsBase, mapCenter) : null), [listRowsBase, mapCenter]);
+  // 無料プランでは、一覧も地図に出している建物（FREE_FILTER_LIMIT 件）だけにする
+  const listRowsShown = useMemo(() => {
+    if (!listRows || quota.unlimited) return listRows;
+    const keep = listRows.filter((r) => (r.cid !== undefined && hintMatchedShown ? hintMatchedShown.has(r.cid) : true));
+    return keep.slice(0, FREE_FILTER_LIMIT);
+  }, [listRows, quota.unlimited, hintMatchedShown]);
   const selectedListKey = useMemo(() => {
     if (!listRows || !vm) return null;
     const selCid = selected ? vm.featureByFid.get(selected.fid)?.properties.candidate_id.replace(/^osm:/, "") : national?.cid;
@@ -374,7 +399,7 @@ export default function App() {
           nationalTilesUrl={NATIONAL_TILES_URL}
           excludeCids={excludeCids}
           selectedNationalCid={national?.cid ?? null}
-          hintMatchedCids={hintMatched}
+          hintMatchedCids={hintMatchedShown}
           companyColorByCid={companyColorByCid}
           infoCids={infoCids}
           hintPins={hintPins}
@@ -471,11 +496,16 @@ export default function App() {
         )}
         {listRows && isListMode(mapMode) && (
           <MatchList
-            rows={listRows}
+            rows={listRowsShown ?? listRows}
             resetKey={`${mapMode.kind}|${mapMode.companyId}|${mapMode.kind === "company" ? (mapMode.roles?.join(",") ?? "") : ""}|${hintsActive}`}
             byDistance
             selectedKey={selectedListKey}
             onPick={pickListRow}
+            footer={
+              hintMatched && hintMatchedShown && hintMatchedShown.size < hintMatched.size ? (
+                <FilterLimitNote inline shown={hintMatchedShown.size} total={hintMatched.size} />
+              ) : null
+            }
             onExpand={(narrow) => {
               // スマホ幅では概要カードが一覧に重なるので、一覧を開いたらカードを閉じる
               if (!narrow) return;
@@ -498,6 +528,9 @@ export default function App() {
 
       {national && !selected && !notice && route.page === "map" && (
         <NationalCard b={national} onClose={() => setNational(null)} hintsOn={hintsActive} />
+      )}
+      {hintMatched && hintMatchedShown && hintMatchedShown.size < hintMatched.size && !(listRows && isListMode(mapMode)) && !notice && !selected && route.page === "map" && filterNoteClosed !== JSON.stringify(mapMode) && (
+        <FilterLimitNote shown={hintMatchedShown.size} total={hintMatched.size} onClose={() => setFilterNoteClosed(JSON.stringify(mapMode))} />
       )}
       {notice && !selected && route.page === "map" && (
         <div className="notice" role="status">

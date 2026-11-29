@@ -1434,3 +1434,15 @@ a.iconbtn {
   display: flex;
   gap: 8px;
 }
+.quota-filter__actions {
+  display: block;
+  margin-top: 8px;
+}
+.quota-filter-inline {
+  margin: 8px 12px 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #fff4e0;
+  font-size: 13px;
+  line-height: 1.6;
+}

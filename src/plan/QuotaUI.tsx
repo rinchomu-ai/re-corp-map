@@ -7,6 +7,43 @@ import { useQuota } from "./quota";
 /** 有料プランの月額（表示用。Stripe の価格を変えたらここも変える） */
 export const PLAN_PRICE_TEXT = "月980円";
 
+/** 無料で会社の絞り込みをしたとき、地図に出す建物の上限 */
+export const FREE_FILTER_LIMIT = 10;
+
+/** 会社の絞り込みを上限で切ったときの案内（ほかに何件あるか＋有料プランへ） */
+export function FilterLimitNote({ shown, total, onClose, inline = false }: { shown: number; total: number; onClose?: () => void; inline?: boolean }) {
+  const auth = useAuth();
+  const [err, setErr] = useState<string | null>(null);
+  return (
+    <div className={inline ? "quota-filter-inline" : "notice quota-filter"} role="status">
+      <span>
+        無料プランでは{shown}件まで表示しています。ほかに<b>{total - shown}件</b>あります。すべて見るには有料プラン（{PLAN_PRICE_TEXT}）へ。
+        <span className="quota-filter__actions">
+          {auth.userId ? (
+            <button className="btn btn--primary" onClick={async () => setErr(await openBilling("checkout"))}>
+              有料プランにする
+            </button>
+          ) : (
+            <a className="btn btn--primary" href={href.account()}>
+              会員登録・ログイン
+            </a>
+          )}
+        </span>
+        {err && (
+          <span className="account__err" role="alert">
+            {err}
+          </span>
+        )}
+      </span>
+      {!inline && onClose && (
+        <button className="card__close notice__close" aria-label="閉じる" onClick={onClose}>
+          ×
+        </button>
+      )}
+    </div>
+  );
+}
+
 /** 画面上部の小さな表示。有料・未設定では出さない。残り5件を切ったら色を変える */
 export function QuotaBadge() {
   const q = useQuota();
