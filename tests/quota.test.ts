@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { canView, DEFAULT_LIMITS, monthKey, parseLimits } from "../src/plan/quota";
+import { canView, DEFAULT_LIMITS, memberLimitFor, monthKey, parseLimits } from "../src/plan/quota";
 
 describe("無料で見られる件数", () => {
   it("上限までは新しい建物を見られ、上限に達したら見られない", () => {
@@ -14,10 +14,14 @@ describe("無料で見られる件数", () => {
     expect(canView(new Set(["a"]), "z", 0, true)).toBe(true);
   });
   it("上限の値：正しい数はそのまま、おかしい値は既定値に戻す", () => {
-    expect(parseLimits({ guest: 5, member: 50 })).toEqual({ guest: 5, member: 50 });
+    expect(parseLimits({ guest: 5, member: 50, report_bonus: 10 })).toEqual({ guest: 5, member: 50, reportBonus: 10 });
     expect(parseLimits({ guest: "x", member: -1 })).toEqual(DEFAULT_LIMITS);
     expect(parseLimits(null)).toEqual(DEFAULT_LIMITS);
-    expect(DEFAULT_LIMITS).toEqual({ guest: 10, member: 30 });
+    expect(DEFAULT_LIMITS).toEqual({ guest: 20, member: 100, reportBonus: 20 });
+  });
+  it("会員は採用された指摘1件ごとに上限が増える", () => {
+    expect(memberLimitFor(DEFAULT_LIMITS, 0)).toBe(100);
+    expect(memberLimitFor(DEFAULT_LIMITS, 3)).toBe(160);
   });
   it("月の切り替えは日本時間の1日", () => {
     expect(monthKey(Date.UTC(2026, 10, 30, 14, 59))).toBe("2026-11"); // 日本時間 11/30 23:59

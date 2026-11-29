@@ -19,7 +19,7 @@ async function ipHash(ip: string, env: Env): Promise<string> {
 /** 接続元ごとの上限（未会員の上限 × 3。app_settings で変えられる） */
 export function ipLimit(value: { guest?: unknown; guest_ip?: unknown } | null | undefined): number {
   const n = (x: unknown) => (typeof x === "number" && Number.isFinite(x) && x >= 0 ? Math.floor(x) : null);
-  return n(value?.guest_ip) ?? (n(value?.guest) ?? 10) * 3;
+  return n(value?.guest_ip) ?? (n(value?.guest) ?? 20) * 3;
 }
 
 export async function onRequestPost({ request, env }: Ctx) {

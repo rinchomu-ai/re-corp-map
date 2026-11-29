@@ -74,7 +74,11 @@ export function QuotaLock() {
         <span>設計 ●●●●●●●●●</span>
       </div>
       <p className="quota-lock__text">
-        今月の無料分（{q.limit}件）を使い切りました。{q.member ? "" : `無料の会員登録で月${q.memberLimit}件まで、`}有料プラン（{PLAN_PRICE_TEXT}）なら無制限に見られます。毎月1日に戻ります。
+        今月の無料分（{q.limit}件）を使い切りました。
+        {q.member
+          ? `建物の情報の誤りを指摘して採用されると、1件ごとに今月の上限が${q.reportBonus}件増えます。有料プラン（${PLAN_PRICE_TEXT}）なら無制限です。`
+          : `無料の会員登録で月${q.memberLimit}件まで、有料プラン（${PLAN_PRICE_TEXT}）なら無制限に見られます。`}
+        毎月1日に戻ります。
       </p>
       <div className="quota-lock__actions">
         {auth.userId ? (

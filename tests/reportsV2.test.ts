@@ -55,7 +55,7 @@ describe("管理ページの反映", () => {
 
 describe("未会員の接続元ごとの上限", () => {
   it("既定は未会員の上限×3、guest_ip で変えられる", () => {
-    expect(ipLimit(null)).toBe(30);
+    expect(ipLimit(null)).toBe(60);
     expect(ipLimit({ guest: 5 })).toBe(15);
     expect(ipLimit({ guest: 10, guest_ip: 50 })).toBe(50);
   });

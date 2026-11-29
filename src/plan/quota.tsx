@@ -3,7 +3,8 @@
  *
  * - 建物の「会社の情報」（運営・所有・設計・施工など）を開いた件数を月ごとに数える。同じ建物は月に何度開いても1件
  * - 上限：ログインなし（ゲスト）と無料会員で別。有料プラン（active・trialing）は無制限で、数えない
- * - 上限の値は Supabase の app_settings 表（key = 'free_limits'、value = {"guest":10,"member":30}）から読む。
+ * - 上限の値は Supabase の app_settings 表（key = 'free_limits'、value = {"guest":20,"member":100,"report_bonus":20}）から読む。
+ *   会員は、その月に採用された指摘1件ごとに上限が report_bonus 件増える
  *   管理画面で書き換えれば、公開し直さずに変えられる。読めないときは DEFAULT_LIMITS
  * - 数えた記録：ゲストはこの端末（localStorage）、会員は Supabase の building_views 表（本人の行だけ読み書きできる）
  * - 月の切り替えは日本時間の1日
@@ -15,8 +16,10 @@ import { supabase, useAuth } from "../auth/auth";
 export interface FreeLimits {
   guest: number;
   member: number;
+  /** 会員：その月に採用された指摘1件ごとに増える件数 */
+  reportBonus: number;
 }
-export const DEFAULT_LIMITS: FreeLimits = { guest: 10, member: 30 };
+export const DEFAULT_LIMITS: FreeLimits = { guest: 20, member: 100, reportBonus: 20 };
 
 /** 日本時間の年月（例: 2026-11） */
 export function monthKey(now = Date.now()): string {
@@ -25,9 +28,14 @@ export function monthKey(now = Date.now()): string {
 
 /** app_settings の値を確かめて上限にする（数でない・負の値は既定値に戻す） */
 export function parseLimits(v: unknown): FreeLimits {
-  const o = (v ?? {}) as Partial<Record<keyof FreeLimits, unknown>>;
+  const o = (v ?? {}) as Record<string, unknown>;
   const n = (x: unknown, d: number) => (typeof x === "number" && Number.isFinite(x) && x >= 0 ? Math.floor(x) : d);
-  return { guest: n(o.guest, DEFAULT_LIMITS.guest), member: n(o.member, DEFAULT_LIMITS.member) };
+  return { guest: n(o.guest, DEFAULT_LIMITS.guest), member: n(o.member, DEFAULT_LIMITS.member), reportBonus: n(o.report_bonus, DEFAULT_LIMITS.reportBonus) };
+}
+
+/** 会員のその月の上限（基本＋採用された指摘の件数×追加分） */
+export function memberLimitFor(limits: FreeLimits, adoptedThisMonth: number): number {
+  return limits.member + limits.reportBonus * Math.max(0, adoptedThisMonth);
 }
 
 /** その建物の会社の情報を見せてよいか（見たことのある建物はいつでも見られる） */
@@ -77,8 +85,12 @@ export interface QuotaState {
   /** 会員としての上限か（false ならゲストの上限） */
   member: boolean;
   limit: number;
-  /** 無料会員の上限（ゲストへの案内用） */
+  /** 無料会員の基本の上限（ゲストへの案内用） */
   memberLimit: number;
+  /** 採用された指摘1件ごとに増える件数 */
+  reportBonus: number;
+  /** 今月採用された指摘の数（会員） */
+  adopted: number;
   used: number;
   remaining: number;
   /** 記録を読み終えたか（読み終えるまでは隠さない・数えない） */
@@ -92,7 +104,7 @@ export interface QuotaState {
   record: (key: string) => void;
 }
 
-const UNLIMITED: QuotaState = { unlimited: true, member: false, limit: Infinity, memberLimit: Infinity, used: 0, remaining: Infinity, ready: true, canView: () => true, hasSeen: () => true, seenKeys: [], record: () => {} };
+const UNLIMITED: QuotaState = { unlimited: true, member: false, limit: Infinity, memberLimit: Infinity, used: 0, remaining: Infinity, ready: true, canView: () => true, hasSeen: () => true, seenKeys: [], record: () => {}, reportBonus: 0, adopted: 0 };
 const Ctx = createContext<QuotaState>(UNLIMITED);
 export const useQuota = () => useContext(Ctx);
 
@@ -122,6 +134,26 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
     };
   }, []);
 
+  // 会員：今月採用された指摘の数（採用された月に上限が増える）
+  const [adopted, setAdopted] = useState(0);
+  useEffect(() => {
+    const sb = supabase();
+    if (!sb || !auth.userId) return setAdopted(0);
+    let alive = true;
+    const [y, m] = month.split("-").map(Number);
+    const from = new Date(Date.UTC(y, m - 1, 1) - 9 * 3600_000).toISOString();
+    void sb
+      .from("building_reports")
+      .select("id")
+      .eq("user_id", auth.userId)
+      .in("status", ["applied", "partial"])
+      .gte("reviewed_at", from)
+      .then(({ data, error }) => alive && setAdopted(error ? 0 : (data ?? []).length));
+    return () => {
+      alive = false;
+    };
+  }, [auth.userId, month]);
+
   // 今月見た建物の記録（ゲストは端末、会員は Supabase）
   useEffect(() => {
     if (auth.loading || !auth.planLoaded) return;
@@ -149,7 +181,7 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
     };
   }, [auth.loading, auth.planLoaded, auth.userId, month]);
 
-  const limit = member ? limits.member : limits.guest;
+  const limit = member ? memberLimitFor(limits, adopted) : limits.guest;
   const seenList = useMemo(() => [...seen], [seen]);
   // 見た建物を記録する。有料会員も記録する（上限はかけない）。管理ページの集計に使う
   const record = useCallback(
@@ -194,6 +226,8 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
       member,
       limit,
       memberLimit: limits.member,
+      reportBonus: limits.reportBonus,
+      adopted,
       used: Math.min(seen.size, limit),
       remaining: ipBlocked && !auth.userId ? 0 : Math.max(0, limit - seen.size),
       ready,
@@ -202,7 +236,7 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
       seenKeys: seenList,
       record,
     };
-  }, [unlimited, auth.configured, auth.userId, ipBlocked, member, limit, limits.member, seen, seenList, ready, record]);
+  }, [unlimited, auth.configured, auth.userId, ipBlocked, member, limit, limits.member, limits.reportBonus, adopted, seen, seenList, ready, record]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
 

@@ -119,7 +119,7 @@ export function AccountPage() {
                 <>
                   <dt>今月採用された指摘</dt>
                   <dd>
-                    {adopted} / {REWARD_COUNT}件（{REWARD_COUNT}件で翌月の有料プランが無料）
+                    {adopted}件（1件ごとに今月の上限が+{quota.reportBonus || 20}件。{REWARD_COUNT}件で翌月の有料プランが無料）
                   </dd>
                 </>
               )}
@@ -128,13 +128,19 @@ export function AccountPage() {
                   <dt>今月の利用</dt>
                   <dd>
                     {quota.used} / {quota.limit}件（あと{quota.remaining}件・毎月1日に戻ります）
+                    {quota.adopted > 0 && (
+                      <span className="muted small">
+                        {" "}
+                        基本{quota.memberLimit}件＋採用された指摘{quota.adopted}件×{quota.reportBonus}件
+                      </span>
+                    )}
                   </dd>
                 </>
               )}
             </dl>
             {!auth.paid && (
               <p className="muted small">
-                無料プランでは、建物の会社の情報（運営・所有・設計・施工など）を月{quota.unlimited ? "" : quota.limit}件まで見られます（同じ建物は何度開いても1件）。有料プラン（{PLAN_PRICE_TEXT}）なら無制限です。
+                無料の会員は、建物の会社の情報（運営・所有・設計・施工など）を月{quota.unlimited ? "" : quota.memberLimit}件まで見られます（同じ建物は何度開いても1件）。指摘が採用されると、1件ごとにその月の上限が{quota.reportBonus}件増えます。有料プラン（{PLAN_PRICE_TEXT}）なら無制限です。
               </p>
             )}
             <div className="account__billing">
@@ -236,7 +242,7 @@ export function AccountPage() {
             </p>
             {!quota.unlimited && (
               <p className="muted small">
-                建物の会社の情報は、ログインなしで月{quota.member ? "" : quota.limit}件、無料の会員登録で月{quota.memberLimit}件まで見られます。有料プラン（{PLAN_PRICE_TEXT}）なら無制限です。
+                建物の会社の情報は、ログインなしで月{quota.member ? "" : quota.limit}件、無料の会員登録で月{quota.memberLimit}件まで見られます（指摘が採用されるとさらに増えます）。有料プラン（{PLAN_PRICE_TEXT}）なら無制限です。
               </p>
             )}
           </>
