@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { authErrorMessage, openBilling, supabase, syncPlan, useAuth, validateCredentials } from "../auth/auth";
+import { authErrorMessage, deleteAccount, openBilling, supabase, syncPlan, useAuth, validateCredentials } from "../auth/auth";
 import { href } from "../router";
 import { useQuota } from "../plan/quota";
 import { PLAN_PRICE_TEXT } from "../plan/QuotaUI";
@@ -137,6 +137,20 @@ export function AccountPage() {
             <button className="btn" onClick={() => supabase()?.auth.signOut()}>
               ログアウト
             </button>
+            <div className="account__withdraw">
+              <button
+                className="btn btn--danger"
+                onClick={async () => {
+                  const paidNote = auth.planStatus ? "続いている有料プランの契約はすぐ解約され、日割りの返金はありません。" : "";
+                  const typed = window.prompt(`退会すると、会員登録と記録（見た建物の記録など）が削除され、元に戻せません。${paidNote}続けるには「退会」と入力してください`);
+                  if (typed !== "退会") return;
+                  const e = await deleteAccount();
+                  setMsg(e ? { tone: "err", text: e } : { tone: "ok", text: "退会しました。ご利用ありがとうございました。" });
+                }}
+              >
+                退会する
+              </button>
+            </div>
           </>
         ) : (
           <>

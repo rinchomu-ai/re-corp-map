@@ -139,6 +139,29 @@ export async function syncPlan(): Promise<string | null> {
   }
 }
 
+/**
+ * 退会する（会員登録を削除。続いている有料プランの契約はすぐ解約される）。成功したらログアウトする。
+ * 失敗したらエラーの文を返す
+ */
+export async function deleteAccount(): Promise<string | null> {
+  const sb = supabase();
+  const token = (await sb?.auth.getSession())?.data.session?.access_token;
+  if (!token) return "ログインしてください";
+  try {
+    const r = await fetch("/api/delete-account", {
+      method: "POST",
+      headers: { authorization: `Bearer ${token}`, "content-type": "application/json" },
+      body: JSON.stringify({ confirm: "退会" }),
+    });
+    const j = (await r.json().catch(() => ({}))) as { error?: string };
+    if (!r.ok) return j.error ?? "退会できませんでした";
+    await sb?.auth.signOut();
+    return null;
+  } catch {
+    return "退会できませんでした（回線を確かめてください）";
+  }
+}
+
 /** 入力チェック（送信前）。問題なければ null */
 export function validateCredentials(email: string, password: string, mode: "signup" | "login"): string | null {
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) return "メールアドレスの形式が正しくありません";
