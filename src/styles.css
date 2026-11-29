@@ -1386,3 +1386,51 @@ a.iconbtn {
 
 /* マイページの支払いボタン */
 .account__billing { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+
+/* 無料の件数（画面上部の「今月あと◯件」と、上限に達したときの案内） */
+.quota-badge {
+  flex: none;
+  align-self: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  color: var(--muted);
+  font-size: 13px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.quota-badge b {
+  color: var(--text, #1d2433);
+  margin: 0 2px;
+}
+.quota-badge--low {
+  background: #fff4e0;
+  color: var(--warn);
+}
+.quota-badge--low b {
+  color: var(--warn);
+}
+.quota-lock {
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 12px;
+  background: #f4f6fb;
+}
+.quota-lock__blur {
+  display: grid;
+  gap: 4px;
+  filter: blur(4px);
+  user-select: none;
+  color: var(--muted);
+  font-size: 14px;
+}
+.quota-lock__text {
+  margin: 10px 0 8px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.quota-lock__actions {
+  display: flex;
+  gap: 8px;
+}

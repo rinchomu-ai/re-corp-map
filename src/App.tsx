@@ -23,6 +23,7 @@ import { BuildingCard } from "./components/BuildingCard";
 import { TriviaListPage } from "./components/Trivia";
 import { AccountPage } from "./pages/Account";
 import { useAuth } from "./auth/auth";
+import { QuotaBadge } from "./plan/QuotaUI";
 import { AboutPage, BuildingDetailPage, CandidateDetailPage, CompanyDetailPage } from "./pages/Pages";
 import { href, useRoute } from "./router";
 import { useViewModel } from "./viewModel";
@@ -440,6 +441,7 @@ export default function App() {
               <path fill="currentColor" d="M21 3 3 10.5l7.2 2.3L12.5 20z" />
             </svg>
           </button>
+          <QuotaBadge />
           <a
             className={`iconbtn ${auth.email ? "iconbtn--on" : ""}`}
             href={href.account()}

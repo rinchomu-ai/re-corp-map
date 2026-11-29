@@ -5,7 +5,9 @@ import { href } from "../router";
 import type { ViewModel } from "../viewModel";
 import { BuildingGlyph } from "../components/BuildingCard";
 import { latestCheckedDate, operatorSummary, RelationshipMeta, relationshipStatusLabel, UNKNOWN } from "../components/info";
-import { HintsSection } from "../components/Hints";
+import { HintsSection, useHints } from "../components/Hints";
+import { useLocked } from "../plan/quota";
+import { QuotaLock } from "../plan/QuotaUI";
 
 function Shell({ title, children, isDemo }: { title: string; children: ReactNode; isDemo: boolean }) {
   return (
@@ -26,6 +28,11 @@ const v = (x: unknown) => (x === null || x === undefined || x === "" ? UNKNOWN :
 
 export function BuildingDetailPage({ vm, id, today, isDemo }: { vm: ViewModel; id: string; today: string; isDemo: boolean }) {
   const b = vm.buildingById.get(id);
+  // 会社の情報（確認済みの関係、または参考情報）がある建物だけ、無料の件数に数える（フックは早い return より前に置く）
+  const fid0 = b ? vm.fidsByBuilding.get(b.building_id)?.[0] : undefined;
+  const cid0 = fid0 !== undefined ? vm.featureByFid.get(fid0)?.properties.candidate_id : undefined;
+  const hintCount = useHints(b && !b.is_fictional ? cid0 : undefined)?.items.length ?? 0;
+  const locked = useLocked(b?.building_id, (vm.relsByBuilding.get(id)?.length ?? 0) > 0 || hintCount > 0);
   if (!b) return <Shell title="建物が見つかりません" isDemo={isDemo}>指定の建物は公開されていないか、存在しません。</Shell>;
   const rels = vm.relsByBuilding.get(b.building_id) ?? [];
   const current = rels.filter((r) => isLastingRole(r.role) || isActive(r, today));
@@ -68,7 +75,7 @@ export function BuildingDetailPage({ vm, id, today, isDemo }: { vm: ViewModel; i
             : UNKNOWN}
         </dd>
         <dt>主たる運営会社</dt>
-        <dd>{op ? op.text : UNKNOWN}</dd>
+        <dd>{locked ? "（下の案内をご覧ください）" : op ? op.text : UNKNOWN}</dd>
       </dl>
       {feat && (
         <p className="muted small">
@@ -78,6 +85,13 @@ export function BuildingDetailPage({ vm, id, today, isDemo }: { vm: ViewModel; i
         </p>
       )}
 
+      {locked ? (
+        <>
+          <h2>2. 関係企業・出典</h2>
+          <QuotaLock />
+        </>
+      ) : (
+        <>
       <h2>2. 関係企業一覧（役割別）</h2>
       {current.length === 0 && <p>{b.relationship_review.status === "completed" ? "調査済みですが、公開情報では関係企業を確認できませんでした（「関係なし」ではありません）。" : "企業関係はまだ確認されていません。"}</p>}
       {ROLES.filter((r) => byRole.has(r)).map((r) => (
@@ -121,6 +135,9 @@ export function BuildingDetailPage({ vm, id, today, isDemo }: { vm: ViewModel; i
               <RelItem key={rel.relationship_id} rel={rel} vm={vm} showRole />
             ))}
           </ul>
+        </>
+      )}
+
         </>
       )}
 

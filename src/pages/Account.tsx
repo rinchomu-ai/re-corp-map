@@ -1,11 +1,14 @@
 import { useState } from "react";
 import { authErrorMessage, openBilling, supabase, useAuth, validateCredentials } from "../auth/auth";
 import { href } from "../router";
+import { useQuota } from "../plan/quota";
+import { PLAN_PRICE_TEXT } from "../plan/QuotaUI";
 
 type Mode = "login" | "signup" | "reset";
 
 export function AccountPage() {
   const auth = useAuth();
+  const quota = useQuota();
   const [mode, setMode] = useState<Mode>("login");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -63,7 +66,20 @@ export function AccountPage() {
               <dd>{auth.email}</dd>
               <dt>プラン</dt>
               <dd>{auth.paid ? "有料プラン（契約中）" : auth.planStatus ? `無料（有料プランは${auth.planStatus === "canceled" ? "解約済み" : "停止中"}）` : "無料"}</dd>
+              {!quota.unlimited && quota.ready && (
+                <>
+                  <dt>今月の利用</dt>
+                  <dd>
+                    {quota.used} / {quota.limit}件（あと{quota.remaining}件・毎月1日に戻ります）
+                  </dd>
+                </>
+              )}
             </dl>
+            {!auth.paid && (
+              <p className="muted small">
+                無料プランでは、建物の会社の情報（運営・所有・設計・施工など）を月{quota.unlimited ? "" : quota.limit}件まで見られます（同じ建物は何度開いても1件）。有料プラン（{PLAN_PRICE_TEXT}）なら無制限です。
+              </p>
+            )}
             <div className="account__billing">
               {auth.paid || auth.planStatus ? (
                 <button className="btn" onClick={async () => { const e = await openBilling("portal"); setMsg(e ? { tone: "err", text: e } : null); }}>
@@ -71,8 +87,8 @@ export function AccountPage() {
                 </button>
               ) : null}
               {!auth.paid && (
-                <button className="btn btn--primary" onClick={async () => { const e = await openBilling("checkout"); setMsg(e ? { tone: "err", text: e } : null); }}>
-                  有料プランに申し込む
+                <button className="btn" onClick={async () => { const e = await openBilling("checkout"); setMsg(e ? { tone: "err", text: e } : null); }}>
+                  有料プランにする（{PLAN_PRICE_TEXT}・無制限）
                 </button>
               )}
             </div>
@@ -135,6 +151,11 @@ export function AccountPage() {
               )}
             </p>
             <p className="muted small">登録で保存するのはメールアドレスとパスワード（暗号化して保存）だけです。</p>
+            {!quota.unlimited && (
+              <p className="muted small">
+                建物の会社の情報は、ログインなしで月{quota.member ? "" : quota.limit}件、無料の会員登録で月{quota.memberLimit}件まで見られます。有料プラン（{PLAN_PRICE_TEXT}）なら無制限です。
+              </p>
+            )}
           </>
         )}
       </div>

@@ -28,8 +28,12 @@ export interface AuthState {
   paid: boolean;
   /** 契約の状態（Stripe のまま。active・canceled など）。契約がなければ null */
   planStatus: string | null;
+  /** 契約の状態を読み終えたか（ログインしていなければ true） */
+  planLoaded: boolean;
+  /** ログイン中の利用者のID。ログインしていなければ null */
+  userId: string | null;
 }
-const Ctx = createContext<AuthState>({ configured: false, loading: false, email: null, paid: false, planStatus: null });
+const Ctx = createContext<AuthState>({ configured: false, loading: false, email: null, paid: false, planStatus: null, planLoaded: true, userId: null });
 export const useAuth = () => useContext(Ctx);
 
 export function AuthProvider({ children }: { children: React.ReactNode }) {
@@ -46,6 +50,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     return () => data.subscription.unsubscribe();
   }, []);
   const [planStatus, setPlanStatus] = useState<string | null>(null);
+  const [planFor, setPlanFor] = useState<string | null>(null);
   const userId = session?.user.id ?? null;
   useEffect(() => {
     const sb = supabase();
@@ -55,14 +60,26 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       .select("status")
       .eq("user_id", userId)
       .maybeSingle()
-      .then(({ data }) => alive && setPlanStatus((data as { status?: string } | null)?.status ?? null));
+      .then(({ data }) => {
+        if (!alive) return;
+        setPlanStatus((data as { status?: string } | null)?.status ?? null);
+        setPlanFor(userId);
+      });
     return () => {
       alive = false;
     };
   }, [userId]);
   const value = useMemo(
-    () => ({ configured: AUTH_CONFIGURED, loading, email: session?.user.email ?? null, paid: isPaidStatus(planStatus), planStatus }),
-    [loading, session, planStatus],
+    () => ({
+      configured: AUTH_CONFIGURED,
+      loading,
+      email: session?.user.email ?? null,
+      paid: isPaidStatus(planStatus),
+      planStatus,
+      planLoaded: !userId || planFor === userId,
+      userId,
+    }),
+    [loading, session, planStatus, planFor, userId],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

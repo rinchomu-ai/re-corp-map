@@ -4,13 +4,15 @@ import type { CandidateFeature } from "../data/load";
 import { href } from "../router";
 import type { ViewModel } from "../viewModel";
 import { companyNames, heightText, latestCheckedDate, operatorSummary, relationshipStatusLabel, UNKNOWN } from "./info";
-import { HintFields } from "./Hints";
+import { HintFields, useHints } from "./Hints";
 import { AddressText } from "./Address";
 import { ringCenter } from "../domain/address";
 import { PoiNote, usePoiLabel } from "./PoiName";
 import { ReportIssue } from "./ReportIssue";
 import { useMeasuredHeight } from "../domain/plateau";
 import { TriviaSection } from "./Trivia";
+import { useLocked } from "../plan/quota";
+import { QuotaLock } from "../plan/QuotaUI";
 
 interface Props {
   vm: ViewModel;
@@ -42,6 +44,9 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
   const name = b?.name ?? f.properties.name ?? poi?.label ?? "名称未登録の建物";
   const detailHref = b ? href.building(b.building_id) : href.candidate(fid);
   const others = nearby.filter((x) => x !== fid);
+  // 会社の情報（確認済みの関係、または参考情報）がある建物だけ、無料の件数に数える
+  const hintCount = useHints(hintsOn && !b?.is_fictional ? f.properties.candidate_id : undefined)?.items.length ?? 0;
+  const locked = useLocked(b?.building_id ?? f.properties.candidate_id ?? String(fid), rels.length > 0 || hintCount > 0);
 
   return (
     <section className="card" aria-label={`${name} の概要`}>
@@ -69,13 +74,13 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
             <span className={`badge badge--status badge--${status.tone}`}>{status.text}</span>
           </div>
           <dl className="kv">
-            {op && (
+            {op && !locked && (
               <>
                 <dt>運営会社</dt>
                 <dd>{op.text}</dd>
               </>
             )}
-            {SUMMARY_ROLES.filter((r) => byRole.has(r)).map((r) => (
+            {!locked && SUMMARY_ROLES.filter((r) => byRole.has(r)).map((r) => (
               <FragmentKV key={r} k={r === "general_contractor" ? "施工会社" : r === "designer" ? "設計" : r === "developer" ? "開発会社" : "所有者"} v={companyNames(byRole.get(r)!, vm.companyById)} />
             ))}
             <dt>所在地</dt>
@@ -95,7 +100,8 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
         </div>
       </div>
       {/* デモの架空建物（実在建物の形状を借用）には実在企業の参考情報を出さない */}
-      {hintsOn && !b?.is_fictional && (
+      {locked && <QuotaLock />}
+      {!locked && hintsOn && !b?.is_fictional && (
         <HintFields
           cid={f.properties.candidate_id}
           skipRoles={[...(op ? ["operator"] : []), ...SUMMARY_ROLES.filter((r) => byRole.has(r)).map((r) => (r === "developer" ? "developer" : r))]}

@@ -8,6 +8,8 @@ import { BuildingGlyph } from "./BuildingCard";
 import { heightText, UNKNOWN } from "./info";
 import { useMeasuredHeight } from "../domain/plateau";
 import { HintFields, HintsSection, useHints } from "./Hints";
+import { useLocked } from "../plan/quota";
+import { QuotaLock } from "../plan/QuotaUI";
 import { AddressText } from "./Address";
 import { PoiNote, useHintName, usePoiLabel } from "./PoiName";
 import { ReportIssue } from "./ReportIssue";
@@ -22,6 +24,7 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
   const measured = useMeasuredHeight(b.cid);
   // 公開資料から集めた会社の情報があれば「企業関係未確認」は出さない（情報がない建物だけに出す。「関係なし」とは区別）
   const hasInfo = !!useHints(b.cid)?.items.length;
+  const locked = useLocked(b.cid, hintsOn && hasInfo);
   return (
     <section className="card" aria-label={`${name} の概要`}>
       <div className="card__grip" aria-hidden="true" />
@@ -54,7 +57,7 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
           </dl>
         </div>
       </div>
-      {hintsOn && <HintFields cid={b.cid} />}
+      {locked ? <QuotaLock /> : hintsOn && <HintFields cid={b.cid} />}
       <TriviaSection cid={b.cid} />
       <div className="card__actions">
         <a className="btn btn--primary" href={href.national(b.cid)}>
@@ -69,6 +72,7 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
 export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }: { cid: string; building: NationalBuilding | null; isDemo: boolean; hintsOn?: boolean }) {
   const hintName = useHintName(cid, b?.lng, b?.lat, !!b && !b.name);
   const poi = usePoiLabel(cid, b?.lng, b?.lat, !!b && !b.name && !hintName);
+  const locked = useLocked(cid, hintsOn && !!useHints(cid)?.items.length);
   return (
     <div className="page" role="dialog" aria-modal="true" aria-label="建物候補の詳細">
       <header className="page__head">
@@ -84,7 +88,7 @@ export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }
           この建物は公開データ（OpenStreetMap）から自動取得した<strong>建物候補</strong>です。関係企業の調査・レビューは行っていないため、確認済みの企業情報はまだありません。
           企業関係が「ない」という意味ではありません。
         </p>
-        {hintsOn && <HintsSection cid={cid} />}
+        {locked ? <QuotaLock /> : hintsOn && <HintsSection cid={cid} />}
         <TriviaSection cid={cid} />
         {b ? (
           <dl className="kv kv--wide">
