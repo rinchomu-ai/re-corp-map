@@ -24,8 +24,12 @@ export interface AuthState {
   configured: boolean;
   loading: boolean;
   email: string | null;
+  /** 有料プランの契約中か（Supabase の subscriptions 表。Stripe の通知でサーバー側が書く） */
+  paid: boolean;
+  /** 契約の状態（Stripe のまま。active・canceled など）。契約がなければ null */
+  planStatus: string | null;
 }
-const Ctx = createContext<AuthState>({ configured: false, loading: false, email: null });
+const Ctx = createContext<AuthState>({ configured: false, loading: false, email: null, paid: false, planStatus: null });
 export const useAuth = () => useContext(Ctx);
 
 export function AuthProvider({ children }: { children: React.ReactNode }) {
@@ -41,8 +45,47 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     const { data } = sb.auth.onAuthStateChange((_e, s) => setSession(s));
     return () => data.subscription.unsubscribe();
   }, []);
-  const value = useMemo(() => ({ configured: AUTH_CONFIGURED, loading, email: session?.user.email ?? null }), [loading, session]);
+  const [planStatus, setPlanStatus] = useState<string | null>(null);
+  const userId = session?.user.id ?? null;
+  useEffect(() => {
+    const sb = supabase();
+    if (!sb || !userId) return setPlanStatus(null);
+    let alive = true;
+    sb.from("subscriptions")
+      .select("status")
+      .eq("user_id", userId)
+      .maybeSingle()
+      .then(({ data }) => alive && setPlanStatus((data as { status?: string } | null)?.status ?? null));
+    return () => {
+      alive = false;
+    };
+  }, [userId]);
+  const value = useMemo(
+    () => ({ configured: AUTH_CONFIGURED, loading, email: session?.user.email ?? null, paid: isPaidStatus(planStatus), planStatus }),
+    [loading, session, planStatus],
+  );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
+}
+
+/** 有料として扱う契約の状態（Stripe の active・trialing） */
+export function isPaidStatus(status: string | null | undefined): boolean {
+  return status === "active" || status === "trialing";
+}
+
+/** 支払いの画面（申し込み・管理）の URL をサーバーからもらって移る。失敗したらエラーの文を返す */
+export async function openBilling(kind: "checkout" | "portal"): Promise<string | null> {
+  const sb = supabase();
+  const token = (await sb?.auth.getSession())?.data.session?.access_token;
+  if (!token) return "ログインしてください";
+  try {
+    const r = await fetch(`/api/${kind}`, { method: "POST", headers: { authorization: `Bearer ${token}` } });
+    const j = (await r.json().catch(() => ({}))) as { url?: string; error?: string };
+    if (!r.ok || !j.url) return j.error ?? "支払いの画面を開けませんでした";
+    location.href = j.url;
+    return null;
+  } catch {
+    return "支払いの画面を開けませんでした（回線を確かめてください）";
+  }
 }
 
 /** 入力チェック（送信前）。問題なければ null */

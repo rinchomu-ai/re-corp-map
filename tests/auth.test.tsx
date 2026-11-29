@@ -61,3 +61,14 @@ describe("会員限定モード", () => {
     expect(screen.getByText(/会員限定です/)).toBeTruthy();
   });
 });
+
+import { isPaidStatus } from "../src/auth/auth";
+describe("有料プランの判定", () => {
+  it("Stripe の active・trialing だけを有料とみなす", () => {
+    expect(isPaidStatus("active")).toBe(true);
+    expect(isPaidStatus("trialing")).toBe(true);
+    expect(isPaidStatus("past_due")).toBe(false);
+    expect(isPaidStatus("canceled")).toBe(false);
+    expect(isPaidStatus(null)).toBe(false);
+  });
+});

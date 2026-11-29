@@ -1,0 +1,30 @@
+/**
+ * POST /api/checkout：有料プランの申し込み（Stripe の決済画面の URL を返す）
+ * ログイン中の利用者だけ。金額・プランはサーバー側の STRIPE_PRICE_ID で決める（ブラウザからは受け取らない）
+ */
+import { configured, currentUser, customerOf, json, stripe, type Ctx } from "./_lib";
+
+export async function onRequestPost({ request, env }: Ctx) {
+  if (!configured(env)) return json({ error: "支払いの設定がまだです" }, 503);
+  const user = await currentUser(request, env);
+  if (!user) return json({ error: "ログインしてください" }, 401);
+  const app = env.APP_URL ?? new URL(request.url).origin;
+  const customer = await customerOf(env, user.id);
+  try {
+    const s = await stripe(env, "checkout/sessions", {
+      mode: "subscription",
+      "line_items[0][price]": env.STRIPE_PRICE_ID!,
+      "line_items[0][quantity]": "1",
+      client_reference_id: user.id,
+      "metadata[user_id]": user.id,
+      "subscription_data[metadata][user_id]": user.id,
+      ...(customer ? { customer } : user.email ? { customer_email: user.email } : {}),
+      locale: "ja",
+      success_url: `${app}/#/account?paid=1`,
+      cancel_url: `${app}/#/account`,
+    });
+    return json({ url: s.url });
+  } catch (e) {
+    return json({ error: String((e as Error).message) }, 502);
+  }
+}

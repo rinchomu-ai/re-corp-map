@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { authErrorMessage, supabase, useAuth, validateCredentials } from "../auth/auth";
+import { authErrorMessage, openBilling, supabase, useAuth, validateCredentials } from "../auth/auth";
 import { href } from "../router";
 
 type Mode = "login" | "signup" | "reset";
@@ -61,7 +61,26 @@ export function AccountPage() {
             <dl className="kv kv--wide">
               <dt>メールアドレス</dt>
               <dd>{auth.email}</dd>
+              <dt>プラン</dt>
+              <dd>{auth.paid ? "有料プラン（契約中）" : auth.planStatus ? `無料（有料プランは${auth.planStatus === "canceled" ? "解約済み" : "停止中"}）` : "無料"}</dd>
             </dl>
+            <div className="account__billing">
+              {auth.paid || auth.planStatus ? (
+                <button className="btn" onClick={async () => { const e = await openBilling("portal"); setMsg(e ? { tone: "err", text: e } : null); }}>
+                  支払いの管理（カードの変更・解約）
+                </button>
+              ) : null}
+              {!auth.paid && (
+                <button className="btn btn--primary" onClick={async () => { const e = await openBilling("checkout"); setMsg(e ? { tone: "err", text: e } : null); }}>
+                  有料プランに申し込む
+                </button>
+              )}
+            </div>
+            {msg && (
+              <p className={msg.tone === "ok" ? "account__ok" : "account__err"} role={msg.tone === "err" ? "alert" : "status"}>
+                {msg.text}
+              </p>
+            )}
             <button className="btn" onClick={() => supabase()?.auth.signOut()}>
               ログアウト
             </button>
