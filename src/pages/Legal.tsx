@@ -15,9 +15,9 @@ export const LEGAL_INFO = {
   /** 問い合わせ先メールアドレス */
   email: "",
   /** 管轄裁判所（例：東京地方裁判所） */
-  court: "",
+  court: "長崎地方裁判所",
   /** 制定日（例：2026年12月1日） */
-  enactedAt: "",
+  enactedAt: "2026年12月9日",
 };
 export const SERVICE_NAME = "建物と企業マップ（re-corp-map）";
 export const PRICE_TEXT = "月額980円（税込）";
