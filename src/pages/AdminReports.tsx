@@ -4,6 +4,7 @@
  */
 import { useEffect, useState } from "react";
 import { supabase } from "../auth/auth";
+import { formatPeriod } from "../domain/period";
 import { href } from "../router";
 
 interface Change {
@@ -14,6 +15,8 @@ interface Change {
   before?: string | null;
   after?: string | null;
   floors?: string | null;
+  valid_from?: string | null;
+  valid_to?: string | null;
   include?: boolean;
 }
 interface Report {
@@ -107,6 +110,7 @@ function ReportCard({ r, onDone }: { r: Report; onDone: () => void }) {
                 <th>種類</th>
                 <th>修正前</th>
                 <th>修正後（書き換えられます）</th>
+                <th>期間（会社だけ・任意）</th>
               </tr>
             </thead>
             <tbody>
@@ -136,6 +140,36 @@ function ReportCard({ r, onDone }: { r: Report; onDone: () => void }) {
                         aria-label="修正後"
                         onChange={(e) => setRows((x) => x.map((y, j) => (j === i ? { ...y, after: e.target.value } : y)))}
                       />
+                    )}
+                  </td>
+                  <td>
+                    {c.field === "company" && c.action !== "remove" ? (
+                      <span className="admin__period">
+                        <input
+                          type="text"
+                          inputMode="numeric"
+                          value={c.valid_from ?? ""}
+                          disabled={done}
+                          maxLength={7}
+                          placeholder="いつから"
+                          aria-label="いつから（例：2019 か 2019-04）"
+                          onChange={(e) => setRows((x) => x.map((y, j) => (j === i ? { ...y, valid_from: e.target.value } : y)))}
+                        />
+                        〜
+                        <input
+                          type="text"
+                          inputMode="numeric"
+                          value={c.valid_to ?? ""}
+                          disabled={done}
+                          maxLength={7}
+                          placeholder="いつまで"
+                          aria-label="いつまで（例：2019 か 2019-04）"
+                          onChange={(e) => setRows((x) => x.map((y, j) => (j === i ? { ...y, valid_to: e.target.value } : y)))}
+                        />
+                        {(c.valid_from || c.valid_to) && <span className="muted small">{formatPeriod(c.valid_from, c.valid_to)}</span>}
+                      </span>
+                    ) : (
+                      "—"
                     )}
                   </td>
                 </tr>
@@ -212,7 +246,7 @@ export function ReportsPanel() {
         </label>
       </div>
       <p className="muted small">
-        反映すると、すぐにサイトの表示に上書きされます。会員がその月に送った指摘が{reward}件採用されると、翌月の有料プランが自動で無料になります。
+        反映すると、すぐにサイトの表示に上書きされます。会社が途中で変わったときは、前の会社に「いつまで」、新しい会社に「いつから」を入れてください（例：2019 か 2019-04）。会員がその月に送った指摘が{reward}件採用されると、翌月の有料プランが自動で無料になります。
       </p>
       {err && <p className="account__err">{err}</p>}
       {!reports ? (

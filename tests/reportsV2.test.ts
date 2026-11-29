@@ -36,7 +36,7 @@ describe("管理ページの反映", () => {
   ];
   it("チェックを外した項目と、修正後が空の項目は反映しない（削除はそのまま）", () => {
     const rows = overrideRows("osm:way/9", 7, [changes[0], { ...changes[1], include: false }, changes[2]]);
-    expect(rows).toEqual([{ building_key: "way/9", field: "name", role: null, action: "change", before: "旧", after: "新", floors: null, report_id: 7 }]);
+    expect(rows).toEqual([{ building_key: "way/9", field: "name", role: null, action: "change", before: "旧", after: "新", floors: null, valid_from: null, valid_to: null, report_id: 7 }]);
   });
   it("送られたままを全部反映なら applied、外した・書き換えたら partial", () => {
     expect(isWholeApply(changes, changes.map((c) => ({ ...c, include: true })))).toBe(true);

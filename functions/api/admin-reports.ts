@@ -8,6 +8,7 @@
  *             "discard" 破棄
  * 採用（applied・partial）になった指摘が、送った月に REWARD_COUNT 件に届いた会員には、翌月の有料プランを無料で付ける（plan_grants）
  */
+import { normalizePeriod } from "../../src/domain/period";
 import { json, requireAdmin, sbHeaders, stripe, type Ctx, type Env } from "./_lib";
 
 /** この数だけ採用されたら翌月無料 */
@@ -23,6 +24,9 @@ export interface Change {
   before?: string | null;
   after?: string | null;
   floors?: string | null;
+  /** 会社が関わっていた期間（"2019" か "2019-04"）。形が違えば付けない */
+  valid_from?: string | null;
+  valid_to?: string | null;
   include?: boolean;
 }
 
@@ -56,6 +60,8 @@ export function overrideRows(buildingKey: string, reportId: number, changes: Cha
       before: clip(c.before),
       after: c.action === "remove" ? null : clip(String(c.after ?? "").normalize("NFKC")),
       floors: c.field === "company" && c.action !== "remove" ? clip(c.floors, 60) : null,
+      valid_from: c.field === "company" && c.action !== "remove" ? normalizePeriod(c.valid_from) : null,
+      valid_to: c.field === "company" && c.action !== "remove" ? normalizePeriod(c.valid_to) : null,
       report_id: reportId,
     }));
 }
@@ -63,7 +69,8 @@ export function overrideRows(buildingKey: string, reportId: number, changes: Cha
 /** 送られた内容のまま全部反映したか（外した・書き換えた項目があれば一部反映） */
 export function isWholeApply(original: Change[], edited: Change[]): boolean {
   if (original.length !== edited.length) return false;
-  return edited.every((c, i) => c.include !== false && (c.after ?? null) === (original[i].after ?? null));
+  const same = (a: unknown, b: unknown) => (a || null) === (b || null);
+  return edited.every((c, i) => c.include !== false && same(c.after, original[i].after) && same(c.valid_from, original[i].valid_from) && same(c.valid_to, original[i].valid_to));
 }
 
 /** 日本時間の翌月の末日（YYYY-MM-DD） */

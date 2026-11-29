@@ -8,6 +8,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { applyOverrides, useBuildingOverride } from "../data/overrides";
 import { canonicalCompany, companyKey } from "../domain/companyName";
+import { formatPeriod, isEnded } from "../domain/period";
 import { buildHintIndex, expandHintsIndex, hintRegion, isEstimatedItem, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
 
 import { useCompanyLabel } from "./CompanyNotes";
@@ -118,7 +119,7 @@ export function HintsSection({ cid, compact = false }: { cid: string | null | un
             {(i.estimated || isEstimatedItem(i)) && <span className="tag-unverified" title="位置や名前から推した情報です。間違いは指摘できます">推定</span>}
             <span className="muted"> ・{i.source === "official_site" ? "公式サイト" : i.source === "jawiki" ? "ウィキペディア" : i.source === "osm" ? "OSM" : i.source === "brand" ? "建物名から推定" : i.source === "research" ? "個別調査" : i.source === "houjin" ? "同名法人から推定" : "Wikidata"}</span>
             {i.flags.some((f) => f === "Wikidataと一致" || f === "公式サイトの物件一覧にも掲載" || f === "ウィキペディアにも記載" || f === "OSMのタグにも記載" || f === "建物名のブランドとも一致" || f === "公式サイトにも掲載" || f === "個別調査でも確認") ? <span className="badge badge--ok">2つの情報源で一致</span> : null}
-            {i.valid_to && <span className="muted">（〜{i.valid_to}）</span>}
+            {(i.valid_from || i.valid_to) && <span className="muted">（{formatPeriod(i.valid_from, i.valid_to)}）</span>}
             {i.ownership && (
               <div className="hints__ownership">
                 {i.ownership.building_share_pct !== null && (
@@ -261,12 +262,16 @@ export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: strin
   const rows = FIELD_ROLES.filter((r) => !skipRoles.includes(r.role))
     .map((r) => {
       const its = h.items.filter((i) => i.role === r.role);
-      const names = rankCompanies(its);
+      const entries = rankCompanyEntries(its);
+      // 今の会社と、期間が終わった以前の会社に分ける（全部終わっていれば、そのまま出す）
+      const now = entries.filter((e) => !e.ended);
+      const past = now.length ? entries.filter((e) => e.ended) : [];
+      const current = now.length ? now : entries;
       // 同じ会社が推定と資料の両方にあれば、資料のほう（印なし）を優先
-      const est = new Set(names.filter((n) => its.filter((i) => i.company === n).every((i) => i.estimated || isEstimatedItem(i))));
-      return { ...r, names, est };
+      const est = new Set(entries.map((e) => e.name).filter((n) => its.filter((i) => canonicalCompany(i.company) === n).every((i) => i.estimated || isEstimatedItem(i))));
+      return { ...r, current, past, est };
     })
-    .filter((r) => r.names.length);
+    .filter((r) => r.current.length);
   // REIT（投資法人）が所有・運営などで関わっていれば、役割を問わず運用会社の株主（スポンサー）を出す。確認済みの欄に出ている REIT も含める
   const reits = reitNames([...reitsAlso, ...h.items.map((i) => i.company)]);
   if (!rows.length) return reits.length ? <ReitSponsors reits={reits} compact /> : null;
@@ -283,14 +288,15 @@ export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: strin
           <div key={r.role} style={{ display: "contents" }}>
             <dt>{r.label}</dt>
             <dd>
-              {(openRoles.has(r.role) ? r.names : r.names.slice(0, 1)).map((n, k) => (
-                <span key={n}>
+              {(openRoles.has(r.role) ? r.current : r.current.slice(0, 1)).map((e, k) => (
+                <span key={e.name}>
                   {k > 0 && "、"}
-                  {label(n)}
-                  {r.est.has(n) && <span className="tag-unverified" title="位置や名前から推した情報です。間違いは指摘できます">推定</span>}
+                  {label(e.name)}
+                  {e.period && <span className="muted">（{e.period}）</span>}
+                  {r.est.has(e.name) && <span className="tag-unverified" title="位置や名前から推した情報です。間違いは指摘できます">推定</span>}
                 </span>
               ))}
-              {r.names.length > 1 && (
+              {r.current.length > 1 && (
                 <button
                   type="button"
                   className="linkbtn hintfields__more"
@@ -304,8 +310,20 @@ export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: strin
                     })
                   }
                 >
-                  {openRoles.has(r.role) ? "閉じる" : `ほか${r.names.length - 1}社`}
+                  {openRoles.has(r.role) ? "閉じる" : `ほか${r.current.length - 1}社`}
                 </button>
+              )}
+              {r.past.length > 0 && (
+                <span className="hintfields__past">
+                  以前：
+                  {r.past.map((e, k) => (
+                    <span key={e.name}>
+                      {k > 0 && "、"}
+                      {label(e.name)}
+                      {e.period && `（${e.period}）`}
+                    </span>
+                  ))}
+                </span>
               )}
             </dd>
           </div>
@@ -331,17 +349,35 @@ export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: strin
 const SOURCE_RANK: Record<string, number> = { official_site: 1, wikidata: 2, jawiki: 3, research: 4, houjin: 5, osm: 6, brand: 7 };
 /** 会社名の書き方違いをそろえる（同じ会社を1社にまとめるため） */
 export { companyKey } from "../domain/companyName";
-/** 役割の中の会社を確かな順に並べ、書き方違いの同じ会社をまとめる（先に出た書き方を使う） */
-export function rankCompanies(items: HintItem[]): string[] {
+export interface CompanyEntry {
+  name: string;
+  /** 関わっていた期間の表示（例：2019年から・2019年まで・1989年〜2019年）。なければ空 */
+  period: string;
+  /** 期間が終わった（以前の）会社 */
+  ended: boolean;
+}
+
+/**
+ * 役割の中の会社を確かな順に並べ、書き方違いの同じ会社をまとめる（先に出た書き方を使う）。
+ * 期間が終わった会社は、今の会社のあとに回す
+ */
+export function rankCompanyEntries(items: HintItem[], now = new Date()): CompanyEntry[] {
   const score = (i: HintItem) => (i.flags?.includes("利用者の指摘で修正") ? 0 : 10) + (i.estimated || isEstimatedItem(i) ? 20 : 0) + (SOURCE_RANK[i.source ?? ""] ?? 8);
   const sorted = items.map((i, n) => ({ i, n, s: score(i) })).sort((a, b) => a.s - b.s || a.n - b.n);
-  const seen = new Set<string>();
-  const out: string[] = [];
+  const byKey = new Map<string, CompanyEntry>();
   for (const { i } of sorted) {
     const k = companyKey(i.company);
-    if (seen.has(k)) continue;
-    seen.add(k);
-    out.push(canonicalCompany(i.company));
+    const period = formatPeriod(i.valid_from, i.valid_to);
+    const e = byKey.get(k);
+    if (!e) byKey.set(k, { name: canonicalCompany(i.company), period, ended: isEnded(i.valid_to, now) });
+    // 先に出たものに期間がなければ、同じ会社のほかの情報の期間を使う
+    else if (!e.period && period) Object.assign(e, { period, ended: isEnded(i.valid_to, now) });
   }
-  return out;
+  const list = [...byKey.values()];
+  return [...list.filter((e) => !e.ended), ...list.filter((e) => e.ended)];
+}
+
+/** 役割の中の会社の名前を、確かな順に（rankCompanyEntries の名前だけ） */
+export function rankCompanies(items: HintItem[]): string[] {
+  return rankCompanyEntries(items).map((e) => e.name);
 }

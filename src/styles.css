@@ -1828,3 +1828,30 @@ a.iconbtn {
   margin-left: 6px;
   font-size: 12px;
 }
+/* 期間が終わった以前の会社（例：以前：沖電気工業（2019年まで）） */
+.hintfields__past {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--muted, #666);
+}
+/* 指摘の「期間（任意）」：いつから〜いつまで */
+.report__period {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 6px;
+  font-size: 13px;
+}
+.report__period .report__num input {
+  width: 5em;
+}
+.admin__period {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.admin__period input {
+  width: 6em;
+}

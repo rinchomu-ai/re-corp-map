@@ -4,6 +4,7 @@
  * - 今出している情報（建物名・竣工年・高さ・階数・役割ごとの会社）を並べ、直したいものにチェックを入れて「修正前 → 修正後」を書く
  * - 会社名は入力すると、登録済みの会社から候補を出す（選べば入る。なければそのまま書けばよい）
  * - 会社には「関わる階」（例：22階以上）を付けられる。竣工年・高さ・階数は数字だけ
+ * - 会社には「期間（任意）」も付けられる（○年から・○年まで）。会社が変わったときは、前の会社に「いつまで」、新しい会社に「いつから」を入れる
  * - 新しい情報（竣工年・高さ・階数・会社）も足せる。会社は「この会社は関わっていない」（削除）も選べる
  * - 送り先は Supabase の building_reports 表（kind = "edit"、changes に項目ごとの修正）。管理ページで反映・一部修正・保留・破棄を選ぶ
  * - 送るのは 建物ID・建物名・修正の項目・詳細・出典URL・端末の番号 だけ（ログイン中なら利用者ID）。メールアドレス等は送らない
@@ -12,8 +13,9 @@
 import { useMemo, useState } from "react";
 import { AUTH_CONFIGURED, supabase, useAuth } from "../auth/auth";
 import { formatCompletion, ROLE_OPTIONS } from "../data/overrides";
+import { normalizePeriod, periodOrderOk } from "../domain/period";
 import { visitorId } from "../plan/quota";
-import { companyKey, rankCompanies, useHintIndex, useHints } from "./Hints";
+import { companyKey, rankCompanyEntries, useHintIndex, useHints } from "./Hints";
 
 /** この数だけ採用されたら翌月無料（functions/api/admin-reports.ts の REWARD_COUNT と同じ） */
 export const REWARD_COUNT = 5;
@@ -28,6 +30,9 @@ export interface ReportChange {
   after?: string | null;
   /** 会社が関わる階（例：22階以上） */
   floors?: string | null;
+  /** 会社が関わっていた期間（"2019" か "2019-04"）。任意 */
+  valid_from?: string | null;
+  valid_to?: string | null;
 }
 
 interface Fact {
@@ -37,6 +42,8 @@ interface Fact {
   role?: string;
   role_label?: string;
   value: string;
+  /** 今出している期間の表示（会社だけ） */
+  period?: string;
 }
 
 const NUMERIC: Field[] = ["completion_year", "height", "levels"];
@@ -54,6 +61,10 @@ export function validateReport(changes: ReportChange[], message: string): string
       if (!m || Number(m[1]) < 1800 || Number(m[1]) > 2100) return "竣工年は西暦の4けた（例：2017）で入れてください";
       if (m[2] && (Number(m[2]) < 1 || Number(m[2]) > 12)) return "竣工の月は1〜12で選んでください";
     } else if (NUMERIC.includes(c.field) && !/^\d+$/.test(v)) return "高さ・階数は数字だけで入れてください";
+    if (c.field === "company") {
+      if ((c.valid_from && !normalizePeriod(c.valid_from)) || (c.valid_to && !normalizePeriod(c.valid_to))) return "期間は西暦の4けた（例：2019）で入れてください";
+      if (!periodOrderOk(c.valid_from, c.valid_to)) return "期間の「いつから」が「いつまで」より後になっています";
+    }
   }
   if (message.trim().length > 2000) return "詳細は2000字以内で書いてください";
   return null;
@@ -109,13 +120,13 @@ export function CompanyInput({ value, onChange, label }: { value: string; onChan
   );
 }
 
-/** 竣工年の入力欄：年（数字4けた）＋月（任意）。値は "2017" または "2017-04" */
-function YearMonthInput({ value, onChange, label }: { value: string; onChange: (v: string) => void; label: string }) {
+/** 竣工年・期間の入力欄：年（数字4けた）＋月（任意）。値は "2017" または "2017-04" */
+function YearMonthInput({ value, onChange, label, placeholder = "例：2017" }: { value: string; onChange: (v: string) => void; label: string; placeholder?: string }) {
   const [y, mo] = value.split("-");
   const set = (yy: string, mm: string) => onChange(mm ? `${yy}-${mm.padStart(2, "0")}` : yy);
   return (
     <span className="report__num">
-      <input type="text" inputMode="numeric" pattern="[0-9]*" value={y ?? ""} maxLength={4} placeholder="例：2017" aria-label={`${label}（年）`} onChange={(e) => set(onlyDigits(e.target.value), mo ?? "")} />
+      <input type="text" inputMode="numeric" pattern="[0-9]*" value={y ?? ""} maxLength={4} placeholder={placeholder} aria-label={`${label}（年）`} onChange={(e) => set(onlyDigits(e.target.value), mo ?? "")} />
       <span className="muted">年</span>
       <select value={mo ? String(Number(mo)) : ""} aria-label={`${label}（月・任意）`} onChange={(e) => set(y ?? "", e.target.value)}>
         <option value="">月（任意）</option>
@@ -125,6 +136,19 @@ function YearMonthInput({ value, onChange, label }: { value: string; onChange: (
           </option>
         ))}
       </select>
+    </span>
+  );
+}
+
+/** 会社が関わっていた期間（任意）：いつから〜いつまで。片方だけでもよい */
+function PeriodInput({ from, to, onChange }: { from: string; to: string; onChange: (patch: { from?: string; to?: string }) => void }) {
+  return (
+    <span className="report__period">
+      <span className="muted">期間（任意）</span>
+      <YearMonthInput value={from} label="いつから" placeholder="いつから" onChange={(v) => onChange({ from: v })} />
+      <span className="muted">から</span>
+      <YearMonthInput value={to} label="いつまで" placeholder="いつまで" onChange={(v) => onChange({ to: v })} />
+      <span className="muted">まで</span>
     </span>
   );
 }
@@ -148,6 +172,22 @@ function NumberInput({ value, onChange, field, label }: { value: string; onChang
   );
 }
 
+interface Pick {
+  after: string;
+  remove: boolean;
+  floors: string;
+  /** 期間（"2019" か "2019-04"。空なら付けない） */
+  from: string;
+  to: string;
+}
+interface Add {
+  kind: string;
+  value: string;
+  floors: string;
+  from: string;
+  to: string;
+}
+
 export function ReportIssue({
   buildingId,
   buildingName,
@@ -169,8 +209,8 @@ export function ReportIssue({
   const auth = useAuth();
   const hints = useHints(cid);
   const [open, setOpen] = useState(false);
-  const [picked, setPicked] = useState<Record<string, { after: string; remove: boolean; floors: string }>>({});
-  const [adds, setAdds] = useState<{ kind: string; value: string; floors: string }[]>([]);
+  const [picked, setPicked] = useState<Record<string, Pick>>({});
+  const [adds, setAdds] = useState<Add[]>([]);
   const [message, setMessage] = useState("");
   const [source, setSource] = useState("");
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
@@ -186,7 +226,7 @@ export function ReportIssue({
     const items = hints?.items ?? [];
     for (const [role, roleLabel] of ROLE_OPTIONS) {
       const its = items.filter((i) => i.role === role);
-      for (const company of rankCompanies(its)) fs.push({ id: `company:${role}:${company}`, label: its[0]?.role_label || roleLabel, field: "company", role, role_label: roleLabel, value: company });
+      for (const e of rankCompanyEntries(its)) fs.push({ id: `company:${role}:${e.name}`, label: its[0]?.role_label || roleLabel, field: "company", role, role_label: roleLabel, value: e.name, period: e.period });
     }
     return fs;
   }, [buildingName, completionYear, height, levels, hints]);
@@ -204,21 +244,34 @@ export function ReportIssue({
       const p = picked[f.id];
       if (!p) continue;
       const action = p.remove ? "remove" : f.value ? "change" : "add";
+      const company = f.field === "company" && !p.remove;
+      // 会社名はそのままで期間だけ足すときは、今の会社名を修正後にする
+      const after = p.remove ? null : p.after.trim() || (company && (p.from || p.to) ? f.value : "");
       out.push({
         field: f.field,
         role: f.role ?? null,
         role_label: f.role_label ?? null,
         action,
         before: f.value || null,
-        after: p.remove ? null : p.after.trim(),
-        floors: f.field === "company" && !p.remove ? p.floors.trim() || null : null,
+        after,
+        floors: company ? p.floors.trim() || null : null,
+        ...(company && (p.from || p.to) ? { valid_from: p.from || null, valid_to: p.to || null } : {}),
       });
     }
     for (const a of adds) {
       if (!a.value.trim()) continue;
       if (a.kind.startsWith("company:")) {
         const role = a.kind.replace(/^company:/, "");
-        out.push({ field: "company", role, role_label: ROLE_OPTIONS.find(([r]) => r === role)?.[1] ?? role, action: "add", before: null, after: a.value.trim(), floors: a.floors.trim() || null });
+        out.push({
+          field: "company",
+          role,
+          role_label: ROLE_OPTIONS.find(([r]) => r === role)?.[1] ?? role,
+          action: "add",
+          before: null,
+          after: a.value.trim(),
+          floors: a.floors.trim() || null,
+          ...(a.from || a.to ? { valid_from: a.from || null, valid_to: a.to || null } : {}),
+        });
       } else out.push({ field: a.kind as Field, action: "add", before: null, after: a.value.trim() });
     }
     return out;
@@ -270,10 +323,10 @@ export function ReportIssue({
     setPicked((p) => {
       const n = { ...p };
       if (n[f.id]) delete n[f.id];
-      else n[f.id] = { after: "", remove: false, floors: "" };
+      else n[f.id] = { after: "", remove: false, floors: "", from: "", to: "" };
       return n;
     });
-  const setPick = (id: string, patch: Partial<{ after: string; remove: boolean; floors: string }>) => setPicked((x) => ({ ...x, [id]: { ...x[id], ...patch } }));
+  const setPick = (id: string, patch: Partial<Pick>) => setPicked((x) => ({ ...x, [id]: { ...x[id], ...patch } }));
 
   const addKinds: [string, string][] = [
     ...(!completionYear ? ([["completion_year", "竣工年"]] as [string, string][]) : []),
@@ -321,6 +374,7 @@ export function ReportIssue({
                     </p>
                   )}
                   <p className="muted small">直したい項目にチェックを入れて、正しい内容を書いてください（いくつでも選べます）。</p>
+                  <p className="muted small">会社が途中で変わったときは、前の会社に「いつまで」、新しい会社に「いつから」を入れてください（例：2019年までは A社、2019年からは B社）。</p>
                   <ul className="report__facts">
                     {facts.map((f) => {
                       const p = picked[f.id];
@@ -331,6 +385,7 @@ export function ReportIssue({
                             <span className="report__label">{f.label}</span>
                             <span className="report__before">
                               {f.value ? (f.field === "completion_year" ? formatCompletion(f.value) : `${f.value}${f.field === "company" || f.field === "name" ? "" : UNIT[f.field]}`) : "（不明）"}
+                              {f.period && <span className="muted">（{f.period}）</span>}
                             </span>
                           </label>
                           {p && (
@@ -340,6 +395,8 @@ export function ReportIssue({
                                   <>
                                     <CompanyInput value={p.after} label={`${f.label}の修正後`} onChange={(v) => setPick(f.id, { after: v })} />
                                     <input type="text" value={p.floors} maxLength={60} placeholder="関わる階（任意。例：1〜3階）" aria-label="関わる階" onChange={(e) => setPick(f.id, { floors: e.target.value })} />
+                                    <PeriodInput from={p.from} to={p.to} onChange={(x) => setPick(f.id, x)} />
+                                    <span className="muted small">会社名はそのままで期間だけ足すときは、会社名を空のままにしてください。</span>
                                   </>
                                 ) : f.field === "completion_year" ? (
                                   <YearMonthInput value={p.after} label={`${f.label}の修正後`} onChange={(v) => setPick(f.id, { after: v })} />
@@ -361,7 +418,7 @@ export function ReportIssue({
                   </ul>
 
                   {adds.map((a, i) => {
-                    const setAdd = (patch: Partial<{ kind: string; value: string; floors: string }>) => setAdds((x) => x.map((y, j) => (j === i ? { ...y, ...patch } : y)));
+                    const setAdd = (patch: Partial<Add>) => setAdds((x) => x.map((y, j) => (j === i ? { ...y, ...patch } : y)));
                     const numeric = NUMERIC.includes(a.kind as Field);
                     return (
                       <div key={i} className="report__add">
@@ -380,6 +437,7 @@ export function ReportIssue({
                           <>
                             <CompanyInput value={a.value} label="追加する会社" onChange={(v) => setAdd({ value: v })} />
                             <input type="text" value={a.floors} maxLength={60} placeholder="関わる階（任意）" aria-label="関わる階" onChange={(e) => setAdd({ floors: e.target.value })} />
+                            <PeriodInput from={a.from} to={a.to} onChange={(x) => setAdd(x)} />
                           </>
                         )}
                         <button type="button" className="btn" aria-label="この行を消す" onClick={() => setAdds((x) => x.filter((_, j) => j !== i))}>
@@ -388,7 +446,7 @@ export function ReportIssue({
                       </div>
                     );
                   })}
-                  <button type="button" className="btn" onClick={() => setAdds((x) => [...x, { kind: addKinds[0][0], value: "", floors: "" }])}>
+                  <button type="button" className="btn" onClick={() => setAdds((x) => [...x, { kind: addKinds[0][0], value: "", floors: "", from: "", to: "" }])}>
                     ＋ 新しい情報を足す
                   </button>
 

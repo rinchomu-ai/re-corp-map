@@ -18,6 +18,9 @@ export interface OverrideRow {
   after: string | null;
   /** 会社が関わる階（例：22階以上）。あれば会社名のあとに出す */
   floors?: string | null;
+  /** 会社が関わっていた期間（"2019" か "2019-04"）。いつからだけ・いつまでだけでもよい */
+  valid_from?: string | null;
+  valid_to?: string | null;
 }
 export interface BuildingOverride {
   name?: string;
@@ -64,7 +67,10 @@ export function applyCompanyOverrides(items: HintItem[], ops: OverrideRow[]): Hi
     // 階があれば会社名のあとに付ける（例：アスコットジャパン（22階以上））
     const shown = op.after ? (op.floors ? `${op.after}（${op.floors}）` : op.after) : null;
     if (op.action === "remove") out = out.filter((i) => !same(i));
-    else if (op.action === "change" && out.some(same)) out = out.map((i) => (same(i) ? { ...i, company: shown ?? i.company, estimated: false, flags: ["利用者の指摘で修正"] } : i));
+    else if (op.action === "change" && out.some(same))
+      out = out.map((i) =>
+        same(i) ? { ...i, company: shown ?? i.company, estimated: false, flags: ["利用者の指摘で修正"], valid_from: op.valid_from ?? i.valid_from, valid_to: op.valid_to ?? i.valid_to } : i,
+      );
     else if (shown && !out.some((i) => i.role === op.role && i.company === shown))
       out.push({
         key: `override:${op.id}`,
@@ -72,8 +78,8 @@ export function applyCompanyOverrides(items: HintItem[], ops: OverrideRow[]): Hi
         role_label: roleLabel(op.role),
         company: shown,
         company_wikidata: "",
-        valid_from: null,
-        valid_to: null,
+        valid_from: op.valid_from ?? null,
+        valid_to: op.valid_to ?? null,
         reference_urls: [],
         flags: ["利用者の指摘で修正"],
         source: "research",
@@ -96,7 +102,7 @@ export function OverridesProvider({ children }: { children: React.ReactNode }) {
     let alive = true;
     void sb
       .from("building_overrides")
-      .select("id,building_key,field,role,action,before,after,floors")
+      .select("id,building_key,field,role,action,before,after,floors,valid_from,valid_to")
       .order("id")
       .limit(10000)
       .then(({ data }) => alive && data && setMap(groupOverrides(data as OverrideRow[])));
