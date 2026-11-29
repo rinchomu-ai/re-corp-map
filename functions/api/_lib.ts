@@ -32,12 +32,19 @@ export async function currentUser(req: Request, env: Env): Promise<{ id: string;
   return u.id ? { id: u.id, email: u.email ?? null } : null;
 }
 
-/** Stripe の API（SDK を使わず form 形式で呼ぶ） */
-export async function stripe(env: Env, path: string, params: Record<string, string>): Promise<any> {
+/** Stripe の API の版を固定する（アカウント側の既定の版が変わっても返り値の形が変わらないように） */
+export const STRIPE_API_VERSION = "2025-03-31.basil";
+
+/** Stripe の API（SDK を使わず form 形式で呼ぶ）。params なしは読み出し（GET） */
+export async function stripe(env: Env, path: string, params?: Record<string, string>): Promise<any> {
   const r = await fetch(`https://api.stripe.com/v1/${path}`, {
-    method: "POST",
-    headers: { authorization: `Bearer ${env.STRIPE_SECRET_KEY}`, "content-type": "application/x-www-form-urlencoded" },
-    body: new URLSearchParams(params).toString(),
+    method: params ? "POST" : "GET",
+    headers: {
+      authorization: `Bearer ${env.STRIPE_SECRET_KEY}`,
+      "stripe-version": STRIPE_API_VERSION,
+      ...(params ? { "content-type": "application/x-www-form-urlencoded" } : {}),
+    },
+    ...(params ? { body: new URLSearchParams(params).toString() } : {}),
   });
   const j = await r.json();
   if (!r.ok) throw new Error((j as any)?.error?.message ?? `Stripe ${r.status}`);
@@ -59,13 +66,38 @@ export async function saveSubscription(env: Env, row: Record<string, unknown>) {
   if (!r.ok) throw new Error(`Supabase ${r.status} ${await r.text()}`);
 }
 
-/** 利用者の Stripe の顧客ID（subscriptions 表から） */
-export async function customerOf(env: Env, userId: string): Promise<string | null> {
-  const r = await fetch(`${env.SUPABASE_URL}/rest/v1/subscriptions?user_id=eq.${encodeURIComponent(userId)}&select=stripe_customer_id`, {
+/** 利用者の契約の行（subscriptions 表から）。なければ null */
+export async function subscriptionOf(env: Env, userId: string): Promise<{ stripe_customer_id: string | null; status: string | null } | null> {
+  const r = await fetch(`${env.SUPABASE_URL}/rest/v1/subscriptions?user_id=eq.${encodeURIComponent(userId)}&select=stripe_customer_id,status`, {
     headers: { apikey: env.SUPABASE_SERVICE_ROLE_KEY!, authorization: `Bearer ${env.SUPABASE_SERVICE_ROLE_KEY}` },
   });
   if (!r.ok) return null;
-  return ((await r.json()) as { stripe_customer_id?: string }[])[0]?.stripe_customer_id ?? null;
+  return ((await r.json()) as { stripe_customer_id: string | null; status: string | null }[])[0] ?? null;
+}
+
+/** 利用者の Stripe の顧客ID（subscriptions 表から） */
+export async function customerOf(env: Env, userId: string): Promise<string | null> {
+  return (await subscriptionOf(env, userId))?.stripe_customer_id ?? null;
+}
+
+/** 契約が続いている状態（もう一度申し込ませない）。past_due（支払い待ち）も含む */
+export const LIVE_STATUSES = new Set(["active", "trialing", "past_due", "unpaid", "incomplete"]);
+
+/**
+ * Stripe の契約オブジェクトから表に書く行を作る。
+ * current_period_end は API 2025-03-31 以降は契約の明細（items）側にあるので両方を見る
+ */
+export function subscriptionRow(sub: any): Record<string, unknown> | null {
+  const userId = sub?.metadata?.user_id;
+  if (!userId) return null;
+  const end = sub.current_period_end ?? sub.items?.data?.[0]?.current_period_end ?? null;
+  return {
+    user_id: userId,
+    status: sub.status,
+    stripe_customer_id: typeof sub.customer === "string" ? sub.customer : sub.customer?.id ?? null,
+    stripe_subscription_id: sub.id,
+    current_period_end: end ? new Date(end * 1000).toISOString() : null,
+  };
 }
 
 export const configured = (env: Env) => !!(env.STRIPE_SECRET_KEY && env.STRIPE_PRICE_ID && env.SUPABASE_URL && env.SUPABASE_ANON_KEY && env.SUPABASE_SERVICE_ROLE_KEY);

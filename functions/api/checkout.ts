@@ -2,14 +2,17 @@
  * POST /api/checkout：有料プランの申し込み（Stripe の決済画面の URL を返す）
  * ログイン中の利用者だけ。金額・プランはサーバー側の STRIPE_PRICE_ID で決める（ブラウザからは受け取らない）
  */
-import { configured, currentUser, customerOf, json, stripe, type Ctx } from "./_lib";
+import { configured, currentUser, json, LIVE_STATUSES, stripe, subscriptionOf, type Ctx } from "./_lib";
 
 export async function onRequestPost({ request, env }: Ctx) {
   if (!configured(env)) return json({ error: "支払いの設定がまだです" }, 503);
   const user = await currentUser(request, env);
   if (!user) return json({ error: "ログインしてください" }, 401);
   const app = env.APP_URL ?? new URL(request.url).origin;
-  const customer = await customerOf(env, user.id);
+  const current = await subscriptionOf(env, user.id);
+  // 契約が続いている人はもう一度申し込ませない（二重の課金を防ぐ）。支払いの管理はポータルから
+  if (current?.status && LIVE_STATUSES.has(current.status)) return json({ error: "すでに契約中です。支払いの管理から確認してください" }, 409);
+  const customer = current?.stripe_customer_id ?? null;
   try {
     const s = await stripe(env, "checkout/sessions", {
       mode: "subscription",
