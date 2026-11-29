@@ -7,7 +7,7 @@ import { href } from "../router";
 import { BuildingGlyph } from "./BuildingCard";
 import { heightText, UNKNOWN } from "./info";
 import { useMeasuredHeight } from "../domain/plateau";
-import { HintFields, HintsSection, useHints } from "./Hints";
+import { HintFields, HintsSection, useHints, useRegisterBuildingName } from "./Hints";
 import { useLocked } from "../plan/quota";
 import { formatCompletion, useBuildingOverride } from "../data/overrides";
 import { QuotaLock } from "../plan/QuotaUI";
@@ -24,6 +24,8 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
   const ov = useBuildingOverride(b.cid);
   const name = ov?.name ?? b.name ?? hintName ?? poi?.label ?? "名称未登録の建物";
   const measured = useMeasuredHeight(b.cid);
+  // 同じ名前の別の棟の会社を出せるよう、名前と位置を登録する
+  useRegisterBuildingName(b.cid, ov?.name ?? b.name ?? hintName ?? poi?.label ?? null, b.lng, b.lat);
   // 公開資料から集めた会社の情報があれば「企業関係未確認」は出さない（情報がない建物だけに出す。「関係なし」とは区別）
   const hasInfo = !!useHints(b.cid)?.items.length;
   const locked = useLocked(b.cid, hintsOn && hasInfo);
@@ -80,6 +82,7 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
 export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }: { cid: string; building: NationalBuilding | null; isDemo: boolean; hintsOn?: boolean }) {
   const hintName = useHintName(cid, b?.lng, b?.lat, !!b && !b.name);
   const poi = usePoiLabel(cid, b?.lng, b?.lat, !!b && !b.name && !hintName);
+  useRegisterBuildingName(cid, b?.name ?? hintName ?? poi?.label ?? null, b?.lng, b?.lat);
   const locked = useLocked(cid, hintsOn && !!useHints(cid)?.items.length);
   return (
     <div className="page" role="dialog" aria-modal="true" aria-label="建物候補の詳細">

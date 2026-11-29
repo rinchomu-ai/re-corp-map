@@ -9,6 +9,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import { applyOverrides, useBuildingOverride } from "../data/overrides";
 import { canonicalCompany, companyKey } from "../domain/companyName";
 import { formatPeriod, isEnded } from "../domain/period";
+import { isSiblingItem, siblingIndex, siblingItems, type SiblingSource } from "../domain/siblings";
 import { buildHintIndex, expandHintsIndex, hintRegion, isEstimatedItem, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
 
 import { useCompanyLabel } from "./CompanyNotes";
@@ -22,6 +23,13 @@ const DetailCtx = createContext<{ details: Map<string, Record<string, HintBuildi
 /** 参考情報の索引（起動時に読む軽いファイル）の URL */
 export const HINTS_INDEX_URL = `${import.meta.env.BASE_URL}data/hints/index.json`;
 const IndexCtx = createContext<HintIndex>(buildHintIndex(null));
+/** 同じ名前の別の棟から会社を分け合うための索引と、参考情報のない建物の名前・位置（カードを開いたときに登録） */
+interface SiblingState {
+  index: Map<string, SiblingSource[]>;
+  named: Map<string, { name: string; lng: number; lat: number }>;
+  register: (cid: string, name: string, lng: number, lat: number) => void;
+}
+const SiblingCtx = createContext<SiblingState>({ index: new Map(), named: new Map(), register: () => {} });
 
 export function useHintIndex() {
   return useContext(IndexCtx);
@@ -62,10 +70,23 @@ export function HintsProvider({ children }: { children: React.ReactNode }) {
   }, []);
   const index = useMemo(() => buildHintIndex(data), [data]);
   const detailValue = useMemo(() => ({ details, load }), [details, load]);
+  const sibIndex = useMemo(() => (data ? siblingIndex(data.buildings) : new Map<string, SiblingSource[]>()), [data]);
+  const [named, setNamed] = useState<SiblingState["named"]>(new Map());
+  const register = useCallback(
+    (cid: string, name: string, lng: number, lat: number) =>
+      setNamed((m) => {
+        const key = cid.replace(/^osm:/, "");
+        return m.get(key)?.name === name ? m : new Map(m).set(key, { name, lng, lat });
+      }),
+    [],
+  );
+  const sibValue = useMemo(() => ({ index: sibIndex, named, register }), [sibIndex, named, register]);
   return (
     <Ctx.Provider value={data}>
       <DetailCtx.Provider value={detailValue}>
-        <IndexCtx.Provider value={index}>{children}</IndexCtx.Provider>
+        <SiblingCtx.Provider value={sibValue}>
+          <IndexCtx.Provider value={index}>{children}</IndexCtx.Provider>
+        </SiblingCtx.Provider>
       </DetailCtx.Provider>
     </Ctx.Provider>
   );
@@ -87,11 +108,27 @@ export function useHints(cid: string | null | undefined) {
   // 管理者が反映した修正（建物名・会社の変更・追加・削除）を重ねる
   const ov = useBuildingOverride(key);
   const base = light ? (region && details.get(region)?.[key]) || light : null;
+  const { index: sibIndex, named } = useContext(SiblingCtx);
+  const reg = named.get(key);
   return useMemo(() => {
-    if (!base) return base;
-    const b = tenantsApart(base);
-    return ov ? applyOverrides(b, ov) : b;
-  }, [base, ov]);
+    // 参考情報のない建物も、カードで名前が分かっていれば、同じ名前の別の棟の会社を使えるようにする
+    const b0: HintBuilding | null = base ?? (reg ? ({ building_label: reg.name, wikidata_item: "", lng: reg.lng, lat: reg.lat, items: [] } as HintBuilding) : null);
+    if (!b0) return null;
+    let b = tenantsApart(b0);
+    if (ov) b = applyOverrides(b, ov);
+    // その棟にない役割だけ、同じ名前の近くの棟から（あてはめた印付き）
+    const add = key ? siblingItems({ cid: key, name: b0.building_label || reg?.name, lng: b0.lng, lat: b0.lat, items: b.items }, sibIndex) : [];
+    if (add.length) b = { ...b, items: [...b.items, ...add] };
+    return base || b.items.length ? b : null;
+  }, [base, ov, reg, sibIndex, key]);
+}
+
+/** 参考情報のない建物のカードで、名前と位置を登録する（同じ名前の別の棟の会社を出すため） */
+export function useRegisterBuildingName(cid: string | null | undefined, name: string | null | undefined, lng: number | null | undefined, lat: number | null | undefined) {
+  const { register } = useContext(SiblingCtx);
+  useEffect(() => {
+    if (cid && name && name !== "名称未登録の建物" && lng != null && lat != null) register(cid, name, lng, lat);
+  }, [cid, name, lng, lat, register]);
 }
 
 /**
@@ -269,7 +306,9 @@ export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: strin
       const current = now.length ? now : entries;
       // 同じ会社が推定と資料の両方にあれば、資料のほう（印なし）を優先
       const est = new Set(entries.map((e) => e.name).filter((n) => its.filter((i) => canonicalCompany(i.company) === n).every((i) => i.estimated || isEstimatedItem(i))));
-      return { ...r, current, past, est };
+      // 同じ名前の別の棟からあてはめた会社
+      const sib = new Set(entries.map((e) => e.name).filter((n) => its.filter((i) => canonicalCompany(i.company) === n).every((i) => isSiblingItem(i))));
+      return { ...r, current, past, est, sib };
     })
     .filter((r) => r.current.length);
   // REIT（投資法人）が所有・運営などで関わっていれば、役割を問わず運用会社の株主（スポンサー）を出す。確認済みの欄に出ている REIT も含める
@@ -294,6 +333,7 @@ export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: strin
                   {label(e.name)}
                   {e.period && <span className="muted">（{e.period}）</span>}
                   {r.est.has(e.name) && <span className="tag-unverified" title="位置や名前から推した情報です。間違いは指摘できます">推定</span>}
+                  {r.sib.has(e.name) && <span className="tag-unverified" title="同じ名前の別の棟の情報をあてはめています。違えば指摘できます">別の棟から</span>}
                 </span>
               ))}
               {r.current.length > 1 && (
@@ -341,6 +381,7 @@ export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: strin
       )}
       <ReitSponsors reits={reits} compact />
       {rows.some((r) => r.est.size) && <p className="hints__note">「推定」は、位置や名前から推した情報です。間違いは建物ごとに指摘できます。</p>}
+      {rows.some((r) => r.sib.size) && <p className="hints__note">「別の棟から」は、同じ名前の近くの棟（同じ建物の別の棟）の情報をあてはめたものです。違えば建物ごとに指摘できます。</p>}
     </div>
   );
 }
