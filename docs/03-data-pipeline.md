@@ -153,3 +153,21 @@
 - **名前のない大型ビル**：地図データ（OSM）に名前がない主要ビルは、OSM の逆ジオコーディング（Nominatim、1秒以上の間隔）で周辺の施設名・住所を調べ、階数・高さが公表値と合うものだけを特定して調べた（東京タワー、品川プリンスホテル、シティタワー麻布十番など）。research.json の memo に「位置から判断」「OSMの周辺情報で判断」と残している
 - **jawiki-by-name.ts の不具合を2つ修正**：①エリアごとに実行すると前のエリアの結果を上書きしていた → 既定で5エリアをまとめて照合する ②照合対象は「まだ欠けている建物」だけなので、再実行すると前回見つけた建物が消えていた → 前回の結果を残して追記する。消えていた12棟は git の履歴から復元した
 - 個別調査は 569棟（出典URLつき）。小さな雑居ビルは公開情報に施工会社が出ていないことが多く、「確認できず」として記録している
+
+## 月1回の地図と建物名の更新（2026-11-29 追加）
+
+定期更新（`ops`）の取得元 `names`（`ops/sources.json`、30日ごと）。中身は `scripts/monthly-names.mjs`。AI は使わず、待つだけで終わる（全部で数時間。OSM のダウンロードが大半）。
+
+| 順 | やること | スクリプト・取得元 | 出力 |
+|---|---|---|---|
+| 1 | 全国の OSM を取り直す（切れても続きから・MD5 を確かめる） | Geofabrik `https://download.geofabrik.de/asia/japan-latest.osm.pbf`（約2.6GB） | `../re-corp-map-work/osm/japan-latest.osm.pbf` |
+| 2 | 建物の形を作り直して差し替える（前の版は `-prev` に残す） | planetiler（`scripts/tiles/japan-buildings.yml`） | `../re-corp-map-work/out/japan-buildings.pmtiles` |
+| 3 | 建物名の索引・建物数の集計 | `scripts/tiles/name-index.ts`・`stats.ts` | `osm-name-index.json`・`data/reports/national-tiles-stats.json` |
+| 4 | 国土地理院の注記で、名前のない建物に呼び名（25日より古い区画だけ取り直す） | `scripts/ingest/gsi-anno.ts`（地理院地図Vector の Anno 層） | `data/ingest/osm/gsi-names.json` |
+| 5 | 資料の物件名と合わせる（マンションナビ・国土地理院） | `scripts/ingest/extra-names.ts` | `data/ingest/osm/extra-names.json` |
+| 6 | 建物の形を R2 に上げ直す（rclone に `r2` が登録されているときだけ） | `rclone copy … r2:fudousan-map` | 公開中の地図の建物の形 |
+| 7 | 点検に回す（関係は空）。反映（`node ops/run.mjs approve names-….json`）で公開データの作り直し・テスト・ビルド・コミット・プッシュ | `ops/run.mjs` | — |
+
+- 反映のあとは、別フォルダから公開する（`.env.production` を必ずコピーする。忘れると建物の形が出ず灰色の地図になる）
+- 地図の表示：資料・注記から付けた名前は、地図のラベルでは灰色の文字、カードでは「〇〇の名前を位置から推定」と出す（`public/data/names/l/`・`names/r/`）
+- 2026-11-29 の結果：全国の建物 3,128万棟、タップできる建物 141万棟のうち名前あり 36.8%（施設名から推した呼び名を含めると 40.4%）

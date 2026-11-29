@@ -84,6 +84,7 @@
    "intervalDays": 180,
    "builtin": "condo",
    "cacheMaxAgeDays": 150
-  }
+  },
+  "names": { "label": "地図と建物名（全国OSM・国土地理院の注記・物件名）", "intervalDays": 30, "commands": [["node", "scripts/monthly-names.mjs", "{OUT}"]], "output": "{OUT}" }
  }
 }

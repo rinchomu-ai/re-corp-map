@@ -445,7 +445,7 @@ function approve(name, opts) {
       }
     }
     if (!opts["no-commit"]) {
-      sh("git", ["add", ":(glob)data/focus/*.json", ":(glob)data/focus/*.txt", "public/data", "data/stats", "docs/データ件数の推移.md"]);
+      sh("git", ["add", ":(glob)data/focus/*.json", ":(glob)data/focus/*.txt", "public/data", "data/stats", "docs/データ件数の推移.md", "data/ingest/osm", "data/reports/national-tiles-stats.json"]);
       const label = CONFIG[name.split("-")[0]]?.label ?? name;
       const msgFile = join(DIRS.out, "commit-msg.txt");
       writeFileSync(msgFile, `定期更新：${label}の結果を反映（${name.replace(/\.json$/, "")}）\n\n建物 ${Object.keys(add).length}棟・関係 ${n}件。点検で保留にした ${Object.keys(held).length - keep.size}棟は入れていない。\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n`);

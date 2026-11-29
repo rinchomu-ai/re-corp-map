@@ -9,7 +9,7 @@
  * 出力: data/ingest/osm/gsi-names.json  { cid: { lng, lat, names: [[名前, "name:地理院地図"]] } }（extra-names.ts が合わせる）
  * 出典: 国土地理院「地理院タイル」（https://maps.gsi.go.jp/development/ichiran.html）の注記を加工して作成。規約はユーザー確認済み（2026-11-29）
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { open } from "node:fs/promises";
 import { join } from "node:path";
 import { PMTiles, type Source } from "pmtiles";
@@ -78,7 +78,9 @@ const keys = [...want];
 let done = 0, fetched = 0, failed = 0;
 async function getTile(k: string): Promise<Uint8Array | null> {
   const f = join(CACHE, k.replace("/", "_") + ".pbf");
-  if (existsSync(f)) return new Uint8Array(readFileSync(f));
+  // 環境変数 GSI_CACHE_MAX_AGE_DAYS（日数）を指定したときだけ、それより古い区画を取り直す（月1回の更新用）
+  const maxAge = Number(process.env.GSI_CACHE_MAX_AGE_DAYS ?? 0) * 86400_000;
+  if (existsSync(f) && (!maxAge || Date.now() - statSync(f).mtimeMs < maxAge)) return new Uint8Array(readFileSync(f));
   for (const wait of [0, 30_000, 120_000]) {
     if (wait) await sleep(wait);
     try {
