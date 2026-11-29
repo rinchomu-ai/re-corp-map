@@ -16,3 +16,6 @@ create policy "read own grant"
 on public.plan_grants for select to authenticated
 using (user_id = auth.uid());
 grant select, insert, update, delete on table public.plan_grants to service_role;
+
+-- 管理ページが無料の上限（app_settings）を読めるようにする
+grant select on table public.app_settings to service_role;

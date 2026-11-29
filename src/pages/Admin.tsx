@@ -28,7 +28,7 @@ interface Stats {
   daily: ({ day: string } & Row)[];
   monthly: ({ month: string } & Row)[];
   accounts: Account[];
-  guests: { id: string; month_views: number }[];
+  guests: { devices: number; views: number; limit: number; at_limit: number };
 }
 interface Member {
   id: string;
@@ -484,29 +484,17 @@ export function AdminPage() {
                   </table>
                 </div>
 
-                <h2>未会員の端末ごと（{stats.month}、多い順に50件まで）</h2>
-                {stats.guests.length === 0 ? (
-                  <p className="muted">まだありません。</p>
-                ) : (
-                  <div className="admin__scroll">
-                    <table className="admin-table admin-table--left">
-                      <thead>
-                        <tr>
-                          <th>端末の番号（先頭8文字）</th>
-                          <th>件数</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        {stats.guests.map((g) => (
-                          <tr key={g.id}>
-                            <td>{g.id}</td>
-                            <td>{g.month_views}</td>
-                          </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
-                )}
+                <h2>未会員（{stats.month}）</h2>
+                <dl className="kv kv--wide">
+                  <dt>端末の数</dt>
+                  <dd>{stats.guests.devices}台</dd>
+                  <dt>見た件数</dt>
+                  <dd>{stats.guests.views}件</dd>
+                  <dt>無料の上限まで使った端末</dt>
+                  <dd>
+                    {stats.guests.at_limit}台（上限 {stats.guests.limit}件）
+                  </dd>
+                </dl>
               </>
             )}
           </>

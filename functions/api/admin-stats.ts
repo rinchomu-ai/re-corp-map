@@ -74,6 +74,8 @@ export async function onRequestGet({ request, env }: Ctx) {
       // 無料で付けた有料プラン（表がまだなければ空として続ける）
       fetchAll<{ user_id: string; until: string | null }>(env, "plan_grants?select=user_id,until").catch(() => []),
     ]);
+    // 未会員の無料の上限（app_settings。読めなければ既定の10件）
+    const limits = (await fetchAll<{ value: { guest?: number } }>(env, "app_settings?key=eq.free_limits&select=value").catch(() => []))[0]?.value;
     const statusOf = new Map(subs.map((s) => [s.user_id, s.status]));
     const grantOf = new Map(grants.map((g) => [g.user_id, g.until]));
     const isPaid = (id: string) => ["active", "trialing"].includes(statusOf.get(id) ?? "") || grantActive(grantOf.get(id));
@@ -120,13 +122,16 @@ export async function onRequestGet({ request, env }: Ctx) {
       }))
       .sort((a, b) => b.month_views - a.month_views || b.total_views - a.total_views);
 
-    // 未会員（端末ごと。その月に多く見た順に50件まで）
+    // 未会員：端末の数と件数だけ（1台ずつは出さない）。無料の上限まで使い切った端末の数も数える
     const guestMonth = new Map<string, number>();
     for (const v of views) if (v.kind === "guest" && v.day.startsWith(month)) guestMonth.set(v.who, (guestMonth.get(v.who) ?? 0) + v.n);
-    const guests = [...guestMonth.entries()]
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 50)
-      .map(([id, n]) => ({ id: id.slice(0, 8), month_views: n }));
+    const guestLimit = limits?.guest ?? 10;
+    const guests = {
+      devices: guestMonth.size,
+      views: [...guestMonth.values()].reduce((a, n) => a + n, 0),
+      limit: guestLimit,
+      at_limit: [...guestMonth.values()].filter((n) => n >= guestLimit).length,
+    };
 
     const paidCount = accounts.filter((a) => a.plan === "paid").length;
     return json({
