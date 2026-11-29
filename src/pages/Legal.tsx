@@ -6,11 +6,12 @@
 import type { ReactNode } from "react";
 import { href } from "../router";
 
+/** 販売者の氏名・住所・電話番号は載せず、請求があれば開示する（特商法の表示の省略。請求されたら遅滞なく開示する義務がある） */
+export const DISCLOSE_ON_REQUEST = "請求があれば遅滞なく開示します";
+/** 規約などで運営者を指す呼び方（氏名の代わり） */
+export const OPERATOR = "「建物と企業マップ」運営者";
+
 export const LEGAL_INFO = {
-  /** 販売者名（氏名。屋号があれば併記） */
-  seller: "",
-  /** 運営責任者（通常は販売者名と同じ） */
-  manager: "",
   /** 問い合わせ先メールアドレス */
   email: "",
   /** 管轄裁判所（例：東京地方裁判所） */
@@ -45,11 +46,12 @@ export function LegalLinks() {
 
 function Tokushoho() {
   const rows: [string, ReactNode][] = [
-    ["販売者", v(LEGAL_INFO.seller)],
-    ["運営責任者", v(LEGAL_INFO.manager)],
+    ["販売者", DISCLOSE_ON_REQUEST],
+    ["運営責任者", DISCLOSE_ON_REQUEST],
     ["所在地", "請求があれば遅滞なく開示します"],
     ["電話番号", "請求があれば遅滞なく開示します"],
     ["メールアドレス", v(LEGAL_INFO.email)],
+    ["販売者情報の開示", "販売者の氏名・住所・電話番号は、上のメールアドレスへご請求いただければ遅滞なく開示します"],
     ["サービス名", `${SERVICE_NAME} 有料プラン`],
     ["販売価格", PRICE_TEXT],
     ["商品代金以外の必要料金", "インターネット接続にかかる通信料はお客様のご負担です"],
@@ -76,7 +78,7 @@ function Terms() {
   return (
     <>
       <p>
-        この規約は、{v(LEGAL_INFO.seller)}（以下「運営者」）が提供する「{SERVICE_NAME}」（以下「本サービス」）の利用条件を定めるものです。本サービスを利用した時点で、この規約に同意したものとみなします。
+        この規約は、{OPERATOR}（以下「運営者」）が提供する「{SERVICE_NAME}」（以下「本サービス」）の利用条件を定めるものです。本サービスを利用した時点で、この規約に同意したものとみなします。
       </p>
       <h2>第1条（本サービスの内容）</h2>
       <ol>
@@ -129,7 +131,7 @@ function Terms() {
 function Privacy() {
   return (
     <>
-      <p>{v(LEGAL_INFO.seller)}（以下「運営者」）は、「{SERVICE_NAME}」で利用者の情報を次のとおり扱います。</p>
+      <p>{OPERATOR}（以下「運営者」）は、「{SERVICE_NAME}」で利用者の情報を次のとおり扱います。</p>
       <h2>1. 集める情報</h2>
       <div className="admin__scroll">
         <table className="admin-table admin-table--left">
