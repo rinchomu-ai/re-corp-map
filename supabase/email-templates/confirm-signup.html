@@ -1,0 +1,8 @@
+<!-- Supabase：Authentication → Emails → Templates → 「Confirm signup」に貼る。件名：【建物と企業マップ】メールアドレスの確認 -->
+<div style="font-family: sans-serif; line-height: 1.7; color: #1b2330;">
+  <p>建物と企業マップ（re-corp-map）にご登録いただき、ありがとうございます。</p>
+  <p>下のボタンを押すと、メールアドレスの確認が済み、登録が完了します。</p>
+  <p><a href="{{ .ConfirmationURL }}" style="display: inline-block; padding: 10px 20px; background: #2f6bff; color: #fff; border-radius: 999px; text-decoration: none;">メールアドレスを確認する</a></p>
+  <p style="font-size: 13px; color: #5d6878;">ボタンが押せないときは、次のURLをブラウザで開いてください。<br />{{ .ConfirmationURL }}</p>
+  <p style="font-size: 13px; color: #5d6878;">このメールに心当たりがない場合は、何もせずに削除してください。登録は完了しません。</p>
+</div>
