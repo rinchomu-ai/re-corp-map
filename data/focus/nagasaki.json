@@ -1,11 +1,11 @@
 {
  "area": "長崎駅周辺（半径1.2km：大黒町・出島・浜町の一部）",
- "measured_at": "2026-11-28T17:08:28.585Z",
+ "measured_at": "2026-11-29T08:52:33.199Z",
  "all": {
   "buildings": 262,
-  "any": 58,
-  "operator_or_owner": 57,
-  "general_contractor": 18,
+  "any": 59,
+  "operator_or_owner": 58,
+  "general_contractor": 20,
   "checked_unknown": 32
  },
  "major": {
@@ -608,11 +608,18 @@
    "lat": 32.75340402409741,
    "roles": {
     "developer": [
-     "あなぶき興産"
+     "あなぶき興産",
+     "穴吹興産"
+    ],
+    "general_contractor": [
+     "大木建設"
+    ],
+    "property_manager": [
+     "穴吹ハウジングサービス"
     ]
    },
    "share": null,
-   "note": "調査済み（2026-11-27）：施工は公開資料で確認できず"
+   "note": null
   },
   {
    "cid": "way/564179124",
@@ -1171,13 +1178,23 @@
   },
   {
    "cid": "way/842301528",
-   "name": null,
+   "name": "レジデンシャル長崎駅ザ・ノース",
    "levels": null,
    "height": null,
    "major": false,
    "lng": 129.8698353767395,
    "lat": 32.75486123068929,
-   "roles": {},
+   "roles": {
+    "general_contractor": [
+     "森美工務店"
+    ],
+    "developer": [
+     "芦塚不動産"
+    ],
+    "property_manager": [
+     "トラスティ建物管理"
+    ]
+   },
    "share": null,
    "note": null
   },
