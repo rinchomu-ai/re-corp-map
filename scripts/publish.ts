@@ -492,6 +492,31 @@ console.log(buildTrivia(ROOT));
     m[cid] = [...b.names.slice(0, 1), ...(m[cid] ?? [])].slice(0, 5);
   }
   console.log({ extra_named_buildings: Object.keys(en.buildings).length });
+
+  // 地図のラベル用の建物名（地域ごと：[経度, 緯度, 名前, 種類]。種類 0＝地図の元データの名前、1＝資料から推定した名前）
+  // 会社の情報がある建物（hints）の名前と、資料の物件名（extra-names）。地図の元データの名前かどうかは全国の建物名の索引で見る
+  {
+    const idxFile = join(ROOT, "../re-corp-map-work/out/osm-name-index.json");
+    const osmNamed = new Set<string>();
+    if (existsSync(idxFile)) for (const list of Object.values(JSON.parse(readFileSync(idxFile, "utf8")) as Record<string, { cid: string }[]>)) for (const b of list) osmNamed.add(b.cid);
+    const labels = new Map<string, [number, number, string, number][]>();
+    const put = (cid: string, lng: number, lat: number, name: string) => {
+      if (!name?.trim() || typeof lng !== "number" || typeof lat !== "number") return;
+      const key = `${Math.floor(lat * 4)}_${Math.floor(lng * 4)}`;
+      let a = labels.get(key);
+      if (!a) labels.set(key, (a = []));
+      a.push([+lng.toFixed(6), +lat.toFixed(6), name.trim(), osmNamed.size && osmNamed.has(cid) ? 0 : 1]);
+    };
+    const hi = read<{ buildings: Record<string, [string, unknown, number, number, unknown]> }>("public/data/hints/index.json", { buildings: {} });
+    const seen = new Set<string>();
+    for (const [cid, b] of Object.entries(hi.buildings)) {
+      seen.add(cid);
+      put(cid, b[2], b[3], b[0]);
+    }
+    for (const [cid, b] of Object.entries(en.buildings)) if (!seen.has(cid)) put(cid, b.lng, b.lat, b.names[0][0]);
+    for (const [key, a] of labels) write(`public/data/names/l/${key}.json`, a);
+    console.log({ label_regions: labels.size, labels: [...labels.values()].reduce((n, a) => n + a.length, 0) });
+  }
   for (const [key, m] of byRegion) write(`public/data/names/r/${key}.json`, m);
   console.log({ poi_named_buildings: Object.keys(pn.buildings).length, poi_regions: byRegion.size });
 }

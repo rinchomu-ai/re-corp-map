@@ -157,6 +157,9 @@ const L_OUTLINE = "bldg-outline";
 const L_NATIONAL = "bldg-national";
 const SRC_NATIONAL = "national";
 const SRC_PINS = "hint-pins";
+/** 建物名のラベル（会社の情報がある建物・資料の物件名。public/data/names/l/<地域>.json） */
+const SRC_NAMES = "building-names";
+const L_NAME_LABEL = "building-name-label";
 /** 地図（OSM）にない、PLATEAU（国の測量）の建物 */
 const SRC_EXTRA = "plateau-extra";
 const L_EXTRA = "plateau-extra-3d";
@@ -372,6 +375,31 @@ export function MapView(p: Props) {
         },
         paint: { "text-color": "#2b2f36", "text-halo-color": "#ffffff", "text-halo-width": 1.6 },
       });
+      // 建物名のラベル。地図の元データの名前は濃い文字、資料から推定した名前（位置だけで結び付けたものを含む）は灰色の文字
+      map.addSource(SRC_NAMES, { type: "geojson", data: EMPTY_FC as never });
+      map.addLayer(
+        {
+          id: L_NAME_LABEL,
+          type: "symbol",
+          source: SRC_NAMES,
+          minzoom: 15,
+          layout: {
+            "text-field": ["get", "n"],
+            "text-font": textFont as never,
+            "text-size": 11,
+            "text-anchor": "bottom",
+            "text-offset": [0, -0.4],
+            "text-max-width": 10,
+            "text-optional": true,
+          },
+          paint: {
+            "text-color": ["case", ["==", ["get", "k"], 0], "#2b2f36", "#6b7280"],
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1.4,
+          },
+        },
+        L_PIN_DOT,
+      );
       map.on("click", L_PIN_DOT, (e) => {
         const f = e.features?.[0];
         if (!f) return;
@@ -404,6 +432,35 @@ export function MapView(p: Props) {
       };
       map.on("moveend", loadHeights);
       loadHeights();
+      // 建物名のラベルは、近づいた（ズーム15以上）ときに、映っている地域（0.25度格子）の分だけ読む
+      const nameRegions = new Set<string>();
+      const nameFeatures: unknown[] = [];
+      const loadNames = () => {
+        if (map.getZoom() < 15) return;
+        const b = map.getBounds();
+        const jobs: Promise<void>[] = [];
+        for (let y = Math.floor(b.getSouth() * 4); y <= Math.floor(b.getNorth() * 4); y++)
+          for (let x = Math.floor(b.getWest() * 4); x <= Math.floor(b.getEast() * 4); x++) {
+            const key = `${y}_${x}`;
+            if (nameRegions.has(key)) continue;
+            nameRegions.add(key);
+            jobs.push(
+              fetch(`${import.meta.env.BASE_URL}data/names/l/${key}.json`)
+                .then((r) => (r.ok ? (r.json() as Promise<[number, number, string, number][]>) : []))
+                .then((a) => {
+                  for (const [lng, lat, n, k] of a) nameFeatures.push({ type: "Feature", geometry: { type: "Point", coordinates: [lng, lat] }, properties: { n, k } });
+                })
+                .catch(() => undefined),
+            );
+          }
+        if (jobs.length)
+          Promise.all(jobs).then(() => {
+            if (mapRef.current !== map) return;
+            (map.getSource(SRC_NAMES) as GeoJSONSource | undefined)?.setData({ type: "FeatureCollection", features: nameFeatures } as never);
+          });
+      };
+      map.on("moveend", loadNames);
+      loadNames();
       readyRef.current = true;
       setReady(true);
       if (latest.current.autoLocate) locate.locate({ silent: true, accept: isInJapan });
