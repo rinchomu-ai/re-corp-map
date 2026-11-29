@@ -86,11 +86,13 @@ export interface QuotaState {
   canView: (key: string) => boolean;
   /** 今月もう会社の情報を開いた建物か（有料なら常に true） */
   hasSeen: (key: string) => boolean;
+  /** 今月もう開いた建物のキーの一覧（有料なら空） */
+  seenKeys: readonly string[];
   /** 見たことを記録する（上限内で、まだ数えていない建物だけ） */
   record: (key: string) => void;
 }
 
-const UNLIMITED: QuotaState = { unlimited: true, member: false, limit: Infinity, memberLimit: Infinity, used: 0, remaining: Infinity, ready: true, canView: () => true, hasSeen: () => true, record: () => {} };
+const UNLIMITED: QuotaState = { unlimited: true, member: false, limit: Infinity, memberLimit: Infinity, used: 0, remaining: Infinity, ready: true, canView: () => true, hasSeen: () => true, seenKeys: [], record: () => {} };
 const Ctx = createContext<QuotaState>(UNLIMITED);
 export const useQuota = () => useContext(Ctx);
 
@@ -146,6 +148,7 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
   }, [auth.loading, auth.planLoaded, auth.userId, month]);
 
   const limit = member ? limits.member : limits.guest;
+  const seenList = useMemo(() => [...seen], [seen]);
   // 見た建物を記録する。有料会員も記録する（上限はかけない）。管理ページの集計に使う
   const record = useCallback(
     (key: string) => {
@@ -180,9 +183,10 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
       ready,
       canView: (key) => !ready || canView(seen, key, limit, false),
       hasSeen: (key) => seen.has(key),
+      seenKeys: seenList,
       record,
     };
-  }, [unlimited, auth.configured, member, limit, limits.member, seen, ready, record]);
+  }, [unlimited, auth.configured, member, limit, limits.member, seen, seenList, ready, record]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
 

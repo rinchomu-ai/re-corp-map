@@ -189,7 +189,9 @@ export default function App() {
     });
   }, [vm, mapMode, hintsActive, hintIndex, today]);
   // 無料プランでは、会社の絞り込みで地図に出す建物を FREE_FILTER_LIMIT 件までにする（今月もう開いた建物を優先）
-  const seenCid = useCallback((cid: string) => quota.hasSeen(`osm:${cid}`) || quota.hasSeen(cid), [quota]);
+  // 今月開いた建物の一覧が変わったときだけ作り直す（件数の状態のほかの変化では作り直さない）
+  const seenSet = useMemo(() => new Set(quota.seenKeys), [quota.seenKeys]);
+  const seenCid = useCallback((cid: string) => seenSet.has(`osm:${cid}`) || seenSet.has(cid), [seenSet]);
   // 選ぶ10件は、絞り込んだときに見ていた場所から近い順（地図を動かしても入れ替わらないよう、その時点の中心で固定）
   const filterCenter = useMemo(() => mapCenter, [mapMode]); // eslint-disable-line react-hooks/exhaustive-deps
   const hintMatchedShown = useMemo(() => {
@@ -221,17 +223,21 @@ export default function App() {
         if (hintMatchedShown && !hintMatchedShown.has(cid)) continue;
         const l = pinLabel(b);
         if (!l) continue;
-        // 地図上の会社名は、有料プランと今月もう開いた建物だけ。ほかは建物名を出す
-        const label = quota.unlimited || seenCid(cid) ? l.company : b.building_label;
-        if (!label) continue;
+        // 会社名（label）と建物名（name）の両方を持たせ、どちらを出すかは地図の表示ルールで決める（pinCompanyCids）。
+        // 件数の状態が変わるたびに9.7万棟ぶん作り直して地図へ送り直すと重いため
         features.push({
           type: "Feature",
           geometry: { type: "Point", coordinates: [b.lng, b.lat] },
-          properties: { cid, label, match: !!hintMatched },
+          properties: { cid, label: l.company, name: b.building_label ?? "", match: !!hintMatched },
         });
       }
     return { type: "FeatureCollection" as const, features };
-  }, [hintsActive, hintIndex, hintMatched, hintMatchedShown, quota.unlimited, seenCid]);
+  }, [hintsActive, hintIndex, hintMatched, hintMatchedShown]);
+  // 地図上で会社名を出す建物（有料は全部 = null。無料は今月もう開いた建物だけ。ほかは建物名）
+  const pinCompanyCids = useMemo(
+    () => (quota.unlimited ? null : quota.seenKeys.map((k) => k.replace(/^osm:/, ""))),
+    [quota.unlimited, quota.seenKeys],
+  );
 
   const candidateLites: CandidateLite[] = useMemo(() => {
     if (!vm) return [];
@@ -409,6 +415,7 @@ export default function App() {
           companyColorByCid={companyColorByCid}
           infoCids={infoCids}
           hintPins={hintPins}
+          pinCompanyCids={pinCompanyCids}
           onHintPinClick={openHintBuilding}
           onMoveEnd={setMapCenter}
           onNationalSelect={(b) => {

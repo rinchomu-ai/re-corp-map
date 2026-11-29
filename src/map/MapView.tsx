@@ -135,6 +135,8 @@ interface Props {
   infoCids?: Set<string> | null;
   /** 参考情報の会社名ピン（GeoJSON Point、properties: cid, label, match） */
   hintPins?: { type: "FeatureCollection"; features: unknown[] };
+  /** 会社名を出す建物の cid（null なら全部。ほかの建物は建物名を出す） */
+  pinCompanyCids?: string[] | null;
   onHintPinClick?: (cid: string, lng: number, lat: number) => void;
   /** 地図の移動が止まったとき（中心の位置。建物一覧を近い順に並べるため） */
   onMoveEnd?: (center: { lng: number; lat: number }) => void;
@@ -366,7 +368,7 @@ export function MapView(p: Props) {
         source: SRC_PINS,
         minzoom: 15,
         layout: {
-          "text-field": ["get", "label"],
+          "text-field": pinTextField(latest.current.pinCompanyCids) as never,
           "text-font": textFont as never,
           "text-size": 11,
           "text-anchor": "center",
@@ -707,6 +709,14 @@ export function MapView(p: Props) {
     (map.getSource(SRC_PINS) as GeoJSONSource | undefined)?.setData((p.hintPins ?? EMPTY_FC) as never);
   }, [p.hintPins, ready]);
 
+  // 会社名を出す建物が変わったら、文字の表示ルールだけを差し替える
+  const pinKey = p.pinCompanyCids === undefined || p.pinCompanyCids === null ? "*" : p.pinCompanyCids.join("|");
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !readyRef.current || !map.getLayer(L_PIN_LABEL)) return;
+    map.setLayoutProperty(L_PIN_LABEL, "text-field", pinTextField(p.pinCompanyCids) as never);
+  }, [pinKey, ready]); // eslint-disable-line react-hooks/exhaustive-deps
+
   const appliedNatSel = useRef<string | null>(null);
   useEffect(() => {
     const map = mapRef.current;
@@ -738,3 +748,9 @@ const BUILDING_SVG =
   '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M5 21V4a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v5h3a1 1 0 0 1 1 1v11h-6v-4h-2v4H5Zm3-14v2h2V7H8Zm4 0v2h2V7h-2Zm-4 4v2h2v-2H8Zm4 0v2h2v-2h-2Zm4 1v2h2v-2h-2Zm0 4v2h2v-2h-2Z"/></svg>';
 const CHECK_SVG =
   '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
+
+/** 地図上の会社名の文字：null なら全部会社名。一覧があれば、その建物だけ会社名でほかは建物名 */
+function pinTextField(companyCids: string[] | null | undefined): unknown {
+  if (companyCids === undefined || companyCids === null) return ["get", "label"];
+  return ["case", ["in", ["get", "cid"], ["literal", companyCids]], ["get", "label"], ["coalesce", ["get", "name"], ""]];
+}
