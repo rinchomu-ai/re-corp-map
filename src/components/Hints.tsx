@@ -7,6 +7,7 @@
  */
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { applyOverrides, useBuildingOverride } from "../data/overrides";
+import { canonicalCompany, companyKey } from "../domain/companyName";
 import { buildHintIndex, expandHintsIndex, hintRegion, isEstimatedItem, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
 
 import { useCompanyLabel } from "./CompanyNotes";
@@ -329,14 +330,7 @@ export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: strin
 /** 情報源の確かさ（小さいほど確か）。利用者の指摘で直したものを最優先 */
 const SOURCE_RANK: Record<string, number> = { official_site: 1, wikidata: 2, jawiki: 3, research: 4, houjin: 5, osm: 6, brand: 7 };
 /** 会社名の書き方違いをそろえる（同じ会社を1社にまとめるため） */
-export function companyKey(name: string): string {
-  return name
-    .normalize("NFKC")
-    .replace(/株式会社|有限会社|合同会社|（株）|\(株\)/g, "")
-    .replace(/^JR/i, "ジェイアール")
-    .replace(/\s/g, "")
-    .toLowerCase();
-}
+export { companyKey } from "../domain/companyName";
 /** 役割の中の会社を確かな順に並べ、書き方違いの同じ会社をまとめる（先に出た書き方を使う） */
 export function rankCompanies(items: HintItem[]): string[] {
   const score = (i: HintItem) => (i.flags?.includes("利用者の指摘で修正") ? 0 : 10) + (i.estimated || isEstimatedItem(i) ? 20 : 0) + (SOURCE_RANK[i.source ?? ""] ?? 8);
@@ -347,7 +341,7 @@ export function rankCompanies(items: HintItem[]): string[] {
     const k = companyKey(i.company);
     if (seen.has(k)) continue;
     seen.add(k);
-    out.push(i.company);
+    out.push(canonicalCompany(i.company));
   }
   return out;
 }

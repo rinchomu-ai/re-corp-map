@@ -7,6 +7,7 @@ import { supabase, useAuth } from "../auth/auth";
 import { href } from "../router";
 import { monthKey } from "../plan/quota";
 import { ReportsPanel } from "./AdminReports";
+import { ChecksPanel } from "./AdminChecks";
 
 type Stat = { people: number; views: number };
 type Row = { guest: Stat; free: Stat; paid: Stat };
@@ -351,7 +352,7 @@ export function AdminPage() {
   const [memberId, setMemberId] = useState<string | null>(null);
   const [reload, setReload] = useState(0);
   const [openDay, setOpenDay] = useState<string | null>(null);
-  const [tab, setTab] = useState<"stats" | "reports">("stats");
+  const [tab, setTab] = useState<"stats" | "reports" | "checks">("stats");
 
   useEffect(() => {
     if (!auth.userId) return;
@@ -399,9 +400,14 @@ export function AdminPage() {
               <button role="tab" aria-selected={tab === "reports"} className={tab === "reports" ? "btn btn--primary" : "btn"} onClick={() => setTab("reports")}>
                 指摘
               </button>
+              <button role="tab" aria-selected={tab === "checks"} className={tab === "checks" ? "btn btn--primary" : "btn"} onClick={() => setTab("checks")}>
+                確かめる
+              </button>
             </div>
             {tab === "reports" ? (
               <ReportsPanel />
+            ) : tab === "checks" ? (
+              <ChecksPanel />
             ) : (
             <>
             <label className="admin__month">

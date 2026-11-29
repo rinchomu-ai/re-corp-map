@@ -6,6 +6,7 @@
 import { createContext, useContext, useEffect, useState } from "react";
 import { supabase } from "../auth/auth";
 import type { HintBuilding, HintItem } from "../domain/hints";
+import { companyKey } from "../domain/companyName";
 
 export interface OverrideRow {
   id: number;
@@ -58,7 +59,8 @@ export function groupOverrides(rows: OverrideRow[]): Map<string, BuildingOverrid
 export function applyCompanyOverrides(items: HintItem[], ops: OverrideRow[]): HintItem[] {
   let out = [...items];
   for (const op of ops) {
-    const same = (i: HintItem) => i.role === op.role && i.company === op.before;
+    // 書き方違い・支店の違いは同じ会社とみなす
+    const same = (i: HintItem) => i.role === op.role && !!op.before && companyKey(i.company) === companyKey(op.before);
     // 階があれば会社名のあとに付ける（例：アスコットジャパン（22階以上））
     const shown = op.after ? (op.floors ? `${op.after}（${op.floors}）` : op.after) : null;
     if (op.action === "remove") out = out.filter((i) => !same(i));

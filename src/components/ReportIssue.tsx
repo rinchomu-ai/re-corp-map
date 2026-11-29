@@ -61,7 +61,7 @@ const toKatakana = (s: string) => s.replace(/[ぁ-ゖ]/g, (c) => String.fromChar
 const searchKey = (s: string) => toKatakana(companyKey(s));
 
 /** 会社名の入力欄（登録済みの会社から候補を出す） */
-function CompanyInput({ value, onChange, label }: { value: string; onChange: (v: string) => void; label: string }) {
+export function CompanyInput({ value, onChange, label }: { value: string; onChange: (v: string) => void; label: string }) {
   const index = useHintIndex();
   const [focus, setFocus] = useState(false);
   const names = useMemo(() => [...new Set([...index.companies.values()].map((c) => c.name))], [index]);

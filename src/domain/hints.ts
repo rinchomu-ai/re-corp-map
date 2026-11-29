@@ -3,6 +3,7 @@
  * 確認済み関係（Relationship）とは別系統で扱い、結果も別集合として返す。
  */
 import { isReitName, type MapMode } from "./logic";
+import { canonicalCompany, companyKey } from "./companyName";
 import { isLastingRole, type Company, type Role } from "./types";
 
 export interface HintItem {
@@ -64,9 +65,16 @@ export function buildHintIndex(file: HintsFile | null): HintIndex {
   const companies = new Map<string, HintCompany>();
   if (!file) return { byCid, companies };
   const realEstate = new Set(file.company_real_estate ?? []);
+  // 書き方違い・支店などの同じ会社は、最初に出た会社の番号と、まとめた名前にそろえる（2026-11-30）
+  const repByKey = new Map<string, { wd: string; name: string }>();
   for (const [cid, b] of Object.entries(file.buildings)) {
     byCid.set(cid, b);
     for (const i of b.items) {
+      const k = companyKey(i.company);
+      let rep = repByKey.get(k);
+      if (!rep) repByKey.set(k, (rep = { wd: i.company_wikidata, name: canonicalCompany(i.company) }));
+      i.company_wikidata = rep.wd;
+      i.company = rep.name;
       const id = hintCompanyId(i.company_wikidata);
       let c = companies.get(id);
       if (!c)
