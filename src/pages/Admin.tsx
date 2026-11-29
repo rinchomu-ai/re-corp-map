@@ -2,7 +2,7 @@
  * 管理ページ（#/admin）：利用件数（日ごと・月ごと・アカウントごと）と会員の管理
  * 中身と操作はサーバー（/api/admin-stats・/api/admin-member）が管理者かどうかを確かめてから行う。画面側では何も判定しない
  */
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import { supabase, useAuth } from "../auth/auth";
 import { href } from "../router";
 import { monthKey } from "../plan/quota";
@@ -26,6 +26,7 @@ interface Stats {
   month: string;
   totals: { members: number; paid: number; free: number; guests_this_month: number };
   daily: ({ day: string } & Row)[];
+  daily_members: Record<string, { id: string; email: string | null; plan: "paid" | "free"; n: number }[]>;
   monthly: ({ month: string } & Row)[];
   accounts: Account[];
   guests: { devices: number; views: number; limit: number; at_limit: number };
@@ -142,6 +143,11 @@ function MemberPanel({ id, onClose, onChanged }: { id: string; onClose: () => vo
   const [until, setUntil] = useState("");
   const [note, setNote] = useState("");
   const [nonce, setNonce] = useState(0);
+  const box = useRef<HTMLElement>(null);
+  // 日ごとの一覧などから開いたときも見えるよう、詳細までスクロールする
+  useEffect(() => {
+    box.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, [id]);
 
   useEffect(() => {
     let alive = true;
@@ -177,7 +183,7 @@ function MemberPanel({ id, onClose, onChanged }: { id: string; onClose: () => vo
 
   const banned = !!m?.banned_until && Date.parse(m.banned_until) > Date.now();
   return (
-    <section className="admin__member" aria-label="会員の詳細">
+    <section className="admin__member" aria-label="会員の詳細" ref={box}>
       <div className="admin__member-head">
         <h2>{m?.email ?? "会員の詳細"}</h2>
         <button className="btn" onClick={onClose}>
@@ -337,6 +343,7 @@ export function AdminPage() {
   const [q, setQ] = useState("");
   const [memberId, setMemberId] = useState<string | null>(null);
   const [reload, setReload] = useState(0);
+  const [openDay, setOpenDay] = useState<string | null>(null);
 
   useEffect(() => {
     if (!auth.userId) return;
@@ -459,12 +466,44 @@ export function AdminPage() {
                   <table className="admin-table">
                     <StatHead first="日" />
                     <tbody>
-                      {stats.daily.map((d) => (
-                        <tr key={d.day}>
-                          <td>{Number(d.day.slice(8))}日</td>
-                          <StatCells r={d} />
-                        </tr>
-                      ))}
+                      {stats.daily.map((d) => {
+                        const members = stats.daily_members[d.day] ?? [];
+                        return (
+                          <Fragment key={d.day}>
+                            <tr className={openDay === d.day ? "admin__row is-on" : "admin__row"}>
+                              <td>
+                                {members.length ? (
+                                  <button className="linkbtn" aria-expanded={openDay === d.day} onClick={() => setOpenDay(openDay === d.day ? null : d.day)}>
+                                    {Number(d.day.slice(8))}日 {openDay === d.day ? "▲" : "▼"}
+                                  </button>
+                                ) : (
+                                  `${Number(d.day.slice(8))}日`
+                                )}
+                              </td>
+                              <StatCells r={d} />
+                            </tr>
+                            {openDay === d.day && (
+                              <tr>
+                                <td colSpan={7} className="admin__day-members">
+                                  <div className="muted small">この日に見た会員（{members.length}人・件数の多い順）</div>
+                                  <ul>
+                                    {members.map((x) => (
+                                      <li key={x.id}>
+                                        <button className="linkbtn" onClick={() => setMemberId(x.id)}>
+                                          {x.email ?? "（削除済みの会員）"}
+                                        </button>{" "}
+                                        <span className="muted small">
+                                          {x.plan === "paid" ? "有料" : "無料"}・{x.n}件
+                                        </span>
+                                      </li>
+                                    ))}
+                                  </ul>
+                                </td>
+                              </tr>
+                            )}
+                          </Fragment>
+                        );
+                      })}
                     </tbody>
                   </table>
                 </div>

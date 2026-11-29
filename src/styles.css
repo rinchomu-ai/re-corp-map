@@ -1569,3 +1569,12 @@ a.iconbtn {
   color: var(--danger);
   border-color: var(--danger);
 }
+.admin__day-members {
+  text-align: left !important;
+  white-space: normal !important;
+  background: var(--bg);
+}
+.admin__day-members ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}

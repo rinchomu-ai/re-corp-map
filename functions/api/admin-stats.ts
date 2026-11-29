@@ -133,11 +133,21 @@ export async function onRequestGet({ request, env }: Ctx) {
       at_limit: [...guestMonth.values()].filter((n) => n >= guestLimit).length,
     };
 
+    // 日ごとに見た会員（その月だけ。件数の多い順）。管理ページで日を押すとメールアドレスが出る
+    const emailOf = new Map(users.map((u) => [u.id, u.email]));
+    const dailyMembers: Record<string, { id: string; email: string | null; plan: "paid" | "free"; n: number }[]> = {};
+    for (const v of views) {
+      if (v.kind !== "member" || !v.day.startsWith(month)) continue;
+      (dailyMembers[v.day] ??= []).push({ id: v.who, email: emailOf.get(v.who) ?? null, plan: isPaid(v.who) ? "paid" : "free", n: v.n });
+    }
+    for (const list of Object.values(dailyMembers)) list.sort((a, b) => b.n - a.n);
+
     const paidCount = accounts.filter((a) => a.plan === "paid").length;
     return json({
       month,
       totals: { members: accounts.length, paid: paidCount, free: accounts.length - paidCount, guests_this_month: guestMonth.size },
       daily,
+      daily_members: dailyMembers,
       monthly,
       accounts,
       guests,
