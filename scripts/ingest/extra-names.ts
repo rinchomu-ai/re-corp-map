@@ -68,12 +68,15 @@ for (const [cid, names] of cand) {
   const name = [...names].sort((a, b) => a.length - b.length)[0];
   out[cid] = { lng: p[0], lat: p[1], names: [[name, "name:マンションナビ"]] };
 }
-// 国土地理院の地図の注記（scripts/ingest/gsi-anno.ts。マンションナビの名前がない建物だけ）
-const gsi = join(ROOT, "data/ingest/osm/gsi-names.json");
-let nGsi = 0;
-if (existsSync(gsi))
-  for (const [cid, b] of Object.entries<any>(JSON.parse(readFileSync(gsi, "utf8")).buildings))
-    if (!out[cid] && !named.has(cid)) { out[cid] = b; nGsi++; }
-console.log(`国土地理院の注記から ${nGsi}棟`);
+// ほかの資料の名前（マンションナビの名前がない建物だけ。先に書いたものを優先）
+//  東京都の総合設計（sogo-names.ts）→ 計画書・届出（doc-names.ts）→ 国土地理院の地図の注記（gsi-anno.ts）
+for (const [file, label] of [["sogo-names.json", "東京都の総合設計"], ["doc-names.json", "計画書・届出"], ["gsi-names.json", "国土地理院の注記"]] as const) {
+  const f = join(ROOT, "data/ingest/osm", file);
+  let n = 0;
+  if (existsSync(f))
+    for (const [cid, b] of Object.entries<any>(JSON.parse(readFileSync(f, "utf8")).buildings))
+      if (!out[cid] && !named.has(cid)) { out[cid] = b; n++; }
+  console.log(`${label}から ${n}棟`);
+}
 writeFileSync(join(ROOT, "data/ingest/osm/extra-names.json"), JSON.stringify({ generated_at: new Date().toISOString(), buildings: out }) + "\n");
 console.log(`物件名を付けた建物 ${Object.keys(out).length}棟（別名が重なって使わなかった ${multi}・位置なし ${noPos}）`);
