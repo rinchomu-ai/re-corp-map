@@ -4,7 +4,7 @@
  *
  * 1. 全国の建物の形（japan-buildings.pmtiles）を走査し、タップできるのに名前のない建物がある z16 の区画を集める
  * 2. その区画の地理院タイル（https://cyberjapandata.gsi.go.jp/xyz/optimal_bvmap-v1/16/x/y.pbf）を取る（12並列・各0.05秒あけ・キャッシュ。地図を見るブラウザと同じくらいの同時数）
- * 3. 建物の注記（vt_code 880〜889：官公署・警察・学校・病院・郵便局・会社など）の点を含む、名前のない建物に呼び名を付ける
+ * 3. 建物の注記（vt_code 880〜890：官公署・警察・学校・病院・郵便局・会社・老人ホームなど、673：劇場・会館、422：駅）の点を含む、名前のない建物に呼び名を付ける
  *    （点が建物の形の外なら使わない。1棟に別々の注記が2つ以上あれば、優先度の高い種類の1つ）
  * 出力: data/ingest/osm/gsi-names.json  { cid: { lng, lat, names: [[名前, "name:地理院地図"]] } }（extra-names.ts が合わせる）
  * 出典: 国土地理院「地理院タイル」（https://maps.gsi.go.jp/development/ichiran.html）の注記を加工して作成。規約はユーザー確認済み（2026-11-29）
@@ -97,7 +97,7 @@ async function getTile(k: string): Promise<Uint8Array | null> {
 }
 // 3. 注記 → 建物
 const tiles = await TileLocator.open(PM);
-const RANK: Record<number, number> = { 880: 1, 881: 1, 882: 1, 883: 3, 884: 1, 885: 1, 886: 1, 887: 2, 888: 2, 889: 2 };
+const RANK: Record<number, number> = { 880: 1, 881: 1, 882: 1, 883: 3, 884: 1, 885: 1, 886: 1, 887: 2, 888: 2, 889: 2, 890: 2, 673: 2, 422: 3 };
 const out: Record<string, { lng: number; lat: number; names: [string, string][]; rank: number }> = {};
 let annos = 0;
 async function work(k: string) {
