@@ -8,6 +8,7 @@
  *   SUPABASE_ANON_KEY        Supabase の anon キー（公開してよい値。ログイン中の利用者の確認に使う）
  *   SUPABASE_SERVICE_ROLE_KEY Supabase の service_role キー（契約状態の書き込みだけに使う）
  *   APP_URL                  公開URL（例: https://re-corp-map.pages.dev）
+ *   ADMIN_EMAILS             管理ページを開ける会員のメールアドレス（カンマ区切り）
  */
 export interface Env {
   STRIPE_SECRET_KEY?: string;
@@ -17,6 +18,7 @@ export interface Env {
   SUPABASE_ANON_KEY?: string;
   SUPABASE_SERVICE_ROLE_KEY?: string;
   APP_URL?: string;
+  ADMIN_EMAILS?: string;
 }
 export type Ctx = { request: Request; env: Env };
 

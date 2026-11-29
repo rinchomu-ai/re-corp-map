@@ -1446,3 +1446,61 @@ a.iconbtn {
   font-size: 13px;
   line-height: 1.6;
 }
+
+/* 管理ページ */
+.admin__month {
+  display: inline-block;
+  margin-bottom: 12px;
+}
+.admin__tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin: 12px 0 20px;
+}
+.admin__tile {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.admin__label {
+  color: var(--muted);
+  font-size: 13px;
+}
+.admin__num {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 4px 0;
+}
+.admin__sub {
+  color: var(--muted);
+  font-size: 13px;
+}
+.admin__scroll {
+  overflow-x: auto;
+  margin-bottom: 20px;
+}
+.admin-table {
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 100%;
+  font-variant-numeric: tabular-nums;
+}
+.admin-table th,
+.admin-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 6px 8px;
+  text-align: right;
+  white-space: nowrap;
+}
+.admin-table th {
+  color: var(--muted);
+  font-weight: 600;
+  text-align: center;
+}
+.admin-table td:first-child,
+.admin-table--left td,
+.admin-table--left th {
+  text-align: left;
+}

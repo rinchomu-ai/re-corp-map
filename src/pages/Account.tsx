@@ -3,6 +3,7 @@ import { authErrorMessage, openBilling, supabase, syncPlan, useAuth, validateCre
 import { href } from "../router";
 import { useQuota } from "../plan/quota";
 import { PLAN_PRICE_TEXT } from "../plan/QuotaUI";
+import { fetchAdmin } from "./Admin";
 
 type Mode = "login" | "signup" | "reset";
 
@@ -18,6 +19,16 @@ export function AccountPage() {
 
   // 有料でない会員がマイページを開いたら、Stripe に契約を問い合わせ直す（支払い直後に通知より先に戻ってきた場合など）
   const { userId, paid, planLoaded, refreshPlan } = auth;
+  // 管理者なら管理ページへのリンクを出す（判定はサーバー側）
+  const [isAdmin, setIsAdmin] = useState(false);
+  useEffect(() => {
+    if (!userId) return setIsAdmin(false);
+    let alive = true;
+    void fetchAdmin("?check=1").then((r) => alive && setIsAdmin(r.ok));
+    return () => {
+      alive = false;
+    };
+  }, [userId]);
   useEffect(() => {
     if (!userId || !planLoaded || paid) return;
     let alive = true;
@@ -111,6 +122,11 @@ export function AccountPage() {
               <p className={msg.tone === "ok" ? "account__ok" : "account__err"} role={msg.tone === "err" ? "alert" : "status"}>
                 {msg.text}
               </p>
+            )}
+            {isAdmin && (
+              <a className="btn" href={href.admin()}>
+                管理ページ
+              </a>
             )}
             <button className="btn" onClick={() => supabase()?.auth.signOut()}>
               ログアウト

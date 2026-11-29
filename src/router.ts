@@ -8,7 +8,8 @@ export type Route =
   | { page: "national"; cid: string }
   | { page: "about" }
   | { page: "trivia" }
-  | { page: "account" };
+  | { page: "account" }
+  | { page: "admin" };
 
 export function parseHash(hash: string): Route {
   const h = hash.replace(/^#\/?/, "");
@@ -22,6 +23,7 @@ export function parseHash(hash: string): Route {
   if (kind === "about") return { page: "about" };
   if (kind === "trivia") return { page: "trivia" };
   if (kind === "account") return { page: "account" };
+  if (kind === "admin") return { page: "admin" };
   return { page: "map" };
 }
 
@@ -34,6 +36,7 @@ export const href = {
   about: () => "#/about",
   trivia: () => "#/trivia",
   account: () => "#/account",
+  admin: () => "#/admin",
 };
 
 export function useRoute(): Route {

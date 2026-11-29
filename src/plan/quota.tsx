@@ -57,6 +57,20 @@ function writeGuest(month: string, seen: Set<string>) {
   }
 }
 
+/** この端末の番号（未会員の閲覧を端末ごとに数えるため。名前やメールとは結び付かない） */
+function visitorId(): string {
+  try {
+    let id = localStorage.getItem("rcm-visitor");
+    if (!id) {
+      id = crypto.randomUUID();
+      localStorage.setItem("rcm-visitor", id);
+    }
+    return id;
+  } catch {
+    return "";
+  }
+}
+
 export interface QuotaState {
   /** 有料プランなど、数えない状態 */
   unlimited: boolean;
@@ -132,22 +146,30 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
   }, [auth.loading, auth.planLoaded, auth.userId, month]);
 
   const limit = member ? limits.member : limits.guest;
+  // 見た建物を記録する。有料会員も記録する（上限はかけない）。管理ページの集計に使う
   const record = useCallback(
     (key: string) => {
-      if (unlimited || !ready) return;
+      if (!auth.configured || !ready) return;
       setSeen((prev) => {
-        if (prev.has(key) || prev.size >= limit) return prev;
+        if (prev.has(key)) return prev;
+        if (!auth.paid && prev.size >= limit) return prev;
         const next = new Set(prev).add(key);
-        if (auth.userId) void supabase()?.from("building_views").insert({ user_id: auth.userId, month, building_key: key }).then(() => {});
-        else writeGuest(month, next);
+        const sb = supabase();
+        if (auth.userId) void sb?.from("building_views").insert({ user_id: auth.userId, month, building_key: key }).then(() => {});
+        else {
+          writeGuest(month, next);
+          const vid = visitorId();
+          if (vid) void sb?.from("guest_views").insert({ visitor_id: vid, month, building_key: key }).then(() => {});
+        }
         return next;
       });
     },
-    [unlimited, ready, limit, auth.userId, month],
+    [auth.configured, auth.paid, ready, limit, auth.userId, month],
   );
 
   const value = useMemo<QuotaState>(() => {
-    if (unlimited) return UNLIMITED;
+    // 有料会員は上限なし。ただし記録はする（未設定のときは記録もしない）
+    if (unlimited) return auth.configured ? { ...UNLIMITED, record } : UNLIMITED;
     return {
       unlimited: false,
       member,
@@ -160,7 +182,7 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
       hasSeen: (key) => seen.has(key),
       record,
     };
-  }, [unlimited, member, limit, limits.member, seen, ready, record]);
+  }, [unlimited, auth.configured, member, limit, limits.member, seen, ready, record]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
 
