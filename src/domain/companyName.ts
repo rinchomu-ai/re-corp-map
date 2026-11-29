@@ -23,8 +23,29 @@ const ALIASES: [RegExp, string][] = [
   [/^JR貨物$/, "日本貨物鉄道"],
 ];
 
-/** 画面に出す名前（法人の種類・支店などを外し、略称を正式名に寄せる） */
+/**
+ * 同じ会社・同じグループとしてまとめる表（2026-11-30。data/company-merge/merged.json から scripts/company-merge-build.ts で作る）
+ * 例：東急コミュニテイー → 東急コミュニティー、北九州市港湾局 → 北九州市、野村不動産パートナーズ → 野村不動産
+ */
+import MERGE from "./companyMerge.json";
+const MERGE_MAP = MERGE as Record<string, string>;
+
+/** 書き方違いをそろえた比べるための鍵（まとめる表は使わない） */
+export function nameKey(canonical: string): string {
+  return canonical
+    .replace(/^JR/i, "ジェイアール")
+    .replace(/[\s・･]/g, "")
+    .toLowerCase();
+}
+
+/** 画面に出す名前（法人の種類・支店などを外し、略称を正式名に寄せ、同じ会社・グループは本体の名前に） */
 export function canonicalCompany(name: string): string {
+  const s = baseCanonical(name);
+  return MERGE_MAP[nameKey(s)] ?? s;
+}
+
+/** まとめる表を使う前の名前（法人の種類・支店などを外し、略称を正式名に寄せる） */
+export function baseCanonical(name: string): string {
   let s = name
     .normalize("NFKC")
     .replace(/株式会社|有限会社|合同会社|\(株\)|（株）|\(有\)|（有）/g, "")
@@ -43,8 +64,5 @@ export function canonicalCompany(name: string): string {
 
 /** 同じ会社かどうかを比べるための鍵（書き方違いを同じにする） */
 export function companyKey(name: string): string {
-  return canonicalCompany(name)
-    .replace(/^JR/i, "ジェイアール")
-    .replace(/[\s・･]/g, "")
-    .toLowerCase();
+  return nameKey(canonicalCompany(name));
 }

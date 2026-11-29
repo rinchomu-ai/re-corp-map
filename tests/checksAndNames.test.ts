@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { canonicalCompany, companyKey } from "../src/domain/companyName";
+import { baseCanonical, canonicalCompany, companyKey } from "../src/domain/companyName";
 import { accuracy, checkKey, sampleCandidates, type Check } from "../src/pages/AdminChecks";
 import { overridesForCheck } from "../functions/api/admin-checks";
 import type { HintBuilding, HintItem } from "../src/domain/hints";
@@ -12,7 +12,9 @@ describe("会社名の書き方違い・支店をまとめる", () => {
     expect(canonicalCompany("株式会社トーエネック岐阜支店")).toBe("トーエネック");
     expect(canonicalCompany("JR東日本　秋田支社")).toBe("東日本旅客鉄道");
     expect(canonicalCompany("伊東豊雄建築設計事務所")).toBe("伊東豊雄建築設計事務所");
-    expect(canonicalCompany("大和証券グループ本社")).toBe("大和証券グループ本社");
+    // 支店を外すきまりでは「グループ本社」は外さない（同じグループとしては、まとめる表で大和証券に寄せる）
+    expect(baseCanonical("大和証券グループ本社")).toBe("大和証券グループ本社");
+    expect(canonicalCompany("大和証券グループ本社")).toBe("大和証券");
     expect(companyKey("東急不動産")).not.toBe(companyKey("東急電鉄"));
     expect(companyKey("日建設計シビル")).not.toBe(companyKey("日建設計"));
     expect(companyKey("ＮＴＴ都市開発")).toBe(companyKey("NTT都市開発株式会社"));
@@ -46,5 +48,15 @@ describe("確かめる", () => {
       { building_key: "b", role: "operator", company: "Y", source: "research", estimated: false, verdict: "fixed" },
     ];
     expect(accuracy(cs, (c) => c.source ?? "")).toEqual([{ key: "research", n: 2, ok: 1, rate: 0.5 }]);
+  });
+});
+
+describe("会社をまとめる表（2026-11-30 利用者がまとめた一覧＋明らかに同じもの）", () => {
+  it("書き方違い・自治体の部局・同じグループは本体の名前に。法人の種類が違う同名は別のまま", () => {
+    expect(canonicalCompany("東急コミュニテイー")).toBe("東急コミュニティー");
+    expect(canonicalCompany("北九州市港湾局")).toBe("北九州市");
+    expect(canonicalCompany("野村不動産パートナーズ")).toBe("野村不動産");
+    expect(companyKey("医療法人社団慈恵会")).not.toBe(companyKey("社会福祉法人慈恵会"));
+    expect(companyKey("東急不動産")).not.toBe(companyKey("東急電鉄"));
   });
 });
