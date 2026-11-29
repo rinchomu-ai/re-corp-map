@@ -9,7 +9,8 @@ export type Route =
   | { page: "about" }
   | { page: "trivia" }
   | { page: "account" }
-  | { page: "admin" };
+  | { page: "admin" }
+  | { page: "legal"; doc: "tokushoho" | "terms" | "privacy" };
 
 export function parseHash(hash: string): Route {
   const h = hash.replace(/^#\/?/, "");
@@ -24,6 +25,7 @@ export function parseHash(hash: string): Route {
   if (kind === "trivia") return { page: "trivia" };
   if (kind === "account") return { page: "account" };
   if (kind === "admin") return { page: "admin" };
+  if (kind === "legal" && (raw === "tokushoho" || raw === "terms" || raw === "privacy")) return { page: "legal", doc: raw };
   return { page: "map" };
 }
 
@@ -37,6 +39,7 @@ export const href = {
   trivia: () => "#/trivia",
   account: () => "#/account",
   admin: () => "#/admin",
+  legal: (doc: "tokushoho" | "terms" | "privacy") => `#/legal/${doc}`,
 };
 
 export function useRoute(): Route {

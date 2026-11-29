@@ -1578,3 +1578,19 @@ a.iconbtn {
   margin: 6px 0 0;
   padding-left: 18px;
 }
+
+/* 規約などのページ */
+.legal h2 {
+  font-size: 16px;
+  margin-top: 20px;
+}
+.legal__row {
+  display: contents;
+}
+.legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 24px 0 8px;
+  font-size: 13px;
+}

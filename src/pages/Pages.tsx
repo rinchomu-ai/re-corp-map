@@ -6,6 +6,7 @@ import type { ViewModel } from "../viewModel";
 import { BuildingGlyph } from "../components/BuildingCard";
 import { latestCheckedDate, operatorSummary, RelationshipMeta, relationshipStatusLabel, UNKNOWN } from "../components/info";
 import { HintsSection, useHints } from "../components/Hints";
+import { LegalLinks } from "./Legal";
 import { useLocked } from "../plan/quota";
 import { QuotaLock } from "../plan/QuotaUI";
 
@@ -332,6 +333,7 @@ export function AboutPage({ vm, isDemo }: { vm: ViewModel; isDemo: boolean }) {
         ))}
       </ul>
       <p className="muted small">建物形状・高さ・名称の精度はソースに依存し、保証されません。企業関係は人による出典確認を経たもののみ掲載します。</p>
+      <LegalLinks />
     </Shell>
   );
 }

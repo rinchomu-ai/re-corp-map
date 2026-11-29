@@ -4,6 +4,7 @@ import { href } from "../router";
 import { useQuota } from "../plan/quota";
 import { PLAN_PRICE_TEXT } from "../plan/QuotaUI";
 import { fetchAdmin } from "./Admin";
+import { LegalLinks } from "./Legal";
 
 type Mode = "login" | "signup" | "reset";
 
@@ -117,6 +118,11 @@ export function AccountPage() {
                   有料プランにする（{PLAN_PRICE_TEXT}・無制限）
                 </button>
               )}
+              {!auth.paid && (
+                <p className="muted small">
+                  お申し込みの前に、<a href={href.legal("terms")}>利用規約</a>と<a href={href.legal("tokushoho")}>特定商取引法に基づく表記</a>をご確認ください。お申し込みをもって同意したものとみなします。
+                </p>
+              )}
             </div>
             {msg && (
               <p className={msg.tone === "ok" ? "account__ok" : "account__err"} role={msg.tone === "err" ? "alert" : "status"}>
@@ -181,7 +187,9 @@ export function AccountPage() {
                 </button>
               )}
             </p>
-            <p className="muted small">登録で保存するのはメールアドレスとパスワード（暗号化して保存）だけです。</p>
+            <p className="muted small">
+              登録で保存するのはメールアドレスとパスワード（暗号化して保存）だけです。登録すると、<a href={href.legal("terms")}>利用規約</a>と<a href={href.legal("privacy")}>プライバシーポリシー</a>に同意したものとみなします。
+            </p>
             {!quota.unlimited && (
               <p className="muted small">
                 建物の会社の情報は、ログインなしで月{quota.member ? "" : quota.limit}件、無料の会員登録で月{quota.memberLimit}件まで見られます。有料プラン（{PLAN_PRICE_TEXT}）なら無制限です。
@@ -189,6 +197,7 @@ export function AccountPage() {
             )}
           </>
         )}
+        <LegalLinks />
       </div>
     </div>
   );
