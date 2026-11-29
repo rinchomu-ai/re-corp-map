@@ -14,6 +14,7 @@ import { QuotaLock } from "../plan/QuotaUI";
 import { AddressText } from "./Address";
 import { PoiNote, useHintName, usePoiLabel } from "./PoiName";
 import { ReportIssue } from "./ReportIssue";
+import { facilityDisplayName, useFacility } from "../data/facilities";
 import { TriviaSection } from "./Trivia";
 
 const osmUrl = (cid: string) => `https://www.openstreetmap.org/${cid}`;
@@ -22,7 +23,10 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
   const hintName = useHintName(b.cid, b.lng, b.lat, !b.name);
   const poi = usePoiLabel(b.cid, b.lng, b.lat, !b.name && !hintName);
   const ov = useBuildingOverride(b.cid);
-  const name = ov?.name ?? b.name ?? hintName ?? poi?.label ?? "名称未登録の建物";
+  // 病院・学校・団地などの施設の棟は、施設の名前にそろえる
+  const fac = useFacility(b.cid);
+  const own = b.name ?? hintName ?? poi?.label ?? null;
+  const name = ov?.name ?? (fac ? facilityDisplayName(fac, own) : own) ?? "名称未登録の建物";
   const measured = useMeasuredHeight(b.cid);
   // 同じ名前の別の棟の会社を出せるよう、名前と位置を登録する
   useRegisterBuildingName(b.cid, ov?.name ?? b.name ?? hintName ?? poi?.label ?? null, b.lng, b.lat);
@@ -83,6 +87,7 @@ export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }
   const hintName = useHintName(cid, b?.lng, b?.lat, !!b && !b.name);
   const poi = usePoiLabel(cid, b?.lng, b?.lat, !!b && !b.name && !hintName);
   useRegisterBuildingName(cid, b?.name ?? hintName ?? poi?.label ?? null, b?.lng, b?.lat);
+  const fac = useFacility(cid);
   const locked = useLocked(cid, hintsOn && !!useHints(cid)?.items.length);
   return (
     <div className="page" role="dialog" aria-modal="true" aria-label="建物候補の詳細">
@@ -90,7 +95,7 @@ export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }
         <a className="page__back" href={href.map()} aria-label="地図に戻る">
           ← 地図
         </a>
-        <h1 className="page__title">{b?.name ?? hintName ?? poi?.label ?? "建物候補"}</h1>
+        <h1 className="page__title">{fac ? facilityDisplayName(fac, b?.name ?? hintName ?? poi?.label) : (b?.name ?? hintName ?? poi?.label ?? "建物候補")}</h1>
       </header>
       {isDemo && <div className="page__demo">デモモード中ですが、この建物候補は実際のOSMデータです（企業情報はありません）</div>}
       <div className="page__body">

@@ -6,7 +6,7 @@ import { Fragment, useEffect, useRef, useState } from "react";
 import { supabase, useAuth } from "../auth/auth";
 import { href } from "../router";
 import { monthKey } from "../plan/quota";
-import { ReportsPanel } from "./AdminReports";
+import { countNewReports, ReportsPanel } from "./AdminReports";
 import { ChecksPanel } from "./AdminChecks";
 
 type Stat = { people: number; views: number };
@@ -353,6 +353,17 @@ export function AdminPage() {
   const [reload, setReload] = useState(0);
   const [openDay, setOpenDay] = useState<string | null>(null);
   const [tab, setTab] = useState<"stats" | "reports" | "checks">("stats");
+  // 新着の指摘の件数（タブの頭に出す。反映・保留・破棄したら数え直す）
+  const [newReports, setNewReports] = useState<number | null>(null);
+  const [reportsTick, setReportsTick] = useState(0);
+  useEffect(() => {
+    if (!auth.userId) return;
+    let alive = true;
+    void countNewReports().then((n) => alive && setNewReports(n));
+    return () => {
+      alive = false;
+    };
+  }, [auth.userId, reportsTick]);
 
   useEffect(() => {
     if (!auth.userId) return;
@@ -398,14 +409,14 @@ export function AdminPage() {
                 利用状況と会員
               </button>
               <button role="tab" aria-selected={tab === "reports"} className={tab === "reports" ? "btn btn--primary" : "btn"} onClick={() => setTab("reports")}>
-                指摘
+                指摘{newReports !== null && <span className={newReports > 0 ? "admin__badge admin__badge--on" : "admin__badge"}>新着{newReports}件</span>}
               </button>
               <button role="tab" aria-selected={tab === "checks"} className={tab === "checks" ? "btn btn--primary" : "btn"} onClick={() => setTab("checks")}>
                 確かめる
               </button>
             </div>
             {tab === "reports" ? (
-              <ReportsPanel />
+              <ReportsPanel onChanged={() => setReportsTick((n) => n + 1)} />
             ) : tab === "checks" ? (
               <ChecksPanel />
             ) : (

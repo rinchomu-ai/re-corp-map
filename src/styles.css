@@ -1855,3 +1855,19 @@ a.iconbtn {
 .admin__period input {
   width: 6em;
 }
+/* 管理ページ：指摘タブの新着件数 */
+.admin__badge {
+  margin-left: 6px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 12px;
+  background: var(--line, #e5e5e5);
+}
+.admin__badge--on {
+  background: #d93025;
+  color: #fff;
+}
+.admin__count {
+  margin: 6px 0;
+  font-weight: 600;
+}

@@ -3,7 +3,8 @@
  * - 建物名・竣工年・役割ごとの会社（変更・追加・削除）
  * - ページを開いたときに1回だけ全部読む（件数は多くない想定）。読めないときは上書きなし
  */
-import { createContext, useContext, useEffect, useState } from "react";
+import { createContext, useContext, useEffect, useMemo, useState } from "react";
+import { useFacility } from "./facilities";
 import { supabase } from "../auth/auth";
 import type { HintBuilding, HintItem } from "../domain/hints";
 import { companyKey } from "../domain/companyName";
@@ -92,10 +93,15 @@ export function applyOverrides(b: HintBuilding, o: BuildingOverride): HintBuildi
   return { ...b, building_label: o.name ?? b.building_label, items: o.companies.length ? applyCompanyOverrides(b.items, o.companies) : b.items };
 }
 
-const Ctx = createContext<Map<string, BuildingOverride>>(new Map());
+interface OverrideState {
+  map: Map<string, BuildingOverride>;
+  /** 建物ごとの行（同じ施設の棟の行を合わせるため） */
+  rows: Map<string, OverrideRow[]>;
+}
+const Ctx = createContext<OverrideState>({ map: new Map(), rows: new Map() });
 
 export function OverridesProvider({ children }: { children: React.ReactNode }) {
-  const [map, setMap] = useState<Map<string, BuildingOverride>>(new Map());
+  const [state, setState] = useState<OverrideState>({ map: new Map(), rows: new Map() });
   useEffect(() => {
     const sb = supabase();
     if (!sb) return;
@@ -105,18 +111,38 @@ export function OverridesProvider({ children }: { children: React.ReactNode }) {
       .select("id,building_key,field,role,action,before,after,floors,valid_from,valid_to")
       .order("id")
       .limit(10000)
-      .then(({ data }) => alive && data && setMap(groupOverrides(data as OverrideRow[])));
+      .then(({ data }) => {
+        if (!alive || !data) return;
+        const list = data as OverrideRow[];
+        const rows = new Map<string, OverrideRow[]>();
+        for (const r of list) {
+          const k = r.building_key.replace(/^osm:/, "");
+          rows.set(k, [...(rows.get(k) ?? []), r]);
+        }
+        setState({ map: groupOverrides(list), rows });
+      });
     return () => {
       alive = false;
     };
   }, []);
-  return <Ctx.Provider value={map}>{children}</Ctx.Provider>;
+  return <Ctx.Provider value={state}>{children}</Ctx.Provider>;
 }
 
 /** その建物に反映した修正（なければ null）。cid は "way/123" でも "osm:way/123" でもよい */
 export function useBuildingOverride(cid: string | null | undefined): BuildingOverride | null {
-  const m = useContext(Ctx);
-  return cid ? (m.get(cid.replace(/^osm:/, "")) ?? null) : null;
+  const { map, rows } = useContext(Ctx);
+  const fac = useFacility(cid);
+  const k = cid ? cid.replace(/^osm:/, "") : "";
+  return useMemo(() => {
+    if (!k) return null;
+    // 同じ施設の棟（役割の違う棟を除く）は、どの棟に入れた修正も施設の全部の棟に出す
+    if (fac && !fac.isSeparate) {
+      const all = fac.core.flatMap((c) => rows.get(c.replace(/^osm:/, "")) ?? []);
+      if (!all.length) return null;
+      return groupOverrides(all.map((r) => ({ ...r, building_key: k }))).get(k) ?? null;
+    }
+    return map.get(k) ?? null;
+  }, [map, rows, fac, k]);
 }
 
 /** 竣工年の表示（"2017" → 2017年、"2017-04" → 2017年4月。ほかはそのまま） */

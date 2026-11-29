@@ -9,7 +9,8 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import { applyOverrides, useBuildingOverride } from "../data/overrides";
 import { canonicalCompany, companyKey } from "../domain/companyName";
 import { formatPeriod, isEnded } from "../domain/period";
-import { isSiblingItem, siblingIndex, siblingItems, type SiblingSource } from "../domain/siblings";
+import { facilityItems, isSiblingItem, siblingIndex, siblingItems, type SiblingSource } from "../domain/siblings";
+import { facilityDisplayName, useFacility } from "../data/facilities";
 import { buildHintIndex, expandHintsIndex, hintRegion, isEstimatedItem, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
 
 import { useCompanyLabel } from "./CompanyNotes";
@@ -110,17 +111,30 @@ export function useHints(cid: string | null | undefined) {
   const base = light ? (region && details.get(region)?.[key]) || light : null;
   const { index: sibIndex, named } = useContext(SiblingCtx);
   const reg = named.get(key);
+  // 同じ施設（病院・学校・団地など）の棟。役割の違う棟は名前だけそろえ、会社は分けない
+  const fac = useFacility(key);
   return useMemo(() => {
     // 参考情報のない建物も、カードで名前が分かっていれば、同じ名前の別の棟の会社を使えるようにする
-    const b0: HintBuilding | null = base ?? (reg ? ({ building_label: reg.name, wikidata_item: "", lng: reg.lng, lat: reg.lat, items: [] } as HintBuilding) : null);
+    const facLight = fac && !fac.isSeparate ? fac.core.map((c) => data?.buildings[c.replace(/^osm:/, "")]).find(Boolean) : null;
+    const b0: HintBuilding | null =
+      base ??
+      (reg ? ({ building_label: reg.name, wikidata_item: "", lng: reg.lng, lat: reg.lat, items: [] } as HintBuilding) : null) ??
+      (facLight ? ({ ...facLight, building_label: fac!.name, items: [] } as HintBuilding) : null);
     if (!b0) return null;
     let b = tenantsApart(b0);
+    if (fac) b = { ...b, building_label: facilityDisplayName(fac, b.building_label) };
     if (ov) b = applyOverrides(b, ov);
+    // 同じ施設の棟から、その棟にない役割の会社
+    if (fac && !fac.isSeparate && data) {
+      const srcs = fac.core.map((c) => c.replace(/^osm:/, "")).filter((c) => c !== key && data.buildings[c]).map((c) => ({ cid: c, b: tenantsApart(data.buildings[c]) }));
+      const add = facilityItems({ cid: key, items: b.items }, srcs);
+      if (add.length) b = { ...b, items: [...b.items, ...add] };
+    }
     // その棟にない役割だけ、同じ名前の近くの棟から（あてはめた印付き）
     const add = key ? siblingItems({ cid: key, name: b0.building_label || reg?.name, lng: b0.lng, lat: b0.lat, items: b.items }, sibIndex) : [];
     if (add.length) b = { ...b, items: [...b.items, ...add] };
     return base || b.items.length ? b : null;
-  }, [base, ov, reg, sibIndex, key]);
+  }, [base, ov, reg, sibIndex, key, fac, data]);
 }
 
 /** 参考情報のない建物のカードで、名前と位置を登録する（同じ名前の別の棟の会社を出すため） */

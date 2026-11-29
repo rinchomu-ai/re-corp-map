@@ -20,6 +20,7 @@ import { INITIAL_VIEW, isInJapan } from "../domain/area";
 import { LocateControl, PitchToggleControl } from "./viewControls";
 import { HINT_MATCH_COLOR, INFO_COLOR, NAMED_COLOR, SELECTED_COLOR } from "../domain/logic";
 import { loadPoiRegion } from "../components/PoiName";
+import { useFacility } from "../data/facilities";
 import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
 import { DEFAULT_RENDER_HEIGHT_M } from "../components/info";
 import { loadExtraBuildingsIn, loadMeasuredHeightsIn, measuredHeightOf } from "../domain/plateau";
@@ -731,17 +732,19 @@ export function MapView(p: Props) {
     map.setLayoutProperty(L_PIN_LABEL, "text-field", pinTextField(p.pinCompanyCids) as never);
   }, [pinKey, ready]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const appliedNatSel = useRef<string | null>(null);
+  // 選んだ建物（病院・学校・団地などの施設の棟なら、役割の違う棟を除いた施設全体）を選んだ色にする
+  const selFac = useFacility(p.selectedNationalCid ?? null);
+  const appliedNatSel = useRef<string[]>([]);
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !readyRef.current || !map.getSource(SRC_NATIONAL)) return;
-    const next = p.selectedNationalCid ?? null;
-    if (appliedNatSel.current === next) return;
-    if (appliedNatSel.current)
-      map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: appliedNatSel.current }, { selected: false });
-    if (next) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: next }, { selected: true });
+    const sel = p.selectedNationalCid ?? null;
+    const next = sel ? (selFac && !selFac.isSeparate ? [...new Set([sel, ...selFac.core.map((c) => (sel.startsWith("osm:") ? `osm:${c}` : c))])] : [sel]) : [];
+    if (appliedNatSel.current.join() === next.join()) return;
+    for (const id of appliedNatSel.current) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id }, { selected: false });
+    for (const id of next) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id }, { selected: true });
     appliedNatSel.current = next;
-  }, [p.selectedNationalCid]);
+  }, [p.selectedNationalCid, selFac]);
   useEffect(applyPins, [p.pins, p.selectedFid]);
 
   useEffect(() => {

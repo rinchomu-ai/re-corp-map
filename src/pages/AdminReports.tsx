@@ -208,7 +208,13 @@ function ReportCard({ r, onDone }: { r: Report; onDone: () => void }) {
   );
 }
 
-export function ReportsPanel() {
+/** 新着（まだ見ていない）指摘の件数。タブの頭に出す。読めないときは null */
+export async function countNewReports(): Promise<number | null> {
+  const r = await api("/api/admin-reports?status=new");
+  return r.ok && Array.isArray(r.data?.reports) ? (r.data.reports as unknown[]).length : null;
+}
+
+export function ReportsPanel({ onChanged }: { onChanged?: () => void } = {}) {
   const [status, setStatus] = useState<"new" | "hold" | "applied" | "partial" | "discarded" | "all">("new");
   const [reports, setReports] = useState<Report[] | null>(null);
   const [reward, setReward] = useState(5);
@@ -249,12 +255,22 @@ export function ReportsPanel() {
         反映すると、すぐにサイトの表示に上書きされます。会社が途中で変わったときは、前の会社に「いつまで」、新しい会社に「いつから」を入れてください（例：2019 か 2019-04）。会員がその月に送った指摘が{reward}件採用されると、翌月の有料プランが自動で無料になります。
       </p>
       {err && <p className="account__err">{err}</p>}
+      {reports && <p className="admin__count">{status === "all" ? "すべて" : STATUS_LABEL[status]}：{reports.length}件{reports.length >= 200 ? "（新しい順に200件まで）" : ""}</p>}
       {!reports ? (
         !err && <p className="muted">読み込み中…</p>
       ) : reports.length === 0 ? (
         <p className="muted">ありません。</p>
       ) : (
-        reports.map((r) => <ReportCard key={`${r.id}-${r.status}`} r={r} onDone={() => setReload((n) => n + 1)} />)
+        reports.map((r) => (
+          <ReportCard
+            key={`${r.id}-${r.status}`}
+            r={r}
+            onDone={() => {
+              setReload((n) => n + 1);
+              onChanged?.();
+            }}
+          />
+        ))
       )}
     </section>
   );

@@ -81,3 +81,24 @@ export function siblingItems(
 }
 
 export const isSiblingItem = (i: HintItem) => (i.flags ?? []).includes(SIBLING_FLAG);
+
+/**
+ * 同じ施設の棟（facilities.json）から、その棟にない役割の会社を集める（名前や距離は見ない）
+ * 印は「同じ建物の別の棟から」と同じ
+ */
+export function facilityItems(target: { cid: string; items: HintItem[] }, sources: SiblingSource[]): HintItem[] {
+  const have = new Set(target.items.map((i) => i.role));
+  const out: HintItem[] = [];
+  const seen = new Set<string>();
+  for (const s of sources) {
+    if (s.cid === target.cid) continue;
+    for (const i of s.b.items) {
+      if (!SHARED_ROLES.includes(i.role) || have.has(i.role) || (i.flags ?? []).some((f) => f === SIBLING_FLAG || f.includes("特定テナント等事業者"))) continue;
+      const key = `${i.role}:${i.company}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      out.push({ ...i, key: `facility:${s.cid}:${i.key}`, flags: [...(i.flags ?? []), SIBLING_FLAG], reference_urls: i.reference_urls ?? [] });
+    }
+  }
+  return out;
+}

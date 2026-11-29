@@ -6,6 +6,7 @@ import { AuthProvider } from "./auth/auth";
 import { LoginGate } from "./auth/LoginGate";
 import { QuotaProvider } from "./plan/quota";
 import { OverridesProvider } from "./data/overrides";
+import { FacilitiesProvider } from "./data/facilities";
 import "./styles.css";
 
 createRoot(document.getElementById("root")!).render(
@@ -13,11 +14,13 @@ createRoot(document.getElementById("root")!).render(
     <AuthProvider>
       <LoginGate>
         <QuotaProvider>
-          <OverridesProvider>
-            <HintsProvider>
-              <App />
-            </HintsProvider>
-          </OverridesProvider>
+          <FacilitiesProvider>
+            <OverridesProvider>
+              <HintsProvider>
+                <App />
+              </HintsProvider>
+            </OverridesProvider>
+          </FacilitiesProvider>
         </QuotaProvider>
       </LoginGate>
     </AuthProvider>

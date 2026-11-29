@@ -222,3 +222,16 @@ insert into public.building_overrides (building_key, field, role, action, before
 ('way/161392989','company','operator','add',null,'東京都住宅供給公社'),
 ('way/161392989','company','property_manager','add',null,'東京都住宅供給公社'),
 ('way/161392975','name',null,'change',null,'都営辰巳一丁目アパート');
+
+-- 建替え後の新しい棟（14階建て2棟。古い住棟のすぐ西、OSM way 1211530456・1211530457）。何号棟・何期かは決められないので竣工・設計は入れない
+insert into public.building_overrides (building_key, field, role, action, before, after) values
+('way/1211530456','name',null,'change',null,'都営辰巳一丁目アパート'),
+('way/1211530456','company','owner','add',null,'東京都'),
+('way/1211530456','company','developer','add',null,'東京都'),
+('way/1211530456','company','operator','add',null,'東京都住宅供給公社'),
+('way/1211530456','company','property_manager','add',null,'東京都住宅供給公社'),
+('way/1211530457','name',null,'change',null,'都営辰巳一丁目アパート'),
+('way/1211530457','company','owner','add',null,'東京都'),
+('way/1211530457','company','developer','add',null,'東京都'),
+('way/1211530457','company','operator','add',null,'東京都住宅供給公社'),
+('way/1211530457','company','property_manager','add',null,'東京都住宅供給公社');
