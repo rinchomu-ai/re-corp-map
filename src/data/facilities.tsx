@@ -98,3 +98,9 @@ export function useFacility(cid: string | null | undefined): Facility | null {
   const m = useContext(Ctx);
   return useMemo(() => (cid ? (m.get(key(cid)) ?? null) : null), [m, cid]);
 }
+
+/** 施設としてまとめた棟の鍵（地図の色付け用） */
+export function useFacilityKeys(): Set<string> {
+  const m = useContext(Ctx);
+  return useMemo(() => new Set(m.keys()), [m]);
+}

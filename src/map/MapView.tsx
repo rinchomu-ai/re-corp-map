@@ -20,7 +20,8 @@ import { INITIAL_VIEW, isInJapan } from "../domain/area";
 import { LocateControl, PitchToggleControl } from "./viewControls";
 import { HINT_MATCH_COLOR, INFO_COLOR, NAMED_COLOR, SELECTED_COLOR } from "../domain/logic";
 import { loadPoiRegion } from "../components/PoiName";
-import { facilityBaseName, useAddFacility, useFacility } from "../data/facilities";
+import { facilityBaseName, useAddFacility, useFacility, useFacilityKeys } from "../data/facilities";
+import { useOverrideKeySets } from "../data/overrides";
 import { centroidOf, groundAt, groundsFrom, inGround } from "./grounds";
 import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
 import { DEFAULT_RENDER_HEIGHT_M } from "../components/info";
@@ -80,7 +81,13 @@ function nationalColor(defaultColor: string, nonTarget: string) {
     ["feature-state", "company"],
     ["boolean", ["feature-state", "info"], false],
     INFO_COLOR,
+    // 指摘や修正で会社を入れた建物（参考情報の表示を切り替えても消えないよう、別の印で持つ）
+    ["boolean", ["feature-state", "ovinfo"], false],
+    INFO_COLOR,
     ["boolean", ["feature-state", "named"], false],
+    NAMED_COLOR,
+    // 地図データに建物名がある建物も「建物名だけ判明」の色（押して情報を送れる）
+    [">", ["length", ["to-string", ["coalesce", ["get", "name"], ""]]], 0],
     NAMED_COLOR,
     NATIONAL_TAPPABLE,
     defaultColor,
@@ -180,6 +187,9 @@ const L_PIN_LABEL = "hint-pin-label";
 const EMPTY_FC = { type: "FeatureCollection", features: [] };
 
 export function MapView(p: Props) {
+  // 指摘や修正で会社・名前を入れた建物、施設にまとめた棟にも色を付けて押せるようにする
+  const overrideKeys = useOverrideKeySets();
+  const facilityKeys = useFacilityKeys();
   // 広い敷地（皇居・公園・病院や学校の敷地など）の中の建物を、その場で1つの施設にまとめる
   const addFacility = useAddFacility();
   const addFacilityRef = useRef(addFacility);
@@ -566,7 +576,7 @@ export function MapView(p: Props) {
       // 広い敷地の中の建物は、小さくても施設として選ぶ（皇居のように1棟ずつ押さなくてよいように）
       const groundName = groupInGround(String(pr.cid), at);
       if (groundName) return latest.current.onNationalSelect?.({ cid: String(pr.cid), ...tags, name: tags.name ?? groundName, lng: at.lng, lat: at.lat });
-      if (!latest.current.companyColorByCid?.has(String(pr.cid)) && !namedCids.current.has(String(pr.cid)) && !isTappableCandidate({ ...tags, height: tags.height ?? measuredHeightOf(String(pr.cid)) }))
+      if (!latest.current.companyColorByCid?.has(String(pr.cid)) && !namedCids.current.has(String(pr.cid)) && !tags.name && !isTappableCandidate({ ...tags, height: tags.height ?? measuredHeightOf(String(pr.cid)) }))
         return latest.current.onNotice?.(NOT_TARGET_MSG, at, { height: tags.height, levels: tags.levels, cid: String(pr.cid) });
       latest.current.onNationalSelect?.({ cid: String(pr.cid), ...tags, lng: at.lng, lat: at.lat });
     };
@@ -762,6 +772,25 @@ export function MapView(p: Props) {
     if (!map || !readyRef.current || !map.getLayer(L_PIN_LABEL)) return;
     map.setLayoutProperty(L_PIN_LABEL, "text-field", pinTextField(p.pinCompanyCids) as never);
   }, [pinKey, ready]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // 修正で会社を入れた建物は「その他（参考情報あり）」の色、名前などだけの建物と施設の棟は「建物名だけ判明」の色
+  const appliedMarks = useRef(new Map<string, "info" | "named">());
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !readyRef.current || !map.getSource(SRC_NATIONAL)) return;
+    const want = new Map<string, "info" | "named">();
+    for (const k of facilityKeys) want.set(k, "named");
+    for (const k of overrideKeys.other) want.set(k, "named");
+    for (const k of overrideKeys.company) want.set(k, "info");
+    for (const [k, v] of want) {
+      if (appliedMarks.current.get(k) === v) continue;
+      if (/^(?:way|relation)\//.test(k)) {
+        map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: k }, v === "info" ? { ovinfo: true } : { named: true });
+        namedCids.current.add(k);
+      }
+      appliedMarks.current.set(k, v);
+    }
+  }, [overrideKeys, facilityKeys, ready]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // 選んだ建物（病院・学校・団地などの施設の棟なら、役割の違う棟を除いた施設全体）を選んだ色にする
   const selFac = useFacility(p.selectedNationalCid ?? null);

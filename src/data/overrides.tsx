@@ -158,3 +158,17 @@ export function useNamedOverrideKeys(): Set<string> {
   const { rows } = useContext(Ctx);
   return useMemo(() => new Set([...rows].filter(([, rs]) => rs.some((r) => r.field === "name" && r.after)).map(([k]) => k)), [rows]);
 }
+
+/** 修正を反映した建物の鍵（地図の色付け用）：会社を入れた建物と、名前・竣工などだけの建物 */
+export function useOverrideKeySets(): { company: Set<string>; other: Set<string> } {
+  const { rows } = useContext(Ctx);
+  return useMemo(() => {
+    const company = new Set<string>();
+    const other = new Set<string>();
+    for (const [k, rs] of rows) {
+      if (rs.some((r) => r.field === "company" && r.action !== "remove" && r.after)) company.add(k);
+      else if (rs.some((r) => r.after)) other.add(k);
+    }
+    return { company, other };
+  }, [rows]);
+}
