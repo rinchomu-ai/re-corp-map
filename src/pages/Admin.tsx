@@ -7,6 +7,7 @@ import { supabase, useAuth } from "../auth/auth";
 import { href } from "../router";
 import { monthKey } from "../plan/quota";
 import { countNewReports, ReportsPanel } from "./AdminReports";
+import { PoiOnlyPanel, usePoiOnlyCount } from "./AdminPoiOnly";
 import { ChecksPanel } from "./AdminChecks";
 
 type Stat = { people: number; views: number };
@@ -352,7 +353,9 @@ export function AdminPage() {
   const [memberId, setMemberId] = useState<string | null>(null);
   const [reload, setReload] = useState(0);
   const [openDay, setOpenDay] = useState<string | null>(null);
-  const [tab, setTab] = useState<"stats" | "reports" | "checks">("stats");
+  const [tab, setTab] = useState<"stats" | "reports" | "checks" | "poi">("stats");
+  // 名前のない建物（「〇〇が入る建物」）の件数
+  const poiCount = usePoiOnlyCount();
   // 新着の指摘の件数（タブの頭に出す。反映・保留・破棄したら数え直す）
   const [newReports, setNewReports] = useState<number | null>(null);
   const [reportsTick, setReportsTick] = useState(0);
@@ -414,8 +417,13 @@ export function AdminPage() {
               <button role="tab" aria-selected={tab === "checks"} className={tab === "checks" ? "btn btn--primary" : "btn"} onClick={() => setTab("checks")}>
                 確かめる
               </button>
+              <button role="tab" aria-selected={tab === "poi"} className={tab === "poi" ? "btn btn--primary" : "btn"} onClick={() => setTab("poi")}>
+                名前のない建物{poiCount !== null && <span className="admin__badge">{poiCount.toLocaleString()}件</span>}
+              </button>
             </div>
-            {tab === "reports" ? (
+            {tab === "poi" ? (
+              <PoiOnlyPanel />
+            ) : tab === "reports" ? (
               <ReportsPanel onChanged={() => setReportsTick((n) => n + 1)} />
             ) : tab === "checks" ? (
               <ChecksPanel />

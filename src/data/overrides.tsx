@@ -152,3 +152,9 @@ export function formatCompletion(v: string | null | undefined): string {
   if (m) return `${m[1]}年${Number(m[2])}月`;
   return /^\d{4}$/.test(v) ? `${v}年` : v;
 }
+
+/** 建物名を反映した建物の鍵（管理ページで「名前のない建物」の一覧から外すため） */
+export function useNamedOverrideKeys(): Set<string> {
+  const { rows } = useContext(Ctx);
+  return useMemo(() => new Set([...rows].filter(([, rs]) => rs.some((r) => r.field === "name" && r.after)).map(([k]) => k)), [rows]);
+}

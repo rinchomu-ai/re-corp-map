@@ -4,7 +4,7 @@
  * - 同じ施設の棟は、どれを押しても同じ名前・会社・指摘の修正が出る。地図では施設全体がまとめて選ばれる
  * - 役割が違う棟（駐車場・体育館・寮など）は、形も情報も別のまま、名前だけ施設にそろえる
  */
-import { createContext, useContext, useEffect, useMemo, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 
 export interface FacilityGroup {
   id: string;
@@ -43,6 +43,19 @@ export function facilityDisplayName(f: Facility, own: string | null | undefined)
 }
 
 const Ctx = createContext<Map<string, Facility>>(new Map());
+const AddCtx = createContext<(g: FacilityGroup) => void>(() => {});
+
+/**
+ * 施設名の取り出し（名前の「病院」「大学」「団地」などまで。例：名古屋掖済会病院 入院棟 → 名古屋掖済会病院）
+ * 地図の敷地（公園・病院・学校などの敷地）に名前がないとき、中の建物の名前から施設名を決めるのに使う
+ */
+const FACILITY_WORD = /^(.*?(?:大学校|短期大学|大学|高等専門学校|専門学校|医療センター|病院|義務教育学校|中等教育学校|特別支援学校|支援学校|高等学校|中学校|小学校|幼稚園|保育園|こども園|学校|学園|学院|団地|アパート|住宅|製鉄所|製作所|工場|研究所|研究センター|合同庁舎|庁舎|駐屯地|基地|刑務所|御所|皇居|城|神社|神宮|大社|寺|院|霊園|墓地|公園|動物園|植物園|競馬場|空港))/;
+export function facilityBaseName(name: string | null | undefined): string | null {
+  const n = (name ?? "").normalize("NFKC").trim();
+  if (!n || /が入る建物$|^名称未登録/.test(n)) return null;
+  const m = n.match(FACILITY_WORD);
+  return m && m[1].length >= 2 ? m[1].replace(/[\s・（(]+$/, "") : null;
+}
 
 export function FacilitiesProvider({ children }: { children: React.ReactNode }) {
   const [map, setMap] = useState<Map<string, Facility>>(new Map());
@@ -50,13 +63,34 @@ export function FacilitiesProvider({ children }: { children: React.ReactNode }) 
     let alive = true;
     fetch(FACILITIES_URL, { priority: "low" } as RequestInit)
       .then((r) => (r.ok ? (r.json() as Promise<{ groups: FacilityGroup[] }>) : null))
-      .then((j) => alive && j && setMap(facilityIndex(j.groups)))
+      .then((j) => alive && j && setMap((m) => new Map([...facilityIndex(j.groups), ...m])))
       .catch(() => undefined);
     return () => {
       alive = false;
     };
   }, []);
-  return <Ctx.Provider value={map}>{children}</Ctx.Provider>;
+  // 地図の敷地（皇居・公園・病院や学校の敷地など）から、その場で見つけた施設を足す。表にある施設の棟はそのまま
+  const add = useCallback(
+    (g: FacilityGroup) =>
+      setMap((m) => {
+        const free = g.members.filter((c) => !m.has(key(c)) || m.get(key(c))!.id === g.id);
+        if (free.length < 2 || free.every((c) => m.get(key(c))?.id === g.id)) return m;
+        const n = new Map(m);
+        for (const [k, f] of facilityIndex([{ ...g, members: free }])) n.set(k, f);
+        return n;
+      }),
+    [],
+  );
+  return (
+    <AddCtx.Provider value={add}>
+      <Ctx.Provider value={map}>{children}</Ctx.Provider>
+    </AddCtx.Provider>
+  );
+}
+
+/** 地図で見つけた施設（敷地の中の建物）を足す */
+export function useAddFacility() {
+  return useContext(AddCtx);
 }
 
 /** その棟の施設（なければ null） */

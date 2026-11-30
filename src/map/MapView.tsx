@@ -20,7 +20,8 @@ import { INITIAL_VIEW, isInJapan } from "../domain/area";
 import { LocateControl, PitchToggleControl } from "./viewControls";
 import { HINT_MATCH_COLOR, INFO_COLOR, NAMED_COLOR, SELECTED_COLOR } from "../domain/logic";
 import { loadPoiRegion } from "../components/PoiName";
-import { useFacility } from "../data/facilities";
+import { facilityBaseName, useAddFacility, useFacility } from "../data/facilities";
+import { centroidOf, groundAt, groundsFrom, inGround } from "./grounds";
 import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
 import { DEFAULT_RENDER_HEIGHT_M } from "../components/info";
 import { loadExtraBuildingsIn, loadMeasuredHeightsIn, measuredHeightOf } from "../domain/plateau";
@@ -179,6 +180,10 @@ const L_PIN_LABEL = "hint-pin-label";
 const EMPTY_FC = { type: "FeatureCollection", features: [] };
 
 export function MapView(p: Props) {
+  // 広い敷地（皇居・公園・病院や学校の敷地など）の中の建物を、その場で1つの施設にまとめる
+  const addFacility = useAddFacility();
+  const addFacilityRef = useRef(addFacility);
+  addFacilityRef.current = addFacility;
   const ref = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
   const readyRef = useRef(false);
@@ -525,6 +530,29 @@ export function MapView(p: Props) {
       const top = topF.id;
       onSelectRef.current(top !== undefined ? Number(top) : (fids[0] ?? null), fids.slice(0, 6));
     };
+    /**
+     * 押した建物が広い敷地（皇居・公園・病院や学校の敷地・墓地・自衛隊など）の中なら、敷地の中の建物を1つの施設にまとめる。
+     * 施設名は敷地の名前、なければ中の建物の名前（〜病院・〜大学など）。まとめたら施設名を返す
+     */
+    const groupInGround = (cid: string, at: { lng: number; lat: number }): string | null => {
+      if (!map.getSource("openmaptiles") || !map.getSource(SRC_NATIONAL)) return null;
+      const pick = (layer: "park" | "landuse") => map.querySourceFeatures("openmaptiles", { sourceLayer: layer }).map((f) => ({ layer, f: f as never }));
+      const ground = groundAt([at.lng, at.lat], groundsFrom([...pick("park"), ...pick("landuse")]));
+      if (!ground) return null;
+      const members = new Map<string, string | null>();
+      for (const f of map.querySourceFeatures(SRC_NATIONAL, { sourceLayer: "building" })) {
+        const id = String(f.properties?.cid ?? f.id ?? "");
+        if (!id || members.has(id)) continue;
+        const c = centroidOf(f.geometry as never);
+        if (c && inGround(c, ground)) members.set(id, (f.properties?.name as string) ?? null);
+      }
+      members.set(cid, members.get(cid) ?? null);
+      if (members.size < 3) return null;
+      const name = ground.name ?? [...members.values()].map(facilityBaseName).find(Boolean) ?? null;
+      if (!name) return null;
+      addFacilityRef.current({ id: `g:${ground.id}`, name, kind: "敷地", members: [...members.keys()].sort(), separate: [] });
+      return name;
+    };
     /** 全国タイルの建物を選ぶ（対象外なら案内） */
     const selectNational = (f: QF, at: { lng: number; lat: number }) => {
       onSelectRef.current(null, []);
@@ -535,6 +563,9 @@ export function MapView(p: Props) {
         height: typeof pr.height === "number" ? pr.height : null,
         levels: typeof pr.levels === "number" ? pr.levels : null,
       };
+      // 広い敷地の中の建物は、小さくても施設として選ぶ（皇居のように1棟ずつ押さなくてよいように）
+      const groundName = groupInGround(String(pr.cid), at);
+      if (groundName) return latest.current.onNationalSelect?.({ cid: String(pr.cid), ...tags, name: tags.name ?? groundName, lng: at.lng, lat: at.lat });
       if (!latest.current.companyColorByCid?.has(String(pr.cid)) && !namedCids.current.has(String(pr.cid)) && !isTappableCandidate({ ...tags, height: tags.height ?? measuredHeightOf(String(pr.cid)) }))
         return latest.current.onNotice?.(NOT_TARGET_MSG, at, { height: tags.height, levels: tags.levels, cid: String(pr.cid) });
       latest.current.onNationalSelect?.({ cid: String(pr.cid), ...tags, lng: at.lng, lat: at.lat });
