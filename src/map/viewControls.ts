@@ -29,6 +29,23 @@ export function nextPitch(current: number): number {
   return current > 10 ? 0 : PITCH_3D;
 }
 
+/** ブラウザが位置情報の拒否を覚えているときの、許可し直す手順 */
+export const LOCATION_SETTINGS_GUIDE = [
+  "ブラウザがこのサイトの位置情報を「拒否」のまま覚えているため、ここからは許可できません。次の手順で許可してから、ページを読み込み直して、もう一度現在地ボタンを押してください。",
+  "",
+  "■ iPhone（Safari）",
+  "アドレスバーの「ぁあ」（またはページ設定）→「Webサイトの設定」→「位置情報」→「許可」",
+  "それでも出ないとき：設定アプリ →「プライバシーとセキュリティ」→「位置情報サービス」→「Safari Webサイト」→「このAppの使用中」",
+  "",
+  "■ Android（Chrome）",
+  "アドレスバー左のマーク →「権限」（またはサイトの設定）→「位置情報」→「許可」",
+  "",
+  "■ パソコン",
+  "アドレスバー左のマーク → 位置情報を「許可」",
+  "",
+  "いったん東京駅周辺を表示します。",
+].join("\n");
+
 /** 位置情報のエラーを日本語の案内にする */
 export function geolocationErrorMessage(code: number | undefined): string {
   if (code === 1)
@@ -132,13 +149,14 @@ export class LocateControl implements maplibregl.IControl {
     private fallback?: { lng: number; lat: number; zoom: number },
   ) {}
 
+  private toFallback() {
+    if (this.fallback && this.map) this.map.flyTo({ center: [this.fallback.lng, this.fallback.lat], zoom: this.fallback.zoom, essential: true });
+  }
+
   /** 位置情報を断られているとき（ボタンで押したときだけ）：もう一度許可するかを聞く。いいえなら東京駅へ */
   private askAgain() {
     const yes = window.confirm("現在地の利用が許可されていません。許可しますか？\n（「キャンセル」を押すと東京駅周辺を表示します）");
-    if (!yes) {
-      if (this.fallback && this.map) this.map.flyTo({ center: [this.fallback.lng, this.fallback.lat], zoom: this.fallback.zoom, essential: true });
-      return;
-    }
+    if (!yes) return this.toFallback();
     // もう一度たずねる。ブラウザが「拒否」を覚えていると確認は出ずにすぐ失敗するので、そのときは設定の案内を出す
     this.retried = true;
     this.locate();
@@ -340,6 +358,12 @@ export class LocateControl implements maplibregl.IControl {
         this.retried = false;
         if (!manual) return;
         if (err?.code === 1 && !retried) return this.askAgain();
+        // 「許可します」を選んでも、ブラウザが拒否を覚えているとサイトからは聞き直せない。設定の手順を必ず見える形で出し、東京駅周辺へ
+        // （2026-12-03 ユーザー指摘「OKを押しても何も起きない」）
+        if (err?.code === 1 && retried) {
+          window.alert(LOCATION_SETTINGS_GUIDE);
+          return this.toFallback();
+        }
         this.onError(geolocationErrorMessage(err?.code));
       },
       { enableHighAccuracy: true, timeout: 15000, maximumAge: 30000 },

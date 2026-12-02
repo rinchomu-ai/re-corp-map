@@ -1,0 +1,106 @@
+/**
+ * PLATEAU の実測の高さを、都市ごとに順番に入れていく（2026-12-03 ユーザー指示「残りの大都市、将来的には全国。順次進めて」）
+ *   npx tsx scripts/tiles/plateau-cities.ts <japan-buildings.pmtiles> [--limit=5] [--only=14100,23100]
+ *
+ * 1都市ごとに：
+ *   1. G空間情報センター（CKAN）の都市のデータセット（plateau-<市区町村コード>-<名前>-<年度>）のうち、いちばん新しい年度の CityGML の zip を探す
+ *   2. ダウンロード → scripts/tiles/plateau-citygml.ts で建物ごとの高さと形にする → plateau-heights.ts --area=city で地図の建物に割り当てる
+ *   3. 終わった都市は ../re-corp-map-work/plateau/cities/done.json に記録し、zip と中間ファイルは消す（容量のため）
+ * 順番：政令市 → 県庁所在地・中核市など（コード順）。東京23区（t23-）と大阪市（osk-）はもう入っているので飛ばす
+ * 新しい年度のデータが一部の地区だけのことがあるので、建物が少なすぎる（1,000棟未満）ときは1つ前の年度も試す
+ */
+import { execFileSync } from "node:child_process";
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+
+const ROOT = join(import.meta.dirname, "..", "..");
+const WORK = join(ROOT, "..", "re-corp-map-work", "plateau", "cities");
+mkdirSync(WORK, { recursive: true });
+const CKAN = "https://www.geospatial.jp/ckan/api/3/action";
+const pm = process.argv[2];
+if (!pm) {
+  console.error("使い方: npx tsx scripts/tiles/plateau-cities.ts <japan-buildings.pmtiles> [--limit=5] [--only=14100,23100]");
+  process.exit(1);
+}
+const arg = (k: string) => process.argv.find((a) => a.startsWith(`--${k}=`))?.slice(k.length + 3);
+const limit = Number(arg("limit") ?? 999);
+const only = arg("only")?.split(",");
+
+/** 政令市（大阪市・東京23区はもう入っている） */
+const DESIGNATED = ["14100", "23100", "01100", "40130", "26100", "28100", "14130", "11100", "34100", "04100", "40100", "12100", "27140", "15100", "22130", "14150", "22100", "33100", "43100"];
+const SKIP = (code: string) => /^131\d\d$/.test(code) || code === "13100" || code === "27100";
+
+async function getJson<T>(url: string): Promise<T> {
+  for (let t = 0; ; t++) {
+    try {
+      const r = await fetch(url);
+      if (!r.ok) throw new Error(`${r.status}`);
+      return (await r.json()) as T;
+    } catch (e) {
+      if (t >= 2) throw e;
+      await new Promise((r) => setTimeout(r, 5000));
+    }
+  }
+}
+
+type Done = Record<string, { name: string; dataset: string; buildings: number; heights: number; extra: number; cells: number; minutes: number; at: string } | { error: string; at: string }>;
+const doneFile = join(WORK, "done.json");
+const done: Done = existsSync(doneFile) ? JSON.parse(readFileSync(doneFile, "utf8")) : {};
+const save = () => writeFileSync(doneFile, JSON.stringify(done, null, 1) + "\n");
+
+// 都市ごとの年度の一覧
+const names = (await getJson<{ result: string[] }>(`${CKAN}/package_list`)).result;
+const byCode = new Map<string, { name: string; year: number }[]>();
+for (const n of names) {
+  const m = /^plateau-(\d{5})-(.+)-(\d{4})$/.exec(n);
+  if (!m) continue;
+  (byCode.get(m[1]) ?? byCode.set(m[1], []).get(m[1])!).push({ name: n, year: Number(m[3]) });
+}
+for (const v of byCode.values()) v.sort((a, b) => b.year - a.year);
+const order = [...DESIGNATED.filter((c) => byCode.has(c)), ...[...byCode.keys()].filter((c) => !DESIGNATED.includes(c)).sort()]
+  .filter((c) => !SKIP(c) && !(c in done && !("error" in done[c])))
+  .filter((c) => !only || only.includes(c));
+console.log(`PLATEAU の都市 ${byCode.size}・これから ${Math.min(order.length, limit)} 都市`);
+
+const tsx = (args: string[]) => execFileSync(process.execPath, [join(ROOT, "node_modules/tsx/dist/cli.mjs"), ...args], { cwd: ROOT, encoding: "utf8", maxBuffer: 1 << 26 });
+
+let n = 0;
+for (const code of order) {
+  if (n >= limit) break;
+  n++;
+  const t0 = Date.now();
+  const zip = join(WORK, `${code}.zip`), nd = join(WORK, `${code}.ndjson`);
+  try {
+    let got: { dataset: string; title: string; year: number; buildings: number } | null = null;
+    for (const ds of byCode.get(code)!.slice(0, 3)) {
+      const p = (await getJson<{ result: { title: string; resources: { name: string; format: string; url: string }[] } }>(`${CKAN}/package_show?id=${ds.name}`)).result;
+      // CityGML の zip（版が複数あれば先頭＝新しい版）
+      const res = p.resources.find((r) => /citygml/i.test(r.name) && /\.zip$/i.test(r.url));
+      if (!res) continue;
+      console.log(`${code} ${p.title}：${res.url}`);
+      execFileSync("curl", ["-s", "-L", "-m", "5400", "--retry", "3", "-o", zip, res.url]);
+      const out = tsx(["scripts/tiles/plateau-citygml.ts", zip, nd]);
+      const b = Number(/建物: (\d+)/.exec(out)?.[1] ?? 0);
+      rmSync(zip, { force: true });
+      if (b >= 1000) {
+        got = { dataset: ds.name, title: p.title, year: ds.year, buildings: b };
+        break;
+      }
+      console.log(`  建物 ${b} 棟（少ないので前の年度を試す）`);
+    }
+    if (!got) throw new Error("CityGML の建物が見つからない");
+    const name = got.title.replace(/^3D都市モデル（Project PLATEAU）/, "").replace(/（\d{4}年度）$/, "").trim() || code;
+    const out = tsx(["scripts/tiles/plateau-heights.ts", pm, "--area=city", `--code=${code}`, `--name=${name}`, `--year=${got.year}`, `--ndjson=${nd}`]);
+    const last = out.trim().split("\n").at(-1) ?? "";
+    const num = (k: string) => Number(new RegExp(`${k}: (\\d+)`).exec(last)?.[1] ?? 0);
+    done[code] = { name, dataset: got.dataset, buildings: got.buildings, heights: num("高さを割り当てた建物"), extra: num("地図にない建物"), cells: num("マス"), minutes: Math.round((Date.now() - t0) / 6000) / 10, at: new Date().toISOString() };
+    console.log(`  → ${JSON.stringify(done[code])}`);
+  } catch (e) {
+    done[code] = { error: String((e as Error).message ?? e).slice(0, 300), at: new Date().toISOString() };
+    console.log(`  × ${code}: ${done[code] && "error" in done[code] ? done[code].error : ""}`);
+  } finally {
+    rmSync(zip, { force: true });
+    rmSync(nd, { force: true });
+    save();
+  }
+}

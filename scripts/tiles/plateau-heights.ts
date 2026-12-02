@@ -16,7 +16,7 @@
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { open } from "node:fs/promises";
-import { join } from "node:path";
+import { join, resolve } from "node:path";
 import { PMTiles, type Source } from "pmtiles";
 import { VectorTile } from "@mapbox/vector-tile";
 import Pbf from "pbf";
@@ -61,7 +61,7 @@ function loadCity(key: string): PBldg[] {
   const hit = cityBldgs.get(key);
   if (hit) return hit;
   const list: PBldg[] = [];
-  for (const line of readFileSync(join(ROOT, CITIES[key].ndjson), "utf8").split("\n")) {
+  for (const line of readFileSync(resolve(ROOT, CITIES[key].ndjson), "utf8").split("\n")) {
     if (!line.trim()) continue;
     const o = JSON.parse(line) as { id: string; h: number; rings: Ring[] };
     let a = Infinity, b = Infinity, c = -Infinity, d = -Infinity;
@@ -278,6 +278,27 @@ async function runArea(file: string, areaKey: string, area: Area): Promise<{ hei
 
 const file = process.argv[2];
 const areaArg = process.argv.find((a) => a.startsWith("--area="))?.slice(7) ?? "tokyo23";
+// 汎用の都市：--area=city --code=14100 --name=横浜市 --year=2024 --ndjson=<path>（scripts/tiles/plateau-cities.ts が呼ぶ）。範囲は建物から求める
+const argOf = (k: string) => process.argv.find((a) => a.startsWith(`--${k}=`))?.slice(k.length + 3);
+if (areaArg === "city") {
+  const code = argOf("code")!, ndjson = argOf("ndjson")!;
+  let a = Infinity, b = Infinity, c = -Infinity, d = -Infinity;
+  for (const line of readFileSync(ndjson, "utf8").split("\n")) {
+    const m = /"rings":\[\[\[([\d.]+),([\d.]+)\]/.exec(line);
+    if (!m) continue;
+    const lo = Number(m[1]), la = Number(m[2]);
+    a = Math.min(a, lo); b = Math.min(b, la); c = Math.max(c, lo); d = Math.max(d, la);
+  }
+  const snap = (v: number, up: boolean) => +((up ? Math.ceil : Math.floor)(v / STEP) * STEP).toFixed(3);
+  CITIES.city = {
+    name: argOf("name") ?? code,
+    code,
+    prefix: `c${code}`,
+    bbox: [snap(a, false), snap(b, false), snap(c, true), snap(d, true)],
+    ndjson,
+    source: `3D都市モデル（Project PLATEAU）${argOf("name") ?? code}（CityGML ${argOf("year") ?? ""}年度）bldg:measuredHeight（国土交通省）`,
+  };
+}
 const cityArg = CITIES[areaArg];
 const runList: [string, Area][] =
   areaArg === "tokyo23" ? gridAreas()
@@ -305,7 +326,7 @@ if (areaArg === "tokyo23" || cityArg) {
   const keep = (old.areas ?? []).filter((a) => !a.key.startsWith(`${prefix}-`));
   writeFileSync(
     idxFile,
-    JSON.stringify({ source: "3D都市モデル（Project PLATEAU）bldg:measuredHeight（国土交通省）。東京23区 2020年度・大阪市 2022年度", license: "CC BY 4.0", areas: [...keep, ...written] }) + "\n",
+    JSON.stringify({ source: "3D都市モデル（Project PLATEAU）bldg:measuredHeight（国土交通省）。都市ごとの年度は各マスのファイルの source", license: "CC BY 4.0", areas: [...keep, ...written] }) + "\n",
   );
 }
 console.log({ マス: written.length, 高さを割り当てた建物: totalH, 地図にない建物: totalE, 取得したタイル: fetched });
