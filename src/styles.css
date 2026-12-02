@@ -1966,3 +1966,25 @@ a.iconbtn {
   max-width: 40em;
   white-space: normal;
 }
+
+/* REITの一覧：パソコンの幅では、REIT名・何系かを固定の幅にせず全部見せ、行と列の間をゆったりさせる（スマホは上の詰めた表示のまま。2026-12-03） */
+@media (min-width: 768px) {
+  .reit-grid__col--name,
+  .reit-grid__col--group {
+    width: auto;
+    overflow-x: visible;
+  }
+  .reit-grid__head,
+  .reit-grid__cell {
+    height: 2.9em;
+    line-height: 2.9em;
+    padding: 0 16px;
+  }
+  .reit-grid__head:first-child,
+  .reit-grid__col:first-child .reit-grid__cell {
+    padding-left: 4px;
+  }
+  .reit-grid {
+    font-size: 15px;
+  }
+}
