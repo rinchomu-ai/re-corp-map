@@ -1,7 +1,7 @@
 /**
  * PLATEAU（国交省の3D都市モデル）の実測の高さ。OSM 建物（cid）ごとに前もって割り当てたもの
  * 作り方: scripts/tiles/plateau-heights.ts → public/data/plateau/<area>.json
- * 出典: 3D都市モデル（Project PLATEAU）東京都23区（CityGML 2020年度）bldg:measuredHeight（国土交通省）、CC BY 4.0
+ * 出典: 3D都市モデル（Project PLATEAU）bldg:measuredHeight（国土交通省）、CC BY 4.0。東京23区は CityGML 2020年度、大阪市は 2022年度（scripts/tiles/plateau-citygml.ts）
  *
  * 地域（マス）ごとのファイルは、地図にそのマスが映ったときだけ読み込む（2026-12-03 から23区全体）
  */
