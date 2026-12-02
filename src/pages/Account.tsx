@@ -9,6 +9,26 @@ import { REWARD_COUNT } from "../components/ReportIssue";
 
 type Mode = "login" | "signup" | "reset";
 
+const LOCKED_TEXT = "このアドレスは、ログインの失敗が1日の上限（10回）に達したので、しばらくログインできません。24時間たつか、「パスワードを忘れた場合」から再設定してください。";
+
+/**
+ * ログインの失敗の回数（/api/login-guard）。ok を渡さなければ今の状態を見るだけ、false で失敗を1回記録、true（ログイン後）で記録を消す。
+ * 読めないときは null（止めない）
+ */
+async function loginGuard(email: string, ok?: boolean, token?: string): Promise<{ blocked: boolean; remaining: number } | null> {
+  try {
+    // メールアドレスはアドレス欄（URL）に載せず、本文で送る
+    const r = await fetch("/api/login-guard", {
+      method: "POST",
+      headers: { "content-type": "application/json", ...(token ? { authorization: `Bearer ${token}` } : {}) },
+      body: JSON.stringify({ email: email.trim(), ...(ok === undefined ? { check: true } : { ok }) }),
+    });
+    return r.ok ? ((await r.json()) as { blocked: boolean; remaining: number }) : null;
+  } catch {
+    return null;
+  }
+}
+
 export function AccountPage() {
   const auth = useAuth();
   const quota = useQuota();
@@ -79,8 +99,19 @@ export function AccountPage() {
         if (error) throw error;
         setMsg({ tone: "ok", text: data.session ? "登録しました。ログインしています。" : "確認メールを送りました。メールのリンクを開くと登録が完了します。" });
       } else if (mode === "login") {
-        const { error } = await sb.auth.signInWithPassword({ email: email.trim(), password });
-        if (error) throw error;
+        // 1日（24時間）に10回失敗したら、そのアドレスではログインさせない（2026-12-03 ユーザー指示）
+        const g = await loginGuard(email);
+        if (g?.blocked) return setMsg({ tone: "err", text: LOCKED_TEXT });
+        const { data, error } = await sb.auth.signInWithPassword({ email: email.trim(), password });
+        if (error) {
+          if (/invalid login credentials/i.test(error.message)) {
+            const after = await loginGuard(email, false);
+            if (after?.blocked) return setMsg({ tone: "err", text: LOCKED_TEXT });
+            if (after) return setMsg({ tone: "err", text: `${authErrorMessage(error.message)}（今日あと${after.remaining}回まで試せます）` });
+          }
+          throw error;
+        }
+        void loginGuard(email, true, data.session?.access_token);
         setMsg({ tone: "ok", text: "ログインしました。" });
       } else {
         const { error } = await sb.auth.resetPasswordForEmail(email.trim(), { redirectTo: redirect });
@@ -110,6 +141,13 @@ export function AccountPage() {
           <p className="muted">読み込み中…</p>
         ) : auth.email ? (
           <>
+            {auth.recovery && (
+              <section className="account__newpass account__newpass--recovery" aria-label="新しいパスワード">
+                <h2>新しいパスワードを決めてください</h2>
+                <p className="muted small">再設定のメールのリンクから開きました。新しいパスワードを入れると、次からはそのパスワードでログインできます。</p>
+                <NewPasswordForm onDone={() => auth.endRecovery?.()} />
+              </section>
+            )}
             <dl className="kv kv--wide">
               <dt>メールアドレス</dt>
               <dd>{auth.email}</dd>
@@ -169,6 +207,12 @@ export function AccountPage() {
               <a className="btn" href={href.admin()}>
                 管理ページ
               </a>
+            )}
+            {!auth.recovery && (
+              <details className="account__newpass">
+                <summary>パスワードを変更する</summary>
+                <NewPasswordForm />
+              </details>
             )}
             <button className="btn" onClick={() => supabase()?.auth.signOut()}>
               ログアウト
@@ -250,5 +294,52 @@ export function AccountPage() {
         <LegalLinks />
       </div>
     </div>
+  );
+}
+
+/** 新しいパスワードを決める（再設定のリンクから来たとき・マイページから変えるとき。2026-12-03） */
+function NewPasswordForm({ onDone }: { onDone?: () => void }) {
+  const [pw, setPw] = useState("");
+  const [pw2, setPw2] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState<{ tone: "ok" | "err"; text: string } | null>(null);
+  async function save(e: React.FormEvent) {
+    e.preventDefault();
+    const sb = supabase();
+    if (!sb) return;
+    if (pw.length < 8) return setMsg({ tone: "err", text: "パスワードは8文字以上にしてください" });
+    if (pw !== pw2) return setMsg({ tone: "err", text: "確認用のパスワードが一致しません" });
+    setBusy(true);
+    setMsg(null);
+    const { error } = await sb.auth.updateUser({ password: pw });
+    setBusy(false);
+    if (error) return setMsg({ tone: "err", text: /different from the old/i.test(error.message) ? "今までと同じパスワードです。別のものにしてください" : authErrorMessage(error.message) });
+    // 再設定できたら、ログインの失敗の記録も消す
+    const sess = (await sb.auth.getSession()).data.session;
+    if (sess?.user.email) void loginGuard(sess.user.email, true, sess.access_token);
+    setPw("");
+    setPw2("");
+    setMsg({ tone: "ok", text: "新しいパスワードにしました。次からはこのパスワードでログインしてください。" });
+    onDone?.();
+  }
+  return (
+    <form className="account__form" onSubmit={save} noValidate>
+      <label>
+        新しいパスワード<span className="muted">（8文字以上）</span>
+        <input type="password" autoComplete="new-password" value={pw} onChange={(e) => setPw(e.target.value)} required />
+      </label>
+      <label>
+        新しいパスワード（確認のためもう一度）
+        <input type="password" autoComplete="new-password" value={pw2} onChange={(e) => setPw2(e.target.value)} required />
+      </label>
+      <button className="btn btn--primary" type="submit" disabled={busy}>
+        {busy ? "保存中…" : "新しいパスワードにする"}
+      </button>
+      {msg && (
+        <p className={msg.tone === "ok" ? "account__ok" : "account__err"} role={msg.tone === "err" ? "alert" : "status"}>
+          {msg.text}
+        </p>
+      )}
+    </form>
   );
 }

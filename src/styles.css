@@ -2009,3 +2009,22 @@ a.iconbtn {
   cursor: pointer;
   text-decoration: underline;
 }
+
+/* 新しいパスワード（再設定のリンクから来たとき・マイページから変えるとき。2026-12-03） */
+.account__newpass {
+  margin: 12px 0;
+}
+.account__newpass summary {
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.account__newpass--recovery {
+  padding: 12px;
+  border: 2px solid #2f6bff;
+  border-radius: 10px;
+}
+.account__newpass--recovery h2 {
+  margin: 0 0 4px;
+  font-size: 1.05em;
+}

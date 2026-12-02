@@ -13,6 +13,11 @@ const URL = import.meta.env?.VITE_SUPABASE_URL as string | undefined;
 const KEY = import.meta.env?.VITE_SUPABASE_ANON_KEY as string | undefined;
 
 export const AUTH_CONFIGURED = !!(URL && KEY);
+/**
+ * パスワード再設定のメールのリンクから開いたか（2026-12-03 ユーザー指摘「リンクを開いたらログインだけされて再設定の画面が出ない」）。
+ * Supabase がアドレスの印を消す前に、読み込んだ時点で見ておく
+ */
+const RECOVERY_IN_URL = typeof location !== "undefined" && /type=recovery/.test(location.hash + location.search);
 let client: SupabaseClient | null = null;
 export function supabase(): SupabaseClient | null {
   if (!AUTH_CONFIGURED) return null;
@@ -36,6 +41,10 @@ export interface AuthState {
   refreshPlan: () => void;
   /** 管理者が無料で付けた有料プランの期限（YYYY-MM-DD）。期限なしは "none"、付けていなければ null */
   grantUntil: string | null;
+  /** パスワード再設定のリンクから来て、まだ新しいパスワードを決めていない */
+  recovery?: boolean;
+  /** 新しいパスワードを決めた（再設定の画面を閉じる） */
+  endRecovery?: () => void;
 }
 const Ctx = createContext<AuthState>({ configured: false, loading: false, email: null, paid: false, planStatus: null, planLoaded: true, userId: null, refreshPlan: () => {}, grantUntil: null });
 export const useAuth = () => useContext(Ctx);
@@ -43,6 +52,7 @@ export const useAuth = () => useContext(Ctx);
 export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
   const [loading, setLoading] = useState(AUTH_CONFIGURED);
+  const [recovery, setRecovery] = useState(RECOVERY_IN_URL);
   useEffect(() => {
     const sb = supabase();
     if (!sb) return;
@@ -50,9 +60,16 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       setSession(data.session);
       setLoading(false);
     });
-    const { data } = sb.auth.onAuthStateChange((_e, s) => setSession(s));
+    const { data } = sb.auth.onAuthStateChange((e, s) => {
+      setSession(s);
+      if (e === "PASSWORD_RECOVERY") setRecovery(true);
+    });
     return () => data.subscription.unsubscribe();
   }, []);
+  // 再設定のリンクから来たら、ログインできた時点でマイページ（新しいパスワードの入力）へ移る
+  useEffect(() => {
+    if (recovery && session && !location.hash.startsWith("#/account")) location.hash = "#/account";
+  }, [recovery, session]);
   const [planStatus, setPlanStatus] = useState<string | null>(null);
   const [planFor, setPlanFor] = useState<string | null>(null);
   const [planNonce, setPlanNonce] = useState(0);
@@ -90,8 +107,10 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       userId,
       refreshPlan: () => setPlanNonce((n) => n + 1),
       grantUntil: grant && grantActive(grant.until) ? (grant.until ?? "none") : null,
+      recovery,
+      endRecovery: () => setRecovery(false),
     }),
-    [loading, session, planStatus, planFor, userId, grant],
+    [loading, session, planStatus, planFor, userId, grant, recovery],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
