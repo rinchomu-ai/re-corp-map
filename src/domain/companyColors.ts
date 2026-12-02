@@ -112,10 +112,15 @@ const PUBLIC_KEYS = new Set(["gov", "zaidan"]);
  * REIT の「何系か」（例：「三井不動産系」「三井不動産・伊藤忠商事系」）から、色を決めた会社を探す（2026-12-02 ユーザー指示
  * 「REITでも不動産会社と同じ色で」）。最初に見つかった会社の色。見つからなければ null
  */
+/** 「何系か」の短い呼び方 → 色を決めた会社の名前 */
+const GROUP_ALIASES: Record<string, string> = { 三井: "三井不動産" };
+
 export function sponsorMajor(group: string | null | undefined): MajorCompany | null {
   if (!group) return null;
   for (const part of group.split(/[・、]/)) {
-    const m = majorOf(part.replace(/[（(].*$/, "").replace(/系.*$/, "").trim());
+    const base = part.replace(/[（(].*$/, "").replace(/系.*$/, "").trim();
+    // 「三井系」は三井不動産の色（2026-12-03 ユーザー指示：KDX不動産投資法人を三井系として青で）
+    const m = majorOf(GROUP_ALIASES[base] ?? base);
     if (m) return m;
   }
   return null;

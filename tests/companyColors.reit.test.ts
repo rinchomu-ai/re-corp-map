@@ -20,3 +20,10 @@ describe("REITの建物をスポンサーの会社の色で塗る（2026-12-02�
     expect(buildingCompanyColor(b("日本ビルファンド投資法人"), g)?.color).toBe(color("mitsui"));
   });
 });
+
+describe("三井系（2026-12-03）", () => {
+  it("「三井系（…）」は三井不動産の青", () => {
+    expect(sponsorMajor("三井系（三井住友ファイナンス＆リース・ケネディクス）")?.key).toBe("mitsui");
+    expect(buildingReitColor(b("KDX不動産投資法人"), () => "三井系（三井住友ファイナンス＆リース・ケネディクス）")?.color).toBe(color("mitsui"));
+  });
+});
