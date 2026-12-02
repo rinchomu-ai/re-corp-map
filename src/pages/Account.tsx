@@ -216,7 +216,7 @@ export function AccountPage() {
                 <NewPasswordForm />
               </details>
             )}
-            <button className="btn" onClick={() => supabase()?.auth.signOut()}>
+            <button className="btn" onClick={() => window.confirm("本当にログアウトしますか？") && void supabase()?.auth.signOut()}>
               ログアウト
             </button>
             <div className="account__withdraw">
