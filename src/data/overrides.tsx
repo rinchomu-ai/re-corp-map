@@ -3,7 +3,7 @@
  * - 建物名・竣工年・役割ごとの会社（変更・追加・削除）
  * - ページを開いたときに1回だけ全部読む（件数は多くない想定）。読めないときは上書きなし
  */
-import { createContext, useContext, useEffect, useMemo, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { useFacility } from "./facilities";
 import { supabase } from "../auth/auth";
 import type { HintBuilding, HintItem } from "../domain/hints";
@@ -97,11 +97,15 @@ interface OverrideState {
   map: Map<string, BuildingOverride>;
   /** 建物ごとの行（同じ施設の棟の行を合わせるため） */
   rows: Map<string, OverrideRow[]>;
+  /** 読み直す（指摘を反映したとき、ページを開き直さなくても表示に出すため。2026-12-03） */
+  reload: () => void;
 }
-const Ctx = createContext<OverrideState>({ map: new Map(), rows: new Map() });
+const Ctx = createContext<OverrideState>({ map: new Map(), rows: new Map(), reload: () => {} });
 
 export function OverridesProvider({ children }: { children: React.ReactNode }) {
-  const [state, setState] = useState<OverrideState>({ map: new Map(), rows: new Map() });
+  const [nonce, setNonce] = useState(0);
+  const reload = useCallback(() => setNonce((n) => n + 1), []);
+  const [state, setState] = useState<Omit<OverrideState, "reload">>({ map: new Map(), rows: new Map() });
   useEffect(() => {
     const sb = supabase();
     if (!sb) return;
@@ -124,8 +128,14 @@ export function OverridesProvider({ children }: { children: React.ReactNode }) {
     return () => {
       alive = false;
     };
-  }, []);
-  return <Ctx.Provider value={state}>{children}</Ctx.Provider>;
+  }, [nonce]);
+  const value = useMemo(() => ({ ...state, reload }), [state, reload]);
+  return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
+}
+
+/** 修正の一覧を読み直す関数（指摘を反映したあとに呼ぶ） */
+export function useReloadOverrides(): () => void {
+  return useContext(Ctx).reload;
 }
 
 /** その建物に反映した修正（なければ null）。cid は "way/123" でも "osm:way/123" でもよい */

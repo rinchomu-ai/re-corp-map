@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { supabase } from "../auth/auth";
 import { formatPeriod } from "../domain/period";
 import { href } from "../router";
+import { useReloadOverrides } from "../data/overrides";
 
 interface Change {
   field: "name" | "completion_year" | "company" | "height" | "levels";
@@ -68,6 +69,7 @@ function ReportCard({ r, onDone }: { r: Report; onDone: () => void }) {
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const link = buildingLink(r.building_id);
+  const reloadOverrides = useReloadOverrides();
   const done = r.status === "applied" || r.status === "partial" || r.status === "discarded";
 
   async function act(action: "apply" | "hold" | "discard") {
@@ -82,6 +84,8 @@ function ReportCard({ r, onDone }: { r: Report; onDone: () => void }) {
     const res = await api("/api/admin-reports", { method: "POST", body: JSON.stringify({ id: r.id, action, changes: rows, note }) });
     setBusy(false);
     if (!res.ok) return setMsg({ ok: false, text: res.data?.error ?? "失敗しました" });
+    // 反映したら修正の一覧を読み直す（地図に戻ったとき、開き直さなくても表示に出る。2026-12-03）
+    if (action === "apply") reloadOverrides();
     setMsg({
       ok: true,
       text:

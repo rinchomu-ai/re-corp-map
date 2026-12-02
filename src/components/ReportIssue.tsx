@@ -14,7 +14,7 @@
  */
 import { useEffect, useMemo, useState } from "react";
 import { AUTH_CONFIGURED, supabase, useAuth } from "../auth/auth";
-import { formatCompletion, ROLE_OPTIONS } from "../data/overrides";
+import { formatCompletion, ROLE_OPTIONS, useReloadOverrides } from "../data/overrides";
 import { normalizePeriod, periodOrderOk } from "../domain/period";
 import { visitorId } from "../plan/quota";
 import { companyKey, rankCompanyEntries, useHintIndex, useHints } from "./Hints";
@@ -228,6 +228,7 @@ export function ReportIssue({
   label?: string;
 }) {
   const auth = useAuth();
+  const reloadOverrides = useReloadOverrides();
   const hints = useHints(cid);
   const [open, setOpen] = useState(false);
   const [picked, setPicked] = useState<Record<string, Pick>>({});
@@ -372,7 +373,11 @@ export function ReportIssue({
         body: JSON.stringify({ action: "apply_sure", building_id: row.building_id, changes: cs }),
       }).catch(() => null);
       const data = r ? await r.json().catch(() => ({})) : {};
-      if (r?.ok) setAppliedNow(Number(data?.applied ?? 0));
+      if (r?.ok) {
+        setAppliedNow(Number(data?.applied ?? 0));
+        // 反映した修正を読み直す（ページを開き直さなくても、カードと地図に出る）
+        reloadOverrides();
+      }
       else setErr(`指摘は保存しました。確実の項目をすぐ反映できなかったので、管理ページで反映してください（${data?.error ?? "回線を確かめてください"}）。`);
     }
     setState("sent");
@@ -421,7 +426,7 @@ export function ReportIssue({
               <div className="report-sheet__body">
                 <p>
                   {appliedNow > 0
-                    ? `指摘を受け付け、確実の${appliedNow}項目をすぐに反映しました（地図を開き直すと表示に出ます）。ほかの項目は確認のうえで反映します。`
+                    ? `指摘を受け付け、確実の${appliedNow}項目をすぐに反映しました（カードと地図にもう出ています）。ほかの項目は確認のうえで反映します。`
                     : "指摘を受け付けました。ありがとうございます。確認のうえで反映します。"}
                 </p>
                 {err && (
