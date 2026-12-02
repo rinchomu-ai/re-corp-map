@@ -340,6 +340,8 @@ type PfCand = {
 const pfAll = [
   ...read<{ candidates: PfCand[] }>("data/ingest/portfolio/relationship-candidates.json", { candidates: [] }).candidates,
   ...read<{ candidates: PfCand[] }>("data/ingest/portfolio/reit-official.json", { candidates: [] }).candidates,
+  // 名前で照合できなかった物件を、所在地の住所検索の位置で載せたもの（reit-locate.ts。2026-12-03）
+  ...read<{ candidates: PfCand[] }>("data/ingest/portfolio/reit-located.json", { candidates: [] }).candidates,
 ];
 for (const c of pfAll) {
   if (!c.osm_cid) continue;
