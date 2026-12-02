@@ -1892,3 +1892,36 @@ a.iconbtn {
   box-shadow: inset 0 0 0 1.5px #1d2b53;
   margin-left: 4px;
 }
+
+/* REITの一覧：列は狭く、長い名前はマスの中で左右に動かして読む（2026-12-02） */
+.reit-list {
+  width: auto;
+  table-layout: auto;
+}
+.reit-list__scroll {
+  display: block;
+  max-width: 11em;
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: thin;
+}
+.reit-list td:nth-child(2) .reit-list__scroll {
+  max-width: 9em;
+}
+.reit-list__name {
+  border: 0;
+  background: none;
+  padding: 0;
+  font: inherit;
+  color: #1d2b53;
+  text-align: left;
+  cursor: pointer;
+  max-width: 100%;
+}
+.reit-list__nowrap {
+  white-space: nowrap;
+}
+.reit-list__detail {
+  max-width: 40em;
+  white-space: normal;
+}

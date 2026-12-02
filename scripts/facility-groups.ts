@@ -46,7 +46,7 @@ function facilityOf(name: string): { base: string; kind: string; radius: number 
   if (w) {
     const base = w[1].replace(/[\s・（(]+$/, "").trim();
     // 「工学部」「5街区」のように、それだけでは施設が決まらない短い名前は使わない
-    if (base.length >= 3 && !GENERIC.test(base) && !/^[0-9A-Z\s-]+$/.test(base) && !/^(?:.{1,4}学部|[0-9]*街区|本館|新館|別館)$/.test(base)) return { base, kind: "号棟", radius: 400 };
+    if (base.length >= 3 && !GENERIC.test(base) && !/^[0-9A-Z\s-]+$/.test(base) && !/^(?:.{1,4}学部|[0-9]*街区|本館|新館|別館|第?[0-9一二三四五六七八九十]*(?:学舎|校舎|講義棟|研究棟)|パブリック|.{0,4}寮|.{0,4}宿舎|共通教育棟|総合研究|[0-9]+号館)$/.test(base)) return { base, kind: "号棟", radius: 400 };
   }
   return null;
 }
@@ -79,6 +79,21 @@ const ix = JSON.parse(readFileSync("public/data/hints/index.json", "utf8"));
 for (const [cid, v] of Object.entries<any>(ix.buildings)) {
   if (!/^(?:way|relation)\//.test(cid) || !v[0] || all.has(cid) || v[2] == null) continue;
   all.set(cid, { cid, name: v[0], lng: v[2], lat: v[3] });
+}
+// 2026-12-02：地図データ（OSM）の名前しかない「〇〇 1号棟」なども足す。名前は全国の建物タイルから取り出した元の名前
+// （scripts/tiles/wing-names.ts の出力。建物名の索引は空白・長音を詰めた形で名前が崩れるため使わない）
+const WING_NAMES = process.env.WING_NAMES_FILE ?? "../re-corp-map-work/out/wing-names.json";
+try {
+  const wn = JSON.parse(readFileSync(WING_NAMES, "utf8")) as Record<string, [string, number, number]>;
+  let added = 0;
+  for (const [cid, [name, lng, lat]] of Object.entries(wn)) {
+    if (all.has(cid) || facilityOf(name)?.kind !== "号棟") continue;
+    all.set(cid, { cid, name, lng, lat });
+    added++;
+  }
+  console.log({ wing_buildings_from_tiles: added });
+} catch {
+  // 取り出した名前がなければ今までどおり
 }
 
 // 施設名ごとに分け、近いものどうしをつなぐ

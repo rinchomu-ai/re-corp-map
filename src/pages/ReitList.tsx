@@ -5,7 +5,7 @@
  * - 何系か：data/curated/reit-profiles.json（利用者が調べた内容）> 会社名の補足（company-notes）> 資産運用会社の最大株主（reit-sponsors）
  * - 並べる REIT：詳細のある REIT ＋ 株主の表がある REIT ＋ 地図に物件がある REIT（物件の多い順）
  */
-import { useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState } from "react";
 import { href } from "../router";
 import { useHintIndex } from "../components/Hints";
 import { useCompanyNoteIndex } from "../components/CompanyNotes";
@@ -81,6 +81,7 @@ export function ReitListPage() {
   const [profiles, setProfiles] = useState<ReitProfilesFile | null>(null);
   const [sponsors, setSponsors] = useState<ReitSponsorsFile | null>(null);
   const [q, setQ] = useState("");
+  const [open, setOpen] = useState<string | null>(null);
   useEffect(() => {
     const base = import.meta.env.BASE_URL;
     const get = <T,>(p: string) =>
@@ -125,21 +126,33 @@ export function ReitListPage() {
               </tr>
             </thead>
             <tbody>
+              {/* 列は狭く、長い名前はマスの中で左右に動かして読む。詳細は下の行に表の全幅で開く（2026-12-02 ユーザー指示） */}
               {shown.map((r) => (
-                <tr key={r.name}>
-                  <td>
-                    <details>
-                      <summary>
-                        {r.name}
-                        {r.profile?.code && <span className="muted small">（{r.profile.code}）</span>}
-                      </summary>
-                      <ReitDetail r={r} />
-                    </details>
-                  </td>
-                  <td>{r.group || <span className="muted">不明</span>}</td>
-                  <td>{r.status || (r.buildings || r.shareholders.length ? "上場・私募" : "")}</td>
-                  <td>{r.buildings ? `${r.buildings.toLocaleString()}棟` : "—"}</td>
-                </tr>
+                <Fragment key={r.name}>
+                  <tr>
+                    <td>
+                      <button type="button" className="reit-list__name" aria-expanded={open === r.name} onClick={() => setOpen(open === r.name ? null : r.name)}>
+                        <span className="reit-list__scroll">
+                          {open === r.name ? "▾ " : "▸ "}
+                          {r.name}
+                          {r.profile?.code && <span className="muted small">（{r.profile.code}）</span>}
+                        </span>
+                      </button>
+                    </td>
+                    <td>
+                      <span className="reit-list__scroll">{r.group || <span className="muted">不明</span>}</span>
+                    </td>
+                    <td className="reit-list__nowrap">{r.status || (r.buildings || r.shareholders.length ? "上場・私募" : "")}</td>
+                    <td className="reit-list__nowrap">{r.buildings ? `${r.buildings.toLocaleString()}棟` : "—"}</td>
+                  </tr>
+                  {open === r.name && (
+                    <tr>
+                      <td colSpan={4}>
+                        <ReitDetail r={r} />
+                      </td>
+                    </tr>
+                  )}
+                </Fragment>
               ))}
             </tbody>
           </table>
