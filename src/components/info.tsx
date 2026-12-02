@@ -76,9 +76,12 @@ export const DEFAULT_RENDER_HEIGHT_M = 9;
 const FLOOR_HEIGHT_M = 3.3;
 
 /** 高さの表示文言。実測（PLATEAU）> 高さタグ > 階数からの目安 > 不明（地図では仮の高さで描画）の順 */
-export function heightText(height: number | null, levels: number | null, measured: number | null = null): string {
+export function heightText(height: number | null, levels: number | null, measured: number | null = null, text: { height: number | null; levels: number | null } | null = null): string {
   if (measured !== null && measured > 0) return `${Math.round(measured * 10) / 10} m（実測・PLATEAU）`;
   if (height !== null && height > 0) return `${Math.round(height * 10) / 10} m`;
+  // 調査データの文章の「高さ◯m」「地上◯階」（2026-12-03。未確認）
+  if (text?.height) return `${text.height} m（資料から・未確認）`;
   if (levels !== null && levels > 0) return `約${Math.round(levels * FLOOR_HEIGHT_M)} m（${levels}階からの目安）`;
+  if (text?.levels) return `約${Math.round(text.levels * FLOOR_HEIGHT_M)} m（資料の地上${text.levels}階からの目安・未確認）`;
   return `不明（地図では仮に${DEFAULT_RENDER_HEIGHT_M} mで表示）`;
 }

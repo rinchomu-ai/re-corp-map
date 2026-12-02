@@ -26,11 +26,12 @@ import { centroidOf, groundAt, groundsFrom, inGround } from "./grounds";
 import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
 import { DEFAULT_RENDER_HEIGHT_M } from "../components/info";
 import { loadExtraBuildingsIn, loadMeasuredHeightsIn, measuredHeightOf } from "../domain/plateau";
+import { loadTextHeights } from "../domain/textHeights";
 
 const LOCAL_TAPPABLE = tappableExpression({ building: "building", name: "name", height: "height_m", levels: "levels" });
 const NATIONAL_TAPPABLE = tappableExpression();
 /**
- * 描画の高さ。実測（PLATEAU、feature-state "ph"）> 高さタグ > 階数×3.3m > 仮の9m。
+ * 描画の高さ。実測（PLATEAU、feature-state "ph"）> 高さタグ > 資料の高さ（th）> 階数×3.3m > 資料の階数×3.3m（tl）> 仮の9m。
  * 階数がない建物で ["*", null, 3.3] がエラーになると高さ0（平ら）で描かれるため、coalesce ではなく値の有無で分ける
  */
 const NATIONAL_HEIGHT = [
@@ -45,8 +46,14 @@ const NATIONAL_HEIGHT = [
   // 指摘で直した階数（×3.3m。元の階数の代わり）
   [">", ["to-number", ["feature-state", "ol"], 0], 0],
   ["to-number", ["feature-state", "ol"]],
+  // 調査データの文章の「高さ◯m」（2026-12-03。src/domain/textHeights.ts）
+  [">", ["to-number", ["feature-state", "th"], 0], 0],
+  ["to-number", ["feature-state", "th"]],
   [">", ["to-number", ["get", "levels"], 0], 0],
   ["*", ["to-number", ["get", "levels"]], 3.3],
+  // 調査データの文章の「地上◯階」×3.3m（OSM の階数がないときだけ）
+  [">", ["to-number", ["feature-state", "tl"], 0], 0],
+  ["to-number", ["feature-state", "tl"]],
   DEFAULT_RENDER_HEIGHT_M,
 ];
 /** 実測の高さを使う建物は下端を地面に（OSM の min_height と実測の高さが食い違うと壁が逆転するため） */
@@ -534,8 +541,21 @@ export function MapView(p: Props) {
             (map.getSource(SRC_EXTRA) as GeoJSONSource | undefined)?.setData(fc as never);
           });
       };
+      // 調査データの文章から取った階数・高さ（全国で1つのファイル。近づいたときに1回だけ読む。2026-12-03）
+      let textAsked = false;
+      const loadText = () => {
+        if (textAsked || map.getZoom() < 13 || !map.getSource(SRC_NATIONAL)) return;
+        textAsked = true;
+        void loadTextHeights().then((hs) => {
+          if (mapRef.current !== map) return;
+          for (const [cid, t] of hs)
+            map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { th: t.height ?? 0, tl: t.levels ? Math.round(t.levels * 3.3 * 10) / 10 : 0 });
+        });
+      };
       map.on("moveend", loadHeights);
+      map.on("moveend", loadText);
       loadHeights();
+      loadText();
       // 建物名のラベルは、近づいた（ズーム15以上）ときに、映っている地域（0.25度格子）の分だけ読む
       const nameRegions = new Set<string>();
       const nameFeatures: unknown[] = [];

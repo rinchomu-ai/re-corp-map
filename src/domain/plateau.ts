@@ -3,40 +3,59 @@
  * 作り方: scripts/tiles/plateau-heights.ts → public/data/plateau/<area>.json
  * 出典: 3D都市モデル（Project PLATEAU）東京都23区（CityGML 2020年度）bldg:measuredHeight（国土交通省）、CC BY 4.0
  *
- * 地域ごとのファイルは、地図にその地域が映ったときだけ読み込む（品川で圧縮後 約0.4MB）
+ * 地域（マス）ごとのファイルは、地図にそのマスが映ったときだけ読み込む（2026-12-03 から23区全体）
  */
 import { useEffect, useState } from "react";
 
-/** 地域（ファイル名）と範囲 [西, 南, 東, 北]。scripts/tiles/plateau-heights.ts の AREAS と同じ値 */
+/**
+ * 地域（ファイル名）と範囲 [西, 南, 東, 北]。
+ * 2026-12-03 から 23区全体を格子のマスに分けた（scripts/tiles/plateau-heights.ts）。マスの一覧は data/plateau/index.json から読む。
+ * 一覧が読めないときだけ、以前の品川の範囲を使う
+ */
 export const PLATEAU_AREAS: { key: string; bbox: [number, number, number, number] }[] = [
   { key: "shinagawa", bbox: [139.692, 35.582, 139.785, 35.641] },
 ];
 export const PLATEAU_ATTRIBUTION = "高さ: PLATEAU（国交省, CC BY 4.0）";
 
+type AreaRef = { key: string; bbox: [number, number, number, number] };
+let areaList: Promise<AreaRef[]> | null = null;
+function areasReady(): Promise<AreaRef[]> {
+  areaList ??= fetch(`${import.meta.env.BASE_URL}data/plateau/index.json`)
+    .then((r) => (r.ok ? r.json() : null))
+    .catch(() => null)
+    .then((f: { areas?: AreaRef[] } | null) => (Array.isArray(f?.areas) && f!.areas.length ? f!.areas : PLATEAU_AREAS));
+  return areaList;
+}
+const overlaps = (a: AreaRef, view: [number, number, number, number]) => !(view[2] < a.bbox[0] || view[0] > a.bbox[2] || view[3] < a.bbox[1] || view[1] > a.bbox[3]);
+
 const heights = new Map<string, number>();
-const requested = new Map<string, Promise<Map<string, number>>>();
+const requested = new Set<string>();
 const listeners = new Set<() => void>();
 
-/** 範囲 [西, 南, 東, 北] に重なる地域のうち、まだ読んでいないものを読み込む。読み込めた地域の分（cid → 高さ）を返す */
+/** 範囲 [西, 南, 東, 北] に重なる地域のうち、まだ読んでいないものを読み込む。読み込めた分（cid → 高さ）を返す */
 export function loadMeasuredHeightsIn(view: [number, number, number, number]): Promise<Map<string, number>>[] {
-  const out: Promise<Map<string, number>>[] = [];
-  for (const a of PLATEAU_AREAS) {
-    const [w, s, e, n] = a.bbox;
-    if (view[2] < w || view[0] > e || view[3] < s || view[1] > n) continue;
-    if (requested.has(a.key)) continue;
-    const p = fetch(`${import.meta.env.BASE_URL}data/plateau/${a.key}.json`)
-      .then((r) => (r.ok ? r.json() : { heights: {} }))
-      .catch(() => ({ heights: {} }))
-      .then((f: { heights?: Record<string, number> }) => {
-        const m = new Map(Object.entries(f.heights ?? {}));
-        for (const [cid, h] of m) heights.set(cid, h);
-        listeners.forEach((l) => l());
-        return m;
-      });
-    requested.set(a.key, p);
-    out.push(p);
-  }
-  return out;
+  return [
+    areasReady().then(async (areas) => {
+      const todo = areas.filter((a) => overlaps(a, view) && !requested.has(a.key));
+      todo.forEach((a) => requested.add(a.key));
+      const out = new Map<string, number>();
+      await Promise.all(
+        todo.map((a) =>
+          fetch(`${import.meta.env.BASE_URL}data/plateau/${a.key}.json`)
+            .then((r) => (r.ok ? r.json() : { heights: {} }))
+            .catch(() => ({ heights: {} }))
+            .then((f: { heights?: Record<string, number> }) => {
+              for (const [cid, h] of Object.entries(f.heights ?? {})) {
+                heights.set(cid, h);
+                out.set(cid, h);
+              }
+            }),
+        ),
+      );
+      if (todo.length) listeners.forEach((l) => l());
+      return out;
+    }),
+  ];
 }
 
 /** 地図（OSM）にない、PLATEAU の建物（地域ごとのファイル <area>-extra.geojson。properties: id, h） */
@@ -49,23 +68,23 @@ const extraFeatures: ExtraBuildings["features"] = [];
 
 /** 範囲に重なる地域のうち、まだ読んでいないものの「地図にない建物」を読む。読めたら、これまでの分と合わせた全体を返す */
 export function loadExtraBuildingsIn(view: [number, number, number, number]): Promise<ExtraBuildings>[] {
-  const out: Promise<ExtraBuildings>[] = [];
-  for (const a of PLATEAU_AREAS) {
-    const [w, s, e, n] = a.bbox;
-    if (view[2] < w || view[0] > e || view[3] < s || view[1] > n) continue;
-    if (extraRequested.has(a.key)) continue;
-    extraRequested.add(a.key);
-    out.push(
-      fetch(`${import.meta.env.BASE_URL}data/plateau/${a.key}-extra.geojson`)
-        .then((r) => (r.ok ? r.json() : { features: [] }))
-        .catch(() => ({ features: [] }))
-        .then((f: Partial<ExtraBuildings>) => {
-          extraFeatures.push(...(f.features ?? []));
-          return { type: "FeatureCollection", features: [...extraFeatures] } as ExtraBuildings;
-        }),
-    );
-  }
-  return out;
+  return [
+    areasReady().then(async (areas) => {
+      const todo = areas.filter((a) => overlaps(a, view) && !extraRequested.has(a.key));
+      todo.forEach((a) => extraRequested.add(a.key));
+      await Promise.all(
+        todo.map((a) =>
+          fetch(`${import.meta.env.BASE_URL}data/plateau/${a.key}-extra.geojson`)
+            .then((r) => (r.ok ? r.json() : { features: [] }))
+            .catch(() => ({ features: [] }))
+            .then((f: Partial<ExtraBuildings>) => {
+              extraFeatures.push(...(f.features ?? []));
+            }),
+        ),
+      );
+      return { type: "FeatureCollection", features: [...extraFeatures] } as ExtraBuildings;
+    }),
+  ];
 }
 
 export function measuredHeightOf(cid: string | null | undefined): number | null {

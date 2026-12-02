@@ -10,6 +10,7 @@ import { useMeasuredHeight } from "../domain/plateau";
 import { HintFields, HintsSection, useHints, useRegisterBuildingName } from "./Hints";
 import { useLocked } from "../plan/quota";
 import { formatCompletion, useBuildingOverride } from "../data/overrides";
+import { useTextHeight } from "../domain/textHeights";
 import { QuotaLock } from "../plan/QuotaUI";
 import { AddressText } from "./Address";
 import { PoiNote, useHintName, usePoiLabel } from "./PoiName";
@@ -28,6 +29,8 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
   const own = b.name ?? hintName ?? poi?.label ?? null;
   const name = ov?.name ?? (fac ? facilityDisplayName(fac, own) : own) ?? "名称未登録の建物";
   const measured = useMeasuredHeight(b.cid);
+  // 調査データの文章から取った階数・高さ（ほかに高さがないときだけ使う）
+  const textH = useTextHeight(b.cid);
   // 同じ名前の別の棟の会社を出せるよう、名前と位置を登録する
   useRegisterBuildingName(b.cid, ov?.name ?? b.name ?? hintName ?? poi?.label ?? null, b.lng, b.lat);
   // 公開資料から集めた会社の情報があれば「企業関係未確認」は出さない（情報がない建物だけに出す。「関係なし」とは区別）
@@ -66,7 +69,7 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
             <dt>高さ</dt>
             <dd>
               {/* 地図の立体と同じ順：直した高さ > 実測 > 高さのタグ > 直した階数 > 階数（2026-12-02） */}
-              {ov?.height ? `${ov.height} m` : heightText(b.height, ov?.levels ? Number(String(ov.levels).normalize("NFKC").replace(/階$/, "")) || null : b.levels, measured)}
+              {ov?.height ? `${ov.height} m` : heightText(b.height, ov?.levels ? Number(String(ov.levels).normalize("NFKC").replace(/階$/, "")) || null : b.levels, measured, textH)}
               {(ov?.levels ?? b.levels) !== null && (ov?.height || ov?.levels || b.height !== null || measured !== null) && `（${ov?.levels ?? b.levels}階）`}
             </dd>
           </dl>
