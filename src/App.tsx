@@ -26,6 +26,7 @@ import { useAuth } from "./auth/auth";
 import { FilterLimitNote, FREE_FILTER_LIMIT, QuotaBadge } from "./plan/QuotaUI";
 import { useQuota } from "./plan/quota";
 import { AdminPage } from "./pages/Admin";
+import { ReitListPage } from "./pages/ReitList";
 import { NotTargetInfo } from "./components/NotTargetInfo";
 import { LegalPage } from "./pages/Legal";
 import { AboutPage, BuildingDetailPage, CandidateDetailPage, CompanyDetailPage } from "./pages/Pages";
@@ -353,6 +354,8 @@ export default function App() {
       <LegalPage doc={route.doc} />
     ) : route.page === "admin" ? (
       <AdminPage />
+    ) : route.page === "reits" ? (
+      <ReitListPage />
     ) : route.page === "account" ? (
       <AccountPage />
     ) : vm && route.page !== "map" ? (

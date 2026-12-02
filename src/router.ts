@@ -8,6 +8,7 @@ export type Route =
   | { page: "national"; cid: string }
   | { page: "about" }
   | { page: "trivia" }
+  | { page: "reits" }
   | { page: "account" }
   | { page: "admin" }
   | { page: "legal"; doc: "tokushoho" | "terms" | "privacy" };
@@ -23,6 +24,7 @@ export function parseHash(hash: string): Route {
   if (kind === "company" && id) return { page: "company", id };
   if (kind === "about") return { page: "about" };
   if (kind === "trivia") return { page: "trivia" };
+  if (kind === "reits") return { page: "reits" };
   if (kind === "account") return { page: "account" };
   if (kind === "admin") return { page: "admin" };
   if (kind === "legal" && (raw === "tokushoho" || raw === "terms" || raw === "privacy")) return { page: "legal", doc: raw };
@@ -37,6 +39,7 @@ export const href = {
   national: (cid: string) => `#/osm/${cid}`,
   about: () => "#/about",
   trivia: () => "#/trivia",
+  reits: () => "#/reits",
   account: () => "#/account",
   admin: () => "#/admin",
   legal: (doc: "tokushoho" | "terms" | "privacy") => `#/legal/${doc}`,

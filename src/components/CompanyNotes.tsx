@@ -20,6 +20,19 @@ export function resetCompanyNotesForTest() {
   idxPromise = null;
 }
 
+/** 補足の索引そのもの（REIT一覧で「何系か」を出すため。読み込み前は null） */
+export function useCompanyNoteIndex(): Map<string, CompanyNote> | null {
+  const [idx, setIdx] = useState<Map<string, CompanyNote> | null>(null);
+  useEffect(() => {
+    let alive = true;
+    loadIndex().then((i) => alive && setIdx(i));
+    return () => {
+      alive = false;
+    };
+  }, []);
+  return idx;
+}
+
 /** 会社名に補足を付ける関数を返す（読み込み前は社名のまま） */
 export function useCompanyLabel(): (name: string) => string {
   const [idx, setIdx] = useState<Map<string, CompanyNote> | null>(null);

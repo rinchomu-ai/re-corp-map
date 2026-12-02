@@ -40,6 +40,9 @@ export const INCLUDED_TYPES = [
   "hotel",
   "apartments",
   "industrial",
+  // 工場（2026-12-02 ユーザー指示「工場なのに押せない」）
+  "factory",
+  "manufacture",
   "warehouse",
   "train_station",
   "transportation",

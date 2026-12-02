@@ -192,9 +192,9 @@ const BUILDING_MARKS: [string, string][] = [
 const NAME_OF = ["to-string", ["coalesce", ["get", "name"], ""]];
 /** 駐車場の建物：建物の種類が parking か、名前に「駐車場」「パーキング」がある（名前があってもマークだけ出す） */
 const PARKING_EXPR = ["any", ["==", ["get", "building"], "parking"], ["in", "駐車場", NAME_OF], ["in", "パーキング", NAME_OF]];
-/** 工場の建物：建物の種類が industrial・factory・manufacture で、名前が分からないもの（名前があれば名前を出す） */
-const FACTORY_EXPR = ["all", ["match", ["get", "building"], ["industrial", "factory", "manufacture"], true, false], ["==", ["length", NAME_OF], 0]];
-const BUILDING_MARK_FILTER = ["any", PARKING_EXPR, FACTORY_EXPR];
+const MARK_SIZE = ["interpolate", ["linear"], ["zoom"], 16, 0.8, 18, 1.1];
+const SRC_FACTORY_MARKS = "factory-marks";
+const L_FACTORY_MARK = "factory-mark";
 /** 絵文字をマークの画像にする（地図の文字の書体には絵文字がないため、画面の書体で描いて画像にする） */
 function emojiImage(emoji: string): ImageData | null {
   try {
@@ -484,15 +484,24 @@ export function MapView(p: Props) {
           source: SRC_NATIONAL,
           "source-layer": "building",
           minzoom: 16,
-          filter: BUILDING_MARK_FILTER as never,
+          filter: PARKING_EXPR as never,
           layout: {
-            "icon-image": ["case", PARKING_EXPR, "mark-parking", "mark-factory"] as never,
-            "icon-size": ["interpolate", ["linear"], ["zoom"], 16, 0.8, 18, 1.1] as never,
+            "icon-image": "mark-parking",
+            "icon-size": MARK_SIZE as never,
             "icon-allow-overlap": false,
             "icon-padding": 2,
           },
         });
       }
+      // 🏭は、敷地の名前も中の施設名もない工場だけ（scripts/ingest/factory-names.ts が出す位置。地域ごとに読む）
+      map.addSource(SRC_FACTORY_MARKS, { type: "geojson", data: EMPTY_FC as never });
+      map.addLayer({
+        id: L_FACTORY_MARK,
+        type: "symbol",
+        source: SRC_FACTORY_MARKS,
+        minzoom: 16,
+        layout: { "icon-image": "mark-factory", "icon-size": MARK_SIZE as never, "icon-allow-overlap": false, "icon-padding": 2 },
+      });
       map.on("click", L_PIN_DOT, (e) => {
         const f = e.features?.[0];
         if (!f) return;
@@ -528,6 +537,7 @@ export function MapView(p: Props) {
       // 建物名のラベルは、近づいた（ズーム15以上）ときに、映っている地域（0.25度格子）の分だけ読む
       const nameRegions = new Set<string>();
       const nameFeatures: unknown[] = [];
+      const factoryFeatures: unknown[] = [];
       const loadNames = () => {
         if (map.getZoom() < 15) return;
         const b = map.getBounds();
@@ -546,6 +556,15 @@ export function MapView(p: Props) {
                 map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { named: true });
               }
             });
+            // 名前の分からない工場の🏭の位置
+            void fetch(`${import.meta.env.BASE_URL}data/marks/f/${key}.json`)
+              .then((r) => (r.ok ? (r.json() as Promise<[number, number][]>) : []))
+              .then((a) => {
+                if (!a.length || mapRef.current !== map) return;
+                for (const [lng, lat] of a) factoryFeatures.push({ type: "Feature", geometry: { type: "Point", coordinates: [lng, lat] }, properties: {} });
+                (map.getSource(SRC_FACTORY_MARKS) as GeoJSONSource | undefined)?.setData({ type: "FeatureCollection", features: factoryFeatures } as never);
+              })
+              .catch(() => undefined);
             jobs.push(
               fetch(`${import.meta.env.BASE_URL}data/names/l/${key}.json`)
                 .then((r) => (r.ok ? (r.json() as Promise<[number, number, string, number][]>) : []))

@@ -464,9 +464,18 @@ console.log({ reit_sponsors: Object.keys(sponsorsOut).length, withheld: Object.k
 // 会社名の補足（海外は国名、系列はグループ名）。出典のあるものだけ配信する
 {
   const notes = read<{ companies: Record<string, { sources?: string[] }> }>("data/curated/company-notes.json", { companies: {} });
-  const ok = Object.fromEntries(Object.entries(notes.companies).filter(([, n]) => (n.sources ?? []).some((u) => /^https?:\/\//.test(u))));
+  const ok: Record<string, unknown> = Object.fromEntries(Object.entries(notes.companies).filter(([, n]) => (n.sources ?? []).some((u) => /^https?:\/\//.test(u))));
+  // REIT のスポンサー（何系か）と詳細（data/curated/reit-profiles.json。2026-12-02 利用者が調べた内容＝確認済み）。
+  // 会社名の補足に足し（手で書いた補足が優先）、一覧ページ用にそのまま配信する
+  type Profile = { group?: string; country?: string; aliases?: string[]; sources?: string[] };
+  const profiles = read<{ note?: string; reits: Record<string, Profile & Record<string, unknown>>; companies?: Record<string, Profile & Record<string, unknown>> }>("data/curated/reit-profiles.json", { reits: {} });
+  for (const [name, p] of [...Object.entries(profiles.reits), ...Object.entries(profiles.companies ?? {})]) {
+    if (ok[name] || !(p.group || p.country)) continue;
+    ok[name] = { group: p.group, country: p.country, aliases: p.aliases, sources: p.sources ?? [] };
+  }
   write("public/data/company-notes.json", { companies: ok });
-  console.log({ company_notes: Object.keys(ok).length });
+  write("public/data/reit-profiles.json", profiles);
+  console.log({ company_notes: Object.keys(ok).length, reit_profiles: Object.keys(profiles.reits).length });
 }
 
 // 豆知識（動画内の発言・未確認）。検査して配信する（scripts/trivia/build.ts）
@@ -492,6 +501,26 @@ console.log(buildTrivia(ROOT));
     m[cid] = [...b.names.slice(0, 1), ...(m[cid] ?? [])].slice(0, 5);
   }
   console.log({ extra_named_buildings: Object.keys(en.buildings).length });
+  // 工場の建物に、入っている工場の敷地の名前（scripts/ingest/factory-names.ts の出力。2026-12-02）
+  const fn = read<{ buildings: Record<string, { lng: number; lat: number; names: [string, string][] }> }>("data/ingest/osm/factory-names.json", { buildings: {} });
+  for (const [cid, b] of Object.entries(fn.buildings)) {
+    const key = `${Math.floor(b.lat * 4)}_${Math.floor(b.lng * 4)}`;
+    let m = byRegion.get(key);
+    if (!m) byRegion.set(key, (m = {}));
+    if (!m[cid]) m[cid] = b.names.slice(0, 1);
+  }
+  // 名前の分からない工場の位置（地図の🏭。地域ごと：[経度, 緯度]）
+  {
+    const fm = read<{ points: [number, number][] }>("data/ingest/osm/factory-marks.json", { points: [] });
+    rmSync(join(ROOT, "public/data/marks"), { recursive: true, force: true });
+    const marks = new Map<string, [number, number][]>();
+    for (const [lng, lat] of fm.points) {
+      const key = `${Math.floor(lat * 4)}_${Math.floor(lng * 4)}`;
+      (marks.get(key) ?? marks.set(key, []).get(key)!).push([lng, lat]);
+    }
+    for (const [key, a] of marks) write(`public/data/marks/f/${key}.json`, a);
+    console.log({ factory_named: Object.keys(fn.buildings).length, factory_marks: fm.points.length, factory_mark_regions: marks.size });
+  }
 
   // 地図のラベル用の建物名（地域ごと：[経度, 緯度, 名前, 種類]。種類 0＝地図の元データの名前、1＝資料から推定した名前）
   // 会社の情報がある建物（hints）の名前と、資料の物件名（extra-names）。地図の元データの名前かどうかは全国の建物名の索引で見る
@@ -513,7 +542,18 @@ console.log(buildTrivia(ROOT));
       seen.add(cid);
       put(cid, b[2], b[3], b[0]);
     }
-    for (const [cid, b] of Object.entries(en.buildings)) if (!seen.has(cid)) put(cid, b.lng, b.lat, b.names[0][0]);
+    for (const [cid, b] of Object.entries(en.buildings)) if (!seen.has(cid)) {
+      seen.add(cid);
+      put(cid, b.lng, b.lat, b.names[0][0]);
+    }
+    // 同じ敷地の棟が並ぶので、工場の名前のラベルは地域ごと・名前ごとに1つだけ（棟はどれも押せて、カードに名前が出る）
+    const factoryLabel = new Set<string>();
+    for (const [cid, b] of Object.entries(fn.buildings)) {
+      const k = `${Math.floor(b.lat * 4)}_${Math.floor(b.lng * 4)}|${b.names[0][0]}`;
+      if (seen.has(cid) || factoryLabel.has(k)) continue;
+      factoryLabel.add(k);
+      put(cid, b.lng, b.lat, b.names[0][0]);
+    }
     for (const [key, a] of labels) write(`public/data/names/l/${key}.json`, a);
     console.log({ label_regions: labels.size, labels: [...labels.values()].reduce((n, a) => n + a.length, 0) });
   }

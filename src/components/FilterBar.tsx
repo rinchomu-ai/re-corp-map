@@ -3,6 +3,7 @@ import { isReitName, type MapMode } from "../domain/logic";
 import { type Company } from "../domain/types";
 import { useCompanyLabel } from "./CompanyNotes";
 import { availableGroups, isGroupOn, toggleGroup } from "../domain/roleGroups";
+import { href } from "../router";
 import { ESTATE_MIN_BUILDINGS_UNVERIFIED, isEstateCompany } from "../domain/estateCompany";
 
 type ChipCompany = Company & { is_unverified?: boolean; revenue?: number | null; is_real_estate?: boolean };
@@ -186,6 +187,11 @@ export function FilterBar({
           </button>
         ))}
         {list.length === 0 && <span className="chips__empty">この種類の企業データはまだありません</span>}
+        {tab === "reit" && (
+          <a className="chip chip--all" href={href.reits()}>
+            REITの一覧（何系か）→
+          </a>
+        )}
       </div>
 
       {mode.kind === "company" && (
