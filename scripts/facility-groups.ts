@@ -28,6 +28,10 @@ const SEPARATE = /駐車場|駐輪場|体育館|武道場|プール|寮|宿舎|�
 // 施設の名前として短すぎる・ありふれたもの（「市立病院」「県営住宅」など、場所ごとに別の施設）は使わない
 const GENERIC = /^(?:[都道府県市区町村]?[立営]?(?:病院|住宅|団地|アパート|学校|小学校|中学校|高等学校|幼稚園|保育園|保育所|工場|研究所|庁舎|医療センター|大学|ハイツ|コーポ|レジデンス)|(?:市営|県営|都営|府営|道営|町営|村営|区営|公営|職員|教員|社員|公務員|国家公務員|警察|官舎)(?:住宅|アパート|団地))$/;
 
+// 2026-12-02 ユーザー指示「1号棟とかついてるやつ、複数あるのは1タップでまとめて」：種類の言葉がない名前でも、
+// 最後が番号・記号の棟（1号棟・第2号館・A棟・東棟・2番館・3-1号棟）なら、それを外した名前で同じ施設とみなす。
+// 病棟・試験棟・研究棟のような役割の棟は番号ではないのでまとめない。ローマ数字（Ⅱ）は別の分譲のことが多いので使わない
+const WING = /^(.+?)[\s・]*[（(]?(?:第?[0-9一二三四五六七八九十]+号?[棟館]|[A-Z][-ー]?[棟館]|[東西南北中][棟館]|[0-9]+番館|[0-9]+-[0-9]+号?棟)[)）]?$/;
 function facilityOf(name: string): { base: string; kind: string; radius: number } | null {
   const n = name.normalize("NFKC").replace(/\s+/g, " ").trim();
   if (/が入る建物$|^名称未登録/.test(n)) return null;
@@ -37,6 +41,12 @@ function facilityOf(name: string): { base: string; kind: string; radius: number 
     const base = m[1].replace(/[\s・（(]+$/, "").trim();
     if (base.length < 4 || GENERIC.test(base)) return null;
     return { base, kind: k.kind, radius: k.radius };
+  }
+  const w = n.match(WING);
+  if (w) {
+    const base = w[1].replace(/[\s・（(]+$/, "").trim();
+    // 「工学部」「5街区」のように、それだけでは施設が決まらない短い名前は使わない
+    if (base.length >= 3 && !GENERIC.test(base) && !/^[0-9A-Z\s-]+$/.test(base) && !/^(?:.{1,4}学部|[0-9]*街区|本館|新館|別館)$/.test(base)) return { base, kind: "号棟", radius: 400 };
   }
   return null;
 }

@@ -190,3 +190,38 @@ describe("未検証の会社のボタン", () => {
     expect(screen.queryByRole("button", { name: /少ない社/ })).toBeNull();
   });
 });
+
+describe("すべてタブと不動産会社タブの絞り込み（2026-12-02）", () => {
+  const mk = (id: string, name: string) => ({ ...company(id, null, { name }), is_unverified: true, revenue: null });
+  const bs = (n: number, p: string) => new Set(Array.from({ length: n }, (_, i) => `${p}${i}`));
+  const props = {
+    companies: [mk("re", "大京"), mk("rail", "東日本旅客鉄道"), mk("small", "小さな地所")],
+    companyCounts: new Map([["re", 20], ["rail", 30], ["small", 4]]),
+    gcCompanies: [],
+    gcCounts: new Map(),
+    mode: { kind: "normal" } as MapMode,
+    matchedCount: null,
+    companyRoleBuildings: new Map([
+      ["re", new Map([["developer", bs(20, "a")]])],
+      ["rail", new Map([["owner", bs(30, "b")]])],
+      ["small", new Map([["owner", bs(4, "c")]])],
+    ]),
+  };
+
+  it("不動産会社タブには本来の不動産会社だけ（参考情報だけの会社は10棟以上）", () => {
+    render(<FilterBar {...props} onChange={() => {}} />);
+    expect(screen.getByRole("button", { name: /大京/ })).toBeTruthy();
+    expect(screen.queryByRole("button", { name: /東日本旅客鉄道/ })).toBeNull();
+    expect(screen.queryByRole("button", { name: /小さな地所/ })).toBeNull();
+  });
+
+  it("すべてタブには不動産会社でない会社も並び、選ぶと企業フィルター", () => {
+    const on = vi.fn();
+    render(<FilterBar {...props} onChange={on} />);
+    fireEvent.click(screen.getByRole("tab", { name: /すべて/ }));
+    const b = screen.getByRole("button", { name: /東日本旅客鉄道/ });
+    fireEvent.click(b);
+    expect(on).toHaveBeenCalledWith({ kind: "company", companyId: "rail", roles: null });
+    expect(screen.getByRole("button", { name: /小さな地所/ })).toBeTruthy();
+  });
+});

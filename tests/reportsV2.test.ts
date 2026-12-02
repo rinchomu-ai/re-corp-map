@@ -69,3 +69,27 @@ describe("指摘の入力チェック", () => {
     expect(validateReport([], "竣工年が違うと思います")).toBeNull();
   });
 });
+
+describe("確実（確認なしですぐ反映）の項目（2026-12-02）", () => {
+  it("確実の項目だけを反映し、反映済みの印を付ける。形が正しくない項目は確実でも反映しない", async () => {
+    const { splitSure } = await import("../functions/api/admin-reports");
+    const { rows, marked, allDone } = splitSure("way/1", 9, [
+      { field: "name", action: "change", before: "旧", after: "新ビル", sure: true },
+      { field: "completion_year", action: "change", before: null, after: "昔", sure: true },
+      { field: "company", role: "owner", action: "add", after: "A不動産" },
+    ]);
+    expect(rows.map((r) => r.after)).toEqual(["新ビル"]);
+    expect(marked.map((c) => !!c.sure_applied)).toEqual([true, false, false]);
+    expect(allDone).toBe(false);
+  });
+
+  it("反映済みの項目は、管理ページで反映しても二重に書かず、そのまま反映したものとして数える", async () => {
+    const { overrideRows, isWholeApply } = await import("../functions/api/admin-reports");
+    const changes = [
+      { field: "name" as const, action: "change" as const, after: "新ビル", sure_applied: true },
+      { field: "levels" as const, action: "change" as const, after: "12" },
+    ];
+    expect(overrideRows("way/1", 9, changes).map((r) => r.field)).toEqual(["levels"]);
+    expect(isWholeApply(changes, changes.map((c) => ({ ...c, include: !c.sure_applied })))).toBe(true);
+  });
+});

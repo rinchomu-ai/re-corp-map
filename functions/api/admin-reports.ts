@@ -6,6 +6,9 @@
  *                       全部をそのまま反映したら applied、外した・書き換えた項目があれば partial
  *             "hold"    保留（あとで見る）
  *             "discard" 破棄
+ *             "submit"  管理者が地図から送る指摘（body = { action, report }）。sure の付いた項目（確実・確認なしで反映）は
+ *                       受け付けと同時に上書きの表に書き、sure_applied を付ける。全部の項目が確実なら applied、ほかは新着のまま
+ *                       （2026-12-02 ユーザー指示「この指摘は絶対正しいから見なくても大丈夫」のチェック）
  * 採用（applied・partial）になった指摘が、送った月に REWARD_COUNT 件に届いた会員には、翌月の有料プランを無料で付ける（plan_grants）
  */
 import { normalizePeriod } from "../../src/domain/period";
@@ -28,6 +31,10 @@ export interface Change {
   valid_from?: string | null;
   valid_to?: string | null;
   include?: boolean;
+  /** 管理者が「確実（確認なしですぐ反映）」にした項目 */
+  sure?: boolean;
+  /** 送信と同時に反映済み（管理ページで反映しても二重に書かない） */
+  sure_applied?: boolean;
 }
 
 async function sb(env: Env, path: string, init: RequestInit = {}) {
@@ -42,7 +49,7 @@ const clip = (s: unknown, n = 200) => (s === null || s === undefined ? null : St
 /** 反映する項目を上書きの表の行にする（不正な項目は捨てる） */
 export function overrideRows(buildingKey: string, reportId: number, changes: Change[]) {
   return changes
-    .filter((c) => c.include !== false)
+    .filter((c) => c.include !== false && !c.sure_applied)
     .filter((c) => ["name", "completion_year", "company", "height", "levels"].includes(c.field) && ["change", "add", "remove"].includes(c.action))
     // 竣工年・高さ・階数は数字だけ
     .filter((c) => {
@@ -70,13 +77,74 @@ export function overrideRows(buildingKey: string, reportId: number, changes: Cha
 export function isWholeApply(original: Change[], edited: Change[]): boolean {
   if (original.length !== edited.length) return false;
   const same = (a: unknown, b: unknown) => (a || null) === (b || null);
-  return edited.every((c, i) => c.include !== false && same(c.after, original[i].after) && same(c.valid_from, original[i].valid_from) && same(c.valid_to, original[i].valid_to));
+  // 送信と同時に反映済みの項目（確実）は、そのまま反映したものとして数える
+  return edited.every(
+    (c, i) => c.sure_applied || (c.include !== false && same(c.after, original[i].after) && same(c.valid_from, original[i].valid_from) && same(c.valid_to, original[i].valid_to)),
+  );
 }
 
 /** 日本時間の翌月の末日（YYYY-MM-DD） */
 export function endOfNextMonthJst(now = Date.now()): string {
   const d = new Date(now + 9 * 3600_000);
   return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 2, 0)).toISOString().slice(0, 10);
+}
+
+/**
+ * 送られた項目のうち「確実」のものを、反映する分（上書きの表の行）と反映済みの印を付けた項目一覧に分ける。
+ * 形が正しくない項目（数字でない竣工年など）は確実でも反映せず、管理ページで見る
+ */
+export function splitSure(buildingKey: string, reportId: number, changes: Change[]) {
+  const marked: Change[] = [];
+  const rows: ReturnType<typeof overrideRows> = [];
+  for (const c of changes) {
+    const r = c.sure ? overrideRows(buildingKey, reportId, [{ ...c, include: true }]) : [];
+    if (r.length) {
+      rows.push(...r);
+      marked.push({ ...c, sure_applied: true });
+    } else marked.push(c);
+  }
+  const allDone = marked.length > 0 && marked.every((c) => c.sure_applied);
+  return { rows, marked, allDone };
+}
+
+/** 管理者が地図から送る指摘：受け付けて、確実の項目をその場で反映する */
+async function submitSure(env: Env, userId: string, report: Record<string, unknown>) {
+  const changes = (Array.isArray(report.changes) ? report.changes : []) as Change[];
+  const buildingId = clip(report.building_id);
+  if (!buildingId) return json({ error: "建物が分かりません" }, 400);
+  try {
+    const inserted = (await sb(env, `/rest/v1/building_reports`, {
+      method: "POST",
+      headers: { prefer: "return=representation" },
+      body: JSON.stringify({
+        building_id: buildingId,
+        building_name: clip(report.building_name),
+        kind: "edit",
+        changes,
+        message: clip(report.message, 2000),
+        source_url: clip(report.source_url, 500),
+        visitor_id: clip(report.visitor_id, 100),
+        user_id: userId,
+      }),
+    })) as any[];
+    const id = Number(inserted?.[0]?.id);
+    if (!Number.isInteger(id)) return json({ error: "指摘を保存できませんでした" }, 502);
+    const { rows, marked, allDone } = splitSure(buildingId, id, changes);
+    if (rows.length) await sb(env, `/rest/v1/building_overrides`, { method: "POST", body: JSON.stringify(rows) });
+    // 全部の項目が確実なら、詳細が書いてあっても見なくてよいものとして反映済みにする
+    const done = allDone;
+    await sb(env, `/rest/v1/building_reports?id=eq.${id}`, {
+      method: "PATCH",
+      body: JSON.stringify({
+        changes: marked,
+        ...(done ? { status: "applied", reviewed_at: new Date().toISOString() } : {}),
+        admin_note: rows.length ? `確実の${rows.length}項目は送信と同時に反映` : null,
+      }),
+    });
+    return json({ ok: true, id, applied: rows.length, status: done ? "applied" : "new" });
+  } catch (e) {
+    return json({ error: String((e as Error).message) }, 502);
+  }
 }
 
 export async function onRequestGet({ request, env }: Ctx) {
@@ -104,7 +172,8 @@ export async function onRequestGet({ request, env }: Ctx) {
 export async function onRequestPost({ request, env }: Ctx) {
   const admin = await requireAdmin(request, env);
   if (admin instanceof Response) return admin;
-  const body = (await request.json().catch(() => ({}))) as { id?: number; action?: string; changes?: Change[]; note?: string };
+  const body = (await request.json().catch(() => ({}))) as { id?: number; action?: string; changes?: Change[]; note?: string; report?: Record<string, unknown> };
+  if (body.action === "submit") return submitSure(env, admin.id, body.report ?? {});
   const id = Number(body.id);
   if (!Number.isInteger(id) || id <= 0) return json({ error: "指摘の番号が正しくありません" }, 400);
   try {

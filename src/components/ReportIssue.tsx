@@ -9,8 +9,10 @@
  * - 送り先は Supabase の building_reports 表（kind = "edit"、changes に項目ごとの修正）。管理ページで反映・一部修正・保留・破棄を選ぶ
  * - 送るのは 建物ID・建物名・修正の項目・詳細・出典URL・端末の番号 だけ（ログイン中なら利用者ID）。メールアドレス等は送らない
  * - ログインして送った指摘が、その月に5件採用されると翌月の有料プランが無料になる
+ * - 管理者には項目ごとに「確実（確認なしですぐ反映）」のチェックを出す（2026-12-02 ユーザー指示）。チェックした項目がある指摘は
+ *   /api/admin-reports（action: "submit"）で送り、確実の項目は送信と同時にサイトの表示に反映する。残りの項目は今までどおり管理ページで見る
  */
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { AUTH_CONFIGURED, supabase, useAuth } from "../auth/auth";
 import { formatCompletion, ROLE_OPTIONS } from "../data/overrides";
 import { normalizePeriod, periodOrderOk } from "../domain/period";
@@ -33,6 +35,8 @@ export interface ReportChange {
   /** 会社が関わっていた期間（"2019" か "2019-04"）。任意 */
   valid_from?: string | null;
   valid_to?: string | null;
+  /** 管理者が「確実（確認なしですぐ反映）」にした項目 */
+  sure?: boolean;
 }
 
 interface Fact {
@@ -179,6 +183,8 @@ interface Pick {
   /** 期間（"2019" か "2019-04"。空なら付けない） */
   from: string;
   to: string;
+  /** 確実（管理者だけ。確認なしですぐ反映） */
+  sure?: boolean;
 }
 interface Add {
   kind: string;
@@ -186,6 +192,16 @@ interface Add {
   floors: string;
   from: string;
   to: string;
+  sure?: boolean;
+}
+
+/** 管理者だけに出す「確実」のチェック */
+function SureCheck({ checked, onChange }: { checked: boolean; onChange: (v: boolean) => void }) {
+  return (
+    <label className="small report__sure">
+      <input type="checkbox" checked={checked} onChange={(e) => onChange(e.target.checked)} /> 確実（確認なしですぐ反映）
+    </label>
+  );
 }
 
 export function ReportIssue({
@@ -215,6 +231,23 @@ export function ReportIssue({
   const [source, setSource] = useState("");
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [err, setErr] = useState<string | null>(null);
+  const [isAdmin, setIsAdmin] = useState(false);
+  const [appliedNow, setAppliedNow] = useState(0);
+
+  // 管理者かどうか（開いたときに一度だけサーバーに聞く。画面側では判定しない）
+  useEffect(() => {
+    if (!open || !auth.userId) return;
+    let alive = true;
+    void (async () => {
+      const token = (await supabase()?.auth.getSession())?.data.session?.access_token;
+      if (!token) return;
+      const r = await fetch("/api/admin-stats?check=1", { headers: { authorization: `Bearer ${token}` } }).catch(() => null);
+      if (alive) setIsAdmin(!!r?.ok);
+    })();
+    return () => {
+      alive = false;
+    };
+  }, [open, auth.userId]);
 
   const facts: Fact[] = useMemo(() => {
     const fs: Fact[] = [
@@ -256,6 +289,7 @@ export function ReportIssue({
         after,
         floors: company ? p.floors.trim() || null : null,
         ...(company && (p.from || p.to) ? { valid_from: p.from || null, valid_to: p.to || null } : {}),
+        ...(isAdmin && p.sure ? { sure: true } : {}),
       });
     }
     for (const a of adds) {
@@ -271,8 +305,9 @@ export function ReportIssue({
           after: a.value.trim(),
           floors: a.floors.trim() || null,
           ...(a.from || a.to ? { valid_from: a.from || null, valid_to: a.to || null } : {}),
+          ...(isAdmin && a.sure ? { sure: true } : {}),
         });
-      } else out.push({ field: a.kind as Field, action: "add", before: null, after: a.value.trim() });
+      } else out.push({ field: a.kind as Field, action: "add", before: null, after: a.value.trim(), ...(isAdmin && a.sure ? { sure: true } : {}) });
     }
     return out;
   };
@@ -282,6 +317,7 @@ export function ReportIssue({
     setErr(null);
     if (state === "sent") {
       setState("idle");
+      setAppliedNow(0);
       setPicked({});
       setAdds([]);
       setMessage("");
@@ -307,6 +343,24 @@ export function ReportIssue({
       source_url: source.trim().slice(0, 500) || null,
       visitor_id: visitorId() || null,
     };
+    // 管理者が「確実」にした項目があれば、サーバーで受け付けて確実の項目をその場で反映する
+    if (cs.some((c) => c.sure)) {
+      const token = (await sb.auth.getSession()).data.session?.access_token;
+      const r = await fetch("/api/admin-reports", {
+        method: "POST",
+        headers: { authorization: `Bearer ${token ?? ""}`, "content-type": "application/json" },
+        body: JSON.stringify({ action: "submit", report: row }),
+      }).catch(() => null);
+      const data = r ? await r.json().catch(() => ({})) : {};
+      if (!r?.ok) {
+        setState("error");
+        setErr(`送信できませんでした（${data?.error ?? "回線を確かめてください"}）。`);
+        return;
+      }
+      setAppliedNow(Number(data?.applied ?? 0));
+      setState("sent");
+      return;
+    }
     let { error } = await sb.from("building_reports").insert(row);
     // ログインの期限切れで断られたときは、ログインを更新してもう一度だけ送る
     if (error && /jwt|token|expired/i.test(error.message)) {
@@ -360,7 +414,11 @@ export function ReportIssue({
             </header>
             {state === "sent" ? (
               <div className="report-sheet__body">
-                <p>指摘を受け付けました。ありがとうございます。確認のうえで反映します。</p>
+                <p>
+                  {appliedNow > 0
+                    ? `指摘を受け付け、確実の${appliedNow}項目をすぐに反映しました（地図を開き直すと表示に出ます）。ほかの項目は確認のうえで反映します。`
+                    : "指摘を受け付けました。ありがとうございます。確認のうえで反映します。"}
+                </p>
                 <button type="button" className="btn btn--primary" onClick={close}>
                   閉じる
                 </button>
@@ -410,6 +468,7 @@ export function ReportIssue({
                                   <input type="checkbox" checked={p.remove} onChange={(e) => setPick(f.id, { remove: e.target.checked })} /> この会社は関わっていない（消す）
                                 </label>
                               )}
+                              {isAdmin && <SureCheck checked={!!p.sure} onChange={(v) => setPick(f.id, { sure: v })} />}
                             </div>
                           )}
                         </li>
@@ -440,6 +499,7 @@ export function ReportIssue({
                             <PeriodInput from={a.from} to={a.to} onChange={(x) => setAdd(x)} />
                           </>
                         )}
+                        {isAdmin && <SureCheck checked={!!a.sure} onChange={(v) => setAdd({ sure: v })} />}
                         <button type="button" className="btn" aria-label="この行を消す" onClick={() => setAdds((x) => x.filter((_, j) => j !== i))}>
                           ×
                         </button>

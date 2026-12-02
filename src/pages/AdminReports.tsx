@@ -18,6 +18,8 @@ interface Change {
   valid_from?: string | null;
   valid_to?: string | null;
   include?: boolean;
+  /** 管理者が「確実」にして、送信と同時に反映した項目 */
+  sure_applied?: boolean;
 }
 interface Report {
   id: number;
@@ -57,7 +59,8 @@ const buildingLink = (id: string) => {
 };
 
 function ReportCard({ r, onDone }: { r: Report; onDone: () => void }) {
-  const [rows, setRows] = useState<Change[]>(() => (r.changes ?? []).map((c) => ({ ...c, include: true })));
+  // 送信と同時に反映済み（確実）の項目は、チェックを外して二重に反映しない
+  const [rows, setRows] = useState<Change[]>(() => (r.changes ?? []).map((c) => ({ ...c, include: !c.sure_applied })));
   const [note, setNote] = useState(r.admin_note ?? "");
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
@@ -117,13 +120,17 @@ function ReportCard({ r, onDone }: { r: Report; onDone: () => void }) {
               {rows.map((c, i) => (
                 <tr key={i}>
                   <td>
-                    <input
-                      type="checkbox"
-                      checked={c.include !== false}
-                      disabled={done}
-                      aria-label="この項目を反映する"
-                      onChange={(e) => setRows((x) => x.map((y, j) => (j === i ? { ...y, include: e.target.checked } : y)))}
-                    />
+                    {c.sure_applied ? (
+                      <span className="badge badge--status" title="送った人が「確実」にしたので、送信と同時に反映しました">反映済み（確実）</span>
+                    ) : (
+                      <input
+                        type="checkbox"
+                        checked={c.include !== false}
+                        disabled={done}
+                        aria-label="この項目を反映する"
+                        onChange={(e) => setRows((x) => x.map((y, j) => (j === i ? { ...y, include: e.target.checked } : y)))}
+                      />
+                    )}
                   </td>
                   <td>{FIELD_LABEL(c)}</td>
                   <td>{ACTION_LABEL[c.action]}</td>
