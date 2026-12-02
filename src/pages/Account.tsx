@@ -114,7 +114,9 @@ export function AccountPage() {
         void loginGuard(email, true, data.session?.access_token);
         setMsg({ tone: "ok", text: "ログインしました。" });
       } else {
-        const { error } = await sb.auth.resetPasswordForEmail(email.trim(), { redirectTo: redirect });
+        // 戻り先は「#/account」を付けない（付けると、Supabase がログインの印を「#/account#access_token=…」の形で付けてしまい、読めないことがある）。
+        // 戻ってきたら auth.tsx が再設定のリンクだと気づいて、自動でマイページの新しいパスワードの入力へ移る（2026-12-03 ユーザー指示）
+        const { error } = await sb.auth.resetPasswordForEmail(email.trim(), { redirectTo: `${location.origin}${location.pathname}` });
         if (error) throw error;
         setMsg({ tone: "ok", text: "パスワード再設定のメールを送りました（登録済みのアドレスの場合）。" });
       }
