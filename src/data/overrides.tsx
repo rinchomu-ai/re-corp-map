@@ -6,7 +6,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { useFacility } from "./facilities";
 import { supabase } from "../auth/auth";
-import type { HintBuilding, HintItem } from "../domain/hints";
+import type { HintBuilding, HintItem, HintsFile } from "../domain/hints";
 import { companyKey } from "../domain/companyName";
 
 export interface OverrideRow {
@@ -87,6 +87,30 @@ export function applyCompanyOverrides(items: HintItem[], ops: OverrideRow[]): Hi
       });
   }
   return out;
+}
+
+/**
+ * 会社の一覧・絞り込み・検索に使う参考情報に、反映した修正の会社を重ねる（2026-12-03 ユーザー指示「指摘で入れた会社も会社数に入るように」）。
+ * 建物のカードは useHints が別に重ねるので、この結果はカードには使わない（二重に重ねない）。
+ * 新しい会社は会社の番号を持たないので、名前から「ov:会社名」を付ける（同じ名前の会社が地図の一覧にあればそちらにまとまる）
+ */
+export function mergeOverridesIntoHints(file: HintsFile | null, map: Map<string, BuildingOverride>): HintsFile | null {
+  if (!file || !map.size) return file;
+  const buildings = { ...file.buildings };
+  let changed = false;
+  for (const [key, o] of map) {
+    if (!o.companies.length) continue;
+    const base = buildings[key] ?? { building_label: o.name ?? "", wikidata_item: "", lng: null, lat: null, items: [] };
+    const items = applyCompanyOverrides(base.items, o.companies).map((i) => (i.company_wikidata ? i : { ...i, company_wikidata: `ov:${i.company}` }));
+    buildings[key] = { ...base, building_label: o.name ?? base.building_label, items };
+    changed = true;
+  }
+  return changed ? { ...file, buildings } : file;
+}
+
+/** 反映した修正の一覧（建物の鍵 → 修正） */
+export function useOverrideMap(): Map<string, BuildingOverride> {
+  return useContext(Ctx).map;
 }
 
 export function applyOverrides(b: HintBuilding, o: BuildingOverride): HintBuilding {

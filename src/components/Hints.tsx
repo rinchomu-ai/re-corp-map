@@ -6,7 +6,7 @@
  *   （確認済みの赤とは別のオレンジで表示。運営会社の色分けには使わない）
  */
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
-import { applyOverrides, useBuildingOverride } from "../data/overrides";
+import { applyOverrides, mergeOverridesIntoHints, useBuildingOverride, useOverrideMap } from "../data/overrides";
 import { canonicalCompany, companyKey } from "../domain/companyName";
 import { formatPeriod, isEnded } from "../domain/period";
 import { facilityItems, isSiblingItem, siblingIndex, siblingItems, type SiblingSource } from "../domain/siblings";
@@ -70,7 +70,9 @@ export function HintsProvider({ children }: { children: React.ReactNode }) {
       .then((f) => f && setDetails((m) => new Map(m).set(region, f.buildings)))
       .catch(() => requested.current.delete(region));
   }, []);
-  const index = useMemo(() => buildHintIndex(data), [data]);
+  // 会社の一覧・絞り込み・検索には、反映した修正の会社も重ねる（指摘で入れた新しい会社も会社数に入る。2026-12-03）
+  const overrideMap = useOverrideMap();
+  const index = useMemo(() => buildHintIndex(mergeOverridesIntoHints(data, overrideMap)), [data, overrideMap]);
   const detailValue = useMemo(() => ({ details, load }), [details, load]);
   const sibIndex = useMemo(() => (data ? siblingIndex(data.buildings) : new Map<string, SiblingSource[]>()), [data]);
   const [named, setNamed] = useState<SiblingState["named"]>(new Map());
