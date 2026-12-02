@@ -159,6 +159,34 @@ export function useNamedOverrideKeys(): Set<string> {
   return useMemo(() => new Set([...rows].filter(([, rs]) => rs.some((r) => r.field === "name" && r.after)).map(([k]) => k)), [rows]);
 }
 
+/** 1階あたりの高さの目安（地図の階数からの高さと同じ） */
+const FLOOR_M = 3.3;
+/**
+ * 修正で入れた高さ・階数から、地図の立体に使う高さ（m）を出す（2026-12-02 ユーザー指示「書かれているメートルで表示されていない」）。
+ * カードの表示と同じ順にそろえる：直した高さ（いちばん優先）、直した階数×3.3m（元の階数の代わり。実測・高さのタグより下）
+ */
+export function overrideRenderHeight(o: Pick<BuildingOverride, "height" | "levels">): { height: number | null; levelsHeight: number | null } {
+  const h = Number(String(o.height ?? "").normalize("NFKC").replace(/m$/i, "").trim());
+  const l = Number(String(o.levels ?? "").normalize("NFKC").replace(/階$/, "").trim());
+  return {
+    height: o.height && Number.isFinite(h) && h > 0 ? h : null,
+    levelsHeight: o.levels && Number.isFinite(l) && l > 0 ? Math.round(l * FLOOR_M * 10) / 10 : null,
+  };
+}
+
+/** 修正で高さ・階数を入れた建物の、地図の立体に使う高さ（建物の鍵 → 直した高さ・直した階数からの高さ） */
+export function useOverrideHeights(): Map<string, { height: number | null; levelsHeight: number | null }> {
+  const { map } = useContext(Ctx);
+  return useMemo(() => {
+    const out = new Map<string, { height: number | null; levelsHeight: number | null }>();
+    for (const [k, o] of map) {
+      const r = overrideRenderHeight(o);
+      if (r.height !== null || r.levelsHeight !== null) out.set(k, r);
+    }
+    return out;
+  }, [map]);
+}
+
 /** 修正を反映した建物の鍵（地図の色付け用）：会社を入れた建物と、名前・竣工などだけの建物 */
 export function useOverrideKeySets(): { company: Set<string>; other: Set<string> } {
   const { rows } = useContext(Ctx);

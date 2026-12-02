@@ -21,7 +21,7 @@ import { LocateControl, PitchToggleControl } from "./viewControls";
 import { HINT_MATCH_COLOR, INFO_COLOR, NAMED_COLOR, SELECTED_COLOR } from "../domain/logic";
 import { loadPoiRegion } from "../components/PoiName";
 import { facilityBaseName, useAddFacility, useFacility, useFacilityKeys } from "../data/facilities";
-import { useOverrideKeySets } from "../data/overrides";
+import { useOverrideHeights, useOverrideKeySets } from "../data/overrides";
 import { centroidOf, groundAt, groundsFrom, inGround } from "./grounds";
 import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
 import { DEFAULT_RENDER_HEIGHT_M } from "../components/info";
@@ -35,18 +35,32 @@ const NATIONAL_TAPPABLE = tappableExpression();
  */
 const NATIONAL_HEIGHT = [
   "case",
+  // 指摘で直した高さ・階数（feature-state "oh"）がいちばん優先（2026-12-02：カードの高さどおりに立てる）
+  [">", ["to-number", ["feature-state", "oh"], 0], 0],
+  ["to-number", ["feature-state", "oh"]],
   [">", ["to-number", ["feature-state", "ph"], 0], 0],
   ["to-number", ["feature-state", "ph"]],
   [">", ["to-number", ["get", "height"], 0], 0],
   ["to-number", ["get", "height"]],
+  // 指摘で直した階数（×3.3m。元の階数の代わり）
+  [">", ["to-number", ["feature-state", "ol"], 0], 0],
+  ["to-number", ["feature-state", "ol"]],
   [">", ["to-number", ["get", "levels"], 0], 0],
   ["*", ["to-number", ["get", "levels"]], 3.3],
   DEFAULT_RENDER_HEIGHT_M,
 ];
 /** 実測の高さを使う建物は下端を地面に（OSM の min_height と実測の高さが食い違うと壁が逆転するため） */
-const NATIONAL_BASE = ["case", [">", ["to-number", ["feature-state", "ph"], 0], 0], 0, ["coalesce", ["get", "min_height"], 0]];
-const LOCAL_HEIGHT = ["case", [">", ["to-number", ["feature-state", "ph"], 0], 0], ["to-number", ["feature-state", "ph"]], ["get", "render_height"]];
-const LOCAL_BASE = ["case", [">", ["to-number", ["feature-state", "ph"], 0], 0], 0, ["get", "render_min_height"]];
+const MEASURED_OR_FIXED = ["any", [">", ["to-number", ["feature-state", "oh"], 0], 0], [">", ["to-number", ["feature-state", "ph"], 0], 0]];
+const NATIONAL_BASE = ["case", MEASURED_OR_FIXED, 0, ["coalesce", ["get", "min_height"], 0]];
+const LOCAL_HEIGHT = [
+  "case",
+  [">", ["to-number", ["feature-state", "oh"], 0], 0],
+  ["to-number", ["feature-state", "oh"]],
+  [">", ["to-number", ["feature-state", "ph"], 0], 0],
+  ["to-number", ["feature-state", "ph"]],
+  ["get", "render_height"],
+];
+const LOCAL_BASE = ["case", MEASURED_OR_FIXED, 0, ["get", "render_min_height"]];
 
 const NOT_TARGET_MSG = "建物候補の対象外の建物です（住宅・小規模な建物・学校など）。企業情報は調べていません。建物名や会社を知っていれば、下の「この建物の情報を送る」から教えてください。";
 
@@ -169,6 +183,40 @@ const SRC = "bldg";
 const L_3D = "bldg-3d";
 const L_OUTLINE = "bldg-outline";
 const L_NATIONAL = "bldg-national";
+/** 駐車場・工場のマーク（全国の建物タイルの上に出す記号） */
+const L_BUILDING_MARK = "building-mark";
+const BUILDING_MARKS: [string, string][] = [
+  ["mark-parking", "🅿️"],
+  ["mark-factory", "🏭"],
+];
+const NAME_OF = ["to-string", ["coalesce", ["get", "name"], ""]];
+/** 駐車場の建物：建物の種類が parking か、名前に「駐車場」「パーキング」がある（名前があってもマークだけ出す） */
+const PARKING_EXPR = ["any", ["==", ["get", "building"], "parking"], ["in", "駐車場", NAME_OF], ["in", "パーキング", NAME_OF]];
+/** 工場の建物：建物の種類が industrial・factory・manufacture で、名前が分からないもの（名前があれば名前を出す） */
+const FACTORY_EXPR = ["all", ["match", ["get", "building"], ["industrial", "factory", "manufacture"], true, false], ["==", ["length", NAME_OF], 0]];
+const BUILDING_MARK_FILTER = ["any", PARKING_EXPR, FACTORY_EXPR];
+/** 絵文字をマークの画像にする（地図の文字の書体には絵文字がないため、画面の書体で描いて画像にする） */
+function emojiImage(emoji: string): ImageData | null {
+  try {
+    const size = 48;
+    const c = document.createElement("canvas");
+    c.width = c.height = size;
+    const ctx = c.getContext("2d");
+    if (!ctx) return null;
+    // 白い丸の上に記号を描く（建物の色の上でも見えるように）
+    ctx.fillStyle = "rgba(255,255,255,0.92)";
+    ctx.beginPath();
+    ctx.arc(size / 2, size / 2, size / 2 - 1, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.font = `${Math.round(size * 0.62)}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(emoji, size / 2, size / 2 + 2);
+    return ctx.getImageData(0, 0, size, size);
+  } catch {
+    return null;
+  }
+}
 const SRC_NATIONAL = "national";
 const SRC_PINS = "hint-pins";
 /** 建物名のラベル（会社の情報がある建物・資料の物件名。public/data/names/l/<地域>.json） */
@@ -189,6 +237,7 @@ const EMPTY_FC = { type: "FeatureCollection", features: [] };
 export function MapView(p: Props) {
   // 指摘や修正で会社・名前を入れた建物、施設にまとめた棟にも色を付けて押せるようにする
   const overrideKeys = useOverrideKeySets();
+  const overrideHeights = useOverrideHeights();
   const facilityKeys = useFacilityKeys();
   // 広い敷地（皇居・公園・病院や学校の敷地など）の中の建物を、その場で1つの施設にまとめる
   const addFacility = useAddFacility();
@@ -415,6 +464,8 @@ export function MapView(p: Props) {
             "text-max-width": 10,
             "text-optional": true,
           },
+          // 駐車場は名前を出さずマークだけ（押すと名前が分かる。2026-12-02 ユーザー指示）
+          filter: ["!", ["any", ["in", "駐車場", ["to-string", ["get", "n"]]], ["in", "パーキング", ["to-string", ["get", "n"]]]]] as never,
           paint: {
             "text-color": ["case", ["==", ["get", "k"], 0], "#2b2f36", "#6b7280"],
             "text-halo-color": "#ffffff",
@@ -423,6 +474,25 @@ export function MapView(p: Props) {
         },
         L_PIN_DOT,
       );
+      // 駐車場（🅿️）と、名前のない工場（🏭）のマーク（2026-12-02 ユーザー指示「紛らわしいのでマークだけ」）。
+      // 街区が見えるくらい近づいたとき（ズーム16以上）だけ出す。マークは押しても建物の押下と同じ（建物のカードが開く）
+      if (map.getSource(SRC_NATIONAL)) {
+        for (const [id, emoji] of BUILDING_MARKS) if (!map.hasImage(id)) { const img = emojiImage(emoji); if (img) map.addImage(id, img, { pixelRatio: 2 }); }
+        map.addLayer({
+          id: L_BUILDING_MARK,
+          type: "symbol",
+          source: SRC_NATIONAL,
+          "source-layer": "building",
+          minzoom: 16,
+          filter: BUILDING_MARK_FILTER as never,
+          layout: {
+            "icon-image": ["case", PARKING_EXPR, "mark-parking", "mark-factory"] as never,
+            "icon-size": ["interpolate", ["linear"], ["zoom"], 16, 0.8, 18, 1.1] as never,
+            "icon-allow-overlap": false,
+            "icon-padding": 2,
+          },
+        });
+      }
       map.on("click", L_PIN_DOT, (e) => {
         const f = e.features?.[0];
         if (!f) return;
@@ -791,6 +861,25 @@ export function MapView(p: Props) {
       appliedMarks.current.set(k, v);
     }
   }, [overrideKeys, facilityKeys, ready]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // 指摘で直した高さ・階数を、地図の立体の高さにも使う（カードに書いた高さと立体の高さをそろえる。2026-12-02）
+  const appliedHeights = useRef(new Map<string, string>());
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !readyRef.current) return;
+    const nat = !!map.getSource(SRC_NATIONAL);
+    const fidByCid = new Map(p.candidates.features.map((f) => [String(f.properties.candidate_id).replace(/^osm:/, ""), f.properties.fid]));
+    for (const [k, r] of overrideHeights) {
+      const sig = `${r.height}|${r.levelsHeight}`;
+      if (appliedHeights.current.get(k) === sig) continue;
+      // oh＝直した高さ（いちばん優先）、ol＝直した階数×3.3m（元の階数の代わり）
+      const state = { oh: r.height ?? 0, ol: r.levelsHeight ?? 0 };
+      if (nat && /^(?:way|relation)\//.test(k)) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: k }, state);
+      const fid = fidByCid.get(k);
+      if (fid !== undefined && r.height !== null) map.setFeatureState({ source: SRC, id: fid }, { oh: r.height });
+      appliedHeights.current.set(k, sig);
+    }
+  }, [overrideHeights, p.candidates, ready]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // 選んだ建物（病院・学校・団地などの施設の棟なら、役割の違う棟を除いた施設全体）を選んだ色にする
   const selFac = useFacility(p.selectedNationalCid ?? null);

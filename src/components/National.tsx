@@ -65,7 +65,8 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
             )}
             <dt>高さ</dt>
             <dd>
-              {ov?.height ? `${ov.height} m` : heightText(b.height, ov?.levels ? null : b.levels, measured)}
+              {/* 地図の立体と同じ順：直した高さ > 実測 > 高さのタグ > 直した階数 > 階数（2026-12-02） */}
+              {ov?.height ? `${ov.height} m` : heightText(b.height, ov?.levels ? Number(String(ov.levels).normalize("NFKC").replace(/階$/, "")) || null : b.levels, measured)}
               {(ov?.levels ?? b.levels) !== null && (ov?.height || ov?.levels || b.height !== null || measured !== null) && `（${ov?.levels ?? b.levels}階）`}
             </dd>
           </dl>
