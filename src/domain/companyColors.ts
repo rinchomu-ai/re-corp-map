@@ -130,6 +130,15 @@ export function sponsorMajor(group: string | null | undefined): MajorCompany | n
 const isReit = (name: string) => name.includes("投資法人");
 
 /**
+ * 会社1社の色（会社を選んだときの地図の色と、会社の列の丸印。2026-12-03 ユーザー指摘「野村不動産系が紫でなくオレンジ」）。
+ * 不動産会社・REIT はグループの色（REIT は名前か何系か）、gc なら大手ゼネコンの色。色を決めた会社でなければ null
+ */
+export function companyMajorColor(name: string, reitGroup?: (name: string) => string | null | undefined, gc = false): string | null {
+  if (gc) return majorGcOf(name)?.color ?? null;
+  return (majorOf(name) ?? (reitGroup && isReit(name) ? sponsorMajor(reitGroup(name)) : null))?.color ?? null;
+}
+
+/**
  * reitGroup：REIT 名からその「何系か」を返す関数（会社名の補足から）。REIT の所有する建物は、REIT 名に会社名がなくても
  * スポンサーの会社の色で塗る（例：日本ビルファンド投資法人 → 三井不動産系 → 三井不動産の色）
  */

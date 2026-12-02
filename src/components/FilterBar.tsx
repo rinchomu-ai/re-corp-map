@@ -1,7 +1,9 @@
 import { useState } from "react";
 import { isReitName, type MapMode } from "../domain/logic";
 import { type Company } from "../domain/types";
-import { useCompanyLabel } from "./CompanyNotes";
+import { useCompanyLabel, useCompanyNoteIndex } from "./CompanyNotes";
+import { companyMajorColor } from "../domain/companyColors";
+import { normalizeCompany } from "../domain/companyNotes";
 import { availableGroups, isGroupOn, toggleGroup } from "../domain/roleGroups";
 import { href } from "../router";
 import { ESTATE_MIN_BUILDINGS_UNVERIFIED, isEstateCompany } from "../domain/estateCompany";
@@ -61,6 +63,9 @@ export function FilterBar({
 }: Props) {
   const [tabState, setTab] = useState<Tab>("estate");
   const label = useCompanyLabel();
+  // 丸印の色：地図と同じ会社の色（REIT はスポンサーの色。2026-12-03）
+  const noteIdx = useCompanyNoteIndex();
+  const reitGroup = (name: string) => noteIdx?.get(normalizeCompany(name))?.group;
   const reitIds = new Set(companies.filter((c) => isReitName(c.name)).map((c) => c.company_id));
   const tab: Tab =
     mode.kind === "gc"
@@ -184,7 +189,7 @@ export function FilterBar({
             aria-pressed={selectedId === c.company_id}
             onClick={() => pick(c)}
           >
-            <span className="chip__dot" style={{ background: c.display_color?.value ?? "#9aa3ae" }} aria-hidden="true" />
+            <span className="chip__dot" style={{ background: companyMajorColor(c.name, reitGroup, tab === "gc") ?? c.display_color?.value ?? (c.is_unverified ? "#ff8a00" : "#9aa3ae") }} aria-hidden="true" />
             {c.name}
             {label(c.name) !== c.name && <span className="chip__note">{label(c.name).slice(c.name.length)}</span>}
             <span className="chip__count">{counts.get(c.company_id)}</span>

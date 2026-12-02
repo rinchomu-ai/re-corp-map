@@ -261,9 +261,6 @@ button {
 .chip--unverified {
   border: 1px dashed #e0a243;
 }
-.chip--unverified .chip__dot {
-  background: #ff8a00 !important;
-}
 .tag-unverified {
   display: inline-block;
   margin-left: 6px;
