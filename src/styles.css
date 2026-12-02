@@ -1871,3 +1871,24 @@ a.iconbtn {
   margin: 6px 0;
   font-weight: 600;
 }
+
+/* 会社のタブ：スマホの幅で5つ並ぶとはみ出すので横に送れるように。REIT一覧のボタンは枠付きで目立たせる（2026-12-02） */
+.tabs {
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.tabs::-webkit-scrollbar {
+  display: none;
+}
+.tab {
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+.tab--link {
+  color: #1d2b53;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: inset 0 0 0 1.5px #1d2b53;
+  margin-left: 4px;
+}

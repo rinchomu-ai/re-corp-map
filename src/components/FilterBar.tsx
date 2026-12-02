@@ -166,6 +166,10 @@ export function FilterBar({
             <span className="chip__count">{n}</span>
           </button>
         ))}
+        {/* REITの一覧（名前と何系か）。タブの並びの右端にいつも出す（2026-12-02 ユーザー指示「場所が分かりにくい」） */}
+        <a className="tab tab--link" href={href.reits()}>
+          REIT一覧
+        </a>
       </div>
 
       <div className="chips" role="toolbar" aria-label={tab === "all" ? "会社で絞り込む" : tab === "estate" ? "不動産会社で絞り込む" : tab === "reit" ? "REITで絞り込む" : "ゼネコンで絞り込む"}>
@@ -187,11 +191,6 @@ export function FilterBar({
           </button>
         ))}
         {list.length === 0 && <span className="chips__empty">この種類の企業データはまだありません</span>}
-        {tab === "reit" && (
-          <a className="chip chip--all" href={href.reits()}>
-            REITの一覧（何系か）→
-          </a>
-        )}
       </div>
 
       {mode.kind === "company" && (

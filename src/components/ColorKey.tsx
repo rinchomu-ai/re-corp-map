@@ -179,6 +179,7 @@ export function ColorKey({ mode, colorByGc, hintsActive }: { mode: MapMode["kind
             <p className="colorkey__links">
               <a href={href.about()}>データ・出典について</a>
               <a href={href.trivia()}>豆知識の一覧</a>
+              <a href={href.reits()}>REITの一覧（何系か）</a>
             </p>
           )}
         </div>
