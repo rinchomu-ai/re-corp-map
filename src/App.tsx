@@ -60,6 +60,8 @@ export default function App() {
   const [mapMode, setMapMode] = useState<MapMode>({ kind: "normal" });
   const [selected, setSelected] = useState<{ fid: number; nearby: number[] } | null>(null);
   const [fly, setFly] = useState<FlyRequest | null>(null);
+  /** 上の「現在地」ボタン（押した時刻）。断られていれば許可を聞き、いいえなら東京駅周辺（2026-12-03 ユーザー指示） */
+  const [locateReq, setLocateReq] = useState(0);
   // 会社の種類のタブ（ゼネコンタブでは、建物を施工会社の色で塗る）
   const [filterTab, setFilterTab] = useState<FilterTab>("estate");
   const colorByGc = filterTab === "gc";
@@ -433,6 +435,7 @@ export default function App() {
           hidePoiLabels={isDemo}
           autoLocate
           fly={fly}
+          locateReq={locateReq}
           extraAttribution={`建物形状: © OpenStreetMap contributors (ODbL) | ${PLATEAU_ATTRIBUTION}`}
           onSelect={selectFid}
           onReady={() => setMapReady(true)}
@@ -499,9 +502,9 @@ export default function App() {
           )}
           <button
             className="iconbtn"
-            aria-label="東京駅周辺に戻る"
-            title="東京駅周辺に戻る"
-            onClick={() => setFly({ lng: INITIAL_VIEW.center[0], lat: INITIAL_VIEW.center[1], zoom: INITIAL_VIEW.zoom, key: Date.now() })}
+            aria-label="現在地へ移動"
+            title="現在地へ（使えないときは東京駅周辺）"
+            onClick={() => setLocateReq(Date.now())}
           >
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
               <path fill="currentColor" d="M21 3 3 10.5l7.2 2.3L12.5 20z" />

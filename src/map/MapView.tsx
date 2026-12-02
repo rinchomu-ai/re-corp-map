@@ -147,6 +147,8 @@ interface Props {
   pins: Pin[];
   hidePoiLabels: boolean;
   fly: FlyRequest | null;
+  /** 画面上の「現在地」ボタンが押された（押した時刻）。地図の現在地ボタンと同じ動き（断られていれば許可を聞き、いいえなら東京駅） */
+  locateReq?: number;
   extraAttribution: string;
   onSelect: (fid: number | null, nearby: number[]) => void;
   onReady?: () => void;
@@ -302,7 +304,7 @@ export function MapView(p: Props) {
     });
     if (import.meta.env.DEV) (window as unknown as { __map: MLMap }).__map = map;
     // 右下：現在地（青い丸）・3D/2D 切り替え・ズーム・方位（北に戻す）。どれも何度でも押せる
-    const locate = new LocateControl((msg) => latest.current.onNotice?.(msg));
+    const locate = new LocateControl((msg) => latest.current.onNotice?.(msg), { lng: INITIAL_VIEW.center[0], lat: INITIAL_VIEW.center[1], zoom: INITIAL_VIEW.zoom });
     locateRef.current = locate;
     map.addControl(locate, "bottom-right");
     map.addControl(new PitchToggleControl(), "bottom-right");
@@ -947,6 +949,9 @@ export function MapView(p: Props) {
     if (!p.fly || !mapRef.current) return;
     mapRef.current.flyTo({ center: [p.fly.lng, p.fly.lat], zoom: p.fly.zoom ?? 17, essential: true }); // 傾き（3D/2D）は今のまま
   }, [p.fly]);
+  useEffect(() => {
+    if (p.locateReq) locateRef.current?.locate();
+  }, [p.locateReq]);
 
   return <div ref={ref} className="map" role="application" aria-label="3D建物マップ" />;
 }

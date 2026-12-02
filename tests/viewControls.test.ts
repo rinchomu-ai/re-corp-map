@@ -44,7 +44,7 @@ describe("現在地ボタン", () => {
     vi.spyOn(LocateControl.prototype, "showDot").mockImplementation(() => undefined);
     const map = { flyTo: vi.fn(), getZoom: () => 12, on: vi.fn(), off: vi.fn() };
     const onError = vi.fn();
-    const ctrl = new LocateControl(onError);
+    const ctrl = new LocateControl(onError, { lng: 139.767, lat: 35.681, zoom: 15 });
     const container = ctrl.onAdd(map as never);
     const btn = container.querySelector("button")!;
     return { ctrl, map, btn, geo, pending, onError, watch: (p: unknown) => watchCb?.(p) };
@@ -61,14 +61,29 @@ describe("現在地ボタン", () => {
     expect(t.map.flyTo).toHaveBeenCalledWith(expect.objectContaining({ center: [139.7, 35.6] }));
   });
 
-  it("起動時の自動取得だけなら、断られても案内を出さない。押していれば案内する", () => {
+  it("起動時の自動取得だけなら、断られても何も出さない。押したときは「許可しますか」を出し、はいで取り直す（また断られたら設定の案内）", () => {
     const a = setup();
+    const ask = vi.spyOn(window, "confirm").mockReturnValue(true);
     a.ctrl.locate({ silent: true });
     a.pending[0].ng({ code: 1 });
+    expect(ask).not.toHaveBeenCalled();
     expect(a.onError).not.toHaveBeenCalled();
     a.btn.click();
     a.pending[1].ng({ code: 1 });
+    expect(ask).toHaveBeenCalledTimes(1);
+    expect(a.geo.getCurrentPosition).toHaveBeenCalledTimes(3); // はい → もう一度たずねる
+    a.pending[2].ng({ code: 1 });
+    expect(ask).toHaveBeenCalledTimes(1); // 2回は聞かない
     expect(a.onError).toHaveBeenCalledWith(expect.stringMatching(/許可されていません/));
+  });
+
+  it("断られているときに「許可しますか」でキャンセルを選んだら、東京駅周辺へ移動する", () => {
+    const t = setup();
+    vi.spyOn(window, "confirm").mockReturnValue(false);
+    t.btn.click();
+    t.pending[0].ng({ code: 1 });
+    expect(t.map.flyTo).toHaveBeenCalledWith(expect.objectContaining({ center: [139.767, 35.681], zoom: 15 }));
+    expect(t.onError).not.toHaveBeenCalled();
   });
 
   it("追跡中は、押したら取り直しを待たずに最新の位置へすぐ移動する", () => {
@@ -104,7 +119,7 @@ describe("iPhone の方位センサーの許可", () => {
     });
     (window.DeviceOrientationEvent as unknown as { requestPermission: unknown }).requestPermission = req;
     const onError = vi.fn();
-    const ctrl = new LocateControl(onError);
+    const ctrl = new LocateControl(onError, { lng: 139.767, lat: 35.681, zoom: 15 });
     const map = { flyTo: vi.fn(), getZoom: () => 12, on: vi.fn(), off: vi.fn() };
     const btn = ctrl.onAdd(map as never).querySelector("button")!;
     return { btn, order, req, onError };

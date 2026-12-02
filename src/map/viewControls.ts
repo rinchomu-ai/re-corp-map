@@ -123,7 +123,28 @@ export class LocateControl implements maplibregl.IControl {
   private last: { lng: number; lat: number; at: number } | null = null;
   /** 取得中（起動時の自動取得など）にボタンが押された。結果が来たら必ず移動・案内する */
   private manualPending = false;
-  constructor(private onError: (msg: string) => void) {}
+  /**
+   * fallback：現在地を断られたまま「いいえ」を選んだときに移る場所（東京駅周辺）
+   * 2026-12-03 ユーザー指示「許可しないを押した後でも、現在地ボタンで再度許可しますかと出し、いいえなら東京駅を出す」
+   */
+  constructor(
+    private onError: (msg: string) => void,
+    private fallback?: { lng: number; lat: number; zoom: number },
+  ) {}
+
+  /** 位置情報を断られているとき（ボタンで押したときだけ）：もう一度許可するかを聞く。いいえなら東京駅へ */
+  private askAgain() {
+    const yes = window.confirm("現在地の利用が許可されていません。許可しますか？\n（「キャンセル」を押すと東京駅周辺を表示します）");
+    if (!yes) {
+      if (this.fallback && this.map) this.map.flyTo({ center: [this.fallback.lng, this.fallback.lat], zoom: this.fallback.zoom, essential: true });
+      return;
+    }
+    // もう一度たずねる。ブラウザが「拒否」を覚えていると確認は出ずにすぐ失敗するので、そのときは設定の案内を出す
+    this.retried = true;
+    this.locate();
+  }
+  /** 「許可しますか」で「はい」を選んで取り直し中 */
+  private retried = false;
 
   /** 現在地の青い丸を出す（起動時に許可されたときにも使う） */
   showDot(lng: number, lat: number) {
@@ -306,6 +327,7 @@ export class LocateControl implements maplibregl.IControl {
     navigator.geolocation.getCurrentPosition(
       (pos) => {
         const manual = done();
+        this.retried = false;
         const { longitude: lng, latitude: lat } = pos.coords;
         this.onPosition(pos);
         this.startWatch();
@@ -314,7 +336,11 @@ export class LocateControl implements maplibregl.IControl {
       },
       (err) => {
         const manual = done();
-        if (manual) this.onError(geolocationErrorMessage(err?.code));
+        const retried = this.retried;
+        this.retried = false;
+        if (!manual) return;
+        if (err?.code === 1 && !retried) return this.askAgain();
+        this.onError(geolocationErrorMessage(err?.code));
       },
       { enableHighAccuracy: true, timeout: 15000, maximumAge: 30000 },
     );
