@@ -1900,13 +1900,13 @@ a.iconbtn {
 }
 .reit-list__scroll {
   display: block;
-  max-width: 11em;
+  max-width: 14em;
   overflow-x: auto;
   white-space: nowrap;
   scrollbar-width: thin;
 }
 .reit-list td:nth-child(2) .reit-list__scroll {
-  max-width: 9em;
+  max-width: 7em;
 }
 .reit-list__name {
   border: 0;

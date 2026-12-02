@@ -15,7 +15,9 @@ import { NationalCard, NationalDetailPage } from "./components/National";
 import { HINTS_INDEX_URL, useHintIndex } from "./components/Hints";
 import { hintCompaniesAsCompanies, hintCounts, hintMatches, isHintCompanyId, pinLabel } from "./domain/hints";
 import { generalContractorBuildings } from "./domain/logic";
-import { buildingCompanyColor, buildingGcColor } from "./domain/companyColors";
+import { buildingCompanyColor, buildingGcColor, buildingReitColor } from "./domain/companyColors";
+import { useCompanyNoteIndex } from "./components/CompanyNotes";
+import { normalizeCompany } from "./domain/companyNotes";
 import { isGeneralContractorCompany } from "./domain/roleGroups";
 import { SearchBox } from "./components/SearchBox";
 import { FilterBar, type FilterTab } from "./components/FilterBar";
@@ -206,15 +208,28 @@ export default function App() {
     return new Set(ordered.slice(0, FREE_FILTER_LIMIT));
   }, [hintMatched, quota.unlimited, seenCid, listRowsBase, filterCenter]);
   // 建物全体を会社の色で塗る（通常表示のときだけ。フィルター中は該当の強調を優先）
+  // REIT の「何系か」（会社名の補足）。REIT の建物をスポンサーの会社の色で塗るのに使う（2026-12-02 ユーザー指示）
+  const noteIdx = useCompanyNoteIndex();
+  const reitGroup = useCallback((name: string) => noteIdx?.get(normalizeCompany(name))?.group, [noteIdx]);
   const companyColorByCid = useMemo(() => {
     const m = new Map<string, string>();
-    if (!hintsActive || mapMode.kind !== "normal") return m;
+    if (!hintsActive) return m;
+    // REIT タブでは、該当する REIT の建物を、スポンサー（何系か）の不動産会社と同じ色で塗る
+    if (mapMode.kind === "reit") {
+      for (const [cid, b] of hintIndex.byCid) {
+        if (hintMatched && !hintMatched.has(cid)) continue;
+        const c = buildingReitColor(b, reitGroup);
+        if (c) m.set(cid, c.color);
+      }
+      return m;
+    }
+    if (mapMode.kind !== "normal") return m;
     for (const [cid, b] of hintIndex.byCid) {
-      const c = colorByGc ? buildingGcColor(b) : buildingCompanyColor(b);
+      const c = colorByGc ? buildingGcColor(b) : buildingCompanyColor(b, reitGroup);
       if (c) m.set(cid, c.color);
     }
     return m;
-  }, [hintsActive, hintIndex, mapMode.kind, colorByGc]);
+  }, [hintsActive, hintIndex, mapMode.kind, colorByGc, reitGroup, hintMatched]);
   // 企業情報（参考情報）がある建物。通常表示のときだけ「情報あり」の色で塗る
   const infoCids = useMemo(() => (hintsActive && mapMode.kind === "normal" ? new Set(hintIndex.byCid.keys()) : null), [hintsActive, hintIndex, mapMode.kind]);
   const hintPins = useMemo(() => {

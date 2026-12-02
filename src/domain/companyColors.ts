@@ -108,7 +108,27 @@ const TENANT_LIKE_OPERATORS = 5;
 /** テナントとして入っているだけのことが多い、公共系の色 */
 const PUBLIC_KEYS = new Set(["gov", "zaidan"]);
 
-export function buildingCompanyColor(b: HintBuilding): { color: string; company: string; major: MajorCompany | null } | null {
+/**
+ * REIT の「何系か」（例：「三井不動産系」「三井不動産・伊藤忠商事系」）から、色を決めた会社を探す（2026-12-02 ユーザー指示
+ * 「REITでも不動産会社と同じ色で」）。最初に見つかった会社の色。見つからなければ null
+ */
+export function sponsorMajor(group: string | null | undefined): MajorCompany | null {
+  if (!group) return null;
+  for (const part of group.split(/[・、]/)) {
+    const m = majorOf(part.replace(/[（(].*$/, "").replace(/系.*$/, "").trim());
+    if (m) return m;
+  }
+  return null;
+}
+
+/** 名前が投資法人（REIT）か */
+const isReit = (name: string) => name.includes("投資法人");
+
+/**
+ * reitGroup：REIT 名からその「何系か」を返す関数（会社名の補足から）。REIT の所有する建物は、REIT 名に会社名がなくても
+ * スポンサーの会社の色で塗る（例：日本ビルファンド投資法人 → 三井不動産系 → 三井不動産の色）
+ */
+export function buildingCompanyColor(b: HintBuilding, reitGroup?: (name: string) => string | null | undefined): { color: string; company: string; major: MajorCompany | null } | null {
   // 公共施設の「設置者」（role=other）は所有者の次に見る（所有者とは別の関係として持つ）
   for (const role of ["owner", "establisher", "developer", "operator"] as const) {
     const items = b.items.filter((i) => (role === "establisher" ? i.role === "other" && i.role_label === "設置者" : i.role === role));
@@ -116,10 +136,20 @@ export function buildingCompanyColor(b: HintBuilding): { color: string; company:
     // （例：GINZA SIX の観世会、ゲートシティ大崎の区の施設。2026-11-24 ユーザー指摘）
     const tenantLike = role === "operator" && items.length >= TENANT_LIKE_OPERATORS;
     const major = items
-      .map((i) => majorOf(i.company))
+      .map((i) => majorOf(i.company) ?? (reitGroup && isReit(i.company) ? sponsorMajor(reitGroup(i.company)) : null))
       .find((m) => m && !(tenantLike && PUBLIC_KEYS.has(m.key)));
     if (major) return { color: major.color, company: major.name, major };
   }
   const any = b.items.find((i) => (ROLE_ORDER as readonly string[]).includes(i.role) || (i.role === "other" && i.role_label === "設置者"));
   return any ? { color: OTHER_COMPANY_COLOR, company: any.company, major: null } : null;
+}
+
+/** REIT タブでの建物の色：所有している REIT のスポンサー（何系か）の会社の色。大手の色がなければピンク、REIT の所有がなければ null */
+export function buildingReitColor(b: HintBuilding, reitGroup: (name: string) => string | null | undefined): { color: string; company: string; major: MajorCompany | null } | null {
+  const owners = b.items.filter((i) => i.role === "owner" && isReit(i.company));
+  for (const o of owners) {
+    const major = majorOf(o.company) ?? sponsorMajor(reitGroup(o.company));
+    if (major) return { color: major.color, company: major.name, major };
+  }
+  return owners.length ? { color: OTHER_COMPANY_COLOR, company: owners[0].company, major: null } : null;
 }
