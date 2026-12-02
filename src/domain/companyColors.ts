@@ -83,7 +83,7 @@ export const MAJOR_GCS: MajorCompany[] = [
   { key: "takenaka", name: "竹中工務店", match: /^竹中工務店/, color: "#861c3c" },
   { key: "haseko", name: "長谷工コーポレーション", match: /^長谷工コーポレーション/, color: "#7b3fbf" },
   { key: "toda", name: "戸田建設", match: /^戸田建設/, color: "#1bb8ce" },
-  { key: "smcon", name: "三井住友建設", match: /^三井住友建設/, color: "#8b5a2b" },
+  { key: "smcon", name: "アルソシア建設（旧：三井住友建設）", match: /^(三井住友建設|アルソシア建設)/, color: "#8b5a2b" },
   { key: "maeda", name: "前田建設工業", match: /^前田建設工業/, color: "#f2b800" },
 ];
 

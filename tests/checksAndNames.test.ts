@@ -64,3 +64,12 @@ describe("会社をまとめる表（2026-11-30 利用者がまとめた一覧�
     expect(canonicalCompany("野村不動産マスターファンド投資法人")).toBe("野村不動産マスターファンド投資法人");
   });
 });
+
+describe("社名変更（三井住友建設 → アルソシア建設）", () => {
+  it("どちらの書き方も「アルソシア建設（旧：三井住友建設）」にそろえる。JV名はそのまま", async () => {
+    const { canonicalCompany } = await import("../src/domain/companyName");
+    for (const n of ["三井住友建設", "三井住友建設株式会社", "アルソシア建設", "アルソシア建設（旧：三井住友建設）", "アルソシア建設(旧:三井住友建設)"])
+      expect(canonicalCompany(n)).toBe("アルソシア建設（旧：三井住友建設）");
+    expect(canonicalCompany("三井住友建設・大林組JV")).toBe("三井住友建設・大林組JV");
+  });
+});
