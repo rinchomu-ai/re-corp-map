@@ -171,6 +171,8 @@ export async function onRequestGet({ request, env }: Ctx) {
 
 export async function onRequestPost({ request, env }: Ctx) {
   const body = (await request.json().catch(() => ({}))) as { id?: number; action?: string; changes?: Change[]; note?: string; building_id?: string };
+  // 古い版の画面（2026-12-03 より前）は「submit」で送ってくる。何も保存せず、再読み込みを頼む
+  if (body.action === "submit") return json({ error: "画面が古い版です。ページを再読み込みしてから、もう一度送ってください（この指摘はまだ保存されていません）" }, 409);
   // 確実の項目のすぐ反映は、管理者と、管理者が付けた会員だけ（2026-12-03 ユーザー指示）
   if (body.action === "apply_sure") {
     const t = await trustedReporter(request, env);

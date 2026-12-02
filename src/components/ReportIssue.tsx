@@ -238,6 +238,8 @@ export function ReportIssue({
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [err, setErr] = useState<string | null>(null);
   const [isAdmin, setIsAdmin] = useState(false);
+  /** 管理者アカウント（「確実」を最初からオンにする。2026-12-03 ユーザー指示） */
+  const [isOwner, setIsOwner] = useState(false);
   const [appliedNow, setAppliedNow] = useState(0);
 
   // 管理者かどうか（開いたときに一度だけサーバーに聞く。画面側では判定しない）
@@ -250,7 +252,10 @@ export function ReportIssue({
       // 管理者か、管理者が許可したアカウントか（サーバーが判定する）
       const r = await fetch("/api/reporter", { headers: { authorization: `Bearer ${token}` } }).catch(() => null);
       const d = r?.ok ? await r.json().catch(() => null) : null;
-      if (alive) setIsAdmin(!!d?.trusted);
+      if (alive) {
+        setIsAdmin(!!d?.trusted);
+        setIsOwner(!!d?.admin);
+      }
     })();
     return () => {
       alive = false;
@@ -387,7 +392,7 @@ export function ReportIssue({
     setPicked((p) => {
       const n = { ...p };
       if (n[f.id]) delete n[f.id];
-      else n[f.id] = { after: "", remove: false, floors: "", from: "", to: "" };
+      else n[f.id] = { after: "", remove: false, floors: "", from: "", to: "", sure: isOwner };
       return n;
     });
   const setPick = (id: string, patch: Partial<Pick>) => setPicked((x) => ({ ...x, [id]: { ...x[id], ...patch } }));
@@ -521,7 +526,7 @@ export function ReportIssue({
                       </div>
                     );
                   })}
-                  <button type="button" className="btn" onClick={() => setAdds((x) => [...x, { kind: addKinds[0][0], value: "", floors: "", from: "", to: "" }])}>
+                  <button type="button" className="btn" onClick={() => setAdds((x) => [...x, { kind: addKinds[0][0], value: "", floors: "", from: "", to: "", sure: isOwner }])}>
                     ＋ 新しい情報を足す
                   </button>
 
