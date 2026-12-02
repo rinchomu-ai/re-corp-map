@@ -4,10 +4,11 @@
  *   POST /api/admin-member               操作。body = { id, action, until?, note?, cancel_subscription? }
  *     action: "ban"（利用停止＝ログインできなくする） / "unban"（停止を解く）
  *             "grant"（有料プランを無料で付ける。until = 期限の日付 YYYY-MM-DD、なしは期限なし） / "revoke"（無料付与を外す）
+ *             "trust"（指摘を「確実＝確認なしですぐ反映」で送れるようにする） / "untrust"（外す）。trusted_reporters 表
  *             "delete"（会員登録を削除。続いている Stripe の契約があるときは cancel_subscription: true が要る。先に解約してから消す）
  * 自分自身の利用停止・削除はできない
  */
-import { json, LIVE_STATUSES, requireAdmin, sbHeaders, stripe, type Ctx, type Env } from "./_lib";
+import { isAdminEmail, json, LIVE_STATUSES, requireAdmin, sbHeaders, stripe, type Ctx, type Env } from "./_lib";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
@@ -32,11 +33,13 @@ export async function onRequestGet({ request, env }: Ctx) {
   const id = new URL(request.url).searchParams.get("id") ?? "";
   if (!UUID.test(id)) return json({ error: "会員IDが正しくありません" }, 400);
   try {
-    const [user, sub, grants, views] = await Promise.all([
+    const [user, sub, grants, views, trusted] = await Promise.all([
       sb(env, `/auth/v1/admin/users/${id}`),
       subscriptionRow(env, id),
       (sb(env, `/rest/v1/plan_grants?user_id=eq.${id}&select=until,note,created_at`) as Promise<any[]>).catch(() => []),
       sb(env, `/rest/v1/building_views?user_id=eq.${id}&select=month,building_key,viewed_at&order=viewed_at.desc&limit=500`) as Promise<any[]>,
+      // 指摘を「確実」で送れるか（trusted_reporters 表。まだ表がなければ null）
+      (sb(env, `/rest/v1/trusted_reporters?user_id=eq.${id}&select=created_at,note`) as Promise<any[]>).then((r) => r[0] ?? false).catch(() => null),
     ]);
     // Stripe の契約履歴（顧客IDがあるときだけ）
     let history: any[] = [];
@@ -61,6 +64,8 @@ export async function onRequestGet({ request, env }: Ctx) {
       history,
       grant: grants[0] ?? null,
       views,
+      trusted_reporter: trusted,
+      is_admin: isAdminEmail(env, user?.email),
       is_self: id === admin.id,
     });
   } catch (e) {
@@ -96,6 +101,17 @@ export async function onRequestPost({ request, env }: Ctx) {
       }
       case "revoke":
         await sb(env, `/rest/v1/plan_grants?user_id=eq.${id}`, { method: "DELETE" });
+        return json({ ok: true });
+      // 指摘を「確実（確認なしですぐ反映）」で送れるようにする／外す（2026-12-03）
+      case "trust":
+        await sb(env, `/rest/v1/trusted_reporters?on_conflict=user_id`, {
+          method: "POST",
+          headers: { prefer: "resolution=merge-duplicates" },
+          body: JSON.stringify({ user_id: id, granted_by: admin.email, note: (body.note ?? "").slice(0, 200) || null }),
+        });
+        return json({ ok: true });
+      case "untrust":
+        await sb(env, `/rest/v1/trusted_reporters?user_id=eq.${id}`, { method: "DELETE" });
         return json({ ok: true });
       case "delete": {
         const sub = await subscriptionRow(env, id);

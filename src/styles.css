@@ -1987,3 +1987,10 @@ a.iconbtn {
     font-size: 15px;
   }
 }
+
+/* 管理ページの指摘：送った人が「自信あり」にした項目の印（2026-12-03） */
+.badge--confident {
+  margin-left: 6px;
+  background: #e7f5ea;
+  color: #1f6b33;
+}

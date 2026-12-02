@@ -20,6 +20,9 @@ interface Change {
   include?: boolean;
   /** 管理者が「確実」にして、送信と同時に反映した項目 */
   sure_applied?: boolean;
+  /** 送った人が「自信あり」にした項目（優先して確認する。2026-12-03） */
+  confident?: boolean;
+  sure?: boolean;
 }
 interface Report {
   id: number;
@@ -132,7 +135,10 @@ function ReportCard({ r, onDone }: { r: Report; onDone: () => void }) {
                       />
                     )}
                   </td>
-                  <td>{FIELD_LABEL(c)}</td>
+                  <td>
+                    {FIELD_LABEL(c)}
+                    {c.confident && <span className="badge badge--status badge--confident">自信あり</span>}
+                  </td>
                   <td>{ACTION_LABEL[c.action]}</td>
                   <td className="report__change-before">{c.before ?? "—"}</td>
                   <td>
@@ -234,7 +240,10 @@ export function ReportsPanel({ onChanged }: { onChanged?: () => void } = {}) {
     void api(`/api/admin-reports?status=${status}`).then((r) => {
       if (!alive) return;
       if (r.ok) {
-        setReports(r.data.reports as Report[]);
+        // 「自信あり」「確実」の項目がある指摘を先に（それ以外の順はそのまま。2026-12-03 ユーザー指示）
+        const list = r.data.reports as Report[];
+        const prio = (x: Report) => Number((x.changes ?? []).some((c) => c.confident || c.sure));
+        setReports([...list].sort((a, b) => prio(b) - prio(a)));
         setReward(r.data.reward_count ?? 5);
       } else setErr(r.data?.error ?? "読み込めませんでした");
     });

@@ -6,13 +6,14 @@
  *                       全部をそのまま反映したら applied、外した・書き換えた項目があれば partial
  *             "hold"    保留（あとで見る）
  *             "discard" 破棄
- *             "submit"  管理者が地図から送る指摘（body = { action, report }）。sure の付いた項目（確実・確認なしで反映）は
- *                       受け付けと同時に上書きの表に書き、sure_applied を付ける。全部の項目が確実なら applied、ほかは新着のまま
+ *             "apply_sure" 管理者が地図から送った指摘（画面が先に利用者の権限で保存したもの）の、sure の付いた項目
+ *                       （確実・確認なしで反映）を上書きの表に書き、sure_applied を付ける。body = { action, building_id, changes }。
+ *                       全部の項目が確実なら applied、ほかは新着のまま
  *                       （2026-12-02 ユーザー指示「この指摘は絶対正しいから見なくても大丈夫」のチェック）
  * 採用（applied・partial）になった指摘が、送った月に REWARD_COUNT 件に届いた会員には、翌月の有料プランを無料で付ける（plan_grants）
  */
 import { normalizePeriod } from "../../src/domain/period";
-import { json, requireAdmin, sbHeaders, stripe, type Ctx, type Env } from "./_lib";
+import { json, requireAdmin, sbHeaders, stripe, trustedReporter, type Ctx, type Env } from "./_lib";
 
 /** この数だけ採用されたら翌月無料 */
 export const REWARD_COUNT = 5;
@@ -107,41 +108,40 @@ export function splitSure(buildingKey: string, reportId: number, changes: Change
   return { rows, marked, allDone };
 }
 
-/** 管理者が地図から送る指摘：受け付けて、確実の項目をその場で反映する */
-async function submitSure(env: Env, userId: string, report: Record<string, unknown>) {
-  const changes = (Array.isArray(report.changes) ? report.changes : []) as Change[];
-  const buildingId = clip(report.building_id);
-  if (!buildingId) return json({ error: "建物が分かりません" }, 400);
+/** 送った項目を比べるための形（確実の印と、反映済みの印は比べない） */
+const sig = (cs: Change[]) => JSON.stringify(cs.map((c) => [c.field, c.role ?? null, c.action, c.before ?? null, c.after ?? null, c.valid_from ?? null, c.valid_to ?? null]));
+
+/**
+ * 管理者が地図から送った指摘のうち、「確実」の項目をすぐ反映する（2026-12-03 作り直し）。
+ * 指摘そのものは画面が利用者の権限で先に保存する（ここでは書き足さない。service_role に追加の権限がないため）。
+ * ここでは、その管理者が10分以内に同じ建物へ送った「新着」の指摘のうち、送った項目が同じものを1件だけ探し、
+ * その指摘だけを更新する（ほかの指摘は読むだけで、書き換えも削除もしない）
+ */
+async function applySureToLatest(env: Env, userId: string, body: { building_id?: unknown; changes?: unknown }) {
+  const buildingId = clip(body.building_id);
+  const changes = (Array.isArray(body.changes) ? body.changes : []) as Change[];
+  if (!buildingId || !changes.some((c) => c.sure)) return json({ error: "確実の項目がありません" }, 400);
   try {
-    const inserted = (await sb(env, `/rest/v1/building_reports`, {
-      method: "POST",
-      headers: { prefer: "return=representation" },
-      body: JSON.stringify({
-        building_id: buildingId,
-        building_name: clip(report.building_name),
-        kind: "edit",
-        changes,
-        message: clip(report.message, 2000),
-        source_url: clip(report.source_url, 500),
-        visitor_id: clip(report.visitor_id, 100),
-        user_id: userId,
-      }),
-    })) as any[];
-    const id = Number(inserted?.[0]?.id);
-    if (!Number.isInteger(id)) return json({ error: "指摘を保存できませんでした" }, 502);
-    const { rows, marked, allDone } = splitSure(buildingId, id, changes);
+    const since = new Date(Date.now() - 10 * 60_000).toISOString();
+    const list = (await sb(
+      env,
+      `/rest/v1/building_reports?select=id,changes,status,created_at&user_id=eq.${encodeURIComponent(userId)}&building_id=eq.${encodeURIComponent(buildingId)}&status=eq.new&created_at=gte.${encodeURIComponent(since)}&order=created_at.desc&limit=5`,
+    )) as { id: number; changes: Change[] | null }[];
+    const want = sig(changes);
+    const report = list.find((r) => Array.isArray(r.changes) && sig(r.changes) === want && !r.changes.some((c) => c.sure_applied));
+    if (!report) return json({ error: "保存した指摘が見つかりませんでした（指摘は保存されています。管理ページで反映してください）" }, 404);
+    const { rows, marked, allDone } = splitSure(buildingId, report.id, report.changes!);
     if (rows.length) await sb(env, `/rest/v1/building_overrides`, { method: "POST", body: JSON.stringify(rows) });
-    // 全部の項目が確実なら、詳細が書いてあっても見なくてよいものとして反映済みにする
-    const done = allDone;
-    await sb(env, `/rest/v1/building_reports?id=eq.${id}`, {
+    // 全部の項目が確実なら、詳細が書いてあっても見なくてよいものとして反映済みにする。更新するのはこの指摘だけ
+    await sb(env, `/rest/v1/building_reports?id=eq.${report.id}&status=eq.new`, {
       method: "PATCH",
       body: JSON.stringify({
         changes: marked,
-        ...(done ? { status: "applied", reviewed_at: new Date().toISOString() } : {}),
+        ...(allDone ? { status: "applied", reviewed_at: new Date().toISOString() } : {}),
         admin_note: rows.length ? `確実の${rows.length}項目は送信と同時に反映` : null,
       }),
     });
-    return json({ ok: true, id, applied: rows.length, status: done ? "applied" : "new" });
+    return json({ ok: true, id: report.id, applied: rows.length, status: allDone ? "applied" : "new" });
   } catch (e) {
     return json({ error: String((e as Error).message) }, 502);
   }
@@ -170,10 +170,15 @@ export async function onRequestGet({ request, env }: Ctx) {
 }
 
 export async function onRequestPost({ request, env }: Ctx) {
+  const body = (await request.json().catch(() => ({}))) as { id?: number; action?: string; changes?: Change[]; note?: string; building_id?: string };
+  // 確実の項目のすぐ反映は、管理者と、管理者が付けた会員だけ（2026-12-03 ユーザー指示）
+  if (body.action === "apply_sure") {
+    const t = await trustedReporter(request, env);
+    if (!t) return json({ error: "確実で送れるのは、管理者と管理者が許可したアカウントだけです" }, 403);
+    return applySureToLatest(env, t.id, body as { building_id?: unknown; changes?: unknown });
+  }
   const admin = await requireAdmin(request, env);
   if (admin instanceof Response) return admin;
-  const body = (await request.json().catch(() => ({}))) as { id?: number; action?: string; changes?: Change[]; note?: string; report?: Record<string, unknown> };
-  if (body.action === "submit") return submitSure(env, admin.id, body.report ?? {});
   const id = Number(body.id);
   if (!Number.isInteger(id) || id <= 0) return json({ error: "指摘の番号が正しくありません" }, 400);
   try {

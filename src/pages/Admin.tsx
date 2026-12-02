@@ -46,6 +46,9 @@ interface Member {
   grant: { until: string | null; note: string | null; created_at: string } | null;
   views: { month: string; building_key: string; viewed_at: string }[];
   is_self: boolean;
+  /** 指摘を「確実」で送れるか（false=なし、null=表がまだない） */
+  trusted_reporter?: { created_at: string; note: string | null } | false | null;
+  is_admin?: boolean;
 }
 
 /** 管理用の API を呼ぶ（ログイン中の利用者のトークン付き） */
@@ -222,6 +225,16 @@ function MemberPanel({ id, onClose, onChanged }: { id: string; onClose: () => vo
             </dd>
             <dt>無料付与</dt>
             <dd>{m.grant ? `${m.grant.until ? `${m.grant.until}まで` : "期限なし"}${m.grant.note ? `・${m.grant.note}` : ""}` : "なし"}</dd>
+            <dt>確実で送れる</dt>
+            <dd>
+              {m.is_admin
+                ? "管理者なので送れる"
+                : m.trusted_reporter
+                  ? `許可済み（${date(m.trusted_reporter.created_at)}）`
+                  : m.trusted_reporter === null
+                    ? "設定前（Supabase で supabase/trusted_reporters.sql を実行すると付けられます）"
+                    : "なし（「自信あり」の印だけ付けられる）"}
+            </dd>
             <dt>会員ID</dt>
             <dd className="small">{m.id}</dd>
           </dl>
@@ -247,6 +260,23 @@ function MemberPanel({ id, onClose, onChanged }: { id: string; onClose: () => vo
                 </button>
               )}
             </div>
+            {!m.is_admin && m.trusted_reporter !== null && (
+              <div className="admin__action-row">
+                {m.trusted_reporter ? (
+                  <button className="btn" disabled={busy} onClick={() => {
+                      if (window.confirm(`${m.email} の「確実で送れる」を外しますか？（このあとの指摘は「自信あり」の印だけになります）`)) void act("untrust", {}, "「確実で送れる」を外しました");
+                    }}>
+                    「確実で送れる」を外す
+                  </button>
+                ) : (
+                  <button className="btn" disabled={busy} onClick={() => {
+                      if (window.confirm(`${m.email} が指摘を「確実（確認なしですぐ反映）」で送れるようにしますか？`)) void act("trust", { note }, "「確実で送れる」にしました");
+                    }}>
+                    指摘を「確実」で送れるようにする
+                  </button>
+                )}
+              </div>
+            )}
             {!m.is_self && (
               <div className="admin__action-row">
                 {banned ? (

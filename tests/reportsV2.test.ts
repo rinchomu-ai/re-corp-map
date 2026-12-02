@@ -93,3 +93,14 @@ describe("確実（確認なしですぐ反映）の項目（2026-12-02）", () 
     expect(isWholeApply(changes, changes.map((c) => ({ ...c, include: !c.sure_applied })))).toBe(true);
   });
 });
+
+describe("確実の項目の反映は、送った指摘そのものだけ（2026-12-03）", () => {
+  it("確実の印・反映済みの印が違っても、送った項目が同じなら同じ指摘とみなせる形にそろえる", async () => {
+    const { splitSure } = await import("../functions/api/admin-reports");
+    const sent = [{ field: "completion_year" as const, action: "add" as const, after: "2004", sure: true }, { field: "height" as const, action: "add" as const, after: "95", sure: true }];
+    const { rows, marked, allDone } = splitSure("way/1", 5, sent);
+    expect(rows.map((r) => r.after)).toEqual(["2004", "95"]);
+    expect(marked.every((c) => c.sure_applied)).toBe(true);
+    expect(allDone).toBe(true);
+  });
+});

@@ -123,3 +123,28 @@ export function grantActive(until: string | null | undefined, now = Date.now()):
   if (until === null) return true;
   return until >= new Date(now + 9 * 3600_000).toISOString().slice(0, 10);
 }
+
+/** 管理者か（ADMIN_EMAILS にメールがある） */
+export function isAdminEmail(env: Env, email: string | null | undefined): boolean {
+  const admins = (env.ADMIN_EMAILS ?? "").split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
+  return !!email && admins.includes(email.toLowerCase());
+}
+
+/**
+ * 指摘を「確実（確認なしですぐ反映）」で送れる会員か（2026-12-03）：管理者か、管理者が付けた会員（trusted_reporters 表）。
+ * 表がまだない・読めないときは管理者だけ
+ */
+export async function trustedReporter(request: Request, env: Env): Promise<{ id: string; email: string | null; admin: boolean } | null> {
+  if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) return null;
+  const user = await currentUser(request, env);
+  if (!user) return null;
+  if (isAdminEmail(env, user.email)) return { ...user, admin: true };
+  try {
+    const r = await fetch(`${env.SUPABASE_URL}/rest/v1/trusted_reporters?user_id=eq.${encodeURIComponent(user.id)}&select=user_id`, { headers: sbHeaders(env) });
+    if (!r.ok) return null;
+    const rows = (await r.json()) as unknown[];
+    return rows.length ? { ...user, admin: false } : null;
+  } catch {
+    return null;
+  }
+}
