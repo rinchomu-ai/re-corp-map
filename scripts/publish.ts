@@ -474,7 +474,9 @@ console.log({ reit_sponsors: Object.keys(sponsorsOut).length, withheld: Object.k
     ok[name] = { group: p.group, country: p.country, aliases: p.aliases, sources: p.sources ?? [] };
   }
   write("public/data/company-notes.json", { companies: ok });
-  write("public/data/reit-profiles.json", profiles);
+  // 東証に上場している REIT の証券コード（data/curated/reit-codes.json。JPX の東証上場銘柄一覧から）も一覧ページ用に添える
+  const codes = read<{ codes: Record<string, string>; source_url?: string; checked_at?: string }>("data/curated/reit-codes.json", { codes: {} });
+  write("public/data/reit-profiles.json", { ...profiles, listed_codes: codes.codes, listed_codes_source: codes.source_url, listed_codes_checked_at: codes.checked_at });
   console.log({ company_notes: Object.keys(ok).length, reit_profiles: Object.keys(profiles.reits).length });
 }
 

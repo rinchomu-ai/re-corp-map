@@ -1893,20 +1893,45 @@ a.iconbtn {
   margin-left: 4px;
 }
 
-/* REITの一覧：列は狭く、長い名前はマスの中で左右に動かして読む（2026-12-02） */
-.reit-list {
-  width: auto;
-  table-layout: auto;
-}
-.reit-list__scroll {
-  display: block;
-  max-width: 14em;
+/* REITの一覧（2026-12-02 作り直し）：列ごとに縦に並べ、列の間は空けない。REIT名・何系かの列は列全体をまとめて左右に動かす。
+   マスの高さをそろえて行がずれないようにする */
+.reit-grid {
+  display: flex;
+  align-items: flex-start;
+  max-width: 100%;
   overflow-x: auto;
-  white-space: nowrap;
-  scrollbar-width: thin;
+  border-top: 1px solid #e3e6ec;
+  margin-top: 8px;
 }
-.reit-list td:nth-child(2) .reit-list__scroll {
-  max-width: 7em;
+.reit-grid__col {
+  flex: 0 0 auto;
+}
+.reit-grid__col--name {
+  width: 14em;
+  overflow-x: auto;
+}
+.reit-grid__col--group {
+  width: 7em;
+  overflow-x: auto;
+}
+.reit-grid__head,
+.reit-grid__cell {
+  height: 2.6em;
+  line-height: 2.6em;
+  padding: 0 8px;
+  white-space: nowrap;
+  border-bottom: 1px solid #e3e6ec;
+  box-sizing: border-box;
+  min-width: 100%;
+  width: max-content;
+}
+.reit-grid__head {
+  font-weight: 600;
+  color: #5b6472;
+  font-size: 0.9em;
+}
+.reit-grid__col--num .reit-grid__cell {
+  text-align: right;
 }
 .reit-list__name {
   border: 0;
@@ -1916,10 +1941,26 @@ a.iconbtn {
   color: #1d2b53;
   text-align: left;
   cursor: pointer;
-  max-width: 100%;
-}
-.reit-list__nowrap {
   white-space: nowrap;
+}
+.reit-list__name.is-open {
+  font-weight: 700;
+}
+.reit-list__open {
+  border: 1px solid #d6dbe4;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin: 8px 0;
+  background: #fff;
+}
+.reit-list__open-head {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.reit-list__open-head .btn {
+  margin-left: auto;
 }
 .reit-list__detail {
   max-width: 40em;
