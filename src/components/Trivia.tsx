@@ -2,6 +2,7 @@
  * 豆知識（動画内の発言・未確認）。建物カードの欄と、一覧画面
  * データは public/data/trivia.json を1回だけ読む
  */
+import { useBuildingOverride } from "../data/overrides";
 import { useEffect, useMemo, useState } from "react";
 import { buildTriviaIndex, normCid, videoAt, type TriviaFile, type TriviaItem } from "../domain/trivia";
 import { href } from "../router";
@@ -49,8 +50,12 @@ export function TriviaSection({ cid }: { cid: string | null | undefined }) {
   const file = useTriviaFile();
   const idx = useMemo(() => buildTriviaIndex(file), [file]);
   const items = cid ? idx.get(normCid(cid)) : undefined;
-  if (!file || !items?.length) return null;
+  // 指摘で入れた細かい詳細・豆知識（2026-12-03 ユーザー指示「豆知識は細かい詳細として追加して」）
+  const notes = useBuildingOverride(cid)?.notes ?? [];
+  if (!file || !items?.length) return notes.length ? <OverrideNotes notes={notes} /> : null;
   return (
+    <>
+    {notes.length > 0 && <OverrideNotes notes={notes} />}
     <div className="trivia" aria-label="豆知識">
       <div className="trivia__head">
         <span>豆知識</span>
@@ -67,6 +72,24 @@ export function TriviaSection({ cid }: { cid: string | null | undefined }) {
       <a className="trivia__all" href={href.trivia()}>
         豆知識の一覧
       </a>
+    </div>
+    </>
+  );
+}
+
+/** 指摘で入れた細かい詳細・豆知識 */
+function OverrideNotes({ notes }: { notes: string[] }) {
+  return (
+    <div className="trivia" aria-label="細かい詳細">
+      <div className="trivia__head">
+        <span>細かい詳細・豆知識</span>
+        <span className="trivia__tag">利用者の指摘から</span>
+      </div>
+      <ul className="trivia__list">
+        {notes.map((n, i) => (
+          <li key={i}>{n}</li>
+        ))}
+      </ul>
     </div>
   );
 }

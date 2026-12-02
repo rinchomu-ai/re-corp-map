@@ -12,7 +12,8 @@ import { companyKey } from "../domain/companyName";
 export interface OverrideRow {
   id: number;
   building_key: string;
-  field: "name" | "completion_year" | "company" | "height" | "levels";
+  /** note は細かい詳細・豆知識（利用者の指摘の詳細欄から。2026-12-03） */
+  field: "name" | "completion_year" | "company" | "height" | "levels" | "note";
   role: string | null;
   action: "change" | "add" | "remove";
   before: string | null;
@@ -29,6 +30,8 @@ export interface BuildingOverride {
   height?: string;
   levels?: string;
   companies: OverrideRow[];
+  /** 細かい詳細・豆知識（古い順） */
+  notes?: string[];
 }
 
 /** 役割の表示名（Hints の役割と同じ） */
@@ -55,6 +58,7 @@ export function groupOverrides(rows: OverrideRow[]): Map<string, BuildingOverrid
     else if (r.field === "height" && r.after) o.height = r.after;
     else if (r.field === "levels" && r.after) o.levels = r.after;
     else if (r.field === "company") o.companies.push(r);
+    else if (r.field === "note" && r.after) (o.notes ??= []).push(r.after);
   }
   return m;
 }
