@@ -24,7 +24,7 @@ const ALIASES: [RegExp, string][] = [
 ];
 
 /**
- * 同じ会社・同じグループとしてまとめる表（2026-11-30。data/company-merge/merged.json から scripts/company-merge-build.ts で作る）
+ * 同じ会社・同じグループとしてまとめる表（2026-11-30。data/company-merge/merged_company_consolidated_oneline_arrays.json から scripts/company-merge-build.ts で作る。2026-12-03 利用者がまとめ直した版）
  * 例：東急コミュニテイー → 東急コミュニティー、北九州市港湾局 → 北九州市、野村不動産パートナーズ → 野村不動産
  */
 import MERGE from "./companyMerge.json";
