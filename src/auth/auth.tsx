@@ -194,7 +194,13 @@ export function authErrorMessage(msg: string): string {
   if (/invalid login credentials/i.test(msg)) return "メールアドレスまたはパスワードが違います";
   if (/already registered|already been registered/i.test(msg)) return "このメールアドレスはすでに登録されています";
   if (/email not confirmed/i.test(msg)) return "メールアドレスの確認が済んでいません。届いたメールのリンクを開いてください";
+  // 同じアドレスへのメールは60秒に1回まで（Supabase の決まり。2026-12-03 再設定メールで出た）
+  const wait = msg.match(/only request this after (\d+) seconds?/i);
+  if (wait) return `続けて送れません。${wait[1]}秒ほど待ってからもう一度押してください`;
+  if (/email rate limit/i.test(msg)) return "メールを送れる回数（1時間あたり）の上限に達しました。1時間ほど待ってからお試しください";
   if (/rate limit|too many/i.test(msg)) return "短時間に試行が多すぎます。しばらく待ってからお試しください";
+  if (/error sending/i.test(msg)) return "メールを送れませんでした（送信の設定の問題）。時間をおいてお試しください";
   if (/password/i.test(msg)) return "パスワードが条件を満たしていません";
-  return "処理に失敗しました。時間をおいてお試しください";
+  // わからない失敗は、原因を調べられるよう元の文も付ける
+  return `処理に失敗しました。時間をおいてお試しください（${msg.slice(0, 120)}）`;
 }

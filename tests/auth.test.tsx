@@ -18,6 +18,8 @@ describe("会員登録の入力チェック", () => {
   it("エラーを日本語にする", () => {
     expect(authErrorMessage("Invalid login credentials")).toMatch(/違います/);
     expect(authErrorMessage("User already registered")).toMatch(/すでに登録/);
+    expect(authErrorMessage("For security purposes, you can only request this after 42 seconds.")).toMatch(/42秒/);
+    expect(authErrorMessage("email rate limit exceeded")).toMatch(/1時間/);
   });
 });
 
