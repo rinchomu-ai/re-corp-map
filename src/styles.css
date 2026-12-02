@@ -1969,7 +1969,10 @@ a.iconbtn {
 
 /* REITの一覧：パソコンの幅では、REIT名・何系かを固定の幅にせず全部見せ、行と列の間をゆったりさせる（スマホは上の詰めた表示のまま。2026-12-03） */
 @media (min-width: 768px) {
-  .reit-grid__col--name,
+  /* 名前の列は全角20文字分（長い名前は列ごと左右に動かす）、何系かは中身に合わせる（2026-12-03 ユーザー指摘「名前の枠が広すぎ」） */
+  .reit-grid__col--name {
+    width: 20em;
+  }
   .reit-grid__col--group {
     width: auto;
     overflow-x: visible;
