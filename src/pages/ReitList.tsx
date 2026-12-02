@@ -9,6 +9,7 @@ import { Fragment, useEffect, useMemo, useState } from "react";
 import { href } from "../router";
 import { useHintIndex } from "../components/Hints";
 import { useCompanyNoteIndex } from "../components/CompanyNotes";
+import { PortfolioLine } from "../components/ReitProfile";
 import { formatNote, normalizeCompany } from "../domain/companyNotes";
 import { isReitName } from "../domain/logic";
 import type { ReitSponsorsFile } from "../domain/reitSponsors";
@@ -179,6 +180,7 @@ function ReitDetail({ r }: { r: ReitRow }) {
           ))}
         </ul>
       ) : null}
+      <PortfolioLine names={[r.name, ...(p?.aliases ?? [])]} />
       {p?.sources?.length ? (
         <p className="muted">
           出典：

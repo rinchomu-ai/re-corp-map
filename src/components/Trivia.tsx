@@ -5,6 +5,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { buildTriviaIndex, normCid, videoAt, type TriviaFile, type TriviaItem } from "../domain/trivia";
 import { href } from "../router";
+import { useReitProfiles } from "./ReitProfile";
 
 let filePromise: Promise<TriviaFile | null> | null = null;
 function loadTrivia() {
@@ -98,7 +99,7 @@ export function TriviaListPage() {
         </p>
         <input className="trivia__search" type="search" placeholder="建物名・言葉で絞り込み" value={q} onChange={(e) => setQ(e.target.value)} aria-label="豆知識を絞り込む" />
         {!file && <p>読み込み中…</p>}
-        {file && !groups.length && <p>該当する豆知識はありません。</p>}
+        {file && !groups.length && <p>該当する動画の豆知識はありません。</p>}
         {groups.map(({ id, v, items }) => (
           <section key={id} className="trivia__group">
             <h2>
@@ -137,7 +138,38 @@ export function TriviaListPage() {
             </ul>
           </section>
         ))}
+        <ReitTrivia q={q} />
       </div>
     </div>
+  );
+}
+
+/** 豆知識の一覧の「REITの話」：REIT の名前の移り変わり・スポンサー交代・設立の経緯（data/curated/reit-profiles.json。2026-12-02 ユーザー指示） */
+function ReitTrivia({ q }: { q: string }) {
+  const file = useReitProfiles();
+  const s = q.trim();
+  const rows = Object.entries(file?.reits ?? {})
+    .map(([name, p]) => ({ name, p, facts: (p.facts ?? []).filter((f) => !s || f.includes(s) || name.includes(s) || (p.group ?? "").includes(s)) }))
+    .filter((r) => r.facts.length);
+  if (!rows.length) return null;
+  return (
+    <section className="trivia__group">
+      <h2>REITの話（名前の移り変わり・スポンサー・経緯）</h2>
+      <ul className="trivia__rows">
+        {rows.map(({ name, p, facts }) => (
+          <li key={name}>
+            <div className="trivia__name">
+              <a href={href.reits()}>{name}</a>
+              {p.group && <span className="muted">（{[p.country, p.group].filter(Boolean).join("・")}）</span>}
+            </div>
+            <ul>
+              {facts.map((f) => (
+                <li key={f}>{f}</li>
+              ))}
+            </ul>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }

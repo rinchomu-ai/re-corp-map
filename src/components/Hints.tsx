@@ -14,6 +14,7 @@ import { facilityDisplayName, useFacility } from "../data/facilities";
 import { buildHintIndex, expandHintsIndex, hintRegion, isEstimatedItem, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
 
 import { useCompanyLabel } from "./CompanyNotes";
+import { ReitProfileSection } from "./ReitProfile";
 import { findSponsor, isPublishableSponsor, leadShareholders, reitNames, sortedShareholders, totalPct, type ReitSponsor, type ReitSponsorsFile } from "../domain/reitSponsors";
 
 export type { HintItem, HintsFile } from "../domain/hints";
@@ -204,6 +205,7 @@ export function HintsSection({ cid, compact = false }: { cid: string | null | un
         {compact && h.items.length > items.length && <li className="muted">ほか{h.items.length - items.length}件</li>}
       </ul>
       {!compact && <ReitSponsors reits={reitNames(h.items.map((i) => i.company))} />}
+      {!compact && <ReitProfileSection reits={reitNames(h.items.map((i) => i.company))} />}
       <p className="hints__note">
         Wikidata・ウィキペディア（誰でも編集できる百科事典・データベース）や各社公式サイトの物件一覧から自動取得した情報です。建物との対応付けを含め人の確認を行っていないため、事実と異なる場合があります。
       </p>
@@ -309,7 +311,12 @@ export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: strin
   const h = useHints(cid);
   const label = useCompanyLabel();
   const [openRoles, setOpenRoles] = useState<Set<string>>(new Set());
-  if (!h) return reitsAlso.length ? <ReitSponsors reits={reitNames(reitsAlso)} compact /> : null;
+  if (!h) return reitsAlso.length ? (
+      <>
+        <ReitSponsors reits={reitNames(reitsAlso)} compact />
+        <ReitProfileSection reits={reitNames(reitsAlso)} compact />
+      </>
+    ) : null;
   const rows = FIELD_ROLES.filter((r) => !skipRoles.includes(r.role))
     .map((r) => {
       const its = h.items.filter((i) => i.role === r.role);
@@ -327,7 +334,14 @@ export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: strin
     .filter((r) => r.current.length);
   // REIT（投資法人）が所有・運営などで関わっていれば、役割を問わず運用会社の株主（スポンサー）を出す。確認済みの欄に出ている REIT も含める
   const reits = reitNames([...reitsAlso, ...h.items.map((i) => i.company)]);
-  if (!rows.length) return reits.length ? <ReitSponsors reits={reits} compact /> : null;
+  if (!rows.length)
+    return reits.length ? (
+      <>
+        <ReitSponsors reits={reits} compact />
+      <ReitProfileSection reits={reits} compact />
+        <ReitProfileSection reits={reits} compact />
+      </>
+    ) : null;
   // REIT が所有者のとき：建物の持分と、運用会社の株主・比率をカードの中で見せる（詳細を開かなくても分かるように）
   const owners = skipRoles.includes("owner") ? [] : h.items.filter((i) => i.role === "owner");
   const shares = owners
