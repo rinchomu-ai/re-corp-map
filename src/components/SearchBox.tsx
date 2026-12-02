@@ -15,6 +15,34 @@ interface Props {
   gsiEnabled: boolean;
 }
 
+/**
+ * 検索履歴（2026-12-03 ユーザー指示「検索履歴の保持」）：検索で選んだもの（建物・建物候補・会社・場所）を、この端末に最近の10件まで覚える。
+ * 検索欄を押して、まだ何も打っていないときに「最近の検索」として出す。端末の保存が使えないときは覚えない
+ */
+type HistoryItem =
+  | { kind: "building"; id: string; title: string; sub: string }
+  | { kind: "candidate"; id: string; title: string; sub: string }
+  | { kind: "company"; id: string; title: string; sub: string }
+  | { kind: "place"; place: Place; title: string; sub: string };
+const HISTORY_KEY = "rcm.searchHistory.v1";
+const HISTORY_MAX = 10;
+function loadHistory(): HistoryItem[] {
+  try {
+    const v = JSON.parse(localStorage.getItem(HISTORY_KEY) ?? "[]");
+    return Array.isArray(v) ? (v as HistoryItem[]).slice(0, HISTORY_MAX) : [];
+  } catch {
+    return [];
+  }
+}
+function saveHistory(list: HistoryItem[]) {
+  try {
+    localStorage.setItem(HISTORY_KEY, JSON.stringify(list.slice(0, HISTORY_MAX)));
+  } catch {
+    // 保存できない端末（プライベートモードなど）では覚えない
+  }
+}
+const historyKey = (h: HistoryItem) => (h.kind === "place" ? `place:${h.place.lng},${h.place.lat}` : `${h.kind}:${h.id}`);
+
 interface GsiHit {
   title: string;
   lng: number;
@@ -25,6 +53,33 @@ export function SearchBox(p: Props) {
   const [q, setQ] = useState("");
   const [open, setOpen] = useState(false);
   const [gsi, setGsi] = useState<GsiHit[] | null>(null);
+  const [history, setHistory] = useState<HistoryItem[]>(() => loadHistory());
+  const remember = (h: HistoryItem) => {
+    const next = [h, ...history.filter((x) => historyKey(x) !== historyKey(h))].slice(0, HISTORY_MAX);
+    setHistory(next);
+    saveHistory(next);
+  };
+  const clearHistory = () => {
+    setHistory([]);
+    saveHistory([]);
+  };
+  /** 履歴から開く（建物・会社は今のデータから探し直す。見つからなければ履歴から外す） */
+  const openHistory = (h: HistoryItem) => {
+    if (h.kind === "place") return (p.onPlace(h.place), remember(h), close());
+    if (h.kind === "building") {
+      const b = p.buildings.find((x) => x.building_id === h.id);
+      if (b) return (p.onBuilding(b), remember(h), close());
+    } else if (h.kind === "candidate") {
+      const c = p.candidates.find((x) => x.candidate_id === h.id);
+      if (c) return (p.onCandidate(c), remember(h), close());
+    } else {
+      const c = p.companies.find((x) => x.company_id === h.id);
+      if (c) return (p.onCompanyDetail(c), remember(h), close());
+    }
+    const next = history.filter((x) => historyKey(x) !== historyKey(h));
+    setHistory(next);
+    saveHistory(next);
+  };
   const listId = useId();
   const r = useMemo(
     () =>
@@ -61,7 +116,7 @@ export function SearchBox(p: Props) {
         value={q}
         placeholder="駅、建物名、企業名、所在地で検索"
         aria-label="駅、建物名、企業名、所在地で検索"
-        aria-expanded={open && !!q}
+        aria-expanded={open && (!!q || history.length > 0)}
         aria-controls={listId}
         role="combobox"
         onChange={(e) => {
@@ -72,11 +127,24 @@ export function SearchBox(p: Props) {
         onFocus={() => setOpen(true)}
         onKeyDown={(e) => e.key === "Escape" && close()}
       />
+      {open && !q.trim() && history.length > 0 && (
+        <div className="search__results" id={listId} role="listbox">
+          <div className="search__group search__group--history">
+            最近の検索
+            <button type="button" className="search__clear" onClick={clearHistory}>
+              履歴を消す
+            </button>
+          </div>
+          {history.map((h) => (
+            <Item key={historyKey(h)} title={h.title} sub={h.sub} onClick={() => openHistory(h)} />
+          ))}
+        </div>
+      )}
       {open && q.trim() && (
         <div className="search__results" id={listId} role="listbox">
           {r.places.length > 0 && <Group title="場所" />}
           {r.places.map((pl) => (
-            <Item key={pl.id} title={pl.name} sub="地図を移動" onClick={() => (p.onPlace(pl), close())} />
+            <Item key={pl.id} title={pl.name} sub="地図を移動" onClick={() => (p.onPlace(pl), remember({ kind: "place", place: pl, title: pl.name, sub: "場所" }), close())} />
           ))}
           {r.buildings.length > 0 && <Group title="建物" />}
           {r.buildings.map(({ building: b, matchedOn }) => (
@@ -84,18 +152,18 @@ export function SearchBox(p: Props) {
               key={b.building_id}
               title={b.name}
               sub={matchedOn === "address" ? (b.address ?? "") : matchedOn === "alias" ? `別名: ${b.aliases.join("、")}` : (b.address ?? "")}
-              onClick={() => (p.onBuilding(b), close())}
+              onClick={() => (p.onBuilding(b), remember({ kind: "building", id: b.building_id, title: b.name, sub: b.address ?? "建物" }), close())}
             />
           ))}
           {r.candidates.map((c) => (
-            <Item key={c.candidate_id} title={c.name ?? ""} sub="建物候補（企業関係未確認）" onClick={() => (p.onCandidate(c), close())} />
+            <Item key={c.candidate_id} title={c.name ?? ""} sub="建物候補（企業関係未確認）" onClick={() => (p.onCandidate(c), remember({ kind: "candidate", id: c.candidate_id, title: c.name ?? "", sub: "建物候補" }), close())} />
           ))}
           {r.companies.length > 0 && <Group title="企業" />}
           {r.companies.map(({ company: c, buildingCount }) => (
             <div key={c.company_id} className="search__company">
-              <Item title={c.name} sub={`関係が確認された建物 ${buildingCount}棟`} onClick={() => (p.onCompanyDetail(c), close())} />
+              <Item title={c.name} sub={`関係が確認された建物 ${buildingCount}棟`} onClick={() => (p.onCompanyDetail(c), remember({ kind: "company", id: c.company_id, title: c.name, sub: "企業" }), close())} />
               {buildingCount > 0 && (
-                <button className="btn btn--small" onClick={() => (p.onCompanyFilter(c), close())}>
+                <button className="btn btn--small" onClick={() => (p.onCompanyFilter(c), remember({ kind: "company", id: c.company_id, title: c.name, sub: "企業" }), close())}>
                   地図で絞り込む
                 </button>
               )}
@@ -108,7 +176,17 @@ export function SearchBox(p: Props) {
             </button>
           )}
           {gsi?.map((h, i) => (
-            <Item key={i} title={h.title} sub="住所（国土地理院）" onClick={() => (p.onPlace({ id: `gsi${i}`, name: h.title, aliases: [], lng: h.lng, lat: h.lat, zoom: 17.5 }), close())} />
+            <Item
+              key={i}
+              title={h.title}
+              sub="住所（国土地理院）"
+              onClick={() => {
+                const pl: Place = { id: `gsi${i}`, name: h.title, aliases: [], lng: h.lng, lat: h.lat, zoom: 17.5 };
+                p.onPlace(pl);
+                remember({ kind: "place", place: pl, title: h.title, sub: "住所" });
+                close();
+              }}
+            />
           ))}
         </div>
       )}
