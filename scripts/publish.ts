@@ -516,6 +516,27 @@ console.log(buildTrivia(ROOT));
     m[cid] = [...b.names.slice(0, 1), ...(m[cid] ?? [])].slice(0, 5);
   }
   console.log({ extra_named_buildings: Object.keys(en.buildings).length });
+  // 東京23区の高さ30m以上で名前のない建物の名前（地図の重なる建物・PLATEAU 2022年度・Wikidata から位置で推定。scripts/tall/tall-names.ts。2026-12-03）
+  const tn = read<{ buildings: Record<string, { lng: number; lat: number; names: [string, string][] }> }>("data/ingest/osm/tall-names.json", { buildings: {} });
+  for (const [cid, b] of Object.entries(tn.buildings)) {
+    const key = `${Math.floor(b.lat * 4)}_${Math.floor(b.lng * 4)}`;
+    let m = byRegion.get(key);
+    if (!m) byRegion.set(key, (m = {}));
+    if (!(m[cid] ?? []).some(([, k]) => k.startsWith("name:"))) m[cid] = [...b.names.slice(0, 1), ...(m[cid] ?? [])].slice(0, 5);
+  }
+  // 同じ建物の階数・完成年・設計者（Wikidata）。地域ごとに配信（src/domain/tallInfo.ts）
+  {
+    const ti = read<{ buildings: Record<string, { lng: number; lat: number }> }>("data/ingest/osm/tall-info.json", { buildings: {} });
+    rmSync(join(ROOT, "public/data/tall"), { recursive: true, force: true });
+    const by = new Map<string, Record<string, unknown>>();
+    for (const [cid, b] of Object.entries(ti.buildings)) {
+      const key = `${Math.floor(b.lat * 4)}_${Math.floor(b.lng * 4)}`;
+      const { lng: _x, lat: _y, ...rest } = b as Record<string, unknown>;
+      (by.get(key) ?? by.set(key, {}).get(key)!)[cid] = rest;
+    }
+    for (const [key, m] of by) write(`public/data/tall/r/${key}.json`, m);
+    console.log({ tall_named: Object.keys(tn.buildings).length, tall_info: Object.keys(ti.buildings).length });
+  }
   // 工場の建物に、入っている工場の敷地の名前（scripts/ingest/factory-names.ts の出力。2026-12-02）
   const fn = read<{ buildings: Record<string, { lng: number; lat: number; names: [string, string][] }> }>("data/ingest/osm/factory-names.json", { buildings: {} });
   for (const [cid, b] of Object.entries(fn.buildings)) {
@@ -558,6 +579,10 @@ console.log(buildTrivia(ROOT));
       put(cid, b[2], b[3], b[0]);
     }
     for (const [cid, b] of Object.entries(en.buildings)) if (!seen.has(cid)) {
+      seen.add(cid);
+      put(cid, b.lng, b.lat, b.names[0][0]);
+    }
+    for (const [cid, b] of Object.entries(tn.buildings)) if (!seen.has(cid)) {
       seen.add(cid);
       put(cid, b.lng, b.lat, b.names[0][0]);
     }

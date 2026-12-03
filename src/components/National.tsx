@@ -7,6 +7,7 @@ import { href } from "../router";
 import { BuildingGlyph } from "./BuildingCard";
 import { heightText, UNKNOWN } from "./info";
 import { useMeasuredHeight } from "../domain/plateau";
+import { tallInfoText, useTallInfo } from "../domain/tallInfo";
 import { HintFields, HintsSection, useHints, useRegisterBuildingName } from "./Hints";
 import { useLocked } from "../plan/quota";
 import { formatCompletion, useBuildingOverride } from "../data/overrides";
@@ -31,6 +32,8 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
   const measured = useMeasuredHeight(b.cid);
   // 調査データの文章から取った階数・高さ（ほかに高さがないときだけ使う）
   const textH = useTextHeight(b.cid);
+  // 高い建物の階数・完成年・設計者（Wikidata、位置から推定。2026-12-03）
+  const tall = useTallInfo(b.cid, b.lng, b.lat);
   // 同じ名前の別の棟の会社を出せるよう、名前と位置を登録する
   useRegisterBuildingName(b.cid, ov?.name ?? b.name ?? hintName ?? poi?.label ?? null, b.lng, b.lat);
   // 公開資料から集めた会社の情報があれば「企業関係未確認」は出さない（情報がない建物だけに出す。「関係なし」とは区別）
@@ -72,6 +75,21 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
               {ov?.height ? `${ov.height} m` : heightText(b.height, ov?.levels ? Number(String(ov.levels).normalize("NFKC").replace(/階$/, "")) || null : b.levels, measured, textH)}
               {(ov?.levels ?? b.levels) !== null && (ov?.height || ov?.levels || b.height !== null || measured !== null) && `（${ov?.levels ?? b.levels}階）`}
             </dd>
+            {tall && tallInfoText(tall) && (
+              <>
+                <dt>建物の情報</dt>
+                <dd>
+                  {tallInfoText(tall)}
+                  <span className="muted poi-note">
+                    （
+                    <a href={`https://www.wikidata.org/wiki/${tall.qid}`} target="_blank" rel="noreferrer noopener">
+                      Wikidata「{tall.name}」
+                    </a>
+                    の位置から推定・未確認）
+                  </span>
+                </dd>
+              </>
+            )}
           </dl>
         </div>
       </div>
