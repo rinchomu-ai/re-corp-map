@@ -175,6 +175,13 @@ export function FilterBar({
         <a className="tab tab--link" href={href.reits()}>
           REIT一覧
         </a>
+        {/* マンション・オフィスビルのブランドの一覧（2026-12-03 ユーザー指示） */}
+        <a className="tab tab--link" href={href.brands("mansion")}>
+          マンションブランド
+        </a>
+        <a className="tab tab--link" href={href.brands("office")}>
+          オフィスビルブランド
+        </a>
       </div>
 
       <div className="chips" role="toolbar" aria-label={tab === "all" ? "会社で絞り込む" : tab === "estate" ? "不動産会社で絞り込む" : tab === "reit" ? "REITで絞り込む" : "ゼネコンで絞り込む"}>

@@ -484,6 +484,15 @@ console.log({ reit_sponsors: Object.keys(sponsorsOut).length, withheld: Object.k
   console.log({ company_notes: Object.keys(ok).length, reit_profiles: Object.keys(profiles.reits).length });
 }
 
+// マンション・オフィスビルのブランドの公式情報（data/curated/brand-profiles.json。公式サイト・IR・まとめ記事を調べた内容。2026-12-03）。
+// 出典（http の URL）があるものだけ、ブランドの一覧ページ用に配信する
+{
+  const src = read<{ note?: string; brands: Record<string, { sources?: string[] }> }>("data/curated/brand-profiles.json", { brands: {} });
+  const brands = Object.fromEntries(Object.entries(src.brands).filter(([, b]) => (b.sources ?? []).some((u) => /^https?:\/\//.test(u))));
+  write("public/data/brand-profiles.json", { note: src.note, brands });
+  console.log({ brand_profiles: Object.keys(brands).length });
+}
+
 // 豆知識（動画内の発言・未確認）。検査して配信する（scripts/trivia/build.ts）
 console.log(buildTrivia(ROOT));
 

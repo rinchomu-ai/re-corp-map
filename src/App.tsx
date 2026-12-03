@@ -29,6 +29,7 @@ import { FilterLimitNote, FREE_FILTER_LIMIT, QuotaBadge } from "./plan/QuotaUI";
 import { useQuota } from "./plan/quota";
 import { AdminPage } from "./pages/Admin";
 import { ReitListPage } from "./pages/ReitList";
+import { BrandListPage } from "./pages/BrandList";
 import { NotTargetInfo } from "./components/NotTargetInfo";
 import { LegalPage } from "./pages/Legal";
 import { AboutPage, BuildingDetailPage, CandidateDetailPage, CompanyDetailPage } from "./pages/Pages";
@@ -382,6 +383,8 @@ export default function App() {
       <AdminPage />
     ) : route.page === "reits" ? (
       <ReitListPage />
+    ) : route.page === "brands" ? (
+      <BrandListPage kind={route.kind} />
     ) : route.page === "account" ? (
       <AccountPage />
     ) : vm && route.page !== "map" ? (
