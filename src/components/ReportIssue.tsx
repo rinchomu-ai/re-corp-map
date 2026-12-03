@@ -201,10 +201,11 @@ interface Add {
  * 項目ごとのチェック（2026-12-03 ユーザー指示）：管理者と管理者が許可したアカウントは「確実（確認なしですぐ反映）」、
  * ほかの人は「自信あり」（すぐには反映せず、管理ページで先に確認される印だけ）
  */
-function SureCheck({ checked, onChange, trusted }: { checked: boolean; onChange: (v: boolean) => void; trusted: boolean }) {
+function SureCheck({ checked, onChange, trusted, checking = false }: { checked: boolean; onChange: (v: boolean) => void; trusted: boolean; checking?: boolean }) {
+  // ログインしている人は、確実で送れるかをサーバーに聞いている間は選べない（聞き終わる前に選ぶと「自信あり」で送られてしまうため。2026-12-03 ユーザー指摘「確定で指摘を送っても反映されない」）
   return (
     <label className="small report__sure">
-      <input type="checkbox" checked={checked} onChange={(e) => onChange(e.target.checked)} /> {trusted ? "確実（確認なしですぐ反映）" : "自信あり（優先して確認されます）"}
+      <input type="checkbox" checked={checked} disabled={checking} onChange={(e) => onChange(e.target.checked)} /> {checking ? "確実で送れるか確認中…" : trusted ? "確実（確認なしですぐ反映）" : "自信あり（優先して確認されます）"}
     </label>
   );
 }
@@ -241,20 +242,37 @@ export function ReportIssue({
   /** 管理者アカウント（「確実」を最初からオンにする。2026-12-03 ユーザー指示） */
   const [isOwner, setIsOwner] = useState(false);
   const [appliedNow, setAppliedNow] = useState(0);
+  /** 確実で送れるかをサーバーに聞いている間 */
+  const [checkingTrust, setCheckingTrust] = useState(false);
 
   // 管理者かどうか（開いたときに一度だけサーバーに聞く。画面側では判定しない）
   useEffect(() => {
     if (!open || !auth.userId) return;
     let alive = true;
+    setCheckingTrust(true);
     void (async () => {
-      const token = (await supabase()?.auth.getSession())?.data.session?.access_token;
-      if (!token) return;
+      const sb = supabase();
+      let token = (await sb?.auth.getSession())?.data.session?.access_token;
       // 管理者か、管理者が許可したアカウントか（サーバーが判定する）
-      const r = await fetch("/api/reporter", { headers: { authorization: `Bearer ${token}` } }).catch(() => null);
-      const d = r?.ok ? await r.json().catch(() => null) : null;
+      let r = token ? await fetch("/api/reporter", { headers: { authorization: `Bearer ${token}` } }).catch(() => null) : null;
+      let d = r?.ok ? await r.json().catch(() => null) : null;
+      // ログインの期限が切れていると「確実」が出ないので、更新してもう一度だけ聞く
+      if (!d?.trusted && sb) {
+        token = (await sb.auth.refreshSession().catch(() => null))?.data.session?.access_token ?? token;
+        if (token) {
+          r = await fetch("/api/reporter", { headers: { authorization: `Bearer ${token}` } }).catch(() => null);
+          d = r?.ok ? await r.json().catch(() => null) : d;
+        }
+      }
       if (alive) {
         setIsAdmin(!!d?.trusted);
         setIsOwner(!!d?.admin);
+        // 管理者は「確実」を最初からオン：聞き終わる前に選んだ項目もオンにする
+        if (d?.admin) {
+          setPicked((p) => Object.fromEntries(Object.entries(p).map(([k, v]) => [k, { ...v, sure: true }])));
+          setAdds((x) => x.map((a) => ({ ...a, sure: true })));
+        }
+        setCheckingTrust(false);
       }
     })();
     return () => {
@@ -339,6 +357,7 @@ export function ReportIssue({
   };
 
   const send = async () => {
+    if (checkingTrust) return setErr("確実で送れるか確認しています。少し待ってから送ってください");
     const cs = changes();
     const v = validateReport(cs, message);
     if (v) return setErr(v);
@@ -380,6 +399,8 @@ export function ReportIssue({
       const data = r ? await r.json().catch(() => ({})) : {};
       if (r?.ok) {
         setAppliedNow(Number(data?.applied ?? 0));
+        const sureCount = cs.filter((c) => c.sure).length;
+        if (Number(data?.applied ?? 0) < sureCount) setErr(`確実の${sureCount}項目のうち${sureCount - Number(data?.applied ?? 0)}項目は形が合わずすぐには反映できませんでした。管理ページで反映してください。`);
         // 反映した修正を読み直す（ページを開き直さなくても、カードと地図に出る）
         reloadOverrides();
       }
@@ -488,7 +509,7 @@ export function ReportIssue({
                                   <input type="checkbox" checked={p.remove} onChange={(e) => setPick(f.id, { remove: e.target.checked })} /> この会社は関わっていない（消す）
                                 </label>
                               )}
-                              <SureCheck trusted={isAdmin} checked={!!p.sure} onChange={(v) => setPick(f.id, { sure: v })} />
+                              <SureCheck trusted={isAdmin} checking={checkingTrust} checked={!!p.sure} onChange={(v) => setPick(f.id, { sure: v })} />
                             </div>
                           )}
                         </li>
@@ -519,7 +540,7 @@ export function ReportIssue({
                             <PeriodInput from={a.from} to={a.to} onChange={(x) => setAdd(x)} />
                           </>
                         )}
-                        <SureCheck trusted={isAdmin} checked={!!a.sure} onChange={(v) => setAdd({ sure: v })} />
+                        <SureCheck trusted={isAdmin} checking={checkingTrust} checked={!!a.sure} onChange={(v) => setAdd({ sure: v })} />
                         <button type="button" className="btn" aria-label="この行を消す" onClick={() => setAdds((x) => x.filter((_, j) => j !== i))}>
                           ×
                         </button>
