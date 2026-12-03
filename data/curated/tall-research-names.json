@@ -2062,6 +2062,619 @@
     "https://www.livable.co.jp/mansion/library/000000055725/",
     "https://www.nomu.com/mansion/library/id/P0003415/"
    ]
+  },
+  "way/172599550": {
+   "name": "日本橋三越本店 新館",
+   "confidence": "medium",
+   "basis": "三越本店本館の西隣・三越新館共同ビル（2004年頃開業）の位置。OSMで内部に三菱UFJ銀行。高さはWeb未確認",
+   "sources": [
+    "https://www.ktr.mlit.go.jp/toukoku/toukoku00098.html"
+   ]
+  },
+  "way/172599552": {
+   "name": "日本橋三越本店 新館",
+   "confidence": "medium",
+   "basis": "三越本店本館の西隣・三越新館共同ビルの位置（同じ67.5mの別パーツ）。高さはWeb未確認",
+   "sources": [
+    "https://www.ktr.mlit.go.jp/toukoku/toukoku00098.html"
+   ]
+  },
+  "way/229035614": {
+   "name": "日本橋三越本店 新館",
+   "confidence": "medium",
+   "basis": "三越本店本館の西隣・三越新館共同ビルの位置（同じ67.5mの別パーツ）。高さはWeb未確認",
+   "sources": [
+    "https://www.ktr.mlit.go.jp/toukoku/toukoku00098.html"
+   ]
+  },
+  "way/92244059": {
+   "name": "グランドプリンスホテル新高輪",
+   "confidence": "medium",
+   "basis": "隣のグランドプリンスホテル新高輪と同じ高さ67.4m・隣接（Web未確認）。最上階16階",
+   "sources": [
+    "https://www.princehotels.co.jp/shintakanawa/room/"
+   ]
+  },
+  "way/92244063": {
+   "name": "グランドプリンスホテル新高輪",
+   "confidence": "medium",
+   "basis": "隣のグランドプリンスホテル新高輪と同じ高さ67.4m・隣接（Web未確認）",
+   "sources": [
+    "https://www.princehotels.co.jp/shintakanawa/room/"
+   ]
+  },
+  "way/92244087": {
+   "name": "グランドプリンスホテル新高輪",
+   "confidence": "medium",
+   "basis": "隣のグランドプリンスホテル新高輪と同じ高さ67.4m・連番の別パーツ（Web未確認）",
+   "sources": [
+    "https://www.princehotels.co.jp/shintakanawa/room/"
+   ]
+  },
+  "way/1088337283": {
+   "name": "グランドプリンスホテル新高輪",
+   "confidence": "medium",
+   "basis": "隣のグランドプリンスホテル新高輪と同じ高さ67.4m・隣接19m（Web未確認）",
+   "sources": [
+    "https://www.princehotels.co.jp/shintakanawa/room/"
+   ]
+  },
+  "way/221557999": {
+   "name": "あずさセンタービル",
+   "confidence": "medium",
+   "basis": "OSMでKPMG（あずさ監査法人）が11m・あずさセンタービル表記43m、津久戸町。階数はWeb未確認",
+   "sources": [
+    "https://kpmg.com/jp/ja/home/about/office-list.html"
+   ]
+  },
+  "way/149155821": {
+   "name": "シャネル銀座ビルディング",
+   "confidence": "medium",
+   "basis": "隣のシャネル銀座ビルディングと同じ高さ67m・隣接17m、OSMでChanel/Beige Tokyoが16〜18m（Web未確認）",
+   "sources": []
+  },
+  "way/150797750": {
+   "name": "LOOP-M",
+   "confidence": "high",
+   "basis": "海岸3丁目・OSMのLOOP-Mが21m、地上18階地下1階（1991年）で高さ67mに合う",
+   "sources": [
+    "https://www.chintai.net/tokyo/bld-0240948/"
+   ]
+  },
+  "way/162082935": {
+   "name": "ソアールタワー市ヶ谷の丘",
+   "confidence": "high",
+   "basis": "市谷甲良町2-14（国土地理院で29m）、地上19階地下1階",
+   "sources": [
+    "https://t23m-navi.jp/indexes/d/9941"
+   ]
+  },
+  "way/231665597": {
+   "name": "ローレルアイ千代田淡路町",
+   "confidence": "medium",
+   "basis": "神田小川町1-11（国土地理院で26m）、地上19階地下1階。名前つきの同建物（65.2m）が22m隣で別パーツの可能性",
+   "sources": [
+    "https://www.nomu.com/mansion/library/id/P0014417/"
+   ]
+  },
+  "way/133742581": {
+   "name": "モデルノ・トッレ松濤",
+   "confidence": "high",
+   "basis": "松濤2-20-10（国土地理院で9m）、地上20階地下1階",
+   "sources": [
+    "https://www.nomu.com/mansion/library/id/P0030539/"
+   ]
+  },
+  "way/1342997213": {
+   "name": "THE ICE CUBES",
+   "confidence": "medium",
+   "basis": "神宮前1-8-10、OSMでFender Flagship Tokyo（同ビル内）が15m。高さ・階数はWeb未確認",
+   "sources": [
+    "https://jp-support.fender.com/hc/ja/articles/21416660537229-Fender-Flagship-Tokyo-Store-Information-English-Chinese"
+   ]
+  },
+  "way/1566989752": {
+   "name": "パークハウス清澄白河ステーションサイド",
+   "confidence": "medium",
+   "basis": "白河2-12-3（国土地理院で35m）、地上20階地下1階。同計画のリバーサイド（22-1、51m、20階）の可能性もある",
+   "sources": [
+    "https://www.livable.co.jp/mansion/library/000000055336/"
+   ]
+  },
+  "way/514638283": {
+   "name": "パークタワー東京クラルテステーションフロント",
+   "confidence": "high",
+   "basis": "西小岩1-21-18（国土地理院で65m）、地上20階で高さ65.6mに合う",
+   "sources": [
+    "https://lifullhomes-index.jp/buildings/b-37651908/"
+   ]
+  },
+  "way/200703568": {
+   "name": "ダイアパレス飛鳥山",
+   "confidence": "high",
+   "basis": "滝野川1-66-7（国土地理院で54m）、地下2階付19階建で高さ65.5mに合う（38と同じ高さの別パーツ）",
+   "sources": [
+    "https://house.goo.ne.jp/sp/mansion-library/detail/12986/"
+   ]
+  },
+  "way/200703576": {
+   "name": "ダイアパレス飛鳥山",
+   "confidence": "high",
+   "basis": "滝野川1-66-7（国土地理院で26m）、地下2階付19階建で高さ65.5mに合う",
+   "sources": [
+    "https://house.goo.ne.jp/sp/mansion-library/detail/12986/"
+   ]
+  },
+  "way/149314603": {
+   "name": "iliv",
+   "confidence": "medium",
+   "basis": "隣のilivと同じ高さ66m・隣接17m（Web未確認）",
+   "sources": []
+  },
+  "way/149314665": {
+   "name": "iliv",
+   "confidence": "medium",
+   "basis": "隣のilivと同じ高さ66m・隣接13m（Web未確認）",
+   "sources": []
+  },
+  "way/963204032": {
+   "name": "明治東陽町ビル",
+   "confidence": "medium",
+   "basis": "隣の明治東陽町ビルと同じ高さ65.6m・隣接15m（Web未確認）",
+   "sources": []
+  },
+  "way/154080985": {
+   "name": "東京ビッグサイト（東京国際展示場）",
+   "confidence": "medium",
+   "basis": "隣の会議棟・西展示棟と同じ高さ65.5m・隣接（Web未確認）",
+   "sources": []
+  },
+  "way/154080986": {
+   "name": "東京ビッグサイト（東京国際展示場）",
+   "confidence": "medium",
+   "basis": "隣の西展示棟・会議棟と同じ高さ65.5m・隣接（Web未確認）",
+   "sources": []
+  },
+  "way/154080987": {
+   "name": "東京ビッグサイト（東京国際展示場）",
+   "confidence": "medium",
+   "basis": "隣の会議棟と同じ高さ65.5m・隣接（Web未確認）",
+   "sources": []
+  },
+  "way/154080993": {
+   "name": "東京ビッグサイト（東京国際展示場）",
+   "confidence": "medium",
+   "basis": "隣の会議棟・西展示棟と同じ高さ65.5m・隣接（Web未確認）",
+   "sources": []
+  },
+  "way/154081001": {
+   "name": "東京ビッグサイト（東京国際展示場）",
+   "confidence": "medium",
+   "basis": "隣の会議棟と同じ高さ65.5m・隣接64m（Web未確認）",
+   "sources": []
+  },
+  "way/154081002": {
+   "name": "東京ビッグサイト（東京国際展示場）",
+   "confidence": "medium",
+   "basis": "会議棟と同じ高さ65.5m・同じ敷地内（Web未確認）",
+   "sources": []
+  },
+  "way/543046084": {
+   "name": "東京ビッグサイト（東京国際展示場）",
+   "confidence": "medium",
+   "basis": "隣の西展示棟・会議棟と同じ高さ65.5m・隣接（Web未確認）",
+   "sources": []
+  },
+  "way/144967659": {
+   "name": "住友不動産半蔵門駅前ビル",
+   "confidence": "medium",
+   "basis": "隣の住友不動産半蔵門駅前ビルと同じ高さ65.4m・隣接23m（Web未確認）",
+   "sources": []
+  },
+  "way/144504019": {
+   "name": "パークコート三番町ヒルトップレジデンス",
+   "confidence": "medium",
+   "basis": "隣のパークコート三番町ヒルトップレジデンスと同じ高さ65.3m・隣接10m（Web未確認）",
+   "sources": []
+  },
+  "way/578703801": {
+   "name": "青山オーバルビル",
+   "confidence": "medium",
+   "basis": "隣の青山オーバルビルと同じ高さ64.3m・隣接19m（Web未確認）",
+   "sources": []
+  },
+  "way/175058467": {
+   "name": "東京地下鉄（東京メトロ）本社ビル",
+   "confidence": "medium",
+   "basis": "東上野3-19-6（国土地理院で22m）、OSMの東京地下鉄株式会社が近接。高さ・階数はWeb未確認",
+   "sources": [
+    "https://www.tokyometro.jp/news/2025/221581.html"
+   ]
+  },
+  "way/292725568": {
+   "name": "東京地下鉄（東京メトロ）本社ビル",
+   "confidence": "medium",
+   "basis": "東上野3-19-6（国土地理院で33m）、OSMの東京地下鉄株式会社が3m。高さ・階数はWeb未確認",
+   "sources": [
+    "https://www.tokyometro.jp/news/2025/221581.html"
+   ]
+  },
+  "way/704572335": {
+   "name": "プラウドタワー清澄白河",
+   "confidence": "medium",
+   "basis": "平野3丁目・地上20階（2016年）で高さ64.7mに合う。番地は未確認",
+   "sources": [
+    "https://www.nomu.com/mansion/library/id/P0031594/"
+   ]
+  },
+  "way/234844172": {
+   "name": "ギンザ・グラッセ",
+   "confidence": "medium",
+   "basis": "銀座3-2-15（国土地理院で10m）、OSMの資生堂サロン&スパ銀座（同ビル4階）が7m。地上11階地下1階で高さとの一致は未確認",
+   "sources": [
+    "https://mitsui-shopping-park.com/en/urban/glasse/index.html",
+    "https://mitsui-shopping-park.com/urban/glasse/storeguide/"
+   ]
+  },
+  "way/159801842": {
+   "name": "銀座888ビル",
+   "confidence": "medium",
+   "basis": "銀座8-8-8（国土地理院で20m）、OSMの銀座888が3m。階数・高さはWeb未確認",
+   "sources": [
+    "https://tabelog.com/tokyo/P025109/premiseLst/"
+   ]
+  },
+  "way/138911160": {
+   "name": "MFPR渋谷ビル",
+   "confidence": "medium",
+   "basis": "渋谷1丁目・青山通り裏（こどもの城向かい）、OSMの同ビル駐車場出入口が30m。1992年竣工で14階以上（地下1階）。番地・高さは未確認",
+   "sources": [
+    "https://officee.jp/detail/29754/60100"
+   ]
+  },
+  "way/138910797": {
+   "name": "MFPR渋谷ビル",
+   "confidence": "medium",
+   "basis": "49と同じビルの別パーツとみられる（OSMの同ビル駐車場出入口45m、高さ64.4m）。Web未確認",
+   "sources": [
+    "https://officee.jp/detail/29754/60100"
+   ]
+  },
+  "way/137626245": {
+   "name": "プラーズタワー東新宿",
+   "confidence": "medium",
+   "basis": "OSMのシェアサイクルポート名「プラーズタワー東新宿」が20m、歌舞伎町2丁目。階数・高さはWeb未確認",
+   "sources": []
+  },
+  "way/628098403": {
+   "name": "新宿グランベルホテル",
+   "confidence": "medium",
+   "basis": "歌舞伎町2-14-5（国土地理院で28m）、OSMの同ホテルが14m。12階レストラン・屋上あり、高さは未確認",
+   "sources": [
+    "https://www.gotokyo.org/jp/spot/146/index.html"
+   ]
+  },
+  "way/1576332958": {
+   "name": "ONSEN RYOKAN 由縁 新宿",
+   "confidence": "high",
+   "basis": "新宿5-3-18（国土地理院で26m）、OSMの同館が18m。宿泊棟18階建てで高さ64.1mに合う",
+   "sources": [
+    "https://travel.watch.impress.co.jp/docs/news/1182098.html",
+    "https://www.bousaid.com/?p=28094"
+   ]
+  },
+  "way/252074429": {
+   "name": "河田町ガーデン",
+   "confidence": "medium",
+   "basis": "座標が新宿区河田町3番（旧フジテレビ跡のUR河田町コンフォガーデン＝河田町ガーデン、全4棟）と一致。棟名・高さは未確認",
+   "sources": [
+    "https://www.ur-net.go.jp/east/news/lrmhph000000c4as-att/ur2016_e1007_kawadacho.pdf",
+    "https://www.athome.co.jp/contents/movie/kawadacho01/"
+   ]
+  },
+  "way/252074430": {
+   "name": "河田町ガーデン",
+   "confidence": "medium",
+   "basis": "座標が新宿区河田町3番（旧フジテレビ跡のUR河田町コンフォガーデン＝河田町ガーデン、全4棟）と一致。棟名・高さは未確認",
+   "sources": [
+    "https://www.ur-net.go.jp/east/news/lrmhph000000c4as-att/ur2016_e1007_kawadacho.pdf",
+    "https://www.athome.co.jp/contents/movie/kawadacho01/"
+   ]
+  },
+  "way/153183247": {
+   "name": "JRE代々木一丁目ビル",
+   "confidence": "high",
+   "basis": "座標が代々木1-22と一致。総合設計許可「代々木1丁目計画」代々木1-22-1 高さ64.95m・14階",
+   "sources": [
+    "https://www.toshiseibi.metro.tokyo.lg.jp/basic/keikaku/list_sogo10",
+    "https://www.at-office.jp/choice/ogatabiru/tokyo/S_yoyogikouenn"
+   ]
+  },
+  "way/144866297": {
+   "name": "麹町クリスタルシティ西館",
+   "confidence": "medium",
+   "basis": "麹町4-8の麹町クリスタルシティ（総合設計許可 高さ64m・17階）。西側の棟なので西館と判断（東西の割当は位置からの推定）",
+   "sources": [
+    "https://www.toshiseibi.metro.tokyo.lg.jp/basic/keikaku/list_sogo08",
+    "https://www.livable.co.jp/mansion/library/000000107397/"
+   ]
+  },
+  "way/144866209": {
+   "name": "麹町クリスタルシティ東館",
+   "confidence": "medium",
+   "basis": "座標が麹町4-8とほぼ一致、総合設計許可 麹町クリスタルシティ 高さ64m。東側の棟なので東館と判断（オフィス棟、麹町4-8-1）",
+   "sources": [
+    "https://www.toshiseibi.metro.tokyo.lg.jp/basic/keikaku/list_sogo08",
+    "https://officee.jp/catalog/35845"
+   ]
+  },
+  "way/550351525": {
+   "name": "パークハウス阿佐ヶ谷レジデンス",
+   "confidence": "high",
+   "basis": "座標が阿佐谷南3-35と一致、同所（3-35-8）の地上16階建マンション（2011年）",
+   "sources": [
+    "https://www.city.suginami.tokyo.jp/documents/1905/nintei_ichiran.pdf",
+    "https://www.nomu.com/mansion/library/id/P0027201/"
+   ]
+  },
+  "relation/2712008": {
+   "name": "中野南台パークホームズ",
+   "confidence": "high",
+   "basis": "南台3-6-22の地上18階建（2002年）。座標が南台3-6付近、18階≒62mで一致",
+   "sources": [
+    "https://www.nomu.com/mansion/library/id/P0014039/",
+    "https://www.mec-h.com/selection/detail/B06574"
+   ]
+  },
+  "way/180240951": {
+   "name": "ダイレクトタワー池袋要町",
+   "confidence": "medium",
+   "basis": "池袋3-3の地上19階建（≒62m）。地図上の同名建物（65.4m）と16〜20mで隣接する同じ建物の別パーツと判断",
+   "sources": [
+    "https://www.nomu.com/mansion/library/id/P0027671/",
+    "https://t23m-navi.jp/indexes/d/4190510"
+   ]
+  },
+  "way/180240952": {
+   "name": "ダイレクトタワー池袋要町",
+   "confidence": "medium",
+   "basis": "池袋3-3の地上19階建（≒62m）。地図上の同名建物（65.4m）と16〜20mで隣接する同じ建物の別パーツと判断",
+   "sources": [
+    "https://www.nomu.com/mansion/library/id/P0027671/",
+    "https://t23m-navi.jp/indexes/d/4190510"
+   ]
+  },
+  "way/703434708": {
+   "name": "ザ・ステージオパークフロントタワー",
+   "confidence": "medium",
+   "basis": "隣のザ・ステージオパークフロントタワー（63.4m）と同じ高さ・隣接（24m、Web未確認）",
+   "sources": []
+  },
+  "way/181376633": {
+   "name": "江戸東京博物館",
+   "confidence": "medium",
+   "basis": "隣の江戸東京博物館（62.8m）と同じ高さ・隣接（47m、Web未確認）",
+   "sources": []
+  },
+  "way/685164958": {
+   "name": "東京ポートシティ竹芝 レジデンスタワー",
+   "confidence": "medium",
+   "basis": "隣の東京ポートシティ竹芝 レジデンスタワー（62.3m）と同じ高さ・隣接（7m、Web未確認）",
+   "sources": []
+  },
+  "way/1559001481": {
+   "name": "サンクタス1010タワー",
+   "confidence": "medium",
+   "basis": "隣のサンクタス1010タワー（62.2m）と同じ高さ・隣接（15〜17m、Web未確認）",
+   "sources": []
+  },
+  "way/1559001930": {
+   "name": "サンクタス1010タワー",
+   "confidence": "medium",
+   "basis": "隣のサンクタス1010タワー（62.2m）と同じ高さ・隣接（15〜17m、Web未確認）",
+   "sources": []
+  },
+  "way/1383403063": {
+   "name": "庭のホテル",
+   "confidence": "medium",
+   "basis": "隣の庭のホテル（61.7m）と同じ高さ・隣接（20m、Web未確認）",
+   "sources": []
+  },
+  "way/196953768": {
+   "name": "如水会館",
+   "confidence": "medium",
+   "basis": "隣の如水会館（61.7m）と同じ高さ・隣接（18〜27m、Web未確認）",
+   "sources": []
+  },
+  "way/198122046": {
+   "name": "如水会館",
+   "confidence": "medium",
+   "basis": "隣の如水会館（61.7m）と同じ高さ・隣接（18〜27m、Web未確認）",
+   "sources": []
+  },
+  "way/250265923": {
+   "name": "ヴェレーナ王子",
+   "confidence": "medium",
+   "basis": "隣のヴェレーナ王子（61.5m）と同じ高さ・隣接（56m、Web未確認）",
+   "sources": []
+  },
+  "way/1567079418": {
+   "name": "豊洲プライムスクエア",
+   "confidence": "medium",
+   "basis": "隣の豊洲プライムスクエア（61.2m）と同じ高さ・隣接（19m、Web未確認）",
+   "sources": []
+  },
+  "way/96350541": {
+   "name": "青山パラシオタワー",
+   "confidence": "medium",
+   "basis": "隣の青山パラシオタワー（61.1m）と同じ高さ・隣接（37m。地図名はサーブコープ青山パラシオタワー、Web未確認）",
+   "sources": []
+  },
+  "way/1553760455": {
+   "name": "クリスタルマークス",
+   "confidence": "medium",
+   "basis": "隣のクリスタルマークス（60.9m）と同じ高さ・隣接（13〜26m、Web未確認）",
+   "sources": []
+  },
+  "way/1553762465": {
+   "name": "クリスタルマークス",
+   "confidence": "medium",
+   "basis": "隣のクリスタルマークス（60.9m）と同じ高さ・隣接（13〜26m、Web未確認）",
+   "sources": []
+  },
+  "way/145403193": {
+   "name": "内幸町東急ビル",
+   "confidence": "medium",
+   "basis": "隣の内幸町東急ビル（60.8m）と同じ高さ・隣接（15m、Web未確認）",
+   "sources": []
+  },
+  "way/981938440": {
+   "name": "パークハウス清澄白河リバーサイド",
+   "confidence": "high",
+   "basis": "座標が白河2-22（2-22-1、地下1階付20階建・370戸、2005年）と一致、20階≒62m",
+   "sources": [
+    "https://www.livable.co.jp/mansion/library/000000055337/",
+    "https://house.goo.ne.jp/sp/mansion-library/detail/17216/"
+   ]
+  },
+  "way/981938441": {
+   "name": "パークハウス清澄白河リバーサイド",
+   "confidence": "high",
+   "basis": "座標が白河2-22（2-22-1、地下1階付20階建・370戸、2005年）と一致、20階≒62m",
+   "sources": [
+    "https://www.livable.co.jp/mansion/library/000000055337/",
+    "https://house.goo.ne.jp/sp/mansion-library/detail/17216/"
+   ]
+  },
+  "way/1566989556": {
+   "name": "パークハウス清澄白河リバーサイド",
+   "confidence": "high",
+   "basis": "座標が白河2-22（2-22-1、地下1階付20階建・370戸、2005年）と一致、20階≒62m",
+   "sources": [
+    "https://www.livable.co.jp/mansion/library/000000055337/",
+    "https://house.goo.ne.jp/sp/mansion-library/detail/17216/"
+   ]
+  },
+  "way/1566989956": {
+   "name": "パークハウス清澄白河リバーサイド",
+   "confidence": "high",
+   "basis": "座標が白河2-22（2-22-1、地下1階付20階建・370戸、2005年）と一致、20階≒62m",
+   "sources": [
+    "https://www.livable.co.jp/mansion/library/000000055337/",
+    "https://house.goo.ne.jp/sp/mansion-library/detail/17216/"
+   ]
+  },
+  "way/981938437": {
+   "name": "パークハウス清澄白河リバーサイド",
+   "confidence": "medium",
+   "basis": "白河2-22と2-12（ステーションサイド、同じく20階建）の境目付近。2-22寄りなのでリバーサイドと判断",
+   "sources": [
+    "https://www.livable.co.jp/mansion/library/000000055337/",
+    "https://www.livable.co.jp/mansion/library/000000055336/"
+   ]
+  },
+  "way/249847199": {
+   "name": "東京メガシティ",
+   "confidence": "high",
+   "basis": "赤羽北3丁目の地上20階建・全5棟863戸（2004年）、20階≒62m。棟名は未特定",
+   "sources": [
+    "https://www.nomu.com/mansion/library/id/P0010050/",
+    "https://www.livable.co.jp/mansion/library/000000049799/"
+   ]
+  },
+  "way/229033318": {
+   "name": "ヒューリック小舟町ビル",
+   "confidence": "medium",
+   "basis": "座標が日本橋小舟町8-1（ヒューリック小舟町ビル、地上12階・地下3階、1994年）と20mで一致。高さは階数からやや高め",
+   "sources": [
+    "https://compalyze.co.jp/building/610",
+    "https://officee.jp/detail/32430/248017"
+   ]
+  },
+  "way/220414384": {
+   "name": "友愛会館",
+   "confidence": "high",
+   "basis": "座標が芝2-20（友愛会館 芝2-20-12）と一致、OSMに「友愛会館」ポート。総合設計許可「友愛会館建替え計画」高さ64.15m・16階",
+   "sources": [
+    "https://www.toshiseibi.metro.tokyo.lg.jp/basic/keikaku/list_sogo14"
+   ]
+  },
+  "way/220414400": {
+   "name": "友愛会館",
+   "confidence": "high",
+   "basis": "座標が芝2-20（友愛会館 芝2-20-12）と一致、OSMに「友愛会館」ポート。総合設計許可「友愛会館建替え計画」高さ64.15m・16階",
+   "sources": [
+    "https://www.toshiseibi.metro.tokyo.lg.jp/basic/keikaku/list_sogo14"
+   ]
+  },
+  "relation/21603990": {
+   "name": "豊洲アーバンポイント",
+   "confidence": "high",
+   "basis": "座標が豊洲5-5と一致、豊洲アーバンポイント（豊洲5-5-13、地上12階・2012年）。OSMも12階。総合設計許可「豊洲五丁目計画」高さ63.29m・12階",
+   "sources": [
+    "https://officee.jp/detail/46170/482432",
+    "https://www.toshiseibi.metro.tokyo.lg.jp/basic/keikaku/list_sogo14"
+   ]
+  },
+  "way/1567079506": {
+   "name": "豊洲アーバンポイント",
+   "confidence": "high",
+   "basis": "座標が豊洲5-5と一致、豊洲アーバンポイント（豊洲5-5-13、地上12階・2012年）。OSMも12階。総合設計許可「豊洲五丁目計画」高さ63.29m・12階",
+   "sources": [
+    "https://officee.jp/detail/46170/482432",
+    "https://www.toshiseibi.metro.tokyo.lg.jp/basic/keikaku/list_sogo14"
+   ]
+  },
+  "way/175428980": {
+   "name": "リバーフェイス（南千住リバーフェース）",
+   "confidence": "medium",
+   "basis": "南千住3丁目の地上20階建2棟・303戸（2009年、地番3-189-1他）。総合設計許可「南千住3丁目計画」高さ65.94m・20階と一致。2棟の割当・番地は未確認",
+   "sources": [
+    "https://www.e-mansion.co.jp/bbs/thread/44232/",
+    "https://www.rehouse.co.jp/mansionlibrary/ABM0000937/"
+   ]
+  },
+  "way/175428990": {
+   "name": "リバーフェイス（南千住リバーフェース）",
+   "confidence": "medium",
+   "basis": "南千住3丁目の地上20階建2棟・303戸（2009年、地番3-189-1他）。総合設計許可「南千住3丁目計画」高さ65.94m・20階と一致。2棟の割当・番地は未確認",
+   "sources": [
+    "https://www.e-mansion.co.jp/bbs/thread/44232/",
+    "https://www.rehouse.co.jp/mansionlibrary/ABM0000937/"
+   ]
+  },
+  "way/1150073118": {
+   "name": "Brillia Tower 代々木公園 CLASSY",
+   "confidence": "medium",
+   "basis": "富ヶ谷1丁目で該当規模は総合設計許可「富ヶ谷一丁目プロジェクト」（高さ67.15m・19階＝本物件）のみ。OSMでは17階の建物パーツ。地図上の同名点とは約95m離れる",
+   "sources": [
+    "https://www.nomu.com/mansion/id/RE570471/"
+   ]
+  },
+  "way/1150073119": {
+   "name": "Brillia Tower 代々木公園 CLASSY",
+   "confidence": "medium",
+   "basis": "富ヶ谷1丁目で該当規模は総合設計許可「富ヶ谷一丁目プロジェクト」（高さ67.15m・19階＝本物件）のみ。OSMでは17階の建物パーツ。地図上の同名点とは約95m離れる",
+   "sources": [
+    "https://www.nomu.com/mansion/id/RE570471/"
+   ]
+  },
+  "way/689933002": {
+   "name": "東京蒲田スクエアタワー",
+   "confidence": "high",
+   "basis": "座標が蒲田4-23と一致、東京蒲田スクエアタワー（蒲田4-23-3、地上20階・2008年）。20階≒63mで一致",
+   "sources": [
+    "https://t23m-navi.jp/indexes/d/5742",
+    "https://www.livable.co.jp/mansion/library/000000070746/"
+   ]
+  },
+  "way/1427231405": {
+   "name": "銀座6丁目-SQUARE",
+   "confidence": "high",
+   "basis": "座標が銀座6-17と一致（20m）、銀座6丁目-SQUARE（銀座6-17-1、地上16階）。16階≒63mで一致",
+   "sources": [
+    "https://officee.jp/detail/65767/385596"
+   ]
   }
  }
 }
