@@ -8,6 +8,7 @@ describe("マンション・オフィスビルのブランドの一覧", () => {
     expect(brandOfName("mansion", "ザ・パークハウス 西新宿タワー60")?.company).toBe("三菱地所レジデンス");
     expect(brandOfName("mansion", "パークコート赤坂檜町ザ タワー")?.company).toBe("三井不動産レジデンシャル");
     expect(brandOfName("mansion", "ＢＲＩＬＬＩＡ ＴＯＷＥＲ")?.id).toBe("brillia");
+    expect(brandOfName("mansion", "パークキューブ西ヶ原ステージ")?.id).toBe("parkcube");
     expect(brandOfName("mansion", "新宿パークタワー")).toBeNull();
     expect(brandOfName("mansion", "住友不動産新宿グランドタワー")).toBeNull(); // オフィスはマンションの一覧に入れない
     expect(brandOfName("office", "住友不動産新宿グランドタワー")?.company).toBe("住友不動産");
