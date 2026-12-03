@@ -608,7 +608,8 @@ export function MapView(p: Props) {
       loadNames();
       readyRef.current = true;
       setReady(true);
-      if (latest.current.autoLocate) locate.locate({ silent: true, accept: isInJapan });
+      // 「許可しますか」で OK → 読み込み直した直後は、自動取得の代わりにボタンを押したのと同じ取り直し（断られたら手順を出す）
+      if (!locate.afterReload() && latest.current.autoLocate) locate.locate({ silent: true, accept: isInJapan });
       // 「読み込み中」は地図が描ける時点で消す（idle まで待つと周辺タイルを全部読むまで消えず、スマホで数十秒かかる）
       latest.current.onReady?.();
       // 会社の情報（数MB）は地図が描けてから読む（components/Hints.tsx）

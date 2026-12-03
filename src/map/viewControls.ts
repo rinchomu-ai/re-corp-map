@@ -46,6 +46,24 @@ export const LOCATION_SETTINGS_GUIDE = [
   "いったん東京駅周辺を表示します。",
 ].join("\n");
 
+/** 「許可しますか」で OK を押して読み込み直したかの印（このタブの中だけ）。"1"＝読み込み直した直後、"done"＝読み込み直しても断られた */
+const RELOAD_KEY = "rcm-locate-reload";
+function readReload(): string | null {
+  try {
+    return sessionStorage.getItem(RELOAD_KEY);
+  } catch {
+    return "done"; // 使えないブラウザでは読み込み直さない（くり返し読み込まないように）
+  }
+}
+function storeReload(v: string | null) {
+  try {
+    if (v === null) sessionStorage.removeItem(RELOAD_KEY);
+    else sessionStorage.setItem(RELOAD_KEY, v);
+  } catch {
+    /* 使えなくても動く */
+  }
+}
+
 /** 位置情報のエラーを日本語の案内にする */
 export function geolocationErrorMessage(code: number | undefined): string {
   if (code === 1)
@@ -148,6 +166,21 @@ export class LocateControl implements maplibregl.IControl {
     private onError: (msg: string) => void,
     private fallback?: { lng: number; lat: number; zoom: number },
   ) {}
+
+  /** ページを読み込み直す（テストで差し替える） */
+  reload = () => location.reload();
+
+  /**
+   * 「許可しますか」で OK → 読み込み直した直後なら、もう一度現在地を取る（ブラウザが聞き直す）。取りに行ったら true。
+   * 地図ができたときに、起動時の自動取得の代わりに呼ぶ
+   */
+  afterReload(): boolean {
+    if (readReload() !== "1") return false;
+    storeReload("done");
+    this.retried = true;
+    this.locate();
+    return true;
+  }
 
   private toFallback() {
     if (this.fallback && this.map) this.map.flyTo({ center: [this.fallback.lng, this.fallback.lat], zoom: this.fallback.zoom, essential: true });
@@ -346,6 +379,7 @@ export class LocateControl implements maplibregl.IControl {
       (pos) => {
         const manual = done();
         this.retried = false;
+        storeReload(null);
         const { longitude: lng, latitude: lat } = pos.coords;
         this.onPosition(pos);
         this.startWatch();
@@ -358,9 +392,15 @@ export class LocateControl implements maplibregl.IControl {
         this.retried = false;
         if (!manual) return;
         if (err?.code === 1 && !retried) return this.askAgain();
-        // 「許可します」を選んでも、ブラウザが拒否を覚えているとサイトからは聞き直せない。設定の手順を必ず見える形で出し、東京駅周辺へ
-        // （2026-12-03 ユーザー指摘「OKを押しても何も起きない」）
+        // 「許可します」を選んでも、ブラウザが拒否を覚えているとその場では聞き直せない。
+        // 読み込み直すと聞き直すブラウザが多い（iPhone の Safari など）ので、1回だけ自動で読み込み直して、起動時に取り直す（afterReload）。
+        // それでもだめなら、設定の手順を必ず見える形で出し、東京駅周辺へ（2026-12-03 ユーザー指摘「OKを押しても何も起きない」「OKでやってくれるのでは」）
         if (err?.code === 1 && retried) {
+          if (readReload() !== "done") {
+            storeReload("1");
+            return this.reload();
+          }
+          storeReload(null);
           window.alert(LOCATION_SETTINGS_GUIDE);
           return this.toFallback();
         }

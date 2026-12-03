@@ -61,10 +61,13 @@ describe("現在地ボタン", () => {
     expect(t.map.flyTo).toHaveBeenCalledWith(expect.objectContaining({ center: [139.7, 35.6] }));
   });
 
-  it("起動時の自動取得だけなら、断られても何も出さない。押したときは「許可しますか」を出し、はいで取り直す（また断られたら設定の手順を出して東京駅へ）", () => {
+  it("起動時の自動取得だけなら、断られても何も出さない。押したときは「許可しますか」を出し、OKで取り直す。だめなら1回だけ読み込み直して聞き直し、それでもだめなら手順を出して東京駅へ", () => {
+    sessionStorage.clear();
     const a = setup();
     const ask = vi.spyOn(window, "confirm").mockReturnValue(true);
     const guide = vi.spyOn(window, "alert").mockImplementation(() => undefined);
+    const reload = vi.fn();
+    a.ctrl.reload = reload;
     a.ctrl.locate({ silent: true });
     a.pending[0].ng({ code: 1 });
     expect(ask).not.toHaveBeenCalled();
@@ -72,11 +75,26 @@ describe("現在地ボタン", () => {
     a.btn.click();
     a.pending[1].ng({ code: 1 });
     expect(ask).toHaveBeenCalledTimes(1);
-    expect(a.geo.getCurrentPosition).toHaveBeenCalledTimes(3); // はい → もう一度たずねる
-    a.pending[2].ng({ code: 1 });
+    a.pending[2].ng({ code: 1 }); // OK → 取り直しても断られた
+    expect(reload).toHaveBeenCalledTimes(1);
+    expect(guide).not.toHaveBeenCalled();
+    // 読み込み直したあと（新しい画面）：自動取得の代わりに取り直す
+    const b = setup();
+    expect(b.ctrl.afterReload()).toBe(true);
+    b.pending[0].ng({ code: 1 });
     expect(ask).toHaveBeenCalledTimes(1); // 2回は聞かない
     expect(guide).toHaveBeenCalledWith(expect.stringMatching(/Webサイトの設定/));
-    expect(a.map.flyTo).toHaveBeenCalledWith(expect.objectContaining({ center: [139.767, 35.681] }));
+    expect(b.map.flyTo).toHaveBeenCalledWith(expect.objectContaining({ center: [139.767, 35.681] }));
+    expect(b.ctrl.afterReload()).toBe(false); // くり返さない
+  });
+
+  it("読み込み直したあとに許可されたら、現在地へ移動する", () => {
+    sessionStorage.setItem("rcm-locate-reload", "1");
+    const t = setup();
+    expect(t.ctrl.afterReload()).toBe(true);
+    t.pending[0].ok(pos(139.7, 35.6));
+    expect(t.map.flyTo).toHaveBeenCalledWith(expect.objectContaining({ center: [139.7, 35.6] }));
+    expect(sessionStorage.getItem("rcm-locate-reload")).toBeNull();
   });
 
   it("断られているときに「許可しますか」でキャンセルを選んだら、東京駅周辺へ移動する", () => {
