@@ -111,6 +111,10 @@ const wdIn = (ring: Ring) => {
   return out;
 };
 
+// 0. 1棟ずつ Web で調べた名前（data/curated/tall-research-names.json。住所と高さで照合。2026-12-03 ユーザー指示「高い順に調べて」）。いちばん優先
+type Researched = { name: string; confidence: "high" | "medium"; basis?: string; sources?: string[] };
+const RN = join(ROOT, "data/curated/tall-research-names.json");
+const researched: Record<string, Researched> = existsSync(RN) ? JSON.parse(readFileSync(RN, "utf8")).buildings : {};
 const names: Record<string, { lng: number; lat: number; names: [string, string][] }> = {};
 const info: Record<string, { lng: number; lat: number; floors: number | null; year: string | null; architect: string | null; qid: string; name: string }> = {};
 const stat: Record<string, number> = {};
@@ -134,7 +138,9 @@ for (const [cid, t] of Object.entries(tall)) {
   const a = area(t.ring);
   const parent = osmAt(lng, lat).filter((o) => o.cid !== cid && inside(lng, lat, o.ring) && area(o.ring) >= a * 0.8).sort((p, q) => area(p.ring) - area(q.ring))[0];
   let got: [string, string] | null = null;
-  if (parent) got = [parent.name, "name:地図の重なる建物"];
+  const rs = researched[cid];
+  if (rs?.name) got = [rs.name, rs.confidence === "high" ? "name:Web調査（住所と高さが一致）" : "name:Web調査（住所か高さだけ一致）"];
+  if (!got && parent) got = [parent.name, "name:地図の重なる建物"];
   if (!got) {
     const p = plAt(lng, lat).filter((p) => inside(lng, lat, p.ring)).sort((p, q) => area(p.ring) - area(q.ring))[0];
     // 郵便局・交番などは大きな建物の中のテナントのことが多いので、建物名には使わない
