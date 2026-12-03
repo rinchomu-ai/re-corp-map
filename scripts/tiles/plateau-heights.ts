@@ -141,7 +141,8 @@ async function runArea(file: string, areaKey: string, area: Area): Promise<{ hei
       for (let i = 0; i < L.length; i++) {
         const f = L.feature(i);
         const h = f.properties.measuredHeight;
-        if (typeof h !== "number" || !(h > 0)) continue;
+        // 元のタイルには 1e+298 のような壊れた値が少しある（23区で500棟ほど）。東京スカイツリー（634m）より高いものは使わない（2026-12-03）
+        if (typeof h !== "number" || !(h > 0) || h >= 700) continue;
         const rings = f.loadGeometry().map((r) => r.map((p) => [toLon(x + p.x / L.extent, PZ), toLat(y + p.y / L.extent, PZ)] as [number, number]));
         let a = Infinity, b = Infinity, c = -Infinity, d = -Infinity;
         for (const [lo, la] of rings[0] ?? []) {

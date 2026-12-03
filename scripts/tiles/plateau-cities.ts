@@ -80,7 +80,8 @@ for (const code of order) {
       console.log(`${code} ${p.title}：${res.url}`);
       execFileSync("curl", ["-s", "-L", "-m", "5400", "--retry", "3", "-o", zip, res.url]);
       const out = tsx(["scripts/tiles/plateau-citygml.ts", zip, nd]);
-      const b = Number(/建物: (\d+)/.exec(out)?.[1] ?? 0);
+      // 最後の結果は console.log のオブジェクト（「{ '建物': 123, ... }」のように、名前が ' で囲まれる）
+      const b = Number(/'?建物'?: (\d+)/.exec(out.slice(out.lastIndexOf("{")))?.[1] ?? 0);
       rmSync(zip, { force: true });
       if (b >= 1000) {
         got = { dataset: ds.name, title: p.title, year: ds.year, buildings: b };
@@ -91,8 +92,8 @@ for (const code of order) {
     if (!got) throw new Error("CityGML の建物が見つからない");
     const name = got.title.replace(/^3D都市モデル（Project PLATEAU）/, "").replace(/（\d{4}年度）$/, "").trim() || code;
     const out = tsx(["scripts/tiles/plateau-heights.ts", pm, "--area=city", `--code=${code}`, `--name=${name}`, `--year=${got.year}`, `--ndjson=${nd}`]);
-    const last = out.trim().split("\n").at(-1) ?? "";
-    const num = (k: string) => Number(new RegExp(`${k}: (\\d+)`).exec(last)?.[1] ?? 0);
+    const last = out.slice(out.lastIndexOf("{")); // 結果のオブジェクト（複数行になることがある）
+    const num = (k: string) => Number(new RegExp(`'?${k}'?: (\\d+)`).exec(last)?.[1] ?? 0);
     done[code] = { name, dataset: got.dataset, buildings: got.buildings, heights: num("高さを割り当てた建物"), extra: num("地図にない建物"), cells: num("マス"), minutes: Math.round((Date.now() - t0) / 6000) / 10, at: new Date().toISOString() };
     console.log(`  → ${JSON.stringify(done[code])}`);
   } catch (e) {

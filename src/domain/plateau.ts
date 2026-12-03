@@ -46,6 +46,7 @@ export function loadMeasuredHeightsIn(view: [number, number, number, number]): P
             .catch(() => ({ heights: {} }))
             .then((f: { heights?: Record<string, number> }) => {
               for (const [cid, h] of Object.entries(f.heights ?? {})) {
+                if (!(h > 0 && h < 700)) continue; // 壊れた値（1e+298 など）は使わない（2026-12-03）
                 heights.set(cid, h);
                 out.set(cid, h);
               }
