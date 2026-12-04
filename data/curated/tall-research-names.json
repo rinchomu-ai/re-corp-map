@@ -3105,6 +3105,373 @@
    "confidence": "medium",
    "basis": "本郷一丁目・総合設計一覧に東洋学園大学本郷キャンパス新校舎（12階・58m）、キャンパス所在地1-26の位置から90m、PLATEAU名の東洋学園大学が83m",
    "sources": []
+  },
+  "way/145096330": {
+   "name": "麹町弘済ビルディング",
+   "confidence": "medium",
+   "basis": "麹町5-1の旧弘済会館跡（弘済会館の隣46m）に2025年竣工の地上12階オフィス。階数は高さ57.9mと整合するが番地の一致は未確認",
+   "sources": [
+    "https://officee.jp/detail/69932/427645"
+   ]
+  },
+  "way/119996965": {
+   "name": "穴水ビル",
+   "confidence": "medium",
+   "basis": "OSMでこの建物内にジョナサン芝公園店があり、同店の住所は芝2-1-27穴水ビル2F（番地位置も85mで一致）。階数・高さは未確認",
+   "sources": [
+    "https://www.city.minato.tokyo.jp/gomigenryou/tabekiri/0301jonathanshibakouen.html",
+    "https://www.homes.co.jp/archive/b-920789/"
+   ]
+  },
+  "way/654659840": {
+   "name": "ONE SHINKAWA（旧 新川共同ビル）",
+   "confidence": "high",
+   "basis": "総合設計一覧の新川共同ビル（新川1-23、57.5m・14階）と位置・高さ一致。現名称ONE SHINKAWA（新川1-23-5、1990年竣工・14階）",
+   "sources": [
+    "https://officee.jp/detail/35140/463147"
+   ]
+  },
+  "way/260397392": {
+   "name": "シティテラス目白",
+   "confidence": "high",
+   "basis": "豊島区高田2丁目・学習院下駅徒歩1分の地上18階マンション（2008年）。位置と高さ57.6mが整合",
+   "sources": [
+    "https://www.livable.co.jp/mansion/library/000000071118/"
+   ]
+  },
+  "way/458911952": {
+   "name": "ザ・パークハウス グラン 千鳥ヶ淵",
+   "confidence": "medium",
+   "basis": "三番町・内堀通りと千鳥ヶ淵緑道の角地の地上14階地下2階マンション（2015年）。位置は整合、高さは未確認",
+   "sources": [
+    "https://www.livable.co.jp/mansion/library/000000073854/overview/"
+   ]
+  },
+  "way/326447594": {
+   "name": "ザ・プリンス さくらタワー東京",
+   "confidence": "medium",
+   "basis": "隣のザ・プリンス さくらタワー東京と同じ高さ57.6m・隣接（Web未確認）",
+   "sources": []
+  },
+  "way/149379827": {
+   "name": "銀座朝日ビル（ハイアット セントリック 銀座 東京）",
+   "confidence": "high",
+   "basis": "OSMの建物住所タグがTokyo Ginza Asahi Building。銀座6-6-7・地上12階（2017年竣工）で高さ56.6mと整合",
+   "sources": [
+    "https://www.nikkan.co.jp/articles/view/00338298",
+    "https://www.timeout.com/tokyo/hotels/ginza-asahi-building"
+   ]
+  },
+  "way/149147731": {
+   "name": "MIKIMOTO 銀座2",
+   "confidence": "medium",
+   "basis": "隣のMIKIMOTO 銀座2と同じ高さ57.2m・隣接15m（Web未確認）",
+   "sources": []
+  },
+  "way/138871300": {
+   "name": "青山学院大学 総研ビル（14号館）",
+   "confidence": "medium",
+   "basis": "隣の総研ビル(14号館)と同じ高さ56.7m・52m（Web未確認）",
+   "sources": []
+  },
+  "way/297862741": {
+   "name": "東洋熱工業",
+   "confidence": "medium",
+   "basis": "隣の東洋熱工業と同じ高さ57m・隣接21m（Web未確認）",
+   "sources": []
+  },
+  "way/520446645": {
+   "name": "渋谷東口ビル",
+   "confidence": "medium",
+   "basis": "隣の渋谷東口ビルと同じ高さ56.5m・隣接30m（Web未確認）",
+   "sources": []
+  },
+  "way/149379752": {
+   "name": "TOKIO MODE CENTER BUILDING",
+   "confidence": "medium",
+   "basis": "隣のTOKIO MODE CENTER BUILDINGと同じ高さ55.9m・隣接10m（Web未確認）",
+   "sources": []
+  },
+  "way/1567079604": {
+   "name": "昭和医科大学江東豊洲病院",
+   "confidence": "medium",
+   "basis": "隣の昭和医科大学江東豊洲病院と同じ高さ55.9m・隣接33m（Web未確認）",
+   "sources": []
+  },
+  "way/172281549": {
+   "name": "NSS-2ビル",
+   "confidence": "medium",
+   "basis": "位置が港南2-13番（5m）で、同番地のNSS-2ビル（港南2-13-34、1993年・11階以上、2008年増築棟あり）。高さ57mは未確認",
+   "sources": [
+    "https://officee.jp/detail/37725/47303"
+   ]
+  },
+  "way/172281564": {
+   "name": "NSS-2ビル",
+   "confidence": "medium",
+   "basis": "隣のway/172281549と同じ高さ57m・15mで同じ建物の別パーツとみられる（港南2-13、NSS-2ビル）。高さは未確認",
+   "sources": [
+    "https://officee.jp/detail/37725/47303"
+   ]
+  },
+  "way/144384691": {
+   "name": "九段センタービル",
+   "confidence": "medium",
+   "basis": "位置が九段北4-1番（16m）で、同番地の九段センタービル（九段北4-1-7、1989年・11階、基準階461坪）。高さ56.6mは11階事務所として整合するが未確認",
+   "sources": [
+    "https://officee.jp/catalog/36974"
+   ]
+  },
+  "way/144384801": {
+   "name": "九段センタービル",
+   "confidence": "medium",
+   "basis": "隣のway/144384691と同じ高さ56.6m・28mで同じ建物の別パーツとみられる（九段北4-1-7）",
+   "sources": [
+    "https://officee.jp/catalog/36974"
+   ]
+  },
+  "way/144483540": {
+   "name": "イタリア文化会館",
+   "confidence": "high",
+   "basis": "総合設計一覧のイタリア文化会館（55.82m・12階）と高さ一致、九段南2-1-30の位置から28m",
+   "sources": []
+  },
+  "way/144483601": {
+   "name": "イタリア文化会館",
+   "confidence": "medium",
+   "basis": "隣のway/144483540（イタリア文化会館）とほぼ同じ高さ56.4mで隣接、同じ建物の別パーツとみられる（Web未確認）",
+   "sources": []
+  },
+  "way/149147901": {
+   "name": "銀座アイタワー（総合設計許可時の名称：銀座P.銀座アイタワー）",
+   "confidence": "medium",
+   "basis": "総合設計一覧の銀座P.銀座アイタワー（銀座2-5-19外、56.1m・17階）と高さが近く、2-5-19の位置から32m。現在の名称はWeb未確認",
+   "sources": []
+  },
+  "way/1182060078": {
+   "name": "銀座アイタワー（総合設計許可時の名称：銀座P.銀座アイタワー）",
+   "confidence": "medium",
+   "basis": "総合設計一覧の銀座P.銀座アイタワー（銀座2-5-19外、56.1m・17階）と高さが近く、2-5-19の位置から27m。現在の名称はWeb未確認",
+   "sources": []
+  },
+  "way/149147761": {
+   "name": "銀座アイタワー（総合設計許可時の名称：銀座P.銀座アイタワー）",
+   "confidence": "medium",
+   "basis": "総合設計一覧の銀座P.銀座アイタワー（銀座2-5-19外、56.1m・17階）と高さ55.9mが近く、2-5-19の位置から14m。現在の名称はWeb未確認",
+   "sources": []
+  },
+  "way/149147891": {
+   "name": "銀座アイタワー（総合設計許可時の名称：銀座P.銀座アイタワー）",
+   "confidence": "medium",
+   "basis": "総合設計一覧の銀座P.銀座アイタワー（銀座2-5-19外、56.1m・17階）と高さ55.9mが近く、2-5-19の位置から9m。現在の名称はWeb未確認",
+   "sources": []
+  },
+  "way/159801691": {
+   "name": "GINZA GREENビル",
+   "confidence": "medium",
+   "basis": "OSMでこの建物内にGinza Greenの事務所点があり、GINZA GREENビルの住所 銀座7-8-7 の位置から19m（2001年竣工、11階以上）。高さ56.8mは未確認",
+   "sources": [
+    "https://www.at-office.jp/detail/72618"
+   ]
+  },
+  "way/165456530": {
+   "name": "ザ・ゲートホテル雷門 by HULIC",
+   "confidence": "high",
+   "basis": "住所 雷門2-16-11 の位置から16m。13階ロビー・14階テラスの14階建てホテルで高さ56.1mと整合",
+   "sources": [
+    "https://travel.yahoo.co.jp/00001822"
+   ]
+  },
+  "way/1491189632": {
+   "name": "ザ・ゲートホテル雷門 by HULIC",
+   "confidence": "medium",
+   "basis": "隣のway/165456530と同じ高さ56.1m・22mで同じ建物の別パーツとみられる（雷門2-16-11から40m）",
+   "sources": [
+    "https://travel.yahoo.co.jp/00001822"
+   ]
+  },
+  "way/99475280": {
+   "name": "KN浅草ビル",
+   "confidence": "medium",
+   "basis": "OSMでこの建物にKN浅草ビル（浅草1-10-5、ソフトバンク浅草）の住所タグ。1991年竣工・EV1基で、高さ56.8mは未確認",
+   "sources": [
+    "https://www.at-office.jp/detail/37541"
+   ]
+  },
+  "way/297866462": {
+   "name": "PMO日本橋茅場町",
+   "confidence": "high",
+   "basis": "位置が日本橋茅場町3-11番（6m）で、PMO日本橋茅場町（茅場町3-11-10）は12階建て。高さ56.7mと整合",
+   "sources": [
+    "https://officee.jp/detail/48693/274894"
+   ]
+  },
+  "way/297866502": {
+   "name": "PMO日本橋茅場町",
+   "confidence": "medium",
+   "basis": "隣のway/297866462と同じ高さ56.7m・12mで同じ建物の別パーツとみられる（茅場町3-11-10）",
+   "sources": [
+    "https://officee.jp/detail/48693/274894"
+   ]
+  },
+  "way/614601481": {
+   "name": "相互館110タワー",
+   "confidence": "medium",
+   "basis": "位置が京橋3-7番（17m）で相互館110タワー（京橋3-7-1）と同じ番地、本体（69.8m）の44m隣。低層側の別パーツとみられる（Web未確認）",
+   "sources": [
+    "https://www.at-office.jp/detail/44730"
+   ]
+  },
+  "way/197996255": {
+   "name": "クレストシティレジデンス",
+   "confidence": "medium",
+   "basis": "勝どき5丁目の地上18階・495戸の大規模マンション（2007年）。名前つきのクレストシティレジデンス（60m）の71m隣で、18階として高さ56.6mは整合。別棟部分とみられる",
+   "sources": [
+    "https://www.livable.co.jp/mansion/library/000000084274/"
+   ]
+  },
+  "way/229033870": {
+   "name": "METLIFE日本橋本町ビル",
+   "confidence": "medium",
+   "basis": "位置が日本橋本町1-1番（12m）で、METLIFE日本橋本町ビル（本町1-1-1、2003年・12階以上・EV5基）。高さ56.4mは12階事務所と整合するが総階数未確認",
+   "sources": [
+    "https://officee.jp/detail/32007/139229"
+   ]
+  },
+  "way/229035634": {
+   "name": "METLIFE日本橋本町ビル",
+   "confidence": "medium",
+   "basis": "隣のway/229033870と同じ高さ56.4m・20mで同じ建物の別パーツとみられる（本町1-1-1）",
+   "sources": [
+    "https://officee.jp/detail/32007/139229"
+   ]
+  },
+  "way/145127475": {
+   "name": "鹿島建設本社ビル",
+   "confidence": "medium",
+   "basis": "位置が元赤坂1-3番（26m）で鹿島建設本社（元赤坂1-3-1）と同じ番地、名前つきの鹿島建設（64.2m）の29m隣。高さは異なり、本社の別棟・別パーツとみられる（Web未確認）",
+   "sources": []
+  },
+  "way/149155849": {
+   "name": "読売並木通りビル",
+   "confidence": "high",
+   "basis": "住所 銀座3-3-5 の位置から39m（番地3-3から11m）。地下3階・地上10階・塔屋2階、最高高さ58mで56.5mと整合",
+   "sources": [
+    "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal27_06.pdf",
+    "https://digitalpr.jp/pdf.php?r=31734"
+   ]
+  },
+  "way/149155888": {
+   "name": "読売並木通りビル",
+   "confidence": "high",
+   "basis": "住所 銀座3-3-5 の位置から18m。最高高さ58m・地上10階で56.5mと整合（隣のway/149155849と同じ高さの別パーツ）",
+   "sources": [
+    "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal27_06.pdf",
+    "https://digitalpr.jp/pdf.php?r=31734"
+   ]
+  },
+  "way/582209084": {
+   "name": "ダイワロイネットホテル東京大崎",
+   "confidence": "medium",
+   "basis": "隣のダイワロイネットホテル東京大崎と同じ高さ52.7m・隣接（Web未確認）",
+   "sources": []
+  },
+  "way/146584175": {
+   "name": "フォンテ青山",
+   "confidence": "medium",
+   "basis": "隣のフォンテ青山と同じ高さ52.6m・隣接（Web未確認）",
+   "sources": []
+  },
+  "way/210907053": {
+   "name": "住友不動産飯田橋ビル",
+   "confidence": "medium",
+   "basis": "隣の住友不動産飯田橋ビルと同じ高さ52.2m・隣接（Web未確認）。総合設計(仮)後楽2丁目3番地ビル 53.0m 11階",
+   "sources": []
+  },
+  "way/136938189": {
+   "name": "日本生命新宿西口ビル",
+   "confidence": "medium",
+   "basis": "隣の日本生命新宿西口ビルと同じ高さ52.1m・隣接（Web未確認）",
+   "sources": []
+  },
+  "way/136690948": {
+   "name": "渋谷第一勧銀共同ビル",
+   "confidence": "medium",
+   "basis": "隣の渋谷第一勧銀共同ビルと同じ高さ52.1m・隣接（Web未確認）",
+   "sources": []
+  },
+  "way/136690950": {
+   "name": "渋谷第一勧銀共同ビル",
+   "confidence": "medium",
+   "basis": "隣の渋谷第一勧銀共同ビルと同じ高さ52.1m・隣接（Web未確認）",
+   "sources": []
+  },
+  "way/187748886": {
+   "name": "日本橋保健センター",
+   "confidence": "medium",
+   "basis": "隣の日本橋保健センターと同じ高さ52m・隣接（Web未確認）。総合設計 日本橋堀留町ビル(堀留町1) 44.8m 10階",
+   "sources": []
+  },
+  "way/187748935": {
+   "name": "日本橋保健センター",
+   "confidence": "medium",
+   "basis": "隣の日本橋保健センターと同じ高さ52m・隣接（Web未確認）",
+   "sources": []
+  },
+  "way/228048667": {
+   "name": "グレーシア日本橋馬喰町",
+   "confidence": "medium",
+   "basis": "馬喰町1-4街区内、グレーシア日本橋馬喰町(1-4-17)地上15階≒52.7m",
+   "sources": [
+    "https://www.nomu.com/mansion/library/id/P0026610/"
+   ]
+  },
+  "way/211403166": {
+   "name": "日本女子大学 百年館（高層棟）",
+   "confidence": "high",
+   "basis": "位置は目白台2-8街区（百年館 目白台2-8-1）、百年館高層棟は地上12階・地下1階・塔屋1階で高さ52.2mと整合",
+   "sources": [
+    "https://www.pref.kanagawa.jp/osirase/4310/shougaku/study/fair/pdf/082024_jwu_ac.pdf",
+    "https://jp.toto.com/com-et/jirei/uploadfile/docs/2513_1.pdf"
+   ]
+  },
+  "way/221558043": {
+   "name": "熊谷組本社ビル",
+   "confidence": "medium",
+   "basis": "位置は津久戸町2番（熊谷組本社 津久戸町2-1）、建物内に熊谷組のPOIあり。階数は未確認",
+   "sources": [
+    "https://www.r-agent.com/company/07865/"
+   ]
+  },
+  "way/560660487": {
+   "name": "熊谷組本社ビル",
+   "confidence": "medium",
+   "basis": "津久戸町2番街区で隣の熊谷組本社ビルのパーツとほぼ同じ高さ52.3m（Web未確認）",
+   "sources": []
+  },
+  "way/631357038": {
+   "name": "東京共済病院",
+   "confidence": "medium",
+   "basis": "位置は中目黒2-3街区（東京共済病院 中目黒2-3-8）の病院敷地内。棟名・階数は未確認",
+   "sources": [
+    "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/21tokyokyousai"
+   ]
+  },
+  "way/160074504": {
+   "name": "ヒューリック銀座ウォールビル",
+   "confidence": "medium",
+   "basis": "位置は銀座6-12/6-13街区付近、総合設計 東京温泉(銀座6-13-16)49.6m・12階＝現ヒューリック銀座ウォールビル(1989竣工)。高さほぼ一致",
+   "sources": [
+    "https://officee.jp/catalog/29853"
+   ]
+  },
+  "way/151481751": {
+   "name": "近鉄銀座中央通りビル",
+   "confidence": "medium",
+   "basis": "位置は新橋1-7街区（近鉄銀座中央通りビル 新橋1-7-1, 1986竣工）。階数は未確認",
+   "sources": [
+    "https://officee.jp/detail/10087/30848"
+   ]
   }
  }
 }
