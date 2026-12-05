@@ -88,8 +88,9 @@ export function loadExtraBuildingsIn(view: [number, number, number, number]): Pr
   ];
 }
 
+/** cid は "way/123" でも "osm:way/123"（独自データの建物候補）でもよい（2026-12-06：候補の書き方だと引けていなかった） */
 export function measuredHeightOf(cid: string | null | undefined): number | null {
-  return (cid && heights.get(cid)) || null;
+  return (cid && heights.get(cid.replace(/^osm:/, ""))) || null;
 }
 
 /** 建物（cid）の実測の高さ。地域の読み込みが終わったら再描画する */

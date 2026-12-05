@@ -245,6 +245,15 @@ const L_PIN_DOT = "hint-pin-dot";
 const L_PIN_LABEL = "hint-pin-label";
 const EMPTY_FC = { type: "FeatureCollection", features: [] };
 
+/** 独自データの建物候補に、読み込み済みの PLATEAU の実測の高さ（feature-state "ph"）を入れる */
+function applyCandidateHeights(map: MLMap, fc: Props["candidates"]) {
+  if (!map.getSource(SRC)) return;
+  for (const f of fc.features) {
+    const h = measuredHeightOf(String(f.properties.candidate_id).replace(/^osm:/, ""));
+    if (h) map.setFeatureState({ source: SRC, id: f.properties.fid }, { ph: h });
+  }
+}
+
 export function MapView(p: Props) {
   // 指摘や修正で会社・名前を入れた建物、施設にまとめた棟にも色を付けて押せるようにする
   const overrideKeys = useOverrideKeySets();
@@ -527,7 +536,6 @@ export function MapView(p: Props) {
       map.on("mouseleave", L_PIN_DOT, () => (map.getCanvas().style.cursor = ""));
       // 実測の高さ（PLATEAU）を建物ごとの状態として入れる（タイルが後から読まれても反映される）。
       // 地域のファイルは、その地域が地図に映ったときに読む
-      const fidByCid = new Map(latest.current.candidates.features.map((f) => [f.properties.candidate_id, f.properties.fid]));
       const loadHeights = () => {
         if (map.getZoom() < 13) return;
         const b = map.getBounds();
@@ -535,11 +543,9 @@ export function MapView(p: Props) {
           p.then((hs) => {
             if (mapRef.current !== map) return;
             const nat = !!map.getSource(SRC_NATIONAL);
-            for (const [cid, h] of hs) {
-              if (nat) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { ph: h });
-              const fid = fidByCid.get(cid);
-              if (fid !== undefined) map.setFeatureState({ source: SRC, id: fid }, { ph: h });
-            }
+            for (const [cid, h] of hs) if (nat) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { ph: h });
+            // 独自データの建物候補にも入れる（候補の cid は "osm:way/…"、高さの表は "way/…"。2026-12-06：そろえずに引いていて、候補には実測の高さが1棟も入っていなかった）
+            applyCandidateHeights(map, latest.current.candidates);
           });
         for (const p of loadExtraBuildingsIn([b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]))
           p.then((fc) => {
@@ -948,6 +954,8 @@ export function MapView(p: Props) {
     const map = mapRef.current;
     if (!map || !readyRef.current) return;
     (map.getSource(SRC) as GeoJSONSource | undefined)?.setData(p.candidates as never);
+    // 差し替えた候補にも、読み込み済みの実測の高さを入れ直す
+    applyCandidateHeights(map, p.candidates);
   }, [p.candidates]);
 
   useEffect(() => {

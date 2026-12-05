@@ -23,3 +23,13 @@ describe("未確認の名前を確かめる（2026-12-06）", () => {
     expect(pendingNames(list, [{ building_key: "way/1", role: "name", company: "A" }, { building_key: "way/2", role: "owner", company: "B" }]).map((x) => x.cid)).toEqual(["way/2"]);
   });
 });
+
+describe("実測の高さは osm: が付いた cid でも引ける（2026-12-06）", () => {
+  it("measuredHeightOf は osm: を外して引く", async () => {
+    const mod = await import("../src/domain/plateau");
+    globalThis.fetch = (async (u: string) => ({ ok: true, json: async () => (String(u).includes("index.json") ? { areas: [{ key: "t", bbox: [0, 0, 1, 1] }] } : { heights: { "way/9": 27.6 } }) })) as never;
+    await Promise.all(mod.loadMeasuredHeightsIn([0, 0, 1, 1]));
+    expect(mod.measuredHeightOf("osm:way/9")).toBe(27.6);
+    expect(mod.measuredHeightOf("way/9")).toBe(27.6);
+  });
+});

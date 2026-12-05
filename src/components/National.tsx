@@ -114,7 +114,9 @@ export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }
   const poi = useBuildingOverride(cid)?.nameRemoved ? null : poiFound;
   useRegisterBuildingName(cid, b?.name ?? hintName ?? poi?.label ?? null, b?.lng, b?.lat);
   const fac = useFacility(cid);
-  const locked = useLocked(cid, hintsOn && !!useHints(cid)?.items.length);
+  // useHints は毎回呼ぶ（hintsOn && useHints(...) だと、会社の情報を出す設定が変わったときに部品の数がずれてページが真っ白になった。2026-12-06）
+  const hintItems = useHints(cid)?.items.length ?? 0;
+  const locked = useLocked(cid, hintsOn && hintItems > 0);
   return (
     <div className="page" role="dialog" aria-modal="true" aria-label="建物候補の詳細">
       <header className="page__head">
