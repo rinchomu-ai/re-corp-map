@@ -1,6 +1,7 @@
 /**
  * PLATEAU の実測の高さを、都市ごとに順番に入れていく（2026-12-03 ユーザー指示「残りの大都市、将来的には全国。順次進めて」）
- *   npx tsx scripts/tiles/plateau-cities.ts <japan-buildings.pmtiles> [--limit=5] [--only=14100,23100]
+ *   npx tsx scripts/tiles/plateau-cities.ts <japan-buildings.pmtiles> [--limit=5] [--only=14100,23100] [--skip=22130] [--shard=0/3]
+ *   --shard=i/n：残りの都市を n 本に分けたうちの i 本目だけ（裏で n 本同時に流すとき。2026-12-06 ユーザー指示「裏でもっと複数、いろんな地域で」）
  *
  * 1都市ごとに：
  *   1. G空間情報センター（CKAN）の都市のデータセット（plateau-<市区町村コード>-<名前>-<年度>）のうち、いちばん新しい年度の CityGML の zip を探す
@@ -25,6 +26,8 @@ if (!pm) {
 const arg = (k: string) => process.argv.find((a) => a.startsWith(`--${k}=`))?.slice(k.length + 3);
 const limit = Number(arg("limit") ?? 999);
 const only = arg("only")?.split(",");
+const skip = arg("skip")?.split(",") ?? [];
+const [shardI, shardN] = (arg("shard") ?? "0/1").split("/").map(Number);
 
 /** 政令市（大阪市・東京23区はもう入っている） */
 const DESIGNATED = ["14100", "23100", "01100", "40130", "26100", "28100", "14130", "11100", "34100", "04100", "40100", "12100", "27140", "15100", "22130", "14150", "22100", "33100", "43100"];
@@ -46,7 +49,12 @@ async function getJson<T>(url: string): Promise<T> {
 type Done = Record<string, { name: string; dataset: string; buildings: number; heights: number; extra: number; cells: number; minutes: number; at: string } | { error: string; at: string }>;
 const doneFile = join(WORK, "done.json");
 const done: Done = existsSync(doneFile) ? JSON.parse(readFileSync(doneFile, "utf8")) : {};
-const save = () => writeFileSync(doneFile, JSON.stringify(done, null, 1) + "\n");
+// 同時に流すほかの本の結果を消さないよう、書く直前に読み直して自分の都市だけ入れる
+const save = (code: string) => {
+  const now: Done = existsSync(doneFile) ? JSON.parse(readFileSync(doneFile, "utf8")) : {};
+  now[code] = done[code];
+  writeFileSync(doneFile, JSON.stringify(now, null, 1) + "\n");
+};
 
 // 都市ごとの年度の一覧
 const names = (await getJson<{ result: string[] }>(`${CKAN}/package_list`)).result;
@@ -59,7 +67,9 @@ for (const n of names) {
 for (const v of byCode.values()) v.sort((a, b) => b.year - a.year);
 const order = [...DESIGNATED.filter((c) => byCode.has(c)), ...[...byCode.keys()].filter((c) => !DESIGNATED.includes(c)).sort()]
   .filter((c) => !SKIP(c) && !(c in done && !("error" in done[c])))
-  .filter((c) => !only || only.includes(c));
+  .filter((c) => !only || only.includes(c))
+  .filter((c) => !skip.includes(c))
+  .filter((_, i) => i % shardN === shardI);
 console.log(`PLATEAU の都市 ${byCode.size}・これから ${Math.min(order.length, limit)} 都市`);
 
 const tsx = (args: string[]) => execFileSync(process.execPath, [join(ROOT, "node_modules/tsx/dist/cli.mjs"), ...args], { cwd: ROOT, encoding: "utf8", maxBuffer: 1 << 26 });
@@ -102,6 +112,6 @@ for (const code of order) {
   } finally {
     rmSync(zip, { force: true });
     rmSync(nd, { force: true });
-    save();
+    save(code);
   }
 }
