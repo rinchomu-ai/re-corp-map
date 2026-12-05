@@ -50,7 +50,8 @@ function NameCard({ u, onDone }: { u: UnconfirmedName; onDone: (c: Check) => voi
     onDone({ building_key: u.cid, role: "name", company: u.name, source: "tall-research", estimated: true, verdict, fixed_to: verdict === "fixed" ? to.trim() : null });
   };
   return (
-    <div className="card admin-check">
+    // 地図のカード（.card は画面の下に重ねて出す）ではなく、ほかの管理タブと同じ縦に並ぶ枠にする（2026-12-06：1件ずつしか見えなかった）
+    <article className="admin__report">
       <p>
         <strong>{u.name}</strong>{" "}
         <a href={href.national(u.cid)} target="_blank" rel="noreferrer">
@@ -72,7 +73,7 @@ function NameCard({ u, onDone }: { u: UnconfirmedName; onDone: (c: Check) => voi
           <input aria-label="正しい名前" value={to} onChange={(e) => setTo(e.target.value)} />
         </p>
       )}
-      <div className="admin__toolbar">
+      <div className="admin__action-row">
         <button className="btn" disabled={busy} onClick={() => send("ok")}>
           ○ 正しい
         </button>
@@ -90,7 +91,7 @@ function NameCard({ u, onDone }: { u: UnconfirmedName; onDone: (c: Check) => voi
         )}
       </div>
       {err && <p className="account__err">{err}</p>}
-    </div>
+    </article>
   );
 }
 
