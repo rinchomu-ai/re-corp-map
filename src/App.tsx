@@ -91,11 +91,11 @@ export default function App() {
     // 実データの確認済み関係、または参考情報（未検証）があれば実データ。どちらもなければデモ
     Promise.all([
       loadBundle("real").catch(() => null),
-      fetch(HINTS_INDEX_URL)
-        .then((r) => (r.ok ? r.json() : null))
-        .catch(() => null),
-    ]).then(([b, h]) => {
-      const hasHints = !!h && Object.keys((h as { buildings?: object }).buildings ?? {}).length > 0;
+      // 参考情報の索引は大きい（約12MB）ので、ここではあるかどうかだけ確かめる（2026-12-06：丸ごと読み終わるまで地図が出なかった）
+      fetch(HINTS_INDEX_URL, { method: "HEAD" })
+        .then((r) => r.ok && /json/.test(r.headers.get("content-type") ?? "")) // ないときは index.html（text/html）が返る
+        .catch(() => false),
+    ]).then(([b, hasHints]) => {
       setDataMode((b?.relationships.length ?? 0) > 0 || hasHints ? "real" : "demo");
     });
   }, []);

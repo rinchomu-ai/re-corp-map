@@ -95,6 +95,37 @@ function NameCard({ u, onDone }: { u: UnconfirmedName; onDone: (c: Check) => voi
   );
 }
 
+const VERDICT: Record<string, string> = { ok: "○ 正しい", wrong: "× 違う（名前を外した）", fixed: "修正" };
+
+/** 確かめた名前を1件取り消す（× や修正で外した・直した名前は元に戻る。2026-12-06） */
+function DoneRow({ c, onUndone }: { c: Check; onUndone: () => void }) {
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+  const undo = async () => {
+    setBusy(true);
+    setErr(null);
+    const r = await api("/api/admin-checks", { method: "DELETE", body: JSON.stringify({ building_key: c.building_key, role: "name", company: c.company }) });
+    setBusy(false);
+    if (!r.ok) return setErr(r.data?.error ?? "取り消せませんでした");
+    onUndone();
+  };
+  return (
+    <li>
+      <a href={href.national(c.building_key)} target="_blank" rel="noreferrer">
+        {c.company}
+      </a>{" "}
+      <span className="muted small">
+        {VERDICT[c.verdict] ?? c.verdict}
+        {c.verdict === "fixed" && c.fixed_to ? ` → ${c.fixed_to}` : ""}
+      </span>{" "}
+      <button className="btn" disabled={busy} onClick={undo}>
+        取り消す
+      </button>
+      {err && <span className="account__err"> {err}</span>}
+    </li>
+  );
+}
+
 export function TallNamesPanel() {
   const [list, setList] = useState<UnconfirmedName[] | null>(null);
   const [checks, setChecks] = useState<Check[] | null>(null);
@@ -108,6 +139,8 @@ export function TallNamesPanel() {
     void api("/api/admin-checks").then((r) => (r.ok ? setChecks(r.data.checks as Check[]) : setErr(r.data?.error ?? "読み込めませんでした")));
   }, []);
   const pending = useMemo(() => (list && checks ? pendingNames(list, checks) : null), [list, checks]);
+  const [doneShown, setDoneShown] = useState(20);
+  const done = useMemo(() => (checks ?? []).filter((c) => c.role === "name"), [checks]);
   const counts = useMemo(() => {
     const n = (checks ?? []).filter((c) => c.role === "name");
     return { ok: n.filter((c) => c.verdict === "ok").length, wrong: n.filter((c) => c.verdict === "wrong").length, fixed: n.filter((c) => c.verdict === "fixed").length };
@@ -115,7 +148,7 @@ export function TallNamesPanel() {
   return (
     <section aria-label="未確認の名前">
       <p className="muted small">
-        東京23区の高い建物に Web で調べて付けた名前のうち、住所と高さの片方だけ一致したもの（未確認）です。○ は記録だけ、× は名前を外し、修正は正しい名前に直します（× と修正はすぐサイトに出ます）。
+        東京23区の高い建物に Web で調べて付けた名前のうち、住所と高さの片方だけ一致したもの（未確認）です。○ は記録だけ、× は名前を外し、修正は正しい名前に直します（× と修正はすぐサイトに出ます）。押し間違えたら、下の「確かめた名前」から取り消せます。
       </p>
       {err && <p className="account__err">{err}</p>}
       {!pending ? (
@@ -133,6 +166,21 @@ export function TallNamesPanel() {
             <button className="btn" onClick={() => setShown((n) => n + 20)}>
               さらに20件
             </button>
+          )}
+          {done.length > 0 && (
+            <>
+              <h3>確かめた名前（新しい順・取り消すと元に戻ります）</h3>
+              <ul>
+                {done.slice(0, doneShown).map((c) => (
+                  <DoneRow key={checkKey(c.building_key, c.role, c.company)} c={c} onUndone={() => setChecks((x) => (x ?? []).filter((y) => checkKey(y.building_key, y.role, y.company) !== checkKey(c.building_key, c.role, c.company)))} />
+                ))}
+              </ul>
+              {done.length > doneShown && (
+                <button className="btn" onClick={() => setDoneShown((n) => n + 20)}>
+                  さらに20件
+                </button>
+              )}
+            </>
           )}
         </>
       )}

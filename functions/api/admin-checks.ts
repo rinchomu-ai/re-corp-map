@@ -95,3 +95,25 @@ export async function onRequestPost({ request, env }: Ctx) {
     return json({ error: String((e as Error).message) }, 502);
   }
 }
+
+/**
+ * DELETE /api/admin-checks  body = { building_key, role, company }（2026-12-06）
+ * 確かめた記録を取り消す。いまは高い建物の名前（role = "name"）だけ：× や修正で書いた名前の修正を消して、元の名前に戻す
+ */
+export async function onRequestDelete({ request, env }: Ctx) {
+  const admin = await requireAdmin(request, env);
+  if (admin instanceof Response) return admin;
+  const b = (await request.json().catch(() => ({}))) as CheckInput;
+  const building_key = clip(b.building_key)?.replace(/^osm:/, "");
+  const role = clip(b.role, 40);
+  const company = clip(b.company);
+  if (!building_key || role !== "name" || !company) return json({ error: "取り消せるのは名前の記録だけです" }, 400);
+  try {
+    const q = (k: string, v: string) => `${k}=eq.${encodeURIComponent(v)}`;
+    await sb(env, `/rest/v1/building_overrides?${q("building_key", building_key)}&field=eq.name&${q("before", company)}&report_id=is.null`, { method: "DELETE" });
+    await sb(env, `/rest/v1/relation_checks?${q("building_key", building_key)}&${q("role", role)}&${q("company", company)}`, { method: "DELETE" });
+    return json({ ok: true });
+  } catch (e) {
+    return json({ error: String((e as Error).message) }, 502);
+  }
+}
