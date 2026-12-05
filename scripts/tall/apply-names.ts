@@ -4,10 +4,12 @@
  * - public/data/names/r/<地域>.json：名前のない建物の呼び名（"name:出典" を先頭に。すでに資料の物件名があれば足さない）
  * - public/data/names/l/<地域>.json：地図のラベル（同じ位置・同じ名前がなければ足す）
  * - public/data/tall/r/<地域>.json：階数・完成年・設計者（作り直す）
+ * - public/data/tall/unconfirmed.json：片方だけ一致（未確認）の名前の一覧（管理ページで確かめる）
  * 次に publish.ts を流したときも同じ結果になる（publish.ts も同じファイルを読む）
  */
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { writeUnconfirmed } from "./unconfirmed";
 
 const ROOT = join(import.meta.dirname, "..", "..");
 const rd = <T,>(p: string, d: T): T => (existsSync(p) ? (JSON.parse(readFileSync(p, "utf8")) as T) : d);
@@ -48,4 +50,5 @@ for (const [cid, b] of Object.entries(ti.buildings)) {
 }
 mkdirSync(join(ROOT, "public/data/tall/r"), { recursive: true });
 for (const [key, m] of by) writeFileSync(join(ROOT, `public/data/tall/r/${key}.json`), JSON.stringify(m) + "\n");
-console.log({ 呼び名を足した建物: addR, ラベルを足した: addL, 地域: byR.size, 建物の情報: Object.keys(ti.buildings).length, 情報の地域: by.size });
+const unconfirmed = writeUnconfirmed(ROOT);
+console.log({ 未確認の名前: unconfirmed, 呼び名を足した建物: addR, ラベルを足した: addL, 地域: byR.size, 建物の情報: Object.keys(ti.buildings).length, 情報の地域: by.size });

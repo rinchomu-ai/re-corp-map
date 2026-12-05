@@ -5,6 +5,7 @@
  *     verdict: "ok"（○ 正しい）/ "wrong"（× 間違い → 表示から外す）/ "fixed"（修正 → 正しい会社・役割・階に直す）
  *     fix = { company, role?, floors? }（verdict が fixed のとき）
  * × と修正は building_overrides にも書き、すぐサイトの表示に出す
+ * role = "name" は高い建物の未確認の名前（company に名前。× は名前を外し、修正は名前を直す。2026-12-06）
  */
 import { json, requireAdmin, sbHeaders, type Ctx, type Env } from "./_lib";
 
@@ -31,6 +32,13 @@ export interface CheckInput {
 /** 確かめた結果から、表示に重ねる修正の行を作る（○ は何も書かない） */
 export function overridesForCheck(c: Required<Pick<CheckInput, "building_key" | "role" | "company" | "verdict">> & CheckInput) {
   const key = c.building_key.replace(/^osm:/, "");
+  // 高い建物の名前（Web で調べた未確認の名前。role = "name"、company = 名前。2026-12-06）：× は名前を外し、修正は名前を直す
+  if (c.role === "name") {
+    const nb = { building_key: key, field: "name", role: null, floors: null, report_id: null } as const;
+    if (c.verdict === "wrong") return [{ ...nb, action: "remove", before: c.company, after: null }];
+    const to = c.verdict === "fixed" ? clip(c.fix?.company) : null;
+    return to ? [{ ...nb, action: "change", before: c.company, after: to }] : [];
+  }
   const base = { building_key: key, field: "company", report_id: null } as const;
   if (c.verdict === "wrong") return [{ ...base, role: c.role, action: "remove", before: c.company, after: null, floors: null }];
   if (c.verdict !== "fixed" || !c.fix) return [];
@@ -51,7 +59,13 @@ export async function onRequestGet({ request, env }: Ctx) {
   const admin = await requireAdmin(request, env);
   if (admin instanceof Response) return admin;
   try {
-    const rows = (await sb(env, `/rest/v1/relation_checks?select=building_key,role,company,source,estimated,verdict,fixed_to,checked_at&order=checked_at.desc&limit=10000`)) as unknown[];
+    // サーバーは1回に1,000行までしか返さないので、1,000行ずつ全部読む（2026-12-06 点検）
+    const rows: unknown[] = [];
+    for (let offset = 0; ; offset += 1000) {
+      const page = (await sb(env, `/rest/v1/relation_checks?select=building_key,role,company,source,estimated,verdict,fixed_to,checked_at&order=checked_at.desc,building_key,role,company&limit=1000&offset=${offset}`)) as unknown[];
+      rows.push(...page);
+      if (page.length < 1000) break;
+    }
     return json({ checks: rows });
   } catch (e) {
     return json({ error: String((e as Error).message) }, 502);

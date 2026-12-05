@@ -166,16 +166,25 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
     const sb = supabase();
     if (!sb) return;
     let alive = true;
-    sb.from("building_views")
-      .select("building_key")
-      .eq("user_id", auth.userId)
-      .eq("month", month)
-      .then(({ data, error }) => {
-        if (!alive) return;
-        setSeen(new Set(((data ?? []) as { building_key: string }[]).map((r) => r.building_key)));
-        // 表がない・読めないときは数えない（隠しもしない）
-        setReady(!error);
-      });
+    // サーバーは1回に1,000行までしか返さないので、1,000行ずつ全部読む（2026-12-06 点検）
+    const uid = auth.userId;
+    void (async () => {
+      const keys: string[] = [];
+      let failed = false;
+      for (let from = 0; ; from += 1000) {
+        const { data, error } = await sb.from("building_views").select("building_key").eq("user_id", uid).eq("month", month).order("building_key").range(from, from + 999);
+        if (error || !data) {
+          failed = true;
+          break;
+        }
+        keys.push(...(data as { building_key: string }[]).map((r) => r.building_key));
+        if (data.length < 1000) break;
+      }
+      if (!alive) return;
+      setSeen(new Set(keys));
+      // 表がない・読めないときは数えない（隠しもしない）
+      setReady(!failed);
+    })();
     return () => {
       alive = false;
     };

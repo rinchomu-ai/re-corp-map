@@ -210,10 +210,12 @@ export function ChecksPanel() {
     setHandled(new Set());
     setBatch(sampleCandidates(index.byCid, done, filter, 20));
   };
-  const bySource = useMemo(() => accuracy(checks ?? [], (c) => `${SOURCE_LABEL[c.source ?? ""] ?? c.source ?? "不明"}${c.estimated ? "（推定）" : ""}`), [checks]);
-  const byRole = useMemo(() => accuracy(checks ?? [], (c) => roleText(c.role)), [checks]);
-  const total = checks?.length ?? 0;
-  const okAll = (checks ?? []).filter((c) => c.verdict === "ok").length;
+  // 高い建物の名前の確かめ（role = "name"。未確認の名前タブ）は会社の正解率に入れない
+  const companyChecks = useMemo(() => (checks ?? []).filter((c) => c.role !== "name"), [checks]);
+  const bySource = useMemo(() => accuracy(companyChecks, (c) => `${SOURCE_LABEL[c.source ?? ""] ?? c.source ?? "不明"}${c.estimated ? "（推定）" : ""}`), [companyChecks]);
+  const byRole = useMemo(() => accuracy(companyChecks, (c) => roleText(c.role)), [companyChecks]);
+  const total = companyChecks.length;
+  const okAll = companyChecks.filter((c) => c.verdict === "ok").length;
 
   return (
     <section aria-label="確かめる">

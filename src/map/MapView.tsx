@@ -21,7 +21,7 @@ import { LocateControl, PitchToggleControl } from "./viewControls";
 import { HINT_MATCH_COLOR, INFO_COLOR, NAMED_COLOR, SELECTED_COLOR } from "../domain/logic";
 import { loadPoiRegion } from "../components/PoiName";
 import { facilityBaseName, useAddFacility, useFacility, useFacilityKeys } from "../data/facilities";
-import { useOverrideHeights, useOverrideKeySets } from "../data/overrides";
+import { useOverrideHeights, useOverrideKeySets, useRemovedNames } from "../data/overrides";
 import { centroidOf, groundAt, groundsFrom, inGround } from "./grounds";
 import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
 import { DEFAULT_RENDER_HEIGHT_M } from "../components/info";
@@ -249,6 +249,10 @@ export function MapView(p: Props) {
   // 指摘や修正で会社・名前を入れた建物、施設にまとめた棟にも色を付けて押せるようにする
   const overrideKeys = useOverrideKeySets();
   const overrideHeights = useOverrideHeights();
+  // 管理ページで「違う」とした推定の名前は、地図のラベルにも出さない（2026-12-06）
+  const removedNames = useRemovedNames();
+  const removedNamesRef = useRef(removedNames);
+  removedNamesRef.current = removedNames;
   const facilityKeys = useFacilityKeys();
   // 広い敷地（皇居・公園・病院や学校の敷地など）の中の建物を、その場で1つの施設にまとめる
   const addFacility = useAddFacility();
@@ -593,7 +597,7 @@ export function MapView(p: Props) {
               fetch(`${import.meta.env.BASE_URL}data/names/l/${key}.json`)
                 .then((r) => (r.ok ? (r.json() as Promise<[number, number, string, number][]>) : []))
                 .then((a) => {
-                  for (const [lng, lat, n, k] of a) nameFeatures.push({ type: "Feature", geometry: { type: "Point", coordinates: [lng, lat] }, properties: { n, k } });
+                  for (const [lng, lat, n, k] of a) if (!removedNamesRef.current.has(n)) nameFeatures.push({ type: "Feature", geometry: { type: "Point", coordinates: [lng, lat] }, properties: { n, k } });
                 })
                 .catch(() => undefined),
             );

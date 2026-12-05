@@ -26,6 +26,8 @@ export interface OverrideRow {
 }
 export interface BuildingOverride {
   name?: string;
+  /** 推定の名前（位置から推定・Web で調べた未確認の名前）を「違う」と外した（2026-12-06） */
+  nameRemoved?: boolean;
   completion_year?: string;
   height?: string;
   levels?: string;
@@ -53,7 +55,13 @@ export function groupOverrides(rows: OverrideRow[]): Map<string, BuildingOverrid
     const key = r.building_key.replace(/^osm:/, "");
     let o = m.get(key);
     if (!o) m.set(key, (o = { companies: [] }));
-    if (r.field === "name" && r.after) o.name = r.after;
+    if (r.field === "name" && r.action === "remove") {
+      o.name = undefined;
+      o.nameRemoved = true;
+    } else if (r.field === "name" && r.after) {
+      o.name = r.after;
+      o.nameRemoved = false;
+    }
     else if (r.field === "completion_year" && r.after) o.completion_year = r.after;
     else if (r.field === "height" && r.after) o.height = r.after;
     else if (r.field === "levels" && r.after) o.levels = r.after;
@@ -201,6 +209,16 @@ export function formatCompletion(v: string | null | undefined): string {
 export function useNamedOverrideKeys(): Set<string> {
   const { rows } = useContext(Ctx);
   return useMemo(() => new Set([...rows].filter(([, rs]) => rs.some((r) => r.field === "name" && r.after)).map(([k]) => k)), [rows]);
+}
+
+/** 「違う」と外した推定の名前（地図のラベルから外す。同じ名前のラベルは全部外れる。2026-12-06） */
+export function useRemovedNames(): Set<string> {
+  const { map, rows } = useContext(Ctx);
+  return useMemo(() => {
+    const out = new Set<string>();
+    for (const [k, rs] of rows) if (map.get(k)?.nameRemoved) for (const r of rs) if (r.field === "name" && r.action === "remove" && r.before) out.add(r.before);
+    return out;
+  }, [map, rows]);
 }
 
 /** 1階あたりの高さの目安（地図の階数からの高さと同じ） */

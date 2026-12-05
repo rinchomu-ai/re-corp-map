@@ -23,8 +23,10 @@ const osmUrl = (cid: string) => `https://www.openstreetmap.org/${cid}`;
 
 export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuilding; onClose: () => void; hintsOn?: boolean }) {
   const hintName = useHintName(b.cid, b.lng, b.lat, !b.name);
-  const poi = usePoiLabel(b.cid, b.lng, b.lat, !b.name && !hintName);
   const ov = useBuildingOverride(b.cid);
+  // 管理ページで「違う」とした推定の名前は出さない（2026-12-06）
+  const poiFound = usePoiLabel(b.cid, b.lng, b.lat, !b.name && !hintName);
+  const poi = ov?.nameRemoved ? null : poiFound;
   // 病院・学校・団地などの施設の棟は、施設の名前にそろえる
   const fac = useFacility(b.cid);
   const own = b.name ?? hintName ?? poi?.label ?? null;
@@ -107,7 +109,9 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
 
 export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }: { cid: string; building: NationalBuilding | null; isDemo: boolean; hintsOn?: boolean }) {
   const hintName = useHintName(cid, b?.lng, b?.lat, !!b && !b.name);
-  const poi = usePoiLabel(cid, b?.lng, b?.lat, !!b && !b.name && !hintName);
+  const poiFound = usePoiLabel(cid, b?.lng, b?.lat, !!b && !b.name && !hintName);
+  // 管理ページで「違う」とした推定の名前は出さない（2026-12-06）
+  const poi = useBuildingOverride(cid)?.nameRemoved ? null : poiFound;
   useRegisterBuildingName(cid, b?.name ?? hintName ?? poi?.label ?? null, b?.lng, b?.lat);
   const fac = useFacility(cid);
   const locked = useLocked(cid, hintsOn && !!useHints(cid)?.items.length);

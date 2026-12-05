@@ -16,6 +16,7 @@ import { isPublishableSponsor, type ReitSponsorsFile } from "../src/domain/reitS
 import { isWithheldUrl } from "../src/domain/withheld";
 import { buildTrivia } from "./trivia/build";
 import type { Building, BuildingImage, Company, Evidence, Facility, PublicBundle, Relationship } from "../src/domain/types";
+import { writeUnconfirmed } from "./tall/unconfirmed";
 
 const ROOT = join(import.meta.dirname, "..");
 const read = <T>(p: string, fb: T): T => (existsSync(join(ROOT, p)) ? (JSON.parse(readFileSync(join(ROOT, p), "utf8")) as T) : fb);
@@ -535,7 +536,9 @@ console.log(buildTrivia(ROOT));
       (by.get(key) ?? by.set(key, {}).get(key)!)[cid] = rest;
     }
     for (const [key, m] of by) write(`public/data/tall/r/${key}.json`, m);
-    console.log({ tall_named: Object.keys(tn.buildings).length, tall_info: Object.keys(ti.buildings).length });
+    // 片方だけ一致（未確認）の名前の一覧（管理ページで確かめる。scripts/tall/unconfirmed.ts）
+    const unconfirmed = writeUnconfirmed(ROOT);
+    console.log({ tall_named: Object.keys(tn.buildings).length, tall_info: Object.keys(ti.buildings).length, tall_unconfirmed: unconfirmed });
   }
   // 工場の建物に、入っている工場の敷地の名前（scripts/ingest/factory-names.ts の出力。2026-12-02）
   const fn = read<{ buildings: Record<string, { lng: number; lat: number; names: [string, string][] }> }>("data/ingest/osm/factory-names.json", { buildings: {} });

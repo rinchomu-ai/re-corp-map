@@ -40,9 +40,11 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
   const checked = latestCheckedDate(rels, vm.evidenceById);
   const center = ringCenter(f.geometry);
   const hasName = !!(b?.name ?? f.properties.name);
-  const poi = usePoiLabel(f.properties.candidate_id, center?.[0], center?.[1], !hasName);
+  const poiFound = usePoiLabel(f.properties.candidate_id, center?.[0], center?.[1], !hasName);
   const measured = useMeasuredHeight(f.properties.candidate_id);
   const ov = useBuildingOverride(f.properties.candidate_id);
+  // 管理ページで「違う」とした推定の名前は出さない（2026-12-06）
+  const poi = ov?.nameRemoved ? null : poiFound;
   const name = ov?.name ?? b?.name ?? f.properties.name ?? poi?.label ?? "名称未登録の建物";
   const detailHref = b ? href.building(b.building_id) : href.candidate(fid);
   const others = nearby.filter((x) => x !== fid);
@@ -159,7 +161,8 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
 function NearbyName({ name, cid, geometry, fallback }: { name: string | null; cid?: string; geometry?: CandidateFeature["geometry"]; fallback: string }) {
   const c = geometry ? ringCenter(geometry) : null;
   const poi = usePoiLabel(cid, c?.[0], c?.[1], !name);
-  return <>{name ?? poi?.label ?? fallback}</>;
+  const removed = !!useBuildingOverride(cid)?.nameRemoved;
+  return <>{name ?? (removed ? null : poi?.label) ?? fallback}</>;
 }
 
 function FragmentKV({ k, v }: { k: string; v: string }) {
