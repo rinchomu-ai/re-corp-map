@@ -64,6 +64,34 @@ function storeReload(v: string | null) {
   }
 }
 
+/**
+ * いま見ている地図の位置（中心・拡大・傾き・向き）。ページを更新しても同じ場所を出すため、このタブの中だけ覚える（2026-12-06 ユーザー指示「せっかく開いていたのに更新すると現在地に戻る」）。
+ * 新しいタブで開いたときは覚えていないので、これまでどおり現在地を出す
+ */
+export interface SavedView {
+  center: [number, number];
+  zoom: number;
+  pitch: number;
+  bearing: number;
+}
+const VIEW_KEY = "rcm-last-view";
+export function readSavedView(): SavedView | null {
+  try {
+    const v = JSON.parse(sessionStorage.getItem(VIEW_KEY) ?? "null") as SavedView | null;
+    if (!v || !Array.isArray(v.center) || v.center.length !== 2 || ![...v.center, v.zoom, v.pitch, v.bearing].every((n) => typeof n === "number" && Number.isFinite(n))) return null;
+    return v;
+  } catch {
+    return null;
+  }
+}
+export function storeSavedView(v: SavedView) {
+  try {
+    sessionStorage.setItem(VIEW_KEY, JSON.stringify({ center: [+v.center[0].toFixed(6), +v.center[1].toFixed(6)], zoom: +v.zoom.toFixed(2), pitch: +v.pitch.toFixed(1), bearing: +v.bearing.toFixed(1) }));
+  } catch {
+    /* 使えなくても動く */
+  }
+}
+
 /** 位置情報のエラーを日本語の案内にする */
 export function geolocationErrorMessage(code: number | undefined): string {
   if (code === 1)

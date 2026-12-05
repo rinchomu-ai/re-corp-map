@@ -171,3 +171,15 @@ describe("iPhone の方位センサーの許可", () => {
     expect(t.onError).not.toHaveBeenCalled();
   });
 });
+
+describe("更新しても見ていた場所を出す（2026-12-06）", () => {
+  it("覚えた位置を読み直せる。壊れた値は使わない", async () => {
+    const { readSavedView, storeSavedView } = await import("../src/map/viewControls");
+    sessionStorage.removeItem("rcm-last-view");
+    expect(readSavedView()).toBeNull();
+    storeSavedView({ center: [139.6678231, 35.6401884], zoom: 17.123, pitch: 55.04, bearing: -20.06 });
+    expect(readSavedView()).toEqual({ center: [139.667823, 35.640188], zoom: 17.12, pitch: 55, bearing: -20.1 });
+    sessionStorage.setItem("rcm-last-view", '{"center":[1],"zoom":3}');
+    expect(readSavedView()).toBeNull();
+  });
+});

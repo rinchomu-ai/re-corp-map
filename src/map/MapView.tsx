@@ -17,7 +17,7 @@ import { Protocol } from "pmtiles";
 let pmtilesRegistered = false;
 import type { CandidateCollection } from "../data/load";
 import { INITIAL_VIEW, isInJapan } from "../domain/area";
-import { LocateControl, PitchToggleControl } from "./viewControls";
+import { LocateControl, PitchToggleControl, readSavedView, storeSavedView } from "./viewControls";
 import { HINT_MATCH_COLOR, INFO_COLOR, NAMED_COLOR, SELECTED_COLOR } from "../domain/logic";
 import { loadPoiRegion } from "../components/PoiName";
 import { facilityBaseName, useAddFacility, useFacility, useFacilityKeys } from "../data/facilities";
@@ -292,13 +292,16 @@ export function MapView(p: Props) {
       maplibregl.addProtocol("pmtiles", protocol.tile);
       pmtilesRegistered = true;
     }
+    // 更新したときは、さっきまで見ていた場所をそのまま出す（このタブの中だけ覚える。2026-12-06）
+    const saved = readSavedView();
+    const start = saved ?? INITIAL_VIEW;
     const map = new maplibregl.Map({
       container: ref.current,
       style: p.styleUrl,
-      center: INITIAL_VIEW.center,
-      zoom: INITIAL_VIEW.zoom,
-      pitch: INITIAL_VIEW.pitch,
-      bearing: INITIAL_VIEW.bearing,
+      center: start.center,
+      zoom: start.zoom,
+      pitch: start.pitch,
+      bearing: start.bearing,
       maxPitch: 70,
       attributionControl: { compact: true, customAttribution: p.extraAttribution },
       // 標準ボタンの説明文を日本語に
@@ -619,7 +622,9 @@ export function MapView(p: Props) {
       readyRef.current = true;
       setReady(true);
       // 「許可しますか」で OK → 読み込み直した直後は、自動取得の代わりにボタンを押したのと同じ取り直し（断られたら手順を出す）
-      if (!locate.afterReload() && latest.current.autoLocate) locate.locate({ silent: true, accept: isInJapan });
+      // 更新して前の場所を出したときは、現在地へは飛ばない（現在地ボタンを押せば飛ぶ）
+      if (!locate.afterReload() && latest.current.autoLocate && !saved) locate.locate({ silent: true, accept: isInJapan });
+      map.on("moveend", () => storeSavedView({ center: map.getCenter().toArray() as [number, number], zoom: map.getZoom(), pitch: map.getPitch(), bearing: map.getBearing() }));
       // 「読み込み中」は地図が描ける時点で消す（idle まで待つと周辺タイルを全部読むまで消えず、スマホで数十秒かかる）
       latest.current.onReady?.();
       // 会社の情報（数MB）は地図が描けてから読む（components/Hints.tsx）
