@@ -66,6 +66,11 @@ const LOCAL_HEIGHT = [
   ["to-number", ["feature-state", "oh"]],
   [">", ["to-number", ["feature-state", "ph"], 0], 0],
   ["to-number", ["feature-state", "ph"]],
+  // 高さタグの建物はタグの高さ、それ以外は直した階数×3.3m（カードと同じ順。2026-12-06）
+  ["==", ["get", "render_height_basis"], "source_height"],
+  ["get", "render_height"],
+  [">", ["to-number", ["feature-state", "ol"], 0], 0],
+  ["to-number", ["feature-state", "ol"]],
   ["get", "render_height"],
 ];
 const LOCAL_BASE = ["case", MEASURED_OR_FIXED, 0, ["get", "render_min_height"]];
@@ -943,7 +948,7 @@ export function MapView(p: Props) {
       const state = { oh: r.height ?? 0, ol: r.levelsHeight ?? 0 };
       if (nat && /^(?:way|relation)\//.test(k)) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: k }, state);
       const fid = fidByCid.get(k);
-      if (fid !== undefined && r.height !== null) map.setFeatureState({ source: SRC, id: fid }, { oh: r.height });
+      if (fid !== undefined) map.setFeatureState({ source: SRC, id: fid }, state);
       appliedHeights.current.set(k, sig);
     }
   }, [overrideHeights, p.candidates, ready]); // eslint-disable-line react-hooks/exhaustive-deps

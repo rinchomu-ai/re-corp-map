@@ -31,7 +31,7 @@ export function drawnBox(kind: Kind, p: Props, s: State = {}): { base: number; t
   if (kind === "extra") return { base: 0, top: pos(p.h) ?? DEFAULT_RENDER_HEIGHT_M };
   const fixed = pos(s.oh) ?? pos(s.ph);
   if (kind === "local") {
-    const top = fixed ?? pos(p.render_height) ?? DEFAULT_RENDER_HEIGHT_M;
+    const top = fixed ?? (p.render_height_basis === "source_height" ? null : pos(s.ol)) ?? pos(p.render_height) ?? DEFAULT_RENDER_HEIGHT_M;
     return { base: fixed ? 0 : Math.min(pos(p.render_min_height) ?? 0, top), top };
   }
   const levels = pos(p.levels);

@@ -99,7 +99,8 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
             <dd>
               {ov?.height || ov?.levels ? (
                 <>
-                  {ov?.height ? `${ov.height} m` : heightText(f.properties.height_m, null, measured)}
+                  {/* 直した階数は地図の立体（ol）と同じく、高さタグ・実測がないときの目安に使う（2026-12-06） */}
+                  {ov?.height ? `${ov.height} m` : heightText(f.properties.height_m, Number(String(ov?.levels ?? "").normalize("NFKC").replace(/階$/, "")) || null, measured)}
                   {(ov?.levels ?? f.properties.levels) !== null && `（${ov?.levels ?? f.properties.levels}階）`}
                 </>
               ) : (

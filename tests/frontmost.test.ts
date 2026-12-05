@@ -22,6 +22,9 @@ describe("地図の立体の高さ（drawnBox）", () => {
     expect(drawnBox("local", { render_height: 12 }, { ph: 40 }).top).toBe(40);
     expect(drawnBox("local", { render_height: 12, render_min_height: 0 }, {}).top).toBe(12);
     expect(drawnBox("extra", { h: 17.2 }).top).toBe(17.2);
+    // 直した階数（ol）は、高さタグの建物には使わず、階数からの目安・仮の高さの建物に使う
+    expect(drawnBox("local", { render_height: 30, render_height_basis: "source_height" }, { ol: 66 }).top).toBe(30);
+    expect(drawnBox("local", { render_height: 9.9, render_height_basis: "levels_estimate" }, { ol: 66 }).top).toBe(66);
   });
 });
 
