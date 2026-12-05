@@ -383,7 +383,7 @@ export function AdminPage() {
   const [memberId, setMemberId] = useState<string | null>(null);
   const [reload, setReload] = useState(0);
   const [openDay, setOpenDay] = useState<string | null>(null);
-  const [tab, setTab] = useState<"stats" | "reports" | "checks" | "poi">("stats");
+  const [tab, setTab] = useState<"stats" | "reports" | "sure" | "checks" | "poi">("stats");
   // 名前のない建物（「〇〇が入る建物」）の件数
   const poiCount = usePoiOnlyCount();
   // 新着の指摘の件数（タブの頭に出す。反映・保留・破棄したら数え直す）
@@ -444,6 +444,9 @@ export function AdminPage() {
               <button role="tab" aria-selected={tab === "reports"} className={tab === "reports" ? "btn btn--primary" : "btn"} onClick={() => setTab("reports")}>
                 指摘{newReports !== null && <span className={newReports > 0 ? "admin__badge admin__badge--on" : "admin__badge"}>新着{newReports}件</span>}
               </button>
+              <button role="tab" aria-selected={tab === "sure"} className={tab === "sure" ? "btn btn--primary" : "btn"} onClick={() => setTab("sure")}>
+                確実で反映した指摘
+              </button>
               <button role="tab" aria-selected={tab === "checks"} className={tab === "checks" ? "btn btn--primary" : "btn"} onClick={() => setTab("checks")}>
                 確かめる
               </button>
@@ -455,6 +458,8 @@ export function AdminPage() {
               <PoiOnlyPanel />
             ) : tab === "reports" ? (
               <ReportsPanel onChanged={() => setReportsTick((n) => n + 1)} />
+            ) : tab === "sure" ? (
+              <ReportsPanel key="sure" initial="sure" onChanged={() => setReportsTick((n) => n + 1)} />
             ) : tab === "checks" ? (
               <ChecksPanel />
             ) : (

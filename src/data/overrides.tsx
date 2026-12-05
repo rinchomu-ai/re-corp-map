@@ -1,7 +1,7 @@
 /**
  * 管理者が反映した修正（Supabase の building_overrides 表）を、サイトの表示に上書きする
  * - 建物名・竣工年・役割ごとの会社（変更・追加・削除）
- * - ページを開いたときに1回だけ全部読む（件数は多くない想定）。読めないときは上書きなし
+ * - ページを開いたときに1回だけ全部読む（1,000行ずつ）。読めないときは上書きなし
  */
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { useFacility } from "./facilities";
@@ -138,21 +138,27 @@ export function OverridesProvider({ children }: { children: React.ReactNode }) {
     const sb = supabase();
     if (!sb) return;
     let alive = true;
-    void sb
-      .from("building_overrides")
-      .select("id,building_key,field,role,action,before,after,floors,valid_from,valid_to")
-      .order("id")
-      .limit(10000)
-      .then(({ data }) => {
-        if (!alive || !data) return;
-        const list = data as OverrideRow[];
-        const rows = new Map<string, OverrideRow[]>();
-        for (const r of list) {
-          const k = r.building_key.replace(/^osm:/, "");
-          rows.set(k, [...(rows.get(k) ?? []), r]);
-        }
-        setState({ map: groupOverrides(list), rows });
-      });
+    // サーバーは1回に1,000行までしか返さないので、1,000行ずつ全部読む（2026-12-06：1,000行を超えて、新しい修正が読まれていなかった）
+    void (async () => {
+      const list: OverrideRow[] = [];
+      for (let from = 0; ; from += 1000) {
+        const { data, error } = await sb
+          .from("building_overrides")
+          .select("id,building_key,field,role,action,before,after,floors,valid_from,valid_to")
+          .order("id")
+          .range(from, from + 999);
+        if (error || !data) break;
+        list.push(...(data as OverrideRow[]));
+        if (data.length < 1000) break;
+      }
+      if (!alive) return;
+      const rows = new Map<string, OverrideRow[]>();
+      for (const r of list) {
+        const k = r.building_key.replace(/^osm:/, "");
+        rows.set(k, [...(rows.get(k) ?? []), r]);
+      }
+      setState({ map: groupOverrides(list), rows });
+    })();
     return () => {
       alive = false;
     };

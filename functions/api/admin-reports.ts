@@ -151,7 +151,9 @@ export async function onRequestGet({ request, env }: Ctx) {
   const admin = await requireAdmin(request, env);
   if (admin instanceof Response) return admin;
   const status = new URL(request.url).searchParams.get("status") ?? "new";
-  const filter = status === "all" ? "" : `&status=eq.${encodeURIComponent(status)}`;
+  // sure：確実で送信と同時に反映した項目がある指摘（状態は問わない。2026-12-06 ユーザー指示「反映した確定情報一覧のタブ」）
+  const filter =
+    status === "all" ? "" : status === "sure" ? `&changes=cs.${encodeURIComponent(JSON.stringify([{ sure_applied: true }]))}` : `&status=eq.${encodeURIComponent(status)}`;
   try {
     const reports = (await sb(env, `/rest/v1/building_reports?select=*&order=created_at.desc&limit=200${filter}`)) as any[];
     // 送った会員のメール（会員だけ）

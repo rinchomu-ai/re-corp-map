@@ -231,8 +231,10 @@ export async function countNewReports(): Promise<number | null> {
   return r.ok && Array.isArray(r.data?.reports) ? (r.data.reports as unknown[]).length : null;
 }
 
-export function ReportsPanel({ onChanged }: { onChanged?: () => void } = {}) {
-  const [status, setStatus] = useState<"new" | "hold" | "applied" | "partial" | "discarded" | "all">("new");
+type PanelStatus = "new" | "hold" | "applied" | "partial" | "discarded" | "all" | "sure";
+/** initial="sure" は「確実で反映した指摘」のタブ（送信と同時に反映した項目がある指摘だけ。2026-12-06） */
+export function ReportsPanel({ onChanged, initial = "new" }: { onChanged?: () => void; initial?: PanelStatus } = {}) {
+  const [status, setStatus] = useState<PanelStatus>(initial);
   const [reports, setReports] = useState<Report[] | null>(null);
   const [reward, setReward] = useState(5);
   const [err, setErr] = useState<string | null>(null);
@@ -268,6 +270,7 @@ export function ReportsPanel({ onChanged }: { onChanged?: () => void } = {}) {
             <option value="partial">一部反映</option>
             <option value="discarded">破棄</option>
             <option value="all">すべて</option>
+            <option value="sure">確実で反映済み</option>
           </select>
         </label>
       </div>
@@ -275,7 +278,7 @@ export function ReportsPanel({ onChanged }: { onChanged?: () => void } = {}) {
         反映すると、すぐにサイトの表示に上書きされます。会社が途中で変わったときは、前の会社に「いつまで」、新しい会社に「いつから」を入れてください（例：2019 か 2019-04）。会員がその月に送った指摘が{reward}件採用されると、翌月の有料プランが自動で無料になります。
       </p>
       {err && <p className="account__err">{err}</p>}
-      {reports && <p className="admin__count">{status === "all" ? "すべて" : STATUS_LABEL[status]}：{reports.length}件{reports.length >= 200 ? "（新しい順に200件まで）" : ""}</p>}
+      {reports && <p className="admin__count">{status === "all" ? "すべて" : status === "sure" ? "確実で反映済み" : STATUS_LABEL[status]}：{reports.length}件{reports.length >= 200 ? "（新しい順に200件まで）" : ""}</p>}
       {!reports ? (
         !err && <p className="muted">読み込み中…</p>
       ) : reports.length === 0 ? (
