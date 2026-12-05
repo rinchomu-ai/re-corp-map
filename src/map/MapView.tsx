@@ -25,6 +25,7 @@ import { useOverrideHeights, useOverrideKeySets, useRemovedNames } from "../data
 import { centroidOf, groundAt, groundsFrom, inGround } from "./grounds";
 import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
 import { DEFAULT_RENDER_HEIGHT_M } from "../components/info";
+import { pickFrontmost } from "./frontmost";
 import { loadExtraBuildingsIn, loadMeasuredHeightsIn, measuredHeightOf } from "../domain/plateau";
 import { loadTextHeights } from "../domain/textHeights";
 
@@ -714,8 +715,17 @@ export function MapView(p: Props) {
       setExtraSelected(null);
       const pt = e.point;
       const at = { lng: e.lngLat.lng, lat: e.lngLat.lat };
-      const hits = map.getLayer(L_3D) ? map.queryRenderedFeatures(pt, { layers: [L_3D] }) : [];
-      if (hits.length) {
+      const q = (layer: string) => (map.getLayer(layer) ? map.queryRenderedFeatures(pt, { layers: [layer] }).slice(0, 3) : []);
+      const hits = q(L_3D);
+      const extraHits = q(L_EXTRA);
+      const natHits = q(L_NATIONAL);
+      // 押した点でいちばん手前に見える建物を選ぶ（2026-12-06：裏や足元に隠れた PLATEAU だけの低い建物が選ばれ、見た目と違う高さが出ていた）
+      const front = pickFrontmost(map, [pt.x, pt.y], [
+        ...hits.map((f) => ({ kind: "local" as const, f })),
+        ...extraHits.map((f) => ({ kind: "extra" as const, f })),
+        ...natHits.map((f) => ({ kind: "national" as const, f })),
+      ]);
+      if (front?.kind === "local") {
         const near = map.queryRenderedFeatures(
           [
             [pt.x - 8, pt.y - 8],
@@ -723,20 +733,18 @@ export function MapView(p: Props) {
           ],
           { layers: [L_3D] },
         );
-        return selectLocal(hits[0], at, near);
+        return selectLocal(front.f, at, near);
       }
       onSelectRef.current(null, []);
       // 地図（OSM）にない、PLATEAU の建物：住所と実測の高さを案内に出す
-      const extraHits = map.getLayer(L_EXTRA) ? map.queryRenderedFeatures(pt, { layers: [L_EXTRA] }) : [];
-      if (extraHits.length) {
-        const f = extraHits[0];
+      if (front?.kind === "extra") {
+        const f = front.f;
         setExtraSelected(String(f.properties.id));
         return latest.current.onNotice?.(EXTRA_MSG, at, { height: Number(f.properties.h) || null, levels: null });
       }
-      const natHits = map.getLayer(L_NATIONAL) ? map.queryRenderedFeatures(pt, { layers: [L_NATIONAL] }) : [];
-      if (!natHits.length) return;
+      if (!front) return;
       if (!map.getSource(SRC_NATIONAL)) return latest.current.onNationalClick?.(at);
-      selectNational(natHits[0], at);
+      selectNational(front.f, at);
     });
     map.on("moveend", () => {
       const c = map.getCenter();

@@ -74,7 +74,8 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
             <dt>高さ</dt>
             <dd>
               {/* 地図の立体と同じ順：直した高さ > 実測 > 高さのタグ > 直した階数 > 階数（2026-12-02） */}
-              {ov?.height ? `${ov.height} m` : heightText(b.height, ov?.levels ? Number(String(ov.levels).normalize("NFKC").replace(/階$/, "")) || null : b.levels, measured, textH)}
+              {/* 直した階数があるときは資料の高さより先（地図の ol > th と同じ。2026-12-06） */}
+              {ov?.height ? `${ov.height} m` : heightText(b.height, ov?.levels ? Number(String(ov.levels).normalize("NFKC").replace(/階$/, "")) || null : b.levels, measured, ov?.levels ? null : textH)}
               {(ov?.levels ?? b.levels) !== null && (ov?.height || ov?.levels || b.height !== null || measured !== null) && `（${ov?.levels ?? b.levels}階）`}
             </dd>
             {tall && tallInfoText(tall) && (
@@ -111,7 +112,11 @@ export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }
   const hintName = useHintName(cid, b?.lng, b?.lat, !!b && !b.name);
   const poiFound = usePoiLabel(cid, b?.lng, b?.lat, !!b && !b.name && !hintName);
   // 管理ページで「違う」とした推定の名前は出さない（2026-12-06）
-  const poi = useBuildingOverride(cid)?.nameRemoved ? null : poiFound;
+  const ov = useBuildingOverride(cid);
+  const poi = ov?.nameRemoved ? null : poiFound;
+  const measured = useMeasuredHeight(cid);
+  const textH = useTextHeight(cid);
+  const ovLevels = ov?.levels ? Number(String(ov.levels).normalize("NFKC").replace(/階$/, "")) || null : null;
   useRegisterBuildingName(cid, b?.name ?? hintName ?? poi?.label ?? null, b?.lng, b?.lat);
   const fac = useFacility(cid);
   // useHints は毎回呼ぶ（hintsOn && useHints(...) だと、会社の情報を出す設定が変わったときに部品の数がずれてページが真っ白になった。2026-12-06）
@@ -141,9 +146,10 @@ export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }
               {b.name ?? hintName ?? (poi ? <>{poi.label} <PoiNote label={poi} /></> : UNKNOWN)}
             </dd>
             <dt>高さ</dt>
-            <dd>{b.height !== null ? `${b.height} m（OSMの高さタグ）` : UNKNOWN}</dd>
+            {/* 地図の立体と同じ高さ（以前は OSM の高さタグだけで、実測の高さがあっても「不明」と出ていた。2026-12-06） */}
+            <dd>{ov?.height ? `${ov.height} m` : heightText(b.height, ovLevels ?? b.levels, measured, ovLevels ? null : textH)}</dd>
             <dt>階数</dt>
-            <dd>{b.levels !== null ? `${b.levels}階（OSMのタグ）` : UNKNOWN}</dd>
+            <dd>{ovLevels ? `${ovLevels}階` : b.levels !== null ? `${b.levels}階（OSMのタグ）` : UNKNOWN}</dd>
             <dt>種別タグ</dt>
             <dd>{b.building ?? UNKNOWN}</dd>
             <dt>位置</dt>
