@@ -427,7 +427,8 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
       valid_from: null,
       valid_to: null,
       reference_urls: [rel.source_url],
-      flags: [`個別調査（${r.checked_at}、公開資料から。人の確認前）${rel.note ? `：${rel.note}` : ""}`],
+      // 入居は件数が多いので、前置きを省いて短くする（地域ファイルの大きさのため）
+      flags: [hq ? rel.note! : `個別調査（${r.checked_at}、公開資料から。人の確認前）${rel.note ? `：${rel.note}` : ""}`],
       source: "research",
       ...(rel.share_pct != null || rel.ownership
         ? { ownership: { building: rel.ownership ?? null, land: null, building_share_pct: rel.share_pct ?? null, share_text: rel.note ?? null, source_url: rel.source_url } }

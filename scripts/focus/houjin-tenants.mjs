@@ -140,9 +140,15 @@ for (const h of hits) {
     role: "operator",
     company: h.company,
     source_url: SRC(h.no),
-    note: `入居（本店）：国税庁 法人番号公表サイトの本店所在地「${h.pref}${h.city}${h.street}」（法人番号 ${h.no}）。地図の建物とは住所のビル名と位置（約${Math.round(bd)}m）で対応・未確認`,
+    // 説明は短く（地域ファイルが Pages の上限 25MB を超えたため）。法人番号は出典URLにある
+    note: `入居（本店）：本店所在地「${h.city}${h.street}」・住所のビル名と位置で対応・未確認`,
   });
   rel++;
 }
+// 1棟に本店が多すぎるビル（バーチャルオフィス・登記用の住所など）は50社まで（公開データが大きくなりすぎるため。2026-12-07）
+const CAP = 50;
+let capped = 0;
+for (const b of Object.values(out)) if (b.relations.length > CAP) (capped++, (b.relations = b.relations.slice(0, CAP)));
+console.log("50社までに絞った建物", capped);
 writeFileSync(join(ROOT, "data/focus/tenants/houjin-tenants.json"), "{\n" + Object.entries(out).map(([k, x]) => JSON.stringify(k) + ":" + JSON.stringify(x)).join(",\n") + "\n}\n"); // 1棟1行（大きいので詰める）
 console.log("建物", Object.keys(out).length, "関係", rel, "会社", new Set(Object.values(out).flatMap((b) => b.relations.map((r) => r.company))).size);
