@@ -24242,7 +24242,7 @@
    ]
   },
   "way/161162878": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-12-06",
    "unknown": [],
    "name": "South Park Tower",
    "relations": [
@@ -24257,6 +24257,12 @@
      "company": "大崎駅東口第2地区市街地再開発組合",
      "source_url": "https://www.nomu.com/mansion/library/id/P0030560/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/121269/",
+     "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「ゲートシティ大崎サウスパークタワー」として掲載。地図の建物（South Park Tower）とは掲載ページの地図の位置で対応・未確認"
     }
    ]
   },
@@ -28322,7 +28328,7 @@
    "memo": "位置と階数が近い物件「Log戸越」（東京都品川区東中延１丁目５－７、12階、旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4220403）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
   },
   "way/611249310": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-06",
    "unknown": [],
    "name": "藤和シティホームズ荏原中延駅前",
    "relations": [
@@ -28337,6 +28343,12 @@
      "company": "藤和不動産",
      "source_url": "https://t23m-navi.jp/indexes/d/14992",
      "note": "旧分譲主"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/204792/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハビオ」に「ザ・パークハビオ荏原中延駅前」として掲載。地図の建物（藤和シティホームズ荏原中延駅前）とは掲載ページの地図の位置で対応・未確認"
     }
    ]
   },
@@ -31539,10 +31551,17 @@
    ]
   },
   "way/175987700": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-06",
    "unknown": [],
    "name": "ザ・パークハウスアーバンス千代田御茶ノ水",
-   "relations": [],
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/185887/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウスアーバンス千代田御茶ノ水」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ],
    "memo": "位置と階数が近い物件「ザ・パークハウスアーバンス千代田御茶ノ水」（東京都千代田区神田猿楽町１丁目２－２、14階、旧分譲主 三菱地所レジデンス・施工 日本国土開発、https://t23m-navi.jp/indexes/d/4189676）と対応する可能性（推定・距離8m）。名前で確認できないため未登録"
   },
   "way/543504315": {
@@ -31874,10 +31893,17 @@
    "memo": "位置と階数が近い物件「ベレール日本橋兜町」（東京都中央区日本橋兜町１１－１２、11階、管理会社 トラストアドバイザーズ・旧分譲主 不明・施工 共立建設、https://t23m-navi.jp/indexes/d/121285）と対応する可能性（推定・距離58m）。名前で確認できないため未登録"
   },
   "way/1315693455": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-06",
    "unknown": [],
    "name": "東京アムフラット",
-   "relations": [],
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/185090/",
+     "note": "TOKYO RENT のブランド特集「パークアクシス」に「パークアクシス日本橋兜町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ],
    "memo": "位置と階数が近い物件「東京アムフラット」（東京都中央区日本橋兜町１９－７、10階、管理会社 プロスビルメンテ・旧分譲主 鈴木企画・施工 栗本建設工業、https://t23m-navi.jp/indexes/d/283453）と対応する可能性（推定・距離45m）。名前で確認できないため未登録"
   },
   "way/691238165": {
@@ -34455,10 +34481,17 @@
    ]
   },
   "way/94177736": {
-   "checked_at": "2026-11-12",
+   "checked_at": "2026-12-06",
    "unknown": [],
    "name": "ザ・パークハウス早稲田",
-   "relations": [],
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/195977/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウス早稲田」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ],
    "memo": "位置と階数が近い物件「ザ・パークハウス早稲田」（東京都新宿区戸山３丁目１－１、10階、管理会社 三菱地所コミュニティ・旧分譲主 三菱地所レジデンス・施工 不二建設、https://t23m-navi.jp/indexes/d/4215631）と対応する可能性（推定・距離34m）。名前で確認できないため未登録"
   },
   "way/162093965": {
@@ -63301,7 +63334,7 @@
    "memo": "位置と階数が近い物件「東急ドエルアルス等々力ネクステージ」（東京都世田谷区等々力７丁目３－７、10階、管理会社 東急コミュニティー・旧分譲主 東急不動産・施工 鴻池組、https://t23m-navi.jp/indexes/d/18697）と対応する可能性（推定・距離52m）。名前で確認できないため未登録"
   },
   "way/909858434": {
-   "checked_at": "2026-11-15",
+   "checked_at": "2026-12-06",
    "unknown": [],
    "name": "ディアナコート自由が丘レジデンス",
    "relations": [
@@ -63322,6 +63355,12 @@
      "company": "モリモトクオリティ",
      "source_url": "https://t23m-navi.jp/indexes/d/32735",
      "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "operator",
+     "company": "伊藤忠リート・マネジメント",
+     "source_url": "https://tokyorent.jp/selection/brand/",
+     "note": "TOKYO RENT のブランド特集「レジディア」に「レジディア自由が丘Ⅱ」として掲載。地図の建物（ディアナコト自由が丘レジデンス）とは名前（東京都のあたりで同じ名前は1棟だけ）で対応・未確認"
     }
    ]
   },
@@ -147264,7 +147303,7 @@
    ]
   },
   "way/218023535": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-06",
    "unknown": [],
    "name": "恵比寿ガーデンプレイス",
    "relations": [
@@ -147291,6 +147330,12 @@
      "company": "久米設計",
      "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal49_01.pdf",
      "note": "日本エレベーター協会 Elevator Journal クローズアップ「恵比寿ガーデンプレイス」・所在地 東京都渋谷区恵比寿四丁目・竣工 1994年8月・照合：所在地（東京都渋谷区恵比寿四丁目）から141m以内で名前が一致"
+    },
+    {
+     "role": "developer",
+     "company": "モリモト",
+     "source_url": "https://tokyorent.jp/search/vacancy/211736/",
+     "note": "TOKYO RENT のブランド特集「ディアナ/ピアース」に「ディアナガーデン恵比寿TheHouse」として掲載。地図の建物（恵比寿ガーデン）とは掲載ページの地図の位置で対応・未確認"
     }
    ]
   },
@@ -364387,7 +364432,7 @@
    "memo": "対応する可能性：いちごオフィスリート投資法人の「いちご渋谷イーストビル」（東京都渋谷区東一丁目3番10号、住所の位置から57m。名前で確認できず関係は入れていない）出典 https://www.ichigo-office.co.jp/pdf/ir/library/202604/IchigoOffice_20260727_Yuho.pdf"
   },
   "way/1528064879": {
-   "checked_at": "2026-12-02",
+   "checked_at": "2026-12-06",
    "unknown": [],
    "name": "いちご渋谷宇田川町ビル",
    "relations": [
@@ -364408,6 +364453,12 @@
      "company": "ゼン設計",
      "source_url": "https://www.ichigo-office.co.jp/news/news_file/file/IchigoOffice_20161014_Asset_Acquisition_JPN.pdf",
      "note": "同資料：設計者 株式会社ゼン設計"
+    },
+    {
+     "role": "operator",
+     "company": "住友不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/191954/",
+     "note": "TOKYO RENT のブランド特集「ラ・トゥール」に「ラ・トゥール渋谷宇田川」として掲載。地図の建物（いちご渋谷宇田川町ビル）とは掲載ページの地図の位置で対応・未確認"
     }
    ],
    "completed_year": 2016
@@ -495686,7 +495737,7 @@
    ]
   },
   "way/148449245": {
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-06",
    "unknown": [],
    "name": "Of-40 アーク森ビル",
    "relations": [
@@ -495701,6 +495752,12 @@
      "company": "森ヒルズリート投資法人",
      "source_url": "https://www.mori-hills-reit.co.jp/file/20110729_3.pdf",
      "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「アーク 森ビル」。森ヒルズリート投資法人の開示（取得日 2011-08-01）。所有者欄。取得時点の情報。"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/178609/",
+     "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「パークコート赤坂桜坂」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
     }
    ]
   },
@@ -496676,7 +496733,7 @@
    ]
   },
   "way/141610283": {
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-06",
    "unknown": [],
    "name": "- F L A G 代 官 山ウエスト",
    "relations": [
@@ -496685,6 +496742,12 @@
      "company": "アクティビア・プロパティーズ投資法人",
      "source_url": "https://www.activia-reit.co.jp/file/tmp-D4wSW.pdf",
      "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「- F L A G 代 官 山ウエスト」。アクティビア・プロパティーズ投資法人の開示（取得日 2016-11-14）。所有者欄。取得時点の情報。"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/197118/",
+     "note": "TOKYO RENT のブランド特集「プラウド」に「プラウド代官山テラス」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
     }
    ]
   },
@@ -664830,6 +664893,12 @@
      "company": "大和ハウスリート投資法人",
      "source_url": "https://tokyorent.jp/search/vacancy/135484/",
      "note": "TOKYO RENT のブランド特集「カスタリア」に「カスタリア新御茶ノ水」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "伊藤忠リート・マネジメント",
+     "source_url": "https://tokyorent.jp/search/vacancy/180482/",
+     "note": "TOKYO RENT のブランド特集「レジディア」に「レジディア神田淡路町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
     }
    ]
   },
@@ -668755,6 +668824,1325 @@
      "company": "三井不動産レジデンシャル",
      "source_url": "https://tokyorent.jp/selection/brand/",
      "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「青葉台パークマンション」として掲載。地図の建物（青葉台パクマンション）とは名前（東京都のあたりで同じ名前は1棟だけ）で対応・未確認"
+    }
+   ]
+  },
+  "way/192871763": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "六本木さくら坂レジデンス",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "森ビル",
+     "source_url": "https://tokyorent.jp/search/vacancy/131261/",
+     "note": "TOKYO RENT のブランド特集「HILLS/RoP（森ビル）」に「六本木さくら坂レジデンス」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/1521355854": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ラ・トゥール目白御留山",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "住友不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/204628/",
+     "note": "TOKYO RENT のブランド特集「ラ・トゥール」に「ラ・トゥール目白御留山」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/1431150428": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークアクシス品川天王洲アイル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/211476/",
+     "note": "TOKYO RENT のブランド特集「パークアクシス」に「パークアクシス品川天王洲アイル」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/228937110": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークアクシス東日本橋",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/210554/",
+     "note": "TOKYO RENT のブランド特集「パークアクシス」に「パークアクシス東日本橋」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/139530111": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークアクシスプレミア表参道",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/188615/",
+     "note": "TOKYO RENT のブランド特集「パークアクシス」に「パークアクシスプレミア表参道」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/715062654": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークアクシス元麻布",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/208319/",
+     "note": "TOKYO RENT のブランド特集「パークアクシス」に「パークアクシス元麻布」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/155278747": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークアクシス新宿百人町",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/207764/",
+     "note": "TOKYO RENT のブランド特集「パークアクシス」に「パークアクシス新宿百人町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/162040797": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークアクシス南青山七丁目",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/190481/",
+     "note": "TOKYO RENT のブランド特集「パークアクシス」に「パークアクシス南青山七丁目」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/144430353": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークアクシス飯田橋レジデンス",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/188432/",
+     "note": "TOKYO RENT のブランド特集「パークアクシス」に「パークアクシス飯田橋レジデンス」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/146836843": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークアクシス赤坂山王",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/198284/",
+     "note": "TOKYO RENT のブランド特集「パークアクシス」に「パークアクシス赤坂山王」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/160904176": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハビオ白金高輪",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/216478/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハビオ」に「ザ・パークハビオ白金高輪」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/391140521": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハビオ目黒プレイス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/211397/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハビオ」に「ザ・パークハビオ目黒プレイス」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/133858408": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハビオ神泉",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/199386/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハビオ」に「ザ・パークハビオ神泉」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/692595540": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハビオ目黒",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/186312/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハビオ」に「ザ・パークハビオ目黒」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/1066156424": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハビオ目黒フォート",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/191729/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハビオ」に「ザ・パークハビオ目黒フォート」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/187748903": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハビオ日本橋三越前",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/211284/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハビオ」に「ザ・パークハビオ日本橋三越前」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/138725433": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハビオSOHO代々木公園",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/203498/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハビオ」に「ザ・パークハビオSOHO代々木公園」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/568388614": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークハビオ北品川",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/170646/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハビオ」に「パークハビオ北品川」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/600911035": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハビオ品川戸越",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/184422/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハビオ」に「ザ・パークハビオ品川戸越」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/984367448": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハビオ神楽坂香月",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/192925/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハビオ」に「ザ・パークハビオ神楽坂香月」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/384823269": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "三軒茶屋寮",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/selection/brand/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハビオ」に「ザ・パークハビオ三軒茶屋」として掲載。地図の建物（三軒茶屋寮）とは名前（東京都のあたりで同じ名前は1棟だけ）で対応・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "伊藤忠リート・マネジメント",
+     "source_url": "https://tokyorent.jp/selection/brand/",
+     "note": "TOKYO RENT のブランド特集「レジディア」に「レジディア三軒茶屋」として掲載。地図の建物（三軒茶屋寮）とは名前（東京都のあたりで同じ名前は1棟だけ）で対応・未確認"
+    }
+   ]
+  },
+  "way/1427113749": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハビオ月島フロント",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/194185/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハビオ」に「ザ・パークハビオ月島フロント」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/1562495202": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハビオ代々木初台",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/198596/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハビオ」に「ザ・パークハビオ代々木初台」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/157568843": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "コンフォリア芝浦MOKU",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東急不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/210202/",
+     "note": "TOKYO RENT のブランド特集「コンフォリア」に「コンフォリア芝浦MOKU」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/1546047803": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "コンフォリア・リヴ渋谷本町",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東急不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/213443/",
+     "note": "TOKYO RENT のブランド特集「コンフォリア」に「コンフォリア・リヴ渋谷本町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/157568891": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "コンフォリア田町",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東急不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/146322/",
+     "note": "TOKYO RENT のブランド特集「コンフォリア」に「コンフォリア田町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/393403278": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "Comforia目黒青葉台",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東急不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/174115/",
+     "note": "TOKYO RENT のブランド特集「コンフォリア」に「コンフォリア目黒青葉台」として掲載。地図の建物（Comforia目黒青葉台）とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/499432475": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "コンフォリア不動前",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東急不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/195388/",
+     "note": "TOKYO RENT のブランド特集「コンフォリア」に「コンフォリア不動前」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/193055053": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "レジディア南千住",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "伊藤忠リート・マネジメント",
+     "source_url": "https://tokyorent.jp/selection/brand/",
+     "note": "TOKYO RENT のブランド特集「レジディア」に「レジディア南雪谷」として掲載。地図の建物（レジディア南千住）とは名前（東京都のあたりで同じ名前は1棟だけ）で対応・未確認"
+    }
+   ]
+  },
+  "way/231523734": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "レジディア神田",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "伊藤忠リート・マネジメント",
+     "source_url": "https://tokyorent.jp/search/vacancy/159999/",
+     "note": "TOKYO RENT のブランド特集「レジディア」に「レジディア神田」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/1126633880": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "メディアタワ",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "伊藤忠リート・マネジメント",
+     "source_url": "https://tokyorent.jp/selection/brand/",
+     "note": "TOKYO RENT のブランド特集「レジディア」に「レジディアタワー上池袋(タワー棟)」として掲載。地図の建物（メディアタワ）とは名前（東京都のあたりで同じ名前は1棟だけ）で対応・未確認"
+    }
+   ]
+  },
+  "way/787387598": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "レジディア笹塚Ⅱ",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "伊藤忠リート・マネジメント",
+     "source_url": "https://tokyorent.jp/search/vacancy/165795/",
+     "note": "TOKYO RENT のブランド特集「レジディア」に「レジディア笹塚Ⅱ」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/222771535": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "レジディア南品川",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "伊藤忠リート・マネジメント",
+     "source_url": "https://tokyorent.jp/search/vacancy/187684/",
+     "note": "TOKYO RENT のブランド特集「レジディア」に「レジディア南品川」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/558670788": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "カスタリア茅場町",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大和ハウスリート投資法人",
+     "source_url": "https://tokyorent.jp/search/vacancy/141281/",
+     "note": "TOKYO RENT のブランド特集「カスタリア」に「カスタリア茅場町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/217275683": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "カスタリア麻布十番七面坂",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大和ハウスリート投資法人",
+     "source_url": "https://tokyorent.jp/search/vacancy/152857/",
+     "note": "TOKYO RENT のブランド特集「カスタリア」に「カスタリア麻布十番七面坂」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/309522275": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "カスタリア新富町Ⅱ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大和ハウスリート投資法人",
+     "source_url": "https://tokyorent.jp/search/vacancy/130757/",
+     "note": "TOKYO RENT のブランド特集「カスタリア」に「カスタリア新富町Ⅱ」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/153342995": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "カスタリア千駄ケ谷",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大和ハウスリート投資法人",
+     "source_url": "https://tokyorent.jp/search/vacancy/133424/",
+     "note": "TOKYO RENT のブランド特集「カスタリア」に「カスタリア千駄ケ谷」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/229033327": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "カスタリア人形町Ⅲ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "大和ハウスリート投資法人",
+     "source_url": "https://tokyorent.jp/search/vacancy/175762/",
+     "note": "TOKYO RENT のブランド特集「カスタリア」に「カスタリア人形町Ⅲ」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/93212941": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ホーマットキャピタル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "藤和不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/109597/",
+     "note": "TOKYO RENT のブランド特集「ホーマット」に「ホーマットキャピタル」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/340542973": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ジェントリ",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "藤和不動産",
+     "source_url": "https://tokyorent.jp/selection/brand/",
+     "note": "TOKYO RENT のブランド特集「ホーマット」に「ホーマットリージェント」として掲載。地図の建物（ジェントリ）とは名前（東京都のあたりで同じ名前は1棟だけ）で対応・未確認"
+    }
+   ]
+  },
+  "way/123688014": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ルモンド恵比寿",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/192147/",
+     "note": "TOKYO RENT のブランド特集「シティハウス/シティタワー」に「グランドヒルズ恵比寿」として掲載。地図の建物（ルモンド恵比寿）とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/196467562": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "シティハウス中目黒ステーションコート",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/187303/",
+     "note": "TOKYO RENT のブランド特集「シティハウス/シティタワー」に「シティハウス中目黒ステーションコート」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/653105374": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "シティハウス東京八重洲通り",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/195209/",
+     "note": "TOKYO RENT のブランド特集「シティハウス/シティタワー」に「シティハウス東京八重洲通り」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/153183224": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "シティハウス代々木",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/135816/",
+     "note": "TOKYO RENT のブランド特集「シティハウス/シティタワー」に「シティハウス代々木」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/1578231380": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "イーストヒル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/211101/",
+     "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「三田ガーデンヒルズ ウエストヒル」として掲載。地図の建物（イーストヒル）とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/209582594": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークマンション鳥居坂",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/206510/",
+     "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「パークマンション鳥居坂」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/144844536": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークコート千代田四番町",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/202991/",
+     "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「パークコート千代田四番町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/144866061": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークコート一番町",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/185959/",
+     "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「パークコート一番町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/219065433": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークコート南青山ヒルトップレジデンス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/124009/",
+     "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「パークコート南青山ヒルトップレジデンス」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "relation/21384591": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークコート渋谷大山町 ザ プラネ 悠邸",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/180071/",
+     "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「パークコート渋谷大山町 ザ プラネ 悠邸」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/220323367": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークマンション三田綱町ザフォレスト",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/181123/",
+     "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「パークマンション三田綱町ザフォレスト」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/171480357": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークコート千代田駿河台ヒルトップレジデンス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/190765/",
+     "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「パークコート千代田駿河台ヒルトップレジデンス」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/146011040": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "都営南青山一丁目アパート",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/195169/",
+     "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「パークコート青山一丁目」として掲載。地図の建物（都営南青山一丁目アパート）とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/216571228": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークコート南麻布",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/195453/",
+     "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「パークコート南麻布」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/133742577": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークホームズ渋谷松濤",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/206596/",
+     "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「パークホームズ渋谷松濤」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/685164958": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークホームズ浜松町",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://tokyorent.jp/search/vacancy/207121/",
+     "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「パークホームズ浜松町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/145231099": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハウス麹町三丁目",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/214630/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウス麹町三丁目」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/264543857": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハウス高輪プレイス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/210050/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウス高輪プレイス」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/393649252": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハウス広尾羽澤 佳苑邸",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/174118/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウス広尾羽澤 佳苑邸」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/144848354": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハウス千代田麹町",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/187966/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウス千代田麹町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/144949547": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハウス麹町レジデンス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/206555/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウス麹町レジデンス」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/134095248": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハウス上原",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/193287/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウス上原」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/715062353": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "パークハウス西麻布",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/122175/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「パークハウス西麻布」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/393645498": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハウスグラン南青山高樹町",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/181951/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウスグラン南青山高樹町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/569248554": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハウス西新宿タワー60",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/185576/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウス西新宿タワー60」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/140231888": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハウスグラン南青山四丁目",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/190445/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウスグラン南青山四丁目」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/206612360": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークワンズ芝公園",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/190536/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークワンズ芝公園」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/144844441": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハウス五番町",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/190756/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウス五番町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/217125109": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハウスアーバンス白金",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/192274/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウスアーバンス白金」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/139709469": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハウスアーバンス表参道",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/192738/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウスアーバンス表参道」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/499554111": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハウス恵比寿南",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/193732/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウス恵比寿南」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/134189073": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハウス代々木大山",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/202272/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウス代々木大山」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/600928011": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ザ・パークハウス戸越公園タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://tokyorent.jp/search/vacancy/208838/",
+     "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウス戸越公園タワー」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/1426387073": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ブランズ渋谷常盤松",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/187676/",
+     "note": "TOKYO RENT のブランド特集「ブランズ」に「ブランズ渋谷常盤松」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/142757239": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "プラウド渋谷東",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/211133/",
+     "note": "TOKYO RENT のブランド特集「プラウド」に「プラウド渋谷東」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/1148040445": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "プラウド元代々木町",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/200867/",
+     "note": "TOKYO RENT のブランド特集「プラウド」に「プラウド元代々木町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/138932713": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "プラウド神宮前",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/210468/",
+     "note": "TOKYO RENT のブランド特集「プラウド」に「プラウド神宮前」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/147604496": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "プラウド六本木",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/185267/",
+     "note": "TOKYO RENT のブランド特集「プラウド」に「プラウド六本木」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/231523528": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "プラウド神田",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/213663/",
+     "note": "TOKYO RENT のブランド特集「プラウド」に「プラウド神田」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/220414374": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "プラウド芝公園",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/188156/",
+     "note": "TOKYO RENT のブランド特集「プラウド」に「プラウド芝公園」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/193288005": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "プラウド白金台三丁目",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/179836/",
+     "note": "TOKYO RENT のブランド特集「プラウド」に「プラウド白金台三丁目」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/153156087": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "プラウド参宮橋",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/209810/",
+     "note": "TOKYO RENT のブランド特集「プラウド」に「プラウド参宮橋」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/1387810919": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "プラウド高輪",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/154017/",
+     "note": "TOKYO RENT のブランド特集「プラウド」に「プラウド高輪」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/230415751": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "プラウド新宿御苑エンパイア",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/164972/",
+     "note": "TOKYO RENT のブランド特集「プラウド」に「プラウド新宿御苑エンパイア」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/248008644": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "プラウド日本橋人形町ディアージュ",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/187546/",
+     "note": "TOKYO RENT のブランド特集「プラウド」に「プラウド日本橋人形町ディアージュ」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/141336293": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "プラウド代官山猿楽町",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/190576/",
+     "note": "TOKYO RENT のブランド特集「プラウド」に「プラウド代官山猿楽町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/251568509": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "プラウド市谷砂土原町",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://tokyorent.jp/search/vacancy/206981/",
+     "note": "TOKYO RENT のブランド特集「プラウド」に「プラウド市谷砂土原町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/753435297": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "Brillia ist 渋谷本町",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://tokyorent.jp/search/vacancy/203479/",
+     "note": "TOKYO RENT のブランド特集「ブリリア」に「Brillia ist 渋谷本町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/286507863": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "プラザ勝どき",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://tokyorent.jp/search/vacancy/165889/",
+     "note": "TOKYO RENT のブランド特集「ブリリア」に「Brillia ist Tower 勝どき」として掲載。地図の建物（プラザ勝どき）とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/172281589": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "Brillia 高輪 The House",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://tokyorent.jp/search/vacancy/190918/",
+     "note": "TOKYO RENT のブランド特集「ブリリア」に「Brillia 高輪 The House」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/1427106241": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "Brillia月島四丁目",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://tokyorent.jp/search/vacancy/210998/",
+     "note": "TOKYO RENT のブランド特集「ブリリア」に「Brillia月島四丁目」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/133039957": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "Brillia一番町",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://tokyorent.jp/search/vacancy/194283/",
+     "note": "TOKYO RENT のブランド特集「ブリリア」に「Brillia一番町」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/1107363791": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "keyaki",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://tokyorent.jp/selection/brand/",
+     "note": "TOKYO RENT のブランド特集「ブリリア」に「Brillia ist 北沢KEYAKI」として掲載。地図の建物（keyaki）とは名前（東京都のあたりで同じ名前は1棟だけ）で対応・未確認"
+    }
+   ]
+  },
+  "way/391333903": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "Brillia高輪REFIR",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://tokyorent.jp/search/vacancy/195075/",
+     "note": "TOKYO RENT のブランド特集「ブリリア」に「Brillia高輪REFIR」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/688479199": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "Brillia目黒青葉台",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://tokyorent.jp/search/vacancy/197951/",
+     "note": "TOKYO RENT のブランド特集「ブリリア」に「Brillia目黒青葉台」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/694275010": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ディアナコート自由が丘テラス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "モリモト",
+     "source_url": "https://tokyorent.jp/search/vacancy/212769/",
+     "note": "TOKYO RENT のブランド特集「ディアナ/ピアース」に「ディアナコート自由が丘テラス」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/692408732": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ディアナコート祐天寺レジデンス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "モリモト",
+     "source_url": "https://tokyorent.jp/search/vacancy/208281/",
+     "note": "TOKYO RENT のブランド特集「ディアナ/ピアース」に「ディアナコート祐天寺レジデンス」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/123688022": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ディアナコート恵比寿",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "モリモト",
+     "source_url": "https://tokyorent.jp/search/vacancy/121636/",
+     "note": "TOKYO RENT のブランド特集「ディアナ/ピアース」に「ディアナコート恵比寿」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/1426387183": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ディアナガーデン西麻布",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "モリモト",
+     "source_url": "https://tokyorent.jp/search/vacancy/185664/",
+     "note": "TOKYO RENT のブランド特集「ディアナ/ピアース」に「ディアナガーデン西麻布」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/692405156": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ディアナコート祐天寺翠景",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "モリモト",
+     "source_url": "https://tokyorent.jp/search/vacancy/189773/",
+     "note": "TOKYO RENT のブランド特集「ディアナ/ピアース」に「ディアナコート祐天寺翠景」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    }
+   ]
+  },
+  "way/150796300": {
+   "checked_at": "2026-12-06",
+   "unknown": [],
+   "name": "ピアース銀座8丁目",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "モリモト",
+     "source_url": "https://tokyorent.jp/search/vacancy/191968/",
+     "note": "TOKYO RENT のブランド特集「ディアナ/ピアース」に「ピアース銀座8丁目」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
     }
    ]
   }

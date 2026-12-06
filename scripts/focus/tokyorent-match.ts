@@ -52,16 +52,21 @@ const sameCo = (a: string, b: string) => !!a && !!b && (a === b || core(a).inclu
 const tiles = await TileLocator.open(process.env.NATIONAL_TILES_FILE ?? join(ROOT, "../re-corp-map-work/out/japan-buildings.pmtiles"));
 type Res = Row & { cid: string | null; mapName: string | null; exact: boolean; sure: boolean; company: string; role: Role; tableBrand: string | null; status: "入っている" | "別の会社" | "結び付きなし" | "建物なし" | "位置なし" };
 // 地図の建物名が掲載名と同じ建物らしいか（別の名前の建物に当たったときは足さない：掲載ページの地図の点が隣の建物に落ちることがある）
-const key = (s: string) => s.normalize("NFKC").replace(/[\s・･\-ー－()（）]|ザ|THE|棟|EAST|WEST|NORTH|SOUTH|[A-Z]$/gi, "").toLowerCase();
+const LATIN: [RegExp, string][] = [[/comforia/gi, "コンフォリア"], [/residia/gi, "レジディア"], [/castalia/gi, "カスタリア"], [/brillia/gi, "ブリリア"], [/proud/gi, "プラウド"], [/branz/gi, "ブランズ"], [/park ?axis/gi, "パークアクシス"], [/park ?court/gi, "パークコート"], [/park ?tower/gi, "パークタワー"], [/park ?homes/gi, "パークホームズ"], [/pias/gi, "ピアース"], [/la ?tour/gi, "ラトゥール"]];
+const key = (s: string) => LATIN.reduce((t, [re, k]) => t.replace(re, k), s.normalize("NFKC")).replace(/[\s・･\-ー－()（）]|ザ|THE|棟|EAST|WEST|NORTH|SOUTH|[A-Z]$/gi, "").toLowerCase();
+function bigram(x: string, y: string): number {
+  const grams = (s: string) => new Set([...s].map((_, i) => s.slice(i, i + 2)).filter((g) => g.length === 2));
+  const gx = grams(x), gy = grams(y);
+  if (!gx.size || !gy.size) return 0;
+  let n = 0;
+  for (const g of gx) if (gy.has(g)) n++;
+  return n / Math.min(gx.size, gy.size);
+}
 function similar(a: string, b: string): boolean {
   const x = key(a), y = key(b);
   if (!x || !y) return false;
   if (x.includes(y) || y.includes(x)) return true;
-  const grams = (s: string) => new Set([...s].map((_, i) => s.slice(i, i + 2)).filter((g) => g.length === 2));
-  const gx = grams(x), gy = grams(y);
-  let n = 0;
-  for (const g of gx) if (gy.has(g)) n++;
-  return n / Math.min(gx.size, gy.size) >= 0.5;
+  return bigram(x, y) >= 0.5;
 }
 // 地図の建物名の索引（../re-corp-map-work/out/osm-name-index.json：名前 → [{cid,lng,lat}]）の、東京都のあたりの分
 const nameIdx = new Map<string, { cid: string; name: string }[]>();
@@ -88,13 +93,27 @@ for (const r of rows) {
   if (r.lat && r.lng) {
     const t = await tiles.at(r.lng, r.lat, 40);
     if (t?.cid) (cid = t.cid), (mapName = t.name ?? null), (exact = t.exact);
+    // 点が別の名前の建物（隣の建物）に落ちたときは、まわり約90mで掲載名に似た名前の建物を探し、あればそちらにする（2026-12-06）
+    if (!cid || (mapName && !similar(mapName, r.name))) {
+      const nb = (await tiles.near(r.lng, r.lat, 150)).find((b) => b.name && similar(b.name, r.name));
+      if (nb) (cid = nb.cid), (mapName = nb.name), (exact = true);
+    }
   } else {
-    // 掲載が終わって位置が取れないものは、地図の建物名（東京都のあたり）でちょうど1件に当たれば、その建物にする
-    const hits = nameIdx.get(key(r.name));
+    // 掲載が終わって位置が取れないものは、地図の建物名（東京都のあたり）で1件に絞れれば、その建物にする。
+    // 同じ名前がなければ、似た名前（どちらかがもう一方を含む・2文字の並びが7割以上同じ）で1件に絞れるもの
+    let hits = nameIdx.get(key(r.name));
+    if (!hits?.length) {
+      const k = key(r.name);
+      const xs = k.length >= 5 ? [...nameIdx.entries()].filter(([n]) => n.length >= 5 && (n.includes(k) || k.includes(n) || bigram(n, k) >= 0.7)) : [];
+      hits = xs.length === 1 ? xs[0][1] : undefined;
+    }
     if (hits?.length === 1) (cid = hits[0].cid), (mapName = hits[0].name), (exact = true), (byName = true);
   }
   // 足してよいか：名前がない建物なら点がその形の中にあるとき、名前があれば掲載名と似ているとき
-  const sure = !!cid && (mapName ? similar(mapName, r.name) : exact);
+  // 点が建物の形のすぐ外（約15m以内）で、いちばん近いのが名前のない建物なら、それにする（地図の点が道路側に少しずれることが多い）
+  let nearD = Infinity;
+  if (cid && !exact && !mapName && r.lat && r.lng) nearD = (await tiles.near(r.lng, r.lat, 40))[0]?.d ?? Infinity;
+  const sure = !!cid && (mapName ? similar(mapName, r.name) : exact || nearD <= 25);
   const have = cid ? rel.get(cid) : undefined;
   const status = !r.lat && !byName ? "位置なし" : !cid ? "建物なし" : have && [...have].some((c) => sameCo(c, company)) ? "入っている" : have?.size ? "別の会社" : "結び付きなし";
   res.push({ ...r, cid, mapName, exact, sure, company, role, tableBrand: hit?.name ?? null, status });

@@ -1,13 +1,22 @@
 {
- "at": "2026-12-06T13:45:00.554Z",
+ "at": "2026-12-06T14:09:33.956Z",
  "全体": {
   "建物": 1112,
-  "入っている": 751,
-  "割合": 67.5
+  "入っている": 895,
+  "割合": 80.5
  },
  "summary": [
   {
    "brand": "HILLS/RoP（森ビル）",
+   "建物": 37,
+   "入っている": 36,
+   "割合": 97.3,
+   "掲載終了": 0,
+   "地図に建物なし": 0,
+   "別の建物かも": 1
+  },
+  {
+   "brand": "ラ・トゥール",
    "建物": 37,
    "入っている": 35,
    "割合": 94.6,
@@ -16,67 +25,58 @@
    "別の建物かも": 2
   },
   {
-   "brand": "ラ・トゥール",
-   "建物": 37,
-   "入っている": 33,
-   "割合": 89.2,
-   "掲載終了": 0,
-   "地図に建物なし": 1,
-   "別の建物かも": 3
-  },
-  {
    "brand": "パークアクシス",
    "建物": 54,
-   "入っている": 41,
-   "割合": 75.9,
+   "入っている": 50,
+   "割合": 92.6,
    "掲載終了": 3,
    "地図に建物なし": 0,
-   "別の建物かも": 10
+   "別の建物かも": 1
   },
   {
    "brand": "ザ・パークハビオ",
    "建物": 97,
-   "入っている": 50,
-   "割合": 51.5,
-   "掲載終了": 28,
+   "入っている": 67,
+   "割合": 69.1,
+   "掲載終了": 25,
    "地図に建物なし": 0,
-   "別の建物かも": 19
+   "別の建物かも": 5
   },
   {
    "brand": "コンフォリア",
    "建物": 80,
-   "入っている": 51,
-   "割合": 63.8,
-   "掲載終了": 24,
+   "入っている": 58,
+   "割合": 72.5,
+   "掲載終了": 22,
    "地図に建物なし": 0,
-   "別の建物かも": 5
+   "別の建物かも": 0
   },
   {
    "brand": "レジディア",
    "建物": 122,
-   "入っている": 89,
-   "割合": 73,
-   "掲載終了": 29,
+   "入っている": 108,
+   "割合": 88.5,
+   "掲載終了": 14,
    "地図に建物なし": 0,
-   "別の建物かも": 4
+   "別の建物かも": 0
   },
   {
    "brand": "カスタリア",
    "建物": 58,
-   "入っている": 45,
-   "割合": 77.6,
+   "入っている": 50,
+   "割合": 86.2,
    "掲載終了": 8,
    "地図に建物なし": 0,
-   "別の建物かも": 5
+   "別の建物かも": 0
   },
   {
    "brand": "ホーマット",
    "建物": 25,
-   "入っている": 17,
-   "割合": 68,
-   "掲載終了": 6,
+   "入っている": 19,
+   "割合": 76,
+   "掲載終了": 5,
    "地図に建物なし": 0,
-   "別の建物かも": 2
+   "別の建物かも": 1
   },
   {
    "brand": "第一マンションズ",
@@ -90,65 +90,65 @@
   {
    "brand": "シティハウス/シティタワー",
    "建物": 74,
-   "入っている": 49,
-   "割合": 66.2,
+   "入っている": 53,
+   "割合": 71.6,
    "掲載終了": 17,
-   "地図に建物なし": 1,
-   "別の建物かも": 7
+   "地図に建物なし": 0,
+   "別の建物かも": 4
   },
   {
    "brand": "パークコート/パークタワー",
    "建物": 161,
-   "入っている": 113,
-   "割合": 70.2,
-   "掲載終了": 27,
-   "地図に建物なし": 4,
-   "別の建物かも": 17
+   "入っている": 132,
+   "割合": 82,
+   "掲載終了": 25,
+   "地図に建物なし": 0,
+   "別の建物かも": 4
   },
   {
    "brand": "ザ・パークハウス",
    "建物": 152,
-   "入っている": 102,
-   "割合": 67.1,
+   "入っている": 125,
+   "割合": 82.2,
    "掲載終了": 18,
    "地図に建物なし": 2,
-   "別の建物かも": 30
+   "別の建物かも": 7
   },
   {
    "brand": "ブランズ",
    "建物": 28,
-   "入っている": 21,
-   "割合": 75,
+   "入っている": 22,
+   "割合": 78.6,
    "掲載終了": 2,
    "地図に建物なし": 0,
-   "別の建物かも": 5
+   "別の建物かも": 4
   },
   {
    "brand": "プラウド",
    "建物": 78,
-   "入っている": 46,
-   "割合": 59,
-   "掲載終了": 12,
-   "地図に建物なし": 2,
-   "別の建物かも": 18
+   "入っている": 63,
+   "割合": 80.8,
+   "掲載終了": 11,
+   "地図に建物なし": 1,
+   "別の建物かも": 3
   },
   {
    "brand": "ブリリア",
    "建物": 65,
-   "入っている": 32,
-   "割合": 49.2,
-   "掲載終了": 22,
-   "地図に建物なし": 4,
-   "別の建物かも": 7
+   "入っている": 43,
+   "割合": 66.2,
+   "掲載終了": 20,
+   "地図に建物なし": 2,
+   "別の建物かも": 0
   },
   {
    "brand": "ディアナ/ピアース",
    "建物": 37,
-   "入っている": 27,
-   "割合": 73,
+   "入っている": 34,
+   "割合": 91.9,
    "掲載終了": 2,
    "地図に建物なし": 0,
-   "別の建物かも": 8
+   "別の建物かも": 1
   }
  ],
  "rows": [
@@ -658,11 +658,11 @@
    "cid": "way/192871763",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "森ビル",
    "role": "operator",
    "tableBrand": null,
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "moriliving",
@@ -719,10 +719,10 @@
    "lat": 35.66812309,
    "lng": 139.73948296,
    "addr": "",
-   "cid": "way/148441477",
-   "mapName": "ARK HILLS FRONT TOWER",
+   "cid": "way/97227320",
+   "mapName": "アークヒルズ",
    "exact": true,
-   "sure": false,
+   "sure": true,
    "company": "森ビル",
    "role": "operator",
    "tableBrand": "○○ヒルズ",
@@ -754,11 +754,11 @@
    "cid": "way/1521355854",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "住友不動産",
    "role": "operator",
    "tableBrand": "ラ・トゥール",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "latour",
@@ -799,10 +799,10 @@
    "lat": 35.6542038,
    "lng": 139.75160742,
    "addr": "",
-   "cid": "way/147812562",
-   "mapName": "住友不動産芝公園タワー",
+   "cid": "way/147812561",
+   "mapName": "ルーブル芝公園",
    "exact": true,
-   "sure": false,
+   "sure": true,
    "company": "住友不動産",
    "role": "operator",
    "tableBrand": "ラ・トゥール",
@@ -1039,10 +1039,10 @@
    "lat": 35.662375,
    "lng": 139.696211,
    "addr": "",
-   "cid": "way/1493582798",
-   "mapName": "アベマタワーズ",
+   "cid": "way/1528064879",
+   "mapName": "いちご渋谷宇田川町ビル",
    "exact": true,
-   "sure": false,
+   "sure": true,
    "company": "住友不動産",
    "role": "operator",
    "tableBrand": "ラ・トゥール",
@@ -1055,14 +1055,14 @@
    "lat": 35.692935,
    "lng": 139.688183,
    "addr": "",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/199584143",
+   "mapName": "セントラルパークタワー・ラ・トゥール新宿",
+   "exact": true,
+   "sure": true,
    "company": "住友不動産",
    "role": "operator",
    "tableBrand": "ラ・トゥール",
-   "status": "建物なし"
+   "status": "入っている"
   },
   {
    "brand": "latour",
@@ -1346,11 +1346,11 @@
    "cid": "way/1431150428",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "operator",
    "tableBrand": "パークアクシス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkaxis",
@@ -1362,11 +1362,11 @@
    "cid": "way/228937110",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "operator",
    "tableBrand": "パークアクシス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkaxis",
@@ -1378,11 +1378,11 @@
    "cid": "way/139530111",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "operator",
    "tableBrand": "パークアクシス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkaxis",
@@ -1458,11 +1458,11 @@
    "cid": "way/715062654",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "operator",
    "tableBrand": "パークアクシス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkaxis",
@@ -1714,11 +1714,11 @@
    "cid": "way/155278747",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "operator",
    "tableBrand": "パークアクシス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkaxis",
@@ -1762,11 +1762,11 @@
    "cid": "way/162040797",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "operator",
    "tableBrand": "パークアクシス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkaxis",
@@ -1778,7 +1778,7 @@
    "cid": "way/156295680",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "operator",
    "tableBrand": "パークアクシス",
@@ -1874,11 +1874,11 @@
    "cid": "way/1315693455",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "operator",
    "tableBrand": "パークアクシス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkaxis",
@@ -2130,11 +2130,11 @@
    "cid": "way/144430353",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "operator",
    "tableBrand": "パークアクシス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkaxis",
@@ -2178,11 +2178,11 @@
    "cid": "way/146836843",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "operator",
    "tableBrand": "パークアクシス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkaxis",
@@ -2210,11 +2210,11 @@
    "cid": "way/160904176",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhabio",
@@ -2274,11 +2274,11 @@
    "cid": "way/391140521",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhabio",
@@ -2370,11 +2370,11 @@
    "cid": "way/133858408",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhabio",
@@ -2418,11 +2418,11 @@
    "cid": "way/692595540",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhabio",
@@ -2434,11 +2434,11 @@
    "cid": "way/1066156424",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhabio",
@@ -2450,7 +2450,7 @@
    "cid": "way/158631530",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
@@ -2482,11 +2482,11 @@
    "cid": "way/187748903",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhabio",
@@ -2498,7 +2498,7 @@
    "cid": "way/1087643928",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
@@ -2687,14 +2687,14 @@
    "lat": 35.60939965,
    "lng": 139.71191237,
    "addr": "",
-   "cid": "way/294217489",
-   "mapName": "三菱UFJ銀行",
-   "exact": false,
-   "sure": false,
+   "cid": "way/611249310",
+   "mapName": "藤和シティホームズ荏原中延駅前",
+   "exact": true,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhabio",
@@ -2738,11 +2738,11 @@
    "cid": "way/138725433",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhabio",
@@ -2911,14 +2911,14 @@
    "lat": 35.65456147,
    "lng": 139.72631798,
    "addr": "",
-   "cid": "way/715062717",
-   "mapName": "セゾン茂とう",
+   "cid": "way/715062705",
+   "mapName": "パークハビオ元麻布",
    "exact": true,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhabio",
@@ -3007,14 +3007,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/151234704",
+   "mapName": "パクハビオ東陽町",
+   "exact": true,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "parkhabio",
@@ -3122,11 +3122,11 @@
    "cid": "way/568388614",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhabio",
@@ -3215,14 +3215,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/715062705",
+   "mapName": "パクハビオ元麻布",
+   "exact": true,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "parkhabio",
@@ -3442,11 +3442,11 @@
    "cid": "way/600911035",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhabio",
@@ -3554,11 +3554,11 @@
    "cid": "way/984367448",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhabio",
@@ -3583,14 +3583,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/384823269",
+   "mapName": "三軒茶屋寮",
+   "exact": true,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "parkhabio",
@@ -3602,11 +3602,11 @@
    "cid": "way/1427113749",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhabio",
@@ -3746,11 +3746,11 @@
    "cid": "way/1562495202",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハビオ・パークハビオ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "comforia",
@@ -3762,11 +3762,11 @@
    "cid": "way/157568843",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "東急不動産",
    "role": "operator",
    "tableBrand": "コンフォリア",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "comforia",
@@ -3890,11 +3890,11 @@
    "cid": "way/1546047803",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "東急不動産",
    "role": "operator",
    "tableBrand": "コンフォリア",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "comforia",
@@ -4178,7 +4178,7 @@
    "cid": "way/140132700",
    "mapName": "Comforia Minami-Aoyama",
    "exact": true,
-   "sure": false,
+   "sure": true,
    "company": "東急不動産",
    "role": "operator",
    "tableBrand": "コンフォリア",
@@ -4319,14 +4319,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/250935549",
+   "mapName": "comforia本駒込",
+   "exact": true,
+   "sure": true,
    "company": "東急不動産",
    "role": "operator",
    "tableBrand": "コンフォリア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "comforia",
@@ -4418,11 +4418,11 @@
    "cid": "way/157568891",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "東急不動産",
    "role": "operator",
    "tableBrand": "コンフォリア",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "comforia",
@@ -4575,14 +4575,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/170740091",
+   "mapName": "comforia上野広小路",
+   "exact": true,
+   "sure": true,
    "company": "東急不動産",
    "role": "operator",
    "tableBrand": "コンフォリア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "comforia",
@@ -4834,11 +4834,11 @@
    "cid": "way/393403278",
    "mapName": "Comforia目黒青葉台",
    "exact": true,
-   "sure": false,
+   "sure": true,
    "company": "東急不動産",
    "role": "operator",
    "tableBrand": "コンフォリア",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "comforia",
@@ -5026,11 +5026,11 @@
    "cid": "way/499432475",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "東急不動産",
    "role": "operator",
    "tableBrand": "コンフォリア",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -5439,14 +5439,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/193055053",
+   "mapName": "レジディア南千住",
+   "exact": true,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -5522,11 +5522,11 @@
    "cid": "way/231665223",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "別の会社"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -5727,14 +5727,14 @@
    "lat": null,
    "lng": null,
    "addr": "",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/603955215",
+   "mapName": "レジディア大井町ii",
+   "exact": true,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -5855,14 +5855,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/384823269",
+   "mapName": "三軒茶屋寮",
+   "exact": true,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -5935,14 +5935,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/170590639",
+   "mapName": "レジディア文京湯島",
+   "exact": true,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -5999,14 +5999,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/170590639",
+   "mapName": "レジディア文京湯島",
+   "exact": true,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -6031,14 +6031,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/384823269",
+   "mapName": "三軒茶屋寮",
+   "exact": true,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -6335,14 +6335,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/909858434",
+   "mapName": "ディアナコト自由が丘レジデンス",
+   "exact": true,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -6399,14 +6399,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/170590639",
+   "mapName": "レジディア文京湯島",
+   "exact": true,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -6466,11 +6466,11 @@
    "cid": "way/231523734",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -6511,14 +6511,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/1126633880",
+   "mapName": "メディアタワ",
+   "exact": true,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -6527,14 +6527,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/170590639",
+   "mapName": "レジディア文京湯島",
+   "exact": true,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -6575,14 +6575,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/170590639",
+   "mapName": "レジディア文京湯島",
+   "exact": true,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -6706,11 +6706,11 @@
    "cid": "way/787387598",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -6815,14 +6815,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/170590639",
+   "mapName": "レジディア文京湯島",
+   "exact": true,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -6895,14 +6895,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/603955215",
+   "mapName": "レジディア大井町ii",
+   "exact": true,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -6927,14 +6927,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/170590639",
+   "mapName": "レジディア文京湯島",
+   "exact": true,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -6946,11 +6946,11 @@
    "cid": "way/222771535",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -6959,14 +6959,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/170590639",
+   "mapName": "レジディア文京湯島",
+   "exact": true,
+   "sure": true,
    "company": "伊藤忠リート・マネジメント",
    "role": "operator",
    "tableBrand": "レジディア",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "residia",
@@ -7058,11 +7058,11 @@
    "cid": "way/558670788",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "大和ハウスリート投資法人",
    "role": "owner",
    "tableBrand": "カスタリア",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "castalia",
@@ -7138,11 +7138,11 @@
    "cid": "way/217275683",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "大和ハウスリート投資法人",
    "role": "owner",
    "tableBrand": "カスタリア",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "castalia",
@@ -7282,11 +7282,11 @@
    "cid": "way/309522275",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "大和ハウスリート投資法人",
    "role": "owner",
    "tableBrand": "カスタリア",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "castalia",
@@ -7330,11 +7330,11 @@
    "cid": "way/153342995",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "大和ハウスリート投資法人",
    "role": "owner",
    "tableBrand": "カスタリア",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "castalia",
@@ -7906,11 +7906,11 @@
    "cid": "way/229033327",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "大和ハウスリート投資法人",
    "role": "owner",
    "tableBrand": "カスタリア",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "homat",
@@ -8082,11 +8082,11 @@
    "cid": "way/93212941",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "藤和不動産",
    "role": "developer",
    "tableBrand": null,
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "homat",
@@ -8255,14 +8255,14 @@
    "lat": null,
    "lng": null,
    "addr": "",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/340542973",
+   "mapName": "ジェントリ",
+   "exact": true,
+   "sure": true,
    "company": "藤和不動産",
    "role": "developer",
    "tableBrand": null,
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "homat",
@@ -8482,7 +8482,7 @@
    "cid": "relation/2775139",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "住友不動産",
    "role": "developer",
    "tableBrand": "シティタワー",
@@ -8495,10 +8495,10 @@
    "lat": 35.63105088,
    "lng": 139.7480364,
    "addr": "",
-   "cid": "way/155012544",
-   "mapName": "City Tower Shinagawa",
+   "cid": "way/184562789",
+   "mapName": "マルエツプチ　港南シティタワー店",
    "exact": true,
-   "sure": false,
+   "sure": true,
    "company": "住友不動産",
    "role": "developer",
    "tableBrand": "シティタワー",
@@ -8511,10 +8511,10 @@
    "lat": 35.64605947,
    "lng": 139.71614147,
    "addr": "",
-   "cid": "way/691576780",
-   "mapName": "シティタワー恵比寿",
+   "cid": "way/123688014",
+   "mapName": "ルモンド恵比寿",
    "exact": true,
-   "sure": false,
+   "sure": true,
    "company": "住友不動産",
    "role": "developer",
    "tableBrand": "グランドヒルズ",
@@ -8527,14 +8527,14 @@
    "lat": 35.67127214,
    "lng": 139.77982387,
    "addr": "",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/1223973142",
+   "mapName": "シティタワー銀座東",
+   "exact": true,
+   "sure": true,
    "company": "住友不動産",
    "role": "developer",
    "tableBrand": "シティタワー",
-   "status": "建物なし"
+   "status": "入っている"
   },
   {
    "brand": "sumitomo",
@@ -8562,11 +8562,11 @@
    "cid": "way/196467562",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "住友不動産",
    "role": "developer",
    "tableBrand": "シティハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "sumitomo",
@@ -8578,11 +8578,11 @@
    "cid": "way/653105374",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "住友不動産",
    "role": "developer",
    "tableBrand": "シティハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "sumitomo",
@@ -9074,11 +9074,11 @@
    "cid": "way/153183224",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "住友不動産",
    "role": "developer",
    "tableBrand": "シティハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "sumitomo",
@@ -9631,10 +9631,10 @@
    "lat": 35.65213712,
    "lng": 139.74192222,
    "addr": "",
-   "cid": "way/1578231377",
-   "mapName": "パークマンション",
-   "exact": false,
-   "sure": false,
+   "cid": "way/1578231380",
+   "mapName": "イーストヒル",
+   "exact": true,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": null,
@@ -9743,10 +9743,10 @@
    "lat": 35.65213712,
    "lng": 139.74192222,
    "addr": "",
-   "cid": "way/1578231377",
-   "mapName": "パークマンション",
-   "exact": false,
-   "sure": false,
+   "cid": "way/1578231380",
+   "mapName": "イーストヒル",
+   "exact": true,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": null,
@@ -10018,11 +10018,11 @@
    "cid": "way/148449245",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークコート",
-   "status": "別の会社"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -10079,14 +10079,14 @@
    "lat": 35.656501,
    "lng": 139.787276,
    "addr": "",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/717190438",
+   "mapName": "晴美パークタワー",
+   "exact": true,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークタワー",
-   "status": "建物なし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -10111,14 +10111,14 @@
    "lat": 35.65544323,
    "lng": 139.7760692,
    "addr": "",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/956558501",
+   "mapName": "パークタワー勝どきサウス",
+   "exact": true,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークタワー",
-   "status": "建物なし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -10274,11 +10274,11 @@
    "cid": "way/209582594",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークマンション",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -10290,7 +10290,7 @@
    "cid": "way/160439113",
    "mapName": "Park tower 秋葉原",
    "exact": true,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークタワー",
@@ -10562,11 +10562,11 @@
    "cid": "way/144844536",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークコート",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -10594,11 +10594,11 @@
    "cid": "way/144866061",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークコート",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -10655,14 +10655,14 @@
    "lat": 35.65544323,
    "lng": 139.7760692,
    "addr": "",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/956558501",
+   "mapName": "パークタワー勝どきサウス",
+   "exact": true,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークタワー",
-   "status": "建物なし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -10927,14 +10927,14 @@
    "lat": null,
    "lng": null,
    "addr": "",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/119590461",
+   "mapName": "芝パクタワ",
+   "exact": true,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": null,
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -11138,11 +11138,11 @@
    "cid": "way/161162878",
    "mapName": "South Park Tower",
    "exact": true,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": null,
-   "status": "別の会社"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -11266,11 +11266,11 @@
    "cid": "way/219065433",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークコート",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -11375,14 +11375,14 @@
    "lat": null,
    "lng": null,
    "addr": "",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/119590461",
+   "mapName": "芝パクタワ",
+   "exact": true,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": null,
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -11890,11 +11890,11 @@
    "cid": "relation/21384591",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークコート",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -11922,11 +11922,11 @@
    "cid": "way/220323367",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークマンション",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -12002,11 +12002,11 @@
    "cid": "way/171480357",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークコート",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -12047,14 +12047,14 @@
    "lat": 35.67155964,
    "lng": 139.72643953,
    "addr": "",
-   "cid": "way/146371148",
-   "mapName": "AXIA Aoyama",
-   "exact": false,
-   "sure": false,
+   "cid": "way/146011040",
+   "mapName": "都営南青山一丁目アパート",
+   "exact": true,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークコート",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -12066,11 +12066,11 @@
    "cid": "way/216571228",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークコート",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -12079,14 +12079,14 @@
    "lat": 35.66439,
    "lng": 139.69774,
    "addr": "",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/740991257",
+   "mapName": "パークコート渋谷ザ・タワー",
+   "exact": true,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークコート",
-   "status": "建物なし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -12146,11 +12146,11 @@
    "cid": "way/133742577",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークホームズ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -12162,11 +12162,11 @@
    "cid": "way/685164958",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三井不動産レジデンシャル",
    "role": "developer",
    "tableBrand": "パークホームズ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "mitsui",
@@ -12194,11 +12194,11 @@
    "cid": "way/145231099",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -12239,14 +12239,14 @@
    "lat": 35.6429019,
    "lng": 139.7357731,
    "addr": "",
-   "cid": "way/1301224684",
-   "mapName": "GEO Takanwawa",
+   "cid": "way/157524437",
+   "mapName": "ザ・パークハウス高輪タワー",
    "exact": true,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "別の会社"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -12306,11 +12306,11 @@
    "cid": "way/264543857",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -12402,11 +12402,11 @@
    "cid": "way/393649252",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -12466,11 +12466,11 @@
    "cid": "way/144848354",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -12562,11 +12562,11 @@
    "cid": "way/144949547",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -12594,11 +12594,11 @@
    "cid": "way/134095248",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -12722,11 +12722,11 @@
    "cid": "way/715062353",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -13746,11 +13746,11 @@
    "cid": "way/393649252",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -13842,11 +13842,11 @@
    "cid": "way/393649252",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -13890,11 +13890,11 @@
    "cid": "way/134095248",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -13970,11 +13970,11 @@
    "cid": "way/393645498",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -14066,11 +14066,11 @@
    "cid": "way/569248554",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -14098,11 +14098,11 @@
    "cid": "way/175987700",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -14242,11 +14242,11 @@
    "cid": "way/140231888",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -14258,11 +14258,11 @@
    "cid": "way/206612360",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークワンズ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -14274,11 +14274,11 @@
    "cid": "way/144844441",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -14338,11 +14338,11 @@
    "cid": "way/217125109",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -14354,11 +14354,11 @@
    "cid": "way/139709469",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -14370,11 +14370,11 @@
    "cid": "way/499554111",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -14418,11 +14418,11 @@
    "cid": "way/94177736",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -14530,11 +14530,11 @@
    "cid": "way/134189073",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -14594,11 +14594,11 @@
    "cid": "way/600928011",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "三菱地所レジデンス",
    "role": "developer",
    "tableBrand": "ザ・パークハウス",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "parkhouse",
@@ -14802,7 +14802,7 @@
    "cid": "way/220551393",
    "mapName": "BRANZ Higashi Azabu",
    "exact": true,
-   "sure": false,
+   "sure": true,
    "company": "東急不動産",
    "role": "developer",
    "tableBrand": "ブランズ",
@@ -14898,11 +14898,11 @@
    "cid": "way/1426387073",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "東急不動産",
    "role": "developer",
    "tableBrand": "ブランズ",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "branz",
@@ -15074,11 +15074,11 @@
    "cid": "way/142757239",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -15090,11 +15090,11 @@
    "cid": "way/1148040445",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -15122,11 +15122,11 @@
    "cid": "way/138932713",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -15202,11 +15202,11 @@
    "cid": "way/147604496",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -15215,14 +15215,14 @@
    "lat": 35.66536353,
    "lng": 139.7446965,
    "addr": "",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/148788614",
+   "mapName": "プラウド虎ノ門",
+   "exact": true,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "建物なし"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -15234,11 +15234,11 @@
    "cid": "way/231523528",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -15330,11 +15330,11 @@
    "cid": "way/220414374",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -15426,11 +15426,11 @@
    "cid": "way/193288005",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -15442,11 +15442,11 @@
    "cid": "way/153156087",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -15506,11 +15506,11 @@
    "cid": "way/1387810919",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -15586,11 +15586,11 @@
    "cid": "way/230415751",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -16002,11 +16002,11 @@
    "cid": "way/248008644",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -16015,14 +16015,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/904179536",
+   "mapName": "プラウド練馬光が丘公園",
+   "exact": true,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -16034,11 +16034,11 @@
    "cid": "way/141336293",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -16079,14 +16079,14 @@
    "lat": 35.64441505,
    "lng": 139.70668128,
    "addr": "",
-   "cid": "way/386117257",
-   "mapName": "公安調査庁研修所 恵比寿寮",
-   "exact": false,
-   "sure": false,
+   "cid": "way/386117258",
+   "mapName": "プラウド恵比寿ヒルサイドガーデン",
+   "exact": true,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -16130,11 +16130,11 @@
    "cid": "way/141610283",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "別の会社"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -16274,11 +16274,11 @@
    "cid": "way/251568509",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "野村不動産",
    "role": "developer",
    "tableBrand": "プラウド",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "proud",
@@ -16386,11 +16386,11 @@
    "cid": "way/753435297",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "東京建物",
    "role": "developer",
    "tableBrand": "Brillia（ブリリア）",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "brillia",
@@ -16431,14 +16431,14 @@
    "lat": 35.66077543,
    "lng": 139.77694814,
    "addr": "",
-   "cid": "way/657940532",
-   "mapName": "Plaza Kachidoki B",
+   "cid": "way/286507863",
+   "mapName": "プラザ勝どき",
    "exact": true,
-   "sure": false,
+   "sure": true,
    "company": "東京建物",
    "role": "developer",
    "tableBrand": "Brillia（ブリリア）",
-   "status": "別の会社"
+   "status": "入っている"
   },
   {
    "brand": "brillia",
@@ -16447,14 +16447,14 @@
    "lat": 35.63278043,
    "lng": 139.71643629,
    "addr": "",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/591371371",
+   "mapName": "ブリリアタワーズ目黒ノースレジデンス",
+   "exact": true,
+   "sure": true,
    "company": "東京建物",
    "role": "developer",
    "tableBrand": "Brillia（ブリリア）",
-   "status": "建物なし"
+   "status": "入っている"
   },
   {
    "brand": "brillia",
@@ -16498,7 +16498,7 @@
    "cid": "way/1159029781",
    "mapName": "ブリリアタワー浜離宮",
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "東京建物",
    "role": "developer",
    "tableBrand": "Brillia（ブリリア）",
@@ -16530,11 +16530,11 @@
    "cid": "way/172281589",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "東京建物",
    "role": "developer",
    "tableBrand": "Brillia（ブリリア）",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "brillia",
@@ -16546,11 +16546,11 @@
    "cid": "way/1427106241",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "東京建物",
    "role": "developer",
    "tableBrand": "Brillia（ブリリア）",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "brillia",
@@ -16610,11 +16610,11 @@
    "cid": "way/133039957",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "東京建物",
    "role": "developer",
    "tableBrand": "Brillia（ブリリア）",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "brillia",
@@ -16834,7 +16834,7 @@
    "cid": "way/218677493",
    "mapName": "ブリリアタワー大崎",
    "exact": true,
-   "sure": false,
+   "sure": true,
    "company": "東京建物",
    "role": "developer",
    "tableBrand": "Brillia（ブリリア）",
@@ -16911,14 +16911,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/1107363791",
+   "mapName": "keyaki",
+   "exact": true,
+   "sure": true,
    "company": "東京建物",
    "role": "developer",
    "tableBrand": "Brillia（ブリリア）",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "brillia",
@@ -17087,14 +17087,14 @@
    "lat": 35.63278043,
    "lng": 139.71643629,
    "addr": "",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/591371371",
+   "mapName": "ブリリアタワーズ目黒ノースレジデンス",
+   "exact": true,
+   "sure": true,
    "company": "東京建物",
    "role": "developer",
    "tableBrand": "Brillia（ブリリア）",
-   "status": "建物なし"
+   "status": "入っている"
   },
   {
    "brand": "brillia",
@@ -17234,11 +17234,11 @@
    "cid": "way/391333903",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "東京建物",
    "role": "developer",
    "tableBrand": "Brillia（ブリリア）",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "brillia",
@@ -17298,11 +17298,11 @@
    "cid": "way/688479199",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "東京建物",
    "role": "developer",
    "tableBrand": "Brillia（ブリリア）",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "brillia",
@@ -17311,14 +17311,14 @@
    "lat": null,
    "lng": null,
    "addr": "東京都渋谷区桜丘町４",
-   "cid": null,
-   "mapName": null,
-   "exact": false,
-   "sure": false,
+   "cid": "way/240751513",
+   "mapName": "brilliaist中野セントラルパク",
+   "exact": true,
+   "sure": true,
    "company": "東京建物",
    "role": "developer",
    "tableBrand": "Brillia（ブリリア）",
-   "status": "位置なし"
+   "status": "入っている"
   },
   {
    "brand": "brillia",
@@ -17423,14 +17423,14 @@
    "lat": 35.64499565,
    "lng": 139.71284461,
    "addr": "",
-   "cid": "way/218092609",
-   "mapName": "住友化学恵比寿寮",
+   "cid": "way/218023535",
+   "mapName": "恵比寿ガーデン",
    "exact": true,
-   "sure": false,
+   "sure": true,
    "company": "モリモト",
    "role": "developer",
    "tableBrand": "ディアナガーデン",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "morimoto",
@@ -17442,11 +17442,11 @@
    "cid": "way/694275010",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "モリモト",
    "role": "developer",
    "tableBrand": "ディアナコート",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "morimoto",
@@ -17522,11 +17522,11 @@
    "cid": "way/692408732",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "モリモト",
    "role": "developer",
    "tableBrand": "ディアナコート",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "morimoto",
@@ -17586,11 +17586,11 @@
    "cid": "way/123688022",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "モリモト",
    "role": "developer",
    "tableBrand": "ディアナコート",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "morimoto",
@@ -17826,11 +17826,11 @@
    "cid": "way/1426387183",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "モリモト",
    "role": "developer",
    "tableBrand": "ディアナガーデン",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "morimoto",
@@ -17858,11 +17858,11 @@
    "cid": "way/692405156",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "モリモト",
    "role": "developer",
    "tableBrand": "ディアナコート",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "morimoto",
@@ -17874,11 +17874,11 @@
    "cid": "way/150796300",
    "mapName": null,
    "exact": false,
-   "sure": false,
+   "sure": true,
    "company": "モリモト",
    "role": "developer",
    "tableBrand": "ピアース",
-   "status": "結び付きなし"
+   "status": "入っている"
   },
   {
    "brand": "morimoto",

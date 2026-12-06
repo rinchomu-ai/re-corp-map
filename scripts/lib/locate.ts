@@ -116,6 +116,32 @@ export class TileLocator {
     }
     return best ? { ...props(L.feature(best.i).properties), exact: false } : null;
   }
+  /** 座標の近く（半径 r タイル座標単位。z14 で 1 ≒ 0.6m）の建物を、近い順に全部（隣のタイルも見る） */
+  async near(lng: number, lat: number, r = 150): Promise<(TileBuilding & { d: number })[]> {
+    const n = 2 ** 14;
+    const fx = ((lng + 180) / 360) * n;
+    const rad = (lat * Math.PI) / 180;
+    const fy = ((1 - Math.asinh(Math.tan(rad)) / Math.PI) / 2) * n;
+    const out = new Map<string, TileBuilding & { d: number }>();
+    for (let dx = -1; dx <= 1; dx++)
+      for (let dy = -1; dy <= 1; dy++) {
+        const tx = Math.floor(fx) + dx, ty = Math.floor(fy) + dy;
+        const L = await this.layer(tx, ty);
+        if (!L) continue;
+        const px = (fx - tx) * L.extent, py = (fy - ty) * L.extent;
+        for (let i = 0; i < L.length; i++) {
+          const f = L.feature(i);
+          const rings = f.loadGeometry();
+          let d = inRings(px, py, rings) ? 0 : Infinity;
+          if (d) for (const ring of rings) for (const p of ring) d = Math.min(d, Math.hypot(p.x - px, p.y - py));
+          if (d > r) continue;
+          const b = props(f.properties);
+          const cur = out.get(b.cid);
+          if (!cur || d < cur.d) out.set(b.cid, { ...b, d });
+        }
+      }
+    return [...out.values()].sort((a, b) => a.d - b.d);
+  }
   async close() {
     await this.fh.close();
   }
