@@ -141,34 +141,69 @@ interface OverrideState {
 }
 const Ctx = createContext<OverrideState>({ map: new Map(), rows: new Map(), reload: () => {} });
 
+const CACHE_KEY = "rcm.overrides.v1";
+/** 前回読めた修正（この端末だけ。読めなければ空） */
+function readCachedRows(): OverrideRow[] {
+  try {
+    const v = JSON.parse(localStorage.getItem(CACHE_KEY) ?? "null") as unknown;
+    return Array.isArray(v) ? (v as OverrideRow[]) : [];
+  } catch {
+    return [];
+  }
+}
+function writeCachedRows(list: OverrideRow[]): void {
+  try {
+    localStorage.setItem(CACHE_KEY, JSON.stringify(list));
+  } catch {
+    // 容量切れ・プライベートモードなどは覚えないだけ
+  }
+}
+/** 修正の行から、表示に使う形を作る */
+export function toState(list: OverrideRow[]): { map: Map<string, BuildingOverride>; rows: Map<string, OverrideRow[]> } {
+  const rows = new Map<string, OverrideRow[]>();
+  for (const r of list) {
+    const k = r.building_key.replace(/^osm:/, "");
+    rows.set(k, [...(rows.get(k) ?? []), r]);
+  }
+  return { map: groupOverrides(list), rows };
+}
+
 export function OverridesProvider({ children }: { children: React.ReactNode }) {
   const [nonce, setNonce] = useState(0);
   const reload = useCallback(() => setNonce((n) => n + 1), []);
-  const [state, setState] = useState<Omit<OverrideState, "reload">>({ map: new Map(), rows: new Map() });
+  // 前回読めた修正を先に出す（読み込みが遅い・失敗したときに、名前・色・高さが消えないように。2026-12-06）
+  const [state, setState] = useState<Omit<OverrideState, "reload">>(() => toState(readCachedRows()));
   useEffect(() => {
     const sb = supabase();
     if (!sb) return;
     let alive = true;
     // サーバーは1回に1,000行までしか返さないので、1,000行ずつ全部読む（2026-12-06：1,000行を超えて、新しい修正が読まれていなかった）
     void (async () => {
-      const list: OverrideRow[] = [];
-      for (let from = 0; ; from += 1000) {
-        const { data, error } = await sb
-          .from("building_overrides")
-          .select("id,building_key,field,role,action,before,after,floors,valid_from,valid_to")
-          .order("id")
-          .range(from, from + 999);
-        if (error || !data) break;
-        list.push(...(data as OverrideRow[]));
-        if (data.length < 1000) break;
+      // 途中で失敗したら、途中までの内容で上書きしない（前は空や途中までの内容で上書きし、名前・色・高さが消えていた。2026-12-06）。
+      // 少し待って3回まで読み直し、それでもだめなら今の表示のまま
+      for (let attempt = 0; attempt < 3 && alive; attempt++) {
+        if (attempt) await new Promise((r) => setTimeout(r, 2000 * attempt));
+        const list: OverrideRow[] = [];
+        let ok = true;
+        for (let from = 0; ; from += 1000) {
+          const { data, error } = await sb
+            .from("building_overrides")
+            .select("id,building_key,field,role,action,before,after,floors,valid_from,valid_to")
+            .order("id")
+            .range(from, from + 999);
+          if (error || !data) {
+            ok = false;
+            break;
+          }
+          list.push(...(data as OverrideRow[]));
+          if (data.length < 1000) break;
+        }
+        if (!alive) return;
+        if (!ok) continue;
+        writeCachedRows(list);
+        setState(toState(list));
+        return;
       }
-      if (!alive) return;
-      const rows = new Map<string, OverrideRow[]>();
-      for (const r of list) {
-        const k = r.building_key.replace(/^osm:/, "");
-        rows.set(k, [...(rows.get(k) ?? []), r]);
-      }
-      setState({ map: groupOverrides(list), rows });
     })();
     return () => {
       alive = false;

@@ -26,6 +26,7 @@ import { centroidOf, groundAt, groundsFrom, inGround } from "./grounds";
 import { isTappableCandidate, tappableExpression } from "../domain/candidateRules";
 import { DEFAULT_RENDER_HEIGHT_M } from "../components/info";
 import { pickFrontmost } from "./frontmost";
+import { replayFS, setFS } from "./featureStateMemo";
 import { loadExtraBuildingsIn, loadMeasuredHeightsIn, measuredHeightOf } from "../domain/plateau";
 import { loadTextHeights } from "../domain/textHeights";
 
@@ -256,7 +257,7 @@ function applyCandidateHeights(map: MLMap, fc: Props["candidates"]) {
   if (!map.getSource(SRC)) return;
   for (const f of fc.features) {
     const h = measuredHeightOf(String(f.properties.candidate_id).replace(/^osm:/, ""));
-    if (h) map.setFeatureState({ source: SRC, id: f.properties.fid }, { ph: h });
+    if (h) setFS(map, { source: SRC, id: f.properties.fid }, { ph: h });
   }
 }
 
@@ -278,6 +279,7 @@ export function MapView(p: Props) {
   const readyRef = useRef(false);
   /** 地図の準備完了（feature-state を使う効果を、準備完了後にもう一度走らせるため） */
   const [ready, setReady] = useState(false);
+  const replayCleanup = useRef<(() => void) | null>(null);
   const appliedColors = useRef(new Map<number, string>());
   const appliedSel = useRef<number | null>(null);
   const appliedMatch = useRef(new Set<number>());
@@ -552,7 +554,7 @@ export function MapView(p: Props) {
           p.then((hs) => {
             if (mapRef.current !== map) return;
             const nat = !!map.getSource(SRC_NATIONAL);
-            for (const [cid, h] of hs) if (nat) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { ph: h });
+            for (const [cid, h] of hs) if (nat) setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { ph: h });
             // 独自データの建物候補にも入れる（候補の cid は "osm:way/…"、高さの表は "way/…"。2026-12-06：そろえずに引いていて、候補には実測の高さが1棟も入っていなかった）
             applyCandidateHeights(map, latest.current.candidates);
           });
@@ -570,7 +572,7 @@ export function MapView(p: Props) {
         void loadTextHeights().then((hs) => {
           if (mapRef.current !== map) return;
           for (const [cid, t] of hs)
-            map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { th: t.height ?? 0, tl: t.levels ? Math.round(t.levels * 3.3 * 10) / 10 : 0 });
+            setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { th: t.height ?? 0, tl: t.levels ? Math.round(t.levels * 3.3 * 10) / 10 : 0 });
         });
       };
       map.on("moveend", loadHeights);
@@ -596,7 +598,7 @@ export function MapView(p: Props) {
               for (const cid of Object.keys(m)) {
                 if (namedCids.current.has(cid)) continue;
                 namedCids.current.add(cid);
-                map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { named: true });
+                setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { named: true });
               }
             });
             // 名前の分からない工場の🏭の位置
@@ -625,6 +627,22 @@ export function MapView(p: Props) {
       };
       map.on("moveend", loadNames);
       loadNames();
+      // 描画が作り直されたとき（WebGL の作り直し）・別のアプリから戻ったとき・ページが戻ってきたときに、
+      // 覚えている建物の状態（会社の色・直した高さ・実測の高さなど）を丸ごと付け直す（2026-12-06 ユーザー指示「一度変えたら常にその表示に」）
+      const replay = () => {
+        if (mapRef.current === map) replayFS(map);
+      };
+      const onVisible = () => {
+        if (document.visibilityState === "visible") setTimeout(replay, 300);
+      };
+      map.on("webglcontextrestored", replay);
+      map.once("idle", replay);
+      document.addEventListener("visibilitychange", onVisible);
+      window.addEventListener("pageshow", replay);
+      replayCleanup.current = () => {
+        document.removeEventListener("visibilitychange", onVisible);
+        window.removeEventListener("pageshow", replay);
+      };
       readyRef.current = true;
       setReady(true);
       // 「許可しますか」で OK → 読み込み直した直後は、自動取得の代わりにボタンを押したのと同じ取り直し（断られたら手順を出す）
@@ -644,9 +662,9 @@ export function MapView(p: Props) {
     /** タップした PLATEAU の建物を選択の色にする（別の場所をタップしたら戻す） */
     let extraSel: string | null = null;
     const setExtraSelected = (id: string | null) => {
-      if (extraSel !== null) map.setFeatureState({ source: SRC_EXTRA, id: extraSel }, { selected: false });
+      if (extraSel !== null) setFS(map, { source: SRC_EXTRA, id: extraSel }, { selected: false });
       extraSel = id;
-      if (id !== null) map.setFeatureState({ source: SRC_EXTRA, id }, { selected: true });
+      if (id !== null) setFS(map, { source: SRC_EXTRA, id }, { selected: true });
     };
     type QF = { id?: string | number; properties: Record<string, unknown> };
     /** 独自データの建物を選ぶ（対象外なら案内）。near: 近くの建物（候補の一覧用） */
@@ -762,6 +780,8 @@ export function MapView(p: Props) {
 
     return () => {
       readyRef.current = false;
+      replayCleanup.current?.();
+      replayCleanup.current = null;
       markers.current.forEach((m) => m.remove());
       map.remove();
       mapRef.current = null;
@@ -779,13 +799,13 @@ export function MapView(p: Props) {
     // 色
     for (const [fid] of appliedColors.current) {
       if (!colorByFid.has(fid)) {
-        map.setFeatureState({ source: SRC, id: fid }, { color: null });
+        setFS(map, { source: SRC, id: fid }, { color: null });
         appliedColors.current.delete(fid);
       }
     }
     for (const [fid, color] of colorByFid) {
       if (appliedColors.current.get(fid) !== color) {
-        map.setFeatureState({ source: SRC, id: fid }, { color });
+        setFS(map, { source: SRC, id: fid }, { color });
         appliedColors.current.set(fid, color);
       }
     }
@@ -801,14 +821,14 @@ export function MapView(p: Props) {
     // フィルター該当
     const nextMatch = matchedFids ?? new Set<number>();
     for (const fid of appliedMatch.current)
-      if (!nextMatch.has(fid)) map.setFeatureState({ source: SRC, id: fid }, { match: false });
+      if (!nextMatch.has(fid)) setFS(map, { source: SRC, id: fid }, { match: false });
     for (const fid of nextMatch)
-      if (!appliedMatch.current.has(fid)) map.setFeatureState({ source: SRC, id: fid }, { match: true });
+      if (!appliedMatch.current.has(fid)) setFS(map, { source: SRC, id: fid }, { match: true });
     appliedMatch.current = new Set(nextMatch);
     // 選択
     if (appliedSel.current !== selectedFid) {
-      if (appliedSel.current !== null) map.setFeatureState({ source: SRC, id: appliedSel.current }, { selected: false });
-      if (selectedFid !== null) map.setFeatureState({ source: SRC, id: selectedFid }, { selected: true });
+      if (appliedSel.current !== null) setFS(map, { source: SRC, id: appliedSel.current }, { selected: false });
+      if (selectedFid !== null) setFS(map, { source: SRC, id: selectedFid }, { selected: true });
       appliedSel.current = selectedFid;
     }
   }
@@ -849,16 +869,28 @@ export function MapView(p: Props) {
   // 参考情報によるフィルター該当（全国タイルは cid、独自GeoJSONは fid で feature-state）
   const appliedHint = useRef(new Set<string>());
   const localFidByCid = useRef<Map<string, number> | null>(null);
+  const fidSource = useRef<Props["candidates"] | null>(null);
+  /**
+   * 候補が差し替わったら cid → fid の対応を作り直し、付け済みの印も忘れて全部付け直させる
+   * （最初の空の候補で作った対応のまま残り、独自データの建物に色が付かないことがあった。2026-12-06）
+   */
+  const syncFidByCid = (c: Props["candidates"]) => {
+    if (localFidByCid.current && fidSource.current === c) return;
+    localFidByCid.current = new Map(c.features.map((f) => [f.properties.candidate_id.replace(/^osm:/, ""), f.properties.fid]));
+    fidSource.current = c;
+    appliedHint.current = new Set();
+    appliedCompany.current = new Map();
+    appliedInfo.current = new Set();
+  };
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !readyRef.current) return;
-    if (!localFidByCid.current)
-      localFidByCid.current = new Map(p.candidates.features.map((f) => [f.properties.candidate_id.replace(/^osm:/, ""), f.properties.fid]));
+    syncFidByCid(p.candidates);
     const next = p.hintMatchedCids ?? new Set<string>();
     const set = (cid: string, v: boolean) => {
       const fid = localFidByCid.current!.get(cid);
-      if (fid !== undefined) map.setFeatureState({ source: SRC, id: fid }, { hint: v });
-      else if (map.getSource(SRC_NATIONAL)) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { hint: v });
+      if (fid !== undefined) setFS(map, { source: SRC, id: fid }, { hint: v });
+      else if (map.getSource(SRC_NATIONAL)) setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { hint: v });
     };
     for (const cid of appliedHint.current) if (!next.has(cid)) set(cid, false);
     for (const cid of next) if (!appliedHint.current.has(cid)) set(cid, true);
@@ -870,13 +902,12 @@ export function MapView(p: Props) {
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !readyRef.current) return;
-    if (!localFidByCid.current)
-      localFidByCid.current = new Map(p.candidates.features.map((f) => [f.properties.candidate_id.replace(/^osm:/, ""), f.properties.fid]));
+    syncFidByCid(p.candidates);
     const next = p.companyColorByCid ?? new Map<string, string>();
     const set = (cid: string, v: string | null) => {
       const fid = localFidByCid.current!.get(cid);
-      if (fid !== undefined) map.setFeatureState({ source: SRC, id: fid }, { company: v });
-      else if (map.getSource(SRC_NATIONAL)) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { company: v });
+      if (fid !== undefined) setFS(map, { source: SRC, id: fid }, { company: v });
+      else if (map.getSource(SRC_NATIONAL)) setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { company: v });
     };
     for (const cid of appliedCompany.current.keys()) if (!next.has(cid)) set(cid, null);
     for (const [cid, c] of next) if (appliedCompany.current.get(cid) !== c) set(cid, c);
@@ -888,13 +919,12 @@ export function MapView(p: Props) {
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !readyRef.current) return;
-    if (!localFidByCid.current)
-      localFidByCid.current = new Map(p.candidates.features.map((f) => [f.properties.candidate_id.replace(/^osm:/, ""), f.properties.fid]));
+    syncFidByCid(p.candidates);
     const next = p.infoCids ?? new Set<string>();
     const set = (cid: string, v: boolean) => {
       const fid = localFidByCid.current!.get(cid);
-      if (fid !== undefined) map.setFeatureState({ source: SRC, id: fid }, { info: v });
-      else if (map.getSource(SRC_NATIONAL)) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { info: v });
+      if (fid !== undefined) setFS(map, { source: SRC, id: fid }, { info: v });
+      else if (map.getSource(SRC_NATIONAL)) setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { info: v });
     };
     for (const cid of appliedInfo.current) if (!next.has(cid)) set(cid, false);
     for (const cid of next) if (!appliedInfo.current.has(cid)) set(cid, true);
@@ -927,7 +957,7 @@ export function MapView(p: Props) {
     for (const [k, v] of want) {
       if (appliedMarks.current.get(k) === v) continue;
       if (/^(?:way|relation)\//.test(k)) {
-        map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: k }, v === "info" ? { ovinfo: true } : { named: true });
+        setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: k }, v === "info" ? { ovinfo: true } : { named: true });
         namedCids.current.add(k);
       }
       appliedMarks.current.set(k, v);
@@ -946,9 +976,9 @@ export function MapView(p: Props) {
       if (appliedHeights.current.get(k) === sig) continue;
       // oh＝直した高さ（いちばん優先）、ol＝直した階数×3.3m（元の階数の代わり）
       const state = { oh: r.height ?? 0, ol: r.levelsHeight ?? 0 };
-      if (nat && /^(?:way|relation)\//.test(k)) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id: k }, state);
+      if (nat && /^(?:way|relation)\//.test(k)) setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: k }, state);
       const fid = fidByCid.get(k);
-      if (fid !== undefined) map.setFeatureState({ source: SRC, id: fid }, state);
+      if (fid !== undefined) setFS(map, { source: SRC, id: fid }, state);
       appliedHeights.current.set(k, sig);
     }
   }, [overrideHeights, p.candidates, ready]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -962,8 +992,8 @@ export function MapView(p: Props) {
     const sel = p.selectedNationalCid ?? null;
     const next = sel ? (selFac && !selFac.isSeparate ? [...new Set([sel, ...selFac.core.map((c) => (sel.startsWith("osm:") ? `osm:${c}` : c))])] : [sel]) : [];
     if (appliedNatSel.current.join() === next.join()) return;
-    for (const id of appliedNatSel.current) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id }, { selected: false });
-    for (const id of next) map.setFeatureState({ source: SRC_NATIONAL, sourceLayer: "building", id }, { selected: true });
+    for (const id of appliedNatSel.current) setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id }, { selected: false });
+    for (const id of next) setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id }, { selected: true });
     appliedNatSel.current = next;
   }, [p.selectedNationalCid, selFac]);
   useEffect(applyPins, [p.pins, p.selectedFid]);

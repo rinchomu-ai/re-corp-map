@@ -32,7 +32,7 @@ export function useTallInfo(cid: string | null | undefined, lng: number | null |
   useEffect(() => {
     if (!key || !region) return;
     let alive = true;
-    void loadRegion(region).then((m) => alive && setState({ key, info: m[key] ?? null }));
+    void loadRegion(region).then((m) => alive && setState({ key, info: m?.[key] ?? null }));
     return () => {
       alive = false;
     };

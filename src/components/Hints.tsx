@@ -48,10 +48,16 @@ export function HintsProvider({ children }: { children: React.ReactNode }) {
     const start = () => {
       if (started) return;
       started = true;
-      fetch(HINTS_INDEX_URL, { priority: "low" })
-        .then((r) => (r.ok ? (r.json() as Promise<HintsIndexFile>) : null))
-        .then((ix) => setData(ix ? expandHintsIndex(ix) : null))
-        .catch(() => setData(null));
+      // 1回失敗するとその後ずっと会社の色が付かなかったので、少し待って4回まで読み直す（2026-12-06）
+      const get = (attempt: number): void => {
+        fetch(HINTS_INDEX_URL, { priority: "low" })
+          .then((r) => (r.ok ? (r.json() as Promise<HintsIndexFile>) : Promise.reject(new Error(String(r.status)))))
+          .then((ix) => setData(expandHintsIndex(ix)))
+          .catch(() => {
+            if (attempt < 3) setTimeout(() => get(attempt + 1), 3000 * (attempt + 1));
+          });
+      };
+      get(0);
     };
     // テスト（地図なし）ではすぐ読む
     if ((window as { __rcmMapReady?: boolean }).__rcmMapReady || import.meta.env.MODE === "test") start();
