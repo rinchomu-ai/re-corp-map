@@ -40,8 +40,9 @@ async function getJson<T>(url: string): Promise<T> {
       if (!r.ok) throw new Error(`${r.status}`);
       return (await r.json()) as T;
     } catch (e) {
-      if (t >= 2) throw e;
-      await new Promise((r) => setTimeout(r, 5000));
+      // ネットが数分切れても都市を失敗にしないよう、30秒おきに10回まで
+      if (t >= 9) throw e;
+      await new Promise((r) => setTimeout(r, 30_000));
     }
   }
 }
@@ -92,6 +93,7 @@ for (const code of order) {
   n++;
   const t0 = Date.now();
   const zip = join(WORK, `${code}.zip`), nd = join(WORK, `${code}.ndjson`);
+  let keepZip = false;
   try {
     let got: { dataset: string; title: string; year: number; buildings: number } | null = null;
     for (const ds of byCode.get(code)!.slice(0, 3)) {
@@ -108,8 +110,14 @@ for (const code of order) {
           execFileSync("curl", ["-s", "-S", "-L", "-C", "-", "--speed-time", "300", "--speed-limit", "20000", "-o", zip, res.url], { stdio: ["ignore", "ignore", "pipe"] });
           break;
         } catch (e) {
-          if (i >= 29) throw e;
+          if (i >= 29) {
+            keepZip = true; // 取れたところまでは残し、次に流したとき続きから取る
+            throw e;
+          }
           console.log(`  …ダウンロードが切れたので続きを取る（${i + 1}回目）`);
+          // ネットが切れている間（名前が引けない等）は curl がすぐ失敗し、30回を一瞬で使い切っていた（2026-12-06：静岡市 6.9GB などが全部やり直し）。
+          // 1分待ってから続ける
+          Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 60_000);
         }
       }
       const out = tsx(["scripts/tiles/plateau-citygml.ts", zip, nd]);
@@ -133,7 +141,7 @@ for (const code of order) {
     done[code] = { error: String((e as Error).message ?? e).slice(0, 300), at: new Date().toISOString() };
     console.log(`  × ${code}: ${done[code] && "error" in done[code] ? done[code].error : ""}`);
   } finally {
-    rmSync(zip, { force: true });
+    if (!keepZip) rmSync(zip, { force: true });
     rmSync(nd, { force: true });
     save(code);
   }
