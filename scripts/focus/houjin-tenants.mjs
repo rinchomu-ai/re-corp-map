@@ -2,7 +2,7 @@
  * 全国：国税庁 法人番号公表データの本店所在地に書かれた「ビル名」を、地図の同じ名前の建物に結び付け、
  * 「入居（本店）」の関係（未確認）にする。
  *   node scripts/focus/houjin-tenants.mjs <全国版CSV> [--count]   （--count は住所の位置を調べずに件数だけ）
- *   → data/focus/pending/houjin-tenants.json（merge-research.mjs に渡す形）
+ *   → data/focus/tenants/houjin-tenants.json（publish.ts が「入居」として読む。research.json には入れない）
  * 2026-12-06 ユーザー指示「いれていいよテナントも、本店でも支店でも大事だろ」。
  *
  * - 対象：閉鎖していない最新の行の会社（株式・有限・合名・合資・合同・その他の法人）
@@ -134,7 +134,7 @@ for (const h of hits) {
     if (d < bd) (bd = d), (best = e);
   }
   if (!best || bd > MAX_M) continue;
-  const e = (out[best.cid] ??= { name: best.name, relations: [] });
+  const e = (out[best.cid] ??= { name: best.name, lng: best.lng, lat: best.lat, relations: [] });
   if (e.relations.some((r) => r.company === h.company)) continue;
   e.relations.push({
     role: "operator",
@@ -144,5 +144,5 @@ for (const h of hits) {
   });
   rel++;
 }
-writeFileSync(join(ROOT, "data/focus/pending/houjin-tenants.json"), JSON.stringify(out, null, 1) + "\n");
+writeFileSync(join(ROOT, "data/focus/tenants/houjin-tenants.json"), "{\n" + Object.entries(out).map(([k, x]) => JSON.stringify(k) + ":" + JSON.stringify(x)).join(",\n") + "\n}\n"); // 1棟1行（大きいので詰める）
 console.log("建物", Object.keys(out).length, "関係", rel, "会社", new Set(Object.values(out).flatMap((b) => b.relations.map((r) => r.company))).size);

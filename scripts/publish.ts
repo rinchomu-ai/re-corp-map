@@ -6,7 +6,7 @@
  *   public/data/demo/bundle.json    デモ：架空データ
  *   data/reports/withheld-*.json    公開差し止めの理由（非公開）
  */
-import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { BuildingCandidate } from "./lib/candidate";
 import { nameSimilarity } from "./lib/locate";
@@ -396,14 +396,19 @@ const RESEARCH_LABEL: Record<string, string> = { developer: "開発・建築主"
 const focusPos = new Map<string, [number, number]>();
 // 都県全域の一覧（tokyo・関東6県）も含める。含めないと、マンション照合で足した建物の多くが「位置不明」になり、地図のピンが出ない
 for (const f of ["tokyo-station", "roppongi-toranomon", "shibuya", "shinjuku", "shinagawa", "nagasaki", "numazu", "tokyo", "kanagawa", "saitama", "chiba", "ibaraki", "tochigi", "gunma"]) for (const r of read<{ rows: { cid: string; lng: number; lat: number }[] }>(`data/focus/${f}.json`, { rows: [] }).rows) focusPos.set(r.cid, [r.lng, r.lat]);
-for (const [cid, r] of Object.entries(read<{ buildings: Record<string, Research> }>("data/focus/research.json", { buildings: {} }).buildings)) {
-  const lc = localCentroid.get(cid) ?? focusPos.get(cid);
+// 入居（本店・支店・店舗）は大きいので research.json とは別のファイル（data/focus/tenants/*.json：{ cid: { name, lng, lat, relations } }。2026-12-07）
+const tenantFiles: [string, Research & { lng?: number; lat?: number }][] = [];
+for (const f of existsSync(join(ROOT, "data/focus/tenants")) ? readdirSync(join(ROOT, "data/focus/tenants")).filter((f) => f.endsWith(".json")) : [])
+  for (const [cid, r] of Object.entries(read<Record<string, Research & { lng?: number; lat?: number }>>(`data/focus/tenants/${f}`, {}))) tenantFiles.push([cid, { ...r, checked_at: r.checked_at ?? "2026-12-07" }]);
+for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Research & { lng?: number; lat?: number }> }>("data/focus/research.json", { buildings: {} }).buildings), ...tenantFiles]) {
+  const lc = localCentroid.get(cid) ?? focusPos.get(cid) ?? (r.lng != null && r.lat != null ? ([r.lng, r.lat] as [number, number]) : undefined);
   const h = (hints[cid] ??= { building_label: r.name, wikidata_item: "", lng: lc?.[0] ?? null, lat: lc?.[1] ?? null, items: [] });
   const items = h.items as { key: string; role: string; company: string; flags: string[]; reference_urls: string[]; source: string }[];
   for (const rel0 of r.relations) {
     if (!rel0.source_url || !RESEARCH_LABEL[rel0.role]) continue;
-    // 法人番号の本店所在地から付けた「入居（本店）」は運営ではなく入居。役割を tenant にして色分け（所有・開発・運営）に使わない（2026-12-06）
-    const hq = rel0.role === "operator" && (rel0.note ?? "").startsWith("入居（本店）");
+    // 法人番号の本店所在地から付けた「入居（本店）」、OSM の店舗・支店の点から付けた「入居（支店・店舗）」は運営ではなく入居。
+    // 役割を tenant にして色分け（所有・開発・運営）に使わない（2026-12-06）
+    const hq = rel0.role === "operator" && /^入居（[^）]+）/.test(rel0.note ?? "");
     const rel = hq ? { ...rel0, role: "tenant" } : rel0;
     const same = items.find((x) => x.role === rel.role && x.company.replace(/株式会社|\s/g, "") === rel.company.replace(/株式会社|\s/g, ""));
     if (same) {
@@ -414,7 +419,7 @@ for (const [cid, r] of Object.entries(read<{ buildings: Record<string, Research>
     items.push({
       key: `${rel.role}|research:${rel.company}`,
       role: rel.role,
-      role_label: hq ? "入居（本店）" : RESEARCH_LABEL[rel.role],
+      role_label: hq ? /^入居（[^）]+）/.exec(rel0.note!)![0] : RESEARCH_LABEL[rel.role],
       company: rel.company,
       company_wikidata: `research:${rel.company}`,
       valid_from: null,
