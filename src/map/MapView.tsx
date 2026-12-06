@@ -243,7 +243,7 @@ const L_NAME_LABEL = "building-name-label";
 /** 地図（OSM）にない、PLATEAU（国の測量）の建物 */
 const SRC_EXTRA = "plateau-extra";
 const L_EXTRA = "plateau-extra-3d";
-const EXTRA_MSG = "今の地図（OpenStreetMap）にない建物です。国の3D都市モデル（PLATEAU）の測量データから足しています。企業情報はまだありません。";
+const EXTRA_MSG = "今の地図（OpenStreetMap）にない建物です。国の3D都市モデル（PLATEAU）の測量データから足しています。企業情報はまだありません（下から建物名や会社を送れます）。";
 /** PLATEAU の建物の色：高さ15m以上は建物候補と同じ色、それより低いものは対象外の色 */
 function extraColor(defaultColor: string, nonTarget: string) {
   return ["case", ["boolean", ["feature-state", "selected"], false], SELECTED_COLOR, [">=", ["get", "h"], 15], defaultColor, nonTarget];
@@ -763,7 +763,8 @@ export function MapView(p: Props) {
       if (front?.kind === "extra") {
         const f = front.f;
         setExtraSelected(String(f.properties.id));
-        return latest.current.onNotice?.(EXTRA_MSG, at, { height: Number(f.properties.h) || null, levels: null });
+        // 建物番号を渡して、この建物にも指摘（建物名・会社など）を送れるようにする（PLATEAU の建物ID に plateau/ を付ける。2026-12-07）
+        return latest.current.onNotice?.(EXTRA_MSG, at, { height: Number(f.properties.h) || null, levels: null, cid: `plateau/${String(f.properties.id)}` });
       }
       if (!front) return;
       if (!map.getSource(SRC_NATIONAL)) return latest.current.onNationalClick?.(at);
