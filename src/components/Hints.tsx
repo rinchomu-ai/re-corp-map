@@ -160,9 +160,11 @@ export function useRegisterBuildingName(cid: string | null | undefined, name: st
  */
 export function tenantsApart(b: HintBuilding): HintBuilding {
   if (!b.items.some((i) => isTenantItem(i))) return b;
-  return { ...b, items: b.items.map((i) => (isTenantItem(i) ? { ...i, role: "tenant", role_label: "入居（テナント）" } : i)) };
+  return { ...b, items: b.items.map((i) => (isTenantItem(i) ? { ...i, role: "tenant", role_label: isHqItem(i) ? "入居（本店）" : "入居（テナント）" } : i)) };
 }
-export const isTenantItem = (i: HintItem) => i.role === "operator" && (i.flags ?? []).some((f) => f.includes("特定テナント等事業者"));
+/** 法人番号の本店所在地から付けた「入居（本店）」（scripts/focus/houjin-tenants.mjs。2026-12-06） */
+const isHqItem = (i: HintItem) => (i.flags ?? []).some((f) => f.includes("入居（本店）"));
+export const isTenantItem = (i: HintItem) => i.role === "operator" && (i.flags ?? []).some((f) => f.includes("特定テナント等事業者") || f.includes("入居（本店）"));
 
 export function HintsSection({ cid, compact = false }: { cid: string | null | undefined; compact?: boolean }) {
   const h = useHints(cid);

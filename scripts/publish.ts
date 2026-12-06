@@ -400,8 +400,11 @@ for (const [cid, r] of Object.entries(read<{ buildings: Record<string, Research>
   const lc = localCentroid.get(cid) ?? focusPos.get(cid);
   const h = (hints[cid] ??= { building_label: r.name, wikidata_item: "", lng: lc?.[0] ?? null, lat: lc?.[1] ?? null, items: [] });
   const items = h.items as { key: string; role: string; company: string; flags: string[]; reference_urls: string[]; source: string }[];
-  for (const rel of r.relations) {
-    if (!rel.source_url || !RESEARCH_LABEL[rel.role]) continue;
+  for (const rel0 of r.relations) {
+    if (!rel0.source_url || !RESEARCH_LABEL[rel0.role]) continue;
+    // 法人番号の本店所在地から付けた「入居（本店）」は運営ではなく入居。役割を tenant にして色分け（所有・開発・運営）に使わない（2026-12-06）
+    const hq = rel0.role === "operator" && (rel0.note ?? "").startsWith("入居（本店）");
+    const rel = hq ? { ...rel0, role: "tenant" } : rel0;
     const same = items.find((x) => x.role === rel.role && x.company.replace(/株式会社|\s/g, "") === rel.company.replace(/株式会社|\s/g, ""));
     if (same) {
       if (!same.reference_urls.includes(rel.source_url)) same.reference_urls.push(rel.source_url);
@@ -411,7 +414,7 @@ for (const [cid, r] of Object.entries(read<{ buildings: Record<string, Research>
     items.push({
       key: `${rel.role}|research:${rel.company}`,
       role: rel.role,
-      role_label: RESEARCH_LABEL[rel.role],
+      role_label: hq ? "入居（本店）" : RESEARCH_LABEL[rel.role],
       company: rel.company,
       company_wikidata: `research:${rel.company}`,
       valid_from: null,

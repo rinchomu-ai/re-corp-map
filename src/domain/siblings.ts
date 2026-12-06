@@ -71,7 +71,7 @@ export function siblingItems(
   for (const s of sibs)
     for (const i of s.b.items) {
       // テナント（東京都の計画書の「特定テナント等事業者」）は棟ごとに違うので分けない
-      if (!SHARED_ROLES.includes(i.role) || have.has(i.role) || (i.flags ?? []).some((f) => f === SIBLING_FLAG || f.includes("特定テナント等事業者"))) continue;
+      if (!SHARED_ROLES.includes(i.role) || have.has(i.role) || (i.flags ?? []).some((f) => f === SIBLING_FLAG || f.includes("特定テナント等事業者") || f.includes("入居（本店）"))) continue;
       const key = `${i.role}:${i.company}`;
       if (seen.has(key)) continue;
       seen.add(key);
@@ -93,7 +93,7 @@ export function facilityItems(target: { cid: string; items: HintItem[] }, source
   for (const s of sources) {
     if (s.cid === target.cid) continue;
     for (const i of s.b.items) {
-      if (!SHARED_ROLES.includes(i.role) || have.has(i.role) || (i.flags ?? []).some((f) => f === SIBLING_FLAG || f.includes("特定テナント等事業者"))) continue;
+      if (!SHARED_ROLES.includes(i.role) || have.has(i.role) || (i.flags ?? []).some((f) => f === SIBLING_FLAG || f.includes("特定テナント等事業者") || f.includes("入居（本店）"))) continue;
       const key = `${i.role}:${i.company}`;
       if (seen.has(key)) continue;
       seen.add(key);

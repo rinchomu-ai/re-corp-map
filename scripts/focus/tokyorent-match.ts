@@ -27,7 +27,7 @@ const PAGE: Record<string, { label: string; company: string; role: Role }> = {
   residia: { label: "レジディア", company: "伊藤忠リート・マネジメント", role: "operator" },
   castalia: { label: "カスタリア", company: "大和ハウスリート投資法人", role: "owner" },
   homat: { label: "ホーマット", company: "藤和不動産", role: "developer" },
-  daiichimansions: { label: "第一マンションズ", company: "", role: "operator" },
+  daiichimansions: { label: "第一マンションズ", company: "相互住宅（旧 第一生命住宅）", role: "developer" },
   sumitomo: { label: "シティハウス/シティタワー", company: "住友不動産", role: "developer" },
   mitsui: { label: "パークコート/パークタワー", company: "三井不動産レジデンシャル", role: "developer" },
   parkhouse: { label: "ザ・パークハウス", company: "三菱地所レジデンス", role: "developer" },
@@ -52,7 +52,7 @@ const sameCo = (a: string, b: string) => !!a && !!b && (a === b || core(a).inclu
 const tiles = await TileLocator.open(process.env.NATIONAL_TILES_FILE ?? join(ROOT, "../re-corp-map-work/out/japan-buildings.pmtiles"));
 type Res = Row & { cid: string | null; mapName: string | null; exact: boolean; sure: boolean; company: string; role: Role; tableBrand: string | null; status: "入っている" | "別の会社" | "結び付きなし" | "建物なし" | "位置なし" };
 // 地図の建物名が掲載名と同じ建物らしいか（別の名前の建物に当たったときは足さない：掲載ページの地図の点が隣の建物に落ちることがある）
-const LATIN: [RegExp, string][] = [[/comforia/gi, "コンフォリア"], [/residia/gi, "レジディア"], [/castalia/gi, "カスタリア"], [/brillia/gi, "ブリリア"], [/proud/gi, "プラウド"], [/branz/gi, "ブランズ"], [/park ?axis/gi, "パークアクシス"], [/park ?court/gi, "パークコート"], [/park ?tower/gi, "パークタワー"], [/park ?homes/gi, "パークホームズ"], [/pias/gi, "ピアース"], [/la ?tour/gi, "ラトゥール"]];
+const LATIN: [RegExp, string][] = [[/comforia/gi, "コンフォリア"], [/residia/gi, "レジディア"], [/castalia/gi, "カスタリア"], [/brillia/gi, "ブリリア"], [/proud/gi, "プラウド"], [/branz/gi, "ブランズ"], [/park ?axis/gi, "パークアクシス"], [/park ?court/gi, "パークコート"], [/park ?tower/gi, "パークタワー"], [/park ?homes/gi, "パークホームズ"], [/pias/gi, "ピアース"], [/park ?habio/gi, "パークハビオ"], [/la ?tour/gi, "ラトゥール"]];
 const key = (s: string) => LATIN.reduce((t, [re, k]) => t.replace(re, k), s.normalize("NFKC")).replace(/[\s・･\-ー－()（）]|ザ|THE|棟|EAST|WEST|NORTH|SOUTH|[A-Z]$/gi, "").toLowerCase();
 function bigram(x: string, y: string): number {
   const grams = (s: string) => new Set([...s].map((_, i) => s.slice(i, i + 2)).filter((g) => g.length === 2));
@@ -81,6 +81,10 @@ const nameIdx = new Map<string, { cid: string; name: string }[]>();
     nameIdx.set(k, cur);
   }
 }
+/** TOKYO RENT の建物 id → 地図の建物（目で確かめたもの。2026-12-06） */
+const MANUAL: Record<string, string> = {
+  "136749": "way/148788518", // ピアース虎ノ門 = 地図の「PIAS TORANOMON」
+};
 const res: Res[] = [];
 for (const r of rows) {
   const nm = r.name.normalize("NFKC").replace(/\s+/g, "");
@@ -89,7 +93,7 @@ for (const r of rows) {
   const company = hit?.company ?? page.company;
   const role = (hit?.role as Role) ?? page.role;
   let cid: string | null = null, mapName: string | null = null, exact = false;
-  let byName = false;
+  let byName = false, manual = false;
   if (r.lat && r.lng) {
     const t = await tiles.at(r.lng, r.lat, 40);
     if (t?.cid) (cid = t.cid), (mapName = t.name ?? null), (exact = t.exact);
@@ -97,7 +101,15 @@ for (const r of rows) {
     if (!cid || (mapName && !similar(mapName, r.name))) {
       const nb = (await tiles.near(r.lng, r.lat, 150)).find((b) => b.name && similar(b.name, r.name));
       if (nb) (cid = nb.cid), (mapName = nb.name), (exact = true);
+      // タワーなら、まわり約60mで15階以上の名前のない建物がちょうど1つあればそれにする（隣の低い建物に点が落ちることがある）
+      else if (/タワー|tower/i.test(r.name)) {
+        const tall = (await tiles.near(r.lng, r.lat, 100)).filter((b) => (b.levels ?? 0) >= 15 && !b.name);
+        if (tall.length === 1) (cid = tall[0].cid), (mapName = null), (exact = true);
+      }
     }
+    // 目で確かめたもの（英字の名前などで機械では似ていると言えないもの）
+    const m = MANUAL[r.id];
+    if (m) (cid = m), (mapName = mapName ?? null), (exact = true), (manual = true);
   } else {
     // 掲載が終わって位置が取れないものは、地図の建物名（東京都のあたり）で1件に絞れれば、その建物にする。
     // 同じ名前がなければ、似た名前（どちらかがもう一方を含む・2文字の並びが7割以上同じ）で1件に絞れるもの
@@ -113,7 +125,7 @@ for (const r of rows) {
   // 点が建物の形のすぐ外（約15m以内）で、いちばん近いのが名前のない建物なら、それにする（地図の点が道路側に少しずれることが多い）
   let nearD = Infinity;
   if (cid && !exact && !mapName && r.lat && r.lng) nearD = (await tiles.near(r.lng, r.lat, 40))[0]?.d ?? Infinity;
-  const sure = !!cid && (mapName ? similar(mapName, r.name) : exact || nearD <= 25);
+  const sure = !!cid && (manual || (mapName ? similar(mapName, r.name) : exact || nearD <= 25));
   const have = cid ? rel.get(cid) : undefined;
   const status = !r.lat && !byName ? "位置なし" : !cid ? "建物なし" : have && [...have].some((c) => sameCo(c, company)) ? "入っている" : have?.size ? "別の会社" : "結び付きなし";
   res.push({ ...r, cid, mapName, exact, sure, company, role, tableBrand: hit?.name ?? null, status });
@@ -137,8 +149,8 @@ for (const r of res) {
   e.relations.push({
     role: r.role,
     company: r.company,
-    source_url: r.lat ? `https://tokyorent.jp/search/vacancy/${r.id}/` : "https://tokyorent.jp/selection/brand/",
-    note: `TOKYO RENT のブランド特集「${PAGE[r.brand].label}」に「${r.name}」として掲載。地図の建物${r.mapName ? `（${r.mapName}）` : ""}とは${r.lat ? "掲載ページの地図の位置" : "名前（東京都のあたりで同じ名前は1棟だけ）"}で対応・未確認`,
+    source_url: (r as { addr_src?: string }).addr_src ?? (r.lat ? `https://tokyorent.jp/search/vacancy/${r.id}/` : "https://tokyorent.jp/selection/brand/"),
+    note: `TOKYO RENT のブランド特集「${PAGE[r.brand].label}」に「${r.name}」として掲載。地図の建物${r.mapName ? `（${r.mapName}）` : ""}とは${(r as { addr_src?: string }).addr_src ? `マンションナビの住所（${r.addr}）の位置` : r.lat ? "掲載ページの地図の位置" : "名前（東京都のあたりで同じ名前は1棟だけ）"}で対応・未確認`,
   });
 }
 writeFileSync(join(ROOT, "data/focus/pending/tokyorent-add.json"), JSON.stringify(add, null, 1) + "\n");

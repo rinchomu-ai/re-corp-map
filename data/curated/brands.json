@@ -4052,6 +4052,17 @@
    "pattern": "^(?:ザ[・･ ]?|THE ?)?ディアナガーデン",
    "source": "https://tokyorent.jp/selection/brand/",
    "note": "TOKYO RENT のブランド特集（ディアナ/ピアース）から（2026-12-06 追加・未確認）"
+  },
+  {
+   "id": "tr-daiichimansions",
+   "name": "○○第一マンションズ",
+   "category": "分譲マンション",
+   "company": "相互住宅（旧 第一生命住宅）",
+   "role": "developer",
+   "pattern": "第[一1]マンションズ",
+   "inside": "第[一1]マンションズ",
+   "source": "https://www.rehouse.co.jp/mansionlibrary/ABM0004975/",
+   "note": "南青山第一マンションズの分譲会社は第一生命住宅（現 相互住宅）。管理も相互住宅。TOKYO RENT のブランド特集から（2026-12-06 追加・未確認）"
   }
  ]
 }
