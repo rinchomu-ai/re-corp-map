@@ -3,7 +3,7 @@ import { ROLE_LABELS, type Role } from "../domain/types";
 import type { CandidateFeature } from "../data/load";
 import { href } from "../router";
 import type { ViewModel } from "../viewModel";
-import { companyNames, heightText, latestCheckedDate, operatorSummary, relationshipStatusLabel, UNKNOWN } from "./info";
+import { companyNames, floorNumber, floorsText, heightText, latestCheckedDate, operatorSummary, relationshipStatusLabel, UNKNOWN } from "./info";
 import { HintFields, useHints } from "./Hints";
 import { AddressText } from "./Address";
 import { ringCenter } from "../domain/address";
@@ -13,6 +13,7 @@ import { useMeasuredHeight } from "../domain/plateau";
 import { TriviaSection } from "./Trivia";
 import { useLocked } from "../plan/quota";
 import { formatCompletion, useBuildingOverride } from "../data/overrides";
+import { useTextHeight } from "../domain/textHeights";
 import { QuotaLock } from "../plan/QuotaUI";
 
 interface Props {
@@ -43,6 +44,9 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
   const poiFound = usePoiLabel(f.properties.candidate_id, center?.[0], center?.[1], !hasName);
   const measured = useMeasuredHeight(f.properties.candidate_id);
   const ov = useBuildingOverride(f.properties.candidate_id);
+  // 地下の階数：直した値 > 資料の「地下◯階」（2026-12-06）
+  const textH = useTextHeight(f.properties.candidate_id);
+  const below = floorNumber(ov?.basement) ?? textH?.basement ?? null;
   // 管理ページで「違う」とした推定の名前は出さない（2026-12-06）
   const poi = ov?.nameRemoved ? null : poiFound;
   const name = ov?.name ?? b?.name ?? f.properties.name ?? poi?.label ?? "名称未登録の建物";
@@ -100,13 +104,19 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
               {ov?.height || ov?.levels ? (
                 <>
                   {/* 直した階数は地図の立体（ol）と同じく、高さタグ・実測がないときの目安に使う（2026-12-06） */}
-                  {ov?.height ? `${ov.height} m` : heightText(f.properties.height_m, Number(String(ov?.levels ?? "").normalize("NFKC").replace(/階$/, "")) || null, measured)}
-                  {(ov?.levels ?? f.properties.levels) !== null && `（${ov?.levels ?? f.properties.levels}階）`}
+                  {ov?.height ? `${ov.height} m` : heightText(f.properties.height_m, floorNumber(ov?.levels), measured)}
+                  {(() => {
+                    const t = floorsText(floorNumber(ov?.levels) ?? f.properties.levels, below);
+                    return t ? `（${t}）` : null;
+                  })()}
                 </>
               ) : (
                 <>
                   {heightText(f.properties.height_m, f.properties.levels, measured)}
-                  {(f.properties.height_m !== null || measured !== null) && f.properties.levels !== null && `（${f.properties.levels}階）`}
+                  {(() => {
+                    const t = floorsText((f.properties.height_m !== null || measured !== null) ? f.properties.levels : null, below);
+                    return t ? `（${t}）` : null;
+                  })()}
                 </>
               )}
             </dd>
@@ -138,7 +148,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
         <a className="btn btn--primary" href={detailHref}>
           詳細を見る
         </a>
-        <ReportIssue buildingId={b?.building_id ?? f.properties.candidate_id ?? fid} buildingName={name} cid={f.properties.candidate_id} completionYear={ov?.completion_year ?? (b?.completion_year ? String(b.completion_year) : null)} height={ov?.height ?? (f.properties.height_m ?? measured)?.toString() ?? null} levels={ov?.levels ?? f.properties.levels?.toString() ?? null} />
+        <ReportIssue buildingId={b?.building_id ?? f.properties.candidate_id ?? fid} buildingName={name} cid={f.properties.candidate_id} completionYear={ov?.completion_year ?? (b?.completion_year ? String(b.completion_year) : null)} height={ov?.height ?? (f.properties.height_m ?? measured)?.toString() ?? null} levels={ov?.levels ?? f.properties.levels?.toString() ?? null} basement={ov?.basement ?? (below !== null ? String(below) : null)} />
       </div>
       {others.length > 0 && (
         <div className="nearby">

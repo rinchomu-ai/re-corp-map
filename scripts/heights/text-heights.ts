@@ -24,10 +24,13 @@ const files = [
 /** 全角数字を半角に */
 const nfkc = (s: string) => s.normalize("NFKC");
 const LEVELS = /地上\s*(\d{1,3})\s*階/g;
+// 地下の階数（2026-12-06 ユーザー指示「地下何階まであるかも階数のところに出す」）
+const BASEMENT = /地下\s*(\d{1,2})\s*階/g;
 const HEIGHT = /(?:最高(?:部)?)?高さ\s*[:：]?\s*(?:約|およそ)?\s*(\d{1,3}(?:\.\d{1,3})?)\s*(?:m|ｍ|メートル)(?![2²㎡])/g;
 
 const lv = new Map<string, Set<number>>();
 const ht = new Map<string, Set<number>>();
+const bs = new Map<string, Set<number>>();
 let read = 0;
 for (const f of files) {
   if (!existsSync(join(ROOT, f))) continue;
@@ -47,6 +50,10 @@ for (const f of files) {
       const n = Number(m[1]);
       if (n >= 1 && n <= 120) (lv.get(cid) ?? lv.set(cid, new Set()).get(cid)!).add(n);
     }
+    for (const m of text.matchAll(BASEMENT)) {
+      const n = Number(m[1]);
+      if (n >= 1 && n <= 10) (bs.get(cid) ?? bs.set(cid, new Set()).get(cid)!).add(n);
+    }
     for (const m of text.matchAll(HEIGHT)) {
       const h = Number(m[1]);
       if (h >= 3 && h <= 400) (ht.get(cid) ?? ht.set(cid, new Set()).get(cid)!).add(Math.round(h * 10) / 10);
@@ -54,9 +61,10 @@ for (const f of files) {
   }
 }
 
-const out: Record<string, [number | null, number | null]> = {};
+// [高さ, 地上の階数, 地下の階数]（地下は3つ目。前の版の読み手は2つ目までしか見ない）
+const out: Record<string, [number | null, number | null] | [number | null, number | null, number]> = {};
 let conflictL = 0, conflictH = 0;
-for (const cid of new Set([...lv.keys(), ...ht.keys()])) {
+for (const cid of new Set([...lv.keys(), ...ht.keys(), ...bs.keys()])) {
   const ls = [...(lv.get(cid) ?? [])], hs = [...(ht.get(cid) ?? [])];
   // 食い違う値は使わない（高さは 1m 以内の差なら同じとみなし、大きいほう）
   const l = ls.length === 1 ? ls[0] : null;
@@ -64,13 +72,15 @@ for (const cid of new Set([...lv.keys(), ...ht.keys()])) {
   const hsOk = hs.length && Math.max(...hs) - Math.min(...hs) <= 1;
   const h = hsOk ? Math.max(...hs) : null;
   if (hs.length && !hsOk) conflictH++;
-  if (l === null && h === null) continue;
-  out[cid] = [h, l];
+  const bsl = [...(bs.get(cid) ?? [])];
+  const b = bsl.length === 1 ? bsl[0] : null;
+  if (l === null && h === null && b === null) continue;
+  out[cid] = b !== null ? [h, l, b] : [h, l];
 }
 mkdirSync(join(ROOT, "public/data/heights"), { recursive: true });
 writeFileSync(
   join(ROOT, "public/data/heights/text.json"),
-  JSON.stringify({ source: "調査データの文章（施工会社の実績・物件概要など）の「地上◯階」「高さ◯m」。未確認", created_at: new Date().toISOString().slice(0, 10), heights: out }) + "\n",
+  JSON.stringify({ source: "調査データの文章（施工会社の実績・物件概要など）の「地上◯階」「地下◯階」「高さ◯m」。未確認", created_at: new Date().toISOString().slice(0, 10), heights: out }) + "\n",
 );
 const vals = Object.values(out);
 console.log({ files: read, buildings: vals.length, withHeight: vals.filter((v) => v[0] !== null).length, withLevels: vals.filter((v) => v[1] !== null).length, conflictLevelsSkipped: conflictL, conflictHeightSkipped: conflictH });

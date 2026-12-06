@@ -5,7 +5,7 @@
 import { useEffect, useState } from "react";
 
 export const FLOOR_M = 3.3;
-export type TextHeight = { height: number | null; levels: number | null };
+export type TextHeight = { height: number | null; levels: number | null; /** 地下の階数（2026-12-06） */ basement?: number | null };
 const map = new Map<string, TextHeight>();
 let loading: Promise<Map<string, TextHeight>> | null = null;
 const listeners = new Set<() => void>();
@@ -15,8 +15,8 @@ export function loadTextHeights(): Promise<Map<string, TextHeight>> {
   loading ??= fetch(`${import.meta.env.BASE_URL}data/heights/text.json`)
     .then((r) => (r.ok ? r.json() : { heights: {} }))
     .catch(() => ({ heights: {} }))
-    .then((f: { heights?: Record<string, [number | null, number | null]> } | null) => {
-      for (const [cid, v] of Object.entries(f?.heights ?? {})) if (Array.isArray(v)) map.set(cid, { height: v[0], levels: v[1] });
+    .then((f: { heights?: Record<string, (number | null)[]> } | null) => {
+      for (const [cid, v] of Object.entries(f?.heights ?? {})) if (Array.isArray(v)) map.set(cid, { height: v[0] ?? null, levels: v[1] ?? null, basement: v[2] ?? null });
       listeners.forEach((l) => l());
       return map;
     });

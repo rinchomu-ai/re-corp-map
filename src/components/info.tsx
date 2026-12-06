@@ -75,6 +75,23 @@ export { ROLE_LONG_LABELS };
 export const DEFAULT_RENDER_HEIGHT_M = 9;
 const FLOOR_HEIGHT_M = 3.3;
 
+/** 「28」「28階」「２８階」などから階数の数（なければ null） */
+export function floorNumber(s: string | number | null | undefined): number | null {
+  const n = Number(String(s ?? "").normalize("NFKC").replace(/階$/, "").trim());
+  return Number.isFinite(n) && n > 0 ? n : null;
+}
+
+/**
+ * 階数の表示（地上・地下）。例：「28階・地下2階」「地下2階」。どちらもなければ null
+ * （2026-12-06 ユーザー指示「地下何階まであるかも階数のところに出す」）
+ */
+export function floorsText(above: number | null, below: number | null): string | null {
+  if (above && below) return `${above}階・地下${below}階`;
+  if (above) return `${above}階`;
+  if (below) return `地下${below}階`;
+  return null;
+}
+
 /** 高さの表示文言。実測（PLATEAU）> 高さタグ > 階数からの目安 > 不明（地図では仮の高さで描画）の順 */
 export function heightText(height: number | null, levels: number | null, measured: number | null = null, text: { height: number | null; levels: number | null } | null = null): string {
   if (measured !== null && measured > 0) return `${Math.round(measured * 10) / 10} m（実測・PLATEAU）`;

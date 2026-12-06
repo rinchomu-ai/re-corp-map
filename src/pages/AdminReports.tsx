@@ -9,7 +9,7 @@ import { href } from "../router";
 import { useReloadOverrides } from "../data/overrides";
 
 interface Change {
-  field: "name" | "completion_year" | "company" | "height" | "levels";
+  field: "name" | "completion_year" | "company" | "height" | "levels" | "basement";
   role?: string | null;
   role_label?: string | null;
   action: "change" | "add" | "remove";
@@ -43,7 +43,7 @@ interface Report {
 
 const STATUS_LABEL: Record<Report["status"], string> = { new: "新着", hold: "保留", applied: "反映済み", partial: "一部反映", discarded: "破棄" };
 const FIELD_LABEL = (c: Change) =>
-  c.field === "name" ? "建物名" : c.field === "completion_year" ? "竣工年" : c.field === "height" ? "高さ（m）" : c.field === "levels" ? "階数" : `${c.role_label ?? c.role ?? ""}（会社）${c.floors ? `・${c.floors}` : ""}`;
+  c.field === "name" ? "建物名" : c.field === "completion_year" ? "竣工年" : c.field === "height" ? "高さ（m）" : c.field === "levels" ? "階数" : c.field === "basement" ? "地下の階数" : `${c.role_label ?? c.role ?? ""}（会社）${c.floors ? `・${c.floors}` : ""}`;
 const ACTION_LABEL = { change: "変更", add: "追加", remove: "削除" } as const;
 
 async function api(path: string, init: RequestInit = {}) {

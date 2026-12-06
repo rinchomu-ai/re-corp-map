@@ -5,7 +5,7 @@
 import type { NationalBuilding } from "../map/MapView";
 import { href } from "../router";
 import { BuildingGlyph } from "./BuildingCard";
-import { heightText, UNKNOWN } from "./info";
+import { floorNumber, floorsText, heightText, UNKNOWN } from "./info";
 import { useMeasuredHeight } from "../domain/plateau";
 import { tallInfoText, useTallInfo } from "../domain/tallInfo";
 import { HintFields, HintsSection, useHints, useRegisterBuildingName } from "./Hints";
@@ -75,8 +75,13 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
             <dd>
               {/* 地図の立体と同じ順：直した高さ > 実測 > 高さのタグ > 直した階数 > 階数（2026-12-02） */}
               {/* 直した階数があるときは資料の高さより先（地図の ol > th と同じ。2026-12-06） */}
-              {ov?.height ? `${ov.height} m` : heightText(b.height, ov?.levels ? Number(String(ov.levels).normalize("NFKC").replace(/階$/, "")) || null : b.levels, measured, ov?.levels ? null : textH)}
-              {(ov?.levels ?? b.levels) !== null && (ov?.height || ov?.levels || b.height !== null || measured !== null) && `（${ov?.levels ?? b.levels}階）`}
+              {ov?.height ? `${ov.height} m` : heightText(b.height, ov?.levels ? floorNumber(ov.levels) : b.levels, measured, ov?.levels ? null : textH)}
+              {(() => {
+                // 地上の階数は、高さの文言にまだ出ていないときだけ。地下の階数（直した値 > 資料）はいつも（2026-12-06）
+                const showAbove = (ov?.levels ?? b.levels) !== null && (ov?.height || ov?.levels || b.height !== null || measured !== null);
+                const t = floorsText(showAbove ? (floorNumber(ov?.levels) ?? b.levels) : null, floorNumber(ov?.basement) ?? textH?.basement ?? null);
+                return t ? `（${t}）` : null;
+              })()}
             </dd>
             {tall && tallInfoText(tall) && (
               <>
@@ -102,7 +107,7 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
         <a className="btn btn--primary" href={href.national(b.cid)}>
           詳細を見る
         </a>
-        <ReportIssue buildingId={b.cid} buildingName={name} cid={b.cid} completionYear={ov?.completion_year ?? null} height={ov?.height ?? (b.height ?? measured)?.toString() ?? null} levels={ov?.levels ?? b.levels?.toString() ?? null} />
+        <ReportIssue buildingId={b.cid} buildingName={name} cid={b.cid} completionYear={ov?.completion_year ?? null} height={ov?.height ?? (b.height ?? measured)?.toString() ?? null} levels={ov?.levels ?? b.levels?.toString() ?? null} basement={ov?.basement ?? textH?.basement?.toString() ?? null} />
       </div>
     </section>
   );
@@ -116,7 +121,8 @@ export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }
   const poi = ov?.nameRemoved ? null : poiFound;
   const measured = useMeasuredHeight(cid);
   const textH = useTextHeight(cid);
-  const ovLevels = ov?.levels ? Number(String(ov.levels).normalize("NFKC").replace(/階$/, "")) || null : null;
+  const ovLevels = floorNumber(ov?.levels);
+  const below = floorNumber(ov?.basement) ?? textH?.basement ?? null;
   useRegisterBuildingName(cid, b?.name ?? hintName ?? poi?.label ?? null, b?.lng, b?.lat);
   const fac = useFacility(cid);
   // useHints は毎回呼ぶ（hintsOn && useHints(...) だと、会社の情報を出す設定が変わったときに部品の数がずれてページが真っ白になった。2026-12-06）
@@ -149,7 +155,11 @@ export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }
             {/* 地図の立体と同じ高さ（以前は OSM の高さタグだけで、実測の高さがあっても「不明」と出ていた。2026-12-06） */}
             <dd>{ov?.height ? `${ov.height} m` : heightText(b.height, ovLevels ?? b.levels, measured, ovLevels ? null : textH)}</dd>
             <dt>階数</dt>
-            <dd>{ovLevels ? `${ovLevels}階` : b.levels !== null ? `${b.levels}階（OSMのタグ）` : UNKNOWN}</dd>
+            <dd>
+              {ovLevels ? `${ovLevels}階` : b.levels !== null ? `${b.levels}階（OSMのタグ）` : UNKNOWN}
+              {/* 地下の階数（2026-12-06） */}
+              {below !== null && `・地下${below}階${ov?.basement ? "" : "（資料から・未確認）"}`}
+            </dd>
             <dt>種別タグ</dt>
             <dd>{b.building ?? UNKNOWN}</dd>
             <dt>位置</dt>

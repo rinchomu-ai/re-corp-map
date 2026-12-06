@@ -22,7 +22,7 @@ import { companyKey, rankCompanyEntries, useHintIndex, useHints } from "./Hints"
 /** この数だけ採用されたら翌月無料（functions/api/admin-reports.ts の REWARD_COUNT と同じ） */
 export const REWARD_COUNT = 5;
 
-type Field = "name" | "completion_year" | "height" | "levels" | "company";
+type Field = "name" | "completion_year" | "height" | "levels" | "basement" | "company";
 export interface ReportChange {
   field: Field;
   role?: string | null;
@@ -52,8 +52,9 @@ interface Fact {
   period?: string;
 }
 
-const NUMERIC: Field[] = ["completion_year", "height", "levels"];
-const UNIT: Partial<Record<Field, string>> = { completion_year: "年", height: "m", levels: "階" };
+const NUMERIC: Field[] = ["completion_year", "height", "levels", "basement"];
+// 地下の階数（2026-12-06 ユーザー指示「地下何階まであるかも階数のところに出す。指摘も送れるように」）
+const UNIT: Partial<Record<Field, string>> = { completion_year: "年", height: "m", levels: "階", basement: "階" };
 const onlyDigits = (s: string) => s.normalize("NFKC").replace(/[^0-9]/g, "");
 
 export function validateReport(changes: ReportChange[], message: string): string | null {
@@ -169,7 +170,7 @@ function NumberInput({ value, onChange, field, label }: { value: string; onChang
         pattern="[0-9]*"
         value={value}
         maxLength={4}
-        placeholder={field === "completion_year" ? "例：2017" : field === "height" ? "例：120" : "例：25"}
+        placeholder={field === "completion_year" ? "例：2017" : field === "height" ? "例：120" : field === "basement" ? "例：2" : "例：25"}
         aria-label={label}
         onChange={(e) => onChange(onlyDigits(e.target.value))}
       />
@@ -217,6 +218,7 @@ export function ReportIssue({
   completionYear = null,
   height = null,
   levels = null,
+  basement = null,
   label = "誤りを指摘",
 }: {
   buildingId: string | number;
@@ -225,6 +227,8 @@ export function ReportIssue({
   completionYear?: string | null;
   height?: string | null;
   levels?: string | null;
+  /** 地下の階数（わかっていれば） */
+  basement?: string | null;
   /** 開くボタンの文字（対象外の建物では「この建物の情報を送る」） */
   label?: string;
 }) {
@@ -285,7 +289,8 @@ export function ReportIssue({
       { id: "name", label: "建物名", field: "name", value: buildingName ?? "" },
       { id: "completion_year", label: "竣工年", field: "completion_year", value: completionYear ?? "" },
       { id: "height", label: "高さ", field: "height", value: height && Number.isFinite(Number(height)) ? String(Math.round(Number(height))) : "" },
-      { id: "levels", label: "階数", field: "levels", value: levels ?? "" },
+      { id: "levels", label: "階数（地上）", field: "levels", value: levels ?? "" },
+      { id: "basement", label: "地下の階数", field: "basement", value: basement ?? "" },
     ];
     const items = hints?.items ?? [];
     for (const [role, roleLabel] of ROLE_OPTIONS) {
@@ -293,7 +298,7 @@ export function ReportIssue({
       for (const e of rankCompanyEntries(its)) fs.push({ id: `company:${role}:${e.name}`, label: its[0]?.role_label || roleLabel, field: "company", role, role_label: roleLabel, value: e.name, period: e.period });
     }
     return fs;
-  }, [buildingName, completionYear, height, levels, hints]);
+  }, [buildingName, completionYear, height, levels, basement, hints]);
 
   if (!AUTH_CONFIGURED)
     return (

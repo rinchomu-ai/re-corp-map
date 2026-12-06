@@ -13,7 +13,7 @@ export interface OverrideRow {
   id: number;
   building_key: string;
   /** note は細かい詳細・豆知識（利用者の指摘の詳細欄から。2026-12-03） */
-  field: "name" | "completion_year" | "company" | "height" | "levels" | "note";
+  field: "name" | "completion_year" | "company" | "height" | "levels" | "basement" | "note";
   role: string | null;
   action: "change" | "add" | "remove";
   before: string | null;
@@ -31,6 +31,8 @@ export interface BuildingOverride {
   completion_year?: string;
   height?: string;
   levels?: string;
+  /** 地下の階数（2026-12-06） */
+  basement?: string;
   companies: OverrideRow[];
   /** 細かい詳細・豆知識（古い順） */
   notes?: string[];
@@ -65,6 +67,7 @@ export function groupOverrides(rows: OverrideRow[]): Map<string, BuildingOverrid
     else if (r.field === "completion_year" && r.after) o.completion_year = r.after;
     else if (r.field === "height" && r.after) o.height = r.after;
     else if (r.field === "levels" && r.after) o.levels = r.after;
+    else if (r.field === "basement" && r.after) o.basement = r.after;
     else if (r.field === "company") o.companies.push(r);
     else if (r.field === "note" && r.after) (o.notes ??= []).push(r.after);
   }
