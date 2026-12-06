@@ -12,8 +12,8 @@ describe("マンション・オフィスビルのブランドの一覧", () => {
     expect(brandOfName("mansion", "新宿パークタワー")).toBeNull();
     expect(brandOfName("mansion", "住友不動産新宿グランドタワー")).toBeNull(); // オフィスはマンションの一覧に入れない
     expect(brandOfName("office", "住友不動産新宿グランドタワー")?.company).toBe("住友不動産");
-    expect(brandOfName("office", "日本橋三井タワー")?.id).toBe("mitsui-bldg");
-    expect(brandOfName("office", "六本木ヒルズ森タワー", 139.729, 35.66)?.id).toBe("mori-hills");
+    expect(brandOfName("office", "日本橋三井タワー")?.name).toBe("三井タワー");
+    expect(brandOfName("office", "六本木ヒルズ森タワー", 139.729, 35.66)?.family).toBe("mori-hills");
   });
 
   it("範囲を決めたブランドは、範囲の外の同名の建物を取らない", () => {

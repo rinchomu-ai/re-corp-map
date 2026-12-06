@@ -12,6 +12,8 @@ import { areaOf } from "./reitPortfolio";
 export type BrandKind = "mansion" | "office";
 export interface Brand {
   id: string;
+  /** 分ける前にまとめていた行の id（公式の実績などの表 brand-profiles.json はこの id で引く） */
+  family?: string;
   name: string;
   kind: BrandKind;
   /** 分譲・賃貸（マンション）、オフィス */
@@ -30,6 +32,8 @@ import BRANDS_FILE from "../../data/curated/brands.json";
 /** data/curated/brands.json の1行（ブランド → 会社の表。2026-12-06 からこの表だけを使う） */
 export interface BrandEntry {
   id: string;
+  /** 同じ会社の別ブランドを1行ずつに分けたときの、元の行の id（2026-12-06） */
+  family?: string;
   name: string;
   category: "分譲マンション" | "賃貸マンション" | "オフィス" | "商業施設" | "ホテル" | "物流施設";
   company: string;
@@ -56,6 +60,7 @@ export function brandsFromFile(f: BrandsFile): Brand[] {
     const type = e.category === "分譲マンション" ? "分譲" : e.category === "賃貸マンション" ? "賃貸" : "オフィス";
     out.push({
       id: e.id,
+      family: e.family,
       name: e.name,
       kind,
       type,
@@ -106,7 +111,7 @@ export interface BrandRow {
 /** 一覧の行（テストしやすいよう画面から切り離す）。地図の建物の多い順 */
 export function brandRows(kind: BrandKind, buildings: Iterable<{ name: string; lng: number | null; lat: number | null }>, profiles: BrandProfilesFile | null): BrandRow[] {
   const rows = new Map<string, BrandRow & { areaCount: Map<string, number> }>();
-  for (const b of BRANDS) if (b.kind === kind) rows.set(b.id, { brand: b, buildings: 0, areas: [], examples: [], profile: profiles?.brands[b.id] ?? null, areaCount: new Map() });
+  for (const b of BRANDS) if (b.kind === kind) rows.set(b.id, { brand: b, buildings: 0, areas: [], examples: [], profile: profiles?.brands[b.family ?? b.id] ?? null, areaCount: new Map() });
   for (const x of buildings) {
     const b = brandOfName(kind, x.name, x.lng, x.lat);
     if (!b) continue;

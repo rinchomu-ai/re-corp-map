@@ -50,26 +50,130 @@
    "inside": "パークハウス"
   },
   {
-   "id": "mitsui-park",
-   "name": "パークホームズ・パークコート・パークタワー・パークシティ",
+   "id": "mitsui-park:パークホームズ",
+   "name": "パークホームズ",
    "category": "分譲マンション",
    "company": "三井不動産レジデンシャル",
    "role": "developer",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:パーク(?:コート|シティ|ホームズ|リュクス|ナード|マンション|タワー(?!ホテル))|park ?(?:court|city|homes|tower|mansion))",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:パークホームズ|park ?homes)",
    "flags": "i",
    "source": "https://www.31sumai.com/brand/parkhomes.html",
-   "inside": "パーク(?:ホームズ|コート)"
+   "family": "mitsui-park",
+   "inside": "パークホームズ"
   },
   {
-   "id": "sumitomo-city",
-   "name": "シティタワー・シティハウス・シティテラス",
+   "id": "mitsui-park:パークコート",
+   "name": "パークコート",
+   "category": "分譲マンション",
+   "company": "三井不動産レジデンシャル",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:パークコート|park ?court)",
+   "flags": "i",
+   "source": "https://www.31sumai.com/brand/parkhomes.html",
+   "family": "mitsui-park",
+   "inside": "パークコート"
+  },
+  {
+   "id": "mitsui-park:パークタワー",
+   "name": "パークタワー",
+   "category": "分譲マンション",
+   "company": "三井不動産レジデンシャル",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:パークタワー(?!ホテル)|park ?tower)",
+   "flags": "i",
+   "source": "https://www.31sumai.com/brand/parkhomes.html",
+   "family": "mitsui-park"
+  },
+  {
+   "id": "mitsui-park:パークシティ",
+   "name": "パークシティ",
+   "category": "分譲マンション",
+   "company": "三井不動産レジデンシャル",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:パークシティ|park ?city)",
+   "flags": "i",
+   "source": "https://www.31sumai.com/brand/parkhomes.html",
+   "family": "mitsui-park"
+  },
+  {
+   "id": "mitsui-park:パークリュクス",
+   "name": "パークリュクス",
+   "category": "分譲マンション",
+   "company": "三井不動産レジデンシャル",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?パークリュクス",
+   "flags": "i",
+   "source": "https://www.31sumai.com/brand/parkhomes.html",
+   "family": "mitsui-park"
+  },
+  {
+   "id": "mitsui-park:パークナード",
+   "name": "パークナード",
+   "category": "分譲マンション",
+   "company": "三井不動産レジデンシャル",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?パークナード",
+   "flags": "i",
+   "source": "https://www.31sumai.com/brand/parkhomes.html",
+   "family": "mitsui-park"
+  },
+  {
+   "id": "mitsui-park:パークマンション",
+   "name": "パークマンション",
+   "category": "分譲マンション",
+   "company": "三井不動産レジデンシャル",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:パークマンション|park ?mansion)",
+   "flags": "i",
+   "source": "https://www.31sumai.com/brand/parkhomes.html",
+   "family": "mitsui-park"
+  },
+  {
+   "id": "sumitomo-city:シティタワー",
+   "name": "シティタワー",
    "category": "分譲マンション",
    "company": "住友不動産",
    "role": "developer",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:シティ(?:タワー|ハウス|テラス)|ワールドシティタワーズ|city ?(?:tower|house|terrace)(?! hotel))",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:シティタワー|city ?tower)(?! hotel)",
    "flags": "i",
    "source": "https://www.sumitomo-rd.co.jp/uploads/SRD_IR2025_jp.pdf",
-   "inside": "シティ(?:ハウス|テラス|タワー)(?!ホテル)"
+   "family": "sumitomo-city",
+   "inside": "シティタワー(?!ホテル)"
+  },
+  {
+   "id": "sumitomo-city:シティハウス",
+   "name": "シティハウス",
+   "category": "分譲マンション",
+   "company": "住友不動産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:シティハウス|city ?house)",
+   "flags": "i",
+   "source": "https://www.sumitomo-rd.co.jp/uploads/SRD_IR2025_jp.pdf",
+   "family": "sumitomo-city",
+   "inside": "シティハウス"
+  },
+  {
+   "id": "sumitomo-city:シティテラス",
+   "name": "シティテラス",
+   "category": "分譲マンション",
+   "company": "住友不動産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:シティテラス|city ?terrace)",
+   "flags": "i",
+   "source": "https://www.sumitomo-rd.co.jp/uploads/SRD_IR2025_jp.pdf",
+   "family": "sumitomo-city",
+   "inside": "シティテラス"
+  },
+  {
+   "id": "sumitomo-city:ワールドシティタワーズ",
+   "name": "ワールドシティタワーズ",
+   "category": "分譲マンション",
+   "company": "住友不動産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ワールドシティタワーズ",
+   "flags": "i",
+   "source": "https://www.sumitomo-rd.co.jp/uploads/SRD_IR2025_jp.pdf",
+   "family": "sumitomo-city"
   },
   {
    "id": "brillia",
@@ -193,13 +297,44 @@
    "flags": "i"
   },
   {
-   "id": "alpha",
+   "id": "alpha:アルファステイツ",
    "name": "アルファステイツ",
    "category": "分譲マンション",
    "company": "あなぶき興産",
    "role": "developer",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?アルファ(?:ステイツ|スマート|グランデ|レガロ)",
-   "flags": "i"
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?アルファステイツ",
+   "flags": "i",
+   "family": "alpha"
+  },
+  {
+   "id": "alpha:アルファスマート",
+   "name": "アルファスマート",
+   "category": "分譲マンション",
+   "company": "あなぶき興産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?アルファスマート",
+   "flags": "i",
+   "family": "alpha"
+  },
+  {
+   "id": "alpha:アルファグランデ",
+   "name": "アルファグランデ",
+   "category": "分譲マンション",
+   "company": "あなぶき興産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?アルファグランデ",
+   "flags": "i",
+   "family": "alpha"
+  },
+  {
+   "id": "alpha:アルファレガロ",
+   "name": "アルファレガロ",
+   "category": "分譲マンション",
+   "company": "あなぶき興産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?アルファレガロ",
+   "flags": "i",
+   "family": "alpha"
   },
   {
    "id": "mjr",
@@ -366,35 +501,93 @@
    "pattern": "^住友不動産"
   },
   {
-   "id": "mitsui-bldg",
-   "name": "○○三井ビルディング・東京ミッドタウン",
+   "id": "mitsui-bldg:○○三井ビルディング",
+   "name": "○○三井ビルディング",
    "category": "オフィス",
    "company": "三井不動産",
    "role": "owner",
-   "pattern": "三井(?!住友)(?:ビル|ビルディング)|^東京ミッドタウン|三井タワー"
+   "pattern": "三井(?!住友)(?:ビル|ビルディング)",
+   "family": "mitsui-bldg"
   },
   {
-   "id": "marunouchi",
-   "name": "丸ビル・新丸ビル・丸の内○○ビル",
+   "id": "mitsui-bldg:東京ミッドタウン",
+   "name": "東京ミッドタウン",
+   "category": "オフィス",
+   "company": "三井不動産",
+   "role": "owner",
+   "pattern": "^東京ミッドタウン",
+   "family": "mitsui-bldg"
+  },
+  {
+   "id": "mitsui-bldg:三井タワー",
+   "name": "三井タワー",
+   "category": "オフィス",
+   "company": "三井不動産",
+   "role": "owner",
+   "pattern": "三井タワー",
+   "family": "mitsui-bldg"
+  },
+  {
+   "id": "marunouchi:丸ビル",
+   "name": "丸ビル",
    "category": "オフィス",
    "company": "三菱地所",
    "role": "owner",
-   "pattern": "^(?:新?丸の?内(?:ビル|ビルディング|パークビル|オアゾ|永楽ビル|二重橋ビル|テラス)|新?丸ビル|丸の内[一-龯ぁ-んァ-ヶ\\d]*ビル(?:ディング)?$)",
+   "pattern": "^丸ビル",
    "area": [
     "東京23区"
-   ]
+   ],
+   "family": "marunouchi"
   },
   {
-   "id": "mori-hills",
-   "name": "○○ヒルズ・森タワー",
+   "id": "marunouchi:新丸ビル",
+   "name": "新丸ビル",
+   "category": "オフィス",
+   "company": "三菱地所",
+   "role": "owner",
+   "pattern": "^新丸ビル",
+   "area": [
+    "東京23区"
+   ],
+   "family": "marunouchi"
+  },
+  {
+   "id": "marunouchi:丸の内○○ビル",
+   "name": "丸の内○○ビル",
+   "category": "オフィス",
+   "company": "三菱地所",
+   "role": "owner",
+   "pattern": "^(?:新?丸の?内(?:ビル|ビルディング|パークビル|オアゾ|永楽ビル|二重橋ビル|テラス)|丸の内[一-龯ぁ-んァ-ヶ\\d]*ビル(?:ディング)?$)",
+   "area": [
+    "東京23区"
+   ],
+   "family": "marunouchi"
+  },
+  {
+   "id": "mori-hills:○○ヒルズ",
+   "name": "○○ヒルズ",
    "category": "オフィス",
    "company": "森ビル",
    "role": "operator",
-   "pattern": "^(?:六本木|虎ノ門|アーク|麻布台|表参道|愛宕グリーン|元麻布|オランダ)ヒルズ|(?:森|MORI)(?:JP)?タワー|^(?:ARK|ROPPONGI|TORANOMON|AZABUDAI) HILLS",
+   "pattern": "^(?:六本木|虎ノ門|アーク|麻布台|表参道|愛宕グリーン|元麻布|オランダ)ヒルズ|^(?:ARK|ROPPONGI|TORANOMON|AZABUDAI) HILLS",
    "flags": "i",
    "area": [
     "東京23区"
-   ]
+   ],
+   "family": "mori-hills"
+  },
+  {
+   "id": "mori-hills:森タワー",
+   "name": "森タワー",
+   "category": "オフィス",
+   "company": "森ビル",
+   "role": "operator",
+   "pattern": "(?:森|MORI)(?:JP)?タワー",
+   "flags": "i",
+   "area": [
+    "東京23区"
+   ],
+   "family": "mori-hills"
   },
   {
    "id": "mori-bldg",
@@ -424,13 +617,34 @@
    "pattern": "^ヒューリック"
   },
   {
-   "id": "pmo",
-   "name": "PMO・H¹O",
+   "id": "pmo:PMO",
+   "name": "PMO",
    "category": "オフィス",
    "company": "野村不動産",
    "role": "owner",
-   "pattern": "^(?:PMO|H[1¹]O|H[1¹]T)",
-   "flags": "i"
+   "pattern": "^PMO",
+   "flags": "i",
+   "family": "pmo"
+  },
+  {
+   "id": "pmo:H¹O",
+   "name": "H¹O",
+   "category": "オフィス",
+   "company": "野村不動産",
+   "role": "owner",
+   "pattern": "^H[1¹]O",
+   "flags": "i",
+   "family": "pmo"
+  },
+  {
+   "id": "pmo:H¹T",
+   "name": "H¹T",
+   "category": "オフィス",
+   "company": "野村不動産",
+   "role": "owner",
+   "pattern": "^H[1¹]T",
+   "flags": "i",
+   "family": "pmo"
   },
   {
    "id": "urbannet",
@@ -441,24 +655,58 @@
    "pattern": "^アーバンネット"
   },
   {
-   "id": "trust",
-   "name": "○○トラストタワー・トラストシティ",
+   "id": "trust:○○トラストタワー",
+   "name": "○○トラストタワー",
    "category": "オフィス",
    "company": "森トラスト",
    "role": "operator",
-   "pattern": "トラスト(?:タワー|シティ)",
+   "pattern": "トラストタワー",
    "area": [
     "東京23区"
-   ]
+   ],
+   "family": "trust"
   },
   {
-   "id": "tokyu-office",
-   "name": "渋谷ソラスタ・渋谷サクラステージ等",
+   "id": "trust:トラストシティ",
+   "name": "トラストシティ",
+   "category": "オフィス",
+   "company": "森トラスト",
+   "role": "operator",
+   "pattern": "トラストシティ",
+   "area": [
+    "東京23区"
+   ],
+   "family": "trust"
+  },
+  {
+   "id": "tokyu-office:渋谷ソラスタ",
+   "name": "渋谷ソラスタ",
    "category": "オフィス",
    "company": "東急不動産",
    "role": "owner",
-   "pattern": "^渋谷(?:ソラスタ|フクラス|サクラステージ)|^Shibuya Sakura Stage",
-   "flags": "i"
+   "pattern": "^渋谷ソラスタ",
+   "flags": "i",
+   "family": "tokyu-office"
+  },
+  {
+   "id": "tokyu-office:渋谷フクラス",
+   "name": "渋谷フクラス",
+   "category": "オフィス",
+   "company": "東急不動産",
+   "role": "owner",
+   "pattern": "^渋谷フクラス",
+   "flags": "i",
+   "family": "tokyu-office"
+  },
+  {
+   "id": "tokyu-office:渋谷サクラステージ",
+   "name": "渋谷サクラステージ",
+   "category": "オフィス",
+   "company": "東急不動産",
+   "role": "owner",
+   "pattern": "^渋谷サクラステージ|^Shibuya Sakura Stage",
+   "flags": "i",
+   "family": "tokyu-office"
   },
   {
    "id": "nbf",
@@ -485,12 +733,22 @@
    "pattern": "^JRE"
   },
   {
-   "id": "nissay",
-   "name": "日本生命○○ビル・ニッセイ○○ビル",
+   "id": "nissay:日本生命○○ビル",
+   "name": "日本生命○○ビル",
    "category": "オフィス",
    "company": "日本生命",
    "role": "owner",
-   "pattern": "^(?:日本生命|ニッセイ)[^保]*ビル"
+   "pattern": "^日本生命[^保]*ビル",
+   "family": "nissay"
+  },
+  {
+   "id": "nissay:ニッセイ○○ビル",
+   "name": "ニッセイ○○ビル",
+   "category": "オフィス",
+   "company": "日本生命",
+   "role": "owner",
+   "pattern": "^ニッセイ[^保]*ビル",
+   "family": "nissay"
   },
   {
    "id": "meijiyasuda",
@@ -551,31 +809,104 @@
    "inside": "プレサンス"
   },
   {
-   "id": "leben",
-   "name": "レーベン・ネベル",
+   "id": "leben:レーベン",
+   "name": "レーベン",
    "category": "分譲マンション",
    "company": "MIRARTHホールディングス（旧 タカラレーベン）",
    "role": "developer",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:レーベン|ネベル)(?![ァ-ヶ])",
-   "flags": "i"
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?レーベン(?![ァ-ヶ])",
+   "flags": "i",
+   "family": "leben"
   },
   {
-   "id": "duo",
-   "name": "デュオヒルズ・デュオステージ",
+   "id": "leben:ネベル",
+   "name": "ネベル",
+   "category": "分譲マンション",
+   "company": "MIRARTHホールディングス（旧 タカラレーベン）",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ネベル(?![ァ-ヶ])",
+   "flags": "i",
+   "family": "leben"
+  },
+  {
+   "id": "duo:デュオヒルズ",
+   "name": "デュオヒルズ",
    "category": "分譲マンション",
    "company": "フージャースコーポレーション",
    "role": "developer",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?デュオ(?:ヒルズ|ステージ|セーヌ|アベニュー)",
-   "flags": "i"
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?デュオヒルズ",
+   "flags": "i",
+   "family": "duo"
   },
   {
-   "id": "nice",
-   "name": "ナイスアーバン・ナイスステージ",
+   "id": "duo:デュオステージ",
+   "name": "デュオステージ",
+   "category": "分譲マンション",
+   "company": "フージャースコーポレーション",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?デュオステージ",
+   "flags": "i",
+   "family": "duo"
+  },
+  {
+   "id": "duo:デュオセーヌ",
+   "name": "デュオセーヌ",
+   "category": "分譲マンション",
+   "company": "フージャースコーポレーション",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?デュオセーヌ",
+   "flags": "i",
+   "family": "duo"
+  },
+  {
+   "id": "duo:デュオアベニュー",
+   "name": "デュオアベニュー",
+   "category": "分譲マンション",
+   "company": "フージャースコーポレーション",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?デュオアベニュー",
+   "flags": "i",
+   "family": "duo"
+  },
+  {
+   "id": "nice:ナイスアーバン",
+   "name": "ナイスアーバン",
    "category": "分譲マンション",
    "company": "ナイス",
    "role": "developer",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?ナイス(?:アーバン|ステージ|エスアリーナ|ブライトピア)",
-   "flags": "i"
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ナイスアーバン",
+   "flags": "i",
+   "family": "nice"
+  },
+  {
+   "id": "nice:ナイスステージ",
+   "name": "ナイスステージ",
+   "category": "分譲マンション",
+   "company": "ナイス",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ナイスステージ",
+   "flags": "i",
+   "family": "nice"
+  },
+  {
+   "id": "nice:ナイスエスアリーナ",
+   "name": "ナイスエスアリーナ",
+   "category": "分譲マンション",
+   "company": "ナイス",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ナイスエスアリーナ",
+   "flags": "i",
+   "family": "nice"
+  },
+  {
+   "id": "nice:ナイスブライトピア",
+   "name": "ナイスブライトピア",
+   "category": "分譲マンション",
+   "company": "ナイス",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ナイスブライトピア",
+   "flags": "i",
+   "family": "nice"
   },
   {
    "id": "verena",
@@ -641,22 +972,54 @@
    "flags": "i"
   },
   {
-   "id": "estem",
-   "name": "エステムコート・エステムプラザ",
+   "id": "estem:エステムコート",
+   "name": "エステムコート",
    "category": "分譲マンション",
    "company": "日商エステム",
    "role": "developer",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?エステム(?:コート|プラザ)",
-   "flags": "i"
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?エステムコート",
+   "flags": "i",
+   "family": "estem"
   },
   {
-   "id": "classy",
-   "name": "クラッシィハウス・クラッシィタワー",
+   "id": "estem:エステムプラザ",
+   "name": "エステムプラザ",
+   "category": "分譲マンション",
+   "company": "日商エステム",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?エステムプラザ",
+   "flags": "i",
+   "family": "estem"
+  },
+  {
+   "id": "classy:クラッシィハウス",
+   "name": "クラッシィハウス",
    "category": "分譲マンション",
    "company": "住友商事",
    "role": "developer",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?クラッシィ(?:ハウス|タワー|レジデンス)",
-   "flags": "i"
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?クラッシィハウス",
+   "flags": "i",
+   "family": "classy"
+  },
+  {
+   "id": "classy:クラッシィタワー",
+   "name": "クラッシィタワー",
+   "category": "分譲マンション",
+   "company": "住友商事",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?クラッシィタワー",
+   "flags": "i",
+   "family": "classy"
+  },
+  {
+   "id": "classy:クラッシィレジデンス",
+   "name": "クラッシィレジデンス",
+   "category": "分譲マンション",
+   "company": "住友商事",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?クラッシィレジデンス",
+   "flags": "i",
+   "family": "classy"
   },
   {
    "id": "renai",
@@ -817,14 +1180,26 @@
    "source": "https://www.aeonmall.com/service/"
   },
   {
-   "id": "lalaport",
-   "name": "ららぽーと・ラゾーナ",
+   "id": "lalaport:ららぽーと",
+   "name": "ららぽーと",
    "category": "商業施設",
    "company": "三井不動産",
    "role": "operator",
-   "pattern": "^(?:三井ショッピングパーク)?\\s*ららぽーと|^ラゾーナ",
+   "pattern": "^(?:三井ショッピングパーク)?\\s*ららぽーと",
    "flags": "i",
-   "source": "https://www.mf-shogyo.co.jp/pdf/newsrelease-20260331-972.pdf"
+   "source": "https://www.mf-shogyo.co.jp/pdf/newsrelease-20260331-972.pdf",
+   "family": "lalaport"
+  },
+  {
+   "id": "lalaport:ラゾーナ",
+   "name": "ラゾーナ",
+   "category": "商業施設",
+   "company": "三井不動産",
+   "role": "operator",
+   "pattern": "^ラゾーナ",
+   "flags": "i",
+   "source": "https://www.mf-shogyo.co.jp/pdf/newsrelease-20260331-972.pdf",
+   "family": "lalaport"
   },
   {
    "id": "mop",
@@ -2697,26 +3072,6 @@
    "note": "よく知られたブランド（2026-12-06 追加・未確認）"
   },
   {
-   "id": "k-パークリュクス",
-   "name": "パークリュクス",
-   "category": "分譲マンション",
-   "company": "三井不動産レジデンシャル",
-   "role": "developer",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:パークリュクス)(?![ァ-ヶー])",
-   "flags": "i",
-   "note": "よく知られたブランド（2026-12-06 追加・未確認）"
-  },
-  {
-   "id": "k-パークマンション",
-   "name": "パークマンション",
-   "category": "分譲マンション",
-   "company": "三井不動産レジデンシャル",
-   "role": "developer",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:パークマンション)(?![ァ-ヶー])",
-   "flags": "i",
-   "note": "よく知られたブランド（2026-12-06 追加・未確認）"
-  },
-  {
    "id": "k-パークウェルステイト",
    "name": "パークウェルステイト",
    "category": "分譲マンション",
@@ -2767,14 +3122,26 @@
    "note": "よく知られたブランド（2026-12-06 追加・未確認）"
   },
   {
-   "id": "k-ロイヤルパークホテル",
-   "name": "ロイヤルパークキャンバス・ロイヤルパークホテル",
+   "id": "k-ロイヤルパークホテル:ロイヤルパークホテル",
+   "name": "ロイヤルパークホテル",
    "category": "ホテル",
    "company": "ロイヤルパークホテルズアンドリゾーツ",
    "role": "operator",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:ロイヤルパークキャンバス|ロイヤルパークホテル)(?![ァ-ヶー])",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ロイヤルパークホテル(?![ァ-ヶー])",
    "flags": "i",
-   "note": "よく知られたブランド（2026-12-06 追加・未確認）"
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-ロイヤルパークホテル"
+  },
+  {
+   "id": "k-ロイヤルパークホテル:ロイヤルパークキャンバス",
+   "name": "ロイヤルパークキャンバス",
+   "category": "ホテル",
+   "company": "ロイヤルパークホテルズアンドリゾーツ",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ロイヤルパークキャンバス(?![ァ-ヶー])",
+   "flags": "i",
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-ロイヤルパークホテル"
   },
   {
    "id": "k-ホテルメトロポリタン",
@@ -2837,24 +3204,48 @@
    "note": "よく知られたブランド（2026-12-06 追加・未確認）"
   },
   {
-   "id": "k-ベッセルイン",
-   "name": "ベッセルホテル・ベッセルイン",
+   "id": "k-ベッセルイン:ベッセルイン",
+   "name": "ベッセルイン",
    "category": "ホテル",
    "company": "ベッセルホテル開発",
    "role": "operator",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:ベッセルホテル|ベッセルイン)(?![ァ-ヶー])",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ベッセルイン(?![ァ-ヶー])",
    "flags": "i",
-   "note": "よく知られたブランド（2026-12-06 追加・未確認）"
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-ベッセルイン"
   },
   {
-   "id": "k-西鉄イン",
-   "name": "西鉄ホテルクルーム・西鉄イン",
+   "id": "k-ベッセルイン:ベッセルホテル",
+   "name": "ベッセルホテル",
+   "category": "ホテル",
+   "company": "ベッセルホテル開発",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ベッセルホテル(?![ァ-ヶー])",
+   "flags": "i",
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-ベッセルイン"
+  },
+  {
+   "id": "k-西鉄イン:西鉄イン",
+   "name": "西鉄イン",
    "category": "ホテル",
    "company": "西鉄ホテルズ",
    "role": "operator",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:西鉄ホテルクルーム|西鉄イン)(?![ァ-ヶー])",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?西鉄イン(?![ァ-ヶー])",
    "flags": "i",
-   "note": "よく知られたブランド（2026-12-06 追加・未確認）"
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-西鉄イン"
+  },
+  {
+   "id": "k-西鉄イン:西鉄ホテルクルーム",
+   "name": "西鉄ホテルクルーム",
+   "category": "ホテル",
+   "company": "西鉄ホテルズ",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?西鉄ホテルクルーム(?![ァ-ヶー])",
+   "flags": "i",
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-西鉄イン"
   },
   {
    "id": "k-ユニゾイン",
@@ -2867,24 +3258,48 @@
    "note": "よく知られたブランド（2026-12-06 追加・未確認）"
   },
   {
-   "id": "k-エクセルホテル東急",
-   "name": "エクセルホテル東急・東急REIホテル",
+   "id": "k-エクセルホテル東急:エクセルホテル東急",
+   "name": "エクセルホテル東急",
    "category": "ホテル",
    "company": "東急ホテルズ&リゾーツ",
    "role": "operator",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:エクセルホテル東急|東急REIホテル)(?![ァ-ヶー])",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?エクセルホテル東急(?![ァ-ヶー])",
    "flags": "i",
-   "note": "よく知られたブランド（2026-12-06 追加・未確認）"
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-エクセルホテル東急"
   },
   {
-   "id": "k-京急EXイン",
-   "name": "京急EXホテル・京急EXイン",
+   "id": "k-エクセルホテル東急:東急REIホテル",
+   "name": "東急REIホテル",
+   "category": "ホテル",
+   "company": "東急ホテルズ&リゾーツ",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?東急REIホテル(?![ァ-ヶー])",
+   "flags": "i",
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-エクセルホテル東急"
+  },
+  {
+   "id": "k-京急EXイン:京急EXイン",
+   "name": "京急EXイン",
    "category": "ホテル",
    "company": "京急イーエックスイン",
    "role": "operator",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:京急EXホテル|京急EXイン)(?![ァ-ヶー])",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?京急EXイン(?![ァ-ヶー])",
    "flags": "i",
-   "note": "よく知られたブランド（2026-12-06 追加・未確認）"
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-京急EXイン"
+  },
+  {
+   "id": "k-京急EXイン:京急EXホテル",
+   "name": "京急EXホテル",
+   "category": "ホテル",
+   "company": "京急イーエックスイン",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?京急EXホテル(?![ァ-ヶー])",
+   "flags": "i",
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-京急EXイン"
   },
   {
    "id": "k-三交イン",
@@ -2917,14 +3332,26 @@
    "note": "よく知られたブランド（2026-12-06 追加・未確認）"
   },
   {
-   "id": "k-ホテルヴィスキオ",
-   "name": "ホテルグランヴィア・ホテルヴィスキオ",
+   "id": "k-ホテルヴィスキオ:ホテルグランヴィア",
+   "name": "ホテルグランヴィア",
    "category": "ホテル",
    "company": "JR西日本ホテルズ",
    "role": "operator",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:ホテルグランヴィア|ホテルヴィスキオ)(?![ァ-ヶー])",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ホテルグランヴィア(?![ァ-ヶー])",
    "flags": "i",
-   "note": "よく知られたブランド（2026-12-06 追加・未確認）"
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-ホテルヴィスキオ"
+  },
+  {
+   "id": "k-ホテルヴィスキオ:ホテルヴィスキオ",
+   "name": "ホテルヴィスキオ",
+   "category": "ホテル",
+   "company": "JR西日本ホテルズ",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ホテルヴィスキオ(?![ァ-ヶー])",
+   "flags": "i",
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-ホテルヴィスキオ"
   },
   {
    "id": "k-ホテルJALシティ",
@@ -2947,24 +3374,48 @@
    "note": "よく知られたブランド（2026-12-06 追加・未確認）"
   },
   {
-   "id": "k-アピタ",
-   "name": "アピタ・ピアゴ",
+   "id": "k-アピタ:アピタ",
+   "name": "アピタ",
    "category": "商業施設",
    "company": "ユニー",
    "role": "operator",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:アピタ|ピアゴ)(?![ァ-ヶー])",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?アピタ(?![ァ-ヶー])",
    "flags": "i",
-   "note": "よく知られたブランド（2026-12-06 追加・未確認）"
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-アピタ"
   },
   {
-   "id": "k-ゆめタウン",
-   "name": "ゆめタウン・ゆめマート",
+   "id": "k-アピタ:ピアゴ",
+   "name": "ピアゴ",
+   "category": "商業施設",
+   "company": "ユニー",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ピアゴ(?![ァ-ヶー])",
+   "flags": "i",
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-アピタ"
+  },
+  {
+   "id": "k-ゆめタウン:ゆめタウン",
+   "name": "ゆめタウン",
    "category": "商業施設",
    "company": "イズミ",
    "role": "operator",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:ゆめタウン|ゆめマート)(?![ァ-ヶー])",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ゆめタウン(?![ァ-ヶー])",
    "flags": "i",
-   "note": "よく知られたブランド（2026-12-06 追加・未確認）"
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-ゆめタウン"
+  },
+  {
+   "id": "k-ゆめタウン:ゆめマート",
+   "name": "ゆめマート",
+   "category": "商業施設",
+   "company": "イズミ",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ゆめマート(?![ァ-ヶー])",
+   "flags": "i",
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-ゆめタウン"
   },
   {
    "id": "k-イオンタウン",
@@ -3007,14 +3458,26 @@
    "note": "よく知られたブランド（2026-12-06 追加・未確認）"
   },
   {
-   "id": "k-ヤマダデンキ",
-   "name": "ヤマダデンキ・テックランド・ヤマダ電機",
+   "id": "k-ヤマダデンキ:ヤマダデンキ・ヤマダ電機",
+   "name": "ヤマダデンキ・ヤマダ電機",
    "category": "商業施設",
    "company": "ヤマダデンキ",
    "role": "operator",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:ヤマダデンキ|テックランド|ヤマダ電機)(?![ァ-ヶー])",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:ヤマダデンキ|ヤマダ電機)(?![ァ-ヶー])",
    "flags": "i",
-   "note": "よく知られたブランド（2026-12-06 追加・未確認）"
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-ヤマダデンキ"
+  },
+  {
+   "id": "k-ヤマダデンキ:テックランド",
+   "name": "テックランド",
+   "category": "商業施設",
+   "company": "ヤマダデンキ",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?テックランド(?![ァ-ヶー])",
+   "flags": "i",
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-ヤマダデンキ"
   },
   {
    "id": "k-ビックカメラ",
@@ -3087,14 +3550,26 @@
    "note": "よく知られたブランド（2026-12-06 追加・未確認）"
   },
   {
-   "id": "k-ドラッグストアコスモス",
-   "name": "ディスカウントドラッグコスモス・ドラッグストアコスモス",
+   "id": "k-ドラッグストアコスモス:ドラッグストアコスモス",
+   "name": "ドラッグストアコスモス",
    "category": "商業施設",
    "company": "コスモス薬品",
    "role": "operator",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:ディスカウントドラッグコスモス|ドラッグストアコスモス)(?![ァ-ヶー])",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ドラッグストアコスモス(?![ァ-ヶー])",
    "flags": "i",
-   "note": "よく知られたブランド（2026-12-06 追加・未確認）"
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-ドラッグストアコスモス"
+  },
+  {
+   "id": "k-ドラッグストアコスモス:ディスカウントドラッグコスモス",
+   "name": "ディスカウントドラッグコスモス",
+   "category": "商業施設",
+   "company": "コスモス薬品",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ディスカウントドラッグコスモス(?![ァ-ヶー])",
+   "flags": "i",
+   "note": "よく知られたブランド（2026-12-06 追加・未確認）",
+   "family": "k-ドラッグストアコスモス"
   },
   {
    "id": "k-しまむら",
