@@ -1,0 +1,1018 @@
+{
+ "note": "建物名のブランド → 会社の表（2026-12-06 ユーザー指示「ブランド名から運営会社を紐づける json を作って、そのファイルを使って紐づける」）。名前は NFKC にして pattern（正規表現）で照合し、上から最初に合ったものを使う。inside があるブランドは、見間違えにくい言葉なので名前の途中にあっても当てる（関西の「岡本パークホームズ」のように地名が先に来る名前のため）。分譲マンションの会社は分譲時の開発会社（売主）で、今の所有者・管理会社ではない。role: developer=開発・分譲、operator=運営、owner=所有。area があるものはその範囲の建物だけ。すべて名前からの推定（未確認）。scripts/lib/brands.ts・src/domain/brands.ts・scripts/focus/name-brand-hints.mjs がこのファイルを読む",
+ "areas": {
+  "東京23区": [
+   139.56,
+   35.52,
+   139.92,
+   35.82
+  ],
+  "札幌市": [
+   141.2,
+   42.95,
+   141.5,
+   43.15
+  ]
+ },
+ "brands": [
+  {
+   "id": "proud",
+   "name": "プラウド",
+   "category": "分譲マンション",
+   "company": "野村不動産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:プラウド|proud)",
+   "flags": "i",
+   "source": "https://www.nomura-re-hd.co.jp/service/residence.html",
+   "inside": "プラウド"
+  },
+  {
+   "id": "parkhouse",
+   "name": "ザ・パークハウス",
+   "category": "分譲マンション",
+   "company": "三菱地所レジデンス",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:パークハウス|parkhouse)",
+   "flags": "i",
+   "source": "https://www.mec-r.com/story/04.html",
+   "inside": "パークハウス"
+  },
+  {
+   "id": "mitsui-park",
+   "name": "パークホームズ・パークコート・パークタワー・パークシティ",
+   "category": "分譲マンション",
+   "company": "三井不動産レジデンシャル",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:パーク(?:コート|シティ|ホームズ|リュクス|ナード|マンション|タワー(?!ホテル))|park ?(?:court|city|homes|tower|mansion))",
+   "flags": "i",
+   "source": "https://www.31sumai.com/brand/parkhomes.html",
+   "inside": "パーク(?:ホームズ|コート)"
+  },
+  {
+   "id": "sumitomo-city",
+   "name": "シティタワー・シティハウス・シティテラス",
+   "category": "分譲マンション",
+   "company": "住友不動産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:シティ(?:タワー|ハウス|テラス)|ワールドシティタワーズ|city ?(?:tower|house|terrace)(?! hotel))",
+   "flags": "i",
+   "source": "https://www.sumitomo-rd.co.jp/uploads/SRD_IR2025_jp.pdf",
+   "inside": "シティ(?:ハウス|テラス|タワー)(?!ホテル)"
+  },
+  {
+   "id": "brillia",
+   "name": "Brillia（ブリリア）",
+   "category": "分譲マンション",
+   "company": "東京建物",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:ブリリア|brillia)",
+   "flags": "i",
+   "source": "https://brillia.com/featured/supply/",
+   "inside": "ブリリア|brillia"
+  },
+  {
+   "id": "branz",
+   "name": "ブランズ",
+   "category": "分譲マンション",
+   "company": "東急不動産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:ブランズ|branz)",
+   "flags": "i",
+   "source": "https://www.tokyu-land.co.jp/residential/condominium/",
+   "inside": "ブランズ"
+  },
+  {
+   "id": "lions",
+   "name": "ライオンズ",
+   "category": "分譲マンション",
+   "company": "大京",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ライオンズ",
+   "flags": "i",
+   "source": "https://lions-mansion.jp/",
+   "inside": "ライオンズ(?:マンション|プラザ|ガーデン|タワー)"
+  },
+  {
+   "id": "grandmaison",
+   "name": "グランドメゾン",
+   "category": "分譲マンション",
+   "company": "積水ハウス",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:グランドメゾン|grand ?maison)",
+   "flags": "i",
+   "source": "https://www.sekisuihouse.co.jp/gm/",
+   "inside": "グランドメゾン"
+  },
+  {
+   "id": "premist",
+   "name": "プレミスト",
+   "category": "分譲マンション",
+   "company": "大和ハウス工業",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:プレミスト|premist)",
+   "flags": "i",
+   "source": "https://www.daiwahouse.co.jp/mansion/eng/business.html",
+   "inside": "プレミスト|premist"
+  },
+  {
+   "id": "crevia",
+   "name": "クレヴィア",
+   "category": "分譲マンション",
+   "company": "JR東日本伊藤忠不動産開発（旧 伊藤忠都市開発）",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:クレヴィア|crevia)",
+   "flags": "i",
+   "inside": "クレヴィア"
+  },
+  {
+   "id": "livio",
+   "name": "リビオ",
+   "category": "分譲マンション",
+   "company": "日鉄興和不動産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:グラン)?(?:リビオ|livio)",
+   "flags": "i",
+   "source": "https://sumai.nskre.co.jp/brand/"
+  },
+  {
+   "id": "geo",
+   "name": "ジオ",
+   "category": "分譲マンション",
+   "company": "阪急阪神不動産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:ジオ|geo)(?=[ 　・･]|[一-龯]|グランデ|タワー|ガーデン|ステーション|$)",
+   "flags": "i"
+  },
+  {
+   "id": "sierra",
+   "name": "シエリア",
+   "category": "分譲マンション",
+   "company": "関電不動産開発",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:シエリア|sieria)",
+   "flags": "i",
+   "inside": "シエリア"
+  },
+  {
+   "id": "obel",
+   "name": "オーベル",
+   "category": "分譲マンション",
+   "company": "大成有楽不動産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?オーベル(?!ジュ)",
+   "flags": "i"
+  },
+  {
+   "id": "laurel",
+   "name": "ローレル",
+   "category": "分譲マンション",
+   "company": "近鉄不動産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ローレル(?:コート|タワー|スクエア|アイ)",
+   "flags": "i"
+  },
+  {
+   "id": "surpass",
+   "name": "サーパス",
+   "category": "分譲マンション",
+   "company": "穴吹工務店",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?サーパス",
+   "flags": "i"
+  },
+  {
+   "id": "alpha",
+   "name": "アルファステイツ",
+   "category": "分譲マンション",
+   "company": "あなぶき興産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?アルファ(?:ステイツ|スマート|グランデ|レガロ)",
+   "flags": "i"
+  },
+  {
+   "id": "mjr",
+   "name": "MJR",
+   "category": "分譲マンション",
+   "company": "九州旅客鉄道（JR九州）",
+   "role": "developer",
+   "pattern": "^MJR",
+   "flags": "i"
+  },
+  {
+   "id": "lesjade",
+   "name": "レ・ジェイド",
+   "category": "分譲マンション",
+   "company": "日本エスコン",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:レ[・･ ]?ジェイド|les ?jade)",
+   "flags": "i",
+   "source": "https://sumai.es-conjapan.co.jp/brand/"
+  },
+  {
+   "id": "clio",
+   "name": "クリオ",
+   "category": "分譲マンション",
+   "company": "明和地所",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?クリオ(?=[一-龯]|コート|レジダンス|ラベルヴィ|ガーデン|タワー|[ ・･]|$)",
+   "flags": "i"
+  },
+  {
+   "id": "esreed",
+   "name": "エスリード",
+   "category": "分譲マンション",
+   "company": "日本エスリード",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?エスリード",
+   "flags": "i",
+   "inside": "エスリード"
+  },
+  {
+   "id": "dianacourt",
+   "name": "ディアナコート",
+   "category": "分譲マンション",
+   "company": "モリモト",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ディアナコート",
+   "flags": "i"
+  },
+  {
+   "id": "gala",
+   "name": "ガーラ",
+   "category": "分譲マンション",
+   "company": "FJネクスト",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ガーラ(?!便利|ンド)(?=[・･ ]|シティ|レジデンス|ステーション|ステージ|[一-龯])",
+   "flags": "i"
+  },
+  {
+   "id": "grandsuite",
+   "name": "グランスイート",
+   "category": "分譲マンション",
+   "company": "丸紅",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?グランスイート",
+   "flags": "i"
+  },
+  {
+   "id": "atlas",
+   "name": "アトラス",
+   "category": "分譲マンション",
+   "company": "旭化成ホームズ",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?アトラス(?=[一-龯]|タワー|ガーデン|$)",
+   "flags": "i"
+  },
+  {
+   "id": "initia",
+   "name": "イニシア",
+   "category": "分譲マンション",
+   "company": "コスモスイニシア",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?イニシア",
+   "flags": "i"
+  },
+  {
+   "id": "wakore",
+   "name": "ワコーレ",
+   "category": "分譲マンション",
+   "company": "和田興産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ワコーレ",
+   "flags": "i",
+   "inside": "ワコーレ"
+  },
+  {
+   "id": "parkaxis",
+   "name": "パークアクシス",
+   "category": "賃貸マンション",
+   "company": "三井不動産レジデンシャル",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:パークアクシス|park ?axis)",
+   "flags": "i",
+   "source": "https://www.31sumai.com/brand/parkhomes.html",
+   "inside": "パークアクシス"
+  },
+  {
+   "id": "parkcube",
+   "name": "パークキューブ",
+   "category": "賃貸マンション",
+   "company": "日本アコモデーションファンド投資法人（三井不動産系）",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:パークキューブ|park ?cube)",
+   "flags": "i"
+  },
+  {
+   "id": "latour",
+   "name": "ラ・トゥール",
+   "category": "賃貸マンション",
+   "company": "住友不動産",
+   "role": "operator",
+   "pattern": "^ラ[・･]トゥール(?![・･])\\S",
+   "area": [
+    "東京23区",
+    "札幌市"
+   ],
+   "source": "https://www.sumitomo-rd.co.jp/uploads/SRD_IR2025_jp.pdf"
+  },
+  {
+   "id": "primemaison",
+   "name": "プライムメゾン",
+   "category": "賃貸マンション",
+   "company": "積水ハウス不動産グループ",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?プライムメゾン",
+   "flags": "i",
+   "inside": "プライムメゾン"
+  },
+  {
+   "id": "comforia",
+   "name": "コンフォリア",
+   "category": "賃貸マンション",
+   "company": "東急不動産",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:コンフォリア|comforia)",
+   "flags": "i",
+   "source": "https://www.tokyu-land.co.jp/residential/condominium/",
+   "inside": "コンフォリア"
+  },
+  {
+   "id": "residia",
+   "name": "レジディア",
+   "category": "賃貸マンション",
+   "company": "伊藤忠リート・マネジメント",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:レジディア|residia)",
+   "flags": "i"
+  },
+  {
+   "id": "sumitomo-bldg",
+   "name": "住友不動産○○ビル",
+   "category": "オフィス",
+   "company": "住友不動産",
+   "role": "owner",
+   "pattern": "^住友不動産"
+  },
+  {
+   "id": "mitsui-bldg",
+   "name": "○○三井ビルディング・東京ミッドタウン",
+   "category": "オフィス",
+   "company": "三井不動産",
+   "role": "owner",
+   "pattern": "三井(?!住友)(?:ビル|ビルディング)|^東京ミッドタウン|三井タワー"
+  },
+  {
+   "id": "marunouchi",
+   "name": "丸ビル・新丸ビル・丸の内○○ビル",
+   "category": "オフィス",
+   "company": "三菱地所",
+   "role": "owner",
+   "pattern": "^(?:新?丸の?内(?:ビル|ビルディング|パークビル|オアゾ|永楽ビル|二重橋ビル|テラス)|新?丸ビル|丸の内[一-龯ぁ-んァ-ヶ\\d]*ビル(?:ディング)?$)",
+   "area": [
+    "東京23区"
+   ]
+  },
+  {
+   "id": "mori-hills",
+   "name": "○○ヒルズ・森タワー",
+   "category": "オフィス",
+   "company": "森ビル",
+   "role": "operator",
+   "pattern": "^(?:六本木|虎ノ門|アーク|麻布台|表参道|愛宕グリーン|元麻布|オランダ)ヒルズ|(?:森|MORI)(?:JP)?タワー|^(?:ARK|ROPPONGI|TORANOMON|AZABUDAI) HILLS",
+   "flags": "i",
+   "area": [
+    "東京23区"
+   ]
+  },
+  {
+   "id": "mori-bldg",
+   "name": "○○森ビル",
+   "category": "オフィス",
+   "company": "森ビル",
+   "role": "operator",
+   "pattern": "^(?:第\\d+|\\d+|虎ノ門\\d*|西新橋\\d*|新橋\\d*|赤坂\\d*|六本木\\d*|愛宕|愛宕山|日本橋|後楽|恵比寿|神谷町|飯倉|芝公園|田町|元赤坂)森ビル$",
+   "area": [
+    "東京23区"
+   ]
+  },
+  {
+   "id": "tatemono-bldg",
+   "name": "東京建物○○ビル",
+   "category": "オフィス",
+   "company": "東京建物",
+   "role": "owner",
+   "pattern": "^東京建物"
+  },
+  {
+   "id": "hulic",
+   "name": "ヒューリック○○ビル",
+   "category": "オフィス",
+   "company": "ヒューリック",
+   "role": "owner",
+   "pattern": "^ヒューリック"
+  },
+  {
+   "id": "pmo",
+   "name": "PMO・H¹O",
+   "category": "オフィス",
+   "company": "野村不動産",
+   "role": "owner",
+   "pattern": "^(?:PMO|H[1¹]O|H[1¹]T)",
+   "flags": "i"
+  },
+  {
+   "id": "urbannet",
+   "name": "アーバンネット○○ビル",
+   "category": "オフィス",
+   "company": "NTT都市開発",
+   "role": "owner",
+   "pattern": "^アーバンネット"
+  },
+  {
+   "id": "trust",
+   "name": "○○トラストタワー・トラストシティ",
+   "category": "オフィス",
+   "company": "森トラスト",
+   "role": "operator",
+   "pattern": "トラスト(?:タワー|シティ)",
+   "area": [
+    "東京23区"
+   ]
+  },
+  {
+   "id": "tokyu-office",
+   "name": "渋谷ソラスタ・渋谷サクラステージ等",
+   "category": "オフィス",
+   "company": "東急不動産",
+   "role": "owner",
+   "pattern": "^渋谷(?:ソラスタ|フクラス|サクラステージ)|^Shibuya Sakura Stage",
+   "flags": "i"
+  },
+  {
+   "id": "nbf",
+   "name": "NBF○○",
+   "category": "オフィス",
+   "company": "日本ビルファンド投資法人",
+   "role": "owner",
+   "pattern": "^NBF"
+  },
+  {
+   "id": "kdx",
+   "name": "KDX○○",
+   "category": "オフィス",
+   "company": "KDX不動産投資法人",
+   "role": "owner",
+   "pattern": "^KDX"
+  },
+  {
+   "id": "jre",
+   "name": "JRE○○",
+   "category": "オフィス",
+   "company": "ジャパンリアルエステイト投資法人",
+   "role": "owner",
+   "pattern": "^JRE"
+  },
+  {
+   "id": "nissay",
+   "name": "日本生命○○ビル・ニッセイ○○ビル",
+   "category": "オフィス",
+   "company": "日本生命",
+   "role": "owner",
+   "pattern": "^(?:日本生命|ニッセイ)[^保]*ビル"
+  },
+  {
+   "id": "meijiyasuda",
+   "name": "明治安田生命○○ビル",
+   "category": "オフィス",
+   "company": "明治安田生命",
+   "role": "owner",
+   "pattern": "^明治安田生命.*ビル"
+  },
+  {
+   "id": "dai-ichi",
+   "name": "第一生命○○ビル",
+   "category": "オフィス",
+   "company": "第一生命",
+   "role": "owner",
+   "pattern": "^第一生命.*ビル"
+  },
+  {
+   "id": "orix",
+   "name": "オリックス○○ビル",
+   "category": "オフィス",
+   "company": "オリックス不動産",
+   "role": "owner",
+   "pattern": "^オリックス.*ビル"
+  },
+  {
+   "id": "kowa",
+   "name": "興和○○ビル",
+   "category": "オフィス",
+   "company": "日鉄興和不動産",
+   "role": "owner",
+   "pattern": "^興和.*ビル"
+  },
+  {
+   "id": "nichido",
+   "name": "日土地○○ビル",
+   "category": "オフィス",
+   "company": "中央日本土地建物",
+   "role": "owner",
+   "pattern": "^日土地"
+  },
+  {
+   "id": "daibiru",
+   "name": "ダイビル",
+   "category": "オフィス",
+   "company": "ダイビル",
+   "role": "owner",
+   "pattern": "^(?:新?ダイビル|.*ダイビル(?:本館)?$)"
+  },
+  {
+   "id": "presance",
+   "name": "プレサンス",
+   "category": "分譲マンション",
+   "company": "プレサンスコーポレーション",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?プレサンス",
+   "flags": "i",
+   "inside": "プレサンス"
+  },
+  {
+   "id": "leben",
+   "name": "レーベン・ネベル",
+   "category": "分譲マンション",
+   "company": "MIRARTHホールディングス（旧 タカラレーベン）",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:レーベン|ネベル)(?![ァ-ヶ])",
+   "flags": "i"
+  },
+  {
+   "id": "duo",
+   "name": "デュオヒルズ・デュオステージ",
+   "category": "分譲マンション",
+   "company": "フージャースコーポレーション",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?デュオ(?:ヒルズ|ステージ|セーヌ|アベニュー)",
+   "flags": "i"
+  },
+  {
+   "id": "nice",
+   "name": "ナイスアーバン・ナイスステージ",
+   "category": "分譲マンション",
+   "company": "ナイス",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ナイス(?:アーバン|ステージ|エスアリーナ|ブライトピア)",
+   "flags": "i"
+  },
+  {
+   "id": "verena",
+   "name": "ヴェレーナ",
+   "category": "分譲マンション",
+   "company": "大和地所レジデンス",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ヴェレーナ",
+   "flags": "i"
+  },
+  {
+   "id": "sunwood",
+   "name": "サンウッド",
+   "category": "分譲マンション",
+   "company": "サンウッド",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?サンウッド",
+   "flags": "i"
+  },
+  {
+   "id": "lefond",
+   "name": "ルフォン",
+   "category": "分譲マンション",
+   "company": "中央日本土地建物",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ルフォン",
+   "flags": "i"
+  },
+  {
+   "id": "openres",
+   "name": "オープンレジデンシア",
+   "category": "分譲マンション",
+   "company": "オープンハウス・ディベロップメント",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?オープンレジデンシア",
+   "flags": "i"
+  },
+  {
+   "id": "charie",
+   "name": "シャリエ",
+   "category": "分譲マンション",
+   "company": "東レ建設",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?シャリエ",
+   "flags": "i"
+  },
+  {
+   "id": "sanctus",
+   "name": "サンクタス",
+   "category": "分譲マンション",
+   "company": "オリックス不動産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?サンクタス",
+   "flags": "i"
+  },
+  {
+   "id": "wellith",
+   "name": "ウエリス",
+   "category": "分譲マンション",
+   "company": "NTT都市開発",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ウエリス",
+   "flags": "i"
+  },
+  {
+   "id": "estem",
+   "name": "エステムコート・エステムプラザ",
+   "category": "分譲マンション",
+   "company": "日商エステム",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?エステム(?:コート|プラザ)",
+   "flags": "i"
+  },
+  {
+   "id": "classy",
+   "name": "クラッシィハウス・クラッシィタワー",
+   "category": "分譲マンション",
+   "company": "住友商事",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?クラッシィ(?:ハウス|タワー|レジデンス)",
+   "flags": "i"
+  },
+  {
+   "id": "renai",
+   "name": "ルネ",
+   "category": "分譲マンション",
+   "company": "総合地所",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ルネ(?=[一-龯]|グラン|[ ・･])",
+   "flags": "i"
+  },
+  {
+   "id": "grandiol",
+   "name": "グランディオール",
+   "category": "分譲マンション",
+   "company": "セコムホームライフ（現 セコム）",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?グランディオール",
+   "flags": "i",
+   "note": "7割程度の確度"
+  },
+  {
+   "id": "dormy",
+   "name": "ドーミー（学生寮・社員寮）",
+   "category": "賃貸マンション",
+   "company": "共立メンテナンス",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ドーミー(?!イン)",
+   "flags": "i"
+  },
+  {
+   "id": "brillia-ist",
+   "name": "Brillia ist（ブリリアイスト）",
+   "category": "賃貸マンション",
+   "company": "東京建物",
+   "role": "operator",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:ブリリア ?イスト|brillia ?ist)",
+   "flags": "i"
+  },
+  {
+   "id": "izumi-garden",
+   "name": "泉ガーデン",
+   "category": "オフィス",
+   "company": "住友不動産",
+   "role": "developer",
+   "pattern": "^泉ガーデン",
+   "flags": "i",
+   "area": [
+    "東京23区"
+   ]
+  },
+  {
+   "id": "nomura-bldg",
+   "name": "野村不動産○○ビル",
+   "category": "オフィス",
+   "company": "野村不動産",
+   "role": "owner",
+   "pattern": "^野村不動産",
+   "flags": "i"
+  },
+  {
+   "id": "tokyu-bldg",
+   "name": "東急不動産○○ビル",
+   "category": "オフィス",
+   "company": "東急不動産",
+   "role": "owner",
+   "pattern": "^東急不動産",
+   "flags": "i"
+  },
+  {
+   "id": "mori-trust",
+   "name": "森トラスト○○ビル",
+   "category": "オフィス",
+   "company": "森トラスト",
+   "role": "operator",
+   "pattern": "^森トラスト",
+   "flags": "i"
+  },
+  {
+   "id": "sankei",
+   "name": "サンケイビル",
+   "category": "オフィス",
+   "company": "サンケイビル",
+   "role": "owner",
+   "pattern": "サンケイビル$|^サンケイ(?:ビル|ブリーゼ)",
+   "flags": "i"
+  },
+  {
+   "id": "sumitomo-life",
+   "name": "住友生命○○ビル",
+   "category": "オフィス",
+   "company": "住友生命",
+   "role": "owner",
+   "pattern": "^住友生命.*ビル",
+   "flags": "i"
+  },
+  {
+   "id": "daido-life",
+   "name": "大同生命○○ビル",
+   "category": "オフィス",
+   "company": "大同生命",
+   "role": "owner",
+   "pattern": "^大同生命.*ビル",
+   "flags": "i"
+  },
+  {
+   "id": "fukoku",
+   "name": "富国生命ビル",
+   "category": "オフィス",
+   "company": "富国生命",
+   "role": "owner",
+   "pattern": "^(?:富国生命|フコク生命).*ビル",
+   "flags": "i"
+  },
+  {
+   "id": "asahi-life",
+   "name": "朝日生命○○ビル",
+   "category": "オフィス",
+   "company": "朝日生命",
+   "role": "owner",
+   "pattern": "^朝日生命.*ビル",
+   "flags": "i"
+  },
+  {
+   "id": "taiyo-life",
+   "name": "太陽生命○○ビル",
+   "category": "オフィス",
+   "company": "太陽生命",
+   "role": "owner",
+   "pattern": "^太陽生命.*ビル",
+   "flags": "i"
+  },
+  {
+   "id": "ichigo",
+   "name": "いちご○○ビル",
+   "category": "オフィス",
+   "company": "いちご",
+   "role": "owner",
+   "pattern": "^いちご(?!ハウス)",
+   "flags": "i"
+  },
+  {
+   "id": "jmf",
+   "name": "JMF○○",
+   "category": "オフィス",
+   "company": "ジャパンメトロポリタンファンド投資法人",
+   "role": "owner",
+   "pattern": "^JMF",
+   "flags": "i"
+  },
+  {
+   "id": "aeonmall",
+   "name": "イオンモール",
+   "category": "商業施設",
+   "company": "イオンモール",
+   "role": "operator",
+   "pattern": "^イオンモール",
+   "flags": "i",
+   "source": "https://www.aeonmall.com/service/"
+  },
+  {
+   "id": "lalaport",
+   "name": "ららぽーと・ラゾーナ",
+   "category": "商業施設",
+   "company": "三井不動産",
+   "role": "operator",
+   "pattern": "^(?:三井ショッピングパーク)?\\s*ららぽーと|^ラゾーナ",
+   "flags": "i",
+   "source": "https://www.mf-shogyo.co.jp/pdf/newsrelease-20260331-972.pdf"
+  },
+  {
+   "id": "mop",
+   "name": "三井アウトレットパーク",
+   "category": "商業施設",
+   "company": "三井不動産",
+   "role": "operator",
+   "pattern": "^三井アウトレットパーク|^MITSUI OUTLET PARK",
+   "flags": "i",
+   "source": "https://mitsui-shopping-park.com/mop/company/"
+  },
+  {
+   "id": "premium-outlets",
+   "name": "プレミアム・アウトレット",
+   "category": "商業施設",
+   "company": "三菱地所・サイモン",
+   "role": "operator",
+   "pattern": "プレミアム[・･ ]?アウトレット|PREMIUM OUTLETS",
+   "flags": "i",
+   "source": "https://mes.premiumoutlets.co.jp/business/about/"
+  },
+  {
+   "id": "tokyu-plaza",
+   "name": "東急プラザ",
+   "category": "商業施設",
+   "company": "東急不動産",
+   "role": "operator",
+   "pattern": "^東急プラザ",
+   "flags": "i"
+  },
+  {
+   "id": "rule-88",
+   "name": "アパホテル",
+   "category": "ホテル",
+   "company": "アパホテル",
+   "role": "operator",
+   "pattern": "^アパホテル",
+   "flags": "i"
+  },
+  {
+   "id": "rule-89",
+   "name": "東横イン",
+   "category": "ホテル",
+   "company": "東横イン",
+   "role": "operator",
+   "pattern": "^東横(?:イン|INN)",
+   "flags": "i"
+  },
+  {
+   "id": "rule-90",
+   "name": "ドーミーイン",
+   "category": "ホテル",
+   "company": "共立メンテナンス",
+   "role": "operator",
+   "pattern": "^(?:天然温泉\\s*)?ドーミーイン",
+   "flags": "i"
+  },
+  {
+   "id": "rule-91",
+   "name": "ルートイン",
+   "category": "ホテル",
+   "company": "ルートインジャパン",
+   "role": "operator",
+   "pattern": "^(?:ホテル)?ルートイン",
+   "flags": "i"
+  },
+  {
+   "id": "rule-92",
+   "name": "リッチモンドホテル",
+   "category": "ホテル",
+   "company": "アールエヌティーホテルズ",
+   "role": "operator",
+   "pattern": "^リッチモンドホテル",
+   "flags": "i"
+  },
+  {
+   "id": "rule-93",
+   "name": "スーパーホテル",
+   "category": "ホテル",
+   "company": "スーパーホテル",
+   "role": "operator",
+   "pattern": "^スーパーホテル",
+   "flags": "i"
+  },
+  {
+   "id": "rule-94",
+   "name": "ダイワロイネットホテル",
+   "category": "ホテル",
+   "company": "大和ハウスリアルティマネジメント",
+   "role": "operator",
+   "pattern": "^ダイワロイネットホテル",
+   "flags": "i"
+  },
+  {
+   "id": "rule-95",
+   "name": "ホテルマイステイズ",
+   "category": "ホテル",
+   "company": "マイステイズ・ホテル・マネジメント",
+   "role": "operator",
+   "pattern": "^ホテルマイステイズ",
+   "flags": "i"
+  },
+  {
+   "id": "rule-96",
+   "name": "相鉄フレッサイン",
+   "category": "ホテル",
+   "company": "相鉄ホテルマネジメント",
+   "role": "operator",
+   "pattern": "^相鉄フレッサイン",
+   "flags": "i"
+  },
+  {
+   "id": "rule-97",
+   "name": "カンデオホテルズ",
+   "category": "ホテル",
+   "company": "カンデオ・ホスピタリティ・マネジメント",
+   "role": "operator",
+   "pattern": "^カンデオホテルズ",
+   "flags": "i"
+  },
+  {
+   "id": "rule-98",
+   "name": "ヴィアイン",
+   "category": "ホテル",
+   "company": "JR西日本ヴィアイン",
+   "role": "operator",
+   "pattern": "^(ホテル)?ヴィアイン",
+   "flags": "i"
+  },
+  {
+   "id": "rule-99",
+   "name": "コンフォートホテル",
+   "category": "ホテル",
+   "company": "グリーンズ",
+   "role": "operator",
+   "pattern": "^コンフォートホテル",
+   "flags": "i"
+  },
+  {
+   "id": "rule-100",
+   "name": "プロロジスパーク",
+   "category": "物流施設",
+   "company": "プロロジス",
+   "role": "developer",
+   "pattern": "^プロロジスパーク",
+   "flags": "i"
+  },
+  {
+   "id": "h-GLP",
+   "name": "GLP",
+   "category": "物流施設",
+   "company": "日本GLP",
+   "role": "developer",
+   "pattern": "^GLP",
+   "flags": "i"
+  },
+  {
+   "id": "h-D",
+   "name": "Dプロジェクト",
+   "category": "物流施設",
+   "company": "大和ハウス工業",
+   "role": "developer",
+   "pattern": "^Dプロジェクト",
+   "flags": "i"
+  },
+  {
+   "id": "mflp",
+   "name": "MFLP",
+   "category": "物流施設",
+   "company": "三井不動産",
+   "role": "developer",
+   "pattern": "^MFLP",
+   "flags": "i"
+  },
+  {
+   "id": "landport",
+   "name": "Landport（ランドポート）",
+   "category": "物流施設",
+   "company": "野村不動産",
+   "role": "developer",
+   "pattern": "^(?:Landport|ランドポート)",
+   "flags": "i"
+  },
+  {
+   "id": "sosila",
+   "name": "SOSiLA（ソシラ）",
+   "category": "物流施設",
+   "company": "住友商事",
+   "role": "developer",
+   "pattern": "^(?:SOSiLA|ソシラ)",
+   "flags": "i"
+  },
+  {
+   "id": "dpl",
+   "name": "DPL",
+   "category": "物流施設",
+   "company": "大和ハウス工業",
+   "role": "developer",
+   "pattern": "^DPL",
+   "flags": "i"
+  }
+ ]
+}

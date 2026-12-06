@@ -1,7 +1,7 @@
 /**
  * マンション・オフィスビルのブランドの一覧（2026-12-03 ユーザー指示「REIT一覧みたいな感じでマンションブランドごとの運営、建物数等の一覧タブと、オフィスビルブランド一覧タブ」）
  *
- * - ブランドの決まり（名前の頭の言葉 → 会社）は scripts/lib/brands.ts・scripts/focus/name-brand-hints.mjs と同じ考え方。
+ * - ブランドの決まり（名前の頭の言葉 → 会社）は data/curated/brands.json（scripts/lib/brands.ts・scripts/focus/name-brand-hints.mjs も同じ表を読む。2026-12-06）。
  *   名前の先頭に付くブランドだけを使う（「新宿パークタワー」の取り違えなどを防ぐ）
  * - 「地図の建物」は、地図で会社の情報が出ている建物（参考情報の索引）のうち、建物名がブランドに合う数。全国の実数ではない
  * - 公式の実績・始まった年・管理会社などは data/curated/brand-profiles.json（公式サイト・IR・まとめ記事を調べた内容。出典つき）
@@ -25,74 +25,50 @@ export interface Brand {
   area?: [number, number, number, number][];
 }
 
-const T23: [number, number, number, number] = [139.56, 35.52, 139.92, 35.82];
-const SAPPORO: [number, number, number, number] = [141.2, 42.95, 141.5, 43.15];
-// 先頭の「ザ・」「THE」は無視する
-const P = String.raw`^(?:ザ[・･ ]?|THE ?)?`;
-const r = (s: string) => new RegExp(P + s, "i");
-const m = (id: string, name: string, type: "分譲" | "賃貸", company: string, re: RegExp, area?: Brand["area"]): Brand => ({ id, name, kind: "mansion", type, company, role: type === "分譲" ? "開発・分譲" : "運営", re, area });
-const o = (id: string, name: string, company: string, re: RegExp, area?: Brand["area"]): Brand => ({ id, name, kind: "office", type: "オフィス", company, role: "所有・運営", re, area });
+import BRANDS_FILE from "../../data/curated/brands.json";
 
-export const BRANDS: Brand[] = [
-  // ---- 分譲マンション ----
-  m("proud", "プラウド", "分譲", "野村不動産", r("(?:プラウド|proud)")),
-  m("parkhouse", "ザ・パークハウス", "分譲", "三菱地所レジデンス", r("(?:パークハウス|parkhouse)")),
-  m("mitsui-park", "パークホームズ・パークコート・パークタワー・パークシティ", "分譲", "三井不動産レジデンシャル", r("(?:パーク(?:コート|シティ|ホームズ|リュクス|ナード|マンション|タワー(?!ホテル))|park ?(?:court|city|homes|tower|mansion))")),
-  m("sumitomo-city", "シティタワー・シティハウス・シティテラス", "分譲", "住友不動産", r("(?:シティ(?:タワー|ハウス|テラス)|ワールドシティタワーズ|city ?(?:tower|house|terrace)(?! hotel))")),
-  m("brillia", "Brillia（ブリリア）", "分譲", "東京建物", r("(?:ブリリア|brillia)")),
-  m("branz", "ブランズ", "分譲", "東急不動産", r("(?:ブランズ|branz)")),
-  m("lions", "ライオンズ", "分譲", "大京", r("ライオンズ")),
-  m("grandmaison", "グランドメゾン", "分譲", "積水ハウス", r("(?:グランドメゾン|grand ?maison)")),
-  m("premist", "プレミスト", "分譲", "大和ハウス工業", r("(?:プレミスト|premist)")),
-  m("crevia", "クレヴィア", "分譲", "JR東日本伊藤忠不動産開発（旧 伊藤忠都市開発）", r("(?:クレヴィア|crevia)")),
-  m("livio", "リビオ", "分譲", "日鉄興和不動産", r("(?:グラン)?(?:リビオ|livio)")),
-  m("geo", "ジオ", "分譲", "阪急阪神不動産", r("(?:ジオ|geo)(?=[ 　・･]|[一-龯]|グランデ|タワー|ガーデン|ステーション|$)")),
-  m("sierra", "シエリア", "分譲", "関電不動産開発", r("(?:シエリア|sieria)")),
-  m("obel", "オーベル", "分譲", "大成有楽不動産", r("オーベル(?!ジュ)")),
-  m("laurel", "ローレル", "分譲", "近鉄不動産", r("ローレル(?:コート|タワー|スクエア|アイ)")),
-  m("surpass", "サーパス", "分譲", "穴吹工務店", r("サーパス")),
-  m("alpha", "アルファステイツ", "分譲", "あなぶき興産", r("アルファ(?:ステイツ|スマート|グランデ|レガロ)")),
-  m("mjr", "MJR", "分譲", "九州旅客鉄道（JR九州）", /^MJR/i),
-  m("lesjade", "レ・ジェイド", "分譲", "日本エスコン", r("(?:レ[・･ ]?ジェイド|les ?jade)")),
-  m("clio", "クリオ", "分譲", "明和地所", r("クリオ(?=[一-龯]|コート|レジダンス|ラベルヴィ|ガーデン|タワー|[ ・･]|$)")),
-  m("esreed", "エスリード", "分譲", "日本エスリード", r("エスリード")),
-  m("dianacourt", "ディアナコート", "分譲", "モリモト", r("ディアナコート")),
-  m("gala", "ガーラ", "分譲", "FJネクスト", r("ガーラ(?!便利|ンド)(?=[・･ ]|シティ|レジデンス|ステーション|ステージ|[一-龯])")),
-  m("grandsuite", "グランスイート", "分譲", "丸紅", r("グランスイート")),
-  m("atlas", "アトラス", "分譲", "旭化成ホームズ", r("アトラス(?=[一-龯]|タワー|ガーデン|$)")),
-  m("initia", "イニシア", "分譲", "コスモスイニシア", r("イニシア")),
-  m("wakore", "ワコーレ", "分譲", "和田興産", r("ワコーレ")),
-  // ---- 賃貸マンション ----
-  m("parkaxis", "パークアクシス", "賃貸", "三井不動産レジデンシャル", r("(?:パークアクシス|park ?axis)")),
-  // パークキューブ：三井不動産系の日本アコモデーションファンド投資法人が持つ賃貸マンション（2026-12-03 ユーザー指摘「パークキューブは入ってる？」）
-  m("parkcube", "パークキューブ", "賃貸", "日本アコモデーションファンド投資法人（三井不動産系）", r("(?:パークキューブ|park ?cube)")),
-  m("latour", "ラ・トゥール", "賃貸", "住友不動産", /^ラ[・･]トゥール(?![・･])\S/, [T23, SAPPORO]),
-  m("primemaison", "プライムメゾン", "賃貸", "積水ハウス不動産グループ", r("プライムメゾン")),
-  m("comforia", "コンフォリア", "賃貸", "東急不動産", r("(?:コンフォリア|comforia)")),
-  m("residia", "レジディア", "賃貸", "伊藤忠リート・マネジメント", r("(?:レジディア|residia)")),
-  // ---- オフィスビル ----
-  o("sumitomo-bldg", "住友不動産○○ビル", "住友不動産", /^住友不動産/),
-  o("mitsui-bldg", "○○三井ビルディング・東京ミッドタウン", "三井不動産", /三井(?!住友)(?:ビル|ビルディング)|^東京ミッドタウン|三井タワー/),
-  o("marunouchi", "丸ビル・新丸ビル・丸の内○○ビル", "三菱地所", /^(?:新?丸の?内(?:ビル|ビルディング|パークビル|オアゾ|永楽ビル|二重橋ビル|テラス)|新?丸ビル|丸の内[一-龯ぁ-んァ-ヶ\d]*ビル(?:ディング)?$)/, [T23]),
-  o("mori-hills", "○○ヒルズ・森タワー", "森ビル", /^(?:六本木|虎ノ門|アーク|麻布台|表参道|愛宕グリーン|元麻布|オランダ)ヒルズ|(?:森|MORI)(?:JP)?タワー|^(?:ARK|ROPPONGI|TORANOMON|AZABUDAI) HILLS/i, [T23]),
-  o("mori-bldg", "○○森ビル", "森ビル", /^(?:第\d+|\d+|虎ノ門\d*|西新橋\d*|新橋\d*|赤坂\d*|六本木\d*|愛宕|愛宕山|日本橋|後楽|恵比寿|神谷町|飯倉|芝公園|田町|元赤坂)森ビル$/, [T23]),
-  o("tatemono-bldg", "東京建物○○ビル", "東京建物", /^東京建物/),
-  o("hulic", "ヒューリック○○ビル", "ヒューリック", /^ヒューリック/),
-  o("pmo", "PMO・H¹O", "野村不動産", /^(?:PMO|H[1¹]O|H[1¹]T)/i),
-  o("urbannet", "アーバンネット○○ビル", "NTT都市開発", /^アーバンネット/),
-  o("trust", "○○トラストタワー・トラストシティ", "森トラスト", /トラスト(?:タワー|シティ)/, [T23]),
-  o("tokyu-office", "渋谷ソラスタ・渋谷サクラステージ等", "東急不動産", /^渋谷(?:ソラスタ|フクラス|サクラステージ)|^Shibuya Sakura Stage/i),
-  o("nbf", "NBF○○", "日本ビルファンド投資法人", /^NBF/),
-  o("kdx", "KDX○○", "KDX不動産投資法人", /^KDX/),
-  o("jre", "JRE○○", "ジャパンリアルエステイト投資法人", /^JRE/),
-  o("nissay", "日本生命○○ビル・ニッセイ○○ビル", "日本生命", /^(?:日本生命|ニッセイ)[^保]*ビル/),
-  o("meijiyasuda", "明治安田生命○○ビル", "明治安田生命", /^明治安田生命.*ビル/),
-  o("dai-ichi", "第一生命○○ビル", "第一生命", /^第一生命.*ビル/),
-  o("orix", "オリックス○○ビル", "オリックス不動産", /^オリックス.*ビル/),
-  o("kowa", "興和○○ビル", "日鉄興和不動産", /^興和.*ビル/),
-  o("nichido", "日土地○○ビル", "中央日本土地建物", /^日土地/),
-  o("daibiru", "ダイビル", "ダイビル", /^(?:新?ダイビル|.*ダイビル(?:本館)?$)/),
-];
+/** data/curated/brands.json の1行（ブランド → 会社の表。2026-12-06 からこの表だけを使う） */
+export interface BrandEntry {
+  id: string;
+  name: string;
+  category: "分譲マンション" | "賃貸マンション" | "オフィス" | "商業施設" | "ホテル" | "物流施設";
+  company: string;
+  role: "developer" | "operator" | "owner";
+  pattern: string;
+  flags?: string;
+  /** 見間違えにくいブランドは、名前の途中にあっても当てる（地名が先に来る名前のため） */
+  inside?: string;
+  area?: string[];
+  source?: string;
+  note?: string;
+}
+export interface BrandsFile {
+  areas: Record<string, [number, number, number, number]>;
+  brands: BrandEntry[];
+}
+
+/** 表の行を、一覧タブで使う形にする（マンション・オフィスだけ） */
+export function brandsFromFile(f: BrandsFile): Brand[] {
+  const out: Brand[] = [];
+  for (const e of f.brands) {
+    const kind: BrandKind | null = /マンション/.test(e.category) ? "mansion" : e.category === "オフィス" ? "office" : null;
+    if (!kind) continue;
+    const type = e.category === "分譲マンション" ? "分譲" : e.category === "賃貸マンション" ? "賃貸" : "オフィス";
+    out.push({
+      id: e.id,
+      name: e.name,
+      kind,
+      type,
+      company: e.company,
+      role: type === "分譲" ? "開発・分譲" : type === "賃貸" ? "運営" : "所有・運営",
+      re: e.inside ? new RegExp(`(?:${e.pattern})|(?:${e.inside})`, e.flags ?? "") : new RegExp(e.pattern, e.flags ?? ""),
+      area: e.area?.map((a) => f.areas[a]).filter(Boolean),
+    });
+  }
+  return out;
+}
+
+export const BRANDS: Brand[] = brandsFromFile(BRANDS_FILE as unknown as BrandsFile);
 
 export interface BrandProfile {
   launched?: string;
