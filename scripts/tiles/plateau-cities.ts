@@ -101,13 +101,14 @@ for (const code of order) {
       if (!res) continue;
       console.log(`${code} ${p.title}：${res.url}`);
       // 静岡県の都市などは zip が 8GB 以上あり、90分で切れて最初からやり直しになっていた（2026-12-06）。
-      // 途中から続けて（-C -）、切れたら最大8回まで続きを取る
+      // 途中から続けて（-C -）、切れたら続きを取る。熱海市は 15GB あり、90分の時間切れ8回でも足りなかった（2026-12-06）ので、
+      // 時間では切らず、5分間ほぼ止まったときだけ切って続きを取る（最大30回）
       for (let i = 0; ; i++) {
         try {
-          execFileSync("curl", ["-s", "-L", "-C", "-", "-m", "5400", "-o", zip, res.url]);
+          execFileSync("curl", ["-s", "-S", "-L", "-C", "-", "--speed-time", "300", "--speed-limit", "20000", "-o", zip, res.url], { stdio: ["ignore", "ignore", "pipe"] });
           break;
         } catch (e) {
-          if (i >= 7) throw e;
+          if (i >= 29) throw e;
           console.log(`  …ダウンロードが切れたので続きを取る（${i + 1}回目）`);
         }
       }
