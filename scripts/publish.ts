@@ -403,6 +403,8 @@ for (const f of existsSync(join(ROOT, "data/focus/tenants")) ? readdirSync(join(
 for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Research & { lng?: number; lat?: number }> }>("data/focus/research.json", { buildings: {} }).buildings), ...tenantFiles]) {
   const lc = localCentroid.get(cid) ?? focusPos.get(cid) ?? (r.lng != null && r.lat != null ? ([r.lng, r.lat] as [number, number]) : undefined);
   const h = (hints[cid] ??= { building_label: r.name, wikidata_item: "", lng: lc?.[0] ?? null, lat: lc?.[1] ?? null, items: [] });
+  // 位置のない建物は、調査・入居のファイルの位置で埋める（位置なしの地域ファイル x.json が Pages の上限 25MB を超えたため。2026-12-07）
+  if (h.lng == null && lc) (h.lng = lc[0]), (h.lat = lc[1]);
   const items = h.items as { key: string; role: string; company: string; flags: string[]; reference_urls: string[]; source: string }[];
   for (const rel0 of r.relations) {
     if (!rel0.source_url || !RESEARCH_LABEL[rel0.role]) continue;
