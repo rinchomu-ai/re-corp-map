@@ -11,7 +11,7 @@
  * 新しい年度のデータが一部の地区だけのことがあるので、建物が少なすぎる（1,000棟未満）ときは1つ前の年度も試す
  */
 import { execFileSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ROOT = join(import.meta.dirname, "..", "..");
@@ -49,9 +49,21 @@ async function getJson<T>(url: string): Promise<T> {
 type Done = Record<string, { name: string; dataset: string; buildings: number; heights: number; extra: number; cells: number; minutes: number; at: string } | { error: string; at: string }>;
 const doneFile = join(WORK, "done.json");
 const done: Done = existsSync(doneFile) ? JSON.parse(readFileSync(doneFile, "utf8")) : {};
+// 何本も同時に流すと done.json の読み直し・書き込みがぶつかって記録が消えた（2026-12-06：164都市終わったのに56都市分しか残っていなかった）。
+// 都市ごとのファイル done.d/<コード>.json にも書き、読むときに合わせる
+const doneDir = join(WORK, "done.d");
+mkdirSync(doneDir, { recursive: true });
+for (const f of readdirSync(doneDir)) {
+  if (!f.endsWith(".json")) continue;
+  const c = f.slice(0, -5);
+  const v = JSON.parse(readFileSync(join(doneDir, f), "utf8")) as Done[string];
+  if (!done[c] || ("error" in done[c] && !("error" in v))) done[c] = v;
+}
 // 同時に流すほかの本の結果を消さないよう、書く直前に読み直して自分の都市だけ入れる
 const save = (code: string) => {
   const now: Done = existsSync(doneFile) ? JSON.parse(readFileSync(doneFile, "utf8")) : {};
+  writeFileSync(join(doneDir, `${code}.json`), JSON.stringify(done[code]) + "\n");
+  for (const f of readdirSync(doneDir)) if (f.endsWith(".json")) now[f.slice(0, -5)] = JSON.parse(readFileSync(join(doneDir, f), "utf8"));
   now[code] = done[code];
   writeFileSync(doneFile, JSON.stringify(now, null, 1) + "\n");
 };
