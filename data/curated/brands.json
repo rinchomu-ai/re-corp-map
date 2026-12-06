@@ -444,10 +444,11 @@
    "id": "parkcube",
    "name": "パークキューブ",
    "category": "賃貸マンション",
-   "company": "日本アコモデーションファンド投資法人（三井不動産系）",
+   "company": "日本アコモデーションファンド投資法人",
    "role": "operator",
    "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:パークキューブ|park ?cube)",
-   "flags": "i"
+   "flags": "i",
+   "note": "三井不動産系のREIT"
   },
   {
    "id": "latour",
@@ -812,21 +813,23 @@
    "id": "leben:レーベン",
    "name": "レーベン",
    "category": "分譲マンション",
-   "company": "MIRARTHホールディングス（旧 タカラレーベン）",
+   "company": "MIRARTHホールディングス",
    "role": "developer",
    "pattern": "^(?:ザ[・･ ]?|THE ?)?レーベン(?![ァ-ヶ])",
    "flags": "i",
-   "family": "leben"
+   "family": "leben",
+   "note": "旧 タカラレーベン"
   },
   {
    "id": "leben:ネベル",
    "name": "ネベル",
    "category": "分譲マンション",
-   "company": "MIRARTHホールディングス（旧 タカラレーベン）",
+   "company": "MIRARTHホールディングス",
    "role": "developer",
    "pattern": "^(?:ザ[・･ ]?|THE ?)?ネベル(?![ァ-ヶ])",
    "flags": "i",
-   "family": "leben"
+   "family": "leben",
+   "note": "旧 タカラレーベン"
   },
   {
    "id": "duo:デュオヒルズ",
