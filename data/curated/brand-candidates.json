@@ -1,0 +1,4328 @@
+{
+ "generated_at": "2026-12-06T04:40:00.038Z",
+ "note": "ブランドの候補（まだ地図には使わない。2026-12-06 ユーザー指示「ブランドを増やせないか見てみて。マップへの追加判断はまだ」）。scripts/tiles/brand-candidates.ts の結果から作った。tier A＝地図の調査データで開発会社がほぼ1社（8棟以上・85%以上）、B＝4棟以上・70%以上、C＝ありふれた言葉なので使わない方がよい、K＝調査データに記録はないが知られているブランド（賃貸・店舗）。採用するものは data/curated/brands.json に移す",
+ "summary": {
+  "A": [
+   53,
+   1777
+  ],
+  "B": [
+   115,
+   1734
+  ],
+  "C": [
+   69,
+   4670
+  ],
+  "K": [
+   32,
+   21115
+  ]
+ },
+ "candidates": [
+  {
+   "tier": "B",
+   "head": "ファミール",
+   "company": "丸紅不動産販売",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 54/65棟",
+   "names": 356,
+   "buildings": 395,
+   "examples": [
+    "ファミール 泡瀬店",
+    "ファミール美都",
+    "ファミール藤山",
+    "ファミールふじ"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "カーサ",
+   "company": "中野組",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 15/17棟",
+   "names": 308,
+   "buildings": 328,
+   "examples": [
+    "カーサ識名",
+    "カーサ筥松",
+    "カーサMY1",
+    "カーサ原田"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ダイアパレス",
+   "company": "ダイア建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 205/216棟",
+   "names": 296,
+   "buildings": 303,
+   "examples": [
+    "ダイアパレス長崎ステーションプラザ",
+    "ダイアパレス大手門第2",
+    "ダイアパレス箱崎宮前",
+    "ダイアパレス新照院"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "コスモ",
+   "company": "リクルートコスモス",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 87/96棟",
+   "names": 247,
+   "buildings": 331,
+   "examples": [
+    "コスモ電材",
+    "コスモ",
+    "コスモ 箱崎 九大前",
+    "コスモ松島"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "コープ",
+   "company": "野村不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 45/46棟",
+   "names": 201,
+   "buildings": 375,
+   "examples": [
+    "コープ",
+    "コープりんせん",
+    "コープ ア クール",
+    "コープかごしま"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "エクセル",
+   "company": "近鉄不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 13/16棟",
+   "names": 189,
+   "buildings": 206,
+   "examples": [
+    "エクセル荒戸",
+    "エクセル筥松",
+    "エクセル和白",
+    "エクセル桜ヶ丘"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "クレール",
+   "company": "アサヒ都市開発",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/8棟",
+   "names": 170,
+   "buildings": 204,
+   "examples": [
+    "クレールa・箱崎",
+    "クレール新屋敷",
+    "クレール千葉",
+    "クレール谷口"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "エクセレント",
+   "company": "新日本建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 11/11棟",
+   "names": 135,
+   "buildings": 146,
+   "examples": [
+    "エクセレント仲大",
+    "エクセレント筥松",
+    "エクセレント藤野",
+    "エクセレント箱崎ビル"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "シャルム",
+   "company": "岩谷産業",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/8棟",
+   "names": 127,
+   "buildings": 143,
+   "examples": [
+    "シャルム甲突",
+    "シャルムＭＹ",
+    "シャルムＭ",
+    "シャルム"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "グランドール",
+   "company": "ニチメン",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/8棟",
+   "names": 117,
+   "buildings": 144,
+   "examples": [
+    "グランドールKONOMI",
+    "グランドール松島",
+    "グランドール廿日市弐番館",
+    "グランドール旭園"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "エトワール",
+   "company": "宝栄商事",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 105,
+   "buildings": 155,
+   "examples": [
+    "エトワール",
+    "エトワール穴生",
+    "エトワール辻町",
+    "エトワール北斗"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ヒルズ",
+   "company": "野村不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 10/10棟",
+   "names": 104,
+   "buildings": 108,
+   "examples": [
+    "ヒルズ・K",
+    "ヒルズ泉ヶ浦",
+    "ヒルズK２",
+    "ヒルズK3"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ベルメゾン",
+   "company": "三平地所",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 9/12棟",
+   "names": 93,
+   "buildings": 116,
+   "examples": [
+    "ベルメゾン",
+    "ベルメゾン木太東口",
+    "ベルメゾン旗塚",
+    "ベルメゾン仁川"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "セザール",
+   "company": "セザール",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 59/64棟",
+   "names": 93,
+   "buildings": 93,
+   "examples": [
+    "セザール園田",
+    "セザール和泉中央",
+    "セザール第二豊中",
+    "セザール美章園"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ハイネス",
+   "company": "ハイネス恒産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 10/10棟",
+   "names": 81,
+   "buildings": 86,
+   "examples": [
+    "ハイネス広和Ⅱ",
+    "ハイネス鴨原",
+    "ハイネス白峯",
+    "ハイネス国泰ビルマンション"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "パークハイツ",
+   "company": "日本ランディック",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 3/4棟",
+   "names": 74,
+   "buildings": 107,
+   "examples": [
+    "パークハイツ古田浜",
+    "パークハイツB棟",
+    "パークハイツA棟",
+    "パークハイツ茶園B棟"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "チサンマンション",
+   "company": "地産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 56/56棟",
+   "names": 72,
+   "buildings": 73,
+   "examples": [
+    "チサンマンション今宿",
+    "チサンマンション第2天神",
+    "チサンマンション第一博多",
+    "チサンマンション大分駅南"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "アルス",
+   "company": "東急不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 31/32棟",
+   "names": 72,
+   "buildings": 77,
+   "examples": [
+    "アルス神戸ハーバースクエア",
+    "アルス甲陽園",
+    "アルス西宮ガーデンコート",
+    "アルス甲子園五番町"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "エスペランサ",
+   "company": "京や不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/8棟",
+   "names": 64,
+   "buildings": 82,
+   "examples": [
+    "エスペランサ",
+    "エスペランサＭ松島",
+    "エスペランサ祇園原町",
+    "エスペランサ野崎"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "アメニティ",
+   "company": "イワクラゴールデンホーム",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/8棟",
+   "names": 62,
+   "buildings": 63,
+   "examples": [
+    "アメニティ丸善",
+    "アメニティきしゃば",
+    "アメニティ天保山",
+    "アメニティ 広場"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ロフティ",
+   "company": "富士不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/9棟",
+   "names": 62,
+   "buildings": 65,
+   "examples": [
+    "ロフティ箱崎公園通り",
+    "ロフティ箱崎",
+    "ロフティ箱崎201",
+    "ロフティ餅ケ浜シーサイド"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "パークヒルズ",
+   "company": "三井不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/9棟",
+   "names": 61,
+   "buildings": 68,
+   "examples": [
+    "パークヒルズ",
+    "パークヒルズ代々木",
+    "パークヒルズ陵西通",
+    "パークヒルズ陵南A"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ヨークベニマル",
+   "company": "ヨークベニマル",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 60,
+   "buildings": 193,
+   "examples": [
+    "ヨークベニマル",
+    "ヨークベニマル　佐野伊勢山町店",
+    "ヨークベニマル 大平町店",
+    "ヨークベニマル　鹿沼睦町店"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "サニーコート",
+   "company": "アートハウジング",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/9棟",
+   "names": 59,
+   "buildings": 92,
+   "examples": [
+    "サニーコート",
+    "サニーコート甲風園",
+    "サニーコート浜寺",
+    "サニーコート大鳥"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "グランコート",
+   "company": "大倉建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 36/40棟",
+   "names": 58,
+   "buildings": 65,
+   "examples": [
+    "グランコート",
+    "グランコート上之園",
+    "グランコートＹ",
+    "グランコート21"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "スカイコート",
+   "company": "スカイコート",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 20/20棟",
+   "names": 58,
+   "buildings": 70,
+   "examples": [
+    "スカイコート下郡",
+    "スカイコートあけの",
+    "スカイコート佐古",
+    "スカイコート桜の町"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "シャトレ",
+   "company": "愛松建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 57,
+   "buildings": 58,
+   "examples": [
+    "シャトレyou2",
+    "シャトレ宮里",
+    "シャトレ長田",
+    "シャトレ田名"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ネオハイツ",
+   "company": "大和ハウス工業",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 28/29棟",
+   "names": 57,
+   "buildings": 58,
+   "examples": [
+    "ネオハイツ明石・魚住",
+    "ネオハイツ本山西",
+    "ネオハイツ南昭和",
+    "ネオハイツ元町"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "アーバンライフ",
+   "company": "アーバンライフ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/6棟",
+   "names": 56,
+   "buildings": 63,
+   "examples": [
+    "アーバンライフ",
+    "アーバンライフ松島",
+    "アーバンライフ松田",
+    "アーバンライフ上之園"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "シャンボール",
+   "company": "大蔵屋",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 39/39棟",
+   "names": 52,
+   "buildings": 55,
+   "examples": [
+    "シャンボール石川",
+    "シャンボール高取",
+    "シャンボール大名",
+    "シャンボール練兵町"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "カルム",
+   "company": "丸紅不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 16/16棟",
+   "names": 52,
+   "buildings": 56,
+   "examples": [
+    "カルム箱崎",
+    "カルム白鷺",
+    "カルム須磨",
+    "カルム中山"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ステイツ",
+   "company": "野村不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 23/26棟",
+   "names": 51,
+   "buildings": 53,
+   "examples": [
+    "ステイツ六本松",
+    "ステイツ吉見園",
+    "ステイツ住吉川グレイスコート",
+    "ステイツ芦屋プライマリーコート"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "フローレンス",
+   "company": "章栄不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 11/12棟",
+   "names": 51,
+   "buildings": 61,
+   "examples": [
+    "フローレンス貝塚",
+    "フローレンス平之町",
+    "フローレンス林",
+    "フローレンス大手町グランドアーク"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ウィステリア",
+   "company": "フジ都市開発",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 3/4棟",
+   "names": 49,
+   "buildings": 76,
+   "examples": [
+    "ウィステリア貝塚",
+    "ウィステリア久保田",
+    "ウィステリア神戸駅前",
+    "ウィステリア仁川"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ハイマート",
+   "company": "浅沼興産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 12/13棟",
+   "names": 45,
+   "buildings": 47,
+   "examples": [
+    "ハイマート 松浦店",
+    "ハイマート富士",
+    "ハイマートⅠ",
+    "ハイマートⅡ"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "エンゼルハイム",
+   "company": "アゼル",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 45/46棟",
+   "names": 44,
+   "buildings": 48,
+   "examples": [
+    "エンゼルハイム寄宮",
+    "エンゼルハイム貝塚",
+    "エンゼルハイム五日市中央",
+    "エンゼルハイム"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "サンクレイドル",
+   "company": "アーネストワン",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 37/38棟",
+   "names": 42,
+   "buildings": 42,
+   "examples": [
+    "サンクレイドル西宮北口",
+    "サンクレイドル名古屋",
+    "サンクレイドル東若林",
+    "サンクレイドル河辺"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ノーブル",
+   "company": "多田建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 41,
+   "buildings": 43,
+   "examples": [
+    "ノーブル三ヶ森",
+    "ノーブル中仙道",
+    "ノーブル幸",
+    "ノーブル上野坂"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "サンメゾン",
+   "company": "サンヨーホームズ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 17/21棟",
+   "names": 41,
+   "buildings": 42,
+   "examples": [
+    "サンメゾン玉井",
+    "サンメゾンひきの",
+    "サンメゾン諏訪森",
+    "サンメゾン 玉川"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "パークハイム",
+   "company": "三井不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 9/9棟",
+   "names": 41,
+   "buildings": 45,
+   "examples": [
+    "パークハイム住吉本町",
+    "パークハイム甲東園",
+    "パークハイム甲子園口二見町",
+    "パークハイム豊中若葉通"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "グランドパレス",
+   "company": "第一交通産業",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 17/18棟",
+   "names": 39,
+   "buildings": 41,
+   "examples": [
+    "グランドパレス空港東Ⅲ",
+    "グランドパレス永犬丸の森",
+    "グランドパレス黒崎駅前ランドマークス",
+    "グランドパレス一枝　西棟"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "セレーノ",
+   "company": "セレーノ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 39,
+   "buildings": 48,
+   "examples": [
+    "セレーノ",
+    "セレーノ五色山",
+    "セレーノ門戸",
+    "セレーノ茜"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ポレスター",
+   "company": "マリモ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 40/41棟",
+   "names": 39,
+   "buildings": 39,
+   "examples": [
+    "ポレスター新山口",
+    "ポレスター橘通り",
+    "ポレスター西条ブルームコート",
+    "ポレスター外中原"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ロイヤルパレス",
+   "company": "セルコホーム",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 10/12棟",
+   "names": 38,
+   "buildings": 42,
+   "examples": [
+    "ロイヤルパレス松原",
+    "ロイヤルパレス吉見園",
+    "ロイヤルパレス",
+    "ロイヤルパレス峰"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ロジュマン",
+   "company": "ＭＩＤ都市開発",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/5棟",
+   "names": 38,
+   "buildings": 40,
+   "examples": [
+    "ロジュマンS",
+    "ロジュマン上甲子園ノースコート",
+    "ロジュマン甲子園口",
+    "ロジュマン箕面牧落"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ユニーブル",
+   "company": "ユニホー",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 31/31棟",
+   "names": 38,
+   "buildings": 38,
+   "examples": [
+    "ユニーブル花隈",
+    "ユニーブル岡町",
+    "ユニーブル三国",
+    "ユニーブル 新大阪"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ルピナス",
+   "company": "スルガコーポレーション",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/5棟",
+   "names": 37,
+   "buildings": 46,
+   "examples": [
+    "ルピナス薬局",
+    "ルピナス都島",
+    "ルピナス",
+    "ルピナスA棟"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "インペリアル",
+   "company": "東京興産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 13/15棟",
+   "names": 36,
+   "buildings": 37,
+   "examples": [
+    "インペリアル舞鶴",
+    "インペリアル新神戸",
+    "インペリアルRin",
+    "インペリアルちひろ"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "フォルム",
+   "company": "コスモスイニシア",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 9/12棟",
+   "names": 36,
+   "buildings": 43,
+   "examples": [
+    "フォルム九大前II",
+    "フォルム九大前",
+    "フォルムふない",
+    "フォルム西宮北口2"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "エバーグリーン",
+   "company": "共和宅建開発",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/8棟",
+   "names": 36,
+   "buildings": 48,
+   "examples": [
+    "エバーグリーン新下関",
+    "エバーグリーン松山 1号館",
+    "エバーグリーン松山 2号館",
+    "エバーグリーン大輪"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ロイヤルガーデン",
+   "company": "和田コーポレーション",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/9棟",
+   "names": 36,
+   "buildings": 39,
+   "examples": [
+    "ロイヤルガーデン道後樋又",
+    "ロイヤルガーデン丸亀駅前",
+    "ロイヤルガーデン城東第2",
+    "ロイヤルガーデン大手町"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "クリーンリバーフィネス",
+   "company": "クリーンリバー",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 17/17棟",
+   "names": 36,
+   "buildings": 37,
+   "examples": [
+    "クリーンリバーフィネス二十四軒",
+    "クリーンリバーフィネス桑園西",
+    "クリーンリバーフィネス桑園フロント",
+    "クリーンリバーフィネス近代美術館"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ヴィルヌーブ",
+   "company": "西洋環境開発",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 21/21棟",
+   "names": 35,
+   "buildings": 36,
+   "examples": [
+    "ヴィルヌーブ神戸五色山",
+    "ヴィルヌーブ豊中曽根東町",
+    "ヴィルヌーブ堺Ⅱ",
+    "ヴィルヌーブ堺"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "クレアホームズ",
+   "company": "セントラル総合開発",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 26/29棟",
+   "names": 34,
+   "buildings": 34,
+   "examples": [
+    "クレアホームズ赤迫ザ・タワー",
+    "クレアホームズ上之園",
+    "クレアホームズ松山ランドマークタワー",
+    "クレアホームズ升形 ザ・レジデンス"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "サンヴェール",
+   "company": "大和土地建物",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 16/16棟",
+   "names": 34,
+   "buildings": 36,
+   "examples": [
+    "サンヴェール海老園校",
+    "サンヴェール舞子2番館",
+    "サンヴェール舞子壱番館",
+    "サンヴェール神戸"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "アドバンス",
+   "company": "日成アドバンス",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 14/17棟",
+   "names": 33,
+   "buildings": 34,
+   "examples": [
+    "アドバンス箱崎",
+    "アドバンス箱崎宮前",
+    "アドバンス株式会社",
+    "アドバンス南林寺"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "アーバンシティ",
+   "company": "地建",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/8棟",
+   "names": 32,
+   "buildings": 32,
+   "examples": [
+    "アーバンシティ名駅北",
+    "アーバンシティ三好",
+    "アーバンシティ三島",
+    "アーバンシティ裾野"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ルミネ",
+   "company": "日栄興産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/6棟",
+   "names": 31,
+   "buildings": 31,
+   "examples": [
+    "ルミネ己斐",
+    "ルミネ秀暎",
+    "ルミネ ミワ2",
+    "ルミネ ミワ1"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "エルグランデ",
+   "company": "角文",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 11/12棟",
+   "names": 31,
+   "buildings": 32,
+   "examples": [
+    "エルグランデ モンド",
+    "エルグランデ 黄金",
+    "エルグランデ日高公園",
+    "エルグランデ寿公園"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ロワール",
+   "company": "リッチライフ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 31,
+   "buildings": 34,
+   "examples": [
+    "ロワール里中",
+    "ロワール歌島",
+    "ロワール",
+    "ロワール美章園"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "トーカンマンション",
+   "company": "地産トーカン",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 22/23棟",
+   "names": 30,
+   "buildings": 31,
+   "examples": [
+    "トーカンマンション長崎",
+    "トーカンマンション高見橋",
+    "トーカンマンション平之町",
+    "トーカンマンション22 中央町"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "パシフィック",
+   "company": "太平洋興発",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/6棟",
+   "names": 30,
+   "buildings": 30,
+   "examples": [
+    "パシフィック箱崎Ⅶ",
+    "パシフィック箱崎５",
+    "パシフィック神戸桜筋北館",
+    "パシフィック神戸桜筋南館"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ロイヤルシャトー",
+   "company": "大和ハウス工業",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 17/17棟",
+   "names": 30,
+   "buildings": 32,
+   "examples": [
+    "ロイヤルシャトー羽犬塚",
+    "ロイヤルシャトー２号館",
+    "ロイヤルシャトー",
+    "ロイヤルシャトー淡路"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "レインボー",
+   "company": "一光住宅",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 10/13棟",
+   "names": 29,
+   "buildings": 30,
+   "examples": [
+    "レインボー新屋敷",
+    "レインボー広峰",
+    "レインボー甲東",
+    "レインボー中津"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ガーデンハウス",
+   "company": "住友不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 3/4棟",
+   "names": 29,
+   "buildings": 35,
+   "examples": [
+    "ガーデンハウス壱番館",
+    "ガーデンハウス",
+    "ガーデンハウス明正B",
+    "ガーデンハウス明正A"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ライフ",
+   "company": "ライフコーポレーション",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/8棟",
+   "names": 29,
+   "buildings": 120,
+   "examples": [
+    "ライフ21",
+    "ライフ",
+    "ライフ春日野道店",
+    "ライフ高石"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "シャルマンフジ",
+   "company": "フジ住宅",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 12/12棟",
+   "names": 29,
+   "buildings": 29,
+   "examples": [
+    "シャルマンフジ園部",
+    "シャルマンフジ和歌山駅前グランピーク",
+    "シャルマンフジ二色の浜",
+    "シャルマンフジ久米田"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ストーク",
+   "company": "三和建物",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 29,
+   "buildings": 29,
+   "examples": [
+    "ストーク武庫之荘",
+    "ストーク蛍池",
+    "ストーク利倉",
+    "ストーク浜寺壱番館"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ローヤルシティ",
+   "company": "藤澤建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 15/16棟",
+   "names": 29,
+   "buildings": 29,
+   "examples": [
+    "ローヤルシティ東林間",
+    "ローヤルシティ鴻巣",
+    "ローヤルシティ鴨居三番館",
+    "ローヤルシティ鴨居壱番館"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "グローリアス",
+   "company": "アーバンホーム",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 19/19棟",
+   "names": 27,
+   "buildings": 27,
+   "examples": [
+    "グローリアス箱崎",
+    "グローリアス21",
+    "グローリアス北大阪",
+    "グローリアス金岡B"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ヴェルディ",
+   "company": "信和不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/9棟",
+   "names": 27,
+   "buildings": 27,
+   "examples": [
+    "ヴェルディ廿日市駅前",
+    "ヴェルディ楽々園ヴィアーレ",
+    "ヴェルディ楽々園クレール",
+    "ヴェルディ五日市中央イーストタワー"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "アーバンヒルズ",
+   "company": "扶桑レクセル",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/8棟",
+   "names": 26,
+   "buildings": 32,
+   "examples": [
+    "アーバンヒルズ凛",
+    "アーバンヒルズ",
+    "アーバンヒルズM",
+    "アーバンヒルズ一ッ木"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "サンデュエル",
+   "company": "サンシティ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 16/16棟",
+   "names": 26,
+   "buildings": 26,
+   "examples": [
+    "サンデュエル鶴岡駅前",
+    "サンデュエル鶴岡公園",
+    "サンデュエル新横町",
+    "サンデュエル中通"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "アトレ",
+   "company": "三交不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/9棟",
+   "names": 25,
+   "buildings": 25,
+   "examples": [
+    "アトレ",
+    "アトレ武庫",
+    "アトレ三休平野ビル",
+    "アトレ御堂筋"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "プレシス",
+   "company": "一建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 25/28棟",
+   "names": 25,
+   "buildings": 25,
+   "examples": [
+    "プレシス国立",
+    "プレシス秋津ステーションフロント",
+    "プレシス大宮ヴェルデ",
+    "プレシス大宮土呂サウステラス"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "シティライフ",
+   "company": "三立プレコン",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 10/11棟",
+   "names": 24,
+   "buildings": 25,
+   "examples": [
+    "シティライフ箱崎駅前",
+    "シティライフ箱崎",
+    "シティライフ松島",
+    "シティライフ箱崎20"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "シーアイマンション",
+   "company": "伊藤忠商事",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 16/19棟",
+   "names": 24,
+   "buildings": 24,
+   "examples": [
+    "シーアイマンション夙川広田",
+    "シーアイマンション豊中上野",
+    "シーアイマンション曽根",
+    "シーアイマンション西田辺"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "レーベンハイム",
+   "company": "タカラレーベン",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 15/15棟",
+   "names": 24,
+   "buildings": 27,
+   "examples": [
+    "レーベンハイム",
+    "レーベンハイム長野ザ・タワー",
+    "レーベンハイム入間プライムアヴェニュー",
+    "レーベンハイム武蔵藤沢シンフォニアの杜"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "メイツ",
+   "company": "名鉄不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 23/25棟",
+   "names": 23,
+   "buildings": 24,
+   "examples": [
+    "メイツ千里山",
+    "メイツ北野田",
+    "メイツ高槻",
+    "メイツひらお"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "グリーンタウン",
+   "company": "ニチモ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 9/9棟",
+   "names": 23,
+   "buildings": 27,
+   "examples": [
+    "グリーンタウン茨木2番館",
+    "グリーンタウン茨木1番館",
+    "グリーンタウン茨木8番館",
+    "グリーンタウン茨木5番館"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "パデシオン",
+   "company": "睦備建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 23/23棟",
+   "names": 23,
+   "buildings": 24,
+   "examples": [
+    "パデシオン京八幡",
+    "パデシオン丸太町",
+    "パデシオン六角堀川東",
+    "パデシオン京都駅前"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "エクセルシオール",
+   "company": "宮川建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 19/21棟",
+   "names": 23,
+   "buildings": 23,
+   "examples": [
+    "エクセルシオール滋賀",
+    "エクセルシオール文京南",
+    "エクセルシオール羽田",
+    "エクセルシオール佐原"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ヴェルビュ",
+   "company": "大和ハウス工業",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 20/20棟",
+   "names": 22,
+   "buildings": 22,
+   "examples": [
+    "ヴェルビュ",
+    "ヴェルビュ 天王寺",
+    "ヴェルビュ茨木春日丘",
+    "ヴェルビュあやめ池 A棟"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "メロディーハイム",
+   "company": "近藤産業",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/8棟",
+   "names": 22,
+   "buildings": 22,
+   "examples": [
+    "メロディーハイム三田公園四番館",
+    "メロディーハイム三田公園参番館",
+    "メロディーハイム三田公園（集会場）",
+    "メロディーハイム三田公園壱番館"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ルイシャトレ",
+   "company": "ニチモ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 22/22棟",
+   "names": 22,
+   "buildings": 24,
+   "examples": [
+    "ルイシャトレ三田",
+    "ルイシャトレ御幣島駅前",
+    "ルイシャトレ諏訪ノ森",
+    "ルイシャトレ豊中少路駅前"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ラピス",
+   "company": "札幌丸増",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 22,
+   "buildings": 24,
+   "examples": [
+    "ラピス プルミエール",
+    "ラピス天満橋",
+    "ラピス本町橋",
+    "ラピスあべの"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "クレッセント",
+   "company": "モリモト",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 16/18棟",
+   "names": 22,
+   "buildings": 23,
+   "examples": [
+    "クレッセント",
+    "クレッセント国立ディアナプレイス",
+    "クレッセント美しが丘レジデンス",
+    "クレッセント堀の内"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "リーガル",
+   "company": "創生",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/7棟",
+   "names": 21,
+   "buildings": 21,
+   "examples": [
+    "リーガル神戸中山手通り",
+    "リーガル神戸三宮",
+    "リーガル豊中北桜塚",
+    "リーガル堺2"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "メインステージ",
+   "company": "青山メインランド",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 14/17棟",
+   "names": 21,
+   "buildings": 21,
+   "examples": [
+    "メインステージ芦屋ワンブロック",
+    "メインステージ大阪ノースマーク",
+    "メインステージ",
+    "メインステージ立川"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "レクセルマンション",
+   "company": "扶桑レクセル",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 15/15棟",
+   "names": 21,
+   "buildings": 21,
+   "examples": [
+    "レクセルマンション河辺第２",
+    "レクセルマンション福生第2",
+    "レクセルマンション本厚木",
+    "レクセルマンション南大沢フォーレスト"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "グローリオ",
+   "company": "セコムホームライフ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 15/15棟",
+   "names": 21,
+   "buildings": 21,
+   "examples": [
+    "グローリオ花小金井",
+    "グローリオ田無",
+    "グローリオ杉並宮前",
+    "グローリオ与野本町"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "アーベイン",
+   "company": "リブラン",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 20,
+   "buildings": 20,
+   "examples": [
+    "アーベイン貝塚駅前32号棟",
+    "アーベイン ルネス大橋3号棟",
+    "アーベイン末広",
+    "アーベイン東別府"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ペルル",
+   "company": "日選開発",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 10/10棟",
+   "names": 20,
+   "buildings": 20,
+   "examples": [
+    "ペルル箱崎２",
+    "ペルル箱崎",
+    "ペルル海老園",
+    "ペルル中山南参番館"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "サンマンション",
+   "company": "三交不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/7棟",
+   "names": 20,
+   "buildings": 21,
+   "examples": [
+    "サンマンション",
+    "サンマンション東塚口",
+    "サンマンション アトレ豊中曽根",
+    "サンマンション江坂"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "グレーシア",
+   "company": "相鉄不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 13/18棟",
+   "names": 19,
+   "buildings": 22,
+   "examples": [
+    "グレーシア松島",
+    "グレーシア",
+    "グレーシア八景",
+    "グレーシア坪田"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "パストラルハイム",
+   "company": "清水建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 19,
+   "buildings": 20,
+   "examples": [
+    "パストラルハイムいづろ",
+    "パストラルハイム諏訪森",
+    "パストラルハイム豊中",
+    "パストラルハイムA"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "シティコーポ",
+   "company": "名古屋市住宅供給公社",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/8棟",
+   "names": 19,
+   "buildings": 20,
+   "examples": [
+    "シティコーポ泉",
+    "シティコーポ比治山",
+    "シティコーポ中崎",
+    "シティコーポ那亜"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ファミールハイツ",
+   "company": "丸紅不動産販売",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/5棟",
+   "names": 19,
+   "buildings": 24,
+   "examples": [
+    "ファミールハイツ浜寺",
+    "ファミールハイツ鳳サウスフォレストⅢ番館",
+    "ファミールハイツ鳳サウスフォレストⅠ番館",
+    "ファミールハイツ鳳サウスフォレストⅡ番館"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "マイキャッスル",
+   "company": "山田建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 19/23棟",
+   "names": 19,
+   "buildings": 19,
+   "examples": [
+    "マイキャッスル",
+    "マイキャッスル橋本",
+    "マイキャッスル日野",
+    "マイキャッスル吹上"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ラ・クラッセ",
+   "company": "日動",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 11/11棟",
+   "names": 19,
+   "buildings": 19,
+   "examples": [
+    "ラ・クラッセ麻生ステーションタワー",
+    "ラ・クラッセ札幌ステーションフロント2",
+    "ラ・クラッセ札幌デュアルコート",
+    "ラ・クラッセ 札幌大通 サウスシティ"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ロマネスク",
+   "company": "すまい",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 12/12棟",
+   "names": 18,
+   "buildings": 19,
+   "examples": [
+    "ロマネスク荒江",
+    "ロマネスクＬ六本松",
+    "ロマネスク赤坂",
+    "ロマネスク箱崎"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "リベール",
+   "company": "昭和住宅",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 12/14棟",
+   "names": 18,
+   "buildings": 19,
+   "examples": [
+    "リベール",
+    "リベール秋津",
+    "リベール北方ヴェルデコート",
+    "リベール土山弐番館"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ネバーランド",
+   "company": "日本エスコン",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 13/14棟",
+   "names": 18,
+   "buildings": 19,
+   "examples": [
+    "ネバーランド 西宮駅前",
+    "ネバーランド西宮",
+    "ネバーランド甲東園",
+    "ネバーランド箕面"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ユニライフ",
+   "company": "ユニチカ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 11/11棟",
+   "names": 18,
+   "buildings": 19,
+   "examples": [
+    "ユニライフ伊丹駅前",
+    "ユニライフ阪神杭瀬",
+    "ユニライフ羽衣",
+    "ユニライフ石橋"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "グラン・コート",
+   "company": "大倉建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/7棟",
+   "names": 18,
+   "buildings": 18,
+   "examples": [
+    "グラン・コート　泉大津Ⅱ",
+    "グラン・コート蛍池",
+    "グラン・コート千本一条",
+    "グラン・コート壬生川"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "リーベスト",
+   "company": "住友石炭鉱業",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 12/12棟",
+   "names": 18,
+   "buildings": 18,
+   "examples": [
+    "リーベスト浜寺昭和町",
+    "リーベストなかもず",
+    "リーベスト茨木南春日丘",
+    "リーベスト高槻"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "クレストフォルム",
+   "company": "ゴールドクレスト",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 18/18棟",
+   "names": 18,
+   "buildings": 19,
+   "examples": [
+    "クレストフォルム天満橋",
+    "クレストフォルム武蔵新城サウステラス",
+    "クレストフォルム武蔵新城サウスステージ",
+    "クレストフォルム武蔵新城"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "エクセレントシティ",
+   "company": "新日本建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 25/29棟",
+   "names": 18,
+   "buildings": 19,
+   "examples": [
+    "エクセレントシティ",
+    "エクセレントシティ聖蹟桜ヶ丘",
+    "エクセレントシティ青葉台IIザ・パーク",
+    "エクセレントシティ市が尾"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "アーバンパレス",
+   "company": "第一交通産業",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/10棟",
+   "names": 17,
+   "buildings": 22,
+   "examples": [
+    "アーバンパレス香椎照葉",
+    "アーバンパレス箱崎",
+    "アーバンパレス古賀ステーションアベニュー",
+    "アーバンパレス古賀ステーションプレミアム"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "チュリス",
+   "company": "住建不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/5棟",
+   "names": 17,
+   "buildings": 18,
+   "examples": [
+    "チュリス明野B",
+    "チュリス明野A",
+    "チュリス明野 管理棟",
+    "チュリス大町"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "アリオ",
+   "company": "イトーヨーカ堂",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/6棟",
+   "names": 17,
+   "buildings": 17,
+   "examples": [
+    "アリオ倉敷",
+    "アリオ倉敷第2駐車場",
+    "アリオ加古川",
+    "アリオ 1"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "アドリーム",
+   "company": "日本信販",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 10/10棟",
+   "names": 17,
+   "buildings": 17,
+   "examples": [
+    "アドリーム新金岡",
+    "アドリーム城東野江",
+    "アドリーム交野",
+    "アドリーム伏見"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ミオカステーロ",
+   "company": "山田建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 13/14棟",
+   "names": 17,
+   "buildings": 17,
+   "examples": [
+    "ミオカステーロ豊田",
+    "ミオカステーロ座間",
+    "ミオカステーロ京王稲田堤Ⅲ",
+    "ミオカステーロあざみ野Ⅱ"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ストークマンション",
+   "company": "三和建物",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 16,
+   "buildings": 17,
+   "examples": [
+    "ストークマンション鹿児島",
+    "ストークマンション おおすぎ",
+    "ストークマンション長堀",
+    "ストークマンション土佐堀"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "シャルマンコーポ",
+   "company": "東レエンジニアリング",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 9/10棟",
+   "names": 16,
+   "buildings": 18,
+   "examples": [
+    "シャルマンコーポ香炉園",
+    "シャルマンコーポ甲子園北",
+    "シャルマンコーポ千里丘",
+    "シャルマンコーポ椥の辻"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "パレドール",
+   "company": "日帝商事",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 3/4棟",
+   "names": 16,
+   "buildings": 18,
+   "examples": [
+    "パレドール東山",
+    "パレドール大和",
+    "パレドール",
+    "パレドール吉祥寺"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ハイホーム",
+   "company": "エルカクエイ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/9棟",
+   "names": 16,
+   "buildings": 16,
+   "examples": [
+    "ハイホーム福生",
+    "ハイホーム厚木",
+    "ハイホーム立川錦町",
+    "ハイホーム町田"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ノブレス",
+   "company": "ナイス",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/7棟",
+   "names": 16,
+   "buildings": 19,
+   "examples": [
+    "ノブレス相模大野",
+    "ノブレス川里",
+    "ノブレス新百合ヶ丘フォレストハウス(北街区)",
+    "ノブレス新百合ヶ丘フォレストハウス(南街区)"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "グリフィン",
+   "company": "陽光都市開発",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 9/9棟",
+   "names": 16,
+   "buildings": 16,
+   "examples": [
+    "グリフィン鷺沼",
+    "グリフィン新横浜 伍番館",
+    "グリフィン新横浜 参番館",
+    "グリフィン新横浜 六番館"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "アーバンビュー",
+   "company": "アーバンコーポレイション",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/7棟",
+   "names": 15,
+   "buildings": 15,
+   "examples": [
+    "アーバンビュー21",
+    "アーバンビュー",
+    "アーバンビュー海老園",
+    "アーバンビュー渚ガーデン／タワーヴィレッジ８番館"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "クレアシティ",
+   "company": "セントラル総合開発",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 10/10棟",
+   "names": 15,
+   "buildings": 15,
+   "examples": [
+    "クレアシティ鷺洲公園",
+    "クレアシティ東三国 弐番館",
+    "クレアシティ布施",
+    "クレアシティ武蔵関"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "セントヒルズ",
+   "company": "香陵商事",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 14,
+   "buildings": 14,
+   "examples": [
+    "セントヒルズ鹿児島",
+    "セントヒルズ大手町",
+    "セントヒルズ",
+    "セントヒルズ橋本"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "メイゾン",
+   "company": "山一不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/5棟",
+   "names": 14,
+   "buildings": 14,
+   "examples": [
+    "メイゾン北浜",
+    "メイゾン御池",
+    "メイゾン新狭山",
+    "メイゾンゆうAOKI"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "パークスクエア",
+   "company": "住友不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 14,
+   "buildings": 16,
+   "examples": [
+    "パークスクエアSHOWA",
+    "パークスクエア",
+    "パークスクエア 大今里",
+    "パークスクエア大地"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "レクセル",
+   "company": "扶桑レクセル",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 10/10棟",
+   "names": 14,
+   "buildings": 15,
+   "examples": [
+    "レクセル",
+    "レクセル浜松弁天島",
+    "レクセルさかき",
+    "レクセル羽村マークレジデンス"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ルネサンス",
+   "company": "新日本建物",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/6棟",
+   "names": 13,
+   "buildings": 16,
+   "examples": [
+    "ルネサンス佐世保",
+    "ルネサンス",
+    "ルネサンス小幡店",
+    "ルネサンス小田原城址公園"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "エイルマンション",
+   "company": "作州商事",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 13/13棟",
+   "names": 13,
+   "buildings": 14,
+   "examples": [
+    "エイルマンション",
+    "エイルマンション天神",
+    "エイルマンション千早駅前ロゼア",
+    "エイルマンション高麗町Ⅱ"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "フジグラン",
+   "company": "フジ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 13,
+   "buildings": 20,
+   "examples": [
+    "フジグラン宇部",
+    "フジグラン山口",
+    "フジグラン",
+    "フジグラン高陽"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "レックス",
+   "company": "兼松都市開発",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 3/4棟",
+   "names": 13,
+   "buildings": 14,
+   "examples": [
+    "レックス",
+    "レックス 豊新",
+    "レックス八尾山本",
+    "レックス新潟西"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "プランヴェール",
+   "company": "東京建物",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 13,
+   "buildings": 13,
+   "examples": [
+    "プランヴェール南春日丘",
+    "プランヴェール奈良新大宮",
+    "プランヴェール入間武蔵野",
+    "プランヴェール入間霞川"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "イーグルコート",
+   "company": "ダイマルヤ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 16/17棟",
+   "names": 13,
+   "buildings": 13,
+   "examples": [
+    "イーグルコート二条駅フロント",
+    "イーグルコート二条城北大手門前",
+    "イーグルコート 京都御所 梨木の杜",
+    "イーグルコート京都 御池創苑"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ブライトタウン",
+   "company": "遠州鉄道",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 15/15棟",
+   "names": 13,
+   "buildings": 13,
+   "examples": [
+    "ブライトタウン弁天島",
+    "ブライトタウン西山",
+    "ブライトタウン入野",
+    "ブライトタウン高塚駅前"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "グランシティ",
+   "company": "日本綜合地所",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 10/10棟",
+   "names": 13,
+   "buildings": 13,
+   "examples": [
+    "グランシティ本郷台",
+    "グランシティ浦和常盤",
+    "グランシティ戸田",
+    "グランシティ上池台"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "グランイーグル",
+   "company": "グランイーグル",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 10/12棟",
+   "names": 13,
+   "buildings": 14,
+   "examples": [
+    "グランイーグル元住吉",
+    "グランイーグル蒲田2",
+    "グランイーグル南大井",
+    "グランイーグル大森"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "グランピア",
+   "company": "大倉建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 12,
+   "buildings": 12,
+   "examples": [
+    "グランピア箱崎２",
+    "グランピア箱崎８",
+    "グランピア箱崎",
+    "グランピア箱崎５"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ネオステージ",
+   "company": "大和ハウス工業",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/8棟",
+   "names": 12,
+   "buildings": 14,
+   "examples": [
+    "ネオステージ西宮駅前",
+    "ネオステージ豊中桜の町",
+    "ネオステージけいはんな公園アネシス",
+    "ネオステージ植田"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ドルミ",
+   "company": "川商不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 3/4棟",
+   "names": 12,
+   "buildings": 12,
+   "examples": [
+    "ドルミ武庫川",
+    "ドルミ南豊中",
+    "ドルミ堂島",
+    "ドルミ鶴間"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "リバーガーデン",
+   "company": "リバー産業",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 9/10棟",
+   "names": 12,
+   "buildings": 12,
+   "examples": [
+    "リバーガーデンこのはな",
+    "リバーガーデン加島",
+    "リバーガーデン　ECOシティ　アリスの森",
+    "リバーガーデン福島木漏れ日の丘C,D,E,F棟"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "モアクレスト",
+   "company": "長谷工不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 12,
+   "buildings": 14,
+   "examples": [
+    "モアクレストいずみ",
+    "モアクレスト鳳",
+    "モアクレスト",
+    "モアクレスト友"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "グランフォルム",
+   "company": "リクルートコスモス",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/5棟",
+   "names": 12,
+   "buildings": 12,
+   "examples": [
+    "グランフォルム豊中岡町",
+    "グランフォルム豊中・桜塚",
+    "グランフォルム初芝",
+    "グランフォルム 西向日"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ロイヤルアーク",
+   "company": "栄泉不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 12,
+   "buildings": 14,
+   "examples": [
+    "ロイヤルアーク 千里中央 アーバンステージ",
+    "ロイヤルアーク千里藤白台",
+    "ロイヤルアーク花水都OSAKA",
+    "ロイヤルアーク長居公園"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "バンベール",
+   "company": "矢作地所",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 12/13棟",
+   "names": 12,
+   "buildings": 12,
+   "examples": [
+    "バンベール北花田",
+    "バンベール生駒",
+    "バンベール伏見",
+    "バンベール岐阜ザ・タワー"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "ロイヤルマンション",
+   "company": "丸美産業",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 10/10棟",
+   "names": 12,
+   "buildings": 13,
+   "examples": [
+    "ロイヤルマンション津岩田",
+    "ロイヤルマンション新栄ヴァリエ",
+    "ロイヤルマンション土原",
+    "ロイヤルマンション三河安城"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ルピアコート",
+   "company": "中央住宅",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 11/12棟",
+   "names": 12,
+   "buildings": 12,
+   "examples": [
+    "ルピアコート本川越ステーションビュー",
+    "ルピアコート西大宮ステーションビュー",
+    "ルピアコート大宮ルフーレ",
+    "ルピアコート大宮フィオーレ"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "クリーンリバー",
+   "company": "クリーンリバー",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/6棟",
+   "names": 12,
+   "buildings": 12,
+   "examples": [
+    "クリーンリバー本社",
+    "クリーンリバー新川",
+    "クリーンリバー桑園駅前",
+    "クリーンリバー円山北5条"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ライフピア",
+   "company": "中央住宅",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/7棟",
+   "names": 11,
+   "buildings": 11,
+   "examples": [
+    "ライフピア舞鶴",
+    "ライフピア市島",
+    "ライフピア小手指",
+    "ライフピア キャピタル"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "パラドール",
+   "company": "今井建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/7棟",
+   "names": 11,
+   "buildings": 11,
+   "examples": [
+    "パラドール三筋",
+    "パラドール廿日市佐方",
+    "パラドール五日市中央",
+    "パラドール弁天"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ファインフラッツ",
+   "company": "京阪電鉄不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 9/9棟",
+   "names": 11,
+   "buildings": 11,
+   "examples": [
+    "ファインフラッツ西宮",
+    "ファインフラッツ御幣島",
+    "ファインフラッツ豊中桜の町",
+    "ファインフラッツ豊中"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ルモン",
+   "company": "富士地所",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/6棟",
+   "names": 11,
+   "buildings": 11,
+   "examples": [
+    "ルモン上甲子園",
+    "ルモン五月",
+    "ルモン北桜塚",
+    "ルモン豊中曽根西"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ヴェリテ",
+   "company": "南海不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 11,
+   "buildings": 11,
+   "examples": [
+    "ヴェリテ鳳",
+    "ヴェリテ上野東",
+    "ヴェリテ津久野sora",
+    "ヴェリテ津久野act"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "ユーハウス",
+   "company": "内田橋住宅",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 16/16棟",
+   "names": 11,
+   "buildings": 13,
+   "examples": [
+    "ユーハウス",
+    "ユーハウス岩倉",
+    "ユーハウス名駅",
+    "ユーハウス第三松原"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ヴェラハイツ",
+   "company": "ヨートー開発",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/5棟",
+   "names": 11,
+   "buildings": 11,
+   "examples": [
+    "ヴェラハイツ城北",
+    "ヴェラハイツ関内",
+    "ヴェラハイツ新宿御苑",
+    "ヴェラハイツ恵比寿"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ワコー",
+   "company": "檜不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/7棟",
+   "names": 10,
+   "buildings": 11,
+   "examples": [
+    "ワコー",
+    "ワコー レジデンス",
+    "ワコー滋賀工場",
+    "ワコー食品工業"
+   ]
+  },
+  {
+   "tier": "C",
+   "head": "サンハウス",
+   "company": "新東昭開発",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 10,
+   "buildings": 23,
+   "examples": [
+    "サンハウス",
+    "サンハウス岩倉駅",
+    "サンハウス春日井駅",
+    "サンハウス西山"
+   ]
+  },
+  {
+   "tier": "A",
+   "head": "グランアッシュ",
+   "company": "ホームズ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 9/9棟",
+   "names": 10,
+   "buildings": 10,
+   "examples": [
+    "グランアッシュ神戸ウエスト",
+    "グランアッシュ豊中ゼスタ",
+    "グランアッシュ千里山西",
+    "グランアッシュ天王寺真田山"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ジークレフ",
+   "company": "神鋼不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/6棟",
+   "names": 10,
+   "buildings": 10,
+   "examples": [
+    "ジークレフ新神戸タワー",
+    "ジークレフ神戸元町",
+    "ジークレフ御影山手緑静館",
+    "ジークレフ御影山手緑楓館"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "アリスト",
+   "company": "日本レイト",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/7棟",
+   "names": 10,
+   "buildings": 10,
+   "examples": [
+    "アリスト和歌山三番丁",
+    "アリスト和歌山城",
+    "アリスト北昭和",
+    "アリスト豊中清風荘"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "MIMARU",
+   "company": "コスモスイニシア",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/5棟",
+   "names": 10,
+   "buildings": 11,
+   "examples": [
+    "MIMARU SUITES 京都四条",
+    "MIMARU京都 新町三条ANNEX",
+    "MIMARU京都 西洞院高辻",
+    "MIMARU APARTMENT HOTEL"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "マートルコート",
+   "company": "荒井商店",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 10,
+   "buildings": 10,
+   "examples": [
+    "マートルコート南林間",
+    "マートルコート東中野グラン",
+    "マートルコート下落合",
+    "マートルコート新宿ガーデンハウス"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "アデニウム",
+   "company": "ジョイント・コーポレーション",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/7棟",
+   "names": 10,
+   "buildings": 10,
+   "examples": [
+    "アデニウム大和桜ヶ丘",
+    "アデニウムたまプラーザ",
+    "アデニウム吉祥寺",
+    "アデニウム和光"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "クルーザーバレー",
+   "company": "フナコシヤ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/5棟",
+   "names": 10,
+   "buildings": 10,
+   "examples": [
+    "クルーザーバレー八橋弐番館",
+    "クルーザーバレー 新川橋",
+    "クルーザーバレー八橋",
+    "クルーザーバレー楢山登町"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "グランファーレ",
+   "company": "日本グランデ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/6棟",
+   "names": 10,
+   "buildings": 10,
+   "examples": [
+    "グランファーレ琴似ステーションサイド ブリーズ",
+    "グランファーレ桑園レジェンドスクエア",
+    "グランファーレ 円山公園南",
+    "グランファーレ北24条ステーションサイド"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "サンリヤン",
+   "company": "西日本鉄道",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 9,
+   "buildings": 9,
+   "examples": [
+    "サンリヤン箱崎九大前",
+    "サンリヤン箱崎九大前ステーションレジデンス",
+    "サンリヤン箱崎宮前2番館",
+    "サンリヤン箱崎宮前1番館"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "アンピール",
+   "company": "新栄住宅",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/8棟",
+   "names": 9,
+   "buildings": 9,
+   "examples": [
+    "アンピール県庁駅前",
+    "アンピール箱崎東",
+    "アンピール箱崎東Ⅱ",
+    "アンピール松島"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "グランドヒルズ",
+   "company": "住友不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/5棟",
+   "names": 9,
+   "buildings": 12,
+   "examples": [
+    "グランドヒルズ",
+    "グランドヒルズ防府",
+    "グランドヒルズ岡崎神宮道",
+    "グランドヒルズ一番館"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ウェリス",
+   "company": "ＮＴＴ都市開発",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/8棟",
+   "names": 9,
+   "buildings": 13,
+   "examples": [
+    "ウェリス南持田風香館",
+    "ウェリス南持田緑彩苑",
+    "ウェリス西宮北口 高木レジデンス",
+    "ウェリス豊中曽根"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "モンテベルデ",
+   "company": "宏和興産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/5棟",
+   "names": 9,
+   "buildings": 9,
+   "examples": [
+    "モンテベルデ北六甲",
+    "モンテベルデ西宮北口",
+    "モンテベルデ豊中",
+    "モンテベルデ千里丘"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "パビリオン",
+   "company": "矢作地所",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 9,
+   "buildings": 9,
+   "examples": [
+    "パビリオン甲子園口Ⅰ",
+    "パビリオンかちがわ",
+    "パビリオンながしのA棟",
+    "パビリオンながしのB棟"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "セントポリア",
+   "company": "トーメン不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 9,
+   "buildings": 9,
+   "examples": [
+    "セントポリア豊中壱番館",
+    "セントポリア豊中弐番館",
+    "セントポリア豊中ファインアベニュー",
+    "セントポリア豊中"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ネオコーポ",
+   "company": "環境開発",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/6棟",
+   "names": 9,
+   "buildings": 9,
+   "examples": [
+    "ネオコーポ曽根",
+    "ネオコーポ茨木",
+    "ネオコーポ鶴橋",
+    "ネオコーポ桃谷"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ベラジオ",
+   "company": "日本ホールディングス",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/10棟",
+   "names": 9,
+   "buildings": 9,
+   "examples": [
+    "ベラジオ",
+    "ベラジオ三国駅前",
+    "ベラジオ智恵光院",
+    "ベラジオ三条朱雀"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "トーカン",
+   "company": "地産トーカン",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/6棟",
+   "names": 9,
+   "buildings": 9,
+   "examples": [
+    "トーカン東淀川キャステール",
+    "トーカン淀本町マンション",
+    "トーカン山手",
+    "トーカン落合ビル"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "プレール",
+   "company": "エム・シー・コーポレーション",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/5棟",
+   "names": 9,
+   "buildings": 10,
+   "examples": [
+    "プレール",
+    "プレール藤沢善行",
+    "プレール荻窪",
+    "プレール新宿落合"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "エクセルグランデ",
+   "company": "角文",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/6棟",
+   "names": 9,
+   "buildings": 9,
+   "examples": [
+    "エクセルグランデ逢妻駅北",
+    "エクセルグランデ刈谷銀座タワー",
+    "エクセルグランデ泉田宮下",
+    "エクセルグランデ泉田"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ファーストクラス",
+   "company": "一休商事",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 9,
+   "buildings": 9,
+   "examples": [
+    "ファーストクラス大学前",
+    "ファーストクラス牡丹山",
+    "ファーストクラス厚木",
+    "ファーストクラス海老名第3"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "アーデル",
+   "company": "フォーユー",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/8棟",
+   "names": 9,
+   "buildings": 9,
+   "examples": [
+    "アーデル天神尾",
+    "アーデル国立",
+    "アーデル朝霞台",
+    "アーデルさいたま新都心"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ホーユウパレス",
+   "company": "朋友建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/7棟",
+   "names": 9,
+   "buildings": 9,
+   "examples": [
+    "ホーユウパレス新潟亀田",
+    "ホーユウパレス淵野辺",
+    "ホーユウパレス笹下",
+    "ホーユウパレス 六浦"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "コンシェリア",
+   "company": "クレアスライフ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 9,
+   "buildings": 9,
+   "examples": [
+    "コンシェリア中落合",
+    "コンシェリア西新宿タワーズウェスト",
+    "コンシェリア馬込TERRACE",
+    "コンシェリア大塚 HILLS SQUARE"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "アールヴェール",
+   "company": "東京建物",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/5棟",
+   "names": 8,
+   "buildings": 8,
+   "examples": [
+    "アールヴェール箱崎",
+    "アールヴェール夙川",
+    "アールヴェール緑地公園",
+    "アールヴェール河原町二条"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ロワイヤル",
+   "company": "アカシカハウス",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/6棟",
+   "names": 8,
+   "buildings": 8,
+   "examples": [
+    "ロワイヤル辻井",
+    "ロワイヤル SENBA",
+    "ロワイヤル綿町",
+    "ロワイヤル元塩町"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "グランステイツ",
+   "company": "野村不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/7棟",
+   "names": 8,
+   "buildings": 8,
+   "examples": [
+    "グランステイツ甲子園口",
+    "グランステイツ豊中本町寿楽荘",
+    "グランステイツ北桜塚",
+    "グランステイツかしわ台"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "エスポア",
+   "company": "地上社",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 17/17棟",
+   "names": 8,
+   "buildings": 10,
+   "examples": [
+    "エスポア カーサ",
+    "エスポア",
+    "エスポア八田",
+    "エスポア金山"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "サンマンションアトレ",
+   "company": "三交不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 19/19棟",
+   "names": 8,
+   "buildings": 8,
+   "examples": [
+    "サンマンションアトレ豊中南",
+    "サンマンションアトレ千里山アルクレール",
+    "サンマンションアトレ新金岡アクシーレ",
+    "サンマンションアトレ津新町"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ファミリアーレ",
+   "company": "宝交通",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 15/15棟",
+   "names": 8,
+   "buildings": 8,
+   "examples": [
+    "ファミリアーレ",
+    "ファミリアーレ 八田駅前",
+    "ファミリアーレ 名駅ミッドウエスト",
+    "ファミリアーレ白川公園"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "モラーダ",
+   "company": "扇矢ハウジング",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/5棟",
+   "names": 8,
+   "buildings": 8,
+   "examples": [
+    "モラーダ藤本",
+    "モラーダ墨染",
+    "モラーダ",
+    "モラーダ厚木プレステージ"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ロアール",
+   "company": "真和エンタープライズ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/8棟",
+   "names": 8,
+   "buildings": 8,
+   "examples": [
+    "ロアール川上",
+    "ロアール社南",
+    "ロアール濱町桜橋粋人",
+    "ロアール渋谷松濤"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "モアグレース",
+   "company": "エムジーホーム",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 23/23棟",
+   "names": 8,
+   "buildings": 9,
+   "examples": [
+    "モアグレース一宮駅前",
+    "モアグレース本町",
+    "モアグレース刈谷市駅前",
+    "モアグレース刈谷広小路"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ロータリーパレス",
+   "company": "総和地所",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/5棟",
+   "names": 8,
+   "buildings": 8,
+   "examples": [
+    "ロータリーパレス前橋本町",
+    "ロータリーパレス国府津",
+    "ロータリーパレス河辺壱番館",
+    "ロータリーパレス河辺弐番館"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "パレステージ",
+   "company": "日神不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/8棟",
+   "names": 8,
+   "buildings": 8,
+   "examples": [
+    "パレステージ町田イースト",
+    "パレステージ深見",
+    "パレステージ本川越",
+    "パレステージ朝霞本町"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ナイスシティアリーナ",
+   "company": "ナイス",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/6棟",
+   "names": 8,
+   "buildings": 8,
+   "examples": [
+    "ナイスシティアリーナ武蔵小杉 ATRY COURT",
+    "ナイスシティアリーナ武蔵小杉 BRIGHT COURT",
+    "ナイスシティアリーナ戸越公園",
+    "ナイスシティアリーナ西公園通り"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ホテルニューオータニ",
+   "company": "ホテルニューオータニ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 3/4棟",
+   "names": 7,
+   "buildings": 7,
+   "examples": [
+    "ホテルニューオータニ佐賀",
+    "ホテルニューオータニ博多",
+    "ホテルニューオータニ",
+    "ホテルニューオータニ長岡"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "グランドムール",
+   "company": "大倉建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 13/13棟",
+   "names": 7,
+   "buildings": 8,
+   "examples": [
+    "グランドムール姪浜南",
+    "グランドムール徳山",
+    "グランドムール曽根西",
+    "グランドムール茨木"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ファインレジデンス",
+   "company": "京阪電鉄不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 7,
+   "buildings": 7,
+   "examples": [
+    "ファインレジデンスB",
+    "ファインレジデンスA",
+    "ファインレジデンス新長田",
+    "ファインレジデンス都島"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "トップ",
+   "company": "杉山商事",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/5棟",
+   "names": 7,
+   "buildings": 9,
+   "examples": [
+    "トップ",
+    "トップ下赤塚3",
+    "トップ　奥沢店",
+    "トップ池袋ビル"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ヴェルドール",
+   "company": "大洋ホーム",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/7棟",
+   "names": 7,
+   "buildings": 7,
+   "examples": [
+    "ヴェルドール北平野",
+    "ヴェルドール兵庫",
+    "ヴェルドール堺ノースサイドシティ",
+    "ヴェルドール深井"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "アスヴェル",
+   "company": "日本ヴェルテック",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/8棟",
+   "names": 7,
+   "buildings": 7,
+   "examples": [
+    "アスヴェル神戸駅前",
+    "アスヴェル神戸元町",
+    "アスヴェル神戸元町2",
+    "アスヴェルみなと元町オーシャンフロント"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "アンビエント",
+   "company": "サムティ開発",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 7,
+   "buildings": 7,
+   "examples": [
+    "アンビエントみなと元町",
+    "アンビエント豊中春日",
+    "アンビエント緑地公園",
+    "アンビエント桃山台"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ダイナシティ",
+   "company": "ダイナシティ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 9/9棟",
+   "names": 7,
+   "buildings": 7,
+   "examples": [
+    "ダイナシティ住吉川",
+    "ダイナシティ梅田",
+    "ダイナシティ新中野",
+    "ダイナシティ赤羽"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "プラネスーペリア",
+   "company": "大林新星和不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 3/4棟",
+   "names": 7,
+   "buildings": 7,
+   "examples": [
+    "プラネスーペリア宝塚",
+    "プラネスーペリア豊中グランデ",
+    "プラネスーペリア豊中",
+    "プラネスーペリア豊中本町"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ネオグランデ",
+   "company": "大和ハウス工業",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/6棟",
+   "names": 7,
+   "buildings": 7,
+   "examples": [
+    "ネオグランデ豊中南桜塚",
+    "ネオグランデ津久野",
+    "ネオグランデ大宮北",
+    "ネオグランデ広瀬川"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "レジュールアッシュ",
+   "company": "ホームズ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/7棟",
+   "names": 7,
+   "buildings": 7,
+   "examples": [
+    "レジュールアッシュ梅田イースト",
+    "レジュールアッシュ桜ノ宮リバーテラス",
+    "レジュールアッシュ桜ノ宮リバーコート",
+    "レジュールアッシュ桜ノ宮エクシード"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "リコット",
+   "company": "フジケン",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/6棟",
+   "names": 7,
+   "buildings": 7,
+   "examples": [
+    "リコット三河安城本町",
+    "リコット三河安城",
+    "リコット三河安城南町",
+    "リコット新安城駅前"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ヤオコー",
+   "company": "ヤオコー",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 7,
+   "buildings": 54,
+   "examples": [
+    "ヤオコー安中店",
+    "ヤオコー",
+    "ヤオコー デリカ生鮮センター",
+    "ヤオコー鶴ヶ島店"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "クオス",
+   "company": "ビッグヴァン",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 11/11棟",
+   "names": 7,
+   "buildings": 7,
+   "examples": [
+    "クオス小田原本町",
+    "クオス小田原Ⅲ",
+    "クオス湘南台2 レジデンシャルタワー",
+    "クオス藤沢善行"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ヒューマンスクエア",
+   "company": "ヒューマンランド",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/6棟",
+   "names": 7,
+   "buildings": 8,
+   "examples": [
+    "ヒューマンスクエア南大沢",
+    "ヒューマンスクエア鷺沼東",
+    "ヒューマンスクエア武蔵浦和ツイン",
+    "ヒューマンスクエア武蔵浦和トレア"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "グリーンキャピタル",
+   "company": "力建",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/6棟",
+   "names": 7,
+   "buildings": 7,
+   "examples": [
+    "グリーンキャピタル立川",
+    "グリーンキャピタル大和",
+    "グリーンキャピタル第二笹塚",
+    "グリーンキャピタル 上池台"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "アドグランデ",
+   "company": "東新住販",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/6棟",
+   "names": 7,
+   "buildings": 7,
+   "examples": [
+    "アドグランデ所沢イースト",
+    "アドグランデ三鷹イーストレジデンス",
+    "アドグランデ横浜港南台",
+    "アドグランデ大宮宮原"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ナイスグランソレイユ",
+   "company": "ナイス",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 7,
+   "buildings": 7,
+   "examples": [
+    "ナイスグランソレイユ東陽町",
+    "ナイスグランソレイユ北仙台",
+    "ナイスグランソレイユ台原",
+    "ナイスグランソレイユ長町南"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "モントーレ",
+   "company": "西武ハウス",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 6,
+   "buildings": 6,
+   "examples": [
+    "モントーレ室見ステーションスクエア",
+    "モントーレ大名ガーデン",
+    "モントーレ香椎浜サーフタワーウエストウイング",
+    "モントーレ香椎浜サーフタワーセンターコート"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "コアマンション",
+   "company": "ユニカ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/7棟",
+   "names": 6,
+   "buildings": 6,
+   "examples": [
+    "コアマンションけやき通りプレジオ",
+    "コアマンション箱崎駅前",
+    "コアマンション南福岡 ネクステージ",
+    "コアマンション ネクステージ堀江町"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ZOOM",
+   "company": "トーシンパートナーズ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/9棟",
+   "names": 6,
+   "buildings": 6,
+   "examples": [
+    "ZOOM 太宰府店",
+    "ZOOM横浜",
+    "ZOOM都庁前",
+    "ＺＯＯＭ目黒不動前"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ホームセンターコーナン",
+   "company": "コーナン商事",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/8棟",
+   "names": 6,
+   "buildings": 8,
+   "examples": [
+    "ホームセンターコーナン 須崎店 資材館",
+    "ホームセンターコーナン 須崎店",
+    "ホームセンターコーナン",
+    "ホームセンターコーナン灘大石川店"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ウィズ",
+   "company": "フージャースコーポレーション",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 3/4棟",
+   "names": 6,
+   "buildings": 7,
+   "examples": [
+    "ウィズ甲子園口",
+    "ウィズ玉置",
+    "ウィズ大宮",
+    "ウィズ大宮二番館"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ラシュレ",
+   "company": "スナダプロパティ",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 6,
+   "buildings": 6,
+   "examples": [
+    "ラシュレ 二ノ坪",
+    "ラシュレ新大阪",
+    "ラシュレ北浜",
+    "ラシュレ小西"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "セレナハイム",
+   "company": "大和産業",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/8棟",
+   "names": 6,
+   "buildings": 6,
+   "examples": [
+    "セレナハイム服部南",
+    "セレナハイム 大宮公園寿能町",
+    "セレナハイム常盤公園",
+    "セレナハイム東浦和"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "プレイズ",
+   "company": "三交不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/8棟",
+   "names": 6,
+   "buildings": 6,
+   "examples": [
+    "プレイズ阿倍野元町",
+    "プレイズ新金岡",
+    "プレイズ白子駅前",
+    "プレイズ名古屋丸の内"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ルシエル",
+   "company": "千代田土地",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 6,
+   "buildings": 7,
+   "examples": [
+    "ルシエル向日町駅前",
+    "ルシエル西ノ京二条",
+    "ルシエル",
+    "ルシエル湯島"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "アステール",
+   "company": "近藤不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 6,
+   "buildings": 8,
+   "examples": [
+    "アステール",
+    "アステール鶴瀬",
+    "アステール白金",
+    "アステールA"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ゼルクシティ",
+   "company": "野村不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 6/6棟",
+   "names": 6,
+   "buildings": 6,
+   "examples": [
+    "ゼルクシティ安城SC棟",
+    "ゼルクシティ安城SB棟",
+    "ゼルクシティ安城SA棟",
+    "ゼルクシティ安城NB棟"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ゼファー",
+   "company": "ゼファー",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/8棟",
+   "names": 6,
+   "buildings": 6,
+   "examples": [
+    "ゼファー新町アーバンコート",
+    "ゼファー北鴻巣オレンジステージ",
+    "ゼファー木崎",
+    "ゼファー武蔵浦和ブレッシング"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ホーユウコンフォルト",
+   "company": "朋友建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/8棟",
+   "names": 6,
+   "buildings": 6,
+   "examples": [
+    "ホーユウコンフォルト東青梅",
+    "ホーユウコンフォルト白楽Ａ館",
+    "ホーユウコンフォルト川崎",
+    "ホーユウコンフォルト隅田公園"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "オハナ",
+   "company": "野村不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 8/8棟",
+   "names": 6,
+   "buildings": 6,
+   "examples": [
+    "オハナ玉川上水ガーデニア",
+    "オハナ新所沢",
+    "オハナ北上尾",
+    "オハナ蕨錦町"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "キャナルシティ",
+   "company": "福岡地所",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 5,
+   "buildings": 5,
+   "examples": [
+    "キャナルシティ博多ビジネスセンタービル",
+    "キャナルシティ博多ノースビル",
+    "キャナルシティ博多グランドハイアット福岡",
+    "キャナルシティ博多ウオーク"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "カサーレ",
+   "company": "アートプランニング",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 5,
+   "buildings": 5,
+   "examples": [
+    "カサーレ三ケ森",
+    "カサーレ和泉中央",
+    "カサーレ梅田プレミア",
+    "カサーレ上新庄ガーデンプレミアム"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "エルグレース",
+   "company": "関電不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 3/4棟",
+   "names": 5,
+   "buildings": 5,
+   "examples": [
+    "エルグレース須磨妙法寺川公園パークサイドコート",
+    "エルグレース豊中",
+    "エルグレース",
+    "エルグレース新金岡ローレルコート"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "エーベル",
+   "company": "神崎建設工業",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 5,
+   "buildings": 5,
+   "examples": [
+    "エーベル塚口",
+    "エーベル　立花",
+    "エーベル",
+    "エーベル潮江"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "リシェ",
+   "company": "マツヤハウジング",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 5,
+   "buildings": 5,
+   "examples": [
+    "リシェ",
+    "リシェ駒場東大前",
+    "リシェ大井スカイビュー",
+    "リシェ大井"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "リーデンススクエア",
+   "company": "藤和不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 5,
+   "buildings": 5,
+   "examples": [
+    "リーデンススクエア豊中大黒町 グリーンアベニュー",
+    "リーデンススクエア枚方くにみ坂",
+    "リーデンススクエア多摩鶴巻",
+    "リーデンススクエアさいたま新都心クイントファース"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "キャッスルハイツ",
+   "company": "濃尾産業",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 3/4棟",
+   "names": 5,
+   "buildings": 6,
+   "examples": [
+    "キャッスルハイツ",
+    "キャッスルハイツ刈谷井ヶ谷",
+    "キャッスルハイツ安城堀内公園",
+    "キャッスルハイツ2"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ディアステージ",
+   "company": "大和システム",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/5棟",
+   "names": 5,
+   "buildings": 5,
+   "examples": [
+    "ディアステージ深井水賀池公園",
+    "ディアステージ茨木東中条",
+    "ディアステージ桃山大手筋",
+    "ディアステージ七里"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ファインシティ",
+   "company": "京阪電鉄不動産",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 5,
+   "buildings": 7,
+   "examples": [
+    "ファインシティ千里津雲台",
+    "ファインシティ札幌琴似",
+    "ファインシティ札幌 ザ・タワー大通公園",
+    "ファインシティ札幌創成イースト"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ヴェルディーク",
+   "company": "オンズコンフィアンス",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 5,
+   "buildings": 5,
+   "examples": [
+    "ヴェルディーク一社亀の井",
+    "ヴェルディーク所沢",
+    "ヴェルディーク ガーデン",
+    "ヴェルディーク横濱西谷"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "レゾンシティ",
+   "company": "フジケン",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 4/4棟",
+   "names": 5,
+   "buildings": 5,
+   "examples": [
+    "レゾンシティ刈谷銀座",
+    "レゾンシティ三河安城ザ・レジデンス",
+    "レゾンシティ安城桜町",
+    "レゾンシティ安城"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "アイディーコート",
+   "company": "一建設",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 5/7棟",
+   "names": 5,
+   "buildings": 6,
+   "examples": [
+    "アイディーコート東青梅",
+    "アイディーコート府中グリーンウインド",
+    "アイディーコート東大宮",
+    "アイディーコート我孫子"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "クリオ",
+   "company": "明和地所",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 90/90棟",
+   "names": 5,
+   "buildings": 5,
+   "examples": [
+    "クリオさがみ野十番館",
+    "クリオかしわ台",
+    "クリオかしわ台壱番館",
+    "クリオ​上永谷​伍​番館"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "リブゼ",
+   "company": "東洋ホーム",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 9/9棟",
+   "names": 5,
+   "buildings": 5,
+   "examples": [
+    "リブゼ​横浜​プリズム​コート",
+    "リブゼ横浜ステーションシティ",
+    "リブゼ横浜ベイスクエア",
+    "リブゼ横浜 平沼モール"
+   ]
+  },
+  {
+   "tier": "B",
+   "head": "ピアース",
+   "company": "モリモト",
+   "role": "developer",
+   "category": "分譲マンション（推定）",
+   "evidence": "開発会社の記録 7/8棟",
+   "names": 5,
+   "buildings": 5,
+   "examples": [
+    "ピアース渋谷West",
+    "ピアース中目黒ローレルアイ",
+    "ピアース恵比寿",
+    "ピアース大森山王"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "レオパレス",
+   "company": "レオパレス21",
+   "role": "operator",
+   "category": "賃貸アパート",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 708,
+   "buildings": 778,
+   "examples": [
+    "レオパレス又吉",
+    "レオパレス21 ルビナス",
+    "レオパレス北谷Ⅱ",
+    "レオパレス21 うりずん"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "シャーメゾン",
+   "company": "積水ハウス不動産グループ",
+   "role": "operator",
+   "category": "賃貸住宅",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 481,
+   "buildings": 511,
+   "examples": [
+    "シャーメゾン筥崎",
+    "シャーメゾン上代",
+    "シャーメゾン",
+    "シャーメゾン宮原Ｂ"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "セジュール",
+   "company": "大和ハウス工業",
+   "role": "developer",
+   "category": "賃貸住宅",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 373,
+   "buildings": 405,
+   "examples": [
+    "セジュールFUJINO",
+    "セジュール奥田",
+    "セジュールFUJI A",
+    "セジュールFUJI B"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "フジパレス",
+   "company": "フジ住宅",
+   "role": "operator",
+   "category": "賃貸アパート",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 192,
+   "buildings": 193,
+   "examples": [
+    "フジパレス須磨鷹取1番館",
+    "フジパレス須磨鷹取2番館",
+    "フジパレス須磨鷹取3番館",
+    "フジパレス城北Ⅴ番館"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "ベレオ",
+   "company": "大東建託",
+   "role": "operator",
+   "category": "賃貸住宅",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 18,
+   "buildings": 18,
+   "examples": [
+    "ベレオ北桜塚",
+    "ベレオ北浦和",
+    "ベレオ南浦和",
+    "ベレオ"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "ヘーベルメゾン",
+   "company": "旭化成ホームズ",
+   "role": "developer",
+   "category": "賃貸住宅",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 14,
+   "buildings": 15,
+   "examples": [
+    "ヘーベルメゾンまるはし",
+    "ヘーベルメゾン松並町",
+    "ヘーベルメゾン甲子園二見町",
+    "ヘーベルメゾン ウィステリア"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "セブンイレブン",
+   "company": "セブン-イレブン・ジャパン",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 223,
+   "buildings": 443,
+   "examples": [
+    "セブンイレブン漢那店",
+    "セブンイレブン",
+    "セブンイレブン長崎小浦町店",
+    "セブンイレブン長崎末石町店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "セブン",
+   "company": "セブン-イレブン・ジャパン",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 208,
+   "buildings": 5253,
+   "examples": [
+    "セブン-イレブン",
+    "セブン",
+    "セブン-イレブン 天草本渡広瀬店",
+    "セブン−イレブン 佐賀城内2丁目店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "ファミリーマート",
+   "company": "ファミリーマート",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 323,
+   "buildings": 3757,
+   "examples": [
+    "ファミリーマート",
+    "ファミリーマート宮古工業高校前店",
+    "ファミリーマート小禄バイパス店",
+    "ファミリーマート豊見城警察署前店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "ローソン",
+   "company": "ローソン",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 332,
+   "buildings": 3565,
+   "examples": [
+    "ローソン那覇高良店",
+    "ローソン",
+    "ローソン沖縄水産高校前店",
+    "ローソン浦添牧港店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "ミニストップ",
+   "company": "ミニストップ",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 49,
+   "buildings": 469,
+   "examples": [
+    "ミニストップ",
+    "ミニストップ　大川向島店",
+    "ミニストップ 新宮下府店",
+    "ミニストップ 須恵植木店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "セイコーマート",
+   "company": "セコマ",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 70,
+   "buildings": 472,
+   "examples": [
+    "セイコーマート",
+    "セイコーマート 大成店",
+    "セイコーマート むらい八千代店",
+    "セイコーマート熊石店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "デイリーヤマザキ",
+   "company": "山崎製パン",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 24,
+   "buildings": 222,
+   "examples": [
+    "デイリーヤマザキ",
+    "デイリーヤマザキ 長崎城山町店",
+    "デイリーヤマザキ 大村インター店",
+    "デイリーヤマザキ 福岡箱崎店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "マクドナルド",
+   "company": "日本マクドナルド",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 54,
+   "buildings": 650,
+   "examples": [
+    "マクドナルド",
+    "マクドナルド 和白店",
+    "マクドナルド 松崎店",
+    "マクドナルド ３号線新宮店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "ウエルシア",
+   "company": "ウエルシア薬局",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 62,
+   "buildings": 463,
+   "examples": [
+    "ウエルシア福岡和白東店",
+    "ウエルシア薬局",
+    "ウエルシア洲本宇原店",
+    "ウエルシア明石大久保"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "ツルハドラッグ",
+   "company": "ツルハ",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 60,
+   "buildings": 449,
+   "examples": [
+    "ツルハドラッグ",
+    "ツルハドラッグ須崎東店",
+    "ツルハドラッグ 芦屋浜シーサイド店",
+    "ツルハドラッグ大津石山店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "マツモトキヨシ",
+   "company": "マツモトキヨシ",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 22,
+   "buildings": 210,
+   "examples": [
+    "マツモトキヨシ",
+    "マツモトキヨシまきみなと店",
+    "マツモトキヨシ厳原店",
+    "マツモトキヨシ 塩原店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "ダイソー",
+   "company": "大創産業",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 59,
+   "buildings": 424,
+   "examples": [
+    "ダイソー",
+    "ダイソー壱岐柳田店",
+    "ザ・ダイソー 佐賀兵庫南店",
+    "ダイソー　大川店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "ヤオコー",
+   "company": "ヤオコー",
+   "role": "operator",
+   "category": "商業施設",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 7,
+   "buildings": 54,
+   "examples": [
+    "ヤオコー安中店",
+    "ヤオコー",
+    "ヤオコー デリカ生鮮センター",
+    "ヤオコー鶴ヶ島店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "ヨークベニマル",
+   "company": "ヨークベニマル",
+   "role": "operator",
+   "category": "商業施設",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 60,
+   "buildings": 193,
+   "examples": [
+    "ヨークベニマル",
+    "ヨークベニマル　佐野伊勢山町店",
+    "ヨークベニマル 大平町店",
+    "ヨークベニマル　鹿沼睦町店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "マックスバリュ",
+   "company": "イオン（マックスバリュ各社）",
+   "role": "operator",
+   "category": "商業施設",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 51,
+   "buildings": 303,
+   "examples": [
+    "マックスバリュ",
+    "マックスバリュ伊祖店",
+    "マックスバリュ高原店",
+    "マックスバリュ武雄店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "アリオ",
+   "company": "イトーヨーカ堂",
+   "role": "operator",
+   "category": "商業施設",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 17,
+   "buildings": 17,
+   "examples": [
+    "アリオ倉敷",
+    "アリオ倉敷第2駐車場",
+    "アリオ加古川",
+    "アリオ 1"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "フジグラン",
+   "company": "フジ",
+   "role": "operator",
+   "category": "商業施設",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 13,
+   "buildings": 20,
+   "examples": [
+    "フジグラン宇部",
+    "フジグラン山口",
+    "フジグラン",
+    "フジグラン高陽"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "ケーズデンキ",
+   "company": "ケーズホールディングス",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 44,
+   "buildings": 280,
+   "examples": [
+    "ケーズデンキ",
+    "ケーズデンキ久留米店",
+    "ケーズデンキ菊陽店",
+    "ケーズデンキ　松山問屋町店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "ニトリ",
+   "company": "ニトリ",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 24,
+   "buildings": 189,
+   "examples": [
+    "ニトリ沖縄配送センター",
+    "ニトリ",
+    "ニトリ 太宰府店",
+    "ニトリ ホームロジスティクス 九州DC"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "ユニクロ",
+   "company": "ユニクロ",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 19,
+   "buildings": 178,
+   "examples": [
+    "ユニクロ",
+    "ユニクロ　唐津店",
+    "ユニクロ 福岡新宮店",
+    "ユニクロ 太宰府店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "コメリ",
+   "company": "コメリ",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 45,
+   "buildings": 249,
+   "examples": [
+    "コメリ",
+    "コメリ武雄店",
+    "コメリPRO",
+    "コメリ湯前店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "ワークマン",
+   "company": "ワークマン",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 26,
+   "buildings": 213,
+   "examples": [
+    "ワークマン",
+    "ワークマン松山インター店",
+    "ワークマン 観音寺店",
+    "ワークマン 有田店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "ガスト",
+   "company": "すかいらーくホールディングス",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 35,
+   "buildings": 348,
+   "examples": [
+    "ガスト",
+    "ガスト 太宰府南店",
+    "ガスト 下関武久店",
+    "ガスト 山口小郡店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "コメダ",
+   "company": "コメダ",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 29,
+   "buildings": 226,
+   "examples": [
+    "コメダ珈琲店",
+    "コメダ珈琲店新宮店",
+    "コメダ珈琲店福岡東那珂店",
+    "コメダ珈琲店 ゆめタウン筑紫野店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "スシロー",
+   "company": "あきんどスシロー",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 21,
+   "buildings": 200,
+   "examples": [
+    "スシロー",
+    "スシロー 唐津和多田店",
+    "スシロー　福岡箱崎店",
+    "スシロー大牟田店"
+   ]
+  },
+  {
+   "tier": "K",
+   "head": "ドコモショップ",
+   "company": "NTTドコモ（代理店運営）",
+   "role": "operator",
+   "category": "店舗",
+   "evidence": "知られているブランド（調査データの記録なし・7割程度の確度）",
+   "names": 63,
+   "buildings": 348,
+   "examples": [
+    "ドコモショップ",
+    "ドコモショップ 名瀬店",
+    "ドコモショップ 松浦店",
+    "ドコモショップ西海店"
+   ]
+  }
+ ]
+}
