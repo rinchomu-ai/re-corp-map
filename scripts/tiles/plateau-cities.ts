@@ -100,7 +100,17 @@ for (const code of order) {
       const res = p.resources.find((r) => /citygml/i.test(r.name) && /\.zip$/i.test(r.url));
       if (!res) continue;
       console.log(`${code} ${p.title}：${res.url}`);
-      execFileSync("curl", ["-s", "-L", "-m", "5400", "--retry", "3", "-o", zip, res.url]);
+      // 静岡県の都市などは zip が 8GB 以上あり、90分で切れて最初からやり直しになっていた（2026-12-06）。
+      // 途中から続けて（-C -）、切れたら最大8回まで続きを取る
+      for (let i = 0; ; i++) {
+        try {
+          execFileSync("curl", ["-s", "-L", "-C", "-", "-m", "5400", "-o", zip, res.url]);
+          break;
+        } catch (e) {
+          if (i >= 7) throw e;
+          console.log(`  …ダウンロードが切れたので続きを取る（${i + 1}回目）`);
+        }
+      }
       const out = tsx(["scripts/tiles/plateau-citygml.ts", zip, nd]);
       // 最後の結果は console.log のオブジェクト（「{ '建物': 123, ... }」のように、名前が ' で囲まれる）
       const b = Number(/'?建物'?: (\d+)/.exec(out.slice(out.lastIndexOf("{")))?.[1] ?? 0);
