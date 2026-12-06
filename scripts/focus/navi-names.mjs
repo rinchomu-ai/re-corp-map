@@ -64,15 +64,20 @@ for (const pref of PREFS) {
 const list = [...items.values()].filter((it) => /\d+[-－ー−‐]\d+|\d+番地?\d*|\d+号/.test(it.addr.normalize("NFKC")));
 const pts = [];
 const keep = [];
-for (const it of list) {
-  const js = await get(`https://msearch.gsi.go.jp/address-search/AddressSearch?q=${encodeURIComponent(it.addr)}`, 150);
-  let g;
-  try {
-    g = JSON.parse(js)?.[0];
-  } catch {}
-  if (!g) continue;
-  pts.push(g.geometry.coordinates);
-  keep.push(it);
+// 3件ずつ並べて調べる（1件ずつだと10万件で丸1日かかったため。2026-12-07）
+for (let i = 0; i < list.length; i += 3) {
+  const part = list.slice(i, i + 3);
+  const res = await Promise.all(part.map((it) => get(`https://msearch.gsi.go.jp/address-search/AddressSearch?q=${encodeURIComponent(it.addr)}`, 250)));
+  part.forEach((it, k) => {
+    let g;
+    try {
+      g = JSON.parse(res[k])?.[0];
+    } catch {}
+    if (!g) return;
+    pts.push(g.geometry.coordinates);
+    keep.push(it);
+  });
+  if (i % 6000 === 0) console.log(" 住所", i, "/", list.length);
 }
 console.log("物件", items.size, "号までの住所", list.length, "座標", keep.length);
 const ptsFile = join(WORK, "pts.json"), outFile = join(WORK, "at.json");
