@@ -92,7 +92,7 @@ for (const code of order) {
   if (n >= limit) break;
   n++;
   const t0 = Date.now();
-  const zip = join(WORK, `${code}.zip`), nd = join(WORK, `${code}.ndjson`);
+  const zip = join(WORK, `${code}.zip`), bd = join(WORK, `${code}.bldg`), nd = join(WORK, `${code}.ndjson`);
   let keepZip = false;
   try {
     let got: { dataset: string; title: string; year: number; buildings: number } | null = null;
@@ -105,22 +105,17 @@ for (const code of order) {
       // 静岡県の都市などは zip が 8GB 以上あり、90分で切れて最初からやり直しになっていた（2026-12-06）。
       // 途中から続けて（-C -）、切れたら続きを取る。熱海市は 15GB あり、90分の時間切れ8回でも足りなかった（2026-12-06）ので、
       // 時間では切らず、5分間ほぼ止まったときだけ切って続きを取る（最大30回）
-      for (let i = 0; ; i++) {
-        try {
-          execFileSync("curl", ["-s", "-S", "-L", "-C", "-", "--speed-time", "300", "--speed-limit", "20000", "-o", zip, res.url], { stdio: ["ignore", "ignore", "pipe"] });
-          break;
-        } catch (e) {
-          if (i >= 29) {
-            keepZip = true; // 取れたところまでは残し、次に流したとき続きから取る
-            throw e;
-          }
-          console.log(`  …ダウンロードが切れたので続きを取る（${i + 1}回目）`);
-          // ネットが切れている間（名前が引けない等）は curl がすぐ失敗し、30回を一瞬で使い切っていた（2026-12-06：静岡市 6.9GB などが全部やり直し）。
-          // 1分待ってから続ける
-          Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 60_000);
-        }
+      // さらに 2026-12-06：静岡市 114GB・浜松市 269GB と丸ごとでは丸1日以上・ディスクにも入らないとわかり、
+      // zip の目録を読んで建物ファイル（udx/bldg/*.gml）だけを Range で取るやり方に変えた（静岡市は建物 833 個・1分足らず）。
+      // 切れたら取れたファイルは残し（keepZip）、次に流したとき続きから取る
+      try {
+        tsx(["scripts/tiles/plateau-zip-bldg.ts", res.url, bd]);
+      } catch (e) {
+        keepZip = true;
+        throw e;
       }
-      const out = tsx(["scripts/tiles/plateau-citygml.ts", zip, nd]);
+      const out = tsx(["scripts/tiles/plateau-citygml.ts", bd, nd]);
+      rmSync(bd, { recursive: true, force: true });
       // 最後の結果は console.log のオブジェクト（「{ '建物': 123, ... }」のように、名前が ' で囲まれる）
       const b = Number(/'?建物'?: (\d+)/.exec(out.slice(out.lastIndexOf("{")))?.[1] ?? 0);
       rmSync(zip, { force: true });
@@ -141,7 +136,8 @@ for (const code of order) {
     done[code] = { error: String((e as Error).message ?? e).slice(0, 300), at: new Date().toISOString() };
     console.log(`  × ${code}: ${done[code] && "error" in done[code] ? done[code].error : ""}`);
   } finally {
-    if (!keepZip) rmSync(zip, { force: true });
+    if (!keepZip) rmSync(bd, { recursive: true, force: true });
+    rmSync(zip, { force: true });
     rmSync(nd, { force: true });
     save(code);
   }

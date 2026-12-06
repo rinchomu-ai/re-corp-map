@@ -11,7 +11,9 @@
  * 出力: 1行1棟 {"id","h","rings":[[[経度,緯度],...]]}（scripts/tiles/plateau-heights.ts --area=<都市> が読む）
  */
 import { execFileSync } from "node:child_process";
-import { createWriteStream } from "node:fs";
+import { createWriteStream, readdirSync, readFileSync, statSync } from "node:fs";
+import { join } from "node:path";
+import { gunzipSync } from "node:zlib";
 
 const [zip, out] = process.argv.slice(2);
 if (!zip || !out) {
@@ -19,11 +21,15 @@ if (!zip || !out) {
   process.exit(1);
 }
 
-const files = execFileSync("unzip", ["-Z1", zip], { maxBuffer: 1 << 28 })
-  .toString("utf8")
-  .split("\n")
-  .map((s) => s.trim())
-  .filter((s) => /(^|\/)udx\/bldg\/[^/]+\.gml$/.test(s));
+// zip の代わりに、scripts/tiles/plateau-zip-bldg.ts で建物ファイルだけ取ったフォルダ（*.gml.gz）も読める（2026-12-06）
+const isDir = statSync(zip).isDirectory();
+const files = isDir
+  ? readdirSync(zip).filter((f) => f.endsWith(".gml.gz")).sort()
+  : execFileSync("unzip", ["-Z1", zip], { maxBuffer: 1 << 28 })
+      .toString("utf8")
+      .split("\n")
+      .map((s) => s.trim())
+      .filter((s) => /(^|\/)udx\/bldg\/[^/]+\.gml$/.test(s));
 console.log(`建物のファイル ${files.length} 個`);
 
 type Ring = [number, number][];
@@ -64,7 +70,7 @@ const ws = createWriteStream(out);
 let n = 0, noH = 0, noShape = 0;
 const t0 = Date.now();
 for (const [fi, f] of files.entries()) {
-  const xml = execFileSync("unzip", ["-p", zip, f], { maxBuffer: 1 << 30 }).toString("utf8");
+  const xml = (isDir ? gunzipSync(readFileSync(join(zip, f))) : execFileSync("unzip", ["-p", zip, f], { maxBuffer: 1 << 30 })).toString("utf8");
   // 1棟ずつ（cityObjectMember の中身）
   for (const m of xml.split(/<core:cityObjectMember>/).slice(1)) {
     const body = m.split(/<\/core:cityObjectMember>/)[0];
