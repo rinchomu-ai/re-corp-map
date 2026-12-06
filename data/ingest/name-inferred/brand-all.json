@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:58:53.416Z",
+ "generated_at": "2026-12-06T13:37:16.476Z",
  "note": "建物名のブランドから推定した開発・事業主（scripts/tiles/brand-all.ts）。すべて未確認",
  "buildings": [
   {
@@ -387335,6 +387335,28 @@
    ]
   },
   {
+   "title": "ディアナガーデン恵比寿",
+   "url": "https://tokyorent.jp/selection/brand/",
+   "wikidata_item": null,
+   "lng": 139.71681,
+   "lat": 35.646956,
+   "located_by": "建物名",
+   "osm_cid": "way/217919741",
+   "osm_name": "ディアナガーデン恵比寿",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "モリモト",
+     "company_id": "name:モリモト",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ディアナガーデン」から推定（モリモト・未確認）"
+   ]
+  },
+  {
    "title": "朝日生命恵比寿ビル",
    "url": "",
    "wikidata_item": null,
@@ -387552,6 +387574,28 @@
    ],
    "review_flags": [
     "建物名のブランド「オープンレジデンシア」から推定（オープンハウス・ディベロップメント・未確認）"
+   ]
+  },
+  {
+   "title": "グランドヒルズエビス",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.70531,
+   "lat": 35.645748,
+   "located_by": "建物名",
+   "osm_cid": "way/1329234559",
+   "osm_name": "グランドヒルズエビス",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "住友不動産",
+     "company_id": "name:住友不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の頭の「グランドヒルズ」から推定（地図の分譲会社のデータで、名前が「グランドヒルズ」で始まる建物の9/10棟が住友不動産・未確認）"
    ]
   },
   {
@@ -530200,6 +530244,28 @@
    ],
    "review_flags": [
     "建物名のブランド「シティハウス」から推定（住友不動産・未確認）"
+   ]
+  },
+  {
+   "title": "カスタリア円山表参道",
+   "url": "https://tokyorent.jp/selection/brand/",
+   "wikidata_item": null,
+   "lng": 141.324925,
+   "lat": 43.058297,
+   "located_by": "建物名",
+   "osm_cid": "way/339478413",
+   "osm_name": "カスタリア円山表参道",
+   "relations": [
+    {
+     "role": "owner",
+     "label": "所有",
+     "company": "大和ハウスリート投資法人",
+     "company_id": "name:大和ハウスリート投資法人",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「カスタリア」から推定（大和ハウスリート投資法人・未確認）"
    ]
   },
   {

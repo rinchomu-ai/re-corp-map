@@ -4019,6 +4019,39 @@
    "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:LOGIWITH|ロジウィズ)(?![A-Za-z])",
    "flags": "i",
    "note": "ほかの AI の判定（2026-12-06）：条件付き。未確認"
+  },
+  {
+   "id": "tr-castalia",
+   "name": "カスタリア",
+   "category": "賃貸マンション",
+   "company": "大和ハウスリート投資法人",
+   "role": "owner",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:カスタリア|castalia)",
+   "flags": "i",
+   "inside": "カスタリア",
+   "source": "https://tokyorent.jp/selection/brand/",
+   "note": "TOKYO RENT のブランド特集から（2026-12-06 追加・未確認）"
+  },
+  {
+   "id": "tr-parkwans",
+   "name": "ザ・パークワンズ",
+   "category": "分譲マンション",
+   "company": "三菱地所レジデンス",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:パークワンズ|park ?wans)",
+   "flags": "i",
+   "source": "https://tokyorent.jp/selection/brand/",
+   "note": "TOKYO RENT のブランド特集（ザ・パークハウス）から（2026-12-06 追加・未確認）"
+  },
+  {
+   "id": "tr-dianagarden",
+   "name": "ディアナガーデン",
+   "category": "分譲マンション",
+   "company": "モリモト",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ディアナガーデン",
+   "source": "https://tokyorent.jp/selection/brand/",
+   "note": "TOKYO RENT のブランド特集（ディアナ/ピアース）から（2026-12-06 追加・未確認）"
   }
  ]
 }
