@@ -5,7 +5,7 @@
  */
 import type { HintIndexBuilding, HintsDictFile, HintsIndexFile } from "../domain/hints";
 
-const NEAR_DEG = 0.6; // この範囲（約60km四方）の地域を最初にまとめて読む
+const NEAR_DEG = 0.3; // この範囲（約30km四方。0.25度の地域で3×3ほど）を最初にまとめて読んで反映する。広いと東京のような大きい地域ばかりで反映が遅れる
 
 function regionCenter(key: string): [number, number] | null {
   const m = /^(-?\d+)_(-?\d+)$/.exec(key);
