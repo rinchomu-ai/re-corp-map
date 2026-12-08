@@ -67,10 +67,13 @@ export function buildHintIndex(file: HintsFile | null): HintIndex {
   const realEstate = new Set(file.company_real_estate ?? []);
   // 書き方違い・支店などの同じ会社は、最初に出た会社の番号と、まとめた名前にそろえる（2026-11-30）
   const repByKey = new Map<string, { wd: string; name: string }>();
+  // 会社名の正規化は重い（正規表現が何本も走る）ので、同じ書き方は1回だけ計算する。約35万件の関係で約82,000通り（2026-12-08）
+  const keyOf = new Map<string, string>();
   for (const [cid, b] of Object.entries(file.buildings)) {
     byCid.set(cid, b);
     for (const i of b.items) {
-      const k = companyKey(i.company);
+      let k = keyOf.get(i.company);
+      if (k === undefined) keyOf.set(i.company, (k = companyKey(i.company)));
       let rep = repByKey.get(k);
       if (!rep) repByKey.set(k, (rep = { wd: i.company_wikidata, name: canonicalCompany(i.company) }));
       i.company_wikidata = rep.wd;

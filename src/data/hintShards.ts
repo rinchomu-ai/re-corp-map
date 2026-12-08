@@ -63,9 +63,9 @@ export async function loadHintShards(base: string, center: () => [number, number
   };
   window.addEventListener("rcm:view", onView);
   try {
-    // 反映は大きい処理（色・ピンの作り直し）なので、①今いる場所の周り ②残りを大きな塊で2回、の計3〜4回にとどめる
+    // 反映は大きい処理（全件の索引・色・ピンの作り直し）なので、①今いる場所の周り（動かしたら新しい場所の周り）②全部読み終わったとき、にとどめる
     // 動かして新しい場所の周りが読み終わったときも、1回だけ反映する
-    let nextBulk = 0.4;
+    let nextBulk = 2; // 途中の大きな反映はしない（反映のたびに全件の索引を作り直すため、約2秒止まる）。今いる場所の周りと、最後だけ
     let nearFlushed = false;
     const queue = () => keys.filter((k) => !done.has(k) && !inflight.has(k)).sort((a, b) => dist(a, cur) - dist(b, cur));
     let lastNearKey = "";
