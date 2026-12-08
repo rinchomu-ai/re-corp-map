@@ -459,6 +459,30 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
   console.log({ withheld_relations: dropped, withheld_urls_on_kept: stripped });
 }
 
+// 「指定管理者：○○」は会社名の前置きを外す。法人の種類だけ（「公益財団法人指定管理者」）や施設名＋指定管理者のように会社名が読めないものは、関係から外す（2026-12-09 利用者指示。全部の役割が対象）
+{
+  let fixed = 0, dropped = 0;
+  for (const h of Object.values(hints)) {
+    const items = h.items as { key: string; role: string; company: string; company_wikidata: string; flags: string[] }[];
+    h.items = items.filter((it) => {
+      if (!it.company.includes("指定管理者")) return true;
+      const m = /^指定管理者[\s　:：]*(.+)$/.exec(it.company.normalize("NFKC").trim());
+      const name = m?.[1]?.trim();
+      if (name && !/^(グループ|\d)/.test(name) && !name.includes("指定管理者")) {
+        it.flags.unshift(`原文：${it.company}`);
+        it.company = name;
+        it.company_wikidata = `research:${name}`;
+        it.key = `${it.role}|${it.company_wikidata}`;
+        fixed++;
+        return true;
+      }
+      dropped++;
+      return false;
+    }) as never;
+  }
+  console.log({ shitei_fixed: fixed, shitei_dropped: dropped });
+}
+
 // 共同企業体（JV）は構成会社ごとに1行にし、JV であることを注記する（2026-12-08 利用者指示）。構成会社が読み取れないものはそのまま
 {
   const norm = (n: string) => n.normalize("NFKC").replace(/株式会社|有限会社|\(株\)|\(有\)|\s/g, "");
