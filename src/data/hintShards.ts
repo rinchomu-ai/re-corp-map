@@ -1,0 +1,99 @@
+/**
+ * 会社の索引（hints/index.json は約25MB）を丸ごと読むと、通信の遅い環境で十数秒かかる。
+ * 地域（0.25度格子）ごとに分けた hints/ix/ を、見ている場所の周りから先に読み、残りは裏で読む。
+ * 地図を動かしたら（rcm:view）、新しい場所に近い順に読み直す。
+ */
+import type { HintIndexBuilding, HintsDictFile, HintsIndexFile } from "../domain/hints";
+
+const NEAR_DEG = 0.6; // この範囲（約60km四方）の地域を最初にまとめて読む
+
+function regionCenter(key: string): [number, number] | null {
+  const m = /^(-?\d+)_(-?\d+)$/.exec(key);
+  return m ? [(+m[2] + 0.5) / 4, (+m[1] + 0.5) / 4] : null; // [lng, lat]
+}
+
+/** 分割された索引を読む。使えない（古い配信・失敗）ときは false を返し、呼び出し側が index.json に切り替える */
+export async function loadHintShards(base: string, center: () => [number, number], onData: (ix: HintsIndexFile) => void): Promise<boolean> {
+  let dict: HintsDictFile | null = null;
+  try {
+    const r = await fetch(`${base}data/hints/ix/dict.json`, { priority: "low" } as RequestInit);
+    dict = r.ok ? ((await r.json()) as HintsDictFile | null) : null;
+  } catch {
+    return false;
+  }
+  if (!dict?.regions || !dict.companies) return false;
+  const d = dict;
+  const keys = Object.keys(d.regions);
+  const total = keys.length;
+  const buildings: Record<string, HintIndexBuilding> = {};
+  const done = new Set<string>();
+  const inflight = new Set<string>();
+  const dist = (k: string, c: [number, number]) => {
+    const p = regionCenter(k);
+    return p ? Math.max(Math.abs(p[0] - c[0]), Math.abs(p[1] - c[1])) : 1e9; // 位置不明（x）は最後
+  };
+  let cur = center();
+  let flushedAt = 0; // 最後に反映したときの読み込み済み数
+  let failed = 0;
+  const flush = () => {
+    flushedAt = done.size;
+    const { regions: _r, ...rest } = d;
+    void _r;
+    onData({ ...rest, buildings: { ...buildings } });
+  };
+  const nearPending = () => keys.some((k) => !done.has(k) && dist(k, cur) <= NEAR_DEG);
+  const load = async (k: string) => {
+    inflight.add(k);
+    try {
+      const r = await fetch(`${base}data/hints/ix/${k}.json`, { priority: "low" } as RequestInit);
+      if (!r.ok) throw new Error(String(r.status));
+      const j = (await r.json()) as { buildings: Record<string, HintIndexBuilding> };
+      Object.assign(buildings, j.buildings);
+      done.add(k);
+    } catch {
+      failed++;
+      done.add(k); // 1回失敗した地域は諦める（足りない分は index.json に頼らない。再読み込みで直る）
+    } finally {
+      inflight.delete(k);
+    }
+  };
+  const onView = (e: Event) => {
+    const dt = (e as CustomEvent<{ lng: number; lat: number }>).detail;
+    if (dt) cur = [dt.lng, dt.lat];
+  };
+  window.addEventListener("rcm:view", onView);
+  try {
+    // 反映は大きい処理（色・ピンの作り直し）なので、①今いる場所の周り ②残りを大きな塊で2回、の計3〜4回にとどめる
+    // 動かして新しい場所の周りが読み終わったときも、1回だけ反映する
+    let nextBulk = 0.4;
+    let nearFlushed = false;
+    const queue = () => keys.filter((k) => !done.has(k) && !inflight.has(k)).sort((a, b) => dist(a, cur) - dist(b, cur));
+    let lastNearKey = "";
+    const step = async (): Promise<void> => {
+      for (;;) {
+        const q = queue();
+        if (!q.length) return;
+        const k = q[0];
+        await load(k);
+        const nearKey = `${Math.round(cur[0] * 4)}_${Math.round(cur[1] * 4)}`;
+        if (nearKey !== lastNearKey) {
+          lastNearKey = nearKey;
+          nearFlushed = false;
+        }
+        if (!nearFlushed && !nearPending() && done.size > flushedAt) {
+          nearFlushed = true;
+          flush();
+        } else if (done.size / total >= nextBulk && done.size > flushedAt) {
+          nextBulk = nextBulk < 0.8 ? 0.8 : 2;
+          flush();
+        }
+      }
+    };
+    await Promise.all(Array.from({ length: 6 }, () => step()));
+    if (done.size > flushedAt) flush();
+    if (failed === total) return false;
+    return true;
+  } finally {
+    window.removeEventListener("rcm:view", onView);
+  }
+}

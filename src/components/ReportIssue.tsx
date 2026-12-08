@@ -424,7 +424,7 @@ export function ReportIssue({
   const setPick = (id: string, patch: Partial<Pick>) => setPicked((x) => ({ ...x, [id]: { ...x[id], ...patch } }));
 
   const addKinds: [string, string][] = [
-    ...(!completionYear ? ([["completion_year", "竣工年"]] as [string, string][]) : []),
+    // 竣工年は上の一覧の「竣工年」で直せるので、ここには出さない（2026-12-08 利用者指示）
     ...(!height ? ([["height", "高さ（m）"]] as [string, string][]) : []),
     ...(!levels ? ([["levels", "階数"]] as [string, string][]) : []),
     ...ROLE_OPTIONS.map(([r, l]) => [`company:${r}`, `${l}（会社）`] as [string, string]),
@@ -552,7 +552,7 @@ export function ReportIssue({
                       </div>
                     );
                   })}
-                  <button type="button" className="btn" onClick={() => setAdds((x) => [...x, { kind: addKinds[0][0], value: "", floors: "", from: "", to: "", sure: isOwner }])}>
+                  <button type="button" className="btn" onClick={() => setAdds((x) => [...x, { kind: addKinds.some(([k]) => k === "company:general_contractor") ? "company:general_contractor" : addKinds[0][0], value: "", floors: "", from: "", to: "", sure: isOwner }])}>
                     ＋ 新しい情報を足す
                   </button>
 

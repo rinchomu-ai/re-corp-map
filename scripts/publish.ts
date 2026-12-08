@@ -10,7 +10,8 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync
 import { join } from "node:path";
 import type { BuildingCandidate } from "./lib/candidate";
 import { nameSimilarity } from "./lib/locate";
-import { splitHints, type HintsFile } from "../src/domain/hints";
+import { isJvName, splitJv } from "../src/domain/jv";
+import { shardHintsIndex, splitHints, type HintsFile } from "../src/domain/hints";
 import { applyPublishGate, type BundleMode } from "../src/domain/publish";
 import { isPublishableSponsor, type ReitSponsorsFile } from "../src/domain/reitSponsors";
 import { isWithheldUrl } from "../src/domain/withheld";
@@ -458,6 +459,37 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
   console.log({ withheld_relations: dropped, withheld_urls_on_kept: stripped });
 }
 
+// 共同企業体（JV）は構成会社ごとに1行にし、JV であることを注記する（2026-12-08 利用者指示）。構成会社が読み取れないものはそのまま
+{
+  const norm = (n: string) => n.normalize("NFKC").replace(/株式会社|有限会社|\(株\)|\(有\)|\s/g, "");
+  const known = new Set<string>();
+  for (const h of Object.values(hints)) for (const i of h.items as { company: string }[]) if (!isJvName(i.company)) known.add(norm(i.company));
+  let jvSplit = 0, jvKept = 0;
+  for (const h of Object.values(hints)) {
+    const items = h.items as { key: string; role: string; company: string; company_wikidata: string; flags: string[]; reference_urls: string[] }[];
+    const out: typeof items = [];
+    const add = (it: (typeof items)[number]) => {
+      const same = out.find((x) => x.role === it.role && norm(x.company) === norm(it.company));
+      if (same) {
+        for (const u of it.reference_urls) if (!same.reference_urls.includes(u)) same.reference_urls.push(u);
+        for (const f of it.flags) if (!same.flags.includes(f)) same.flags.push(f);
+      } else out.push(it);
+    };
+    for (const it of items) {
+      const parts = isJvName(it.company) ? splitJv(it.company, known) : null;
+      if (!parts) {
+        if (isJvName(it.company)) jvKept++;
+        add(it);
+        continue;
+      }
+      jvSplit++;
+      for (const c of parts) add({ ...it, key: `${it.role}|research:${c}`, company: c, company_wikidata: `research:${c}`, flags: [`JV（${it.company}）の構成会社`, ...it.flags] });
+    }
+    h.items = out as never;
+  }
+  console.log({ jv_split: jvSplit, jv_kept_unsplit: jvKept });
+}
+
 // 会社の売上高（並び順専用の概算。jawiki-revenue.ts で取得）
 const size = read<{ companies: Record<string, { revenue_jpy: number }> }>("data/ingest/company-size.json", { companies: {} }).companies;
 const company_revenue = Object.fromEntries(Object.entries(size).map(([q, v]) => [q, Math.round(v.revenue_jpy / 1e6)])); // 百万円単位
@@ -470,6 +502,12 @@ rmSync(join(ROOT, "public/data/hints.json"), { force: true });
 const split = splitHints(hintsFile as HintsFile);
 write("public/data/hints/index.json", split.index);
 for (const [key, reg] of split.regions) write(`public/data/hints/r/${key}.json`, reg);
+// 起動を速くするため、索引も地域ごとに分けて配信する（見ている場所の周りから先に読む。src/data/hintShards.ts）
+{
+  const sh = shardHintsIndex(split.index);
+  write("public/data/hints/ix/dict.json", sh.dict);
+  for (const [key, s] of sh.shards) write(`public/data/hints/ix/${key}.json`, s);
+}
 
 // REIT の資産運用会社の株主構成（公式サイトの記載のまま。出典なし・範囲外の比率は配信しない）
 const sponsorsSrc = read<ReitSponsorsFile>("data/curated/reit-sponsors.json", { reits: {} });

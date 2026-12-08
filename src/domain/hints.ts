@@ -224,6 +224,24 @@ export function splitHints(file: HintsFile): { index: HintsIndexFile; regions: M
   };
 }
 
+/** 索引の分割配信（起動を速くする）：辞書（会社・役割・情報源の表と地域の一覧）と、地域ごとの建物 */
+export interface HintsDictFile extends Omit<HintsIndexFile, "buildings"> {
+  /** 地域キー → 建物数（0.25度格子。位置不明は "x"） */
+  regions: Record<string, number>;
+}
+export function shardHintsIndex(ix: HintsIndexFile): { dict: HintsDictFile; shards: Map<string, { buildings: Record<string, HintIndexBuilding> }> } {
+  const shards = new Map<string, { buildings: Record<string, HintIndexBuilding> }>();
+  for (const [cid, b] of Object.entries(ix.buildings)) {
+    const key = hintRegion(b[2], b[3]);
+    let sh = shards.get(key);
+    if (!sh) shards.set(key, (sh = { buildings: {} }));
+    sh.buildings[cid] = b;
+  }
+  const { buildings: _omit, ...rest } = ix;
+  void _omit;
+  return { dict: { ...rest, regions: Object.fromEntries([...shards].map(([k, v]) => [k, Object.keys(v.buildings).length])) }, shards };
+}
+
 /** アプリ用：索引を HintsFile 形に戻す（出典URL・注意書きは空。詳細は地域ファイルで補う） */
 export function expandHintsIndex(ix: HintsIndexFile): HintsFile {
   const buildings: Record<string, HintBuilding> = {};

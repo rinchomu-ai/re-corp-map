@@ -13,6 +13,8 @@ import { facilityItems, isSiblingItem, siblingIndex, siblingItems, type SiblingS
 import { facilityDisplayName, useFacility } from "../data/facilities";
 import { buildHintIndex, expandHintsIndex, hintRegion, isEstimatedItem, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
 
+import { loadHintShards } from "../data/hintShards";
+import { readSavedView } from "../map/viewControls";
 import { useCompanyLabel } from "./CompanyNotes";
 import { ReitProfileSection } from "./ReitProfile";
 import { findSponsor, isPublishableSponsor, leadShareholders, reitNames, sortedShareholders, totalPct, type ReitSponsor, type ReitSponsorsFile } from "../domain/reitSponsors";
@@ -45,6 +47,7 @@ export function HintsProvider({ children }: { children: React.ReactNode }) {
     // 数MBあるので、地図の表示に要るもの（アプリ本体・建物候補・地図の描画プログラム・地図タイル）の帯域を奪わないよう、
     // 地図が描けてから読む（MapView が "rcm:map-ready" を出す）。地図が出ないときも8秒で読み始める
     let started = false;
+    let timer: ReturnType<typeof setTimeout> | undefined;
     const start = () => {
       if (started) return;
       started = true;
@@ -59,10 +62,24 @@ export function HintsProvider({ children }: { children: React.ReactNode }) {
       };
       get(0);
     };
-    // テスト（地図なし）ではすぐ読む
+    // 地域ごとに分けた索引（軽い。見ている場所の周りから先に届く）は、地図の準備を待たずにすぐ読み始める。
+    // 色が付くまでの時間は「地図が描ける」「索引が届く」の遅いほうで決まるため（2026-12-08）。なければ（古い配信）従来の1ファイルを地図の後で読む
+    const [lng, lat] = readSavedView()?.center ?? [139.7671, 35.6812]; // 初期表示は東京駅
+    let sharded = true;
+    loadHintShards(import.meta.env.BASE_URL, () => [lng, lat], (ix) => setData(expandHintsIndex(ix)))
+      .then((ok) => {
+        if (!ok) sharded = false;
+      })
+      .catch(() => (sharded = false))
+      .finally(() => {
+        if (!sharded) arm();
+      });
+    const arm = () => {
+      // テスト（地図なし）ではすぐ読む
     if ((window as { __rcmMapReady?: boolean }).__rcmMapReady || import.meta.env.MODE === "test") start();
     window.addEventListener("rcm:map-ready", start, { once: true });
-    const timer = setTimeout(start, 8000);
+    timer = setTimeout(start, 8000);
+    };
     return () => {
       window.removeEventListener("rcm:map-ready", start);
       clearTimeout(timer);

@@ -648,7 +648,12 @@ export function MapView(p: Props) {
       // 「許可しますか」で OK → 読み込み直した直後は、自動取得の代わりにボタンを押したのと同じ取り直し（断られたら手順を出す）
       // 更新して前の場所を出したときは、現在地へは飛ばない（現在地ボタンを押せば飛ぶ）
       if (!locate.afterReload() && latest.current.autoLocate && !saved) locate.locate({ silent: true, accept: isInJapan });
-      map.on("moveend", () => storeSavedView({ center: map.getCenter().toArray() as [number, number], zoom: map.getZoom(), pitch: map.getPitch(), bearing: map.getBearing() }));
+      map.on("moveend", () => {
+        storeSavedView({ center: map.getCenter().toArray() as [number, number], zoom: map.getZoom(), pitch: map.getPitch(), bearing: map.getBearing() });
+        // 会社の索引を、見ている場所の周りから先に読むため（src/data/hintShards.ts）
+        const c = map.getCenter();
+        window.dispatchEvent(new CustomEvent("rcm:view", { detail: { lng: c.lng, lat: c.lat } }));
+      });
       // 「読み込み中」は地図が描ける時点で消す（idle まで待つと周辺タイルを全部読むまで消えず、スマホで数十秒かかる）
       latest.current.onReady?.();
       // 会社の情報（数MB）は地図が描けてから読む（components/Hints.tsx）
