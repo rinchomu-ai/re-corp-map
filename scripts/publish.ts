@@ -490,6 +490,35 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
   console.log({ jv_split: jvSplit, jv_kept_unsplit: jvKept });
 }
 
+// 吸収合併で消えた会社は、合併先の会社として「旧：○○」と書く（2026-12-08 利用者指示：TAKリアルティは竹中工務店に。説明は詳細欄に）
+{
+  const FORMER: Record<string, { to: string; note: string; urls: string[] }> = {
+    TAKリアルティ: {
+      to: "竹中工務店",
+      note: "旧：TAKリアルティ（竹中工務店の子会社でオフィスビル賃貸・マンション建設・販売を手がけ、2010年4月に竹中工務店へ吸収合併。社名の変遷：1951年 東京貿易会館 → 1984年 竹中不動産 → 2001年 竹中リアルティ → 2004年 TAKリアルティ）",
+      urls: ["https://kotobank.jp/word/tak%E3%82%8A%E3%81%82%E3%82%8B%E3%81%A6%E3%81%84-1453172", "https://ja.wikipedia.org/wiki/%E7%AB%B9%E4%B8%AD%E5%B7%A5%E5%8B%99%E5%BA%97"],
+    },
+  };
+  const nk = (n: string) => n.normalize("NFKC").replace(/株式会社|\s/g, "");
+  const toWd = new Map<string, string>();
+  for (const h of Object.values(hints)) for (const i of h.items as { company: string; company_wikidata: string }[]) if (!i.company_wikidata.startsWith("research:") && !toWd.has(i.company)) toWd.set(i.company, i.company_wikidata);
+  let n = 0;
+  for (const h of Object.values(hints)) {
+    const items = h.items as { key: string; role: string; company: string; company_wikidata: string; flags: string[]; reference_urls: string[] }[];
+    for (const it of items) {
+      const f = FORMER[nk(it.company)];
+      if (!f) continue;
+      it.company = f.to;
+      it.company_wikidata = toWd.get(f.to) ?? `research:${f.to}`;
+      it.key = `${it.role}|${it.company_wikidata}`;
+      if (!it.flags.includes(f.note)) it.flags.unshift(f.note);
+      for (const u of f.urls) if (!it.reference_urls.includes(u)) it.reference_urls.push(u);
+      n++;
+    }
+  }
+  console.log({ former_company_renamed: n });
+}
+
 // 会社の売上高（並び順専用の概算。jawiki-revenue.ts で取得）
 const size = read<{ companies: Record<string, { revenue_jpy: number }> }>("data/ingest/company-size.json", { companies: {} }).companies;
 const company_revenue = Object.fromEntries(Object.entries(size).map(([q, v]) => [q, Math.round(v.revenue_jpy / 1e6)])); // 百万円単位
