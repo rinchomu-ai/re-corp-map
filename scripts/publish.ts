@@ -10,7 +10,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync
 import { join } from "node:path";
 import type { BuildingCandidate } from "./lib/candidate";
 import { nameSimilarity } from "./lib/locate";
-import { isJvName, splitJv } from "../src/domain/jv";
+import { isJvName, splitJv, splitMulti } from "../src/domain/jv";
 import { shardHintsIndex, splitHints, type HintsFile } from "../src/domain/hints";
 import { applyPublishGate, type BundleMode } from "../src/domain/publish";
 import { isPublishableSponsor, type ReitSponsorsFile } from "../src/domain/reitSponsors";
@@ -463,7 +463,7 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
 {
   const norm = (n: string) => n.normalize("NFKC").replace(/株式会社|有限会社|\(株\)|\(有\)|\s/g, "");
   const known = new Set<string>();
-  for (const h of Object.values(hints)) for (const i of h.items as { company: string }[]) if (!isJvName(i.company)) known.add(norm(i.company));
+  for (const h of Object.values(hints)) for (const i of h.items as { company: string }[]) if (!isJvName(i.company) && !/[・、／/]/.test(i.company)) known.add(norm(i.company));
   let jvSplit = 0, jvKept = 0;
   for (const h of Object.values(hints)) {
     const items = h.items as { key: string; role: string; company: string; company_wikidata: string; flags: string[]; reference_urls: string[] }[];
@@ -476,14 +476,15 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
       } else out.push(it);
     };
     for (const it of items) {
-      const parts = isJvName(it.company) ? splitJv(it.company, known) : null;
+      const jv = isJvName(it.company);
+      const parts = jv ? splitJv(it.company, known) : splitMulti(it.company, known);
       if (!parts) {
-        if (isJvName(it.company)) jvKept++;
+        if (jv) jvKept++;
         add(it);
         continue;
       }
       jvSplit++;
-      for (const c of parts) add({ ...it, key: `${it.role}|research:${c}`, company: c, company_wikidata: `research:${c}`, flags: [`JV（${it.company}）の構成会社`, ...it.flags] });
+      for (const c of parts) add({ ...it, key: `${it.role}|research:${c}`, company: c, company_wikidata: `research:${c}`, flags: [jv ? `JV（${it.company}）の構成会社` : `共同（原文：${it.company}）`, ...it.flags] });
     }
     h.items = out as never;
   }

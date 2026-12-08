@@ -4,7 +4,7 @@
  *   「戸田建設広成建設建設共同企業体」（区切りなし）→ 知っている会社名で切れるときだけ分ける
  * 分けられないもの（構成会社が1社しか読めない・会社名が分からない）は null（そのまま）
  */
-const JV_TAIL = /(?:特定)?(?:建設工事)?(?:共同企業体|ジョイントベンチャー|JV|ＪＶ)$/i;
+const JV_TAIL = /(?:特定)?(?:建設工事)?(?:共同企業体|共同事業体|ジョイントベンチャー|JV|ＪＶ)$/i;
 const SEP = /[・･、,，／/＆&+＋]/;
 const strip = (s: string) =>
   s
@@ -49,5 +49,20 @@ export function splitJv(name: string, known: ReadonlySet<string>): string[] | nu
   }
   if (!parts) return null;
   const uniq = [...new Set(parts.map((p) => p.trim()).filter((p) => p.length >= 2))];
+  // 1社だけ読めるときは、その会社が分かる場合に限り、その会社として扱う（例：東急コミュニティー共同事業体）
+  if (uniq.length === 1 && known.has(uniq[0]) && uniq[0].length >= 3) return uniq;
   return uniq.length >= 2 ? uniq : null;
+}
+
+/** 「A・B」のように複数の会社が1つの名前で書かれているものを分ける。全部が知っている会社名（3文字以上）のときだけ。「&」は社名の一部が多いので使わない */
+export function splitMulti(name: string, known: ReadonlySet<string>): string[] | null {
+  if (!/[・、／/]/.test(name)) return null;
+  const parts = name
+    .normalize("NFKC")
+    .split(/[・、／/]/)
+    .map((p) => strip(p))
+    .filter(Boolean);
+  const uniq = [...new Set(parts)];
+  if (uniq.length < 2 || !uniq.every((p) => p.length >= 3 && known.has(p))) return null;
+  return uniq;
 }
