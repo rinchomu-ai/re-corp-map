@@ -40,7 +40,7 @@ export function differsOnlyBySerial(a: string, b: string): boolean {
 
 export type Member = { cid: string; name: string | null; lng: number; lat: number; informed: boolean };
 export type Group = { id: string; name: string; members: Member[]; sharedM: number };
-export type Review = { kind: string; informed: string; informedName: string | null; other: string; otherName: string | null; sharedM: number; distM: number; lng: number; lat: number };
+export type Review = { kind: string; informed: string; informedName: string | null; other: string; otherName: string | null; sharedM: number; distM: number; lng: number; lat: number; frac?: number; aH?: number | null; bH?: number | null; bType?: string | null };
 
 const TOL = 6, MIN_SHARED = 4; // z14 単位（約0.5m）。約3m以内、2m以上
 
@@ -111,12 +111,32 @@ export function reviewPairs(polys: Poly[], informed: (cid: string) => boolean, a
       if (seen.has(key)) continue;
       const s = Math.min(sharedLength(a, b, TOL), sharedLength(b, a, TOL));
       const m = s * mpu;
-      if (kind === "無名で壁を大きく共有" ? !(m >= 8 && s >= 0.5 * b.perim) : s < MIN_SHARED) continue;
+      if (kind === "無名で壁を大きく共有" ? !(m >= 8 && s >= 0.3 * b.perim) : s < MIN_SHARED) continue;
       seen.add(key);
-      out.push({ kind, informed: a.cid, informedName: a.name, other: b.cid, otherName: b.name, sharedM: +m.toFixed(1), distM: 0, lng: +b.lng.toFixed(6), lat: +b.lat.toFixed(6) });
+      out.push({ kind, informed: a.cid, informedName: a.name, other: b.cid, otherName: b.name, sharedM: +m.toFixed(1), distM: 0, lng: +b.lng.toFixed(6), lat: +b.lat.toFixed(6), frac: +(s / b.perim).toFixed(2), aH: a.height ?? (a.levels ? a.levels * 3.5 : null), bH: b.height ?? (b.levels ? b.levels * 3.5 : null), bType: b.building });
     }
   }
   return out;
+}
+
+/**
+ * 高層（30m以上）の建物の足元・屋根・低層部は、別ポリゴンで無名のことが多い（例：パークコート千代田富士見ザ タワー）。
+ * 無名のBが、会社情報のあるAの壁に外周の半分以上・10m以上で接し、Aより低い（または高さ不明）なら、Aの一部とみなす。
+ * Bが2つ以上の情報ありの建物に当てはまる（どちらの部分か決められない）ものは除く。
+ */
+export function unnamedParts(review: Review[]): Group[] {
+  const ok = review.filter((v) => v.kind === "無名で壁を大きく共有" && ((v.frac ?? 0) >= 0.5 && v.sharedM >= 10 || (v.frac ?? 0) >= 0.3 && v.sharedM >= 25) && (v.aH ?? 0) >= 30 && (v.bH == null || v.bH <= v.aH!) && v.informedName);
+  const byB = new Map<string, Review[]>();
+  for (const v of ok) (byB.get(v.other) ?? byB.set(v.other, []).get(v.other)!).push(v);
+  const byA = new Map<string, Group>();
+  for (const [, arr] of byB) {
+    if (arr.length > 1) continue;
+    const v = arr[0];
+    const g = byA.get(v.informed) ?? byA.set(v.informed, { id: v.informed, name: v.informedName!, members: [{ cid: v.informed, name: v.informedName, lng: 0, lat: 0, informed: true }], sharedM: 0 }).get(v.informed)!;
+    g.members.push({ cid: v.other, name: null, lng: v.lng, lat: v.lat, informed: false });
+    g.sharedM = Math.max(g.sharedM, v.sharedM);
+  }
+  return [...byA.values()];
 }
 
 async function main() {
@@ -158,8 +178,14 @@ async function main() {
       if (++n % 2000 === 0) console.log(n, { groups: groups.length, review: review.length });
     }
     review.sort((a, b) => b.sharedM - a.sharedM);
+    const parts = unnamedParts(review);
+    console.log({ unnamedPartGroups: parts.length, unnamedPartBuildings: parts.reduce((n, g) => n + g.members.length - 1, 0) });
+    groups.push(...parts);
     writeFileSync("data/curated/building-groups.json", JSON.stringify({ generated_at: new Date().toISOString(), note: "scripts/groups/build-groups.ts が作る。名前が同じで辺を共有する別ポリゴンのグループ。元データ（research.json）は変えない", groups }) + "\n");
-    writeFileSync("data/curated/building-groups-review.json", JSON.stringify({ generated_at: new Date().toISOString(), review }) + "\n");
+    // 自動に入ったものは除き、壁の長い順に上位1万組だけ（全部だと14MBになる）
+    const inAuto = new Set(groups.flatMap((g) => g.members.map((m) => m.cid)));
+    const rest = review.filter((v) => !inAuto.has(v.other));
+    writeFileSync("data/curated/building-groups-review.json", JSON.stringify({ generated_at: new Date().toISOString(), total: rest.length, review: rest.slice(0, 10000) }) + "\n");
   }
   const multi = groups.filter((g) => g.members.some((m) => m.informed) && g.members.some((m) => !m.informed));
   console.log({ groups: groups.length, withInformedGap: multi.length, gapBuildings: multi.reduce((s, g) => s + g.members.filter((m) => !m.informed).length, 0), review: review.length });
