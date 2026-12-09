@@ -39,6 +39,12 @@ export function overridesForCheck(c: Required<Pick<CheckInput, "building_key" | 
     const to = c.verdict === "fixed" ? clip(c.fix?.company) : null;
     return to ? [{ ...nb, action: "change", before: c.company, after: to }] : [];
   }
+  // 調査で保留にした関係（role = "hold:<役割>"、company = 新しい会社。2026-12-09）：○ は採用（その役割に会社を足す）、× は却下（記録だけ）
+  if (c.role.startsWith("hold:")) {
+    const real = c.role.slice(5);
+    if (c.verdict !== "ok" || !ROLES.includes(real)) return [];
+    return [{ building_key: key, field: "company", report_id: null, role: real, action: "add", before: null, after: c.company, floors: null }];
+  }
   const base = { building_key: key, field: "company", report_id: null } as const;
   if (c.verdict === "wrong") return [{ ...base, role: c.role, action: "remove", before: c.company, after: null, floors: null }];
   if (c.verdict !== "fixed" || !c.fix) return [];
@@ -107,11 +113,15 @@ export async function onRequestDelete({ request, env }: Ctx) {
   const building_key = clip(b.building_key)?.replace(/^osm:/, "");
   const role = clip(b.role, 40);
   const company = clip(b.company);
-  if (!building_key || role !== "name" || !company) return json({ error: "取り消せるのは名前の記録だけです" }, 400);
+  const hold = role?.startsWith("hold:") ? role.slice(5) : null;
+  if (!building_key || (role !== "name" && !hold) || !company) return json({ error: "取り消せるのは名前・保留の記録だけです" }, 400);
   try {
     const q = (k: string, v: string) => `${k}=eq.${encodeURIComponent(v)}`;
+    // 保留の採用で足した会社を外す（却下は何も書いていないので記録だけ消える）
+    if (hold) await sb(env, `/rest/v1/building_overrides?${q("building_key", building_key)}&field=eq.company&${q("role", hold)}&action=eq.add&${q("after", company)}&report_id=is.null`, { method: "DELETE" });
+    else
     await sb(env, `/rest/v1/building_overrides?${q("building_key", building_key)}&field=eq.name&${q("before", company)}&report_id=is.null`, { method: "DELETE" });
-    await sb(env, `/rest/v1/relation_checks?${q("building_key", building_key)}&${q("role", role)}&${q("company", company)}`, { method: "DELETE" });
+    await sb(env, `/rest/v1/relation_checks?${q("building_key", building_key)}&${q("role", role!)}&${q("company", company)}`, { method: "DELETE" });
     return json({ ok: true });
   } catch (e) {
     return json({ error: String((e as Error).message) }, 502);
