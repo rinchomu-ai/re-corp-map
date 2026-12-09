@@ -19,7 +19,7 @@ export const LEGAL_INFO = {
   /** 制定日（例：2026年12月1日） */
   enactedAt: "2026年12月9日",
 };
-export const SERVICE_NAME = "建物と企業マップ（re-corp-map）";
+export const SERVICE_NAME = "建物と企業マップ（fudousanmap）";
 export const PRICE_TEXT = "月額980円（税込）";
 
 export type LegalDoc = "tokushoho" | "terms" | "privacy";

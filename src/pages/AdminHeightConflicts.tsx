@@ -7,6 +7,7 @@ import { useEffect, useMemo, useState } from "react";
 import { supabase } from "../auth/auth";
 import { href } from "../router";
 import { checkKey, type Check } from "./AdminChecks";
+import { MapLink } from "../components/Address";
 
 export interface HeightConflictItem {
   cid: string;
@@ -18,6 +19,8 @@ export interface HeightConflictItem {
   textLevels: number | null;
   wdLevels: number | null;
   basement: number | null;
+  lat?: number;
+  lng?: number;
   kind: string;
   ratio: number;
   reason: string;
@@ -67,6 +70,7 @@ function Card({ u, onDone }: { u: HeightConflictItem; onDone: (c: Check) => void
         <a href={href.national(u.cid)} target="_blank" rel="noreferrer">
           地図で見る
         </a>
+        {u.lat != null && u.lng != null && <MapLink lng={u.lng} lat={u.lat} />}
       </p>
       <p className="small">{u.reason}</p>
       <p className="muted small">
