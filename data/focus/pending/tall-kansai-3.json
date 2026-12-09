@@ -197,5 +197,101 @@
    "developer"
   ],
   "memo": "「施工会社 売主」で検索・出ず"
+ },
+ "relation/3626646": {
+  "name": "大津 MARY",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "フジタ",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0001535/",
+    "note": "施工（ファーストタワー大津MARY・分譲時データ）"
+   },
+   {
+    "role": "developer",
+    "company": "オリックス",
+    "source_url": "https://smtrc.jp/detail/printPage?propertyId=930161",
+    "note": "分譲会社"
+   },
+   {
+    "role": "developer",
+    "company": "京セラリーシング",
+    "source_url": "https://smtrc.jp/detail/printPage?propertyId=930161",
+    "note": "分譲会社"
+   }
+  ],
+  "unknown": []
+ },
+ "way/254578129": {
+  "name": "ベル・パークシティ G棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "三井建設",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000206426/",
+    "note": "施工（現・三井住友建設）"
+   },
+   {
+    "role": "developer",
+    "company": "三井不動産",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000206426/",
+    "note": "施主"
+   },
+   {
+    "role": "developer",
+    "company": "カネボウ不動産",
+    "source_url": "https://www.nomu.com/mansion/library/id/P0032173/",
+    "note": "分譲時会社"
+   },
+   {
+    "role": "developer",
+    "company": "デベロッパー三信",
+    "source_url": "https://www.nomu.com/mansion/library/id/P0032173/",
+    "note": "分譲時会社"
+   },
+   {
+    "role": "developer",
+    "company": "進和不動産",
+    "source_url": "https://www.nomu.com/mansion/library/id/P0032173/",
+    "note": "分譲時会社"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1237938207": {
+  "name": "関医タワー",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "designer"
+  ],
+  "memo": "「施工会社 設計」で検索・無関係な結果のみ"
+ },
+ "way/178643251": {
+  "name": "オリックス本町ビル",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000531/531734/dai6.pdf",
+    "note": "大阪市CASBEE資料の設計者"
+   },
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://officee.jp/detail/44974/236904",
+    "note": "不動産サイトの記述・未確認"
+   }
+  ],
+  "unknown": []
+ },
+ "way/178996366": {
+  "name": "あいおいニッセイ同和損保ザ・フェニックスタワー",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "designer"
+  ],
+  "memo": "「施工会社 設計」で検索・出ず"
  }
 }
