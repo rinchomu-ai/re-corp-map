@@ -156,6 +156,12 @@
      "company": "日本設計",
      "source_url": "https://www.openstreetmap.org/way/669247538",
      "note": "OSM の architect タグ（未確認）"
+    },
+    {
+     "role": "owner",
+     "company": "NTT都市開発",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal23_01.pdf",
+     "note": "未確認（建築主）"
     }
    ],
    "unknown": [],
@@ -2382,6 +2388,12 @@
      "company": "日建設計",
      "source_url": "https://www.shimz.co.jp/works/jp_city_201610_edogrand.html",
      "note": "設計／京橋エドグラン／竣工2016年／新築（ページに工事種別の明記なし）／設計:株式会社日建設計／規模:S造、SRC造 B3-32F-PH2／階数一致（32階）"
+    },
+    {
+     "role": "owner",
+     "company": "京橋二丁目西地区市街地再開発組合",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal13_01.pdf",
+     "note": "未確認（建築主。日本土地建物が特定業務代行者）"
     }
    ],
    "completed_year": 2016
@@ -3395,6 +3407,12 @@
      "company": "清風荘平野ビルほか",
      "source_url": "https://bb-building.net/tokyo/deta/1996.html",
      "note": "建築主 東京急行電鉄（現・東急）・山善商事・叶不動産・渋谷丸十池田製パン・清風荘平野ビルほか。渋谷ストリーム（2018年・地上35階・地下4階／約180m）bb-building。照合:名前一致・43m"
+    },
+    {
+     "role": "owner",
+     "company": "東急",
+     "source_url": "https://www2.panasonic.biz/es/solution/report/archi/vol29/adr29_05_06.pdf",
+     "note": "未確認（建築主は東京急行電鉄（現・東急）。現在の所有は不明）"
     }
    ],
    "completed_year": 2018
@@ -19127,7 +19145,7 @@
    "completed_year": 2011
   },
   "relation/21603989": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "アーバンドックパークシティ豊洲Ａ棟",
    "relations": [
@@ -19154,11 +19172,23 @@
      "company": "IHI",
      "source_url": "https://www.mec-h.com/selection/detail/B02908",
      "note": "分譲会社「石川島播磨重工業」（現・IHI）"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.livable.co.jp/mansion/library/0000090423/",
+     "note": "未確認（分譲会社。現在の所有は住戸ごと）"
+    },
+    {
+     "role": "owner",
+     "company": "IHI",
+     "source_url": "https://www.livable.co.jp/mansion/library/0000090423/",
+     "note": "未確認（分譲当時は石川島播磨重工業）"
     }
    ]
   },
   "way/454866513": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "ドゥ・トゥールキャナル＆スパ ウエスト棟",
    "relations": [
@@ -19167,13 +19197,19 @@
      "company": "三井住友建設",
      "source_url": "https://www.smcon.co.jp/works/2016/100317932/",
      "note": "2015年12月竣工。三井住友建設の施工実績ページに掲載（JV・単独の別は要確認）"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://nikkenren.com/kenchiku/sb/pdf/419/23-012.pdf",
+     "note": "未確認（発注者と推定。資料の項目対応が不明確）"
     }
    ],
    "memo": "日建連サステナブル建築事例集に記載があったが、資料が「記載内容の二次利用を禁止」としているため出典に使わず未登録",
    "completed_year": 2015
   },
   "way/454866514": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "ドゥ・トゥールキャナル＆スパ イースト棟",
    "relations": [
@@ -19182,6 +19218,12 @@
      "company": "三井住友建設",
      "source_url": "https://www.smcon.co.jp/works/2016/100317932/",
      "note": "2015年12月竣工。三井住友建設の施工実績ページに掲載（JV・単独の別は要確認）"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://nikkenren.com/kenchiku/sb/pdf/419/23-012.pdf",
+     "note": "未確認（発注者と推定）"
     }
    ],
    "memo": "日建連サステナブル建築事例集に記載があったが、資料が「記載内容の二次利用を禁止」としているため出典に使わず未登録",
@@ -26911,7 +26953,7 @@
    "completed_year": 2023
   },
   "way/333413426": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "msb Tamachi 田町ステーションタワーN",
    "relations": [
@@ -26938,6 +26980,24 @@
      "company": "三菱地所設計",
      "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal32_04.pdf",
      "note": "日本エレベーター協会 Elevator Journal クローズアップ「msb Tamachi 田町ステーションタワーN」・所在地 東京都港区芝浦三丁目1番1号・竣工 2020年7月・照合：所在地（東京都港区芝浦三丁目１番）から107m以内で名前が一致"
+    },
+    {
+     "role": "owner",
+     "company": "東京ガス不動産",
+     "source_url": "https://www.watch.impress.co.jp/docs/news/1265483.html",
+     "note": "未確認（TGMM。三井不動産・三菱地所と共同）"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://www.watch.impress.co.jp/docs/news/1265483.html",
+     "note": "未確認（TGMM）"
+    },
+    {
+     "role": "owner",
+     "company": "三菱地所",
+     "source_url": "https://www.watch.impress.co.jp/docs/news/1265483.html",
+     "note": "未確認（TGMM）"
     }
    ]
   },
@@ -28908,7 +28968,7 @@
    "memo": "不動産サイトに三井住友建設施工との記載があるとの検索要約があったが、確認したページでは施工会社欄が空欄のため未登録"
   },
   "way/187753908": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "シティタワーズ豊洲ザ・ツインS棟",
    "relations": [
@@ -28929,6 +28989,12 @@
      "company": "阪急不動産",
      "source_url": "https://www.nomu.com/mansion/library/id/P0010036/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "owner",
+     "company": "住友不動産",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000071574/overview/",
+     "note": "未確認（分譲会社。阪急不動産と共同。現在の所有は住戸ごと）"
     }
    ]
   },
@@ -28958,7 +29024,7 @@
    ]
   },
   "relation/21603985": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "ブランズタワー豊洲",
    "relations": [
@@ -29003,6 +29069,12 @@
      "company": "熊谷組",
      "source_url": "https://www.kumagaigumi.co.jp/works/002464.html",
      "note": "設計（施工会社自身）／ブランズタワー豊洲／竣工2022／新築（ページに工事種別の明記なし）／設計:株式会社熊谷組一級建築士事務所／規模:(住宅棟)RC造(一部S造) 地上48階 地下1階総戸数：1,152戸延床面積：136,060㎡(生活利便施設棟)S造 地上1階延床面積：1,444㎡(保育所棟)S造 地上2階延床面積：1,389㎡／階数一致（48階）"
+    },
+    {
+     "role": "owner",
+     "company": "東急不動産",
+     "source_url": "https://www.mec-h.com/selection/detail/B07505",
+     "note": "未確認（分譲4社の一つ。ほかNIPPO・大成有楽不動産・JR西日本プロパティーズ）"
     }
    ]
   },
@@ -33934,6 +34006,12 @@
      "company": "赤坂九丁目北地区市街地再開発組合",
      "source_url": "https://www.taisei.co.jp/works/31831.html",
      "note": "建築主（発注者）／パークコート赤坂檜町 ザ タワー／竣工2018年／新築（ページに工事種別の明記なし）／設計:日建設計／規模:地上44階、地下1階／階数一致（44階）"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.livable.co.jp/mansion/library/74621",
+     "note": "未確認（分譲会社。現在の所有は住戸ごと）"
     }
    ],
    "completed_year": 2018
@@ -34960,6 +35038,18 @@
      "company": "平和不動産",
      "source_url": "https://bb-building.net/tokyo/deta/954.html",
      "note": "建築主 三菱地所・三井不動産・住友不動産・東京建物・オリックス・住友商事・三井物産・平和不動産。東京ツインパークス ライトウイング（2002年・地上47階・地下2階　165m）bb-building。照合:名前一致・67m"
+    },
+    {
+     "role": "owner",
+     "company": "三菱地所",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000045500/overview/",
+     "note": "未確認（分譲会社。三井不動産ほか。現在の所有は住戸ごと）"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000045500/overview/",
+     "note": "未確認（分譲会社）"
     }
    ],
    "completed_year": 2002
@@ -45930,7 +46020,7 @@
    "completed_year": 2023
   },
   "way/631442240": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "msb Tamachi 田町ステーションタワーS",
    "relations": [
@@ -45951,6 +46041,24 @@
      "company": "大成建設",
      "source_url": "https://www.komaihaltec.co.jp/tec/pdf/2019/vol8_2-2.pdf",
      "note": "施主・施工者（駒井ハルテック技報 工事紹介「ＴＧＭＭ芝浦」）。TGMM芝浦プロジェクト A棟・ホテル棟（地上31階）"
+    },
+    {
+     "role": "owner",
+     "company": "東京ガス不動産",
+     "source_url": "https://www.watch.impress.co.jp/docs/news/1265483.html",
+     "note": "未確認（TGMM。街区全体の事業者）"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://www.watch.impress.co.jp/docs/news/1265483.html",
+     "note": "未確認（TGMM）"
+    },
+    {
+     "role": "owner",
+     "company": "三菱地所",
+     "source_url": "https://www.watch.impress.co.jp/docs/news/1265483.html",
+     "note": "未確認（TGMM）"
     }
    ],
    "memo": "対応する可能性：アクティビア・プロパティーズ投資法人の「田町イーストビル」（東京都港区芝浦三丁目2番16号、住所の位置から49m。名前で確認できず関係は入れていない）出典 https://www.activia-reit.co.jp/file/news-1eafa49488ad0df27e362dd7f176d70b85351376.pdf"
@@ -48773,7 +48881,7 @@
    "completed_year": 1994
   },
   "way/1200029947": {
-   "checked_at": "2026-11-15",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "Shibuya Sakura Stage SHIBUYA Tower",
    "relations": [
@@ -48794,6 +48902,12 @@
      "company": "戸田建設",
      "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal51_03.pdf",
      "note": "施工：鹿島建設・戸田建設共同企業体（日本エレベーター協会 Elevator Journal「クローズアップ」建物概要）"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://tokyu-land.co.jp/english/mxd/shibuyasakurastage",
+     "note": "未確認（再開発の中心。組合施行）"
     }
    ]
   },
@@ -126106,6 +126220,12 @@
      "company": "東京地下鉄など)",
      "source_url": "https://bb-building.net/tokyo/deta/531.html",
      "note": "建築主 渋谷新文化街区プロジェクト推進協議会（東京急行電鉄・東京地下鉄など）。渋谷ヒカリエ（2012年・34階）bb-building。照合:名前一致・47m"
+    },
+    {
+     "role": "owner",
+     "company": "東急",
+     "source_url": "https://www.tokyu.co.jp/history/chapter08_4_2/",
+     "note": "未確認（東急文化会館跡の開発。現在の所有は不明）"
     }
    ],
    "completed_year": 2012
@@ -149935,10 +150055,8 @@
    ]
   },
   "relation/9321379": {
-   "checked_at": "2026-11-25",
-   "unknown": [
-    "developer"
-   ],
+   "checked_at": "2026-12-09",
+   "unknown": [],
    "name": "Toyosu Ciel Tower",
    "relations": [
     {
@@ -149946,6 +150064,18 @@
      "company": "清水建設",
      "source_url": "https://www.shimz.co.jp/works/jp_city_200609_toyosu_cieltower.html",
      "note": "未確認・施設名の地点の位置の建物／豊洲シエルタワー／竣工2006年／新築（ページに工事種別の明記なし）／設計:佐藤総合計画／規模:RC造 B1-40F-PH3／Yahoo!の地域検索で「イーオン豊洲シエルタワー校」（東京都江東区豊洲５丁目５－１）と一致し、その位置の建物"
+    },
+    {
+     "role": "developer",
+     "company": "都市再生機構",
+     "source_url": "https://en.wikipedia.org/wiki/Toyosu_Ciel_Tower",
+     "note": "未確認（英語版Wikipedia情報ボックスの1出典）"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://en.wikipedia.org/wiki/Toyosu_Ciel_Tower",
+     "note": "未確認（同上）"
     }
    ]
   },

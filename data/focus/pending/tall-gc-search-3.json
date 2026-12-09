@@ -1,0 +1,24 @@
+{
+"way/669247538":{"name":"大手町プレイスウエストタワー","relations":[
+{"role":"owner","company":"NTT都市開発","source_url":"https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal23_01.pdf","note":"未確認（建築主）"},
+{"role":"general_contractor","company":"竹中工務店","source_url":"https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal23_01.pdf","note":"未確認"}]},
+"way/454866513":{"name":"ドゥ・トゥールキャナル＆スパ ウエスト棟","relations":[
+{"role":"developer","company":"住友不動産","source_url":"https://nikkenren.com/kenchiku/sb/pdf/419/23-012.pdf","note":"未確認（発注者と推定。資料の項目対応が不明確）"},
+{"role":"general_contractor","company":"三井住友建設","source_url":"https://nikkenren.com/kenchiku/sb/pdf/419/23-012.pdf","note":"未確認（東京建築支店）"}]},
+"way/454866514":{"name":"ドゥ・トゥールキャナル＆スパ イースト棟","relations":[
+{"role":"developer","company":"住友不動産","source_url":"https://nikkenren.com/kenchiku/sb/pdf/419/23-012.pdf","note":"未確認（発注者と推定）"},
+{"role":"general_contractor","company":"三井住友建設","source_url":"https://nikkenren.com/kenchiku/sb/pdf/419/23-012.pdf","note":"未確認"}]},
+"way/187753908":{"name":"シティタワーズ豊洲ザ・ツインS棟","relations":[
+{"role":"owner","company":"住友不動産","source_url":"https://www.livable.co.jp/mansion/library/000000071574/overview/","note":"未確認（分譲会社。阪急不動産と共同。現在の所有は住戸ごと）"},
+{"role":"general_contractor","company":"鹿島建設","source_url":"https://www.rehouse.co.jp/mansionlibrary/ABM0110027/","note":"未確認"}]},
+"way/855400419":{"name":"京橋エドグラン","relations":[{"role":"owner","company":"京橋二丁目西地区市街地再開発組合","source_url":"https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal13_01.pdf","note":"未確認（建築主。日本土地建物が特定業務代行者）"}]},
+"relation/9321379":{"name":"Toyosu Ciel Tower","relations":[
+{"role":"developer","company":"都市再生機構","source_url":"https://en.wikipedia.org/wiki/Toyosu_Ciel_Tower","note":"未確認（英語版Wikipedia情報ボックスの1出典）"},
+{"role":"owner","company":"三井不動産","source_url":"https://en.wikipedia.org/wiki/Toyosu_Ciel_Tower","note":"未確認（同上）"}]},
+"way/865014551":{"name":"パークコート赤坂檜町ザタワー","relations":[
+{"role":"owner","company":"三井不動産レジデンシャル","source_url":"https://www.livable.co.jp/mansion/library/74621","note":"未確認（分譲会社。現在の所有は住戸ごと）"},
+{"role":"general_contractor","company":"大成建設","source_url":"https://www.livable.co.jp/mansion/library/74621","note":"未確認"}]},
+"way/373635058":{"name":"東京ツインパークス","relations":[
+{"role":"owner","company":"三菱地所","source_url":"https://www.livable.co.jp/mansion/library/000000045500/overview/","note":"未確認（分譲会社。三井不動産ほか。現在の所有は住戸ごと）"},
+{"role":"owner","company":"三井不動産","source_url":"https://www.livable.co.jp/mansion/library/000000045500/overview/","note":"未確認（分譲会社）"}]}
+}
