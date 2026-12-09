@@ -2911,7 +2911,7 @@ async function match(works) {
   const known = {};
   for (const [cid, b] of Object.entries(db)) {
     const ys = new Set();
-    for (const s of [...(b.relations ?? []).map((r) => r.note ?? ""), b.memo ?? ""]) for (const m of s.normalize("NFKC").matchAll(/竣工(?:年月|年)?[:：\s]*(1[89]\d\d|20[0-4]\d)/g)) ys.add(+m[1]);
+    for (const s of [...(b.relations ?? []).map((r) => r.note ?? ""), b.memo ?? ""].filter((v) => typeof v === "string")) for (const m of s.normalize("NFKC").matchAll(/竣工(?:年月|年)?[:：\s]*(1[89]\d\d|20[0-4]\d)/g)) ys.add(+m[1]);
     if (ys.size === 1) known[cid] = [...ys][0];
   }
   const result = {};
