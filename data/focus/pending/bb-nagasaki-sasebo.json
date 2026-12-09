@@ -1,0 +1,27 @@
+{
+ "way/483194671": {
+  "name": "ジャパネットたかた本社",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "前田建設工業",
+    "source_url": "https://bb-building.net/city/info/1724.html",
+    "note": "施工 前田建設工業。ジャパネットたかた本社ビル（2009年（改修増築）・7階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "山下設計",
+    "source_url": "https://bb-building.net/city/info/1724.html",
+    "note": "設計 山下設計。ジャパネットたかた本社ビル（2009年（改修増築）・7階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "ジャパネットたかた",
+    "source_url": "https://bb-building.net/city/info/1724.html",
+    "note": "建築主 ジャパネットたかた。ジャパネットたかた本社ビル（2009年（改修増築）・7階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2009
+ }
+}

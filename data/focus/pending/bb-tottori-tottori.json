@@ -1,0 +1,114 @@
+{
+ "way/398106924": {
+  "name": "議会棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://bb-building.net/city/info/1710.html",
+    "note": "施工 熊谷組。鳥取県庁議会棟（1962年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "鳥取県営繕局",
+    "source_url": "https://bb-building.net/city/info/1710.html",
+    "note": "設計 鳥取県営繕局。鳥取県庁議会棟（1962年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "鳥取県",
+    "source_url": "https://bb-building.net/city/info/1710.html",
+    "note": "建築主 鳥取県。鳥取県庁議会棟（1962年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1962
+ },
+ "way/366058299": {
+  "name": "NKCビルヂング（旧 鳥取銀行若桜橋支店）",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "塚田隆建築研究所",
+    "source_url": "https://bb-building.net/city/info/1716.html",
+    "note": "未確認（位置だけで対応）。設計 塚田隆建築研究所（リノベーション）。NKCビルヂング（旧 鳥取銀行若桜橋支店）（1954年、2005年（リノベーション）・地上3階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "鳥取銀行",
+    "source_url": "https://bb-building.net/city/info/1716.html",
+    "note": "未確認（位置だけで対応）。建築主 鳥取銀行。NKCビルヂング（旧 鳥取銀行若桜橋支店）（1954年、2005年（リノベーション）・地上3階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1954
+ },
+ "way/277501623": {
+  "name": "鳥取銀行本店ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/1720.html",
+    "note": "未確認（位置だけで対応）。施工 清水建設・大林組・戸田建設・大和建設。鳥取銀行本店ビル（1990年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/1720.html",
+    "note": "未確認（位置だけで対応）。施工 清水建設・大林組・戸田建設・大和建設。鳥取銀行本店ビル（1990年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://bb-building.net/city/info/1720.html",
+    "note": "未確認（位置だけで対応）。施工 清水建設・大林組・戸田建設・大和建設。鳥取銀行本店ビル（1990年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大和建設",
+    "source_url": "https://bb-building.net/city/info/1720.html",
+    "note": "未確認（位置だけで対応）。施工 清水建設・大林組・戸田建設・大和建設。鳥取銀行本店ビル（1990年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "東畑建築事務所",
+    "source_url": "https://bb-building.net/city/info/1720.html",
+    "note": "未確認（位置だけで対応）。設計 東畑建築事務所・白兎設計事務所。鳥取銀行本店ビル（1990年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "白兎設計事務所",
+    "source_url": "https://bb-building.net/city/info/1720.html",
+    "note": "未確認（位置だけで対応）。設計 東畑建築事務所・白兎設計事務所。鳥取銀行本店ビル（1990年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "鳥取銀行",
+    "source_url": "https://bb-building.net/city/info/1720.html",
+    "note": "未確認（位置だけで対応）。建築主 鳥取銀行。鳥取銀行本店ビル（1990年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1990
+ },
+ "way/343463745": {
+  "name": "丸由百貨店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/1722.html",
+    "note": "施工 大成建設。丸由百貨店（旧・鳥取大丸）（1975年・地上5階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "黒川紀章",
+    "source_url": "https://bb-building.net/city/info/1722.html",
+    "note": "設計 黒川紀章。丸由百貨店（旧・鳥取大丸）（1975年・地上5階・地下2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1975
+ }
+}

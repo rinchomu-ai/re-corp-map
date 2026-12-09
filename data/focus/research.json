@@ -138154,7 +138154,7 @@
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 前田建設工業の実績「熊本地方合同庁舎Ａ棟」（https://www.maeda.co.jp/works/2010/11/01/3698.html）。施工:前田建設工業。 [ゼネコン実績・名前の一部一致で未確定] 大林組の実績「熊本地方合同庁舎B棟」（https://www.obayashi.co.jp/works/detail/work_1911.html）。施工:大林組 発注:熊本合同庁舎PFI。"
   },
   "way/483194671": {
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "ジャパネットたかた本社屋増築",
    "relations": [
@@ -138163,9 +138163,28 @@
      "company": "ジャパネットたかた",
      "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3310001005550",
      "note": "未確認：建物名と同じ名前の法人（株式会社ジャパネットたかた・法人番号3310001005550）の本店が同じ町（長崎県佐世保市日宇町２７８１番地）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://bb-building.net/city/info/1724.html",
+     "note": "施工 前田建設工業。ジャパネットたかた本社ビル（2009年（改修増築）・7階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "山下設計",
+     "source_url": "https://bb-building.net/city/info/1724.html",
+     "note": "設計 山下設計。ジャパネットたかた本社ビル（2009年（改修増築）・7階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "ジャパネットたかた",
+     "source_url": "https://bb-building.net/city/info/1724.html",
+     "note": "建築主 ジャパネットたかた。ジャパネットたかた本社ビル（2009年（改修増築）・7階）bb-building.net。照合:名前一致・0m"
     }
    ],
-   "memo": "[ゼネコン実績・名前の一部一致で未確定] 前田建設工業の実績「ジャパネットたかた本社屋増築」（https://www.maeda.co.jp/works/2009/02/01/3684.html）。施工:前田建設工業。"
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 前田建設工業の実績「ジャパネットたかた本社屋増築」（https://www.maeda.co.jp/works/2009/02/01/3684.html）。施工:前田建設工業。",
+   "completed_year": 2009
   },
   "way/711515697": {
    "checked_at": "2026-11-17",
@@ -264554,7 +264573,7 @@
    ]
   },
   "way/337474826": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "宮内庁正倉院事務所",
    "relations": [
@@ -264569,8 +264588,21 @@
      "company": "宮内庁",
      "source_url": "https://www.asanuma.co.jp/seko/98.html",
      "note": "未確認・名前の一部一致／建築主（発注者）／宮内庁正倉院事務所／竣工2008年／新築（ページに工事種別の明記なし）／規模:RC造、地上1階・地下1階、延約1,900㎡／第51回BCS賞、日本コンクリート工学協会賞、第14回公共建築賞特別賞受賞"
+    },
+    {
+     "role": "designer",
+     "company": "宮内庁",
+     "source_url": "https://bb-building.net/city/info/2679.html",
+     "note": "設計 宮内庁・日建設計。宮内庁正倉院事務所（2008年・地上1階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://bb-building.net/city/info/2679.html",
+     "note": "設計 宮内庁・日建設計。宮内庁正倉院事務所（2008年・地上1階・地下1階）bb-building.net。照合:名前一致・0m"
     }
-   ]
+   ],
+   "completed_year": 2008
   },
   "way/760441498": {
    "checked_at": "2026-11-25",
@@ -278294,7 +278326,7 @@
    ]
   },
   "way/331643023": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "和歌山地方合同庁舎",
    "relations": [
@@ -278321,8 +278353,15 @@
      "company": "国土交通省近畿地方整備局",
      "source_url": "https://www.tokyu-cnst.co.jp/works/764.html",
      "note": "建築主（発注者）／和歌山地方合同庁舎／竣工2017年／新築（ページに工事種別の明記なし）／設計:国土交通省近畿地方整備局 営繕部、日建設計"
+    },
+    {
+     "role": "designer",
+     "company": "近畿地方整備局営繕部",
+     "source_url": "https://bb-building.net/city/info/3419.html",
+     "note": "設計 近畿地方整備局営繕部、日建設計。和歌山地方合同庁舎（2017年・地上10階/地下1階・塔屋1階）bb-building.net。照合:名前一致・105m"
     }
-   ]
+   ],
+   "completed_year": 2017
   },
   "way/598722951": {
    "checked_at": "2026-11-25",
@@ -283882,7 +283921,7 @@
    ]
   },
   "way/1106776566": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "和歌山城ホール",
    "relations": [
@@ -283909,8 +283948,39 @@
      "company": "和歌山県立医科大学",
      "source_url": "https://www.tokyu-cnst.co.jp/works/post_27.html",
      "note": "未確認・所在地の近くの建物（名前は不一致）／建築主（発注者）／和歌山県立医科大学 薬学部 ／竣工2020年／新築（ページに工事種別の明記なし）／設計:東畑、山口設計JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "小池組",
+     "source_url": "https://bb-building.net/city/info/3414.html",
+     "note": "施工 奥村組・小池組・宮井組。和歌山城ホール（2021年・地上5階・地下1階／31.78m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "宮井組",
+     "source_url": "https://bb-building.net/city/info/3414.html",
+     "note": "施工 奥村組・小池組・宮井組。和歌山城ホール（2021年・地上5階・地下1階／31.78m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "教育施設研究所",
+     "source_url": "https://bb-building.net/city/info/3414.html",
+     "note": "設計 教育施設研究所・キューブ（教育施設・キューブ特定設計業務共同体）。和歌山城ホール（2021年・地上5階・地下1階／31.78m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "キューブ",
+     "source_url": "https://bb-building.net/city/info/3414.html",
+     "note": "設計 教育施設研究所・キューブ（教育施設・キューブ特定設計業務共同体）。和歌山城ホール（2021年・地上5階・地下1階／31.78m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "キューブ特定設計業務共同体)",
+     "source_url": "https://bb-building.net/city/info/3414.html",
+     "note": "設計 教育施設研究所・キューブ（教育施設・キューブ特定設計業務共同体）。和歌山城ホール（2021年・地上5階・地下1階／31.78m）bb-building.net。照合:名前一致・0m"
     }
-   ]
+   ],
+   "completed_year": 2021
   },
   "way/277182988": {
    "checked_at": "2026-11-26",
@@ -323900,7 +323970,7 @@
    ]
   },
   "way/886113383": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "産経新聞社・奈良支局",
    "relations": [
@@ -323909,6 +323979,12 @@
      "company": "髙松建設",
      "source_url": "https://www.takamatsu-const.co.jp/works/detail-8743/",
      "note": "産経新聞社・奈良支局／新築（ページに工事種別の明記なし）／規模:鉄骨造 3階 2戸 事務所 1戸"
+    },
+    {
+     "role": "developer",
+     "company": "産経新聞社",
+     "source_url": "https://bb-building.net/city/info/2420.html",
+     "note": "建築主 産経新聞社。旧・産経新聞社奈良支局（・3階）bb-building.net。照合:名前一致・21m"
     }
    ]
   },
@@ -533903,7 +533979,7 @@
    ]
   },
   "way/290147851": {
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "阿波銀行本店",
    "relations": [
@@ -533912,8 +533988,27 @@
      "company": "阿波銀行",
      "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5480001000070",
      "note": "未確認：建物名と同じ名前の法人（株式会社阿波銀行・法人番号5480001000070）の本店が同じ町（徳島県徳島市西船場町２丁目２４番地の１）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/city/info/1634.html",
+     "note": "施工 鹿島建設。阿波銀行本店ビル（1966年・9階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://bb-building.net/city/info/1634.html",
+     "note": "設計 日建設計。阿波銀行本店ビル（1966年・9階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "阿波銀行",
+     "source_url": "https://bb-building.net/city/info/1634.html",
+     "note": "建築主 阿波銀行。阿波銀行本店ビル（1966年・9階）bb-building.net。照合:名前一致・0m"
     }
-   ]
+   ],
+   "completed_year": 1966
   },
   "way/353832075": {
    "checked_at": "2026-11-28",
@@ -692231,7 +692326,7 @@
    ]
   },
   "way/220852400": {
-   "checked_at": "2026-12-06",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "奈良駅",
    "relations": [
@@ -692240,6 +692335,48 @@
      "company": "西日本旅客鉄道",
      "source_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2023.html",
      "note": "国土数値情報（鉄道・2023年）の駅「奈良」（西日本旅客鉄道 関西線）。地図の建物とは位置と駅名で対応・未確認"
+    },
+    {
+     "role": "developer",
+     "company": "ジェイアール西日本不動産開発",
+     "source_url": "https://bb-building.net/city/info/2411.html",
+     "note": "建築主 ジェイアール西日本不動産開発。JR奈良駅NKビル（2009年・10階）bb-building.net。照合:名前一致・135m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/city/info/2415.html",
+     "note": "施工 大林組・村本建設・淺川組。ホテル日航奈良（1998年・10階）bb-building.net。照合:名前一致・121m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "村本建設",
+     "source_url": "https://bb-building.net/city/info/2415.html",
+     "note": "施工 大林組・村本建設・淺川組。ホテル日航奈良（1998年・10階）bb-building.net。照合:名前一致・121m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "淺川組",
+     "source_url": "https://bb-building.net/city/info/2415.html",
+     "note": "施工 大林組・村本建設・淺川組。ホテル日航奈良（1998年・10階）bb-building.net。照合:名前一致・121m"
+    },
+    {
+     "role": "designer",
+     "company": "都市設計連合",
+     "source_url": "https://bb-building.net/city/info/2415.html",
+     "note": "設計 都市設計連合・アルド・ロッシ。ホテル日航奈良（1998年・10階）bb-building.net。照合:名前一致・121m"
+    },
+    {
+     "role": "designer",
+     "company": "アルド・ロッシ",
+     "source_url": "https://bb-building.net/city/info/2415.html",
+     "note": "設計 都市設計連合・アルド・ロッシ。ホテル日航奈良（1998年・10階）bb-building.net。照合:名前一致・121m"
+    },
+    {
+     "role": "developer",
+     "company": "JR奈良駅周辺地区市街地再開発組合",
+     "source_url": "https://bb-building.net/city/info/2415.html",
+     "note": "建築主 ＪＲ奈良駅周辺地区市街地再開発組合。ホテル日航奈良（1998年・10階）bb-building.net。照合:名前一致・121m"
     }
    ]
   },
@@ -725870,7 +726007,7 @@
    ]
   },
   "way/474614171": {
-   "checked_at": "2026-12-06",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "和歌山中央郵便局",
    "relations": [
@@ -725879,8 +726016,21 @@
      "company": "日本郵便",
      "source_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P30.html",
      "note": "国土数値情報（郵便局・2013年）の「和歌山中央郵便局」。地図の建物とは位置で対応・未確認（移転・廃止の可能性あり）"
+    },
+    {
+     "role": "designer",
+     "company": "郵政大臣官房建築部",
+     "source_url": "https://bb-building.net/city/info/3416.html",
+     "note": "未確認（位置だけで対応）。設計 郵政大臣官房建築部。和歌山中央郵便局（1963年・地上4階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "郵政省",
+     "source_url": "https://bb-building.net/city/info/3416.html",
+     "note": "未確認（位置だけで対応）。建築主 郵政省。和歌山中央郵便局（1963年・地上4階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
     }
-   ]
+   ],
+   "completed_year": 1963
   },
   "way/1435285367": {
    "checked_at": "2026-12-06",
@@ -851997,6 +852147,1607 @@
     }
    ],
    "completed_year": 2011
+  },
+  "way/158013852": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "奈良近鉄ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://bb-building.net/city/info/2401.html",
+     "note": "施工 奥村組。奈良近鉄ビル（1970年・8階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "坂倉建築研究所",
+     "source_url": "https://bb-building.net/city/info/2401.html",
+     "note": "設計 坂倉建築研究所。奈良近鉄ビル（1970年・8階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1970
+  },
+  "way/124708324": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "奈良県文化会館",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://bb-building.net/city/info/2407.html",
+     "note": "設計 日建設計。奈良県文化会館（1968年）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1968
+  },
+  "way/228070749": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "奈良センタービルディング",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://bb-building.net/city/info/2416.html",
+     "note": "施工 淺沼組・奥村組・森本組。奈良センタービル（1993年・6階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://bb-building.net/city/info/2416.html",
+     "note": "施工 淺沼組・奥村組・森本組。奈良センタービル（1993年・6階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "森本組",
+     "source_url": "https://bb-building.net/city/info/2416.html",
+     "note": "施工 淺沼組・奥村組・森本組。奈良センタービル（1993年・6階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "関電産業",
+     "source_url": "https://bb-building.net/city/info/2416.html",
+     "note": "建築主 関電産業。奈良センタービル（1993年・6階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1993
+  },
+  "way/313223222": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "KOTOWA 奈良公園 Premium View",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "村本建設",
+     "source_url": "https://bb-building.net/city/info/2433.html",
+     "note": "施工 村本建設。KOTOWA 奈良公園Premium View（2015年・2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "ジークPMC",
+     "source_url": "https://bb-building.net/city/info/2433.html",
+     "note": "設計 ジークPMC。KOTOWA 奈良公園Premium View（2015年・2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "ディアーズ・ブレイン",
+     "source_url": "https://bb-building.net/city/info/2433.html",
+     "note": "建築主 ディアーズ・ブレイン。KOTOWA 奈良公園Premium View（2015年・2階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 2015
+  },
+  "way/1423153255": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "奈良文化財研究所(本庁舎)",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://bb-building.net/city/info/2453.html",
+     "note": "施工 鴻池組。奈良文化財研究所新本庁舎（2018年・4階）bb-building.net。照合:名前一致・48m"
+    },
+    {
+     "role": "designer",
+     "company": "日本設計",
+     "source_url": "https://bb-building.net/city/info/2453.html",
+     "note": "設計 日本設計。奈良文化財研究所新本庁舎（2018年・4階）bb-building.net。照合:名前一致・48m"
+    },
+    {
+     "role": "developer",
+     "company": "奈良文化財研究所",
+     "source_url": "https://bb-building.net/city/info/2453.html",
+     "note": "建築主 奈良文化財研究所。奈良文化財研究所新本庁舎（2018年・4階）bb-building.net。照合:名前一致・48m"
+    }
+   ],
+   "completed_year": 2018
+  },
+  "way/231813417": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "正倉院",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水組",
+     "source_url": "https://bb-building.net/city/info/2677.html",
+     "note": "施工 清水組。正倉院東宝庫（1953年・地上2階）bb-building.net。照合:名前一致・109m"
+    },
+    {
+     "role": "designer",
+     "company": "宮内庁管理部",
+     "source_url": "https://bb-building.net/city/info/2677.html",
+     "note": "設計 宮内庁管理部。正倉院東宝庫（1953年・地上2階）bb-building.net。照合:名前一致・109m"
+    }
+   ],
+   "completed_year": 1953
+  },
+  "way/212613179": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "南都銀行 西大寺駅前ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/city/info/3387.html",
+     "note": "施工 大林組・三和建設JV。南都銀行 西大寺駅前ビル（2006年・地上5階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三和建設JV",
+     "source_url": "https://bb-building.net/city/info/3387.html",
+     "note": "施工 大林組・三和建設JV。南都銀行 西大寺駅前ビル（2006年・地上5階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所設計",
+     "source_url": "https://bb-building.net/city/info/3387.html",
+     "note": "設計 三菱地所設計。南都銀行 西大寺駅前ビル（2006年・地上5階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 2006
+  },
+  "way/98093573": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "ならファミリー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://bb-building.net/city/info/3389.html",
+     "note": "施工 清水建設・大日本土木・村本建設・三菱建設・三和JV。ならファミリー（1992年・地上7階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大日本土木",
+     "source_url": "https://bb-building.net/city/info/3389.html",
+     "note": "施工 清水建設・大日本土木・村本建設・三菱建設・三和JV。ならファミリー（1992年・地上7階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "村本建設",
+     "source_url": "https://bb-building.net/city/info/3389.html",
+     "note": "施工 清水建設・大日本土木・村本建設・三菱建設・三和JV。ならファミリー（1992年・地上7階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三菱建設",
+     "source_url": "https://bb-building.net/city/info/3389.html",
+     "note": "施工 清水建設・大日本土木・村本建設・三菱建設・三和JV。ならファミリー（1992年・地上7階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三和JV",
+     "source_url": "https://bb-building.net/city/info/3389.html",
+     "note": "施工 清水建設・大日本土木・村本建設・三菱建設・三和JV。ならファミリー（1992年・地上7階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "東畑建築事務所",
+     "source_url": "https://bb-building.net/city/info/3389.html",
+     "note": "設計 東畑建築事務所。ならファミリー（1992年・地上7階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "ダイヤモンドファミリー",
+     "source_url": "https://bb-building.net/city/info/3389.html",
+     "note": "建築主 ダイヤモンドファミリー。ならファミリー（1992年・地上7階・地下2階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1992
+  },
+  "way/596076912": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "橿原市役所分庁舎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/city/info/1775.html",
+     "note": "施工 大林組。橿原市役所分庁舎+カンデオホテルズ（2018年・10階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "梓設計",
+     "source_url": "https://bb-building.net/city/info/1775.html",
+     "note": "設計 梓設計。橿原市役所分庁舎+カンデオホテルズ（2018年・10階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "PFI八木駅南市有地活用",
+     "source_url": "https://bb-building.net/city/info/1775.html",
+     "note": "建築主 PFI八木駅南市有地活用（PFI事業　代表：大林組）。橿原市役所分庁舎+カンデオホテルズ（2018年・10階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 2018
+  },
+  "way/481554847": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "大和信用金庫 八木支店",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "中尾組など",
+     "source_url": "https://bb-building.net/city/info/1776.html",
+     "note": "施工 中尾組など。大和信用金庫八木支店ビル（2008年・5階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "東西建築サービス",
+     "source_url": "https://bb-building.net/city/info/1776.html",
+     "note": "設計 東西建築サービス。大和信用金庫八木支店ビル（2008年・5階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "大和信用金庫",
+     "source_url": "https://bb-building.net/city/info/1776.html",
+     "note": "建築主 大和信用金庫。大和信用金庫八木支店ビル（2008年・5階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 2008
+  },
+  "way/803690645": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "一号棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "石田組",
+     "source_url": "https://bb-building.net/city/info/2669.html",
+     "note": "施工 石田組。天理大学 1号棟（1926年・地上3階（一部4階））bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "武田五一",
+     "source_url": "https://bb-building.net/city/info/2669.html",
+     "note": "設計 武田五一、岩﨑平太郎。天理大学 1号棟（1926年・地上3階（一部4階））bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "岩﨑平太郎",
+     "source_url": "https://bb-building.net/city/info/2669.html",
+     "note": "設計 武田五一、岩﨑平太郎。天理大学 1号棟（1926年・地上3階（一部4階））bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1926
+  },
+  "way/1168175138": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "大和郡山市役所",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "山田守建築事務所",
+     "source_url": "https://bb-building.net/city/info/1783.html",
+     "note": "設計 山田守建築事務所。大和郡山市庁舎（1962年～・4階）bb-building.net。照合:名前一致・81m"
+    }
+   ],
+   "completed_year": 1962
+  },
+  "way/1050711305": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "奈良県赤十字血液センター",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大忠建設",
+     "source_url": "https://bb-building.net/city/info/2672.html",
+     "note": "施工 大忠建設。奈良県赤十字血液センター（1982年・地上2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "ベニス・スタジオ建築設計事務所",
+     "source_url": "https://bb-building.net/city/info/2672.html",
+     "note": "設計 ベニス・スタジオ建築設計事務所。奈良県赤十字血液センター（1982年・地上2階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1982
+  },
+  "way/484360277": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "紀伊中ノ島駅",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本国有鉄道",
+     "source_url": "https://bb-building.net/city/info/3408.html",
+     "note": "建築主 日本国有鉄道。紀伊中ノ島駅舎（1935年・地上1階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1935
+  },
+  "way/449637502": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "わかやま歴史館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "日紀建設",
+     "source_url": "https://bb-building.net/city/info/3410.html",
+     "note": "施工 日紀建設（改修施工）。わかやま歴史館（和歌山市役所南別館）（1959年、2015年（改修）・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "ライトコーポレーション",
+     "source_url": "https://bb-building.net/city/info/3410.html",
+     "note": "設計 ライトコーポレーション（改修設計）。わかやま歴史館（和歌山市役所南別館）（1959年、2015年（改修）・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "和歌山市",
+     "source_url": "https://bb-building.net/city/info/3410.html",
+     "note": "建築主 和歌山市。わかやま歴史館（和歌山市役所南別館）（1959年、2015年（改修）・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1959
+  },
+  "way/474194925": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "和歌山商工会議所",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://bb-building.net/city/info/3411.html",
+     "note": "施工 清水建設。和歌山商工会議所（1969年・地上5階・地下2階／最高部高さ29.2m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "雑賀建設設計",
+     "source_url": "https://bb-building.net/city/info/3411.html",
+     "note": "設計 雑賀建設設計。和歌山商工会議所（1969年・地上5階・地下2階／最高部高さ29.2m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "和歌山商工会議所",
+     "source_url": "https://bb-building.net/city/info/3411.html",
+     "note": "建築主 和歌山商工会議所。和歌山商工会議所（1969年・地上5階・地下2階／最高部高さ29.2m）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1969
+  },
+  "way/395032405": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "和歌山市役所",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/city/info/3413.html",
+     "note": "施工 大成建設。和歌山市役所本庁舎（1976年・地上14階・地下2階／軒高53.0m・最高部高さ61.2m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "久米建築事務所",
+     "source_url": "https://bb-building.net/city/info/3413.html",
+     "note": "設計 久米建築事務所。和歌山市役所本庁舎（1976年・地上14階・地下2階／軒高53.0m・最高部高さ61.2m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "和歌山市",
+     "source_url": "https://bb-building.net/city/info/3413.html",
+     "note": "建築主 和歌山市。和歌山市役所本庁舎（1976年・地上14階・地下2階／軒高53.0m・最高部高さ61.2m）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1976
+  },
+  "way/547850563": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "ニッセイ和歌山ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "NTT西日本",
+     "source_url": "https://bb-building.net/city/info/3417.html",
+     "note": "建築主 NTT西日本。NTT西日本 公園前ビル（和歌山支店）（・7階）bb-building.net。照合:名前一致・134m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://bb-building.net/city/info/3446.html",
+     "note": "施工 竹中工務店・淺沼組。ニッセイ和歌山ビル（1989年・地上12階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://bb-building.net/city/info/3446.html",
+     "note": "施工 竹中工務店・淺沼組。ニッセイ和歌山ビル（1989年・地上12階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "日本生命保険本店建築課",
+     "source_url": "https://bb-building.net/city/info/3446.html",
+     "note": "設計 日本生命保険本店建築課 ・竹中工務店。ニッセイ和歌山ビル（1989年・地上12階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://bb-building.net/city/info/3446.html",
+     "note": "設計 日本生命保険本店建築課 ・竹中工務店。ニッセイ和歌山ビル（1989年・地上12階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "日本生命保険",
+     "source_url": "https://bb-building.net/city/info/3446.html",
+     "note": "建築主 日本生命保険。ニッセイ和歌山ビル（1989年・地上12階・地下1階）bb-building.net。照合:名前一致・0m"
+    }
+   ]
+  },
+  "way/482004240": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "和歌山地方裁判所和歌山検察審査会",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://bb-building.net/city/info/3418.html",
+     "note": "施工 竹中工務店。和歌山地方裁判所（2013年・地上6階/地下1階）bb-building.net。照合:名前一致・43m"
+    },
+    {
+     "role": "designer",
+     "company": "安井建築設計事務所",
+     "source_url": "https://bb-building.net/city/info/3418.html",
+     "note": "設計 安井建築設計事務所。和歌山地方裁判所（2013年・地上6階/地下1階）bb-building.net。照合:名前一致・43m"
+    },
+    {
+     "role": "developer",
+     "company": "法務省",
+     "source_url": "https://bb-building.net/city/info/3418.html",
+     "note": "建築主 法務省・最高裁判所。和歌山地方裁判所（2013年・地上6階/地下1階）bb-building.net。照合:名前一致・43m"
+    },
+    {
+     "role": "developer",
+     "company": "最高裁判所",
+     "source_url": "https://bb-building.net/city/info/3418.html",
+     "note": "建築主 法務省・最高裁判所。和歌山地方裁判所（2013年・地上6階/地下1階）bb-building.net。照合:名前一致・43m"
+    }
+   ],
+   "completed_year": 2013
+  },
+  "way/474194933": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "Wajima十番丁ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/city/info/3420.html",
+     "note": "施工 大林組・小池組JV。Wajima十番丁（2008年・地上14階/地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "小池組JV",
+     "source_url": "https://bb-building.net/city/info/3420.html",
+     "note": "施工 大林組・小池組JV。Wajima十番丁（2008年・地上14階/地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://bb-building.net/city/info/3420.html",
+     "note": "設計 日建設計。Wajima十番丁（2008年・地上14階/地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "和島興産",
+     "source_url": "https://bb-building.net/city/info/3420.html",
+     "note": "建築主 和島興産。Wajima十番丁（2008年・地上14階/地下1階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 2008
+  },
+  "way/474194937": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "みずほ銀行和歌山支店",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本勧業銀行",
+     "source_url": "https://bb-building.net/city/info/3421.html",
+     "note": "建築主 日本勧業銀行。旧みずほ銀行 和歌山支店（・地上2階）bb-building.net。照合:名前一致・0m"
+    }
+   ]
+  },
+  "way/460702378": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "三井住友銀行和歌山支店",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://bb-building.net/city/info/3423.html",
+     "note": "施工 清水建設。三井住友銀行 和歌山支店（1959年・地上3階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計工務",
+     "source_url": "https://bb-building.net/city/info/3423.html",
+     "note": "設計 日建設計工務。三井住友銀行 和歌山支店（1959年・地上3階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "住友銀行",
+     "source_url": "https://bb-building.net/city/info/3423.html",
+     "note": "建築主 住友銀行。三井住友銀行 和歌山支店（1959年・地上3階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1959
+  },
+  "way/1442613591": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "紀陽銀行本店ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/city/info/3432.html",
+     "note": "未確認（位置だけで対応）。施工 大林組。紀陽銀行本店ビル（1954年・地上5階・地下1階／軒高20.9m・最高部軒高23.34m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計工務",
+     "source_url": "https://bb-building.net/city/info/3432.html",
+     "note": "未確認（位置だけで対応）。設計 日建設計工務。紀陽銀行本店ビル（1954年・地上5階・地下1階／軒高20.9m・最高部軒高23.34m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "紀陽銀行",
+     "source_url": "https://bb-building.net/city/info/3432.html",
+     "note": "未確認（位置だけで対応）。建築主 紀陽銀行。紀陽銀行本店ビル（1954年・地上5階・地下1階／軒高20.9m・最高部軒高23.34m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+    }
+   ],
+   "completed_year": 1954
+  },
+  "way/460700485": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "フォルテワジマ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/city/info/3433.html",
+     "note": "施工 鹿島建設。フォルテワジワ（旧・丸正百貨店）（1990年・地上7階/地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/city/info/3433.html",
+     "note": "設計 鹿島建設。フォルテワジワ（旧・丸正百貨店）（1990年・地上7階/地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "丸正百貨店",
+     "source_url": "https://bb-building.net/city/info/3433.html",
+     "note": "建築主 丸正百貨店。フォルテワジワ（旧・丸正百貨店）（1990年・地上7階/地下1階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1990
+  },
+  "way/655866474": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "アパホテル和歌山",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://bb-building.net/city/info/3441.html",
+     "note": "施工 東急建設。アパホテル〈和歌山〉（1983年・地上9階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "池畠建築設計事務所",
+     "source_url": "https://bb-building.net/city/info/3441.html",
+     "note": "設計 池畠建築設計事務所。アパホテル〈和歌山〉（1983年・地上9階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "東映",
+     "source_url": "https://bb-building.net/city/info/3441.html",
+     "note": "建築主 東映。アパホテル〈和歌山〉（1983年・地上9階・地下2階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1983
+  },
+  "way/473573720": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "スマイルホテル駐車場",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://bb-building.net/city/info/3448.html",
+     "note": "施工 前田建設工業・東急建設共同企業体。スマイルホテル和歌山（1977年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設共同企業体",
+     "source_url": "https://bb-building.net/city/info/3448.html",
+     "note": "施工 前田建設工業・東急建設共同企業体。スマイルホテル和歌山（1977年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "冨家建築設計事務所",
+     "source_url": "https://bb-building.net/city/info/3448.html",
+     "note": "設計 冨家建築設計事務所。スマイルホテル和歌山（1977年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1977
+  },
+  "way/471688574": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "国土交通省和歌山河川国道事務所",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "国土交通省",
+     "source_url": "https://bb-building.net/city/info/3449.html",
+     "note": "建築主 国土交通省。和歌山河川国道事務所（・5階）bb-building.net。照合:名前一致・0m"
+    }
+   ]
+  },
+  "way/1035565339": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "旧和歌山県議会議事堂(一乗閣)",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三宅新右衛門",
+     "source_url": "https://bb-building.net/city/info/3403.html",
+     "note": "施工 三宅新右衛門・三宅重之助（建設時）。旧和歌山県議会議事堂（1898年・地上2階/12m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三宅重之助",
+     "source_url": "https://bb-building.net/city/info/3403.html",
+     "note": "施工 三宅新右衛門・三宅重之助（建設時）。旧和歌山県議会議事堂（1898年・地上2階/12m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "和歌山県",
+     "source_url": "https://bb-building.net/city/info/3403.html",
+     "note": "建築主 和歌山県。旧和歌山県議会議事堂（1898年・地上2階/12m）bb-building.net。照合:名前一致・0m"
+    }
+   ]
+  },
+  "way/712449749": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "ねごろ歴史資料館",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "アーキヴィジョン広谷スタジオ",
+     "source_url": "https://bb-building.net/city/info/3404.html",
+     "note": "設計 アーキヴィジョン広谷スタジオ。ねごろ歴史資料館（2016年・地上2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "岩出市",
+     "source_url": "https://bb-building.net/city/info/3404.html",
+     "note": "建築主 岩出市。ねごろ歴史資料館（2016年・地上2階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 2016
+  },
+  "way/322249752": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "島根県庁",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/city/info/1693.html",
+     "note": "施工 大成建設。島根県庁 本庁舎（1959年・地上6階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "建設省営繕局",
+     "source_url": "https://bb-building.net/city/info/1693.html",
+     "note": "設計 建設省営繕局（安田臣）。島根県庁 本庁舎（1959年・地上6階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "島根県",
+     "source_url": "https://bb-building.net/city/info/1693.html",
+     "note": "建築主 島根県。島根県庁 本庁舎（1959年・地上6階・地下2階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1959
+  },
+  "way/318181740": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "山陰合同銀行",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組など",
+     "source_url": "https://bb-building.net/city/info/1694.html",
+     "note": "施工 大林組など。山陰合同銀行本店ビル（1997年・14階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://bb-building.net/city/info/1694.html",
+     "note": "設計 日建設計。山陰合同銀行本店ビル（1997年・14階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "山陰合同銀行",
+     "source_url": "https://bb-building.net/city/info/1694.html",
+     "note": "建築主 山陰合同銀行。山陰合同銀行本店ビル（1997年・14階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1997
+  },
+  "way/319667112": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "松江市役所 本庁舎 本館 西棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://bb-building.net/city/info/1695.html",
+     "note": "施工 鴻池組。旧 松江市役所本館（1962年・地上3階）bb-building.net。照合:名前一致・59m"
+    },
+    {
+     "role": "designer",
+     "company": "中国地方建設局営繕部",
+     "source_url": "https://bb-building.net/city/info/1695.html",
+     "note": "設計 中国地方建設局営繕部。旧 松江市役所本館（1962年・地上3階）bb-building.net。照合:名前一致・59m"
+    },
+    {
+     "role": "developer",
+     "company": "松江市",
+     "source_url": "https://bb-building.net/city/info/1695.html",
+     "note": "建築主 松江市。旧 松江市役所本館（1962年・地上3階）bb-building.net。照合:名前一致・59m"
+    }
+   ],
+   "completed_year": 1962
+  },
+  "way/86982746": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "松江テルサ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/city/info/1696.html",
+     "note": "施工 大成建設・青木建設・まるなか建設共同企業体。松江テルサ本館（2000年・7階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "青木建設",
+     "source_url": "https://bb-building.net/city/info/1696.html",
+     "note": "施工 大成建設・青木建設・まるなか建設共同企業体。松江テルサ本館（2000年・7階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "まるなか建設共同企業体",
+     "source_url": "https://bb-building.net/city/info/1696.html",
+     "note": "施工 大成建設・青木建設・まるなか建設共同企業体。松江テルサ本館（2000年・7階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "石本",
+     "source_url": "https://bb-building.net/city/info/1696.html",
+     "note": "設計 石本・小革設計監理共同企業体。松江テルサ本館（2000年・7階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "小革設計監理共同企業体",
+     "source_url": "https://bb-building.net/city/info/1696.html",
+     "note": "設計 石本・小革設計監理共同企業体。松江テルサ本館（2000年・7階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "雇用",
+     "source_url": "https://bb-building.net/city/info/1696.html",
+     "note": "建築主 雇用・能力開発機構、松江勤労福祉振興協会。松江テルサ本館（2000年・7階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "能力開発機構",
+     "source_url": "https://bb-building.net/city/info/1696.html",
+     "note": "建築主 雇用・能力開発機構、松江勤労福祉振興協会。松江テルサ本館（2000年・7階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "松江勤労福祉振興協会",
+     "source_url": "https://bb-building.net/city/info/1696.html",
+     "note": "建築主 雇用・能力開発機構、松江勤労福祉振興協会。松江テルサ本館（2000年・7階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 2000
+  },
+  "way/310613012": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "一畑百貨店",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://bb-building.net/city/info/1697.html",
+     "note": "未確認（位置だけで対応）。施工 竹中工務店。一畑百貨店（1981年・地上6階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+    },
+    {
+     "role": "designer",
+     "company": "RIA建築綜合研究所",
+     "source_url": "https://bb-building.net/city/info/1697.html",
+     "note": "未確認（位置だけで対応）。設計 RIA建築綜合研究所。一畑百貨店（1981年・地上6階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+    }
+   ],
+   "completed_year": 1981
+  },
+  "way/321454283": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "島根県民会館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://bb-building.net/city/info/1698.html",
+     "note": "施工 鴻池組。島根県民会館（1968年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "安田臣建築設計事務所",
+     "source_url": "https://bb-building.net/city/info/1698.html",
+     "note": "設計 安田臣建築設計事務所。島根県民会館（1968年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "島根県",
+     "source_url": "https://bb-building.net/city/info/1698.html",
+     "note": "建築主 島根県。島根県民会館（1968年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1968
+  },
+  "way/322249751": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "島根県 議事堂",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/city/info/1699.html",
+     "note": "施工 大成建設。島根県議会議事堂（1959年・地上2階・一部3階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "建設省営繕局",
+     "source_url": "https://bb-building.net/city/info/1699.html",
+     "note": "設計 建設省営繕局（安田臣）。島根県議会議事堂（1959年・地上2階・一部3階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "島根県",
+     "source_url": "https://bb-building.net/city/info/1699.html",
+     "note": "建築主 島根県。島根県議会議事堂（1959年・地上2階・一部3階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1959
+  },
+  "way/427203809": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "島根県市町村振興センター",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建築",
+     "source_url": "https://bb-building.net/city/info/1701.html",
+     "note": "施工 清水建築・松江土建特別企業共同体。島根県市町村振興センター（1994年・6階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "松江土建特別企業共同体",
+     "source_url": "https://bb-building.net/city/info/1701.html",
+     "note": "施工 清水建築・松江土建特別企業共同体。島根県市町村振興センター（1994年・6階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://bb-building.net/city/info/1701.html",
+     "note": "設計 日建設計・建築技術センター特別共同企業体。島根県市町村振興センター（1994年・6階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "建築技術センター特別共同企業体",
+     "source_url": "https://bb-building.net/city/info/1701.html",
+     "note": "設計 日建設計・建築技術センター特別共同企業体。島根県市町村振興センター（1994年・6階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "島根県市町村総合事務組合",
+     "source_url": "https://bb-building.net/city/info/1701.html",
+     "note": "建築主 島根県市町村総合事務組合。島根県市町村振興センター（1994年・6階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1994
+  },
+  "way/52301155": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "旧NHK松江放送局",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "日本技術開発",
+     "source_url": "https://bb-building.net/city/info/1702.html",
+     "note": "設計 日本技術開発。旧・NHK松江放送局（1966年・3階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "日本放送協会",
+     "source_url": "https://bb-building.net/city/info/1702.html",
+     "note": "建築主 日本放送協会。旧・NHK松江放送局（1966年・3階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1966
+  },
+  "way/127302818": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "島根県立美術館",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "菊竹清訓",
+     "source_url": "https://bb-building.net/city/info/1703.html",
+     "note": "設計 菊竹清訓／菊竹清訓建築設計事務所。島根県立美術館（1998年・2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "菊竹清訓建築設計事務所",
+     "source_url": "https://bb-building.net/city/info/1703.html",
+     "note": "設計 菊竹清訓／菊竹清訓建築設計事務所。島根県立美術館（1998年・2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "島根県",
+     "source_url": "https://bb-building.net/city/info/1703.html",
+     "note": "建築主 島根県。島根県立美術館（1998年・2階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1998
+  },
+  "way/318056868": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "NTTドコモ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/city/info/1707.html",
+     "note": "施工 大林組。NTTドコモ島根ビル（2010年）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 2010
+  },
+  "way/900236879": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "島根銀行",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設など",
+     "source_url": "https://bb-building.net/city/info/1789.html",
+     "note": "施工 清水建設など。島根銀行本店ビル（2017年・13階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "石本建築事務所",
+     "source_url": "https://bb-building.net/city/info/1789.html",
+     "note": "設計 石本建築事務所。島根銀行本店ビル（2017年・13階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "島根銀行",
+     "source_url": "https://bb-building.net/city/info/1789.html",
+     "note": "建築主 島根銀行。島根銀行本店ビル（2017年・13階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 2017
+  },
+  "way/398106924": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "議会棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://bb-building.net/city/info/1710.html",
+     "note": "施工 熊谷組。鳥取県庁議会棟（1962年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "鳥取県営繕局",
+     "source_url": "https://bb-building.net/city/info/1710.html",
+     "note": "設計 鳥取県営繕局。鳥取県庁議会棟（1962年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "鳥取県",
+     "source_url": "https://bb-building.net/city/info/1710.html",
+     "note": "建築主 鳥取県。鳥取県庁議会棟（1962年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1962
+  },
+  "way/366058299": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "NKCビルヂング（旧 鳥取銀行若桜橋支店）",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "塚田隆建築研究所",
+     "source_url": "https://bb-building.net/city/info/1716.html",
+     "note": "未確認（位置だけで対応）。設計 塚田隆建築研究所（リノベーション）。NKCビルヂング（旧 鳥取銀行若桜橋支店）（1954年、2005年（リノベーション）・地上3階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "鳥取銀行",
+     "source_url": "https://bb-building.net/city/info/1716.html",
+     "note": "未確認（位置だけで対応）。建築主 鳥取銀行。NKCビルヂング（旧 鳥取銀行若桜橋支店）（1954年、2005年（リノベーション）・地上3階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+    }
+   ],
+   "completed_year": 1954
+  },
+  "way/277501623": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "鳥取銀行本店ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://bb-building.net/city/info/1720.html",
+     "note": "未確認（位置だけで対応）。施工 清水建設・大林組・戸田建設・大和建設。鳥取銀行本店ビル（1990年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/city/info/1720.html",
+     "note": "未確認（位置だけで対応）。施工 清水建設・大林組・戸田建設・大和建設。鳥取銀行本店ビル（1990年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://bb-building.net/city/info/1720.html",
+     "note": "未確認（位置だけで対応）。施工 清水建設・大林組・戸田建設・大和建設。鳥取銀行本店ビル（1990年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大和建設",
+     "source_url": "https://bb-building.net/city/info/1720.html",
+     "note": "未確認（位置だけで対応）。施工 清水建設・大林組・戸田建設・大和建設。鳥取銀行本店ビル（1990年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+    },
+    {
+     "role": "designer",
+     "company": "東畑建築事務所",
+     "source_url": "https://bb-building.net/city/info/1720.html",
+     "note": "未確認（位置だけで対応）。設計 東畑建築事務所・白兎設計事務所。鳥取銀行本店ビル（1990年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+    },
+    {
+     "role": "designer",
+     "company": "白兎設計事務所",
+     "source_url": "https://bb-building.net/city/info/1720.html",
+     "note": "未確認（位置だけで対応）。設計 東畑建築事務所・白兎設計事務所。鳥取銀行本店ビル（1990年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "鳥取銀行",
+     "source_url": "https://bb-building.net/city/info/1720.html",
+     "note": "未確認（位置だけで対応）。建築主 鳥取銀行。鳥取銀行本店ビル（1990年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+    }
+   ],
+   "completed_year": 1990
+  },
+  "way/343463745": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "丸由百貨店",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/city/info/1722.html",
+     "note": "施工 大成建設。丸由百貨店（旧・鳥取大丸）（1975年・地上5階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "黒川紀章",
+     "source_url": "https://bb-building.net/city/info/1722.html",
+     "note": "設計 黒川紀章。丸由百貨店（旧・鳥取大丸）（1975年・地上5階・地下2階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1975
+  },
+  "way/175991830": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "徳島県庁",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/city/info/1616.html",
+     "note": "施工 大成建設、大林組、鹿島建設、清水建設、西松建設。徳島県庁舎（1986年・地上11階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/city/info/1616.html",
+     "note": "施工 大成建設、大林組、鹿島建設、清水建設、西松建設。徳島県庁舎（1986年・地上11階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/city/info/1616.html",
+     "note": "施工 大成建設、大林組、鹿島建設、清水建設、西松建設。徳島県庁舎（1986年・地上11階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://bb-building.net/city/info/1616.html",
+     "note": "施工 大成建設、大林組、鹿島建設、清水建設、西松建設。徳島県庁舎（1986年・地上11階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://bb-building.net/city/info/1616.html",
+     "note": "施工 大成建設、大林組、鹿島建設、清水建設、西松建設。徳島県庁舎（1986年・地上11階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "徳島県",
+     "source_url": "https://bb-building.net/city/info/1616.html",
+     "note": "建築主 徳島県。徳島県庁舎（1986年・地上11階・地下2階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1986
+  },
+  "way/203686627": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "徳島市役所",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "山下設計",
+     "source_url": "https://bb-building.net/city/info/1617.html",
+     "note": "設計 山下設計。徳島市役所本館（1984年・地上14階・地下2階／61.6m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "徳島市",
+     "source_url": "https://bb-building.net/city/info/1617.html",
+     "note": "建築主 徳島市。徳島市役所本館（1984年・地上14階・地下2階／61.6m）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1984
+  },
+  "way/176081902": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "徳島県警察本部",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://bb-building.net/city/info/1618.html",
+     "note": "設計 日建設計。徳島県警察本部庁舎（1990年・10階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1990
+  },
+  "way/176081820": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "徳島県議会",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/city/info/1619.html",
+     "note": "施工 大成建設・大林組・鹿島建設・清水建設・西松建設（JV）。徳島県庁議会庁舎（1986年・地上4階/高さ20.5m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/city/info/1619.html",
+     "note": "施工 大成建設・大林組・鹿島建設・清水建設・西松建設（JV）。徳島県庁議会庁舎（1986年・地上4階/高さ20.5m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/city/info/1619.html",
+     "note": "施工 大成建設・大林組・鹿島建設・清水建設・西松建設（JV）。徳島県庁議会庁舎（1986年・地上4階/高さ20.5m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://bb-building.net/city/info/1619.html",
+     "note": "施工 大成建設・大林組・鹿島建設・清水建設・西松建設（JV）。徳島県庁議会庁舎（1986年・地上4階/高さ20.5m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://bb-building.net/city/info/1619.html",
+     "note": "施工 大成建設・大林組・鹿島建設・清水建設・西松建設（JV）。徳島県庁議会庁舎（1986年・地上4階/高さ20.5m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "日本設計事務所",
+     "source_url": "https://bb-building.net/city/info/1619.html",
+     "note": "設計 日本設計事務所（現・日本設計）。徳島県庁議会庁舎（1986年・地上4階/高さ20.5m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "日本設計)",
+     "source_url": "https://bb-building.net/city/info/1619.html",
+     "note": "設計 日本設計事務所（現・日本設計）。徳島県庁議会庁舎（1986年・地上4階/高さ20.5m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "徳島県",
+     "source_url": "https://bb-building.net/city/info/1619.html",
+     "note": "建築主 徳島県。徳島県庁議会庁舎（1986年・地上4階/高さ20.5m）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1986
+  },
+  "way/176138612": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "徳島グランヴィリオホテル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本たばこ産業",
+     "source_url": "https://bb-building.net/city/info/1620.html",
+     "note": "建築主 日本たばこ産業。徳島グランヴィリオホテル（1991年・地上15階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1991
+  },
+  "way/203686632": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "徳島市議会",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "山下設計",
+     "source_url": "https://bb-building.net/city/info/1621.html",
+     "note": "設計 山下設計。徳島市役所南館（1986年・地上5階・地下1階／25.1m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "徳島市",
+     "source_url": "https://bb-building.net/city/info/1621.html",
+     "note": "建築主 徳島市。徳島市役所南館（1986年・地上5階・地下1階／25.1m）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1986
+  },
+  "way/365951420": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "徳島大正銀行",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://bb-building.net/city/info/1623.html",
+     "note": "施工 五洋建設・国際（JV）。徳島大正銀行本店ビル（2015年・地上10階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "国際",
+     "source_url": "https://bb-building.net/city/info/1623.html",
+     "note": "施工 五洋建設・国際（JV）。徳島大正銀行本店ビル（2015年・地上10階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "松田平田設計",
+     "source_url": "https://bb-building.net/city/info/1623.html",
+     "note": "設計 松田平田設計。徳島大正銀行本店ビル（2015年・地上10階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "徳島銀行",
+     "source_url": "https://bb-building.net/city/info/1623.html",
+     "note": "建築主 徳島銀行（現・徳島大正銀行）。徳島大正銀行本店ビル（2015年・地上10階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "徳島大正銀行)",
+     "source_url": "https://bb-building.net/city/info/1623.html",
+     "note": "建築主 徳島銀行（現・徳島大正銀行）。徳島大正銀行本店ビル（2015年・地上10階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 2015
+  },
+  "way/295388132": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "NKH徳島放送会館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "安藤ハザマ",
+     "source_url": "https://bb-building.net/city/info/1625.html",
+     "note": "施工 安藤ハザマ。NHK徳島放送局/日本放送協会徳島放送会館（2006年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "日本放送協会",
+     "source_url": "https://bb-building.net/city/info/1625.html",
+     "note": "設計 日本放送協会・日建設計。NHK徳島放送局/日本放送協会徳島放送会館（2006年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://bb-building.net/city/info/1625.html",
+     "note": "設計 日本放送協会・日建設計。NHK徳島放送局/日本放送協会徳島放送会館（2006年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "日本放送協会",
+     "source_url": "https://bb-building.net/city/info/1625.html",
+     "note": "建築主 日本放送協会。NHK徳島放送局/日本放送協会徳島放送会館（2006年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 2006
+  },
+  "way/226021281": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "阿波おどり会館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://bb-building.net/city/info/1627.html",
+     "note": "施工 清水建設。阿波おどり会館（1999年・地上5階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "東畑建築事務所",
+     "source_url": "https://bb-building.net/city/info/1627.html",
+     "note": "設計 東畑建築事務所。阿波おどり会館（1999年・地上5階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "徳島市",
+     "source_url": "https://bb-building.net/city/info/1627.html",
+     "note": "建築主 徳島市。阿波おどり会館（1999年・地上5階・地下1階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1999
+  },
+  "way/177354950": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "アミコビル東館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/city/info/1632.html",
+     "note": "施工 鹿島建設、大成建設、不動建設。アミコビル（1983年・地上11階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/city/info/1632.html",
+     "note": "施工 鹿島建設、大成建設、不動建設。アミコビル（1983年・地上11階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "不動建設",
+     "source_url": "https://bb-building.net/city/info/1632.html",
+     "note": "施工 鹿島建設、大成建設、不動建設。アミコビル（1983年・地上11階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "アール・アイ・エー建築綜合研究所",
+     "source_url": "https://bb-building.net/city/info/1632.html",
+     "note": "設計 アール・アイ・エー建築綜合研究所。アミコビル（1983年・地上11階・地下2階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "徳島駅前西地区市街地再開発組合",
+     "source_url": "https://bb-building.net/city/info/1632.html",
+     "note": "建築主 徳島駅前西地区市街地再開発組合。アミコビル（1983年・地上11階・地下2階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1983
+  },
+  "way/178139908": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "あわぎんホール",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "西山夘三",
+     "source_url": "https://bb-building.net/city/info/1633.html",
+     "note": "設計 西山夘三。徳島県郷土文化会館/あわぎんホール（1971年・5階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1971
+  },
+  "way/310892020": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "阿波銀行事務センター",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "阿波銀行",
+     "source_url": "https://bb-building.net/city/info/1635.html",
+     "note": "建築主 阿波銀行。阿波銀行事務センター（1973年・6階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1973
+  },
+  "way/324701142": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "和木町役場",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/city/info/2906.html",
+     "note": "施工 鹿島建設。和木町庁舎（1975年・地上3階・塔屋1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "黒川紀章建築都市設計事務所",
+     "source_url": "https://bb-building.net/city/info/2906.html",
+     "note": "設計 黒川紀章建築都市設計事務所（黒川紀章）。和木町庁舎（1975年・地上3階・塔屋1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "和木町",
+     "source_url": "https://bb-building.net/city/info/2906.html",
+     "note": "建築主 和木町。和木町庁舎（1975年・地上3階・塔屋1階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1975
+  },
+  "way/324704734": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "文化会館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "和木町",
+     "source_url": "https://bb-building.net/city/info/2904.html",
+     "note": "建築主 和木町。和木町文化会館（1992年）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1992
+  },
+  "way/324704739": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "和木美術館",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "松重設計",
+     "source_url": "https://bb-building.net/city/info/2905.html",
+     "note": "設計 松重設計。和木美術館（アートウィング）（2003年・地上1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "和木町",
+     "source_url": "https://bb-building.net/city/info/2905.html",
+     "note": "建築主 和木町。和木美術館（アートウィング）（2003年・地上1階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 2003
+  },
+  "way/601516431": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "下関市役所",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/city/info/1890.html",
+     "note": "施工 大林組。旧・下関市庁舎（1955年（本館）・地上8階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "designer",
+     "company": "田中誠",
+     "source_url": "https://bb-building.net/city/info/1890.html",
+     "note": "設計 田中誠（設計原案）。旧・下関市庁舎（1955年（本館）・地上8階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "下関市",
+     "source_url": "https://bb-building.net/city/info/1890.html",
+     "note": "建築主 下関市。旧・下関市庁舎（1955年（本館）・地上8階）bb-building.net。照合:名前一致・0m"
+    }
+   ],
+   "completed_year": 1955
+  },
+  "way/382829655": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "下関勤労福祉会館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "下関市",
+     "source_url": "https://bb-building.net/city/info/1892.html",
+     "note": "建築主 下関市。下関市勤労福祉会館本館（1981年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+    }
+   ]
   }
  }
 }

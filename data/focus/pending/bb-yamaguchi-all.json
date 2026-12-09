@@ -1,0 +1,59 @@
+{
+ "way/324701142": {
+  "name": "和木町役場",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://bb-building.net/city/info/2906.html",
+    "note": "施工 鹿島建設。和木町庁舎（1975年・地上3階・塔屋1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "黒川紀章建築都市設計事務所",
+    "source_url": "https://bb-building.net/city/info/2906.html",
+    "note": "設計 黒川紀章建築都市設計事務所（黒川紀章）。和木町庁舎（1975年・地上3階・塔屋1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "和木町",
+    "source_url": "https://bb-building.net/city/info/2906.html",
+    "note": "建築主 和木町。和木町庁舎（1975年・地上3階・塔屋1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1975
+ },
+ "way/324704734": {
+  "name": "文化会館",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "和木町",
+    "source_url": "https://bb-building.net/city/info/2904.html",
+    "note": "建築主 和木町。和木町文化会館（1992年）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1992
+ },
+ "way/324704739": {
+  "name": "和木美術館",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "松重設計",
+    "source_url": "https://bb-building.net/city/info/2905.html",
+    "note": "設計 松重設計。和木美術館（アートウィング）（2003年・地上1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "和木町",
+    "source_url": "https://bb-building.net/city/info/2905.html",
+    "note": "建築主 和木町。和木美術館（アートウィング）（2003年・地上1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2003
+ }
+}

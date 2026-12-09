@@ -1,0 +1,45 @@
+{
+ "way/601516431": {
+  "name": "下関市役所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/1890.html",
+    "note": "施工 大林組。旧・下関市庁舎（1955年（本館）・地上8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "田中誠",
+    "source_url": "https://bb-building.net/city/info/1890.html",
+    "note": "設計 田中誠（設計原案）。旧・下関市庁舎（1955年（本館）・地上8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "下関市",
+    "source_url": "https://bb-building.net/city/info/1890.html",
+    "note": "建築主 下関市。旧・下関市庁舎（1955年（本館）・地上8階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1955
+ },
+ "way/382829655": {
+  "name": "下関勤労福祉会館",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "下関市",
+    "source_url": "https://bb-building.net/city/info/1892.html",
+    "note": "建築主 下関市。下関市勤労福祉会館本館（1981年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "下関市",
+    "source_url": "https://bb-building.net/city/info/1893.html",
+    "note": "建築主 下関市。下関市勤労福祉会館体育館（1981年・地上2階）bb-building.net。照合:名前一致・27m"
+   }
+  ],
+  "unknown": []
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "way/1035565339": {
+  "name": "旧和歌山県議会議事堂(一乗閣)",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "三宅新右衛門",
+    "source_url": "https://bb-building.net/city/info/3403.html",
+    "note": "施工 三宅新右衛門・三宅重之助（建設時）。旧和歌山県議会議事堂（1898年・地上2階/12m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "三宅重之助",
+    "source_url": "https://bb-building.net/city/info/3403.html",
+    "note": "施工 三宅新右衛門・三宅重之助（建設時）。旧和歌山県議会議事堂（1898年・地上2階/12m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "和歌山県",
+    "source_url": "https://bb-building.net/city/info/3403.html",
+    "note": "建築主 和歌山県。旧和歌山県議会議事堂（1898年・地上2階/12m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": []
+ },
+ "way/712449749": {
+  "name": "ねごろ歴史資料館",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "アーキヴィジョン広谷スタジオ",
+    "source_url": "https://bb-building.net/city/info/3404.html",
+    "note": "設計 アーキヴィジョン広谷スタジオ。ねごろ歴史資料館（2016年・地上2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "岩出市",
+    "source_url": "https://bb-building.net/city/info/3404.html",
+    "note": "建築主 岩出市。ねごろ歴史資料館（2016年・地上2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2016
+ }
+}

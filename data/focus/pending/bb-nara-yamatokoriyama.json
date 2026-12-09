@@ -1,0 +1,34 @@
+{
+ "way/1168175138": {
+  "name": "大和郡山市役所",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "山田守建築事務所",
+    "source_url": "https://bb-building.net/city/info/1783.html",
+    "note": "設計 山田守建築事務所。大和郡山市庁舎（1962年～・4階）bb-building.net。照合:名前一致・81m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1962
+ },
+ "way/1050711305": {
+  "name": "奈良県赤十字血液センター",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大忠建設",
+    "source_url": "https://bb-building.net/city/info/2672.html",
+    "note": "施工 大忠建設。奈良県赤十字血液センター（1982年・地上2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "ベニス・スタジオ建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/2672.html",
+    "note": "設計 ベニス・スタジオ建築設計事務所。奈良県赤十字血液センター（1982年・地上2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1982
+ }
+}
