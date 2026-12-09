@@ -245494,7 +245494,7 @@
    "memo": "位置と階数が近い物件「マーベラス門司港」（福岡県北九州市門司区西海岸１丁目６－６、11階、管理会社 東福互光・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/570301）と対応する可能性（推定・距離23m）。名前で確認できないため未登録"
   },
   "way/292429354": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-09",
    "unknown": [
     "general_contractor"
    ],
@@ -245506,7 +245506,8 @@
      "source_url": "https://t23m-navi.jp/indexes/d/321618",
      "note": "管理会社（マンションナビ物件概要）"
     }
-   ]
+   ],
+   "memo": "標準検索1回で出ず"
   },
   "way/1389403504": {
    "checked_at": "2026-11-21",
@@ -246462,7 +246463,7 @@
    "memo": "位置と階数が近い物件「オリエントハイツ和白2」（福岡県福岡市東区和白丘２丁目５－２４、5階、管理会社 東急コミュニティー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/375717）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
   },
   "way/182465064": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "アイランドタワースカイクラブ",
    "relations": [
@@ -246483,11 +246484,17 @@
      "company": "ビジネス・ワンファシリティーズ",
      "source_url": "https://t23m-navi.jp/indexes/d/334655",
      "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "松本組",
+     "source_url": "https://www.mec-h.com/selection/detail/B05632",
+     "note": "竹中・松本組の共同企業体（ポータル掲載）"
     }
    ]
   },
   "way/766600645": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "アーバンパレス香椎照葉",
    "relations": [
@@ -246532,11 +246539,29 @@
      "company": "香椎照葉プロジェクト共同事業体",
      "source_url": "https://www.fkd.co.jp/works/14236/",
      "note": "建築主（発注者）／アーバンパレス香椎照葉／竣工2020年／新築（ページに工事種別の明記なし）／設計:サニム建築設計・久保建築設計"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工不動産ホールディングス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4208520",
+     "note": "売主（分譲時）"
+    },
+    {
+     "role": "developer",
+     "company": "エストラスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/4208520",
+     "note": "売主（分譲時）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "福田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4208520",
+     "note": "福田・TSUCHIYA建設工事共同企業体（東棟・未確認）"
     }
    ]
   },
   "way/740932382": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "アイタワー",
    "relations": [
@@ -246557,11 +246582,23 @@
      "company": "西鉄不動産",
      "source_url": "https://t23m-navi.jp/indexes/d/4190390",
      "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "developer",
+     "company": "NIPPO",
+     "source_url": "https://www.e-mansion.co.jp/bbs/thread/551565/",
+     "note": "売主（分譲時）"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.e-mansion.co.jp/bbs/thread/551565/",
+     "note": "売主（分譲時）"
     }
    ]
   },
   "way/1083026582": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "照葉ザ・タワー",
    "relations": [
@@ -246586,7 +246623,7 @@
    ]
   },
   "way/751190512": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "センターマークスタワー",
    "relations": [
@@ -246601,6 +246638,24 @@
      "company": "西鉄不動産",
      "source_url": "https://t23m-navi.jp/indexes/d/4206663",
      "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "developer",
+     "company": "西日本鉄道",
+     "source_url": "https://www.mec-h.com/mt-selection/detail/M01173",
+     "note": "分譲会社（分譲時資料）"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://www.mec-h.com/mt-selection/detail/M01173",
+     "note": "分譲会社（分譲時資料）"
+    },
+    {
+     "role": "developer",
+     "company": "京阪電鉄不動産",
+     "source_url": "https://www.mec-h.com/mt-selection/detail/M01173",
+     "note": "分譲会社（分譲時資料）"
     }
    ]
   },
@@ -252923,7 +252978,7 @@
    "memo": "位置と階数が近い物件「クローバーマンション空港東」（福岡県福岡市博多区浦田１丁目９－２、6階、管理会社 穴吹ハウジングサービス・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/342545）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
   },
   "way/1066686480": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-09",
    "unknown": [
     "property_manager"
    ],
@@ -252940,11 +252995,23 @@
      "company": "三菱地所レジデンス",
      "source_url": "https://t23m-navi.jp/indexes/d/4207833",
      "note": "旧分譲主"
+    },
+    {
+     "role": "developer",
+     "company": "積水ハウス",
+     "source_url": "https://www.mec-h.com/mt-selection/detail/M01193",
+     "note": "分譲会社"
+    },
+    {
+     "role": "developer",
+     "company": "西日本鉄道",
+     "source_url": "https://www.mec-h.com/mt-selection/detail/M01193",
+     "note": "分譲会社"
     }
    ]
   },
   "way/1066686481": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "ザ・パークハウス福岡タワーズEAST",
    "relations": [
@@ -252965,6 +253032,18 @@
      "company": "三菱地所コミュニティ",
      "source_url": "https://t23m-navi.jp/indexes/d/4211712",
      "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "developer",
+     "company": "積水ハウス",
+     "source_url": "https://www.mec-h.com/mt-selection/detail/M01193",
+     "note": "分譲会社"
+    },
+    {
+     "role": "developer",
+     "company": "西日本鉄道",
+     "source_url": "https://www.mec-h.com/mt-selection/detail/M01193",
+     "note": "分譲会社"
     }
    ]
   },
@@ -262563,7 +262642,7 @@
    "memo": "位置と階数が近い物件「ロマネスクシーサイドパーク百道」（福岡県福岡市早良区百道１丁目３４－２０、8階、管理会社 長谷工コミュニティ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1259675）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
   },
   "way/1006015664": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "ブリリアタワー西新",
    "relations": [
@@ -262584,6 +262663,18 @@
      "company": "東京建物アメニティサポート",
      "source_url": "https://t23m-navi.jp/indexes/d/4207830",
      "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://www.mec-h.com/mt-selection/detail/M01178",
+     "note": "分譲会社（媒体で表記が異なる）"
+    },
+    {
+     "role": "developer",
+     "company": "西日本鉄道",
+     "source_url": "https://www.mec-h.com/mt-selection/detail/M01178",
+     "note": "分譲会社（媒体で表記が異なる）"
     }
    ]
   },
@@ -339882,7 +339973,7 @@
    ]
   },
   "way/766600646": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "アーバンパレス香椎照葉",
    "relations": [
@@ -339909,6 +340000,30 @@
      "company": "香椎照葉プロジェクト共同事業体",
      "source_url": "https://www.fkd.co.jp/works/14236/",
      "note": "建築主（発注者）／アーバンパレス香椎照葉／竣工2020年／新築（ページに工事種別の明記なし）／設計:サニム建築設計・久保建築設計"
+    },
+    {
+     "role": "developer",
+     "company": "第一交通産業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4208520",
+     "note": "売主（分譲時）"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工不動産ホールディングス",
+     "source_url": "https://t23m-navi.jp/indexes/d/4208520",
+     "note": "売主（分譲時）"
+    },
+    {
+     "role": "developer",
+     "company": "エストラスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/4208520",
+     "note": "売主（分譲時）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "福田建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4208520",
+     "note": "福田・TSUCHIYA建設工事共同企業体（東棟・未確認）"
     }
    ]
   },
@@ -348138,7 +348253,7 @@
    ]
   },
   "way/1242096104": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "グランドパレス一枝",
    "relations": [
@@ -348147,6 +348262,12 @@
      "company": "川口建設",
      "source_url": "https://www.kawa-ken.co.jp/works/%e3%82%b0%e3%83%a9%e3%83%b3%e3%83%89%e3%83%91%e3%83%ac%e3%82%b9%e4%b8%80%e6%9e%9d/",
      "note": "未確認・名前の一部一致／グランドパレス一枝／竣工2021年／新築（ページに工事種別の明記なし）"
+    },
+    {
+     "role": "developer",
+     "company": "第一交通産業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4211764",
+     "note": "旧分譲主"
     }
    ]
   },
@@ -348898,8 +349019,10 @@
    ]
   },
   "way/1240042170": {
-   "checked_at": "2026-11-25",
-   "unknown": [],
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "developer"
+   ],
    "name": "ギャラン竪町",
    "relations": [
     {
@@ -348908,7 +349031,8 @@
      "source_url": "https://www.kawa-ken.co.jp/works/%e3%82%ae%e3%83%a3%e3%83%a9%e3%83%b3%e7%ab%aa%e7%94%ba/",
      "note": "未確認・名前の一部一致／ギャラン竪町／竣工2017年／新築（ページに工事種別の明記なし）"
     }
-   ]
+   ],
+   "memo": "標準検索1回で出ず（別物件のみヒット）"
   },
   "way/1525230764": {
    "checked_at": "2026-11-25",
@@ -881453,6 +881577,314 @@
      "note": "青葉区春日町・17階の同名物件（分譲時パンフレット由来）"
     }
    ]
+  },
+  "way/1083026584": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "アイランドシティオーシャン＆フォレストタワーレジデンスWEST",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.livable.co.jp/mansion/C40264449/",
+     "note": "不動産ポータル掲載"
+    },
+    {
+     "role": "developer",
+     "company": "積水ハウス",
+     "source_url": "https://www.livable.co.jp/mansion/C40264449/",
+     "note": "分譲は積水ハウスほか2社（他の2社は未確認）"
+    }
+   ]
+  },
+  "way/1083026585": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "アイランドシティオーシャン＆フォレストタワーレジデンスEAST",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.livable.co.jp/mansion/C40264449/",
+     "note": "不動産ポータル掲載"
+    },
+    {
+     "role": "developer",
+     "company": "積水ハウス",
+     "source_url": "https://www.livable.co.jp/mansion/C40264449/",
+     "note": "分譲は積水ハウスほか2社（他の2社は未確認）"
+    }
+   ]
+  },
+  "way/600283500": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "モントーレ香椎浜サーフタワーウエストウイング",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "西武ハウス",
+     "source_url": "https://www.mec-h.com/selection/detail/B05417",
+     "note": "売主（分譲時）。施工は旭・松山・宮川の共同企業体とあるが正式社名未確認"
+    }
+   ]
+  },
+  "relation/10040122": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ヒルトン福岡シーホーク",
+   "relations": [],
+   "memo": "標準検索1回（施工会社）で出ず"
+  },
+  "way/772670439": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "福岡タワー",
+   "relations": [],
+   "memo": "標準検索1回で出ず（Wikipediaに設計日建設計のみ）"
+  },
+  "way/546350811": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "The Momochi Tower",
+   "relations": [],
+   "memo": "標準検索1回で出ず（別名ネクサス百道レジデンシャルタワーの可能性）"
+  },
+  "way/717026549": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ライオンズタワー新大工町（新大工町ファンスクエア）",
+   "relations": [],
+   "memo": "標準検索1回で出ず（パンフPDFに施工記載なし）"
+  },
+  "way/1198891095": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "福岡銀行本社ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.belca.or.jp/fwp/wp-content/uploads/2025/07/prize28-3.pdf",
+     "note": "BELCA資料（「本店ビル」天神2-13-1・1975年竣工。同一建物か未確認）"
+    },
+    {
+     "role": "designer",
+     "company": "黒川紀章建築・都市設計事務所",
+     "source_url": "https://www.belca.or.jp/fwp/wp-content/uploads/2025/07/prize28-3.pdf",
+     "note": "BELCA資料（同上・未確認）"
+    }
+   ]
+  },
+  "way/1243981722": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "グランドパレス黒崎駅前ランドマークス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大豊建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4218839",
+     "note": "マンションナビ・掲示板"
+    },
+    {
+     "role": "developer",
+     "company": "第一交通産業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4218839",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/684600217": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "博多ポートタワー",
+   "relations": [],
+   "memo": "標準検索1回で出ず（1964年竣工・設計内藤多仲のみ）"
+  },
+  "way/307400909": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "ザ ロイヤルパーク キャンバス 福岡中洲",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "明治安田生命保険",
+     "source_url": "https://data-max.co.jp/article/50404",
+     "note": "明治安田生命福岡ビル跡地に建つ複合施設（建築主かは未確認）"
+    },
+    {
+     "role": "operator",
+     "company": "ロイヤルパークホテルズアンドリゾーツ",
+     "source_url": "https://data-max.co.jp/article/50404",
+     "note": "ホテル運営（未確認）"
+    }
+   ]
+  },
+  "way/178778537": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "福岡天神フコク生命ビル",
+   "relations": [],
+   "memo": "標準検索1回で出ず（竣工1978年のみ）"
+  },
+  "way/312866955": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "owner"
+   ],
+   "name": "ANAクラウンプラザホテル福岡",
+   "relations": [],
+   "memo": "標準検索1回で出ず"
+  },
+  "way/329586685": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "西鉄グランドホテル",
+   "relations": [],
+   "memo": "標準検索1回で出ず"
+  },
+  "way/179101103": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "owner"
+   ],
+   "name": "ホテル日航福岡",
+   "relations": [],
+   "memo": "標準検索1回で出ず"
+  },
+  "way/179063254": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "住友生命博多ビル",
+   "relations": [],
+   "memo": "標準検索1回で出ず（1972年竣工のみ）"
+  },
+  "way/536535771": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "RYU:X TOWER TheEAST",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.e-mansion.co.jp/bbs/thread/330439/",
+     "note": "清水・金秀・りゅうせき建設工事共同体（掲示板情報・未確認）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "金秀建設",
+     "source_url": "https://www.e-mansion.co.jp/bbs/thread/330439/",
+     "note": "清水・金秀・りゅうせき建設工事共同体（掲示板情報・未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://kyodonewsprwire.jp/release/201507292351",
+     "note": "プレスリリース（3社開発）"
+    },
+    {
+     "role": "developer",
+     "company": "オリックス不動産",
+     "source_url": "https://kyodonewsprwire.jp/release/201507292351",
+     "note": "プレスリリース（3社開発）"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://kyodonewsprwire.jp/release/201507292351",
+     "note": "プレスリリース（3社開発）"
+    }
+   ]
+  },
+  "way/168260129": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "プレミスト牧志タワー国際通りタワーレジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://realestate.yahoo.co.jp/used/mansion/detail_corp/b0019332529/",
+     "note": "大林組・國場組の共同企業体（ポータル掲載・未確認）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "國場組",
+     "source_url": "https://realestate.yahoo.co.jp/used/mansion/detail_corp/b0019332529/",
+     "note": "大林組・國場組の共同企業体（ポータル掲載・未確認）"
+    }
+   ]
+  },
+  "way/190679360": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "D’グラフォート沖縄タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://t23m-navi.jp/indexes/d/447176",
+     "note": "マンションナビ"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://t23m-navi.jp/indexes/d/447176",
+     "note": "旧分譲主"
+    }
+   ]
+  },
+  "way/1046230131": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "ゆがふBizタワー浦添港川",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ゆがふホールディングス",
+     "source_url": "https://ryukyushimpo.jp/news/entry-1470852.html",
+     "note": "琉球新報（開発主体と見られる・未確認）"
+    }
+   ]
+  },
+  "relation/20418930": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "ザ・ビーチタワー沖縄",
+   "relations": [],
+   "memo": "標準検索1回で出ず（2026年にJHRが売却の報道のみ）"
+  },
+  "way/857094518": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "九州フィナンシャルグループ本社ビル",
+   "relations": [],
+   "memo": "標準検索1回で出ず（11階・2019年着工・2021年完成）"
   }
  }
 }
