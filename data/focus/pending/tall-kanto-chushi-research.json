@@ -595,5 +595,521 @@
    "developer",
    "owner"
   ]
+ },
+ "way/684896059": {
+  "name": "パークシティ柏の葉キャンパス ザ・ゲートタワー ウエスト",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://skyskysky.net/construction/201823-1.html"
+   },
+   {
+    "role": "designer",
+    "company": "熊谷組",
+    "source_url": "https://skyskysky.net/construction/201823-1.html"
+   },
+   {
+    "role": "developer",
+    "company": "三井不動産レジデンシャル",
+    "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2017/1109_02/",
+    "note": "三井不動産グループ"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "relation/13518951": {
+  "name": "オーベルタワー川口コラージュ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%99%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC%E5%B7%9D%E5%8F%A3%E3%82%B3%E3%83%A9%E3%83%BC%E3%82%B8%E3%83%A5",
+    "note": "大成・三井住友・埼玉建興・川口土建JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "三井住友建設",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%99%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC%E5%B7%9D%E5%8F%A3%E3%82%B3%E3%83%A9%E3%83%BC%E3%82%B8%E3%83%A5",
+    "note": "同JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "埼玉建興",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%99%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC%E5%B7%9D%E5%8F%A3%E3%82%B3%E3%83%A9%E3%83%BC%E3%82%B8%E3%83%A5",
+    "note": "同JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "川口土建",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%99%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC%E5%B7%9D%E5%8F%A3%E3%82%B3%E3%83%A9%E3%83%BC%E3%82%B8%E3%83%A5",
+    "note": "同JV"
+   },
+   {
+    "role": "developer",
+    "company": "有楽土地",
+    "source_url": "https://www.dh-realestate.co.jp/zukan/35660",
+    "note": "川口1丁目市街地再開発組合と"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ },
+ "way/654245183": {
+  "name": "ウェルシティ横須賀 天空の街",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/syutoken/yokosuka-113tenku.htm",
+    "note": "大成・東急建設・日産建設JVほか"
+   },
+   {
+    "role": "general_contractor",
+    "company": "東急建設",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/syutoken/yokosuka-113tenku.htm",
+    "note": "同JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "日産建設",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/syutoken/yokosuka-113tenku.htm",
+    "note": "同JV"
+   },
+   {
+    "role": "designer",
+    "company": "南條設計室",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/syutoken/yokosuka-113tenku.htm"
+   },
+   {
+    "role": "developer",
+    "company": "神奈川県住宅供給公社",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/syutoken/yokosuka-113tenku.htm",
+    "note": "施主"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/1466345927": {
+  "name": "所沢スカイライズタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "フジタ",
+    "source_url": "https://www.athome.co.jp/bldg-library/saitama/tokorozawa/22158/",
+    "note": "フジタ・清水建設ほかJV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.athome.co.jp/bldg-library/saitama/tokorozawa/22158/",
+    "note": "同JV"
+   },
+   {
+    "role": "designer",
+    "company": "GA建築設計社",
+    "source_url": "https://gaken.co.jp/post-case/post-case-234/"
+   },
+   {
+    "role": "developer",
+    "company": "東急不動産",
+    "source_url": "https://gaken.co.jp/post-case/post-case-234/",
+    "note": "分譲（ほか）"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "relation/1730245": {
+  "name": "エルザタワー32",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AB%E3%82%B6%E3%82%BF%E3%83%AF%E3%83%BC32",
+    "note": "鹿島・埼玉建興JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "埼玉建興",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AB%E3%82%B6%E3%82%BF%E3%83%AF%E3%83%BC32",
+    "note": "同JV"
+   },
+   {
+    "role": "designer",
+    "company": "鹿島建設",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AB%E3%82%B6%E3%82%BF%E3%83%AF%E3%83%BC32"
+   },
+   {
+    "role": "developer",
+    "company": "大京",
+    "source_url": "https://www.daikyo-anabuki.co.jp/bunjyo/elsatower32/page5/",
+    "note": "分譲"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/419244435": {
+  "name": "サウスゲートタワー川口",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2012/0808/"
+   },
+   {
+    "role": "designer",
+    "company": "GA建築設計社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%A6%E3%82%B9%E3%82%B2%E3%83%BC%E3%83%88%E3%82%BF%E3%83%AF%E3%83%BC%E5%B7%9D%E5%8F%A3"
+   },
+   {
+    "role": "developer",
+    "company": "三井不動産レジデンシャル",
+    "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2012/0808/",
+    "note": "東急不動産と"
+   },
+   {
+    "role": "developer",
+    "company": "東急不動産",
+    "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2012/0808/",
+    "note": "三井不動産レジデンシャルと"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/204525664": {
+  "name": "川口パークタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.athome.co.jp/bldg-library/saitama/kawaguchi/24695/"
+   },
+   {
+    "role": "developer",
+    "company": "新日本製鐵",
+    "source_url": "https://www.athome.co.jp/bldg-library/saitama/kawaguchi/24695/",
+    "note": "施主（三井不動産と）"
+   },
+   {
+    "role": "developer",
+    "company": "三井不動産",
+    "source_url": "https://www.athome.co.jp/bldg-library/saitama/kawaguchi/24695/",
+    "note": "施主（新日本製鐵と）"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ },
+ "way/472328247": {
+  "name": "越谷ツインシティ Aシティ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "佐藤工業",
+    "source_url": "https://www.satokogyo.co.jp/company/designing/residencial/13.html"
+   },
+   {
+    "role": "designer",
+    "company": "佐藤工業",
+    "source_url": "https://www.satokogyo.co.jp/company/designing/residencial/13.html",
+    "note": "梓設計と共同"
+   },
+   {
+    "role": "designer",
+    "company": "梓設計",
+    "source_url": "https://www.satokogyo.co.jp/company/designing/residencial/13.html",
+    "note": "佐藤工業と共同"
+   },
+   {
+    "role": "developer",
+    "company": "越谷駅東口市街地再開発組合",
+    "source_url": "https://www.satokogyo.co.jp/company/designing/residencial/13.html",
+    "note": "建築主"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "relation/13519335": {
+  "name": "イーストゲートタワー川口",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/syutoken/kawaguchi-99honmachi.htm",
+    "note": "埼玉建興とJVとする資料もあり"
+   },
+   {
+    "role": "designer",
+    "company": "森建築設計研究所",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/syutoken/kawaguchi-99honmachi.htm"
+   },
+   {
+    "role": "developer",
+    "company": "三井不動産レジデンシャル",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/syutoken/kawaguchi-99honmachi.htm",
+    "note": "東急不動産と"
+   },
+   {
+    "role": "developer",
+    "company": "東急不動産",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/syutoken/kawaguchi-99honmachi.htm",
+    "note": "三井不動産レジデンシャルと"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "relation/2745205": {
+  "name": "シティデュオタワー川口",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%86%E3%82%A3%E3%83%87%E3%83%A5%E3%82%AA%E3%82%BF%E3%83%AF%E3%83%BC%E5%B7%9D%E5%8F%A3"
+   },
+   {
+    "role": "designer",
+    "company": "森建築設計研究室",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%86%E3%82%A3%E3%83%87%E3%83%A5%E3%82%AA%E3%82%BF%E3%83%AF%E3%83%BC%E5%B7%9D%E5%8F%A3"
+   },
+   {
+    "role": "designer",
+    "company": "GA建築設計社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%86%E3%82%A3%E3%83%87%E3%83%A5%E3%82%AA%E3%82%BF%E3%83%AF%E3%83%BC%E5%B7%9D%E5%8F%A3"
+   },
+   {
+    "role": "developer",
+    "company": "東急不動産",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%86%E3%82%A3%E3%83%87%E3%83%A5%E3%82%AA%E3%82%BF%E3%83%AF%E3%83%BC%E5%B7%9D%E5%8F%A3",
+    "note": "三菱地所・近鉄不動産と"
+   },
+   {
+    "role": "developer",
+    "company": "三菱地所",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%86%E3%82%A3%E3%83%87%E3%83%A5%E3%82%AA%E3%82%BF%E3%83%AF%E3%83%BC%E5%B7%9D%E5%8F%A3",
+    "note": "同"
+   },
+   {
+    "role": "developer",
+    "company": "近鉄不動産",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%86%E3%82%A3%E3%83%87%E3%83%A5%E3%82%AA%E3%82%BF%E3%83%AF%E3%83%BC%E5%B7%9D%E5%8F%A3",
+    "note": "同"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "relation/13599356": {
+  "name": "ソルクレスト川口ザ・タワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/syutoken/kawaguchi-100iizuka.htm"
+   },
+   {
+    "role": "designer",
+    "company": "アイテック計画",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/syutoken/kawaguchi-100iizuka.htm"
+   },
+   {
+    "role": "developer",
+    "company": "シンプレクス・インベストメント・アドバイザーズ",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/syutoken/kawaguchi-100iizuka.htm",
+    "note": "建築主"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/225808513": {
+  "name": "BELISTAタワー東戸塚",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://www.athome.co.jp/bldg-library/kanagawa/yokohama_totsuka/40866/"
+   },
+   {
+    "role": "developer",
+    "company": "藤和不動産",
+    "source_url": "https://www.athome.co.jp/bldg-library/kanagawa/yokohama_totsuka/40866/",
+    "note": "施主・分譲"
+   },
+   {
+    "role": "developer",
+    "company": "大和システム",
+    "source_url": "https://www.athome.co.jp/bldg-library/kanagawa/yokohama_totsuka/40866/",
+    "note": "分譲"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ },
+ "way/225816492": {
+  "name": "ニューシティ東戸塚タワーズシティ Beタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0001294/"
+   },
+   {
+    "role": "designer",
+    "company": "熊谷組",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0001294/"
+   },
+   {
+    "role": "developer",
+    "company": "三井不動産",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000047321/",
+    "note": "オリックス・リアルエステートと"
+   },
+   {
+    "role": "developer",
+    "company": "オリックス・リアルエステート",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000047321/",
+    "note": "三井不動産と"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "relation/13564749": {
+  "name": "スカイフロントタワー川口",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://www.mec-h.com/selection/detail/B06576",
+    "note": "大成・戸田・三井建設・埼玉建興JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://www.mec-h.com/selection/detail/B06576",
+    "note": "同JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "三井建設",
+    "source_url": "https://www.mec-h.com/selection/detail/B06576",
+    "note": "同JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "埼玉建興",
+    "source_url": "https://www.mec-h.com/selection/detail/B06576",
+    "note": "同JV"
+   },
+   {
+    "role": "designer",
+    "company": "GA建築設計社",
+    "source_url": "https://www.rehouse.co.jp/buy/mansion/bkdetail/FN3BRA24/"
+   }
+  ],
+  "unknown": [
+   "developer",
+   "owner"
+  ]
+ },
+ "way/88795630": {
+  "name": "横浜シティタワー馬車道",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000080258/"
+   },
+   {
+    "role": "developer",
+    "company": "住友不動産",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000080258/",
+    "note": "分譲"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ },
+ "way/100583562": {
+  "name": "オヴェスト宇都宮ザ・タワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://db.self-in.com/mansion/31599.html"
+   },
+   {
+    "role": "developer",
+    "company": "熊谷商事",
+    "source_url": "https://db.self-in.com/mansion/31599.html",
+    "note": "分譲主"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ },
+ "way/1026134485": {
+  "name": "アクティブインターシティ広島（シェラトングランドホテル広島）",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://skyskysky.net/building-japan/34hiroshima/01/011.html",
+    "note": "竹中・広成建設・砂原組JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "広成建設",
+    "source_url": "https://skyskysky.net/building-japan/34hiroshima/01/011.html",
+    "note": "同JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "砂原組",
+    "source_url": "https://skyskysky.net/building-japan/34hiroshima/01/011.html",
+    "note": "同JV"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://skyskysky.net/building-japan/34hiroshima/01/011.html"
+   },
+   {
+    "role": "developer",
+    "company": "広島若草都市開発合同会社",
+    "source_url": "https://skyskysky.net/building-japan/34hiroshima/01/011.html",
+    "note": "建築主"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
  }
 }
