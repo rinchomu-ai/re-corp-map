@@ -1,0 +1,9462 @@
+{
+ "about": "中部・東海10県の高さ50m以上（不明は15階以上）で施工・開発・所有・設計のどれかが未確認",
+ "buildings": [
+  {
+   "cid": "way/600139968",
+   "name": "ザ・ランドマーク名古屋栄",
+   "pref": "aichi",
+   "height": 211.7,
+   "levels": null,
+   "lng": 136.90703988075256,
+   "lat": 35.16972585506271,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/51080885",
+   "name": "JRゲートタワー",
+   "pref": "aichi",
+   "height": 211.1,
+   "levels": 46,
+   "lng": 136.8833076953888,
+   "lat": 35.17182192501057,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer",
+    "operator"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/51080883",
+   "name": "JPタワー名古屋",
+   "pref": "aichi",
+   "height": 195.74,
+   "levels": 40,
+   "lng": 136.88236892223358,
+   "lat": 35.173589071707994,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/51778897",
+   "name": "名古屋テレビ塔",
+   "pref": "aichi",
+   "height": 180,
+   "levels": null,
+   "lng": 136.9080537557602,
+   "lat": 35.17248844639046,
+   "missing": [
+    "developer",
+    "owner"
+   ],
+   "have": [
+    "designer",
+    "general_contractor",
+    "operator"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/304369981",
+   "name": "ザ・シーン城北 アストロタワー",
+   "pref": "aichi",
+   "height": 177.8,
+   "levels": 45,
+   "lng": 136.912339925766,
+   "lat": 35.21651060061705,
+   "missing": [
+    "developer",
+    "owner"
+   ],
+   "have": [
+    "designer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/501412689",
+   "name": "JRセントラルタワーズ（ホテル棟）",
+   "pref": "aichi",
+   "height": null,
+   "levels": 53,
+   "lng": 136.88312530517578,
+   "lat": 35.17031784682037,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner"
+   ],
+   "have": [
+    "designer"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/445879758",
+   "name": "大名古屋ビルヂング",
+   "pref": "aichi",
+   "height": 174.7,
+   "levels": 34,
+   "lng": 136.8839406967163,
+   "lat": 35.17212449131417,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "operator",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/536792020",
+   "name": "グローバルゲート",
+   "pref": "aichi",
+   "height": 169.76,
+   "levels": 36,
+   "lng": 136.88269078731537,
+   "lat": 35.161696267146716,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "designer",
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/536792021",
+   "name": "大和ハウス名古屋ビル",
+   "pref": "aichi",
+   "height": 169.76,
+   "levels": 36,
+   "lng": 136.8843698501587,
+   "lat": 35.16217429320759,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/371658578",
+   "name": "岐阜シティ・タワー43",
+   "pref": "gifu",
+   "height": 163.9,
+   "levels": 43,
+   "lng": 136.75360143184662,
+   "lat": 35.41058549509486,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "designer",
+    "developer",
+    "operator",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/230204063",
+   "name": null,
+   "pref": "shizuoka",
+   "height": 160,
+   "levels": null,
+   "lng": 138.41512262821198,
+   "lat": 34.98734127892171,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/307931340",
+   "name": "グランドメゾン池下ザ・タワー",
+   "pref": "aichi",
+   "height": 155.4,
+   "levels": 42,
+   "lng": 136.9472301006317,
+   "lat": 35.167796370529764,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1280428737",
+   "name": null,
+   "pref": "aichi",
+   "height": 152.4,
+   "levels": null,
+   "lng": 136.8755829334259,
+   "lat": 35.065169630771265,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1280743998",
+   "name": null,
+   "pref": "aichi",
+   "height": 150.7,
+   "levels": null,
+   "lng": 136.87723517417908,
+   "lat": 35.068546064149935,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/502099882",
+   "name": "グランドメゾン御園座タワー",
+   "pref": "aichi",
+   "height": 150,
+   "levels": 40,
+   "lng": 136.89673483371735,
+   "lat": 35.16752448493817,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [
+     "property_manager"
+    ],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1145539676",
+   "name": "NAGOYA the TOWER",
+   "pref": "aichi",
+   "height": 149.1,
+   "levels": 42,
+   "lng": 136.88982009887695,
+   "lat": 35.16426617237024,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1493331161",
+   "name": null,
+   "pref": "gifu",
+   "height": 132.64,
+   "levels": 35,
+   "lng": 136.7577213048935,
+   "lat": 35.41755871210283,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「ライオンズ岐阜プレミストタワー35」（岐阜県岐阜市徹明通２丁目１８、35階、管理会社 大京アステージ・旧分譲主 大京・施工 戸田建設、https://t23m-navi.jp/indexes/d/4212283）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/502874902",
+   "name": "JRゲートタワー",
+   "pref": "aichi",
+   "height": null,
+   "levels": 40,
+   "lng": 136.882084608078,
+   "lat": 35.17194909069563,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer",
+    "operator"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1018476812",
+   "name": "岐阜スカイウイング37",
+   "pref": "gifu",
+   "height": 131.9,
+   "levels": 37,
+   "lng": 136.75458312034607,
+   "lat": 35.41121944884897,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "designer",
+    "developer",
+    "general_contractor"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/128635188",
+   "name": "葵タワー",
+   "pref": "shizuoka",
+   "height": 125,
+   "levels": 27,
+   "lng": 138.38698089122772,
+   "lat": 34.97262565169705,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/230204068",
+   "name": "天丼てんや・サンマルクカフェが入る建物",
+   "pref": "shizuoka",
+   "height": 125,
+   "levels": null,
+   "lng": 138.3866912126541,
+   "lat": 34.972643234669384,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/155437875",
+   "name": "NEXT21",
+   "pref": "niigata",
+   "height": 125,
+   "levels": 21,
+   "lng": 139.0426790714264,
+   "lat": 37.92272914533566,
+   "missing": [
+    "developer",
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": "One リート投資法人が保有していたが 2014-07-23 に譲渡（開示 https://one-reit.com/file/news-f6ba4333b0724ce8c3ae57f0c69e421526a4f079.pdf）。譲渡先は開示に記載なし（非開示）のため所有者は出していない。"
+   }
+  },
+  {
+   "cid": "way/847402804",
+   "name": "一条タワー",
+   "pref": "shizuoka",
+   "height": 122.328,
+   "levels": 30,
+   "lng": 137.7335625886917,
+   "lat": 34.70638423179197,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1490008818",
+   "name": "行政棟",
+   "pref": "gifu",
+   "height": 119.6,
+   "levels": null,
+   "lng": 136.72306716442108,
+   "lat": 35.391310921007886,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1028292811",
+   "name": "シンフォニー豊田ビル",
+   "pref": "aichi",
+   "height": 114.597,
+   "levels": 25,
+   "lng": 136.88657462596893,
+   "lat": 35.169918800997905,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "relation/17996937",
+   "name": "アクシオス千種",
+   "pref": "aichi",
+   "height": 111.6,
+   "levels": 31,
+   "lng": 136.92891061306,
+   "lat": 35.16924348822166,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/229365246",
+   "name": "プラウドタワー名古屋錦",
+   "pref": "aichi",
+   "height": 110.68,
+   "levels": 30,
+   "lng": 136.8992668390274,
+   "lat": 35.17194909069563,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/75212783",
+   "name": "サウスポット静岡",
+   "pref": "shizuoka",
+   "height": 110.385,
+   "levels": null,
+   "lng": 138.39055359363556,
+   "lat": 34.97113548107744,
+   "missing": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/340412585",
+   "name": "東山スカイタワー",
+   "pref": "aichi",
+   "height": 110,
+   "levels": null,
+   "lng": 136.97895526885986,
+   "lat": 35.15684567869967,
+   "missing": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "operator"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/194226170",
+   "name": "D'グラフォート浜松 D's Tower",
+   "pref": "shizuoka",
+   "height": 110,
+   "levels": 25,
+   "lng": 137.73253262043,
+   "lat": 34.70616814229321,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/51558140",
+   "name": "中日ビル",
+   "pref": "aichi",
+   "height": null,
+   "levels": 33,
+   "lng": 136.90961480140686,
+   "lat": 35.16858571064514,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "operator"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/1329500573",
+   "name": "コートヤード・バイ・マリオット福井",
+   "pref": "fukui",
+   "height": 107,
+   "levels": 28,
+   "lng": 136.22124195098877,
+   "lat": 36.062300293923585,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1485862021",
+   "name": null,
+   "pref": "fukui",
+   "height": 107,
+   "levels": 15,
+   "lng": 136.22116148471832,
+   "lat": 36.062300293923585,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/431167119",
+   "name": "グラソード草薙",
+   "pref": "shizuoka",
+   "height": 106.35,
+   "levels": 27,
+   "lng": 138.44204127788544,
+   "lat": 35.00250246489535,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/194226370",
+   "name": "シティタワー浜松",
+   "pref": "shizuoka",
+   "height": null,
+   "levels": 32,
+   "lng": 137.73396492004395,
+   "lat": 34.70698839739531,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "designer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/313697249",
+   "name": "グランスイート千種タワー",
+   "pref": "aichi",
+   "height": 105.1,
+   "levels": 30,
+   "lng": 136.93423211574554,
+   "lat": 35.17241828650251,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/154083974",
+   "name": "LEXN 1",
+   "pref": "niigata",
+   "height": null,
+   "levels": 31,
+   "lng": 139.06084299087524,
+   "lat": 37.909673286778805,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/208163919",
+   "name": "ドコモ阿由知ビル",
+   "pref": "aichi",
+   "height": 101.2,
+   "levels": 5,
+   "lng": 136.9339370727539,
+   "lat": 35.153657114462355,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/602645368",
+   "name": "栄タワーヒルズ",
+   "pref": "aichi",
+   "height": 100.805,
+   "levels": 27,
+   "lng": 136.90285563468933,
+   "lat": 35.162849664688444,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1221472224",
+   "name": "マザックアートプラザ",
+   "pref": "aichi",
+   "height": 100.8,
+   "levels": 22,
+   "lng": 136.92005395889282,
+   "lat": 35.17120363384544,
+   "missing": [
+    "general_contractor",
+    "developer"
+   ],
+   "have": [
+    "designer",
+    "owner"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/658403203",
+   "name": null,
+   "pref": "aichi",
+   "height": 100,
+   "levels": null,
+   "lng": 136.9082522392273,
+   "lat": 35.1723744365418,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1312714452",
+   "name": null,
+   "pref": "aichi",
+   "height": 99.9,
+   "levels": null,
+   "lng": 136.92887842655182,
+   "lat": 35.169309265686664,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1240034194",
+   "name": "名古屋三井ビルディング北館",
+   "pref": "aichi",
+   "height": 99.75,
+   "levels": 20,
+   "lng": 136.8853783607483,
+   "lat": 35.16901107408584,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/620883126",
+   "name": "四日市港ポートビル",
+   "pref": "mie",
+   "height": 99.6,
+   "levels": 14,
+   "lng": 136.65764272212982,
+   "lat": 34.99348079898313,
+   "missing": [
+    "developer"
+   ],
+   "have": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/200244687",
+   "name": "タワー・ザ・ファースト名古屋伏見",
+   "pref": "aichi",
+   "height": 99.2,
+   "levels": 29,
+   "lng": 136.89698159694672,
+   "lat": 35.165836142770985,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/89231317",
+   "name": "中小企業基盤整備機構 中部支部・ワイズロード名古屋など3件が入る建物",
+   "pref": "aichi",
+   "height": null,
+   "levels": 30,
+   "lng": 136.89885914325714,
+   "lat": 35.17288747960177,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/440083190",
+   "name": null,
+   "pref": "niigata",
+   "height": null,
+   "levels": 30,
+   "lng": 138.7952882051468,
+   "lat": 36.7900753346991,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1347108675",
+   "name": "アイコニックタワー 新潟ステーション",
+   "pref": "niigata",
+   "height": null,
+   "levels": 30,
+   "lng": 139.05909955501556,
+   "lat": 37.910765243160995,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1054659452",
+   "name": "プラウドタワー名古屋栄",
+   "pref": "aichi",
+   "height": 98.95,
+   "levels": 29,
+   "lng": 136.89335525035858,
+   "lat": 35.16748063233826,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "relation/17997283",
+   "name": "サンクレア池下",
+   "pref": "aichi",
+   "height": 98.1,
+   "levels": 26,
+   "lng": 136.94721400737762,
+   "lat": 35.16752009967925,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [
+     "general_contractor",
+     "property_manager"
+    ],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/137778732",
+   "name": "静岡県庁 別館",
+   "pref": "shizuoka",
+   "height": 97.95,
+   "levels": null,
+   "lng": 138.3836281299591,
+   "lat": 34.977069627868886,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/564873594",
+   "name": "ザ・クレストタワー熱海",
+   "pref": "shizuoka",
+   "height": 97.39,
+   "levels": 30,
+   "lng": 139.07918393611908,
+   "lat": 35.10285569855986,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1244821637",
+   "name": "広小路クロスタワー",
+   "pref": "aichi",
+   "height": 97.1,
+   "levels": 21,
+   "lng": 136.9014984369278,
+   "lat": 35.16903299997609,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/231777383",
+   "name": "東海テレビ放送",
+   "pref": "aichi",
+   "height": 97.1,
+   "levels": 15,
+   "lng": 136.9138741493225,
+   "lat": 35.17143604171432,
+   "missing": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/1149126089",
+   "name": "ミッドライズタワー多治見",
+   "pref": "gifu",
+   "height": 96.49,
+   "levels": 29,
+   "lng": 137.1193903684616,
+   "lat": 35.33377902616307,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/312621020",
+   "name": "ライオンズタワー千種",
+   "pref": "aichi",
+   "height": 96,
+   "levels": 26,
+   "lng": 136.92931830883026,
+   "lat": 35.169541678970184,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1312714454",
+   "name": null,
+   "pref": "aichi",
+   "height": 95.8,
+   "levels": null,
+   "lng": 136.9291466474533,
+   "lat": 35.169502212610375,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1341761998",
+   "name": "ブリリアタワー名古屋グランスイート",
+   "pref": "aichi",
+   "height": null,
+   "levels": 29,
+   "lng": 136.88533008098602,
+   "lat": 35.1755008794696,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1017582961",
+   "name": "岐阜イーストライジング24",
+   "pref": "gifu",
+   "height": 95.5,
+   "levels": 24,
+   "lng": 136.7590892314911,
+   "lat": 35.41001711852384,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/509518233",
+   "name": "駿河スカイタワー",
+   "pref": "shizuoka",
+   "height": 95.45,
+   "levels": 26,
+   "lng": 138.3890998363495,
+   "lat": 34.970480500753936,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/969565495",
+   "name": "エクセルグランデ刈谷銀座タワー",
+   "pref": "aichi",
+   "height": 95.1,
+   "levels": 28,
+   "lng": 136.99098229408264,
+   "lat": 34.9875610263112,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1312714453",
+   "name": null,
+   "pref": "aichi",
+   "height": 94.7,
+   "levels": null,
+   "lng": 136.92931830883026,
+   "lat": 35.169541678970184,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1312739477",
+   "name": null,
+   "pref": "aichi",
+   "height": 93.9,
+   "levels": 1,
+   "lng": 136.9472086429596,
+   "lat": 35.167774444306076,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/344403623",
+   "name": null,
+   "pref": "aichi",
+   "height": 93.8,
+   "levels": 20,
+   "lng": 136.883887052536,
+   "lat": 35.160718278470654,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1128127021",
+   "name": "emCAMPUS",
+   "pref": "aichi",
+   "height": 93.55,
+   "levels": 24,
+   "lng": 137.38683879375458,
+   "lat": 34.76277750809644,
+   "missing": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/777455680",
+   "name": "名鉄イン名古屋駅新幹線口",
+   "pref": "aichi",
+   "height": 93.52,
+   "levels": 23,
+   "lng": 136.8781954050064,
+   "lat": 35.172203421469064,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/130216273",
+   "name": "名古屋インターシティ",
+   "pref": "aichi",
+   "height": 93,
+   "levels": 19,
+   "lng": 136.89664363861084,
+   "lat": 35.1694978274581,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "operator",
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/479833979",
+   "name": "センタービル",
+   "pref": "gifu",
+   "height": 93,
+   "levels": null,
+   "lng": 136.63932859897614,
+   "lat": 35.367705536988844,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1017117569",
+   "name": "シンフォニア タワーコート福井",
+   "pref": "fukui",
+   "height": 91,
+   "levels": 23,
+   "lng": 136.22221291065216,
+   "lat": 36.06104704288454,
+   "missing": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor"
+   ],
+   "searched": {
+    "unknown": [
+     "property_manager"
+    ],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1017117571",
+   "name": "ハピリン",
+   "pref": "fukui",
+   "height": 91,
+   "levels": 5,
+   "lng": 136.22152090072632,
+   "lat": 36.06114678331772,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/1245444671",
+   "name": "アルバックスタワー金山駅前",
+   "pref": "aichi",
+   "height": 90.91,
+   "levels": 27,
+   "lng": 136.89985692501068,
+   "lat": 35.14446352550851,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/502855980",
+   "name": "ザ・エンブル七間町",
+   "pref": "shizuoka",
+   "height": 90.828,
+   "levels": 27,
+   "lng": 138.38020026683807,
+   "lat": 34.972309157549724,
+   "missing": [
+    "developer",
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/200117866",
+   "name": "名古屋商科大学 名古屋キャンパス丸の内タワー",
+   "pref": "aichi",
+   "height": 90,
+   "levels": 14,
+   "lng": 136.89469635486603,
+   "lat": 35.17234812655403,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/658403202",
+   "name": null,
+   "pref": "aichi",
+   "height": 90,
+   "levels": null,
+   "lng": 136.90823078155518,
+   "lat": 35.1723875915325,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1329500572",
+   "name": "FUKUMACHI BLOCK WEST",
+   "pref": "fukui",
+   "height": null,
+   "levels": 27,
+   "lng": 136.2198257446289,
+   "lat": 36.062343658654136,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/741626513",
+   "name": "パークタワー豊田",
+   "pref": "aichi",
+   "height": 87.06,
+   "levels": 26,
+   "lng": 137.15891003608704,
+   "lat": 35.08693178272648,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/171004478",
+   "name": "病棟・中央診療棟",
+   "pref": "aichi",
+   "height": 86.9,
+   "levels": 20,
+   "lng": 136.9355946779251,
+   "lat": 35.139554881714794,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/659490992",
+   "name": "中部国際空港管制塔",
+   "pref": "aichi",
+   "height": 86.8,
+   "levels": null,
+   "lng": 136.81409060955048,
+   "lat": 34.862631968919445,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/509785675",
+   "name": "雲竜フレックスビル 西館",
+   "pref": "aichi",
+   "height": 86.5,
+   "levels": 24,
+   "lng": 136.92063331604004,
+   "lat": 35.16966446307822,
+   "missing": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor"
+   ],
+   "searched": {
+    "unknown": [
+     "property_manager"
+    ],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/303708312",
+   "name": "アンビックス志賀ストリートタワー",
+   "pref": "aichi",
+   "height": 85.9,
+   "levels": 25,
+   "lng": 136.91803693771362,
+   "lat": 35.1968302716968,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/220014135",
+   "name": "プレミストタワー総曲輪",
+   "pref": "toyama",
+   "height": 85.62,
+   "levels": 23,
+   "lng": 137.2147911787033,
+   "lat": 36.690011772990154,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1302203997",
+   "name": null,
+   "pref": "aichi",
+   "height": 84.8,
+   "levels": 1,
+   "lng": 136.93540692329407,
+   "lat": 35.13909865671227,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1302203998",
+   "name": null,
+   "pref": "aichi",
+   "height": 84.8,
+   "levels": 4,
+   "lng": 136.9355946779251,
+   "lat": 35.139554881714794,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/231670936",
+   "name": "ザ・ファインタワー久屋大通",
+   "pref": "aichi",
+   "height": 84.65,
+   "levels": 25,
+   "lng": 136.9051033258438,
+   "lat": 35.173812702919385,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/727018817",
+   "name": "岐阜市役所",
+   "pref": "gifu",
+   "height": 84.45,
+   "levels": 18,
+   "lng": 136.76023721694946,
+   "lat": 35.425912662094724,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1245449610",
+   "name": "アトラスタワー本郷駅前",
+   "pref": "aichi",
+   "height": 84.2,
+   "levels": 23,
+   "lng": 137.0128208398819,
+   "lat": 35.17575958394712,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "relation/17880184",
+   "name": "タワー75",
+   "pref": "aichi",
+   "height": 83.1,
+   "levels": 16,
+   "lng": 136.9760102033615,
+   "lat": 35.13584797956108,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/179051973",
+   "name": "ドコモ静岡ビル",
+   "pref": "shizuoka",
+   "height": 82.7,
+   "levels": null,
+   "lng": 138.41504216194153,
+   "lat": 34.987314909195334,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/128059251",
+   "name": "Money changerが入る建物",
+   "pref": "gifu",
+   "height": null,
+   "levels": 25,
+   "lng": 137.25148916244507,
+   "lat": 36.14208127400026,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/537855035",
+   "name": "タワー・ザ・ファースト",
+   "pref": "shizuoka",
+   "height": null,
+   "levels": 25,
+   "lng": 137.74217784404755,
+   "lat": 34.707107466008324,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/391887073",
+   "name": "苗場プリンスホテル2号館",
+   "pref": "niigata",
+   "height": null,
+   "levels": 25,
+   "lng": 138.7845540046692,
+   "lat": 36.791007564143726,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/264710660",
+   "name": "アーバンラフレ星ヶ丘 10号棟",
+   "pref": "aichi",
+   "height": 82,
+   "levels": 24,
+   "lng": 136.98790311813354,
+   "lat": 35.1619550155468,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1311150815",
+   "name": null,
+   "pref": "aichi",
+   "height": 82,
+   "levels": 22,
+   "lng": 136.98106348514557,
+   "lat": 35.16352941603562,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/499522201",
+   "name": "アルバックスタワー刈谷駅前",
+   "pref": "aichi",
+   "height": 82,
+   "levels": 23,
+   "lng": 137.00725257396698,
+   "lat": 34.99081761347522,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/225520853",
+   "name": "タワー・ザ・ファースト名古屋栄",
+   "pref": "aichi",
+   "height": 81.85,
+   "levels": 24,
+   "lng": 136.8972659111023,
+   "lat": 35.16376184583801,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/150702452",
+   "name": "千種タワーヒルズ",
+   "pref": "aichi",
+   "height": 81.2,
+   "levels": 23,
+   "lng": 136.926389336586,
+   "lat": 35.162384799205796,
+   "missing": [
+    "developer"
+   ],
+   "have": [
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1493295821",
+   "name": null,
+   "pref": "gifu",
+   "height": 80.7,
+   "levels": 9,
+   "lng": 136.74593567848206,
+   "lat": 35.41181404921715,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/142559570",
+   "name": "名港ビルディング",
+   "pref": "aichi",
+   "height": 80.456,
+   "levels": 18,
+   "lng": 136.88028752803802,
+   "lat": 35.09269512456797,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/231785928",
+   "name": "プレサンスタワー久屋大通ザ･レジデンス",
+   "pref": "aichi",
+   "height": 80.42,
+   "levels": 23,
+   "lng": 136.91350936889648,
+   "lat": 35.17458444512063,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/230204067",
+   "name": "静岡市役所・葵区役所 高層棟",
+   "pref": "shizuoka",
+   "height": 80,
+   "levels": null,
+   "lng": 138.38334918022156,
+   "lat": 34.974920197692484,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/231808583",
+   "name": "ザ・パークハウス 久屋大通ローレルタワー",
+   "pref": "aichi",
+   "height": 79.5,
+   "levels": 23,
+   "lng": 136.90673410892487,
+   "lat": 35.17597443958232,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/546518197",
+   "name": "東ソー物流 山城物流センター",
+   "pref": "mie",
+   "height": 79.5,
+   "levels": null,
+   "lng": 136.62273645401,
+   "lat": 35.015525658005856,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/173239807",
+   "name": null,
+   "pref": "aichi",
+   "height": null,
+   "levels": 24,
+   "lng": 136.90177202224731,
+   "lat": 35.14967890932142,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「GAタワー」（愛知県名古屋市中区伊勢山１丁目５－３０、24階、管理会社 住友不動産建物サービス・旧分譲主 大京・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/321237）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1545702954",
+   "name": "ゼルクシティ安城SB棟",
+   "pref": "aichi",
+   "height": null,
+   "levels": 24,
+   "lng": 137.08479523658752,
+   "lat": 34.96183339041836,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1545712728",
+   "name": "ゼルクシティ安城NB棟",
+   "pref": "aichi",
+   "height": null,
+   "levels": 24,
+   "lng": 137.08534240722656,
+   "lat": 34.96251481759538,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/231670945",
+   "name": "KDX桜通ビル",
+   "pref": "aichi",
+   "height": 78.8,
+   "levels": 19,
+   "lng": 136.90569877624512,
+   "lat": 35.17418980513752,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/946036357",
+   "name": null,
+   "pref": "mie",
+   "height": 77.1,
+   "levels": null,
+   "lng": 136.6149365901947,
+   "lat": 35.0202792220009,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1454332621",
+   "name": null,
+   "pref": "mie",
+   "height": 75.9,
+   "levels": null,
+   "lng": 136.6426920890808,
+   "lat": 34.93616803749992,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1312739479",
+   "name": null,
+   "pref": "aichi",
+   "height": 75.8,
+   "levels": 1,
+   "lng": 136.94743394851685,
+   "lat": 35.16811649272236,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/300886327",
+   "name": "ファミリーマートが入る建物",
+   "pref": "aichi",
+   "height": 75.7,
+   "levels": 15,
+   "lng": 136.91509187221527,
+   "lat": 35.17463706364032,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1308939515",
+   "name": "中電千代田ビル",
+   "pref": "aichi",
+   "height": 75,
+   "levels": 16,
+   "lng": 136.91551566123962,
+   "lat": 35.158828051784376,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/590876488",
+   "name": "NTTドコモ長野ビル",
+   "pref": "nagano",
+   "height": 75,
+   "levels": 16,
+   "lng": 138.19155514240265,
+   "lat": 36.64854159873625,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/104629021",
+   "name": "ANAクラウンプラザホテル金沢",
+   "pref": "ishikawa",
+   "height": 75,
+   "levels": 3,
+   "lng": 136.6482925415039,
+   "lat": 36.57577502650895,
+   "missing": [
+    "developer"
+   ],
+   "have": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1304077325",
+   "name": null,
+   "pref": "aichi",
+   "height": 74.2,
+   "levels": 1,
+   "lng": 136.9760102033615,
+   "lat": 35.13584797956108,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/757279469",
+   "name": "名古屋三交ビル",
+   "pref": "aichi",
+   "height": 73.85,
+   "levels": 16,
+   "lng": 136.88864529132843,
+   "lat": 35.17252352631173,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/180687468",
+   "name": "エアーズフラッグタワー",
+   "pref": "aichi",
+   "height": 73.8,
+   "levels": 21,
+   "lng": 136.88121020793915,
+   "lat": 35.226388415012025,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1240931187",
+   "name": "アルバックスタワー刈谷ステーション",
+   "pref": "aichi",
+   "height": 73.4,
+   "levels": 21,
+   "lng": 137.00941443443298,
+   "lat": 34.99221513746755,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1242093665",
+   "name": "プラウドタワー春日井",
+   "pref": "aichi",
+   "height": 73,
+   "levels": 23,
+   "lng": 136.98577344417572,
+   "lat": 35.242876514660296,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/200117869",
+   "name": "ローレルタワー名古屋栄",
+   "pref": "aichi",
+   "height": 72.65,
+   "levels": 21,
+   "lng": 136.89511477947235,
+   "lat": 35.167103499002884,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1545738139",
+   "name": "ARDEA",
+   "pref": "aichi",
+   "height": null,
+   "levels": 22,
+   "lng": 137.08764374256134,
+   "lat": 34.954768195375465,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/128059255",
+   "name": "站前軒が入る建物",
+   "pref": "gifu",
+   "height": null,
+   "levels": 22,
+   "lng": 137.25138187408447,
+   "lat": 36.141175865531615,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1306988278",
+   "name": "ストークマンション福井",
+   "pref": "fukui",
+   "height": null,
+   "levels": 22,
+   "lng": 136.23164355754852,
+   "lat": 36.05442486259776,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/200265076",
+   "name": "Nagoya Tokyu Hotel",
+   "pref": "aichi",
+   "height": 71.2,
+   "levels": 16,
+   "lng": 136.91350400447845,
+   "lat": 35.16885320750152,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/738361695",
+   "name": null,
+   "pref": "aichi",
+   "height": 70.5,
+   "levels": 21,
+   "lng": 136.92393243312836,
+   "lat": 35.173549607312715,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「ライオンズタワー葵」（愛知県名古屋市東区葵１丁目１１－６、20階、管理会社 大京アステージ・旧分譲主 大京・施工 大林組、https://t23m-navi.jp/indexes/d/321433）と対応する可能性（推定・距離49m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1493325274",
+   "name": "商工組合中央金庫岐阜支店が入る建物",
+   "pref": "gifu",
+   "height": 70.4,
+   "levels": 14,
+   "lng": 136.75377309322357,
+   "lat": 35.420863675008036,
+   "missing": [
+    "general_contractor",
+    "owner"
+   ],
+   "have": [
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/256821629",
+   "name": "PART COFFEE ROASTER・スターバックスが入る建物",
+   "pref": "shizuoka",
+   "height": 70,
+   "levels": 15,
+   "lng": 138.3876997232437,
+   "lat": 34.97374655863359,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/928864508",
+   "name": "直径54mパラボラアンテナ",
+   "pref": "nagano",
+   "height": 70,
+   "levels": null,
+   "lng": 138.3524125814438,
+   "lat": 36.140872616340154,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/1242743633",
+   "name": "プラウドタワー名古屋丸の内",
+   "pref": "aichi",
+   "height": 69.77,
+   "levels": 22,
+   "lng": 136.89616084098816,
+   "lat": 35.17208502620799,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/162214524",
+   "name": "岐阜県警察本部",
+   "pref": "gifu",
+   "height": 69.7,
+   "levels": 15,
+   "lng": 136.7202991247177,
+   "lat": 35.391332786792205,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1304077323",
+   "name": null,
+   "pref": "aichi",
+   "height": 69.5,
+   "levels": 1,
+   "lng": 136.97580635547638,
+   "lat": 35.13588307528415,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/246451946",
+   "name": "BELISTAタワー一宮",
+   "pref": "aichi",
+   "height": null,
+   "levels": 21,
+   "lng": 136.80175244808197,
+   "lat": 35.300832093158114,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1244282212",
+   "name": "プラウドタワー名古屋伏見",
+   "pref": "aichi",
+   "height": null,
+   "levels": 21,
+   "lng": 136.89344108104706,
+   "lat": 35.17021260415623,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/978386968",
+   "name": "エムズシティ 知立 ザ・タワー",
+   "pref": "aichi",
+   "height": null,
+   "levels": 21,
+   "lng": 137.04054415225983,
+   "lat": 35.0066723971113,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1009777480",
+   "name": null,
+   "pref": "aichi",
+   "height": null,
+   "levels": 21,
+   "lng": 137.13724851608276,
+   "lat": 35.12272111828999,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/263482551",
+   "name": null,
+   "pref": "aichi",
+   "height": 69,
+   "levels": 20,
+   "lng": 136.9545578956604,
+   "lat": 35.16643254816395,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「プラウドタワー覚王山」（愛知県名古屋市千種区末盛通１丁目２０－１、20階、管理会社 野村不動産パートナーズ・旧分譲主 野村不動産・施工 三井住友建設、https://t23m-navi.jp/indexes/d/331422）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/681779174",
+   "name": null,
+   "pref": "aichi",
+   "height": 68.6,
+   "levels": 21,
+   "lng": 136.91701769828796,
+   "lat": 35.16939696889056,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/264445319",
+   "name": "本館",
+   "pref": "aichi",
+   "height": 68.5,
+   "levels": 13,
+   "lng": 136.92749977111816,
+   "lat": 35.1745669056065,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1454911019",
+   "name": null,
+   "pref": "mie",
+   "height": 68.2,
+   "levels": null,
+   "lng": 136.65646255016327,
+   "lat": 34.98606673243076,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/163191738",
+   "name": "ふれあい福寿会館第1棟",
+   "pref": "gifu",
+   "height": 68.1,
+   "levels": 14,
+   "lng": 136.7151439189911,
+   "lat": 35.39220304019472,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/357017902",
+   "name": null,
+   "pref": "gifu",
+   "height": 68,
+   "levels": 16,
+   "lng": 136.75274848937988,
+   "lat": 35.41048930857231,
+   "missing": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1451900788",
+   "name": null,
+   "pref": "mie",
+   "height": 68,
+   "levels": null,
+   "lng": 136.61150872707367,
+   "lat": 34.93202090233869,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1245139436",
+   "name": "ゼスタタワー名古屋代官町",
+   "pref": "aichi",
+   "height": 67.9,
+   "levels": 19,
+   "lng": 136.92173302173615,
+   "lat": 35.17616298589643,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/231783487",
+   "name": "プラウドタワー名古屋久屋大通公園",
+   "pref": "aichi",
+   "height": 67.79,
+   "levels": 22,
+   "lng": 136.91168010234833,
+   "lat": 35.17539564351437,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/56141176",
+   "name": "メルパルク名古屋",
+   "pref": "aichi",
+   "height": 67.5,
+   "levels": 14,
+   "lng": 136.92935585975647,
+   "lat": 35.171571978084444,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/546518200",
+   "name": "(株)西野 本社",
+   "pref": "mie",
+   "height": 67.5,
+   "levels": null,
+   "lng": 136.62370204925537,
+   "lat": 35.01608801640176,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1454910864",
+   "name": null,
+   "pref": "mie",
+   "height": 67.3,
+   "levels": null,
+   "lng": 136.6564840078354,
+   "lat": 34.98609749757976,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1455380584",
+   "name": null,
+   "pref": "mie",
+   "height": 67.1,
+   "levels": null,
+   "lng": 136.61051630973816,
+   "lat": 35.01936543448068,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/977158346",
+   "name": "名駅ダイヤメイテツビル",
+   "pref": "aichi",
+   "height": 66.83,
+   "levels": 14,
+   "lng": 136.88147842884064,
+   "lat": 35.173777623554344,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1458069076",
+   "name": "ララスクエア四日市",
+   "pref": "mie",
+   "height": 66.7,
+   "levels": null,
+   "lng": 136.61637961864471,
+   "lat": 34.96807593077038,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/977164887",
+   "name": "モンブランホテルラフィネ名古屋駅前",
+   "pref": "aichi",
+   "height": 66.43,
+   "levels": 18,
+   "lng": 136.8843698501587,
+   "lat": 35.173527682640405,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "relation/2084310",
+   "name": "NTT西日本猪高ビル",
+   "pref": "aichi",
+   "height": 66.1,
+   "levels": 4,
+   "lng": 137.01232731342316,
+   "lat": 35.18610270368072,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/616813145",
+   "name": "ガーデンヒルズ三河安城ザ・タワー",
+   "pref": "aichi",
+   "height": null,
+   "levels": 20,
+   "lng": 137.05882608890533,
+   "lat": 34.965785589162905,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1073463787",
+   "name": null,
+   "pref": "aichi",
+   "height": null,
+   "levels": 20,
+   "lng": 137.0562082529068,
+   "lat": 34.865708656548904,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「ゼルクタワー西尾」（愛知県西尾市桜木町３丁目３３、20階、管理会社 野村不動産パートナーズ・旧分譲主 野村不動産・施工 淺沼組、https://t23m-navi.jp/indexes/d/348420）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1245139298",
+   "name": "Tステージ浄水駅前ルミナリータワー",
+   "pref": "aichi",
+   "height": null,
+   "levels": 20,
+   "lng": 137.13834822177887,
+   "lat": 35.12246224513983,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/466803257",
+   "name": null,
+   "pref": "aichi",
+   "height": null,
+   "levels": 20,
+   "lng": 137.1602886915207,
+   "lat": 34.958953748488376,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「岡崎ウィズスクエア」（愛知県岡崎市康生通西３丁目１５－２、20階、管理会社 フジケンハウジング・旧分譲主 フジケン・施工 岩部建設、https://t23m-navi.jp/indexes/d/3207536）と対応する可能性（推定・距離45m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1243887653",
+   "name": "リコットタワー岡崎康生",
+   "pref": "aichi",
+   "height": null,
+   "levels": 20,
+   "lng": 137.1632069349289,
+   "lat": 34.958584443576704,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1545744263",
+   "name": null,
+   "pref": "aichi",
+   "height": null,
+   "levels": 20,
+   "lng": 137.1748799085617,
+   "lat": 34.92217336508532,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1339816143",
+   "name": "マックスバリュが入る建物",
+   "pref": "shizuoka",
+   "height": null,
+   "levels": 20,
+   "lng": 138.91338050365448,
+   "lat": 35.11962774971056,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/200117909",
+   "name": "三井住友海上名古屋ビル",
+   "pref": "aichi",
+   "height": 65.99,
+   "levels": 14,
+   "lng": 136.89328014850616,
+   "lat": 35.1723744365418,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/137526962",
+   "name": null,
+   "pref": "aichi",
+   "height": 65.7,
+   "levels": null,
+   "lng": 136.9266414642334,
+   "lat": 35.200196866547174,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/428661787",
+   "name": null,
+   "pref": "mie",
+   "height": 65.4,
+   "levels": null,
+   "lng": 136.6206443309784,
+   "lat": 34.966515340272174,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/428661788",
+   "name": null,
+   "pref": "mie",
+   "height": 65.4,
+   "levels": null,
+   "lng": 136.62061750888824,
+   "lat": 34.96657688524924,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/231777382",
+   "name": "テレピア",
+   "pref": "aichi",
+   "height": 65.3,
+   "levels": 15,
+   "lng": 136.91419064998627,
+   "lat": 35.17109400726161,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/291885882",
+   "name": "展望タワー",
+   "pref": "gifu",
+   "height": 65,
+   "levels": null,
+   "lng": 136.66775465011597,
+   "lat": 35.14608651508117,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/300186101",
+   "name": "ホテル金沢",
+   "pref": "ishikawa",
+   "height": 64.7,
+   "levels": 16,
+   "lng": 136.65019154548645,
+   "lat": 36.57882933842171,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/675571411",
+   "name": null,
+   "pref": "aichi",
+   "height": 64.6,
+   "levels": 8,
+   "lng": 136.9252574443817,
+   "lat": 35.18580895794913,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/137778723",
+   "name": "静岡県庁 東館",
+   "pref": "shizuoka",
+   "height": 64.55,
+   "levels": null,
+   "lng": 138.38349401950836,
+   "lat": 34.97679710610219,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/341112500",
+   "name": null,
+   "pref": "gifu",
+   "height": 64.5,
+   "levels": null,
+   "lng": 136.61641716957092,
+   "lat": 35.36586825250679,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/161027958",
+   "name": "信濃毎日新聞社",
+   "pref": "nagano",
+   "height": 64,
+   "levels": 12,
+   "lng": 138.1829559803009,
+   "lat": 36.65074948690792,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1132632135",
+   "name": null,
+   "pref": "aichi",
+   "height": 63.9,
+   "levels": 18,
+   "lng": 136.9492256641388,
+   "lat": 35.078661356097335,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「ライオンズプレイズ鳴海タワー」（愛知県名古屋市緑区鳴海町字上汐田２５７－１、18階、管理会社 大京アステージ・旧分譲主 大京・施工 矢作建設工業、https://t23m-navi.jp/indexes/d/2602821）と対応する可能性（推定・距離38m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/371659376",
+   "name": "岐阜問屋町郵便局・岐阜社会保険事務所など3件が入る建物",
+   "pref": "gifu",
+   "height": 63.4,
+   "levels": 16,
+   "lng": 136.7530381679535,
+   "lat": 35.411097030581516,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "operator",
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/681779182",
+   "name": null,
+   "pref": "aichi",
+   "height": 63.3,
+   "levels": null,
+   "lng": 136.91730737686157,
+   "lat": 35.169291725034526,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1244503423",
+   "name": "リコットタワー新安城",
+   "pref": "aichi",
+   "height": 63.25,
+   "levels": 20,
+   "lng": 137.08338975906372,
+   "lat": 34.98219023115839,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1225614098",
+   "name": null,
+   "pref": "aichi",
+   "height": 62.9,
+   "levels": 19,
+   "lng": 136.91499531269073,
+   "lat": 35.176562001072696,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「プレミスト泉レジデンス」（愛知県名古屋市東区泉２丁目１３－１５、19階、管理会社 大和ライフネクスト・旧分譲主 大和ハウス工業・施工 木内建設、https://t23m-navi.jp/indexes/d/4195293）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1342521239",
+   "name": null,
+   "pref": "aichi",
+   "height": null,
+   "levels": 19,
+   "lng": 136.90186321735382,
+   "lat": 35.175619269756396,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「ザ・パークハウス丸の内三丁目」（愛知県名古屋市中区丸の内３丁目１３－２１、19階、管理会社 三菱地所コミュニティ・旧分譲主 三菱地所レジデンス・施工 鍛治田工務店、https://t23m-navi.jp/indexes/d/4212299）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1545444126",
+   "name": "一条レジデンス三河安城",
+   "pref": "aichi",
+   "height": null,
+   "levels": 19,
+   "lng": 137.05775320529938,
+   "lat": 34.96840562918468,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/303429151",
+   "name": "アリストプライムタワー金沢",
+   "pref": "ishikawa",
+   "height": null,
+   "levels": 19,
+   "lng": 136.64895236492157,
+   "lat": 36.57498665840128,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1454911050",
+   "name": null,
+   "pref": "mie",
+   "height": 62.6,
+   "levels": null,
+   "lng": 136.6563606262207,
+   "lat": 34.98585577109762,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1240924300",
+   "name": "バンベール岐阜ザ・タワー",
+   "pref": "gifu",
+   "height": 62.24,
+   "levels": 19,
+   "lng": 136.76026940345764,
+   "lat": 35.41822321288811,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/779964484",
+   "name": "岐阜髙島屋",
+   "pref": "gifu",
+   "height": 62,
+   "levels": 11,
+   "lng": 136.7577427625656,
+   "lat": 35.41827130154807,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "operator"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1454910830",
+   "name": null,
+   "pref": "mie",
+   "height": 62,
+   "levels": null,
+   "lng": 136.6565752029419,
+   "lat": 34.985926091602394,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1245491191",
+   "name": null,
+   "pref": "aichi",
+   "height": 61.4,
+   "levels": 10,
+   "lng": 136.96492731571198,
+   "lat": 35.14546364182902,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/199924711",
+   "name": "富士ソフト株式会社新名古屋オフィス",
+   "pref": "aichi",
+   "height": 60.937,
+   "levels": 14,
+   "lng": 136.88861310482025,
+   "lat": 35.169603071047376,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1054316514",
+   "name": null,
+   "pref": "aichi",
+   "height": 60.6,
+   "levels": null,
+   "lng": 136.92037045955658,
+   "lat": 35.173527682640405,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1495338924",
+   "name": null,
+   "pref": "gifu",
+   "height": 60.4,
+   "levels": 19,
+   "lng": 136.74272775650024,
+   "lat": 35.41923744036249,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/428660982",
+   "name": null,
+   "pref": "mie",
+   "height": 60.2,
+   "levels": null,
+   "lng": 136.62054777145386,
+   "lat": 34.969065022032666,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1454332498",
+   "name": null,
+   "pref": "mie",
+   "height": 60.2,
+   "levels": null,
+   "lng": 136.6399884223938,
+   "lat": 34.935767845898404,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/481488230",
+   "name": null,
+   "pref": "shizuoka",
+   "height": 60,
+   "levels": 20,
+   "lng": 138.2550483942032,
+   "lat": 34.85041211335464,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「マークスザタワー藤枝」（静岡県藤枝市駅前１丁目１５－１、20階、管理会社 静鉄プロパティマネジメント・旧分譲主 静鉄不動産・施工 不明、https://t23m-navi.jp/indexes/d/954015）と対応する可能性（推定・距離6m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1567469697",
+   "name": null,
+   "pref": "shizuoka",
+   "height": 60,
+   "levels": 18,
+   "lng": 138.25401842594147,
+   "lat": 34.85012156155686,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/220030021",
+   "name": "JA長野県ビル",
+   "pref": "nagano",
+   "height": 60,
+   "levels": 13,
+   "lng": 138.18539679050446,
+   "lat": 36.647431174914,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/198615680",
+   "name": "東横INN富山駅新幹線口2",
+   "pref": "toyama",
+   "height": 60,
+   "levels": 18,
+   "lng": 137.2134929895401,
+   "lat": 36.69993496656759,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/1244835981",
+   "name": "レーベン富山桜町",
+   "pref": "toyama",
+   "height": 60,
+   "levels": 18,
+   "lng": 137.2137075662613,
+   "lat": 36.69945754705196,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/200393670",
+   "name": "プラウドタワー栄パークアリーナ",
+   "pref": "aichi",
+   "height": 59.99,
+   "levels": 18,
+   "lng": 136.91003322601318,
+   "lat": 35.16496345346811,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/231785783",
+   "name": "プラウド久屋大通",
+   "pref": "aichi",
+   "height": 59.99,
+   "levels": 19,
+   "lng": 136.9126135110855,
+   "lat": 35.174312582226435,
+   "missing": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/1242100038",
+   "name": "グランフォーリア安城",
+   "pref": "aichi",
+   "height": 59.99,
+   "levels": 19,
+   "lng": 137.07768738269806,
+   "lat": 34.96282255704365,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1245461914",
+   "name": "プラウドタワー豊橋",
+   "pref": "aichi",
+   "height": 59.99,
+   "levels": 20,
+   "lng": 137.3799830675125,
+   "lat": 34.76199306270519,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1243971850",
+   "name": "レーベン長野THEMIDTOWER",
+   "pref": "nagano",
+   "height": 59.99,
+   "levels": 20,
+   "lng": 138.19546043872833,
+   "lat": 36.65409778131014,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/235245681",
+   "name": "グランドメゾン大須門前町通",
+   "pref": "aichi",
+   "height": 59.98,
+   "levels": 18,
+   "lng": 136.90162181854248,
+   "lat": 35.158551750468604,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1244282734",
+   "name": "ヴィー・クオレ レジデンス栄二丁目",
+   "pref": "aichi",
+   "height": 59.96,
+   "levels": 19,
+   "lng": 136.90073132514954,
+   "lat": 35.1665334104083,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/876141816",
+   "name": "クロスゲート金沢",
+   "pref": "ishikawa",
+   "height": 59.95,
+   "levels": 15,
+   "lng": 136.64765417575836,
+   "lat": 36.58032414097715,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1246764699",
+   "name": "レーベン富山神通本町ONETOWER",
+   "pref": "toyama",
+   "height": 59.93,
+   "levels": 20,
+   "lng": 137.2075867652893,
+   "lat": 36.70058872541831,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1079273749",
+   "name": "ライオンズ金沢武蔵",
+   "pref": "ishikawa",
+   "height": 59.92,
+   "levels": 18,
+   "lng": 136.6540163755417,
+   "lat": 36.573608071875555,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "designer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/200393665",
+   "name": "TIAD，オートグラフコレクション",
+   "pref": "aichi",
+   "height": 59.91,
+   "levels": 14,
+   "lng": 136.9099634885788,
+   "lat": 35.16371799120915,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "operator",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/199957575",
+   "name": "三甲名古屋錦ビル",
+   "pref": "aichi",
+   "height": 59.9,
+   "levels": 13,
+   "lng": 136.89285099506378,
+   "lat": 35.16811210749536,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/312625735",
+   "name": "バンベール千種ザ・ファースト",
+   "pref": "aichi",
+   "height": 59.9,
+   "levels": 18,
+   "lng": 136.92771434783936,
+   "lat": 35.17003281428987,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/229984537",
+   "name": "グランドメゾン大須ザ・タワー",
+   "pref": "aichi",
+   "height": 59.89,
+   "levels": 18,
+   "lng": 136.90417528152466,
+   "lat": 35.16075336346957,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/577919975",
+   "name": "グランドメゾン名駅三丁目",
+   "pref": "aichi",
+   "height": 59.88,
+   "levels": 17,
+   "lng": 136.88865065574646,
+   "lat": 35.17439151025712,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator",
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/200117736",
+   "name": "関電不動産伏見ビル",
+   "pref": "aichi",
+   "height": 59.88,
+   "levels": 13,
+   "lng": 136.8944925069809,
+   "lat": 35.166612345990536,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1244781183",
+   "name": "名古屋伏見Kスクエア",
+   "pref": "aichi",
+   "height": 59.87,
+   "levels": 13,
+   "lng": 136.90047919750214,
+   "lat": 35.17004596965943,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/200265578",
+   "name": "プレサンスグラン栄THETOWER",
+   "pref": "aichi",
+   "height": 59.84,
+   "levels": 19,
+   "lng": 136.91054821014404,
+   "lat": 35.166450089432814,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1246735870",
+   "name": "レーベン高岡駅前 THE TOWER",
+   "pref": "toyama",
+   "height": 59.84,
+   "levels": 19,
+   "lng": 137.01660811901093,
+   "lat": 36.742224283824456,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1454887565",
+   "name": null,
+   "pref": "mie",
+   "height": 59.8,
+   "levels": null,
+   "lng": 136.66267454624176,
+   "lat": 34.979891493494755,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1243996893",
+   "name": "シティタワー葵",
+   "pref": "aichi",
+   "height": 59.635,
+   "levels": 20,
+   "lng": 136.92033290863037,
+   "lat": 35.17324704631253,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/200265088",
+   "name": "スカイオアシス栄",
+   "pref": "aichi",
+   "height": 59.6,
+   "levels": 14,
+   "lng": 136.91281735897064,
+   "lat": 35.16942766498958,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/199929438",
+   "name": "プラウドタワー名駅南",
+   "pref": "aichi",
+   "height": 59.53,
+   "levels": 19,
+   "lng": 136.88861310482025,
+   "lat": 35.167261368984015,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/246577423",
+   "name": "リーデンススクウエア一宮",
+   "pref": "aichi",
+   "height": null,
+   "levels": 18,
+   "lng": 136.80092632770538,
+   "lat": 35.301309300093024,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/81605184",
+   "name": "栄サンシティビル",
+   "pref": "aichi",
+   "height": null,
+   "levels": 18,
+   "lng": 136.91044628620148,
+   "lat": 35.16884882231425,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1545719132",
+   "name": "ハナトキカフェが入る建物",
+   "pref": "aichi",
+   "height": null,
+   "levels": 18,
+   "lng": 137.08385109901428,
+   "lat": 34.956421338531406,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1545721532",
+   "name": "HOSHINOKO GLOBAL SCHOOLが入る建物",
+   "pref": "aichi",
+   "height": null,
+   "levels": 18,
+   "lng": 137.08360970020294,
+   "lat": 34.95652685717524,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/194017108",
+   "name": "ホテルコンコルド浜松",
+   "pref": "shizuoka",
+   "height": null,
+   "levels": 18,
+   "lng": 137.72614359855652,
+   "lat": 34.71422040219331,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1503380919",
+   "name": null,
+   "pref": "toyama",
+   "height": null,
+   "levels": 18,
+   "lng": 137.2157084941864,
+   "lat": 36.70227470942552,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「レーベン富山バレットタワー」（富山県富山市牛島町２３、18階、管理会社 レーベンコミュニティ・旧分譲主 タカラレーベン・施工 りんかい日産建設、https://t23m-navi.jp/indexes/d/4198762）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/220985530",
+   "name": "金沢スカイビル",
+   "pref": "ishikawa",
+   "height": null,
+   "levels": 18,
+   "lng": 136.65550768375397,
+   "lat": 36.5719278862721,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/578153621",
+   "name": "ホテルオーレイン",
+   "pref": "shizuoka",
+   "height": 59.3,
+   "levels": 14,
+   "lng": 138.38241040706635,
+   "lat": 34.971421209108115,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/199957334",
+   "name": "NOBUNAGA第一ビルディング",
+   "pref": "aichi",
+   "height": 59.274,
+   "levels": 13,
+   "lng": 136.89045310020447,
+   "lat": 35.169339961818785,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/199919493",
+   "name": "名古屋ビルディング桜館",
+   "pref": "aichi",
+   "height": 59.25,
+   "levels": 12,
+   "lng": 136.88785135746002,
+   "lat": 35.17165529381186,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/320149087",
+   "name": "シティモンド金沢が入る建物",
+   "pref": "ishikawa",
+   "height": 59.2,
+   "levels": 14,
+   "lng": 136.66438043117523,
+   "lat": 36.56942046439194,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/200245384",
+   "name": "フロンティア名駅",
+   "pref": "aichi",
+   "height": 59.1,
+   "levels": 13,
+   "lng": 136.8919014930725,
+   "lat": 35.172137646345305,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1244839072",
+   "name": "マストスクエア池下",
+   "pref": "aichi",
+   "height": 59.1,
+   "levels": 17,
+   "lng": 136.9422572851181,
+   "lat": 35.16812087794913,
+   "missing": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1312725533",
+   "name": null,
+   "pref": "aichi",
+   "height": 59.1,
+   "levels": null,
+   "lng": 136.94257378578186,
+   "lat": 35.16817350065187,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1451901909",
+   "name": null,
+   "pref": "mie",
+   "height": 58.9,
+   "levels": null,
+   "lng": 136.6095131635666,
+   "lat": 34.93306760098327,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/171004473",
+   "name": "医学研究科・医学部研究棟",
+   "pref": "aichi",
+   "height": 58.8,
+   "levels": 11,
+   "lng": 136.9351226091385,
+   "lat": 35.13893634527743,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1246198151",
+   "name": "ローレルタワー藤が丘",
+   "pref": "aichi",
+   "height": 58.78,
+   "levels": 19,
+   "lng": 137.01939225196838,
+   "lat": 35.182411075670906,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1282350750",
+   "name": null,
+   "pref": "aichi",
+   "height": 58.7,
+   "levels": 1,
+   "lng": 136.9489735364914,
+   "lat": 35.07902133904035,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1481035532",
+   "name": null,
+   "pref": "gifu",
+   "height": 58.6,
+   "levels": null,
+   "lng": 136.69090747833252,
+   "lat": 35.51583208882707,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1457366164",
+   "name": null,
+   "pref": "mie",
+   "height": 58.6,
+   "levels": null,
+   "lng": 136.59263670444489,
+   "lat": 34.94584240505743,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/417826590",
+   "name": "レーベン新潟THETOWERMARKS",
+   "pref": "niigata",
+   "height": 58.5,
+   "levels": 18,
+   "lng": 139.0425342321396,
+   "lat": 37.920659829922535,
+   "missing": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/231673133",
+   "name": "シティタワー丸の内",
+   "pref": "aichi",
+   "height": 58.44,
+   "levels": 19,
+   "lng": 136.89480364322662,
+   "lat": 35.176562001072696,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1244787431",
+   "name": null,
+   "pref": "aichi",
+   "height": 58.36,
+   "levels": 18,
+   "lng": 136.88609719276428,
+   "lat": 35.17012051671336,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/229497752",
+   "name": "今池ガスビル",
+   "pref": "aichi",
+   "height": 58.3,
+   "levels": 10,
+   "lng": 136.93674266338348,
+   "lat": 35.16877865928573,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1490008816",
+   "name": null,
+   "pref": "gifu",
+   "height": 58.2,
+   "levels": null,
+   "lng": 136.72371625900269,
+   "lat": 35.39100479940495,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1180373588",
+   "name": null,
+   "pref": "aichi",
+   "height": 58.07,
+   "levels": 19,
+   "lng": 136.87771260738373,
+   "lat": 35.18088965523935,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1180373589",
+   "name": null,
+   "pref": "aichi",
+   "height": 58.07,
+   "levels": 19,
+   "lng": 136.87808275222778,
+   "lat": 35.18053889144592,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1180373590",
+   "name": null,
+   "pref": "aichi",
+   "height": 58.07,
+   "levels": 19,
+   "lng": 136.87849581241608,
+   "lat": 35.180262663893174,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1180373591",
+   "name": null,
+   "pref": "aichi",
+   "height": 58.07,
+   "levels": 19,
+   "lng": 136.87879621982574,
+   "lat": 35.18067919714494,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/200245211",
+   "name": "ヤマイチビル",
+   "pref": "aichi",
+   "height": 58.05,
+   "levels": 13,
+   "lng": 136.89981400966644,
+   "lat": 35.169918800997905,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": "[ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「豊島 ヤマイチビル」（https://www.shimz.co.jp/works/jp_off_201901_TOYOSHIMA.html）。施工:清水建設 発注:豊島。"
+   }
+  },
+  {
+   "cid": "way/1282327582",
+   "name": "A棟",
+   "pref": "aichi",
+   "height": 57.8,
+   "levels": 14,
+   "lng": 136.90578997135162,
+   "lat": 35.07949107049212,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/570306871",
+   "name": null,
+   "pref": "aichi",
+   "height": 57.7,
+   "levels": 2,
+   "lng": 136.90552711486816,
+   "lat": 35.078973048737794,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1313610098",
+   "name": null,
+   "pref": "aichi",
+   "height": 57.5,
+   "levels": null,
+   "lng": 136.92106783390045,
+   "lat": 35.17942082175206,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/437411933",
+   "name": "VENUS NEO",
+   "pref": "aichi",
+   "height": 57.5,
+   "levels": 10,
+   "lng": 136.92247331142426,
+   "lat": 35.162362871523065,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/200266395",
+   "name": "伊勢町通電気ビル",
+   "pref": "aichi",
+   "height": 57.37,
+   "levels": 16,
+   "lng": 136.9061440229416,
+   "lat": 35.1655467091657,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1128123104",
+   "name": "グランメゾン久屋大通",
+   "pref": "aichi",
+   "height": 57.265,
+   "levels": 17,
+   "lng": 136.91103100776672,
+   "lat": 35.17760556996647,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1301863887",
+   "name": null,
+   "pref": "aichi",
+   "height": 57,
+   "levels": null,
+   "lng": 136.9963413476944,
+   "lat": 35.126595341884496,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/567473054",
+   "name": "中部電力岐阜ビル",
+   "pref": "gifu",
+   "height": 57,
+   "levels": 12,
+   "lng": 136.75870835781097,
+   "lat": 35.424443898491766,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1555105456",
+   "name": "あすとぴあ高田",
+   "pref": "niigata",
+   "height": 57,
+   "levels": null,
+   "lng": 138.24486136436462,
+   "lat": 37.11485360916192,
+   "missing": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/1311399433",
+   "name": null,
+   "pref": "aichi",
+   "height": 56.8,
+   "levels": 1,
+   "lng": 136.8617159128189,
+   "lat": 35.21686120910584,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/428913387",
+   "name": "四日市市役所",
+   "pref": "mie",
+   "height": 56.8,
+   "levels": null,
+   "lng": 136.62478029727936,
+   "lat": 34.96521848893318,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "other"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/860279068",
+   "name": "KDXレジデンス東桜I",
+   "pref": "aichi",
+   "height": 56.7,
+   "levels": 18,
+   "lng": 136.91526353359222,
+   "lat": 35.171015076029725,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/816764042",
+   "name": "ラドゥセール新栄",
+   "pref": "aichi",
+   "height": 56.5,
+   "levels": 14,
+   "lng": 136.91506505012512,
+   "lat": 35.16784460820108,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1308939294",
+   "name": null,
+   "pref": "aichi",
+   "height": 56.5,
+   "levels": null,
+   "lng": 136.92023634910583,
+   "lat": 35.16630975917588,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/546513875",
+   "name": null,
+   "pref": "mie",
+   "height": 56.5,
+   "levels": null,
+   "lng": 136.6133326292038,
+   "lat": 35.01858343512852,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/668415275",
+   "name": null,
+   "pref": "aichi",
+   "height": 56.4,
+   "levels": null,
+   "lng": 136.9230741262436,
+   "lat": 35.175956900368085,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/681779183",
+   "name": "スタービル",
+   "pref": "aichi",
+   "height": 56.2,
+   "levels": 10,
+   "lng": 136.9173127412796,
+   "lat": 35.16934434697958,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/232529092",
+   "name": "エムズシティ岩倉ステーションタワーサウス",
+   "pref": "aichi",
+   "height": null,
+   "levels": 17,
+   "lng": 136.8738341331482,
+   "lat": 35.27879870574395,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/232529097",
+   "name": "サクランド岩倉",
+   "pref": "aichi",
+   "height": null,
+   "levels": 17,
+   "lng": 136.8737429380417,
+   "lat": 35.27913590728851,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/232529106",
+   "name": "エムズシティ岩倉ステーションタワーノース",
+   "pref": "aichi",
+   "height": null,
+   "levels": 17,
+   "lng": 136.8737804889679,
+   "lat": 35.279249767233225,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/199919508",
+   "name": "愛知県産業労働センター",
+   "pref": "aichi",
+   "height": null,
+   "levels": 17,
+   "lng": 136.88609719276428,
+   "lat": 35.1707914371233,
+   "missing": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "operator"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/199924848",
+   "name": null,
+   "pref": "aichi",
+   "height": null,
+   "levels": 17,
+   "lng": 136.88624739646912,
+   "lat": 35.16881812599673,
+   "missing": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/129932557",
+   "name": "日土地名古屋ビル",
+   "pref": "aichi",
+   "height": null,
+   "levels": 17,
+   "lng": 136.89783453941345,
+   "lat": 35.16798493580944,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator",
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1545444132",
+   "name": "レゾンシティ三河安城ザ・レジデンス",
+   "pref": "aichi",
+   "height": null,
+   "levels": 17,
+   "lng": 137.058944106102,
+   "lat": 34.968023178900964,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1545721534",
+   "name": "仔馬食堂が入る建物",
+   "pref": "aichi",
+   "height": null,
+   "levels": 17,
+   "lng": 137.08340048789978,
+   "lat": 34.95661918587715,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/167711129",
+   "name": "プレスタワー",
+   "pref": "shizuoka",
+   "height": null,
+   "levels": 17,
+   "lng": 137.732355594635,
+   "lat": 34.704871593447244,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/245823736",
+   "name": "ホテルフジタ 福井",
+   "pref": "fukui",
+   "height": null,
+   "levels": 17,
+   "lng": 136.21864557266235,
+   "lat": 36.065227359593536,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/604103463",
+   "name": "日本ガイシ　本社が入る建物",
+   "pref": "aichi",
+   "height": 55.9,
+   "levels": 13,
+   "lng": 136.91472709178925,
+   "lat": 35.135330315888545,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1060900013",
+   "name": "岐阜県総合医療センター",
+   "pref": "gifu",
+   "height": 55.9,
+   "levels": 10,
+   "lng": 136.79830312728882,
+   "lat": 35.41004772351823,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1454910854",
+   "name": null,
+   "pref": "mie",
+   "height": 55.6,
+   "levels": null,
+   "lng": 136.65646255016327,
+   "lat": 34.9859744369144,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/621849513",
+   "name": null,
+   "pref": "mie",
+   "height": 55.5,
+   "levels": null,
+   "lng": 136.6273069381714,
+   "lat": 34.96795284302223,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1017117541",
+   "name": "福井県繊協ビルオフィス棟",
+   "pref": "fukui",
+   "height": 55.432,
+   "levels": 12,
+   "lng": 136.21804475784302,
+   "lat": 36.06344945120771,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1454661653",
+   "name": null,
+   "pref": "mie",
+   "height": 55.4,
+   "levels": null,
+   "lng": 136.64138317108154,
+   "lat": 34.96862982334849,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/229497711",
+   "name": "名古屋センタープラザビル",
+   "pref": "aichi",
+   "height": 55.2,
+   "levels": 12,
+   "lng": 136.9372308254242,
+   "lat": 35.16867341462943,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/771524802",
+   "name": null,
+   "pref": "aichi",
+   "height": 55.1,
+   "levels": 5,
+   "lng": 136.98121905326843,
+   "lat": 35.15154303186762,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/616813168",
+   "name": null,
+   "pref": "aichi",
+   "height": 55,
+   "levels": 1,
+   "lng": 137.05878853797913,
+   "lat": 34.9684320050005,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1545747396",
+   "name": "碧海信用金庫本店営業部が入る建物",
+   "pref": "aichi",
+   "height": 55,
+   "levels": 11,
+   "lng": 137.08511173725128,
+   "lat": 34.958026086562015,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1567469696",
+   "name": null,
+   "pref": "shizuoka",
+   "height": 55,
+   "levels": 17,
+   "lng": 138.25420081615448,
+   "lat": 34.85020960766454,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「グランアネシス藤枝」（静岡県藤枝市駅前１丁目８ー２２、17階、管理会社 静鉄プロパティマネジメント・旧分譲主 藤枝駅前再開発組合・施工 戸田建設、https://t23m-navi.jp/indexes/d/4207983）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/523336150",
+   "name": "サンドーム福井",
+   "pref": "fukui",
+   "height": 55,
+   "levels": 6,
+   "lng": 136.18573486804962,
+   "lat": 35.93003096823047,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/656157782",
+   "name": "アイ・エヌ・エフが入る建物",
+   "pref": "aichi",
+   "height": 54.9,
+   "levels": null,
+   "lng": 136.91490411758423,
+   "lat": 35.17058972307225,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1455071274",
+   "name": null,
+   "pref": "mie",
+   "height": 54.9,
+   "levels": null,
+   "lng": 136.61511361598969,
+   "lat": 35.0201430331623,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1454662196",
+   "name": null,
+   "pref": "mie",
+   "height": 54.8,
+   "levels": null,
+   "lng": 136.64200007915497,
+   "lat": 34.969214483673674,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1054118912",
+   "name": "岐阜市民病院",
+   "pref": "gifu",
+   "height": 54.7,
+   "levels": 11,
+   "lng": 136.7334419488907,
+   "lat": 35.41398692648724,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/184729265",
+   "name": "近鉄百貨店 四日市店",
+   "pref": "mie",
+   "height": 54.7,
+   "levels": 6,
+   "lng": 136.61889016628265,
+   "lat": 34.9676846869306,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1312714446",
+   "name": null,
+   "pref": "aichi",
+   "height": 54.6,
+   "levels": 14,
+   "lng": 136.9337546825409,
+   "lat": 35.170769511707206,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「シャンボール千種」（愛知県名古屋市千種区内山３丁目１３－１２、14階、管理会社 秀栄興産・旧分譲主 大蔵屋・施工 大林組、https://t23m-navi.jp/indexes/d/354273）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1203843313",
+   "name": "東横INN",
+   "pref": "aichi",
+   "height": 54.5,
+   "levels": 14,
+   "lng": 136.91615402698517,
+   "lat": 35.1699319563859,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/546518198",
+   "name": null,
+   "pref": "mie",
+   "height": 54.4,
+   "levels": null,
+   "lng": 136.6242277622223,
+   "lat": 35.01513903436549,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/371660969",
+   "name": "ドーミーイン岐阜駅前",
+   "pref": "gifu",
+   "height": 54.1,
+   "levels": 11,
+   "lng": 136.75381064414978,
+   "lat": 35.4118577696593,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/876142333",
+   "name": null,
+   "pref": "mie",
+   "height": 54.1,
+   "levels": null,
+   "lng": 136.60851538181305,
+   "lat": 35.01505995203205,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/200266732",
+   "name": "スターバックスが入る建物",
+   "pref": "aichi",
+   "height": 54,
+   "levels": 14,
+   "lng": 136.91312849521637,
+   "lat": 35.16886197787536,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/262487522",
+   "name": "名古屋市立西部医療センター",
+   "pref": "aichi",
+   "height": 53.9,
+   "levels": 8,
+   "lng": 136.90191686153412,
+   "lat": 35.20215188232312,
+   "missing": [
+    "designer"
+   ],
+   "have": [
+    "owner",
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1219658593",
+   "name": null,
+   "pref": "nagano",
+   "height": 53.5,
+   "levels": null,
+   "lng": 138.2301789522171,
+   "lat": 36.0400076593528,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/542559445",
+   "name": "NTT金町ビル",
+   "pref": "gifu",
+   "height": 53.4,
+   "levels": 11,
+   "lng": 136.75754964351654,
+   "lat": 35.421904098233696,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/655907327",
+   "name": null,
+   "pref": "aichi",
+   "height": 53.3,
+   "levels": 14,
+   "lng": 136.91466808319092,
+   "lat": 35.17274716045401,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1280414974",
+   "name": "HOTEL Regentが入る建物",
+   "pref": "aichi",
+   "height": 53.3,
+   "levels": 10,
+   "lng": 136.9375902414322,
+   "lat": 35.05396800447532,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1451870015",
+   "name": null,
+   "pref": "mie",
+   "height": 53.3,
+   "levels": null,
+   "lng": 136.61387979984283,
+   "lat": 34.92303105823503,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/596133953",
+   "name": null,
+   "pref": "aichi",
+   "height": 53.1,
+   "levels": 16,
+   "lng": 136.96527063846588,
+   "lat": 35.159490293974784,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/682832593",
+   "name": "シティコーポ自由ケ丘2番館",
+   "pref": "aichi",
+   "height": 52.9,
+   "levels": 14,
+   "lng": 136.96743786334991,
+   "lat": 35.17542195251595,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/51061021",
+   "name": "名鉄バスターミナルビル",
+   "pref": "aichi",
+   "height": null,
+   "levels": 16,
+   "lng": 136.88459515571594,
+   "lat": 35.169076851738836,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/228791145",
+   "name": "名古屋シミズ富国生命ビル",
+   "pref": "aichi",
+   "height": null,
+   "levels": 16,
+   "lng": 136.89528107643127,
+   "lat": 35.173527682640405,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/200266719",
+   "name": "明治安田生命 名古屋ビル",
+   "pref": "aichi",
+   "height": null,
+   "levels": 16,
+   "lng": 136.9093358516693,
+   "lat": 35.16928295470705,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/200532745",
+   "name": "名古屋丸紅ビル",
+   "pref": "aichi",
+   "height": null,
+   "levels": 16,
+   "lng": 136.89837634563446,
+   "lat": 35.17285678480889,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1545719133",
+   "name": "水まわりOne 安城店が入る建物",
+   "pref": "aichi",
+   "height": null,
+   "levels": 16,
+   "lng": 137.08400130271912,
+   "lat": 34.95635538931002,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1545721533",
+   "name": null,
+   "pref": "aichi",
+   "height": null,
+   "levels": 16,
+   "lng": 137.08347022533417,
+   "lat": 34.956588409654735,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1545738140",
+   "name": null,
+   "pref": "aichi",
+   "height": null,
+   "levels": 16,
+   "lng": 137.08746671676636,
+   "lat": 34.954891302929745,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1545738141",
+   "name": null,
+   "pref": "aichi",
+   "height": null,
+   "levels": 16,
+   "lng": 137.08764374256134,
+   "lat": 34.954768195375465,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/481561385",
+   "name": null,
+   "pref": "shizuoka",
+   "height": null,
+   "levels": 16,
+   "lng": 138.9108967781067,
+   "lat": 35.11835526612601,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「シャリエ三島広小路レジデンス」（静岡県三島市広小路町１０－６、16階、管理会社 東洋コミュニティサービス・旧分譲主 東レ建設・施工 東レ建設、https://t23m-navi.jp/indexes/d/1141995）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1219658975",
+   "name": null,
+   "pref": "nagano",
+   "height": 52.8,
+   "levels": null,
+   "lng": 138.23027551174164,
+   "lat": 36.03993825608102,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/208275974",
+   "name": null,
+   "pref": "ishikawa",
+   "height": null,
+   "levels": 16,
+   "lng": 136.65017545223236,
+   "lat": 36.58039306489266,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/220985531",
+   "name": "リファーレ",
+   "pref": "ishikawa",
+   "height": null,
+   "levels": 16,
+   "lng": 136.65175795555115,
+   "lat": 36.575895650427455,
+   "missing": [
+    "developer",
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [
+     "property_manager"
+    ],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/149827552",
+   "name": "16号棟",
+   "pref": "aichi",
+   "height": 52.6,
+   "levels": 14,
+   "lng": 136.91476464271545,
+   "lat": 35.131206436886465,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1308748638",
+   "name": "知るカフェ・中国料理 香蘭楼が入る建物",
+   "pref": "aichi",
+   "height": 52.5,
+   "levels": 14,
+   "lng": 136.96627914905548,
+   "lat": 35.15279745264817,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/307914868",
+   "name": "虹ヶ丘マンション",
+   "pref": "aichi",
+   "height": 52.5,
+   "levels": 14,
+   "lng": 136.98875606060028,
+   "lat": 35.16099018681638,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1117992874",
+   "name": "防災危機管理センター",
+   "pref": "toyama",
+   "height": 52.42,
+   "levels": 10,
+   "lng": 137.21209824085236,
+   "lat": 36.69501869394396,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/668415274",
+   "name": null,
+   "pref": "aichi",
+   "height": 52.4,
+   "levels": 16,
+   "lng": 136.92333698272705,
+   "lat": 35.176504999024566,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "relation/9336094",
+   "name": "尾上団地1棟",
+   "pref": "aichi",
+   "height": 52.2,
+   "levels": 14,
+   "lng": 136.92715644836426,
+   "lat": 35.20146368706959,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/668437363",
+   "name": null,
+   "pref": "aichi",
+   "height": 52.2,
+   "levels": 14,
+   "lng": 136.9620680809021,
+   "lat": 35.1378308641942,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1305866049",
+   "name": null,
+   "pref": "aichi",
+   "height": 52.2,
+   "levels": 15,
+   "lng": 136.99907183647156,
+   "lat": 35.14455564199923,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「八事東サンハイツ」（愛知県名古屋市天白区鴻の巣１丁目５０４、15階、管理会社 新日本管財・旧分譲主 三建不動産・施工 三井建設、https://t23m-navi.jp/indexes/d/332415）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1305848149",
+   "name": null,
+   "pref": "aichi",
+   "height": 52.1,
+   "levels": 15,
+   "lng": 136.9647878408432,
+   "lat": 35.144617052935146,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "relation/9336095",
+   "name": "名古屋市尾上保育園が入る建物",
+   "pref": "aichi",
+   "height": 52,
+   "levels": 14,
+   "lng": 136.92459762096405,
+   "lat": 35.20145930364165,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1299920074",
+   "name": null,
+   "pref": "aichi",
+   "height": 52,
+   "levels": 15,
+   "lng": 136.91752195358276,
+   "lat": 35.119092431452145,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1191735882",
+   "name": null,
+   "pref": "aichi",
+   "height": 52,
+   "levels": 13,
+   "lng": 136.97290420532227,
+   "lat": 35.1598192202111,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1320209347",
+   "name": "浄心ステーションビル北館",
+   "pref": "aichi",
+   "height": 51.9,
+   "levels": 14,
+   "lng": 136.89052820205688,
+   "lat": 35.19338901166713,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/857450015",
+   "name": "浄心ステーションビル南館",
+   "pref": "aichi",
+   "height": 51.8,
+   "levels": 14,
+   "lng": 136.89059257507324,
+   "lat": 35.192661287052246,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/231783488",
+   "name": "エルザセンティア久屋",
+   "pref": "aichi",
+   "height": 51.8,
+   "levels": 15,
+   "lng": 136.91267251968384,
+   "lat": 35.17587797385717,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/668415259",
+   "name": null,
+   "pref": "aichi",
+   "height": 51.8,
+   "levels": 12,
+   "lng": 136.9218510389328,
+   "lat": 35.178653510122096,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/466839467",
+   "name": "岡崎信用金庫本店",
+   "pref": "aichi",
+   "height": 51.8,
+   "levels": 7,
+   "lng": 137.1706259250641,
+   "lat": 34.954623104091986,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1571498558",
+   "name": null,
+   "pref": "aichi",
+   "height": 51.8,
+   "levels": null,
+   "lng": 137.2584092617035,
+   "lat": 34.90589308942523,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1304061990",
+   "name": null,
+   "pref": "aichi",
+   "height": 51.7,
+   "levels": 5,
+   "lng": 136.9605714082718,
+   "lat": 35.13609803625782,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/262491871",
+   "name": "UR又穂団地",
+   "pref": "aichi",
+   "height": 51.6,
+   "levels": 15,
+   "lng": 136.89817249774933,
+   "lat": 35.2047906406468,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1315678398",
+   "name": null,
+   "pref": "aichi",
+   "height": 51.6,
+   "levels": 14,
+   "lng": 136.91375076770782,
+   "lat": 35.18477864736289,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「ダイナース白壁」（愛知県名古屋市東区白壁３丁目３－１５、14階、管理会社 トーショウ・旧分譲主 ピボット社・施工 森組、https://t23m-navi.jp/indexes/d/339459）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1328688802",
+   "name": null,
+   "pref": "aichi",
+   "height": 51.6,
+   "levels": 14,
+   "lng": 136.93509578704834,
+   "lat": 35.19565982126859,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1296205128",
+   "name": null,
+   "pref": "aichi",
+   "height": 51.6,
+   "levels": 15,
+   "lng": 136.95309340953827,
+   "lat": 35.10165317401201,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1296205930",
+   "name": null,
+   "pref": "aichi",
+   "height": 51.6,
+   "levels": 15,
+   "lng": 136.9522726535797,
+   "lat": 35.10165317401201,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1278939599",
+   "name": null,
+   "pref": "aichi",
+   "height": 51.6,
+   "levels": 14,
+   "lng": 137.0041787624359,
+   "lat": 35.13545315163412,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/144867647",
+   "name": "6号館",
+   "pref": "aichi",
+   "height": 51.4,
+   "levels": 11,
+   "lng": 136.92643225193024,
+   "lat": 35.15719654471093,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/307931335",
+   "name": "千種区役所",
+   "pref": "aichi",
+   "height": 51.4,
+   "levels": 13,
+   "lng": 136.94625914096832,
+   "lat": 35.16673513452172,
+   "missing": [
+    "general_contractor",
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1494482047",
+   "name": null,
+   "pref": "gifu",
+   "height": 51.4,
+   "levels": 15,
+   "lng": 136.76394402980804,
+   "lat": 35.411459912761494,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/561254481",
+   "name": null,
+   "pref": "mie",
+   "height": 51.4,
+   "levels": null,
+   "lng": 136.61784410476685,
+   "lat": 35.01096514005816,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/466803249",
+   "name": "SAキャッスル岡崎パークタワー",
+   "pref": "aichi",
+   "height": 51.2,
+   "levels": 12,
+   "lng": 137.1627938747406,
+   "lat": 34.95693574063694,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1017813557",
+   "name": "ホテルグランヴェール岐山",
+   "pref": "gifu",
+   "height": 51.2,
+   "levels": 11,
+   "lng": 136.75382673740387,
+   "lat": 35.41965711696203,
+   "missing": [
+    "general_contractor",
+    "owner"
+   ],
+   "have": [
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1454880656",
+   "name": null,
+   "pref": "mie",
+   "height": 51.2,
+   "levels": null,
+   "lng": 136.63711309432983,
+   "lat": 34.98288906977877,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/621849508",
+   "name": null,
+   "pref": "mie",
+   "height": 51.2,
+   "levels": null,
+   "lng": 136.62756443023682,
+   "lat": 34.965882303538976,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/303452933",
+   "name": "ニューグランドホテル",
+   "pref": "ishikawa",
+   "height": 51.2,
+   "levels": null,
+   "lng": 136.65326535701752,
+   "lat": 36.56673200411139,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1296766353",
+   "name": null,
+   "pref": "aichi",
+   "height": 51.1,
+   "levels": 15,
+   "lng": 136.9119644165039,
+   "lat": 35.115625941199234,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「瑞穂センチュリーマンション」（愛知県名古屋市瑞穂区浮島町１２、15階、管理会社 自主管理・旧分譲主 蝶理不動産・施工 大林組、https://t23m-navi.jp/indexes/d/321404）と対応する可能性（推定・距離61m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/613316601",
+   "name": "イトーピア大曽根",
+   "pref": "aichi",
+   "height": 51.1,
+   "levels": 15,
+   "lng": 136.9334864616394,
+   "lat": 35.191942323802664,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/246784611",
+   "name": "プロト葵ビル",
+   "pref": "aichi",
+   "height": 51.1,
+   "levels": 13,
+   "lng": 136.9216901063919,
+   "lat": 35.170230144609704,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1311901168",
+   "name": null,
+   "pref": "aichi",
+   "height": 51.1,
+   "levels": 14,
+   "lng": 136.92480146884918,
+   "lat": 35.16962061163234,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "relation/17827396",
+   "name": "名古屋牛巻郵便局が入る建物",
+   "pref": "aichi",
+   "height": 51.1,
+   "levels": 14,
+   "lng": 136.91854119300842,
+   "lat": 35.12846438045896,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1313603053",
+   "name": null,
+   "pref": "aichi",
+   "height": 51.1,
+   "levels": null,
+   "lng": 136.99535429477692,
+   "lat": 35.16838837633462,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/791076628",
+   "name": null,
+   "pref": "aichi",
+   "height": 51,
+   "levels": null,
+   "lng": 136.91448032855988,
+   "lat": 35.178377276162166,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/658319215",
+   "name": null,
+   "pref": "aichi",
+   "height": 51,
+   "levels": 14,
+   "lng": 136.91831588745117,
+   "lat": 35.17034854257175,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「コープ野村東桜」（愛知県名古屋市東区東桜２丁目１８－３、14階、管理会社 野村不動産パートナーズ・旧分譲主 野村不動産・施工 東急建設、https://t23m-navi.jp/indexes/d/452582）と対応する可能性（推定・距離19m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/658319226",
+   "name": null,
+   "pref": "aichi",
+   "height": 51,
+   "levels": null,
+   "lng": 136.9186806678772,
+   "lat": 35.170019658918186,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1493298533",
+   "name": null,
+   "pref": "gifu",
+   "height": 51,
+   "levels": 15,
+   "lng": 136.75000190734863,
+   "lat": 35.411879629871486,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「ファミール岐阜」（岐阜県岐阜市福住町２丁目４－１、15階、管理会社 三菱地所コミュニティ・旧分譲主 丸紅不動産販売・施工 日本国土開発、https://t23m-navi.jp/indexes/d/344963）と対応する可能性（推定・距離13m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1280415431",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.9,
+   "levels": 15,
+   "lng": 136.948544383049,
+   "lat": 35.05391969934867,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1278939389",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.9,
+   "levels": 14,
+   "lng": 137.00509071350098,
+   "lat": 35.13542682970424,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1044130712",
+   "name": null,
+   "pref": "gifu",
+   "height": 50.9,
+   "levels": 8,
+   "lng": 136.75709903240204,
+   "lat": 35.41100958884807,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/428659972",
+   "name": "東横イン近鉄四日市駅北口",
+   "pref": "mie",
+   "height": 50.9,
+   "levels": null,
+   "lng": 136.6201239824295,
+   "lat": 34.96815505851082,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "searched": null
+  },
+  {
+   "cid": "way/312625731",
+   "name": "三井のリハウス・セブン-イレブンなど3件が入る建物",
+   "pref": "aichi",
+   "height": 50.8,
+   "levels": 10,
+   "lng": 136.92785918712616,
+   "lat": 35.16992318612748,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1305656407",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.8,
+   "levels": 15,
+   "lng": 136.93929076194763,
+   "lat": 35.1490648360731,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「御器所サンハイツ」（愛知県名古屋市昭和区広路本町１丁目１、15階、管理会社 日本管財住宅管理・旧分譲主 不明・施工 三井建設、https://t23m-navi.jp/indexes/d/460892）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/682805410",
+   "name": "藤和シティコープ猫ヶ洞",
+   "pref": "aichi",
+   "height": 50.8,
+   "levels": 15,
+   "lng": 136.9702112674713,
+   "lat": 35.174014408974564,
+   "missing": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [
+     "general_contractor"
+    ],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/87656700",
+   "name": "11号館 (本部棟)",
+   "pref": "aichi",
+   "height": 50.8,
+   "levels": 12,
+   "lng": 136.96676194667816,
+   "lat": 35.13882667520581,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/606105573",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.8,
+   "levels": 15,
+   "lng": 136.9650936126709,
+   "lat": 35.14885868187219,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「山手通シティハウス」（愛知県名古屋市昭和区山手通２丁目２－３、15階、管理会社 住友不動産建物サービス・旧分譲主 住友不動産・施工 鉄建建設、https://t23m-navi.jp/indexes/d/320330）と対応する可能性（推定・距離5m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/652502970",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.8,
+   "levels": 15,
+   "lng": 136.99460864067078,
+   "lat": 35.09616259019836,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「ダイアパレス徳重」（愛知県名古屋市緑区乗鞍１丁目３０６、15階、管理会社 東急コミュニティー・旧分譲主 ダイア建設・施工 青木建設、https://t23m-navi.jp/indexes/d/371355）と対応する可能性（推定・距離38m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1278650219",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.8,
+   "levels": 14,
+   "lng": 137.0036745071411,
+   "lat": 35.16959430075348,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「ライオンズマンション一社東」（愛知県名古屋市名東区一社３丁目８４、14階、管理会社 大京アステージ・旧分譲主 大京・施工 熊谷組、https://t23m-navi.jp/indexes/d/404860）と対応する可能性（推定・距離53m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1558462697",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.8,
+   "levels": null,
+   "lng": 137.17660188674927,
+   "lat": 34.92889392054202,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/669362578",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.7,
+   "levels": 15,
+   "lng": 136.92244112491608,
+   "lat": 35.17848250825759,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1313611643",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.7,
+   "levels": 15,
+   "lng": 136.9223177433014,
+   "lat": 35.178666664096774,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/915827688",
+   "name": "シーアイマンション山手",
+   "pref": "aichi",
+   "height": 50.7,
+   "levels": 14,
+   "lng": 136.9662630558014,
+   "lat": 35.15048596997178,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/667398827",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.7,
+   "levels": 14,
+   "lng": 136.9724053144455,
+   "lat": 35.06730351778314,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1280458874",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.7,
+   "levels": 14,
+   "lng": 136.96447670459747,
+   "lat": 35.064598828492585,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1558729084",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.7,
+   "levels": null,
+   "lng": 137.17405378818512,
+   "lat": 34.931462364403956,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/48998018",
+   "name": "中部地方更生保護委員会・名古屋保護観察所など3件が入る建物",
+   "pref": "aichi",
+   "height": 50.6,
+   "levels": null,
+   "lng": 136.9073510169983,
+   "lat": 35.18367817354404,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/519692552",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.6,
+   "levels": 14,
+   "lng": 136.89957797527313,
+   "lat": 35.106493885602774,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1280776119",
+   "name": "大同病院",
+   "pref": "aichi",
+   "height": 50.6,
+   "levels": 7,
+   "lng": 136.90781235694885,
+   "lat": 35.074639975252396,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/672832744",
+   "name": "むらさきが入る建物",
+   "pref": "aichi",
+   "height": 50.6,
+   "levels": 14,
+   "lng": 136.92923784255981,
+   "lat": 35.16986179429198,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1308947988",
+   "name": "松ヶ枝住宅",
+   "pref": "aichi",
+   "height": 50.6,
+   "levels": 13,
+   "lng": 136.91610038280487,
+   "lat": 35.15931486610491,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1312700936",
+   "name": "矢作地所が入る建物",
+   "pref": "aichi",
+   "height": 50.6,
+   "levels": 11,
+   "lng": 136.92737102508545,
+   "lat": 35.1707432012001,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "relation/9333070",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.6,
+   "levels": 14,
+   "lng": 136.9680118560791,
+   "lat": 35.187834466634925,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1278349795",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.6,
+   "levels": 13,
+   "lng": 137.00607240200043,
+   "lat": 35.208389207732985,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「エスポア大森」（愛知県名古屋市守山区大森５丁目２１０７、14階、管理会社 日本ハウズイング・旧分譲主 地上社・施工 不明、https://t23m-navi.jp/indexes/d/454512）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1278950768",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.6,
+   "levels": 15,
+   "lng": 137.00944662094116,
+   "lat": 35.121593478385286,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「シティハウス平針ステーションコート」（愛知県名古屋市天白区平針３丁目７０７、15階、管理会社 住友不動産建物サービス・旧分譲主 住友不動産・施工 東海興業、https://t23m-navi.jp/indexes/d/339323）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/975138128",
+   "name": null,
+   "pref": "gifu",
+   "height": 50.6,
+   "levels": 15,
+   "lng": 136.75106942653656,
+   "lat": 35.41118010014042,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1454329062",
+   "name": null,
+   "pref": "mie",
+   "height": 50.6,
+   "levels": null,
+   "lng": 136.63258016109467,
+   "lat": 34.93315995610482,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1313642444",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.5,
+   "levels": 14,
+   "lng": 136.92866384983063,
+   "lat": 35.18312573883792,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「エスポア徳川町」（愛知県名古屋市東区徳川町２０３、14階、管理会社 合人社計画研究所・旧分譲主 地上社・施工 名工建設、https://t23m-navi.jp/indexes/d/472477）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1305663611",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.5,
+   "levels": 14,
+   "lng": 136.95701479911804,
+   "lat": 35.142178125859516,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1301862549",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.5,
+   "levels": 12,
+   "lng": 136.9981974363327,
+   "lat": 35.12549408076453,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/319365062",
+   "name": null,
+   "pref": "ishikawa",
+   "height": 50.5,
+   "levels": 12,
+   "lng": 136.65427386760712,
+   "lat": 36.565547156171576,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/624611679",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.4,
+   "levels": 14,
+   "lng": 136.93220973014832,
+   "lat": 35.1952740511402,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/151323003",
+   "name": "ヴァンクール鶴舞",
+   "pref": "aichi",
+   "height": 50.4,
+   "levels": null,
+   "lng": 136.91616475582123,
+   "lat": 35.15984553425254,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/155927114",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.4,
+   "levels": 13,
+   "lng": 136.9754523038864,
+   "lat": 35.123203760949345,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1278356133",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.4,
+   "levels": 15,
+   "lng": 137.00429141521454,
+   "lat": 35.20465914309248,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「宝マンション大森」（愛知県名古屋市守山区八剣２丁目１１５、15階、管理会社 宝コミュニティサービス・旧分譲主 宝交通・施工 竹中工務店、https://t23m-navi.jp/indexes/d/347625）と対応する可能性（推定・距離29m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/371658582",
+   "name": "Comfort Hotel Gifu",
+   "pref": "gifu",
+   "height": 50.4,
+   "levels": 13,
+   "lng": 136.75529658794403,
+   "lat": 35.4113943317656,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1451564824",
+   "name": null,
+   "pref": "mie",
+   "height": 50.4,
+   "levels": null,
+   "lng": 136.65032029151917,
+   "lat": 35.00150498912518,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1313610197",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.3,
+   "levels": 15,
+   "lng": 136.92245721817017,
+   "lat": 35.17898235885043,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/150159442",
+   "name": "3号館",
+   "pref": "aichi",
+   "height": 50.3,
+   "levels": 11,
+   "lng": 136.92569732666016,
+   "lat": 35.15661761498087,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1304055812",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.3,
+   "levels": 16,
+   "lng": 136.94516479969025,
+   "lat": 35.140151479783164,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「メイツ石川橋」（愛知県名古屋市昭和区檀溪通５丁目５－２８、15階、管理会社 合人社計画研究所・旧分譲主 名鉄不動産・施工 新井組、https://t23m-navi.jp/indexes/d/365778）と対応する可能性（推定・距離58m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1454887600",
+   "name": null,
+   "pref": "mie",
+   "height": 50.3,
+   "levels": null,
+   "lng": 136.66329681873322,
+   "lat": 34.980471678113815,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/310048523",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.2,
+   "levels": 15,
+   "lng": 136.90149307250977,
+   "lat": 35.10289519724045,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1328685722",
+   "name": "ユーハウス志賀本通",
+   "pref": "aichi",
+   "height": 50.2,
+   "levels": 15,
+   "lng": 136.91616475582123,
+   "lat": 35.19615079878249,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1305848557",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.2,
+   "levels": 15,
+   "lng": 136.96422457695007,
+   "lat": 35.14548118761968,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1300786802",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.2,
+   "levels": 14,
+   "lng": 136.99694752693176,
+   "lat": 35.12460779606118,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1484460387",
+   "name": null,
+   "pref": "gifu",
+   "height": 50.2,
+   "levels": 14,
+   "lng": 136.75068855285645,
+   "lat": 35.43420455413054,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「サーパス早田栄町」（岐阜県岐阜市早田栄町１丁目６、14階、管理会社 穴吹コミュニティ・旧分譲主 穴吹工務店・施工 穴吹工務店、https://t23m-navi.jp/indexes/d/453093）と対応する可能性（推定・距離22m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1493325970",
+   "name": null,
+   "pref": "gifu",
+   "height": 50.2,
+   "levels": 14,
+   "lng": 136.7525714635849,
+   "lat": 35.418739071561085,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「ライオンズマンション柳ヶ瀬」（岐阜県岐阜市真砂町８丁目１１－１、14階、管理会社 大京アステージ・旧分譲主 大京・施工 西松建設、https://t23m-navi.jp/indexes/d/344912）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/519692481",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.1,
+   "levels": 14,
+   "lng": 136.89992666244507,
+   "lat": 35.09911201452018,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/231220052",
+   "name": "市営高辻荘",
+   "pref": "aichi",
+   "height": 50.1,
+   "levels": 14,
+   "lng": 136.91880404949188,
+   "lat": 35.1396470037608,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1013614026",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.1,
+   "levels": 14,
+   "lng": 136.96259379386902,
+   "lat": 35.18340195666037,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1308737189",
+   "name": null,
+   "pref": "aichi",
+   "height": 50.1,
+   "levels": 15,
+   "lng": 136.96249186992645,
+   "lat": 35.15827106245673,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1494486225",
+   "name": null,
+   "pref": "gifu",
+   "height": 50.1,
+   "levels": 15,
+   "lng": 136.7509514093399,
+   "lat": 35.412399901171455,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "relation/18203393",
+   "name": "UR中丸団地",
+   "pref": "aichi",
+   "height": 50,
+   "levels": 14,
+   "lng": 136.90105855464935,
+   "lat": 35.20544812522443,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/149161152",
+   "name": "病棟",
+   "pref": "aichi",
+   "height": 50,
+   "levels": 14,
+   "lng": 136.92144870758057,
+   "lat": 35.15743776421585,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/290516207",
+   "name": "セントラル名古屋葵ビル",
+   "pref": "aichi",
+   "height": 50,
+   "levels": 12,
+   "lng": 136.91996276378632,
+   "lat": 35.17013805718671,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1308939576",
+   "name": null,
+   "pref": "aichi",
+   "height": 50,
+   "levels": 15,
+   "lng": 136.92272007465363,
+   "lat": 35.164046900349184,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/606106489",
+   "name": null,
+   "pref": "aichi",
+   "height": 50,
+   "levels": 15,
+   "lng": 136.9663918018341,
+   "lat": 35.15145092328592,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「野村ステイツ山手通」（愛知県名古屋市昭和区山手通１丁目２３－１、15階、管理会社 野村不動産パートナーズ・旧分譲主 野村不動産・施工 鉄建建設、https://t23m-navi.jp/indexes/d/321294）と対応する可能性（推定・距離34m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1159855509",
+   "name": null,
+   "pref": "aichi",
+   "height": 50,
+   "levels": 14,
+   "lng": 136.9980525970459,
+   "lat": 35.09219913325298,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「グローリアス徳重」（愛知県名古屋市緑区徳重１丁目８０８、14階、管理会社 東海トラスト・旧分譲主 アーバンホーム・施工 不明、https://t23m-navi.jp/indexes/d/474556）と対応する可能性（推定・距離40m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1545447458",
+   "name": null,
+   "pref": "aichi",
+   "height": 50,
+   "levels": null,
+   "lng": 137.06155121326447,
+   "lat": 34.96571085524866,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1552091649",
+   "name": null,
+   "pref": "aichi",
+   "height": 50,
+   "levels": 1,
+   "lng": 137.08502054214478,
+   "lat": 34.98643591345572,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1545740410",
+   "name": null,
+   "pref": "aichi",
+   "height": 50,
+   "levels": 1,
+   "lng": 137.09142565727234,
+   "lat": 34.95200702022101,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1455065366",
+   "name": null,
+   "pref": "mie",
+   "height": 50,
+   "levels": null,
+   "lng": 136.61674439907074,
+   "lat": 35.011887808717454,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/250886504",
+   "name": "浜名湖ガーデンパーク展望塔",
+   "pref": "shizuoka",
+   "height": 50,
+   "levels": null,
+   "lng": 137.60263860225677,
+   "lat": 34.714335050835984,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/275700087",
+   "name": "ポレスター一宮ステーションレジデンス",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.79623782634735,
+   "lat": 35.30088462983928,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/983508529",
+   "name": "サーパス一宮駅前",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.79970860481262,
+   "lat": 35.304176860479416,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/338913418",
+   "name": "プレサンスロジェ名古屋駅ノースフロント",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.8774926662445,
+   "lat": 35.177004861777334,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/338913522",
+   "name": "エスレジデンス名駅West",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.87638759613037,
+   "lat": 35.17742141172339,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/199750283",
+   "name": null,
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.88619375228882,
+   "lat": 35.162832122642996,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/322410191",
+   "name": "ファミアーレ名駅アクシス",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.87011659145355,
+   "lat": 35.17016875300597,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/498944006",
+   "name": null,
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.8885862827301,
+   "lat": 35.16628783255137,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/135416427",
+   "name": "アップルマンション",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.89723372459412,
+   "lat": 35.173527682640405,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/231167478",
+   "name": "プレサンス丸の内レジデンス",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.8985265493393,
+   "lat": 35.17471599135597,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/231167485",
+   "name": "セイワパレス丸の内駅前プレミア",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.89745366573334,
+   "lat": 35.17435643114183,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/231769219",
+   "name": "オープンレジデンス ザ ミッドフォート",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.89919710159302,
+   "lat": 35.176329607856545,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1342521177",
+   "name": "プレサンスロジェ名古屋久屋大通公園",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.90548419952393,
+   "lat": 35.174974698331205,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/199753117",
+   "name": "ファミリアーレ白川公園",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.89639151096344,
+   "lat": 35.16279703854075,
+   "missing": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [
+     "general_contractor"
+    ],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/200117789",
+   "name": "ファミリーマートが入る建物",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.8939346075058,
+   "lat": 35.16782268199039,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/200245350",
+   "name": "ウィン・コート白川",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.9006884098053,
+   "lat": 35.16554232380013,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/200265252",
+   "name": "栄ガスビル",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.90736174583435,
+   "lat": 35.166336071117506,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/226231211",
+   "name": "名古屋市消防局中消防署",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.89756095409393,
+   "lat": 35.16472225628038,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/228788641",
+   "name": "JA あいち ビル",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.90511405467987,
+   "lat": 35.17330843559202,
+   "missing": [
+    "developer"
+   ],
+   "have": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/235440302",
+   "name": "シティハウス上前津駅前",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.90449714660645,
+   "lat": 35.15729303259872,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/502105318",
+   "name": null,
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.89947605133057,
+   "lat": 35.16144628909711,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「ローレルアイ大須」（愛知県名古屋市中区大須２丁目２－３１、15階、管理会社 近鉄住宅管理・旧分譲主 不明・施工 奥村組、https://t23m-navi.jp/indexes/d/2475051）と対応する可能性（推定・距離5m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1247974159",
+   "name": "エステムコート名古屋栄プレシャス",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.89697086811066,
+   "lat": 35.163231203240834,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [
+     "general_contractor"
+    ],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1257781560",
+   "name": "オープンレジデンシア名古屋栄",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.8993204832077,
+   "lat": 35.16714735180616,
+   "missing": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1258920758",
+   "name": "プレサンスロジェ鶴舞駅前",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.9159609079361,
+   "lat": 35.15556500491665,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/151222695",
+   "name": "ベレーサ鶴舞公園",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.91511869430542,
+   "lat": 35.15489834483181,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1261439781",
+   "name": "S-FORT鶴舞reale",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.91652417182922,
+   "lat": 35.151744793158414,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1195400464",
+   "name": "オープンレジデンシア堀田",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.92309021949768,
+   "lat": 35.120641334482,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/500212843",
+   "name": "ライオンズステージ刈谷",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.99897527694702,
+   "lat": 34.98863338510897,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/504466558",
+   "name": "レゾンシティ刈谷銀座",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 136.99192643165588,
+   "lat": 34.98713032087288,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/616814197",
+   "name": "JUステーション三河安城",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.0617550611496,
+   "lat": 34.97129373057141,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/616814200",
+   "name": "ポレスター三河安城ステーションレジデンス",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.0628386735916,
+   "lat": 34.9700980601568,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/616814201",
+   "name": "ハイスペクトル三河安城",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.0628923177719,
+   "lat": 34.97057281373402,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1317958638",
+   "name": "ガーデンヒルズ三河安城",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.06379890441895,
+   "lat": 34.96890676823318,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1319699465",
+   "name": "エルグランデ三河安城",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.0549100637436,
+   "lat": 34.96998376721802,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1545444114",
+   "name": "グローリアス三河安城",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.05783367156982,
+   "lat": 34.968651803135444,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1545444128",
+   "name": "レーベン三河安城REPRENT",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.05810725688934,
+   "lat": 34.96792646705214,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1545447457",
+   "name": "リコット三河安城",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.0616638660431,
+   "lat": 34.96556578333818,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [
+     "property_manager"
+    ],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1545756423",
+   "name": "ダイアパレス三河安城アルシュ",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.05683052539825,
+   "lat": 34.971161856014334,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1390207540",
+   "name": "藤和シティホームズ新安城",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.0865547657013,
+   "lat": 34.98538550116928,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [
+     "general_contractor"
+    ],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1425342032",
+   "name": "シティライフ新安城駅前",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.0845377445221,
+   "lat": 34.98670840314436,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1552088698",
+   "name": "エムズシティ新安城ブランシエラ",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.08303570747375,
+   "lat": 34.98391753840947,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1552091647",
+   "name": "コレクション安城住吉",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.07865834236145,
+   "lat": 34.98553932807864,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1552091648",
+   "name": "リコット新安城駅前",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.0847201347351,
+   "lat": 34.986361198382646,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1556527473",
+   "name": "壱番館",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.08617389202118,
+   "lat": 34.98105185862213,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1556831928",
+   "name": null,
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.07357823848724,
+   "lat": 34.97779488299121,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「ポレスター安城篠目」（愛知県安城市篠目町１丁目１１－１４、15階、管理会社 マリモコミュニティ・旧分譲主 マリモ・施工 東海興業、https://t23m-navi.jp/indexes/d/446951）と対応する可能性（推定・距離31m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1558588392",
+   "name": "リコット新安城フロント",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.0833683013916,
+   "lat": 34.98844440486507,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1545748867",
+   "name": "エスポアクレメント安城桜町南棟",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.07888901233673,
+   "lat": 34.962295002996136,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1545748869",
+   "name": "エスポアクレメント安城桜町北棟",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.0793181657791,
+   "lat": 34.962928067445574,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1545740393",
+   "name": "オープンレジデンシア安城",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.0874398946762,
+   "lat": 34.95717755247696,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1556580136",
+   "name": null,
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.07649648189545,
+   "lat": 34.956443321593405,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「ライオンズ安城レジデンス」（愛知県安城市横山町浜畔上１１３、15階、管理会社 大京アステージ・旧分譲主 大京・施工 不明、https://t23m-navi.jp/indexes/d/576972）と対応する可能性（推定・距離33m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1561410779",
+   "name": "Tステージ新安城シティマーク",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.09305107593536,
+   "lat": 34.984062577817994,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1545740398",
+   "name": "リフローレ安城朝日町",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.09058344364166,
+   "lat": 34.95488690623456,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1545740409",
+   "name": "リコット南安城駅前",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.09130764007568,
+   "lat": 34.951870717764585,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1562498118",
+   "name": "シティライフ南安城ウイングコート",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.09277749061584,
+   "lat": 34.94922376706366,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/311561136",
+   "name": "ポレスター セントラルシティ豊川",
+   "pref": "aichi",
+   "height": null,
+   "levels": 15,
+   "lng": 137.37509071826935,
+   "lat": 34.82565870485131,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/847030809",
+   "name": "常盤町レジデンス",
+   "pref": "shizuoka",
+   "height": null,
+   "levels": 15,
+   "lng": 137.73237705230713,
+   "lat": 34.70985922620309,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/288076614",
+   "name": "ライフ・イン・サーラ",
+   "pref": "shizuoka",
+   "height": null,
+   "levels": 15,
+   "lng": 137.7345496416092,
+   "lat": 34.69938529113131,
+   "missing": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/546227788",
+   "name": "セントラルステージ パークホームズ",
+   "pref": "shizuoka",
+   "height": null,
+   "levels": 15,
+   "lng": 137.7300649881363,
+   "lat": 34.69960139834605,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1464751061",
+   "name": null,
+   "pref": "shizuoka",
+   "height": null,
+   "levels": 15,
+   "lng": 138.85807871818542,
+   "lat": 35.095811461148244,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "名前なし（15階）。マンション情報サイトの「シャリエ沼津御成橋」（魚町5、15階、2010年2月築、旧分譲主 東レ建設、https://t23m-navi.jp/indexes/d/1767680）の住所の位置から34mで階数も一致するが、住所の位置は町の代表点で精度が低く推定のため、関係は登録しない"
+   }
+  },
+  {
+   "cid": "way/403457035",
+   "name": null,
+   "pref": "shizuoka",
+   "height": null,
+   "levels": 15,
+   "lng": 138.89329075813293,
+   "lat": 35.02840620972372,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "名前なし。OSMの地図データで建物内に企業・施設名なし。マンション情報サイト（t23m-navi.jp）の沼津市内18町の一覧64物件と、住所の位置（国土地理院の住所検索）・階数で照合したが一致する物件なし（2026-11-09）"
+   }
+  },
+  {
+   "cid": "way/566128593",
+   "name": null,
+   "pref": "shizuoka",
+   "height": null,
+   "levels": 15,
+   "lng": 139.04958307743073,
+   "lat": 35.10247387699411,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/565462213",
+   "name": null,
+   "pref": "shizuoka",
+   "height": null,
+   "levels": 15,
+   "lng": 139.08228993415833,
+   "lat": 35.104870106866876,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「熱海プラザ」（静岡県熱海市春日町１６－４５、14階、管理会社 新日本管財・旧分譲主 中央土地・施工 三井建設、https://t23m-navi.jp/indexes/d/326092）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/565462239",
+   "name": null,
+   "pref": "shizuoka",
+   "height": null,
+   "levels": 15,
+   "lng": 139.0817642211914,
+   "lat": 35.10601992109867,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1050801832",
+   "name": null,
+   "pref": "nagano",
+   "height": null,
+   "levels": 15,
+   "lng": 137.96273589134216,
+   "lat": 36.23437802924547,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「ポレスター松本大手2番館」（長野県松本市大手１丁目１－２２、15階、管理会社 マリモコミュニティ・旧分譲主 マリモ・施工 土屋組、https://t23m-navi.jp/indexes/d/361448）と対応する可能性（推定・距離55m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/663714693",
+   "name": "レーベン長野南千歳",
+   "pref": "nagano",
+   "height": null,
+   "levels": 15,
+   "lng": 138.19191992282867,
+   "lat": 36.64660480260893,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/731810633",
+   "name": null,
+   "pref": "niigata",
+   "height": null,
+   "levels": 15,
+   "lng": 139.06196415424347,
+   "lat": 37.90749355794075,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「パストラルハイム米山1番館」（新潟県新潟市中央区米山３丁目１－４１、15階、管理会社 新生ビルテクノ・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/395748）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/731810634",
+   "name": "パストラルハイム　米山弐番館",
+   "pref": "niigata",
+   "height": null,
+   "levels": 15,
+   "lng": 139.06273126602173,
+   "lat": 37.90737927911339,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/1084377415",
+   "name": null,
+   "pref": "toyama",
+   "height": null,
+   "levels": 15,
+   "lng": 137.01427459716797,
+   "lat": 36.74274872293845,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/563501277",
+   "name": "アパガーデンハイツ富山駅前西館",
+   "pref": "toyama",
+   "height": null,
+   "levels": 15,
+   "lng": 137.20968425273895,
+   "lat": 36.702816625002555,
+   "missing": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [
+     "general_contractor"
+    ],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1082621895",
+   "name": "とやま市民交流館図書サービスコーナー・とやま駅南図書館「ぶらり」など8件が入る建物",
+   "pref": "toyama",
+   "height": null,
+   "levels": 15,
+   "lng": 137.21263468265533,
+   "lat": 36.70000808460994,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/303553751",
+   "name": null,
+   "pref": "ishikawa",
+   "height": null,
+   "levels": 15,
+   "lng": 136.64685487747192,
+   "lat": 36.57588272644521,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": {
+    "unknown": [],
+    "memo": "位置と階数が近い物件「ポレスターステーションシティ金沢」（石川県金沢市昭和町２１－１０、15階、管理会社 マリモコミュニティ・旧分譲主 マリモ・施工 不明、https://t23m-navi.jp/indexes/d/1399472）と対応する可能性（推定・距離29m）。名前で確認できないため未登録"
+   }
+  },
+  {
+   "cid": "way/1362974211",
+   "name": null,
+   "pref": "fukui",
+   "height": null,
+   "levels": 15,
+   "lng": 136.12821221351624,
+   "lat": 36.236043895211616,
+   "missing": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "searched": null
+  },
+  {
+   "cid": "way/207143132",
+   "name": "三の丸ビル",
+   "pref": "fukui",
+   "height": null,
+   "levels": 15,
+   "lng": 136.2243801355362,
+   "lat": 36.06430805588353,
+   "missing": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  },
+  {
+   "cid": "way/1215651692",
+   "name": "デュオヒルズ福井駅前",
+   "pref": "fukui",
+   "height": null,
+   "levels": 15,
+   "lng": 136.22094690799713,
+   "lat": 36.061437330815515,
+   "missing": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "searched": {
+    "unknown": [],
+    "memo": null
+   }
+  }
+ ]
+}

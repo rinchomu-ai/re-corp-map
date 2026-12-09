@@ -1,0 +1,19 @@
+{
+"way/1028292811":{"name":"シンフォニー豊田ビル","relations":[
+{"role":"general_contractor","company":"竹中工務店","source_url":"https://www.takenaka.co.jp/design/takenaka_design_works/041/book/pageindices/index14.html","note":"設計施工（未確認）"},
+{"role":"designer","company":"竹中工務店","source_url":"https://www.takenaka.co.jp/design/takenaka_design_works/041/book/pageindices/index14.html","note":"設計施工（未確認）"},
+{"role":"developer","company":"東和不動産","source_url":"https://www.takenaka.co.jp/design/takenaka_design_works/041/book/pageindices/index14.html","note":"建築主（未確認）"}],
+"unknown":["owner"],"completed_year":2016,"memo":"工期2014.6〜2016.6。竹中作品集より"},
+"relation/17996937":{"name":"アクシオス千種","relations":[],"unknown":["general_contractor","developer","owner","designer"],"memo":"検索1回で施工・分譲とも出ず（名古屋市の大規模小売店舗届出資料あり）"},
+"way/194226170":{"name":"D'グラフォート浜松 D's Tower","relations":[
+{"role":"general_contractor","company":"竹中工務店","source_url":"https://www.homes.co.jp/archive/b-116735/","note":"物件情報サイト1件のみ（未確認）"},
+{"role":"developer","company":"大和ハウス工業","source_url":"https://www.homes.co.jp/archive/b-116735/","note":"分譲（未確認）"},
+{"role":"designer","company":"楠山設計","source_url":"https://www.homes.co.jp/archive/b-116735/","note":"物件情報サイト1件のみ（未確認）"}],
+"unknown":["owner"],"completed_year":2006},
+"way/1329500573":{"name":"コートヤード・バイ・マリオット福井","relations":[
+{"role":"developer","company":"長谷工不動産","source_url":"https://travel.watch.impress.co.jp/docs/news/1361794.html","note":"福井駅前電車通り北地区A街区再開発の参加組合員（未確認）"},
+{"role":"developer","company":"阪急阪神不動産","source_url":"https://travel.watch.impress.co.jp/docs/news/1361794.html","note":"同上（未確認）"},
+{"role":"developer","company":"マリモ","source_url":"https://travel.watch.impress.co.jp/docs/news/1361794.html","note":"同上（未確認）"},
+{"role":"developer","company":"コスモスイニシア","source_url":"https://travel.watch.impress.co.jp/docs/news/1361794.html","note":"同上（未確認）"}],
+"unknown":["general_contractor","owner"],"completed_year":2024,"memo":"2021年10月着工・2024年3月開業。施工は検索で出ず"}
+}

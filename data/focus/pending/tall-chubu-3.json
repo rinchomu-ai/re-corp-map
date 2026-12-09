@@ -1,0 +1,59 @@
+{
+ "way/969565495": {
+  "name": "エクセルグランデ刈谷銀座タワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "日本国土開発",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0196386/",
+    "note": "分譲時パンフレット記載（未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "角文",
+    "source_url": "https://www.e-mansion.co.jp/bbs/thread/642699/",
+    "note": "売主（未確認）"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ },
+ "way/777455680": {
+  "name": "名鉄イン名古屋駅新幹線口",
+  "relations": [
+   {
+    "role": "operator",
+    "company": "名鉄イン",
+    "source_url": "https://www.jalan.net/yad381057",
+    "note": "ホテル運営（未確認）"
+   }
+  ],
+  "unknown": [
+   "general_contractor",
+   "developer",
+   "owner"
+  ],
+  "completed_year": 2016,
+  "memo": "2016年11月・313室。施工は検索1回で出ず"
+ },
+ "way/602645368": {
+  "name": "栄タワーヒルズ",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "検索1回で施工会社出ず（栄タワーヒルズは錦三丁目25番街区の分譲か要確認）"
+ },
+ "way/1240034194": {
+  "name": "名古屋三井ビルディング北館",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "検索1回で施工会社出ず（栄タワーヒルズは錦三丁目25番街区の分譲か要確認）"
+ }
+}

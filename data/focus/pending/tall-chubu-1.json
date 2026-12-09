@@ -1,0 +1,14 @@
+{
+"way/600139968":{"name":"ザ・ランドマーク名古屋栄","relations":[
+{"role":"developer","company":"三菱地所","source_url":"https://www.watch.impress.co.jp/docs/news/2055019.html","note":"事業者5社の1社（未確認）"},
+{"role":"developer","company":"J.フロント都市開発","source_url":"https://www.watch.impress.co.jp/docs/news/2055019.html","note":"事業者5社の1社（未確認）"},
+{"role":"developer","company":"日本郵政不動産","source_url":"https://www.jp-re.japanpost.jp/news/pdf/20260317.pdf","note":"事業者5社の1社（未確認）"},
+{"role":"developer","company":"明治安田生命保険","source_url":"https://www.watch.impress.co.jp/docs/news/2055019.html","note":"事業者5社の1社（未確認）"},
+{"role":"developer","company":"中日新聞社","source_url":"https://www.watch.impress.co.jp/docs/news/2055019.html","note":"事業者5社の1社（未確認）"}],
+"unknown":["general_contractor"],"memo":"施工会社は検索1回で出ず（着工2022年7月・2026年3月竣工）。三菱地所プレスリリースを要確認"},
+"way/536792021":{"name":"大和ハウス名古屋ビル","relations":[
+{"role":"developer","company":"大和ハウス工業","source_url":"https://kyodonewsprwire.jp/release/201706072466","note":"自社の新社屋（未確認）"},
+{"role":"owner","company":"大和ハウス工業","source_url":"https://kyodonewsprwire.jp/release/201706072466","note":"自社の新社屋（未確認）"}],
+"unknown":["general_contractor"],"completed_year":2017,"memo":"地上17階・2017年6月竣工（OSMの高さ169mは疑わしい）。施工は検索で出ず"},
+"way/128635188":{"name":"葵タワー","relations":[],"unknown":["general_contractor","developer"],"memo":"静岡駅前紺屋町地区第一種市街地再開発事業（2010年3月完了）。施工者は市ページに出ず","completed_year":2010}
+}
