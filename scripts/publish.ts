@@ -13,6 +13,7 @@ import { nameSimilarity } from "./lib/locate";
 import { isJvName, splitJv, splitMulti } from "../src/domain/jv";
 import { buildKnown, cleanCompany } from "../src/domain/companyClean";
 import { shardHintsIndex, splitHints, type HintsFile } from "../src/domain/hints";
+import { applyBuildingGroups, type BuildingGroup } from "../src/domain/buildingGroups";
 import { applyPublishGate, type BundleMode } from "../src/domain/publish";
 import { isPublishableSponsor, type ReitSponsorsFile } from "../src/domain/reitSponsors";
 import { isWithheldUrl } from "../src/domain/withheld";
@@ -584,6 +585,14 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
   const pe = plannedHintEntries(src.buildings);
   Object.assign(hints, pe);
   console.log({ planned_hints: Object.keys(pe).length });
+}
+
+// 同じ建物の別ポリゴン（名前が同じで辺を共有。scripts/groups/build-groups.ts が data/curated/building-groups.json に作る）に、
+// 情報のある部分の会社を出す。情報のない部分だけに入れる（既にあるものは変えない）。元データは変えない
+{
+  const g = read<{ groups: BuildingGroup[] }>("data/curated/building-groups.json", { groups: [] });
+  const r = applyBuildingGroups(hints as never, g.groups);
+  console.log({ building_groups: g.groups.length, group_filled_buildings: r.filled, group_conflicts: r.conflicts });
 }
 
 // 会社の売上高（並び順専用の概算。jawiki-revenue.ts で取得）
