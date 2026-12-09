@@ -1,0 +1,420 @@
+{
+ "way/273672705": {
+  "name": "大垣共立銀行本店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/1791.html",
+    "note": "施工 大成建設、間組、岐建木材。大垣共立銀行本店ビル（1973年・地上17階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "間組",
+    "source_url": "https://bb-building.net/city/info/1791.html",
+    "note": "施工 大成建設、間組、岐建木材。大垣共立銀行本店ビル（1973年・地上17階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "岐建木材",
+    "source_url": "https://bb-building.net/city/info/1791.html",
+    "note": "施工 大成建設、間組、岐建木材。大垣共立銀行本店ビル（1973年・地上17階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "三菱地所",
+    "source_url": "https://bb-building.net/city/info/1791.html",
+    "note": "設計 三菱地所。大垣共立銀行本店ビル（1973年・地上17階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "大垣共立銀行",
+    "source_url": "https://bb-building.net/city/info/1791.html",
+    "note": "建築主 大垣共立銀行。大垣共立銀行本店ビル（1973年・地上17階・地下2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1973
+ },
+ "relation/20192029": {
+  "name": "アクアウォーク大垣",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鴻池組",
+    "source_url": "https://bb-building.net/city/info/1794.html",
+    "note": "施工 鴻池組。アクアウォーク大垣（2007年・地上3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "鴻池組",
+    "source_url": "https://bb-building.net/city/info/1794.html",
+    "note": "設計 鴻池組。アクアウォーク大垣（2007年・地上3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "東名クラウン開発",
+    "source_url": "https://bb-building.net/city/info/1794.html",
+    "note": "建築主 東名クラウン開発（現・ユニー）。アクアウォーク大垣（2007年・地上3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "ユニー)",
+    "source_url": "https://bb-building.net/city/info/1794.html",
+    "note": "建築主 東名クラウン開発（現・ユニー）。アクアウォーク大垣（2007年・地上3階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2007
+ },
+ "relation/20192027": {
+  "name": "大垣徳洲会病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/1795.html",
+    "note": "施工 大林組。大垣徳洲会病院（2008年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "新都計画",
+    "source_url": "https://bb-building.net/city/info/1795.html",
+    "note": "設計 新都計画。大垣徳洲会病院（2008年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "医療法人徳洲会",
+    "source_url": "https://bb-building.net/city/info/1795.html",
+    "note": "建築主 医療法人徳洲会。大垣徳洲会病院（2008年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2008
+ },
+ "way/341112497": {
+  "name": "大垣市文化会館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "土屋組",
+    "source_url": "https://bb-building.net/city/info/1800.html",
+    "note": "施工 土屋組。大垣市文化会館（1975年・地上5階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "石本建築事務所",
+    "source_url": "https://bb-building.net/city/info/1800.html",
+    "note": "設計 石本建築事務所。大垣市文化会館（1975年・地上5階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "大垣市",
+    "source_url": "https://bb-building.net/city/info/1800.html",
+    "note": "建築主 大垣市。大垣市文化会館（1975年・地上5階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1975
+ },
+ "way/341112496": {
+  "name": "こどもサイエンスプラザ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "土屋組",
+    "source_url": "https://bb-building.net/city/info/1801.html",
+    "note": "施工 土屋組。こどもサイエンスプラザ（大垣市スイトピアセンター）（1995年・地上3階）bb-building.net。照合:名前一致・21m"
+   },
+   {
+    "role": "designer",
+    "company": "石本建築事務所",
+    "source_url": "https://bb-building.net/city/info/1801.html",
+    "note": "設計 石本建築事務所。こどもサイエンスプラザ（大垣市スイトピアセンター）（1995年・地上3階）bb-building.net。照合:名前一致・21m"
+   },
+   {
+    "role": "developer",
+    "company": "大垣市",
+    "source_url": "https://bb-building.net/city/info/1801.html",
+    "note": "建築主 大垣市。こどもサイエンスプラザ（大垣市スイトピアセンター）（1995年・地上3階）bb-building.net。照合:名前一致・21m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1995
+ },
+ "relation/20195566": {
+  "name": "学習館",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "石本建築事務所",
+    "source_url": "https://bb-building.net/city/info/1802.html",
+    "note": "設計 石本建築事務所。学習館（大垣市スイトピアセンター）（1992年・地上7階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "大垣市",
+    "source_url": "https://bb-building.net/city/info/1802.html",
+    "note": "建築主 大垣市。学習館（大垣市スイトピアセンター）（1992年・地上7階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1992
+ },
+ "way/702969608": {
+  "name": "大垣市立図書館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "土屋組",
+    "source_url": "https://bb-building.net/city/info/1803.html",
+    "note": "施工 土屋組。大垣市立図書館（1980年・地上4階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "車戸建築事務所",
+    "source_url": "https://bb-building.net/city/info/1803.html",
+    "note": "設計 車戸建築事務所。大垣市立図書館（1980年・地上4階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "大垣市",
+    "source_url": "https://bb-building.net/city/info/1803.html",
+    "note": "建築主 大垣市。大垣市立図書館（1980年・地上4階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1980
+ },
+ "way/273728674": {
+  "name": "弘光舎ビル",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "弘光舎",
+    "source_url": "https://bb-building.net/city/info/1821.html",
+    "note": "建築主 弘光舎。弘光舎ビル（1993年・7階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1993
+ },
+ "way/1385274108": {
+  "name": "十六銀行",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "十六銀行",
+    "source_url": "https://bb-building.net/city/info/1831.html",
+    "note": "建築主 十六銀行。十六銀行大垣支店（2003年・4階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2003
+ },
+ "way/242340728": {
+  "name": "アスティ大垣",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "大垣ステーション開発",
+    "source_url": "https://bb-building.net/city/info/1832.html",
+    "note": "建築主 大垣ステーション開発。アスティ大垣（1986年・地上6階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1986
+ },
+ "way/479833979": {
+  "name": "センタービル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/1852.html",
+    "note": "施工 竹中工務店、大日本土木、岐建木村。ソフトピアジャパン・センタービル（1996年・地上13階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大日本土木",
+    "source_url": "https://bb-building.net/city/info/1852.html",
+    "note": "施工 竹中工務店、大日本土木、岐建木村。ソフトピアジャパン・センタービル（1996年・地上13階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "岐建木村",
+    "source_url": "https://bb-building.net/city/info/1852.html",
+    "note": "施工 竹中工務店、大日本土木、岐建木村。ソフトピアジャパン・センタービル（1996年・地上13階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "黒川紀章建築都市設計事務所",
+    "source_url": "https://bb-building.net/city/info/1852.html",
+    "note": "設計 黒川紀章建築都市設計事務所、岐阜県総務部管財課。ソフトピアジャパン・センタービル（1996年・地上13階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "岐阜県総務部管財課",
+    "source_url": "https://bb-building.net/city/info/1852.html",
+    "note": "設計 黒川紀章建築都市設計事務所、岐阜県総務部管財課。ソフトピアジャパン・センタービル（1996年・地上13階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "岐阜県",
+    "source_url": "https://bb-building.net/city/info/1852.html",
+    "note": "建築主 岐阜県。ソフトピアジャパン・センタービル（1996年・地上13階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "未来工業",
+    "source_url": "https://bb-building.net/city/info/1871.html",
+    "note": "建築主 未来工業。ミライ大垣第1データセンター（2003年・3階）bb-building.net。照合:名前一致・148m"
+   },
+   {
+    "role": "developer",
+    "company": "文溪堂",
+    "source_url": "https://bb-building.net/city/info/1872.html",
+    "note": "建築主 文溪堂。ぶんけいソフトピアセンター（1996年・3階）bb-building.net。照合:名前一致・96m"
+   }
+  ],
+  "unknown": []
+ },
+ "relation/20138442": {
+  "name": "大垣市総合体育館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "岐建木村",
+    "source_url": "https://bb-building.net/city/info/1854.html",
+    "note": "施工 岐建木村（現・岐建）。大垣市総合体育館（1980年）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "岐建)",
+    "source_url": "https://bb-building.net/city/info/1854.html",
+    "note": "施工 岐建木村（現・岐建）。大垣市総合体育館（1980年）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "岬建築事務所",
+    "source_url": "https://bb-building.net/city/info/1854.html",
+    "note": "設計 岬建築事務所。大垣市総合体育館（1980年）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "大垣市",
+    "source_url": "https://bb-building.net/city/info/1854.html",
+    "note": "建築主 大垣市。大垣市総合体育館（1980年）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1980
+ },
+ "way/273689143": {
+  "name": "ワークショップ24",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "岐阜県",
+    "source_url": "https://bb-building.net/city/info/1859.html",
+    "note": "建築主 岐阜県。ソフトピアジャパン・ワークショップ24（2001年・地上10階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2001
+ },
+ "way/252718348": {
+  "name": "ドリームコア",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島",
+    "source_url": "https://bb-building.net/city/info/1860.html",
+    "note": "施工 鹿島・土屋・岐建木村JV。ソフトピアジャパン・ドリーム・コア（2000年・地上6階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "土屋",
+    "source_url": "https://bb-building.net/city/info/1860.html",
+    "note": "施工 鹿島・土屋・岐建木村JV。ソフトピアジャパン・ドリーム・コア（2000年・地上6階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "岐建木村JV",
+    "source_url": "https://bb-building.net/city/info/1860.html",
+    "note": "施工 鹿島・土屋・岐建木村JV。ソフトピアジャパン・ドリーム・コア（2000年・地上6階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "大江匡",
+    "source_url": "https://bb-building.net/city/info/1860.html",
+    "note": "設計 大江匡／PLANTEC＋向井建築事務所。ソフトピアジャパン・ドリーム・コア（2000年・地上6階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "PLANTEC+向井建築事務所",
+    "source_url": "https://bb-building.net/city/info/1860.html",
+    "note": "設計 大江匡／PLANTEC＋向井建築事務所。ソフトピアジャパン・ドリーム・コア（2000年・地上6階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "岐阜県",
+    "source_url": "https://bb-building.net/city/info/1860.html",
+    "note": "建築主 岐阜県。ソフトピアジャパン・ドリーム・コア（2000年・地上6階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2000
+ },
+ "way/479835469": {
+  "name": "共立コンピュータサービス",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "共立コンピューターサービス",
+    "source_url": "https://bb-building.net/city/info/1861.html",
+    "note": "建築主 共立コンピューターサービス。共立コンピューターサービス本社（1997年・5階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1997
+ },
+ "way/479833841": {
+  "name": "大垣市情報工房",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "黒川紀章建築都市設計事務所",
+    "source_url": "https://bb-building.net/city/info/1862.html",
+    "note": "設計 黒川紀章建築都市設計事務所。大垣市情報工房（ソフトピアジャパンアネックス）（1998年・地上5階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "大垣市",
+    "source_url": "https://bb-building.net/city/info/1862.html",
+    "note": "建築主 大垣市、岐阜県。大垣市情報工房（ソフトピアジャパンアネックス）（1998年・地上5階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "岐阜県",
+    "source_url": "https://bb-building.net/city/info/1862.html",
+    "note": "建築主 大垣市、岐阜県。大垣市情報工房（ソフトピアジャパンアネックス）（1998年・地上5階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1998
+ },
+ "way/479833864": {
+  "name": "株式会社電算システム",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "電算システム",
+    "source_url": "https://bb-building.net/city/info/1867.html",
+    "note": "建築主 電算システム。電算システム テクノセンター（1998年・4階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1998
+ }
+}

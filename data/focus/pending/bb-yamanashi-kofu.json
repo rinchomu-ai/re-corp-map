@@ -1,0 +1,425 @@
+{
+ "way/170122747": {
+  "name": "山梨県庁",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "名工建設",
+    "source_url": "https://bb-building.net/city/info/1192.html",
+    "note": "施工 名工建設。山梨県庁本館（1963年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "内藤多仲",
+    "source_url": "https://bb-building.net/city/info/1192.html",
+    "note": "設計 内藤多仲・明石信道。山梨県庁本館（1963年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "明石信道",
+    "source_url": "https://bb-building.net/city/info/1192.html",
+    "note": "設計 内藤多仲・明石信道。山梨県庁本館（1963年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "山梨県",
+    "source_url": "https://bb-building.net/city/info/1192.html",
+    "note": "建築主 山梨県。山梨県庁本館（1963年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1963
+ },
+ "way/250930777": {
+  "name": "防災新館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/1193.html",
+    "note": "施工 清水建設・国際建設共同企業体。山梨県防災新館/山梨県警本部（2013年・9階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "国際建設共同企業体",
+    "source_url": "https://bb-building.net/city/info/1193.html",
+    "note": "施工 清水建設・国際建設共同企業体。山梨県防災新館/山梨県警本部（2013年・9階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "UG都市建築",
+    "source_url": "https://bb-building.net/city/info/1193.html",
+    "note": "設計 UG都市建築。山梨県防災新館/山梨県警本部（2013年・9階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "山梨県",
+    "source_url": "https://bb-building.net/city/info/1193.html",
+    "note": "建築主 山梨県。山梨県防災新館/山梨県警本部（2013年・9階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2013
+ },
+ "way/226738411": {
+  "name": "別館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水組ほか",
+    "source_url": "https://bb-building.net/city/info/1194.html",
+    "note": "施工 清水組ほか。山梨県庁別館（1930年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "佐野利器+県建築係",
+    "source_url": "https://bb-building.net/city/info/1194.html",
+    "note": "設計 佐野利器（構造設計指導）＋県建築係。山梨県庁別館（1930年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "山梨県",
+    "source_url": "https://bb-building.net/city/info/1194.html",
+    "note": "建築主 山梨県。山梨県庁別館（1930年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1930
+ },
+ "relation/13734038": {
+  "name": "県議会議事堂",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水組",
+    "source_url": "https://bb-building.net/city/info/1195.html",
+    "note": "施工 清水組。山梨県議会議事堂（1930年・地上2階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "県職員設計",
+    "source_url": "https://bb-building.net/city/info/1195.html",
+    "note": "設計 県職員設計（佐野利器指導）。山梨県議会議事堂（1930年・地上2階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "山梨県",
+    "source_url": "https://bb-building.net/city/info/1195.html",
+    "note": "建築主 山梨県。山梨県議会議事堂（1930年・地上2階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1930
+ },
+ "way/226738901": {
+  "name": "甲府市役所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/1196.html",
+    "note": "施工 竹中工務店。甲府市役所庁舎（2013年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日本設計",
+    "source_url": "https://bb-building.net/city/info/1196.html",
+    "note": "設計 日本設計・竜巳一級建築設計事務所・山形一級建築士事務所・進藤設計事務所・馬場設計。甲府市役所庁舎（2013年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "竜巳一級建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/1196.html",
+    "note": "設計 日本設計・竜巳一級建築設計事務所・山形一級建築士事務所・進藤設計事務所・馬場設計。甲府市役所庁舎（2013年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "山形一級建築士事務所",
+    "source_url": "https://bb-building.net/city/info/1196.html",
+    "note": "設計 日本設計・竜巳一級建築設計事務所・山形一級建築士事務所・進藤設計事務所・馬場設計。甲府市役所庁舎（2013年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "進藤設計事務所",
+    "source_url": "https://bb-building.net/city/info/1196.html",
+    "note": "設計 日本設計・竜巳一級建築設計事務所・山形一級建築士事務所・進藤設計事務所・馬場設計。甲府市役所庁舎（2013年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "馬場設計",
+    "source_url": "https://bb-building.net/city/info/1196.html",
+    "note": "設計 日本設計・竜巳一級建築設計事務所・山形一級建築士事務所・進藤設計事務所・馬場設計。甲府市役所庁舎（2013年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "甲府市",
+    "source_url": "https://bb-building.net/city/info/1196.html",
+    "note": "建築主 甲府市。甲府市役所庁舎（2013年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2013
+ },
+ "way/226833233": {
+  "name": "ココリ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://bb-building.net/city/info/1197.html",
+    "note": "施工 西松建設。ココリ/ライオンズタワー甲府丸の内（2010年・地上20階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "シグマ建築企画",
+    "source_url": "https://bb-building.net/city/info/1197.html",
+    "note": "設計 シグマ建築企画。ココリ/ライオンズタワー甲府丸の内（2010年・地上20階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "甲府紅梅地区市街地再開発組合¥",
+    "source_url": "https://bb-building.net/city/info/1197.html",
+    "note": "建築主 甲府紅梅地区市街地再開発組合￥。ココリ/ライオンズタワー甲府丸の内（2010年・地上20階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2010
+ },
+ "way/226737076": {
+  "name": "山梨文化会館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "住友建設",
+    "source_url": "https://bb-building.net/city/info/1201.html",
+    "note": "施工 住友建設。山梨文化会館（1966年・8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "丹下健三",
+    "source_url": "https://bb-building.net/city/info/1201.html",
+    "note": "設計 丹下健三。山梨文化会館（1966年・8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "山梨文化会館",
+    "source_url": "https://bb-building.net/city/info/1201.html",
+    "note": "建築主 山梨文化会館。山梨文化会館（1966年・8階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1966
+ },
+ "way/226734914": {
+  "name": "NHK甲府放送局",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "三菱地所設計",
+    "source_url": "https://bb-building.net/city/info/1202.html",
+    "note": "設計 三菱地所設計。NHK甲府放送局/日本放送協会甲府放送会館（2011年・地上4階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "日本放送協会",
+    "source_url": "https://bb-building.net/city/info/1202.html",
+    "note": "建築主 日本放送協会。NHK甲府放送局/日本放送協会甲府放送会館（2011年・地上4階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2011
+ },
+ "way/226737438": {
+  "name": "山梨県立図書館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/1203.html",
+    "note": "施工 清水建設・早野組・国際建設企業体。山梨県立図書館（2012年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "早野組",
+    "source_url": "https://bb-building.net/city/info/1203.html",
+    "note": "施工 清水建設・早野組・国際建設企業体。山梨県立図書館（2012年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "国際建設企業体",
+    "source_url": "https://bb-building.net/city/info/1203.html",
+    "note": "施工 清水建設・早野組・国際建設企業体。山梨県立図書館（2012年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "久米設計",
+    "source_url": "https://bb-building.net/city/info/1203.html",
+    "note": "設計 久米設計・三宅建築設計事務所JV。山梨県立図書館（2012年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "三宅建築設計事務所JV",
+    "source_url": "https://bb-building.net/city/info/1203.html",
+    "note": "設計 久米設計・三宅建築設計事務所JV。山梨県立図書館（2012年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "山梨県",
+    "source_url": "https://bb-building.net/city/info/1203.html",
+    "note": "建築主 山梨県。山梨県立図書館（2012年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2012
+ },
+ "way/226735592": {
+  "name": "甲府地方合同庁舎",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "フジタなど",
+    "source_url": "https://bb-building.net/city/info/1207.html",
+    "note": "施工 フジタなど。甲府地方合同庁舎（2011年・10階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日本設計など",
+    "source_url": "https://bb-building.net/city/info/1207.html",
+    "note": "設計 日本設計など。甲府地方合同庁舎（2011年・10階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "関東地方整備局",
+    "source_url": "https://bb-building.net/city/info/1207.html",
+    "note": "建築主 関東地方整備局、甲府財務事務所。甲府地方合同庁舎（2011年・10階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "甲府財務事務所",
+    "source_url": "https://bb-building.net/city/info/1207.html",
+    "note": "建築主 関東地方整備局、甲府財務事務所。甲府地方合同庁舎（2011年・10階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2011
+ },
+ "way/169821858": {
+  "name": "甲府記念日ホテル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://bb-building.net/city/info/1223.html",
+    "note": "施工 熊谷組。甲府記念日ホテル（旧 甲府富士屋ホテル）（1989年・地上15階・地下1階／最高高さ59.865m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "堀池秀人都市",
+    "source_url": "https://bb-building.net/city/info/1223.html",
+    "note": "設計 堀池秀人都市・建築研究所、熊谷組。甲府記念日ホテル（旧 甲府富士屋ホテル）（1989年・地上15階・地下1階／最高高さ59.865m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "建築研究所",
+    "source_url": "https://bb-building.net/city/info/1223.html",
+    "note": "設計 堀池秀人都市・建築研究所、熊谷組。甲府記念日ホテル（旧 甲府富士屋ホテル）（1989年・地上15階・地下1階／最高高さ59.865m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "熊谷組",
+    "source_url": "https://bb-building.net/city/info/1223.html",
+    "note": "設計 堀池秀人都市・建築研究所、熊谷組。甲府記念日ホテル（旧 甲府富士屋ホテル）（1989年・地上15階・地下1階／最高高さ59.865m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "国際興業",
+    "source_url": "https://bb-building.net/city/info/1223.html",
+    "note": "建築主 国際興業。甲府記念日ホテル（旧 甲府富士屋ホテル）（1989年・地上15階・地下1階／最高高さ59.865m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1989
+ },
+ "way/226836036": {
+  "name": "山梨トヨタ本社",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "山梨トヨタ自動車",
+    "source_url": "https://bb-building.net/city/info/1241.html",
+    "note": "建築主 山梨トヨタ自動車。山梨トヨタ自動車本社（2010年・2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2010
+ },
+ "way/226995301": {
+  "name": "富士急行ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://bb-building.net/city/info/1251.html",
+    "note": "施工 鹿島建設。甲府富士急行ビル（1974年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "朝吹一級建築士事務所",
+    "source_url": "https://bb-building.net/city/info/1251.html",
+    "note": "設計 朝吹一級建築士事務所。甲府富士急行ビル（1974年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "富士急行",
+    "source_url": "https://bb-building.net/city/info/1251.html",
+    "note": "建築主 富士急行。甲府富士急行ビル（1974年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1974
+ },
+ "way/169640830": {
+  "name": "北別館",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "三保建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/1254.html",
+    "note": "設計 三保建築設計事務所。山梨県庁北別館（1968年・地上5階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "山梨県",
+    "source_url": "https://bb-building.net/city/info/1254.html",
+    "note": "建築主 山梨県。山梨県庁北別館（1968年・地上5階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1968
+ },
+ "way/226884945": {
+  "name": "東武穴水ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/1260.html",
+    "note": "施工 大成建設、清水建設。東武穴水ビル（1995年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/1260.html",
+    "note": "施工 大成建設、清水建設。東武穴水ビル（1995年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "三真設計コンサルタント",
+    "source_url": "https://bb-building.net/city/info/1260.html",
+    "note": "設計 三真設計コンサルタント。東武穴水ビル（1995年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1995
+ }
+}

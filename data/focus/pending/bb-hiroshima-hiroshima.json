@@ -1,0 +1,1232 @@
+{
+ "way/28994593": {
+  "name": "本館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/1636.html",
+    "note": "施工 大成建設。広島県庁舎本館（1955年・6階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計工務",
+    "source_url": "https://bb-building.net/city/info/1636.html",
+    "note": "設計 日建設計工務、広島県。広島県庁舎本館（1955年・6階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "広島県",
+    "source_url": "https://bb-building.net/city/info/1636.html",
+    "note": "設計 日建設計工務、広島県。広島県庁舎本館（1955年・6階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島県",
+    "source_url": "https://bb-building.net/city/info/1636.html",
+    "note": "建築主 広島県。広島県庁舎本館（1955年・6階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1955
+ },
+ "way/32684673": {
+  "name": "広島市役所",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "安井建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/1637.html",
+    "note": "設計 安井建築設計事務所。広島市役所行政棟（1985年・17階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島市",
+    "source_url": "https://bb-building.net/city/info/1637.html",
+    "note": "建築主 広島市。広島市役所行政棟（1985年・17階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "鴻池組",
+    "source_url": "https://bb-building.net/city/info/2866.html",
+    "note": "施工 鴻池組。広島市役所北庁舎別館（1961年・地上4階）bb-building.net。照合:名前一致・126m"
+   }
+  ],
+  "unknown": []
+ },
+ "way/94333455": {
+  "name": "NTTドコモ 広島大手町ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/1638.html",
+    "note": "施工 大林組、大成建設など。ドコモ広島大手町ビル（2004年・21階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大成建設など",
+    "source_url": "https://bb-building.net/city/info/1638.html",
+    "note": "施工 大林組、大成建設など。ドコモ広島大手町ビル（2004年・21階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "NTTファシリティーズ",
+    "source_url": "https://bb-building.net/city/info/1638.html",
+    "note": "設計 NTTファシリティーズ。ドコモ広島大手町ビル（2004年・21階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "NTTドコモ中国",
+    "source_url": "https://bb-building.net/city/info/1638.html",
+    "note": "建築主 NTTドコモ中国。ドコモ広島大手町ビル（2004年・21階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2004
+ },
+ "way/1423047068": {
+  "name": "基町クレド",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/1639.html",
+    "note": "施工 大林組・大成建設・清水建設など。NTTクレド基町ビル（1994年・35階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/1639.html",
+    "note": "施工 大林組・大成建設・清水建設など。NTTクレド基町ビル（1994年・35階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "清水建設など",
+    "source_url": "https://bb-building.net/city/info/1639.html",
+    "note": "施工 大林組・大成建設・清水建設など。NTTクレド基町ビル（1994年・35階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "NTT都市開発",
+    "source_url": "https://bb-building.net/city/info/1639.html",
+    "note": "設計 NTT都市開発・日建設計・日総建など。NTTクレド基町ビル（1994年・35階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/1639.html",
+    "note": "設計 NTT都市開発・日建設計・日総建など。NTTクレド基町ビル（1994年・35階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日総建など",
+    "source_url": "https://bb-building.net/city/info/1639.html",
+    "note": "設計 NTT都市開発・日建設計・日総建など。NTTクレド基町ビル（1994年・35階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "NTTクレド",
+    "source_url": "https://bb-building.net/city/info/1639.html",
+    "note": "建築主 NTTクレド。NTTクレド基町ビル（1994年・35階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1994
+ },
+ "way/69707056": {
+  "name": "議事棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/1640.html",
+    "note": "施工 大成建設。広島県議会議事堂（1956年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計工務",
+    "source_url": "https://bb-building.net/city/info/1640.html",
+    "note": "設計 日建設計工務（現・日建設計）・広島県。広島県議会議事堂（1956年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計)",
+    "source_url": "https://bb-building.net/city/info/1640.html",
+    "note": "設計 日建設計工務（現・日建設計）・広島県。広島県議会議事堂（1956年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "広島県",
+    "source_url": "https://bb-building.net/city/info/1640.html",
+    "note": "設計 日建設計工務（現・日建設計）・広島県。広島県議会議事堂（1956年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島県",
+    "source_url": "https://bb-building.net/city/info/1640.html",
+    "note": "建築主 広島県。広島県議会議事堂（1956年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1956
+ },
+ "way/69707058": {
+  "name": "北館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/1641.html",
+    "note": "施工 清水建設。広島県庁舎北館（1970年・地上6階・地下1階／パラペットまでの高さ23.45m・最高部高さ31.10m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計工務",
+    "source_url": "https://bb-building.net/city/info/1641.html",
+    "note": "設計 日建設計工務（現・日建設計）。広島県庁舎北館（1970年・地上6階・地下1階／パラペットまでの高さ23.45m・最高部高さ31.10m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計)",
+    "source_url": "https://bb-building.net/city/info/1641.html",
+    "note": "設計 日建設計工務（現・日建設計）。広島県庁舎北館（1970年・地上6階・地下1階／パラペットまでの高さ23.45m・最高部高さ31.10m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島県",
+    "source_url": "https://bb-building.net/city/info/1641.html",
+    "note": "建築主 広島県。広島県庁舎北館（1970年・地上6階・地下1階／パラペットまでの高さ23.45m・最高部高さ31.10m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1970
+ },
+ "way/69707059": {
+  "name": "南館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/1642.html",
+    "note": "施工 大成建設。広島県庁舎南館（1955年・3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計工務",
+    "source_url": "https://bb-building.net/city/info/1642.html",
+    "note": "設計 日建設計工務、広島県。広島県庁舎南館（1955年・3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "広島県",
+    "source_url": "https://bb-building.net/city/info/1642.html",
+    "note": "設計 日建設計工務、広島県。広島県庁舎南館（1955年・3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島県",
+    "source_url": "https://bb-building.net/city/info/1642.html",
+    "note": "建築主 広島県。広島県庁舎南館（1955年・3階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1955
+ },
+ "way/1494358156": {
+  "name": "日本銀行広島支店",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "松田平田設計",
+    "source_url": "https://bb-building.net/city/info/1643.html",
+    "note": "未確認（位置だけで対応）。設計 松田平田設計。日本銀行広島支店（1992年・地上5階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "日本銀行",
+    "source_url": "https://bb-building.net/city/info/1643.html",
+    "note": "未確認（位置だけで対応）。建築主 日本銀行。日本銀行広島支店（1992年・地上5階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1992
+ },
+ "way/100761418": {
+  "name": "広島クリスタルプラザ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/1649.html",
+    "note": "施工 竹中工務店・清水建設・鹿島建設・砂原組・山陽建設JV。広島クリスタルプラザ（1992年・地上20階・地下2階／85m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/1649.html",
+    "note": "施工 竹中工務店・清水建設・鹿島建設・砂原組・山陽建設JV。広島クリスタルプラザ（1992年・地上20階・地下2階／85m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://bb-building.net/city/info/1649.html",
+    "note": "施工 竹中工務店・清水建設・鹿島建設・砂原組・山陽建設JV。広島クリスタルプラザ（1992年・地上20階・地下2階／85m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "砂原組",
+    "source_url": "https://bb-building.net/city/info/1649.html",
+    "note": "施工 竹中工務店・清水建設・鹿島建設・砂原組・山陽建設JV。広島クリスタルプラザ（1992年・地上20階・地下2階／85m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "山陽建設JV",
+    "source_url": "https://bb-building.net/city/info/1649.html",
+    "note": "施工 竹中工務店・清水建設・鹿島建設・砂原組・山陽建設JV。広島クリスタルプラザ（1992年・地上20階・地下2階／85m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/1649.html",
+    "note": "設計 日建設計。広島クリスタルプラザ（1992年・地上20階・地下2階／85m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "三菱信託銀行",
+    "source_url": "https://bb-building.net/city/info/1649.html",
+    "note": "建築主 三菱信託銀行（現・三菱UFJ信託銀行）・安田信託銀行（現・みずほ信託銀行）。広島クリスタルプラザ（1992年・地上20階・地下2階／85m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "三菱UFJ信託銀行)",
+    "source_url": "https://bb-building.net/city/info/1649.html",
+    "note": "建築主 三菱信託銀行（現・三菱UFJ信託銀行）・安田信託銀行（現・みずほ信託銀行）。広島クリスタルプラザ（1992年・地上20階・地下2階／85m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "安田信託銀行",
+    "source_url": "https://bb-building.net/city/info/1649.html",
+    "note": "建築主 三菱信託銀行（現・三菱UFJ信託銀行）・安田信託銀行（現・みずほ信託銀行）。広島クリスタルプラザ（1992年・地上20階・地下2階／85m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "みずほ信託銀行)",
+    "source_url": "https://bb-building.net/city/info/1649.html",
+    "note": "建築主 三菱信託銀行（現・三菱UFJ信託銀行）・安田信託銀行（現・みずほ信託銀行）。広島クリスタルプラザ（1992年・地上20階・地下2階／85m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1992
+ },
+ "way/101311553": {
+  "name": "NHK広島放送センタービル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/1650.html",
+    "note": "施工 大林組・フジタ・鴻治組JV。NHK広島放送センタービル（1994年（2期：1996年）・最高部101.3m 地上21階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "フジタ",
+    "source_url": "https://bb-building.net/city/info/1650.html",
+    "note": "施工 大林組・フジタ・鴻治組JV。NHK広島放送センタービル（1994年（2期：1996年）・最高部101.3m 地上21階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "鴻治組JV",
+    "source_url": "https://bb-building.net/city/info/1650.html",
+    "note": "施工 大林組・フジタ・鴻治組JV。NHK広島放送センタービル（1994年（2期：1996年）・最高部101.3m 地上21階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "山下設計",
+    "source_url": "https://bb-building.net/city/info/1650.html",
+    "note": "設計 山下設計。NHK広島放送センタービル（1994年（2期：1996年）・最高部101.3m 地上21階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "日本放送協会",
+    "source_url": "https://bb-building.net/city/info/1650.html",
+    "note": "建築主 日本放送協会、第一生命保険、三菱地所。NHK広島放送センタービル（1994年（2期：1996年）・最高部101.3m 地上21階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "第一生命保険",
+    "source_url": "https://bb-building.net/city/info/1650.html",
+    "note": "建築主 日本放送協会、第一生命保険、三菱地所。NHK広島放送センタービル（1994年（2期：1996年）・最高部101.3m 地上21階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "三菱地所",
+    "source_url": "https://bb-building.net/city/info/1650.html",
+    "note": "建築主 日本放送協会、第一生命保険、三菱地所。NHK広島放送センタービル（1994年（2期：1996年）・最高部101.3m 地上21階・地下2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1994
+ },
+ "way/93735934": {
+  "name": "広島センタービル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/1652.html",
+    "note": "施工 大成建設。広島センタービル/バスセンター・そごう（1974年・地上10階・地下3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "石本建築事務所",
+    "source_url": "https://bb-building.net/city/info/1652.html",
+    "note": "設計 石本建築事務所。広島センタービル/バスセンター・そごう（1974年・地上10階・地下3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島バスセンター",
+    "source_url": "https://bb-building.net/city/info/1652.html",
+    "note": "建築主 広島バスセンター（広島市、国鉄、広島電鉄などが出資）、広島そごう。広島センタービル/バスセンター・そごう（1974年・地上10階・地下3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "国鉄",
+    "source_url": "https://bb-building.net/city/info/1652.html",
+    "note": "建築主 広島バスセンター（広島市、国鉄、広島電鉄などが出資）、広島そごう。広島センタービル/バスセンター・そごう（1974年・地上10階・地下3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島電鉄などが出資)",
+    "source_url": "https://bb-building.net/city/info/1652.html",
+    "note": "建築主 広島バスセンター（広島市、国鉄、広島電鉄などが出資）、広島そごう。広島センタービル/バスセンター・そごう（1974年・地上10階・地下3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島そごう",
+    "source_url": "https://bb-building.net/city/info/1652.html",
+    "note": "建築主 広島バスセンター（広島市、国鉄、広島電鉄などが出資）、広島そごう。広島センタービル/バスセンター・そごう（1974年・地上10階・地下3階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1974
+ },
+ "way/356749751": {
+  "name": "イズミ本社",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://bb-building.net/city/info/1656.html",
+    "note": "施工 鹿島建設。イズミ本社ビル（2013年・6階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "鹿島建設",
+    "source_url": "https://bb-building.net/city/info/1656.html",
+    "note": "設計 鹿島建設。イズミ本社ビル（2013年・6階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "イズミ",
+    "source_url": "https://bb-building.net/city/info/1656.html",
+    "note": "建築主 イズミ。イズミ本社ビル（2013年・6階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2013
+ },
+ "way/30876715": {
+  "name": "中国新聞ビル",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "中国新聞社",
+    "source_url": "https://bb-building.net/city/info/1657.html",
+    "note": "建築主 中国新聞社。中国新聞ビル/中国新聞社本社（1969年・9階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1969
+ },
+ "way/1025277357": {
+  "name": "ビッグフロント ひろしま",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "前田建設工業",
+    "source_url": "https://bb-building.net/city/info/2845.html",
+    "note": "施工 前田建設工業。ビッグフロントひろしま（シティタワー広島）（2016年・地上52階・地下2階／197.5m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "アール・アイ・エー",
+    "source_url": "https://bb-building.net/city/info/2845.html",
+    "note": "設計 アール・アイ・エー。ビッグフロントひろしま（シティタワー広島）（2016年・地上52階・地下2階／197.5m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島駅南口Bブロック市街地再開発組合",
+    "source_url": "https://bb-building.net/city/info/2845.html",
+    "note": "建築主 広島駅南口Bブロック市街地再開発組合。ビッグフロントひろしま（シティタワー広島）（2016年・地上52階・地下2階／197.5m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2016
+ },
+ "way/717125848": {
+  "name": "エキシティ・ヒロシマ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://bb-building.net/city/info/2846.html",
+    "note": "施工 戸田建設。エキシティヒロシマ商業棟（2016年・地上11階・地下1階／51.85m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "戸田建設",
+    "source_url": "https://bb-building.net/city/info/2846.html",
+    "note": "設計 戸田建設・アール・アイ・エー。エキシティヒロシマ商業棟（2016年・地上11階・地下1階／51.85m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "アール・アイ・エー",
+    "source_url": "https://bb-building.net/city/info/2846.html",
+    "note": "設計 戸田建設・アール・アイ・エー。エキシティヒロシマ商業棟（2016年・地上11階・地下1階／51.85m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島駅南口Cブロック市街地再開発組合",
+    "source_url": "https://bb-building.net/city/info/2846.html",
+    "note": "建築主 広島駅南口Cブロック市街地再開発組合。エキシティヒロシマ商業棟（2016年・地上11階・地下1階／51.85m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2016
+ },
+ "way/717125849": {
+  "name": "グランクロスタワー広島",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://bb-building.net/city/info/2848.html",
+    "note": "施工 戸田建設。グランクロスタワー広島（2016年・地上46階・地下1階／167.97m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "戸田建設",
+    "source_url": "https://bb-building.net/city/info/2848.html",
+    "note": "設計 戸田建設・アール・アイ・エー。グランクロスタワー広島（2016年・地上46階・地下1階／167.97m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "アール・アイ・エー",
+    "source_url": "https://bb-building.net/city/info/2848.html",
+    "note": "設計 戸田建設・アール・アイ・エー。グランクロスタワー広島（2016年・地上46階・地下1階／167.97m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島駅南口Cブロック市街地再開発組合",
+    "source_url": "https://bb-building.net/city/info/2848.html",
+    "note": "建築主 広島駅南口Cブロック市街地再開発組合。グランクロスタワー広島（2016年・地上46階・地下1階／167.97m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2016
+ },
+ "way/1029042507": {
+  "name": "朝銀西信用組合本部ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "プランニング三誠",
+    "source_url": "https://bb-building.net/city/info/2850.html",
+    "note": "未確認（位置だけで対応）。施工 プランニング三誠。朝銀西信用組合本部ビル（2019年・地上7階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "若林広幸建築研究所",
+    "source_url": "https://bb-building.net/city/info/2850.html",
+    "note": "未確認（位置だけで対応）。設計 若林広幸建築研究所。朝銀西信用組合本部ビル（2019年・地上7階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "朝銀西信用組合",
+    "source_url": "https://bb-building.net/city/info/2850.html",
+    "note": "未確認（位置だけで対応）。建築主 朝銀西信用組合。朝銀西信用組合本部ビル（2019年・地上7階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2019
+ },
+ "way/159134558": {
+  "name": "ダイアパレス リバーサイド 比治山",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://bb-building.net/city/info/2851.html",
+    "note": "施工 西松建設・住友建設。ダイアパレスリバーサイド比治山（1990年・地上12階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "住友建設",
+    "source_url": "https://bb-building.net/city/info/2851.html",
+    "note": "施工 西松建設・住友建設。ダイアパレスリバーサイド比治山（1990年・地上12階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "アイ建築設計工務所",
+    "source_url": "https://bb-building.net/city/info/2851.html",
+    "note": "設計 アイ建築設計工務所。ダイアパレスリバーサイド比治山（1990年・地上12階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "ダイア建設",
+    "source_url": "https://bb-building.net/city/info/2851.html",
+    "note": "建築主 ダイア建設。ダイアパレスリバーサイド比治山（1990年・地上12階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1990
+ },
+ "way/1492466797": {
+  "name": "ウイング・タワー平和大通り",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "増岡組",
+    "source_url": "https://bb-building.net/city/info/2857.html",
+    "note": "未確認（位置だけで対応）。施工 増岡組。ウイング・タワー平和大通り（2014年・地上19階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "一級建築事務所エスアート",
+    "source_url": "https://bb-building.net/city/info/2857.html",
+    "note": "未確認（位置だけで対応）。設計 一級建築事務所エスアート。ウイング・タワー平和大通り（2014年・地上19階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "スペース・ウイング",
+    "source_url": "https://bb-building.net/city/info/2857.html",
+    "note": "未確認（位置だけで対応）。建築主 スペース・ウイング。ウイング・タワー平和大通り（2014年・地上19階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2014
+ },
+ "way/142340692": {
+  "name": "広島市保健所",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "広島市",
+    "source_url": "https://bb-building.net/city/info/2862.html",
+    "note": "未確認（位置だけで対応）。建築主 広島市。広島市保健所（・10階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/108292609": {
+  "name": "JMSアステールプラザ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中",
+    "source_url": "https://bb-building.net/city/info/2869.html",
+    "note": "施工 竹中・東海・共立・小谷・宗光建設工事共同企業体。JMSアステールプラザ（1990年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "東海",
+    "source_url": "https://bb-building.net/city/info/2869.html",
+    "note": "施工 竹中・東海・共立・小谷・宗光建設工事共同企業体。JMSアステールプラザ（1990年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "共立",
+    "source_url": "https://bb-building.net/city/info/2869.html",
+    "note": "施工 竹中・東海・共立・小谷・宗光建設工事共同企業体。JMSアステールプラザ（1990年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "小谷",
+    "source_url": "https://bb-building.net/city/info/2869.html",
+    "note": "施工 竹中・東海・共立・小谷・宗光建設工事共同企業体。JMSアステールプラザ（1990年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "宗光建設工事共同企業体",
+    "source_url": "https://bb-building.net/city/info/2869.html",
+    "note": "施工 竹中・東海・共立・小谷・宗光建設工事共同企業体。JMSアステールプラザ（1990年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "山下設計",
+    "source_url": "https://bb-building.net/city/info/2869.html",
+    "note": "設計 山下設計。JMSアステールプラザ（1990年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島市",
+    "source_url": "https://bb-building.net/city/info/2869.html",
+    "note": "建築主 広島市。JMSアステールプラザ（1990年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1990
+ },
+ "way/105823445": {
+  "name": "おりづるタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "フジタ",
+    "source_url": "https://bb-building.net/city/info/2873.html",
+    "note": "施工 フジタ・増岡組建設工事共同企業体。おりづるタワー（2016年（全面改修）・地上14階・地下2階／51.5m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "増岡組建設工事共同企業体",
+    "source_url": "https://bb-building.net/city/info/2873.html",
+    "note": "施工 フジタ・増岡組建設工事共同企業体。おりづるタワー（2016年（全面改修）・地上14階・地下2階／51.5m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "三分一博志建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/2873.html",
+    "note": "設計 三分一博志建築設計事務所・フジタ広島支店。おりづるタワー（2016年（全面改修）・地上14階・地下2階／51.5m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "フジタ広島支店",
+    "source_url": "https://bb-building.net/city/info/2873.html",
+    "note": "設計 三分一博志建築設計事務所・フジタ広島支店。おりづるタワー（2016年（全面改修）・地上14階・地下2階／51.5m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島マツダ",
+    "source_url": "https://bb-building.net/city/info/2873.html",
+    "note": "建築主 広島マツダ。おりづるタワー（2016年（全面改修）・地上14階・地下2階／51.5m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2016
+ },
+ "way/105823448": {
+  "name": "広島城 天守閣",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "藤田組",
+    "source_url": "https://bb-building.net/city/info/2874.html",
+    "note": "施工 藤田組（現・フジタ）。広島城天守閣（1958年・地上5階／26.60m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "フジタ)",
+    "source_url": "https://bb-building.net/city/info/2874.html",
+    "note": "施工 藤田組（現・フジタ）。広島城天守閣（1958年・地上5階／26.60m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "石本建築事務所",
+    "source_url": "https://bb-building.net/city/info/2874.html",
+    "note": "設計 石本建築事務所。広島城天守閣（1958年・地上5階／26.60m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島市",
+    "source_url": "https://bb-building.net/city/info/2874.html",
+    "note": "建築主 広島市。広島城天守閣（1958年・地上5階／26.60m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1958
+ },
+ "way/104755197": {
+  "name": "ザ・パークハウス広島タワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2877.html",
+    "note": "未確認（位置だけで対応）。施工 清水建設。ザ・パークハウス広島タワー（2015年・地上26階/90.57m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2877.html",
+    "note": "未確認（位置だけで対応）。設計 清水建設。ザ・パークハウス広島タワー（2015年・地上26階/90.57m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "三菱地所レジデンス",
+    "source_url": "https://bb-building.net/city/info/2877.html",
+    "note": "未確認（位置だけで対応）。建築主 三菱地所レジデンス。ザ・パークハウス広島タワー（2015年・地上26階/90.57m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2015
+ },
+ "way/1245440437": {
+  "name": "広島ガーデンシティ 白島城北ウエストタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://bb-building.net/city/info/2879.html",
+    "note": "施工 鹿島建設。広島ガーデンシティ 白島城北ウエストタワー（2015年・地上28階／87.3m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "アール・アイ・エー",
+    "source_url": "https://bb-building.net/city/info/2879.html",
+    "note": "設計 アール・アイ・エー。広島ガーデンシティ 白島城北ウエストタワー（2015年・地上28階／87.3m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "トータテ白島特定目的会社",
+    "source_url": "https://bb-building.net/city/info/2879.html",
+    "note": "建築主 トータテ白島特定目的会社。広島ガーデンシティ 白島城北ウエストタワー（2015年・地上28階／87.3m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2015
+ },
+ "way/149872229": {
+  "name": "国保会館",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "大建設計",
+    "source_url": "https://bb-building.net/city/info/2880.html",
+    "note": "未確認（位置だけで対応）。設計 大建設計。国保会館（・6階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/106048303": {
+  "name": "大アリーナ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "フジタJV",
+    "source_url": "https://bb-building.net/city/info/2882.html",
+    "note": "施工 フジタJV。広島県立総合体育館 小アリーナ（1993年）bb-building.net。照合:名前一致・82m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2882.html",
+    "note": "設計 日建設計。広島県立総合体育館 小アリーナ（1993年）bb-building.net。照合:名前一致・82m"
+   },
+   {
+    "role": "developer",
+    "company": "広島県",
+    "source_url": "https://bb-building.net/city/info/2882.html",
+    "note": "建築主 広島県。広島県立総合体育館 小アリーナ（1993年）bb-building.net。照合:名前一致・82m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1993
+ },
+ "way/356749793": {
+  "name": "広島東警察署",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "広成建設",
+    "source_url": "https://bb-building.net/city/info/2886.html",
+    "note": "施工 広成建設・栗本。広島東警察署（2018年・地上5階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "栗本",
+    "source_url": "https://bb-building.net/city/info/2886.html",
+    "note": "施工 広成建設・栗本。広島東警察署（2018年・地上5階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "山下",
+    "source_url": "https://bb-building.net/city/info/2886.html",
+    "note": "設計 山下・NSP設計共同体。広島東警察署（2018年・地上5階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "NSP設計共同体",
+    "source_url": "https://bb-building.net/city/info/2886.html",
+    "note": "設計 山下・NSP設計共同体。広島東警察署（2018年・地上5階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島県",
+    "source_url": "https://bb-building.net/city/info/2886.html",
+    "note": "建築主 広島県。広島東警察署（2018年・地上5階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2018
+ },
+ "way/1240932664": {
+  "name": "ザ・レジデンス二葉の里",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鉄建建設",
+    "source_url": "https://bb-building.net/city/info/2887.html",
+    "note": "施工 鉄建建設。ザ・レジデンス二葉の里（2021年・地上19階／57.49m（最高高さ59.95m））bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "夢工房建築設計室",
+    "source_url": "https://bb-building.net/city/info/2887.html",
+    "note": "設計 夢工房建築設計室。ザ・レジデンス二葉の里（2021年・地上19階／57.49m（最高高さ59.95m））bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "マリモ",
+    "source_url": "https://bb-building.net/city/info/2887.html",
+    "note": "建築主 マリモ・三菱地所レジデンス・鉄建建設。ザ・レジデンス二葉の里（2021年・地上19階／57.49m（最高高さ59.95m））bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "三菱地所レジデンス",
+    "source_url": "https://bb-building.net/city/info/2887.html",
+    "note": "建築主 マリモ・三菱地所レジデンス・鉄建建設。ザ・レジデンス二葉の里（2021年・地上19階／57.49m（最高高さ59.95m））bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "鉄建建設",
+    "source_url": "https://bb-building.net/city/info/2887.html",
+    "note": "建築主 マリモ・三菱地所レジデンス・鉄建建設。ザ・レジデンス二葉の里（2021年・地上19階／57.49m（最高高さ59.95m））bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2021
+ },
+ "way/1025406196": {
+  "name": "広島県医師会館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/2888.html",
+    "note": "施工 大成建設・広成建設・砂原組。広島県医師会館（2015年・地上7階・地下1階／32.673m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "広成建設",
+    "source_url": "https://bb-building.net/city/info/2888.html",
+    "note": "施工 大成建設・広成建設・砂原組。広島県医師会館（2015年・地上7階・地下1階／32.673m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "砂原組",
+    "source_url": "https://bb-building.net/city/info/2888.html",
+    "note": "施工 大成建設・広成建設・砂原組。広島県医師会館（2015年・地上7階・地下1階／32.673m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "石本建築事務所",
+    "source_url": "https://bb-building.net/city/info/2888.html",
+    "note": "設計 石本建築事務所・藤本寿徳建築設計事務所。広島県医師会館（2015年・地上7階・地下1階／32.673m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "藤本寿徳建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/2888.html",
+    "note": "設計 石本建築事務所・藤本寿徳建築設計事務所。広島県医師会館（2015年・地上7階・地下1階／32.673m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島県",
+    "source_url": "https://bb-building.net/city/info/2888.html",
+    "note": "建築主 広島県・一般社団法人広島県医師会。広島県医師会館（2015年・地上7階・地下1階／32.673m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島県医師会",
+    "source_url": "https://bb-building.net/city/info/2888.html",
+    "note": "建築主 広島県・一般社団法人広島県医師会。広島県医師会館（2015年・地上7階・地下1階／32.673m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2015
+ },
+ "way/1025347635": {
+  "name": "グラノード広島",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "フジタ",
+    "source_url": "https://bb-building.net/city/info/2889.html",
+    "note": "施工 フジタ。グラノード広島（2019年・地上20階・地下2階／90.75m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "安井建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/2889.html",
+    "note": "設計 安井建築設計事務所・フジタ。グラノード広島（2019年・地上20階・地下2階／90.75m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "フジタ",
+    "source_url": "https://bb-building.net/city/info/2889.html",
+    "note": "設計 安井建築設計事務所・フジタ。グラノード広島（2019年・地上20階・地下2階／90.75m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "大和ハウス工業",
+    "source_url": "https://bb-building.net/city/info/2889.html",
+    "note": "建築主 大和ハウス工業。グラノード広島（2019年・地上20階・地下2階／90.75m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2019
+ },
+ "way/1025406195": {
+  "name": "広島県歯科医師会館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://bb-building.net/city/info/2890.html",
+    "note": "施工 西松建設。広島県歯科医師会館（2017年・地上6階／28.86m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "あい設計",
+    "source_url": "https://bb-building.net/city/info/2890.html",
+    "note": "設計 あい設計・西松建設。広島県歯科医師会館（2017年・地上6階／28.86m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "西松建設",
+    "source_url": "https://bb-building.net/city/info/2890.html",
+    "note": "設計 あい設計・西松建設。広島県歯科医師会館（2017年・地上6階／28.86m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島県歯科医師会",
+    "source_url": "https://bb-building.net/city/info/2890.html",
+    "note": "建築主 一般社団法人広島県歯科医師会。広島県歯科医師会館（2017年・地上6階／28.86m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2017
+ },
+ "way/96536024": {
+  "name": "ヴィアインプライム広島新幹線口＜紅葉の湯＞",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "広成建設",
+    "source_url": "https://bb-building.net/city/info/2892.html",
+    "note": "未確認（位置だけで対応）。施工 広成建設。ヴィアインプライム広島新幹線口＜紅葉の湯＞（2020年・地上10階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "広成建設",
+    "source_url": "https://bb-building.net/city/info/2892.html",
+    "note": "未確認（位置だけで対応）。設計 広成建設・ワールドスペースソリューションズ。ヴィアインプライム広島新幹線口＜紅葉の湯＞（2020年・地上10階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "ワールドスペースソリューションズ",
+    "source_url": "https://bb-building.net/city/info/2892.html",
+    "note": "未確認（位置だけで対応）。設計 広成建設・ワールドスペースソリューションズ。ヴィアインプライム広島新幹線口＜紅葉の湯＞（2020年・地上10階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "JR西日本不動産開発",
+    "source_url": "https://bb-building.net/city/info/2892.html",
+    "note": "未確認（位置だけで対応）。建築主 JR西日本不動産開発。ヴィアインプライム広島新幹線口＜紅葉の湯＞（2020年・地上10階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2020
+ },
+ "way/1025347636": {
+  "name": "広テレビル（広島テレビ放送本社）",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大和ハウス工業",
+    "source_url": "https://bb-building.net/city/info/2893.html",
+    "note": "未確認（位置だけで対応）。施工 大和ハウス工業。広テレビル（広島テレビ放送本社）（2018年・地上11階／58.98m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "大和ハウス工業",
+    "source_url": "https://bb-building.net/city/info/2893.html",
+    "note": "未確認（位置だけで対応）。設計 大和ハウス工業。広テレビル（広島テレビ放送本社）（2018年・地上11階／58.98m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "広島テレビ放送",
+    "source_url": "https://bb-building.net/city/info/2893.html",
+    "note": "未確認（位置だけで対応）。建築主 広島テレビ放送。広テレビル（広島テレビ放送本社）（2018年・地上11階／58.98m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2018
+ },
+ "way/1026134492": {
+  "name": "ザ・広島タワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2894.html",
+    "note": "施工 竹中工務店・広成建設・砂原組。ザ・広島タワー（2010年・地上33階・地下1階／109.75m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "広成建設",
+    "source_url": "https://bb-building.net/city/info/2894.html",
+    "note": "施工 竹中工務店・広成建設・砂原組。ザ・広島タワー（2010年・地上33階・地下1階／109.75m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "砂原組",
+    "source_url": "https://bb-building.net/city/info/2894.html",
+    "note": "施工 竹中工務店・広成建設・砂原組。ザ・広島タワー（2010年・地上33階・地下1階／109.75m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2894.html",
+    "note": "設計 竹中工務店。ザ・広島タワー（2010年・地上33階・地下1階／109.75m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島若草都市開発",
+    "source_url": "https://bb-building.net/city/info/2894.html",
+    "note": "建築主 広島若草都市開発合同会社（売主：大和システム）。ザ・広島タワー（2010年・地上33階・地下1階／109.75m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2010
+ },
+ "way/158310272": {
+  "name": "ディア・光町",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "鹿島建設グループ",
+    "source_url": "https://bb-building.net/city/info/2895.html",
+    "note": "未確認（位置だけで対応）。建築主 鹿島建設グループ。ディア・光町（1994年・地上7階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1994
+ },
+ "way/1026134493": {
+  "name": "グランアークテラス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2899.html",
+    "note": "施工 竹中工務店・広成建設・砂原組共同企業体。グランアークテラス（2010年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "広成建設",
+    "source_url": "https://bb-building.net/city/info/2899.html",
+    "note": "施工 竹中工務店・広成建設・砂原組共同企業体。グランアークテラス（2010年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "砂原組共同企業体",
+    "source_url": "https://bb-building.net/city/info/2899.html",
+    "note": "施工 竹中工務店・広成建設・砂原組共同企業体。グランアークテラス（2010年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2899.html",
+    "note": "設計 竹中工務店。グランアークテラス（2010年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島若草都市開発",
+    "source_url": "https://bb-building.net/city/info/2899.html",
+    "note": "建築主 広島若草都市開発合同会社。グランアークテラス（2010年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2010
+ },
+ "way/1025347627": {
+  "name": "エネコム広島ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2900.html",
+    "note": "施工 竹中工務店。エネコム広島ビル（2016年・地上10階／57m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2900.html",
+    "note": "設計 竹中工務店。エネコム広島ビル（2016年・地上10階／57m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "エネルギア・コミュニケーションズ",
+    "source_url": "https://bb-building.net/city/info/2900.html",
+    "note": "建築主 エネルギア・コミュニケーションズ。エネコム広島ビル（2016年・地上10階／57m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2016
+ },
+ "way/1026134484": {
+  "name": "ホテルグランヴィア広島",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/2901.html",
+    "note": "未確認（位置だけで対応）。施工 大林組・フジタ工業建築JV。ホテルグランヴィア広島（1987年・地上22階・地下1階／軒高85m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "フジタ工業建築JV",
+    "source_url": "https://bb-building.net/city/info/2901.html",
+    "note": "未確認（位置だけで対応）。施工 大林組・フジタ工業建築JV。ホテルグランヴィア広島（1987年・地上22階・地下1階／軒高85m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "日本国有鉄道",
+    "source_url": "https://bb-building.net/city/info/2901.html",
+    "note": "未確認（位置だけで対応）。設計 日本国有鉄道、鉄道会館設計事務所。ホテルグランヴィア広島（1987年・地上22階・地下1階／軒高85m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "鉄道会館設計事務所",
+    "source_url": "https://bb-building.net/city/info/2901.html",
+    "note": "未確認（位置だけで対応）。設計 日本国有鉄道、鉄道会館設計事務所。ホテルグランヴィア広島（1987年・地上22階・地下1階／軒高85m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "広島ターミナルホテル",
+    "source_url": "https://bb-building.net/city/info/2901.html",
+    "note": "未確認（位置だけで対応）。建築主 広島ターミナルホテル株式会社（国鉄、阪急グループなどが出資）。ホテルグランヴィア広島（1987年・地上22階・地下1階／軒高85m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "阪急グループなどが出資)",
+    "source_url": "https://bb-building.net/city/info/2901.html",
+    "note": "未確認（位置だけで対応）。建築主 広島ターミナルホテル株式会社（国鉄、阪急グループなどが出資）。ホテルグランヴィア広島（1987年・地上22階・地下1階／軒高85m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1987
+ }
+}

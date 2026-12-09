@@ -1,0 +1,943 @@
+{
+ "way/1549893529": {
+  "name": "おかやま西川原プラザ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "荒木組",
+    "source_url": "https://bb-building.net/city/info/2097.html",
+    "note": "未確認（位置だけで対応）。施工 荒木組。おかやま西川原プラザ（2010年・地上4階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "桐井建築設計研究所",
+    "source_url": "https://bb-building.net/city/info/2097.html",
+    "note": "未確認（位置だけで対応）。設計 桐井建築設計研究所。おかやま西川原プラザ（2010年・地上4階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "一般岡山県教育会",
+    "source_url": "https://bb-building.net/city/info/2097.html",
+    "note": "未確認（位置だけで対応）。建築主 一般財団法人岡山県教育会。おかやま西川原プラザ（2010年・地上4階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2010
+ },
+ "way/487284474": {
+  "name": "本部棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "銭高組",
+    "source_url": "https://bb-building.net/city/info/2103.html",
+    "note": "施工 銭高組。岡山大学本部棟（2003年・地上6階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "国立大学法人岡山大学",
+    "source_url": "https://bb-building.net/city/info/2103.html",
+    "note": "建築主 国立大学法人岡山大学。岡山大学本部棟（2003年・地上6階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2003
+ },
+ "way/427976811": {
+  "name": "ベネッセコーポレーション本社ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://bb-building.net/city/info/2106.html",
+    "note": "未確認（位置だけで対応）。施工 鹿島建設・大本組。ベネッセコーポレーション本社ビル（1990年・地上14階・地下3階／70m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大本組",
+    "source_url": "https://bb-building.net/city/info/2106.html",
+    "note": "未確認（位置だけで対応）。施工 鹿島建設・大本組。ベネッセコーポレーション本社ビル（1990年・地上14階・地下3階／70m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2106.html",
+    "note": "未確認（位置だけで対応）。設計 日建設計。ベネッセコーポレーション本社ビル（1990年・地上14階・地下3階／70m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "福武書店",
+    "source_url": "https://bb-building.net/city/info/2106.html",
+    "note": "未確認（位置だけで対応）。建築主 福武書店（現・ベネッセホールディングス）。ベネッセコーポレーション本社ビル（1990年・地上14階・地下3階／70m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "ベネッセホールディングス)",
+    "source_url": "https://bb-building.net/city/info/2106.html",
+    "note": "未確認（位置だけで対応）。建築主 福武書店（現・ベネッセホールディングス）。ベネッセコーポレーション本社ビル（1990年・地上14階・地下3階／70m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1990
+ },
+ "way/308887696": {
+  "name": "トマト銀行本店ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/2107.html",
+    "note": "未確認（位置だけで対応）。施工 大林組・松本組・大本組JV。トマト銀行本店ビル（1975年・地上9階・地下2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "松本組",
+    "source_url": "https://bb-building.net/city/info/2107.html",
+    "note": "未確認（位置だけで対応）。施工 大林組・松本組・大本組JV。トマト銀行本店ビル（1975年・地上9階・地下2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大本組JV",
+    "source_url": "https://bb-building.net/city/info/2107.html",
+    "note": "未確認（位置だけで対応）。施工 大林組・松本組・大本組JV。トマト銀行本店ビル（1975年・地上9階・地下2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2107.html",
+    "note": "未確認（位置だけで対応）。設計 日建設計。トマト銀行本店ビル（1975年・地上9階・地下2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "山陽相互銀行",
+    "source_url": "https://bb-building.net/city/info/2107.html",
+    "note": "未確認（位置だけで対応）。建築主 山陽相互銀行。トマト銀行本店ビル（1975年・地上9階・地下2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1975
+ },
+ "way/305363053": {
+  "name": "弓之町ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/2112.html",
+    "note": "施工 大成建設。備前県民局 弓之町庁舎（1962年・地上5階・地下1階）bb-building.net。照合:名前一致・83m"
+   },
+   {
+    "role": "designer",
+    "company": "岡山県土木部建築課",
+    "source_url": "https://bb-building.net/city/info/2112.html",
+    "note": "設計 岡山県土木部建築課。備前県民局 弓之町庁舎（1962年・地上5階・地下1階）bb-building.net。照合:名前一致・83m"
+   },
+   {
+    "role": "developer",
+    "company": "岡山県",
+    "source_url": "https://bb-building.net/city/info/2112.html",
+    "note": "建築主 岡山県。備前県民局 弓之町庁舎（1962年・地上5階・地下1階）bb-building.net。照合:名前一致・83m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1962
+ },
+ "way/427976785": {
+  "name": "天神山文化プラザ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大本組",
+    "source_url": "https://bb-building.net/city/info/2114.html",
+    "note": "施工 大本組。天神山文化プラザ（1962年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "前川國男建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/2114.html",
+    "note": "設計 前川國男建築設計事務所。天神山文化プラザ（1962年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "岡山県",
+    "source_url": "https://bb-building.net/city/info/2114.html",
+    "note": "建築主 岡山県。天神山文化プラザ（1962年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1962
+ },
+ "relation/17568892": {
+  "name": "岡山シンフォニービル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "アイサワ工業",
+    "source_url": "https://bb-building.net/city/info/2118.html",
+    "note": "施工 アイサワ工業・清水建設。岡山シンフォニービル（1991年・地上12階・地下2階／59.8 m）bb-building.net。照合:名前一致・51m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2118.html",
+    "note": "施工 アイサワ工業・清水建設。岡山シンフォニービル（1991年・地上12階・地下2階／59.8 m）bb-building.net。照合:名前一致・51m"
+   },
+   {
+    "role": "designer",
+    "company": "芦原建築設計研究所",
+    "source_url": "https://bb-building.net/city/info/2118.html",
+    "note": "設計 芦原建築設計研究所、アール・アイ・エー。岡山シンフォニービル（1991年・地上12階・地下2階／59.8 m）bb-building.net。照合:名前一致・51m"
+   },
+   {
+    "role": "designer",
+    "company": "アール・アイ・エー",
+    "source_url": "https://bb-building.net/city/info/2118.html",
+    "note": "設計 芦原建築設計研究所、アール・アイ・エー。岡山シンフォニービル（1991年・地上12階・地下2階／59.8 m）bb-building.net。照合:名前一致・51m"
+   },
+   {
+    "role": "developer",
+    "company": "表町一丁目第1開発ビル管理組合",
+    "source_url": "https://bb-building.net/city/info/2118.html",
+    "note": "建築主 表町一丁目第1開発ビル管理組合。岡山シンフォニービル（1991年・地上12階・地下2階／59.8 m）bb-building.net。照合:名前一致・51m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1991
+ },
+ "way/1316834508": {
+  "name": "ルネスホール",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "藤木工務店",
+    "source_url": "https://bb-building.net/city/info/2120.html",
+    "note": "施工 藤木工務店・大本組（改修）。ルネスホール（旧 日本銀行岡山支店）（1922年・地上2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大本組",
+    "source_url": "https://bb-building.net/city/info/2120.html",
+    "note": "施工 藤木工務店・大本組（改修）。ルネスホール（旧 日本銀行岡山支店）（1922年・地上2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "長野宇平治",
+    "source_url": "https://bb-building.net/city/info/2120.html",
+    "note": "設計 長野宇平治・佐藤建築事務所・岡山県設計技術センター（改修）。ルネスホール（旧 日本銀行岡山支店）（1922年・地上2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "佐藤建築事務所",
+    "source_url": "https://bb-building.net/city/info/2120.html",
+    "note": "設計 長野宇平治・佐藤建築事務所・岡山県設計技術センター（改修）。ルネスホール（旧 日本銀行岡山支店）（1922年・地上2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "岡山県設計技術センター",
+    "source_url": "https://bb-building.net/city/info/2120.html",
+    "note": "設計 長野宇平治・佐藤建築事務所・岡山県設計技術センター（改修）。ルネスホール（旧 日本銀行岡山支店）（1922年・地上2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "日本銀行",
+    "source_url": "https://bb-building.net/city/info/2120.html",
+    "note": "建築主 日本銀行。ルネスホール（旧 日本銀行岡山支店）（1922年・地上2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1922
+ },
+ "way/1476694644": {
+  "name": "西日本三菱自動車販売 岡山東店",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "岡山三菱自動車販売",
+    "source_url": "https://bb-building.net/city/info/2123.html",
+    "note": "未確認（位置だけで対応）。建築主 岡山三菱自動車販売。西日本三菱自動車販売 岡山東店（1979年・4階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1979
+ },
+ "way/779469074": {
+  "name": "セリオ本社ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "荒木組",
+    "source_url": "https://bb-building.net/city/info/2126.html",
+    "note": "未確認（位置だけで対応）。施工 荒木組・銘建工業。セリオ本社ビル（2025年・地上2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "銘建工業",
+    "source_url": "https://bb-building.net/city/info/2126.html",
+    "note": "未確認（位置だけで対応）。施工 荒木組・銘建工業。セリオ本社ビル（2025年・地上2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "島田治男建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/2126.html",
+    "note": "未確認（位置だけで対応）。設計 島田治男建築設計事務所。セリオ本社ビル（2025年・地上2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "セリオ",
+    "source_url": "https://bb-building.net/city/info/2126.html",
+    "note": "未確認（位置だけで対応）。建築主 セリオ株式会社。セリオ本社ビル（2025年・地上2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2025
+ },
+ "way/1314183139": {
+  "name": "岡山市 中区役所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "河野建設",
+    "source_url": "https://bb-building.net/city/info/2128.html",
+    "note": "施工 河野建設。岡山市 中区役所（2016年・地上4階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "岡山市",
+    "source_url": "https://bb-building.net/city/info/2128.html",
+    "note": "建築主 岡山市。岡山市 中区役所（2016年・地上4階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2016
+ },
+ "way/1549243007": {
+  "name": "トマト銀行 原尾島支店",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "山陽相互銀行",
+    "source_url": "https://bb-building.net/city/info/2129.html",
+    "note": "未確認（位置だけで対応）。建築主 山陽相互銀行（現・トマト銀行）。トマト銀行 原尾島支店（1981年・2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "トマト銀行)",
+    "source_url": "https://bb-building.net/city/info/2129.html",
+    "note": "未確認（位置だけで対応）。建築主 山陽相互銀行（現・トマト銀行）。トマト銀行 原尾島支店（1981年・2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1981
+ },
+ "way/388229814": {
+  "name": "岡山県立博物館",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "三菱地所設計",
+    "source_url": "https://bb-building.net/city/info/2133.html",
+    "note": "設計 三菱地所設計。岡山県立博物館（1971年・地上2階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "岡山県",
+    "source_url": "https://bb-building.net/city/info/2133.html",
+    "note": "建築主 岡山県。岡山県立博物館（1971年・地上2階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1971
+ },
+ "way/306311647": {
+  "name": "旧 岡山県総合福祉会館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "蜂谷工業",
+    "source_url": "https://bb-building.net/city/info/2141.html",
+    "note": "未確認（位置だけで対応）。施工 蜂谷工業。旧 岡山県総合福祉会館（1975年・8階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "岡山県設計技術センター",
+    "source_url": "https://bb-building.net/city/info/2141.html",
+    "note": "未確認（位置だけで対応）。設計 岡山県設計技術センター。旧 岡山県総合福祉会館（1975年・8階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "岡山県",
+    "source_url": "https://bb-building.net/city/info/2141.html",
+    "note": "未確認（位置だけで対応）。建築主 岡山県。旧 岡山県総合福祉会館（1975年・8階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1975
+ },
+ "way/306333666": {
+  "name": "旧・山陽放送会館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/2145.html",
+    "note": "未確認（位置だけで対応）。施工 大林組。旧・山陽放送会館（1962年・地上4階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "佐藤武夫建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/2145.html",
+    "note": "未確認（位置だけで対応）。設計 佐藤武夫建築設計事務所。旧・山陽放送会館（1962年・地上4階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "山陽放送",
+    "source_url": "https://bb-building.net/city/info/2145.html",
+    "note": "未確認（位置だけで対応）。建築主 山陽放送。旧・山陽放送会館（1962年・地上4階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1962
+ },
+ "way/1316575292": {
+  "name": "パークスクエアSHOWA",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "岡山昭和住宅",
+    "source_url": "https://bb-building.net/city/info/2154.html",
+    "note": "建築主 岡山昭和住宅（現・ショウワグループ）。パークスクエアSHOWA（2000年・地上8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "ショウワグループ)",
+    "source_url": "https://bb-building.net/city/info/2154.html",
+    "note": "建築主 岡山昭和住宅（現・ショウワグループ）。パークスクエアSHOWA（2000年・地上8階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2000
+ },
+ "way/306531840": {
+  "name": "岡山県庁西庁舎",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "前川國男",
+    "source_url": "https://bb-building.net/city/info/2155.html",
+    "note": "未確認（位置だけで対応）。設計 前川國男。岡山県庁西庁舎（1971年・地上5階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "岡山県",
+    "source_url": "https://bb-building.net/city/info/2155.html",
+    "note": "未確認（位置だけで対応）。建築主 岡山県。岡山県庁西庁舎（1971年・地上5階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1971
+ },
+ "way/756070040": {
+  "name": "岡山県警察本部庁舎",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://bb-building.net/city/info/2156.html",
+    "note": "未確認（位置だけで対応）。施工 西松建設・淺沼組・三幸工務店。岡山県警察本部庁舎（2020年・地上13階・地下1階／59.79m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "淺沼組",
+    "source_url": "https://bb-building.net/city/info/2156.html",
+    "note": "未確認（位置だけで対応）。施工 西松建設・淺沼組・三幸工務店。岡山県警察本部庁舎（2020年・地上13階・地下1階／59.79m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "三幸工務店",
+    "source_url": "https://bb-building.net/city/info/2156.html",
+    "note": "未確認（位置だけで対応）。施工 西松建設・淺沼組・三幸工務店。岡山県警察本部庁舎（2020年・地上13階・地下1階／59.79m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2156.html",
+    "note": "未確認（位置だけで対応）。設計 日建設計・倉森建築設計事務所。岡山県警察本部庁舎（2020年・地上13階・地下1階／59.79m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "倉森建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/2156.html",
+    "note": "未確認（位置だけで対応）。設計 日建設計・倉森建築設計事務所。岡山県警察本部庁舎（2020年・地上13階・地下1階／59.79m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "岡山県",
+    "source_url": "https://bb-building.net/city/info/2156.html",
+    "note": "未確認（位置だけで対応）。建築主 岡山県。岡山県警察本部庁舎（2020年・地上13階・地下1階／59.79m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2020
+ },
+ "way/173005800": {
+  "name": "岡山県庁本庁舎",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2158.html",
+    "note": "未確認（位置だけで対応）。施工 竹中工務店。岡山県庁本庁舎（1957年・地上9階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "前川國男",
+    "source_url": "https://bb-building.net/city/info/2158.html",
+    "note": "未確認（位置だけで対応）。設計 前川國男。岡山県庁本庁舎（1957年・地上9階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "岡山県",
+    "source_url": "https://bb-building.net/city/info/2158.html",
+    "note": "未確認（位置だけで対応）。建築主 岡山県。岡山県庁本庁舎（1957年・地上9階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1957
+ },
+ "way/127529137": {
+  "name": "岡山県立図書館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/2159.html",
+    "note": "未確認（位置だけで対応）。施工 大林組・大本組・中国建設工業。岡山県立図書館（2004年・地上4階・地下1階／23m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大本組",
+    "source_url": "https://bb-building.net/city/info/2159.html",
+    "note": "未確認（位置だけで対応）。施工 大林組・大本組・中国建設工業。岡山県立図書館（2004年・地上4階・地下1階／23m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "中国建設工業",
+    "source_url": "https://bb-building.net/city/info/2159.html",
+    "note": "未確認（位置だけで対応）。施工 大林組・大本組・中国建設工業。岡山県立図書館（2004年・地上4階・地下1階／23m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "安井",
+    "source_url": "https://bb-building.net/city/info/2159.html",
+    "note": "未確認（位置だけで対応）。設計 安井・山陽設計共同体。岡山県立図書館（2004年・地上4階・地下1階／23m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "山陽設計共同体",
+    "source_url": "https://bb-building.net/city/info/2159.html",
+    "note": "未確認（位置だけで対応）。設計 安井・山陽設計共同体。岡山県立図書館（2004年・地上4階・地下1階／23m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "岡山県",
+    "source_url": "https://bb-building.net/city/info/2159.html",
+    "note": "未確認（位置だけで対応）。建築主 岡山県。岡山県立図書館（2004年・地上4階・地下1階／23m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2004
+ },
+ "way/362090411": {
+  "name": "日本銀行岡山支店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/2163.html",
+    "note": "未確認（位置だけで対応）。施工 大林組。日本銀行岡山支店（1987年・3階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2163.html",
+    "note": "未確認（位置だけで対応）。設計 日建設計。日本銀行岡山支店（1987年・3階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "日本銀行",
+    "source_url": "https://bb-building.net/city/info/2163.html",
+    "note": "未確認（位置だけで対応）。建築主 日本銀行。日本銀行岡山支店（1987年・3階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1987
+ },
+ "way/127588586": {
+  "name": "ライオンズタワー岡山表町",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鴻池組広島支店",
+    "source_url": "https://bb-building.net/city/info/2165.html",
+    "note": "施工 鴻池組 広島支店。ライオンズタワー岡山表町（2007年・地上23階・地下1階／74.1m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "INA新建築研究所大阪支店",
+    "source_url": "https://bb-building.net/city/info/2165.html",
+    "note": "設計 INA新建築研究所 大阪支店。ライオンズタワー岡山表町（2007年・地上23階・地下1階／74.1m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "大京",
+    "source_url": "https://bb-building.net/city/info/2165.html",
+    "note": "建築主 株式会社大京。ライオンズタワー岡山表町（2007年・地上23階・地下1階／74.1m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2007
+ },
+ "way/127588587": {
+  "name": "アーバンビュー城下",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鴻池組",
+    "source_url": "https://bb-building.net/city/info/2166.html",
+    "note": "施工 鴻池組（広島支店）。アーバンビュー城下（2006年・地上18階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "坂倉建築研究所",
+    "source_url": "https://bb-building.net/city/info/2166.html",
+    "note": "設計 坂倉建築研究所。アーバンビュー城下（2006年・地上18階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "アーバンコーポレイション",
+    "source_url": "https://bb-building.net/city/info/2166.html",
+    "note": "建築主 アーバンコーポレイション。アーバンビュー城下（2006年・地上18階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2006
+ },
+ "way/127588455": {
+  "name": "グレースタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2172.html",
+    "note": "施工 竹中工務店。グレースタワー（2004年・地上32階・地下1階／108.6m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "浦辺設計",
+    "source_url": "https://bb-building.net/city/info/2172.html",
+    "note": "設計 浦辺設計。グレースタワー（2004年・地上32階・地下1階／108.6m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "両備バス",
+    "source_url": "https://bb-building.net/city/info/2172.html",
+    "note": "建築主 両備バス。グレースタワー（2004年・地上32階・地下1階／108.6m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2004
+ },
+ "way/570841190": {
+  "name": "グレースタワーⅡ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2173.html",
+    "note": "施工 竹中工務店。グレースタワーⅡ（2006年・地上29階・地下1階／100m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "浦辺設計",
+    "source_url": "https://bb-building.net/city/info/2173.html",
+    "note": "設計 浦辺設計。グレースタワーⅡ（2006年・地上29階・地下1階／100m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "両備バス",
+    "source_url": "https://bb-building.net/city/info/2173.html",
+    "note": "建築主 両備バス。グレースタワーⅡ（2006年・地上29階・地下1階／100m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2006
+ },
+ "way/755615007": {
+  "name": "ポレスター岡山タワーレジデンス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://bb-building.net/city/info/2174.html",
+    "note": "施工 熊谷組。ポレスター岡山タワーレジデンス（2014年・地上18階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "マリモ",
+    "source_url": "https://bb-building.net/city/info/2174.html",
+    "note": "設計 マリモ。ポレスター岡山タワーレジデンス（2014年・地上18階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "マリモ",
+    "source_url": "https://bb-building.net/city/info/2174.html",
+    "note": "建築主 マリモ。ポレスター岡山タワーレジデンス（2014年・地上18階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2014
+ },
+ "way/127588594": {
+  "name": "クレド岡山",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2175.html",
+    "note": "施工 清水建設・大本組・共立建設・竹中工務店・大林組・大成建設。NTTクレド岡山ビル（1999年・地上21階・地下2階／100m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大本組",
+    "source_url": "https://bb-building.net/city/info/2175.html",
+    "note": "施工 清水建設・大本組・共立建設・竹中工務店・大林組・大成建設。NTTクレド岡山ビル（1999年・地上21階・地下2階／100m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "共立建設",
+    "source_url": "https://bb-building.net/city/info/2175.html",
+    "note": "施工 清水建設・大本組・共立建設・竹中工務店・大林組・大成建設。NTTクレド岡山ビル（1999年・地上21階・地下2階／100m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2175.html",
+    "note": "施工 清水建設・大本組・共立建設・竹中工務店・大林組・大成建設。NTTクレド岡山ビル（1999年・地上21階・地下2階／100m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/2175.html",
+    "note": "施工 清水建設・大本組・共立建設・竹中工務店・大林組・大成建設。NTTクレド岡山ビル（1999年・地上21階・地下2階／100m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/2175.html",
+    "note": "施工 清水建設・大本組・共立建設・竹中工務店・大林組・大成建設。NTTクレド岡山ビル（1999年・地上21階・地下2階／100m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "NTTファシリティーズ",
+    "source_url": "https://bb-building.net/city/info/2175.html",
+    "note": "設計 NTTファシリティーズ。NTTクレド岡山ビル（1999年・地上21階・地下2階／100m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "エヌ・ティ・ティ・クレド",
+    "source_url": "https://bb-building.net/city/info/2175.html",
+    "note": "建築主 エヌ・ティ・ティ・クレド。NTTクレド岡山ビル（1999年・地上21階・地下2階／100m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1999
+ },
+ "way/633523900": {
+  "name": "安田岡山磨屋町ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2176.html",
+    "note": "施工 清水建設。安田岡山磨屋町ビル（1972年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2176.html",
+    "note": "設計 清水建設。安田岡山磨屋町ビル（1972年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "安田生命",
+    "source_url": "https://bb-building.net/city/info/2176.html",
+    "note": "建築主 安田生命。安田岡山磨屋町ビル（1972年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1972
+ },
+ "way/167273524": {
+  "name": "髙島屋",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "村野",
+    "source_url": "https://bb-building.net/city/info/2177.html",
+    "note": "設計 村野・森建築事務所。日本生命岡山駅前ビル（岡山高島屋）（1973年・地上8階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "森建築事務所",
+    "source_url": "https://bb-building.net/city/info/2177.html",
+    "note": "設計 村野・森建築事務所。日本生命岡山駅前ビル（岡山高島屋）（1973年・地上8階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "日本生命保険",
+    "source_url": "https://bb-building.net/city/info/2177.html",
+    "note": "建築主 日本生命保険。日本生命岡山駅前ビル（岡山高島屋）（1973年・地上8階・地下2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1973
+ },
+ "way/669452882": {
+  "name": "サンホーム岡山駅前ビルディング",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "グロップ",
+    "source_url": "https://bb-building.net/city/info/2178.html",
+    "note": "建築主 グロップ。グロップ岡山駅前ビル（2004年・5階）bb-building.net。照合:名前一致・131m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2004
+ },
+ "way/669452885": {
+  "name": "広島銀行",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大木組",
+    "source_url": "https://bb-building.net/city/info/2179.html",
+    "note": "施工 大木組。広島銀行 岡山支店（1988年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2179.html",
+    "note": "設計 日建設計。広島銀行 岡山支店（1988年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "広島銀行",
+    "source_url": "https://bb-building.net/city/info/2179.html",
+    "note": "建築主 広島銀行。広島銀行 岡山支店（1988年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1988
+ },
+ "way/127588705": {
+  "name": "明治安田生命岡山ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2183.html",
+    "note": "未確認（位置だけで対応）。施工 竹中工務店・松本組JV。明治安田生命岡山ビル（1970年・地上8階・地下2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "松本組JV",
+    "source_url": "https://bb-building.net/city/info/2183.html",
+    "note": "未確認（位置だけで対応）。施工 竹中工務店・松本組JV。明治安田生命岡山ビル（1970年・地上8階・地下2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2183.html",
+    "note": "未確認（位置だけで対応）。設計 竹中工務店。明治安田生命岡山ビル（1970年・地上8階・地下2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "明治生命保険",
+    "source_url": "https://bb-building.net/city/info/2183.html",
+    "note": "未確認（位置だけで対応）。建築主 明治生命保険。明治安田生命岡山ビル（1970年・地上8階・地下2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1970
+ },
+ "way/127588704": {
+  "name": "イコットニコット",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2186.html",
+    "note": "施工 竹中工務店。イコットニコット（1978年・地上7階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "環境開発研究所",
+    "source_url": "https://bb-building.net/city/info/2186.html",
+    "note": "設計 環境開発研究所。イコットニコット（1978年・地上7階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "岡山駅前第一市街地再開発組合",
+    "source_url": "https://bb-building.net/city/info/2186.html",
+    "note": "建築主 岡山駅前第一市街地再開発組合。イコットニコット（1978年・地上7階・地下2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1978
+ },
+ "way/126894581": {
+  "name": "成通岡山ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2191.html",
+    "note": "施工 竹中工務店。成通岡山ビル（旧・岡山会館ビル）（1961年・地上9階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2191.html",
+    "note": "設計 竹中工務店。成通岡山ビル（旧・岡山会館ビル）（1961年・地上9階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "岡山会館",
+    "source_url": "https://bb-building.net/city/info/2191.html",
+    "note": "建築主 株式会社岡山会館。成通岡山ビル（旧・岡山会館ビル）（1961年・地上9階・地下2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1961
+ },
+ "way/258406445": {
+  "name": "第一セントラルビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2193.html",
+    "note": "施工 竹中工務店。第一セントラルビル1号館（1978年・地上9階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2193.html",
+    "note": "設計 竹中工務店。第一セントラルビル1号館（1978年・地上9階・地下2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1978
+ }
+}

@@ -1,0 +1,492 @@
+{
+ "way/32002033": {
+  "name": "ビッグアイ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/3580.html",
+    "note": "施工 大成建設・前田建設工業。ビッグアイ（2001年・地上24階・地下1階／132.6m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "前田建設工業",
+    "source_url": "https://bb-building.net/city/info/3580.html",
+    "note": "施工 大成建設・前田建設工業。ビッグアイ（2001年・地上24階・地下1階／132.6m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "アール・アイ・エー",
+    "source_url": "https://bb-building.net/city/info/3580.html",
+    "note": "設計 アール・アイ・エー。ビッグアイ（2001年・地上24階・地下1階／132.6m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "郡山市",
+    "source_url": "https://bb-building.net/city/info/3580.html",
+    "note": "建築主 郡山市。ビッグアイ（2001年・地上24階・地下1階／132.6m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2001
+ },
+ "way/304607141": {
+  "name": "郡山市役所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "間組",
+    "source_url": "https://bb-building.net/city/info/3492.html",
+    "note": "施工 間組。郡山市役所本庁舎（1968年・地上5階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計工務",
+    "source_url": "https://bb-building.net/city/info/3492.html",
+    "note": "設計 日建設計工務。郡山市役所本庁舎（1968年・地上5階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "郡山市",
+    "source_url": "https://bb-building.net/city/info/3492.html",
+    "note": "建築主 郡山市。郡山市役所本庁舎（1968年・地上5階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1968
+ },
+ "way/329738411": {
+  "name": "福島県ハートマーク会館",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "水上設計",
+    "source_url": "https://bb-building.net/city/info/3486.html",
+    "note": "設計 水上設計。福島県ハトマーク会館（2013年・地上2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "公益福島県宅地建物取引業協会",
+    "source_url": "https://bb-building.net/city/info/3486.html",
+    "note": "建築主 公益社団法人福島県宅地建物取引業協会。福島県ハトマーク会館（2013年・地上2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2013
+ },
+ "way/304607140": {
+  "name": "郡山市役所分庁舎",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "間組",
+    "source_url": "https://bb-building.net/city/info/3493.html",
+    "note": "施工 間組・鴻池組ほか。郡山市役所 西庁舎（1993年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "鴻池組ほか",
+    "source_url": "https://bb-building.net/city/info/3493.html",
+    "note": "施工 間組・鴻池組ほか。郡山市役所 西庁舎（1993年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "山下設計",
+    "source_url": "https://bb-building.net/city/info/3493.html",
+    "note": "設計 山下設計。郡山市役所 西庁舎（1993年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "郡山市",
+    "source_url": "https://bb-building.net/city/info/3493.html",
+    "note": "建築主 郡山市。郡山市役所 西庁舎（1993年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1993
+ },
+ "way/304955790": {
+  "name": "郡山郵便局",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "青木建設",
+    "source_url": "https://bb-building.net/city/info/3498.html",
+    "note": "施工 青木建設。郡山郵便局（1977年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "郵政大臣官房室建築設計部",
+    "source_url": "https://bb-building.net/city/info/3498.html",
+    "note": "設計 郵政大臣官房室建築設計部。郡山郵便局（1977年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "郵政省",
+    "source_url": "https://bb-building.net/city/info/3498.html",
+    "note": "建築主 郵政省。郡山郵便局（1977年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1977
+ },
+ "way/304928145": {
+  "name": "ヨークパーク",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設·鹿島建設",
+    "source_url": "https://bb-building.net/city/info/3500.html",
+    "note": "施工 清水建設·鹿島建設・巴組。ヨークパーク（1989年・地上5階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "巴組",
+    "source_url": "https://bb-building.net/city/info/3500.html",
+    "note": "施工 清水建設·鹿島建設・巴組。ヨークパーク（1989年・地上5階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "西部開発",
+    "source_url": "https://bb-building.net/city/info/3500.html",
+    "note": "建築主 西部開発。ヨークパーク（1989年・地上5階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1989
+ },
+ "way/304947929": {
+  "name": "立正佼成会郡山協会",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "立正佼成会",
+    "source_url": "https://bb-building.net/city/info/3509.html",
+    "note": "建築主 立正佼成会。立正佼成会郡山教会（・3階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": []
+ },
+ "way/304614996": {
+  "name": "郡山市総合福祉センター",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鴻池組",
+    "source_url": "https://bb-building.net/city/info/3511.html",
+    "note": "施工 鴻池組・村本建設JV。郡山市総合福祉センター（1990年・地上6階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "村本建設JV",
+    "source_url": "https://bb-building.net/city/info/3511.html",
+    "note": "施工 鴻池組・村本建設JV。郡山市総合福祉センター（1990年・地上6階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "桂建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/3511.html",
+    "note": "設計 桂建築設計事務所。郡山市総合福祉センター（1990年・地上6階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "郡山市",
+    "source_url": "https://bb-building.net/city/info/3511.html",
+    "note": "建築主 郡山市。郡山市総合福祉センター（1990年・地上6階・地下2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1990
+ },
+ "way/304607166": {
+  "name": "ニコニコこども館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "村越建設",
+    "source_url": "https://bb-building.net/city/info/3513.html",
+    "note": "施工 村越建設（改修主体工事）。ニコニコこども館（1979年・地上5階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1979
+ },
+ "way/302712023": {
+  "name": "郡山市総合体育館",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "山下設計",
+    "source_url": "https://bb-building.net/city/info/3514.html",
+    "note": "設計 山下設計。郡山総合体育館（宝来屋 ボンズアリーナ）（1973年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "郡山市",
+    "source_url": "https://bb-building.net/city/info/3514.html",
+    "note": "建築主 郡山市。郡山総合体育館（宝来屋 ボンズアリーナ）（1973年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1973
+ },
+ "way/304172381": {
+  "name": "郡山市労働福祉会館",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "郡山市",
+    "source_url": "https://bb-building.net/city/info/3523.html",
+    "note": "建築主 郡山市。郡山市労働福祉会館（1972年・地上3階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1972
+ },
+ "way/304172213": {
+  "name": "ホテルハマツ",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "観光企画設計社",
+    "source_url": "https://bb-building.net/city/info/3524.html",
+    "note": "設計 観光企画設計社。ホテル ハマツ（1990年・地上9階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "はまつグループ",
+    "source_url": "https://bb-building.net/city/info/3524.html",
+    "note": "建築主 はまつグループ。ホテル ハマツ（1990年・地上9階・地下2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1990
+ },
+ "way/304176067": {
+  "name": "東邦銀行 郡山営業部",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "間組",
+    "source_url": "https://bb-building.net/city/info/3528.html",
+    "note": "施工 間組。東邦銀行 郡山営業部（1972年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "東邦銀行",
+    "source_url": "https://bb-building.net/city/info/3528.html",
+    "note": "建築主 東邦銀行。東邦銀行 郡山営業部（1972年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1972
+ },
+ "way/304172214": {
+  "name": "郡山文化センター",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "前田",
+    "source_url": "https://bb-building.net/city/info/3547.html",
+    "note": "施工 前田・清水建設共同企業体。けんしん郡山文化センター（1984年・地上5階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "清水建設共同企業体",
+    "source_url": "https://bb-building.net/city/info/3547.html",
+    "note": "施工 前田・清水建設共同企業体。けんしん郡山文化センター（1984年・地上5階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "山下設計",
+    "source_url": "https://bb-building.net/city/info/3547.html",
+    "note": "設計 山下設計。けんしん郡山文化センター（1984年・地上5階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "郡山市",
+    "source_url": "https://bb-building.net/city/info/3547.html",
+    "note": "建築主 郡山市。けんしん郡山文化センター（1984年・地上5階・地下2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1984
+ },
+ "way/304176055": {
+  "name": "大東銀行 本店営業部",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "久米建築事務所",
+    "source_url": "https://bb-building.net/city/info/3560.html",
+    "note": "設計 久米建築事務所。大東銀行本店ビル（1967年・地上6階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "大東相互銀行",
+    "source_url": "https://bb-building.net/city/info/3560.html",
+    "note": "建築主 大東相互銀行（現・大東銀行）。大東銀行本店ビル（1967年・地上6階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "大東銀行)",
+    "source_url": "https://bb-building.net/city/info/3560.html",
+    "note": "建築主 大東相互銀行（現・大東銀行）。大東銀行本店ビル（1967年・地上6階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1967
+ },
+ "way/304176232": {
+  "name": "秋田銀行 郡山支店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "村越建設",
+    "source_url": "https://bb-building.net/city/info/3561.html",
+    "note": "施工 村越建設。秋田銀行 郡山支店（1999年・地上2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "秋田銀行",
+    "source_url": "https://bb-building.net/city/info/3561.html",
+    "note": "建築主 秋田銀行。秋田銀行 郡山支店（1999年・地上2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1999
+ },
+ "way/32003161": {
+  "name": "うすい百貨店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/3563.html",
+    "note": "施工 清水建設。うすい百貨店（1999年・地上11階・地下2階／約56.95m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "アール・アイ・エー",
+    "source_url": "https://bb-building.net/city/info/3563.html",
+    "note": "設計 アール・アイ・エー。うすい百貨店（1999年・地上11階・地下2階／約56.95m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "郡山中町第一地区市街地再開発組合",
+    "source_url": "https://bb-building.net/city/info/3563.html",
+    "note": "建築主 郡山中町第一地区市街地再開発組合。うすい百貨店（1999年・地上11階・地下2階／約56.95m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1999
+ },
+ "way/304176250": {
+  "name": "郡山消防署",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "郡山地方広域消防組合",
+    "source_url": "https://bb-building.net/city/info/3564.html",
+    "note": "建築主 郡山地方広域消防組合。郡山消防署 本庁舎（1999年・地上6階・地下1階／約70m（無線塔含む））bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1999
+ },
+ "way/304176418": {
+  "name": "郡山ビューホテル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "フジタ工業",
+    "source_url": "https://bb-building.net/city/info/3566.html",
+    "note": "施工 フジタ工業。郡山ビューホテル（1978年・地上11階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "岡野設計",
+    "source_url": "https://bb-building.net/city/info/3566.html",
+    "note": "設計 岡野設計・観光企画設計社。郡山ビューホテル（1978年・地上11階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "観光企画設計社",
+    "source_url": "https://bb-building.net/city/info/3566.html",
+    "note": "設計 岡野設計・観光企画設計社。郡山ビューホテル（1978年・地上11階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1978
+ },
+ "way/304524370": {
+  "name": "クラウンヒルズ郡山",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "富国生命保険",
+    "source_url": "https://bb-building.net/city/info/3570.html",
+    "note": "建築主 富国生命保険。ホテルクラウンヒルズ郡山（1989年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1989
+ },
+ "way/305492533": {
+  "name": "東部ガス福島支社",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "飯島建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/3574.html",
+    "note": "未確認（位置だけで対応）。設計 飯島建築設計事務所。東部ガス福島支社（2002年・地上3階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "東部ガス",
+    "source_url": "https://bb-building.net/city/info/3574.html",
+    "note": "未確認（位置だけで対応）。建築主 東部ガス株式会社。東部ガス福島支社（2002年・地上3階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2002
+ },
+ "way/158971979": {
+  "name": "郡山",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組ほか",
+    "source_url": "https://bb-building.net/city/info/3576.html",
+    "note": "施工 大林組ほか。日本生命郡山駅前ビル（1983年・地上6階）bb-building.net。照合:名前一致・101m"
+   },
+   {
+    "role": "developer",
+    "company": "日本生命保険",
+    "source_url": "https://bb-building.net/city/info/3576.html",
+    "note": "建築主 日本生命保険。日本生命郡山駅前ビル（1983年・地上6階）bb-building.net。照合:名前一致・101m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1983
+ },
+ "way/158971972": {
+  "name": "アティ郡山",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "東邦精麦",
+    "source_url": "https://bb-building.net/city/info/3581.html",
+    "note": "未確認（位置だけで対応）。建築主 東邦精麦（現・TOHOピクス）。アティ郡山（1975年・地上8階・地下2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "TOHOピクス)",
+    "source_url": "https://bb-building.net/city/info/3581.html",
+    "note": "未確認（位置だけで対応）。建築主 東邦精麦（現・TOHOピクス）。アティ郡山（1975年・地上8階・地下2階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1975
+ }
+}

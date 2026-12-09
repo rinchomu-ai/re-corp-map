@@ -1,0 +1,2096 @@
+{
+ "way/120259263": {
+  "name": "任天堂本社",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "吉村建築事務所",
+    "source_url": "https://bb-building.net/city/info/2262.html",
+    "note": "設計 吉村建築事務所。任天堂本社ビル（2000年・7階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "任天堂",
+    "source_url": "https://bb-building.net/city/info/2262.html",
+    "note": "建築主 任天堂。任天堂本社ビル（2000年・7階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2000
+ },
+ "way/69341513": {
+  "name": "オムロン本社",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/2204.html",
+    "note": "施工 大林組・竹中工務店・日本国土開発。オムロン本社（2000年・11階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2204.html",
+    "note": "施工 大林組・竹中工務店・日本国土開発。オムロン本社（2000年・11階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "日本国土開発",
+    "source_url": "https://bb-building.net/city/info/2204.html",
+    "note": "施工 大林組・竹中工務店・日本国土開発。オムロン本社（2000年・11階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "安井建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/2204.html",
+    "note": "設計 安井建築設計事務所・アーバンエース。オムロン本社（2000年・11階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "アーバンエース",
+    "source_url": "https://bb-building.net/city/info/2204.html",
+    "note": "設計 安井建築設計事務所・アーバンエース。オムロン本社（2000年・11階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "阪急電鉄",
+    "source_url": "https://bb-building.net/city/info/2204.html",
+    "note": "建築主 阪急電鉄。オムロン本社（2000年・11階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2205.html",
+    "note": "施工 竹中工務店。オムロン京都センタービル啓真館（2007年・8階）bb-building.net。照合:名前一致・45m"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2205.html",
+    "note": "設計 竹中工務店。オムロン京都センタービル啓真館（2007年・8階）bb-building.net。照合:名前一致・45m"
+   },
+   {
+    "role": "developer",
+    "company": "オムロン",
+    "source_url": "https://bb-building.net/city/info/2205.html",
+    "note": "建築主 オムロン。オムロン京都センタービル啓真館（2007年・8階）bb-building.net。照合:名前一致・45m"
+   }
+  ],
+  "unknown": []
+ },
+ "relation/2131181": {
+  "name": "京都中央郵便局",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/2210.html",
+    "note": "施工 大林組。京都中央郵便局（1961年・地上6階・地下1階／約40m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "郵政省",
+    "source_url": "https://bb-building.net/city/info/2210.html",
+    "note": "設計 郵政省。京都中央郵便局（1961年・地上6階・地下1階／約40m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "郵政省",
+    "source_url": "https://bb-building.net/city/info/2210.html",
+    "note": "建築主 郵政省。京都中央郵便局（1961年・地上6階・地下1階／約40m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1961
+ },
+ "way/162566039": {
+  "name": "サン・クロレラビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2256.html",
+    "note": "施工 竹中工務店・水野建設。サン・クロレラ本社（2001年・8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "水野建設",
+    "source_url": "https://bb-building.net/city/info/2256.html",
+    "note": "施工 竹中工務店・水野建設。サン・クロレラ本社（2001年・8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "岩下建設事務所",
+    "source_url": "https://bb-building.net/city/info/2256.html",
+    "note": "設計 岩下建設事務所。サン・クロレラ本社（2001年・8階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2001
+ },
+ "way/205748651": {
+  "name": "大丸京都店",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "ウィリアム・メレル・ヴォーリズ",
+    "source_url": "https://bb-building.net/city/info/2267.html",
+    "note": "設計 ウィリアム・メレル・ヴォーリズ。大丸 京都店（・7階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1317905647": {
+  "name": "四条烏丸ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店ほか",
+    "source_url": "https://bb-building.net/city/info/2284.html",
+    "note": "施工 竹中工務店ほか。四条烏丸ビル（1993年・地上8階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2284.html",
+    "note": "設計 日建設計。四条烏丸ビル（1993年・地上8階・地下2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1993
+ },
+ "way/573040901": {
+  "name": "任天堂本社開発棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://bb-building.net/city/info/2309.html",
+    "note": "施工 戸田建設。任天堂 本社開発棟（2014年・7階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日本設計",
+    "source_url": "https://bb-building.net/city/info/2309.html",
+    "note": "設計 日本設計。任天堂 本社開発棟（2014年・7階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "任天堂",
+    "source_url": "https://bb-building.net/city/info/2309.html",
+    "note": "建築主 任天堂。任天堂 本社開発棟（2014年・7階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2014
+ },
+ "way/1533142430": {
+  "name": "京都府警察本部",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "久米設計",
+    "source_url": "https://bb-building.net/city/info/2345.html",
+    "note": "設計 久米設計。京都府警察 新本部庁舎（2019年・6階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "京都府",
+    "source_url": "https://bb-building.net/city/info/2345.html",
+    "note": "建築主 京都府。京都府警察 新本部庁舎（2019年・6階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2019
+ },
+ "way/120374257": {
+  "name": "京都タワーホテル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/2353.html",
+    "note": "施工 大林組。京都タワービル（1964年・9階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "山田守建築事務所",
+    "source_url": "https://bb-building.net/city/info/2353.html",
+    "note": "設計 山田守建築事務所。京都タワービル（1964年・9階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "京都産業観光センター",
+    "source_url": "https://bb-building.net/city/info/2353.html",
+    "note": "建築主 京都産業観光センター。京都タワービル（1964年・9階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1964
+ },
+ "way/205749257": {
+  "name": "京都信用金庫",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://bb-building.net/city/info/2396.html",
+    "note": "施工 鹿島建設・藤田工務。京都信用金庫本店ビル（1993年・地上9階・地下3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "藤田工務",
+    "source_url": "https://bb-building.net/city/info/2396.html",
+    "note": "施工 鹿島建設・藤田工務。京都信用金庫本店ビル（1993年・地上9階・地下3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "菊竹清訓建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/2396.html",
+    "note": "設計 菊竹清訓建築設計事務所（菊竹清訓）。京都信用金庫本店ビル（1993年・地上9階・地下3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "京都信用金庫",
+    "source_url": "https://bb-building.net/city/info/2396.html",
+    "note": "建築主 京都信用金庫。京都信用金庫本店ビル（1993年・地上9階・地下3階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1993
+ },
+ "way/120374240": {
+  "name": "関西電力",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "銭高組",
+    "source_url": "https://bb-building.net/city/info/2201.html",
+    "note": "施工 銭高組。関西電力京都支社（旧・京都電燈本社）（1937年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "武田五一",
+    "source_url": "https://bb-building.net/city/info/2201.html",
+    "note": "設計 武田五一。関西電力京都支社（旧・京都電燈本社）（1937年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "京都電燈",
+    "source_url": "https://bb-building.net/city/info/2201.html",
+    "note": "建築主 京都電燈。関西電力京都支社（旧・京都電燈本社）（1937年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1937
+ },
+ "way/205863218": {
+  "name": "京都市役所北庁舎",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "山虎組",
+    "source_url": "https://bb-building.net/city/info/2222.html",
+    "note": "施工 山虎組・松井組・松村組・津田甚組／大成・古瀬・吉村特定建設工事共同体（改修）。京都市役所本庁舎（1927年（1931年増築、2021年改修）・地上4階・地下2階）bb-building.net。照合:名前一致・70m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "松井組",
+    "source_url": "https://bb-building.net/city/info/2222.html",
+    "note": "施工 山虎組・松井組・松村組・津田甚組／大成・古瀬・吉村特定建設工事共同体（改修）。京都市役所本庁舎（1927年（1931年増築、2021年改修）・地上4階・地下2階）bb-building.net。照合:名前一致・70m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "松村組",
+    "source_url": "https://bb-building.net/city/info/2222.html",
+    "note": "施工 山虎組・松井組・松村組・津田甚組／大成・古瀬・吉村特定建設工事共同体（改修）。京都市役所本庁舎（1927年（1931年増築、2021年改修）・地上4階・地下2階）bb-building.net。照合:名前一致・70m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "津田甚組",
+    "source_url": "https://bb-building.net/city/info/2222.html",
+    "note": "施工 山虎組・松井組・松村組・津田甚組／大成・古瀬・吉村特定建設工事共同体（改修）。京都市役所本庁舎（1927年（1931年増築、2021年改修）・地上4階・地下2階）bb-building.net。照合:名前一致・70m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大成",
+    "source_url": "https://bb-building.net/city/info/2222.html",
+    "note": "施工 山虎組・松井組・松村組・津田甚組／大成・古瀬・吉村特定建設工事共同体（改修）。京都市役所本庁舎（1927年（1931年増築、2021年改修）・地上4階・地下2階）bb-building.net。照合:名前一致・70m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "古瀬",
+    "source_url": "https://bb-building.net/city/info/2222.html",
+    "note": "施工 山虎組・松井組・松村組・津田甚組／大成・古瀬・吉村特定建設工事共同体（改修）。京都市役所本庁舎（1927年（1931年増築、2021年改修）・地上4階・地下2階）bb-building.net。照合:名前一致・70m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "吉村特定建設工事共同体",
+    "source_url": "https://bb-building.net/city/info/2222.html",
+    "note": "施工 山虎組・松井組・松村組・津田甚組／大成・古瀬・吉村特定建設工事共同体（改修）。京都市役所本庁舎（1927年（1931年増築、2021年改修）・地上4階・地下2階）bb-building.net。照合:名前一致・70m"
+   },
+   {
+    "role": "designer",
+    "company": "京都市営繕課",
+    "source_url": "https://bb-building.net/city/info/2222.html",
+    "note": "設計 京都市営繕課（中野進一）・武田五一（顧問）・日建設計（改修）。京都市役所本庁舎（1927年（1931年増築、2021年改修）・地上4階・地下2階）bb-building.net。照合:名前一致・70m"
+   },
+   {
+    "role": "designer",
+    "company": "武田五一",
+    "source_url": "https://bb-building.net/city/info/2222.html",
+    "note": "設計 京都市営繕課（中野進一）・武田五一（顧問）・日建設計（改修）。京都市役所本庁舎（1927年（1931年増築、2021年改修）・地上4階・地下2階）bb-building.net。照合:名前一致・70m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2222.html",
+    "note": "設計 京都市営繕課（中野進一）・武田五一（顧問）・日建設計（改修）。京都市役所本庁舎（1927年（1931年増築、2021年改修）・地上4階・地下2階）bb-building.net。照合:名前一致・70m"
+   },
+   {
+    "role": "developer",
+    "company": "京都市",
+    "source_url": "https://bb-building.net/city/info/2222.html",
+    "note": "建築主 京都市。京都市役所本庁舎（1927年（1931年増築、2021年改修）・地上4階・地下2階）bb-building.net。照合:名前一致・70m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1927
+ },
+ "way/553036442": {
+  "name": "島津製作所 河原町別館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水組",
+    "source_url": "https://bb-building.net/city/info/2224.html",
+    "note": "未確認（位置だけで対応）。施工 清水組。島津製作所 河原町別館（1927年・4階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "武田五一",
+    "source_url": "https://bb-building.net/city/info/2224.html",
+    "note": "未確認（位置だけで対応）。設計 武田五一・荒川義夫。島津製作所 河原町別館（1927年・4階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "荒川義夫",
+    "source_url": "https://bb-building.net/city/info/2224.html",
+    "note": "未確認（位置だけで対応）。設計 武田五一・荒川義夫。島津製作所 河原町別館（1927年・4階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1927
+ },
+ "way/205732326": {
+  "name": "京都国際マンガミュージアム（元龍池小学校校舎）",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水組",
+    "source_url": "https://bb-building.net/city/info/2242.html",
+    "note": "未確認（位置だけで対応）。施工 清水組、清水建設（改装）。京都国際マンガミュージアム（元龍池小学校校舎）（1929年（本館）、2006年（マンガミュージアム開業）・地上3階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2242.html",
+    "note": "未確認（位置だけで対応）。施工 清水組、清水建設（改装）。京都国際マンガミュージアム（元龍池小学校校舎）（1929年（本館）、2006年（マンガミュージアム開業）・地上3階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "京都市営繕課",
+    "source_url": "https://bb-building.net/city/info/2242.html",
+    "note": "未確認（位置だけで対応）。設計 京都市営繕課、類設計室（改装）。京都国際マンガミュージアム（元龍池小学校校舎）（1929年（本館）、2006年（マンガミュージアム開業）・地上3階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "類設計室",
+    "source_url": "https://bb-building.net/city/info/2242.html",
+    "note": "未確認（位置だけで対応）。設計 京都市営繕課、類設計室（改装）。京都国際マンガミュージアム（元龍池小学校校舎）（1929年（本館）、2006年（マンガミュージアム開業）・地上3階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1929
+ },
+ "way/99418647": {
+  "name": "京都府警察本部 110番指令センター",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水組",
+    "source_url": "https://bb-building.net/city/info/2344.html",
+    "note": "施工 清水組。京都府警察本部本館（1927年・3階）bb-building.net。照合:名前一致・118m"
+   },
+   {
+    "role": "designer",
+    "company": "京都府営繕課",
+    "source_url": "https://bb-building.net/city/info/2344.html",
+    "note": "設計 京都府営繕課。京都府警察本部本館（1927年・3階）bb-building.net。照合:名前一致・118m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1927
+ },
+ "way/448936130": {
+  "name": "京阪四条河原町ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "山虎組",
+    "source_url": "https://bb-building.net/city/info/2354.html",
+    "note": "施工 山虎組。壽ビルディング（1927年・5階）bb-building.net。照合:名前一致・65m"
+   },
+   {
+    "role": "designer",
+    "company": "山虎組",
+    "source_url": "https://bb-building.net/city/info/2354.html",
+    "note": "設計 山虎組。壽ビルディング（1927年・5階）bb-building.net。照合:名前一致・65m"
+   },
+   {
+    "role": "developer",
+    "company": "商工無盡",
+    "source_url": "https://bb-building.net/city/info/2354.html",
+    "note": "建築主 商工無盡。壽ビルディング（1927年・5階）bb-building.net。照合:名前一致・65m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1927
+ },
+ "way/119918378": {
+  "name": "和楽庵",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水組",
+    "source_url": "https://bb-building.net/city/info/2487.html",
+    "note": "施工 清水組、武村工務店（移築再生）。和楽庵（旧稲畑勝太郎邸洋館）（1918年・地上2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "武村工務店",
+    "source_url": "https://bb-building.net/city/info/2487.html",
+    "note": "施工 清水組、武村工務店（移築再生）。和楽庵（旧稲畑勝太郎邸洋館）（1918年・地上2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "武田五一",
+    "source_url": "https://bb-building.net/city/info/2487.html",
+    "note": "設計 武田五一、橋本建築造園設計（移築再生）。和楽庵（旧稲畑勝太郎邸洋館）（1918年・地上2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "橋本建築造園設計",
+    "source_url": "https://bb-building.net/city/info/2487.html",
+    "note": "設計 武田五一、橋本建築造園設計（移築再生）。和楽庵（旧稲畑勝太郎邸洋館）（1918年・地上2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1918
+ },
+ "way/119918353": {
+  "name": "３号館",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "本野精吾",
+    "source_url": "https://bb-building.net/city/info/2489.html",
+    "note": "設計 本野精吾（基本設計）・文部省営繕課（実施設計）。旧京都高等工芸学校本館(京都工芸繊維大学3号館)（1930年・地上3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "文部省営繕課",
+    "source_url": "https://bb-building.net/city/info/2489.html",
+    "note": "設計 本野精吾（基本設計）・文部省営繕課（実施設計）。旧京都高等工芸学校本館(京都工芸繊維大学3号館)（1930年・地上3階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1930
+ },
+ "way/205749254": {
+  "name": "市立明倫幼稚園",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大西工務店",
+    "source_url": "https://bb-building.net/city/info/3316.html",
+    "note": "施工 大西工務店。旧・明倫幼稚園（1937年・地上1階）bb-building.net。照合:名前一致・23m"
+   },
+   {
+    "role": "designer",
+    "company": "大西工務店",
+    "source_url": "https://bb-building.net/city/info/3316.html",
+    "note": "設計 大西工務店。旧・明倫幼稚園（1937年・地上1階）bb-building.net。照合:名前一致・23m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1937
+ },
+ "way/565479996": {
+  "name": "ホテル エルシエント京都八条口",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "関西都市サービス",
+    "source_url": "https://bb-building.net/city/info/2208.html",
+    "note": "未確認（位置だけで対応）。建築主 関西都市サービス。ホテル エルシエント京都八条口（1997年・地上11階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1997
+ },
+ "way/205862708": {
+  "name": "京都ホテルオークラ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2223.html",
+    "note": "施工 清水建設・西松建設。京都ホテルオークラ（1994年・16階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://bb-building.net/city/info/2223.html",
+    "note": "施工 清水建設・西松建設。京都ホテルオークラ（1994年・16階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "三菱地所設計",
+    "source_url": "https://bb-building.net/city/info/2223.html",
+    "note": "設計 三菱地所設計・清水建設。京都ホテルオークラ（1994年・16階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2223.html",
+    "note": "設計 三菱地所設計・清水建設。京都ホテルオークラ（1994年・16階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "京都ホテル",
+    "source_url": "https://bb-building.net/city/info/2223.html",
+    "note": "建築主 京都ホテル。京都ホテルオークラ（1994年・16階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1994
+ },
+ "relation/7100575": {
+  "name": "ザ・リッツ・カールトン京都",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/2276.html",
+    "note": "施工 大林組。ザ・リッツ・カールトン京都（2013年（2014年2月7日オープン）・4階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2276.html",
+    "note": "設計 日建設計。ザ・リッツ・カールトン京都（2013年（2014年2月7日オープン）・4階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "積水ハウス",
+    "source_url": "https://bb-building.net/city/info/2276.html",
+    "note": "建築主 積水ハウス。ザ・リッツ・カールトン京都（2013年（2014年2月7日オープン）・4階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2013
+ },
+ "way/136243347": {
+  "name": "京都駅ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "奥村組",
+    "source_url": "https://bb-building.net/city/info/2296.html",
+    "note": "施工 奥村組・鴻池組など。ホテル近鉄京都駅（2011年・8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "鴻池組など",
+    "source_url": "https://bb-building.net/city/info/2296.html",
+    "note": "施工 奥村組・鴻池組など。ホテル近鉄京都駅（2011年・8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2296.html",
+    "note": "設計 日建設計。ホテル近鉄京都駅（2011年・8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "近畿日本鉄道",
+    "source_url": "https://bb-building.net/city/info/2296.html",
+    "note": "建築主 近畿日本鉄道。ホテル近鉄京都駅（2011年・8階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2011
+ },
+ "way/188463108": {
+  "name": "京都第2タワーホテル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/2297.html",
+    "note": "未確認（位置だけで対応）。施工 大林組。京都第2タワーホテル（1973年・地上8階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/2297.html",
+    "note": "未確認（位置だけで対応）。設計 大林組。京都第2タワーホテル（1973年・地上8階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "京都第二タワーホテル",
+    "source_url": "https://bb-building.net/city/info/2297.html",
+    "note": "未確認（位置だけで対応）。建築主 株式会社京都第二タワーホテル（京都タワー株式会社の関連会社）。京都第2タワーホテル（1973年・地上8階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1973
+ },
+ "way/471649133": {
+  "name": "ダイワロイネットホテル京都八条口",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "住友信託銀行",
+    "source_url": "https://bb-building.net/city/info/2299.html",
+    "note": "建築主 住友信託銀行・パナソニックフィナンシャルサービス。ダイワロイネットホテル京都八条口（2010年・7階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "パナソニックフィナンシャルサービス",
+    "source_url": "https://bb-building.net/city/info/2299.html",
+    "note": "建築主 住友信託銀行・パナソニックフィナンシャルサービス。ダイワロイネットホテル京都八条口（2010年・7階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2010
+ },
+ "relation/9748778": {
+  "name": "翠嵐 ラグジュアリーコレクションホテル 京都",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2338.html",
+    "note": "施工 竹中工務店。翠嵐ラグジュアリーコレクションホテル京都（・3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2338.html",
+    "note": "設計 竹中工務店。翠嵐ラグジュアリーコレクションホテル京都（・3階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": []
+ },
+ "way/205748911": {
+  "name": "ホテルフォルツァ京都四条河原町",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "東急建設",
+    "source_url": "https://bb-building.net/city/info/2456.html",
+    "note": "未確認（位置だけで対応）。施工 東急建設。ホテルフォルツァ京都四条河原町（2021年・地上9階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "山下設計",
+    "source_url": "https://bb-building.net/city/info/2456.html",
+    "note": "未確認（位置だけで対応）。設計 山下設計。ホテルフォルツァ京都四条河原町（2021年・地上9階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "松原興産",
+    "source_url": "https://bb-building.net/city/info/2456.html",
+    "note": "未確認（位置だけで対応）。建築主 松原興産。ホテルフォルツァ京都四条河原町（2021年・地上9階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2021
+ },
+ "way/471649118": {
+  "name": "三交イン 京都八条口",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大和ハウス工業",
+    "source_url": "https://bb-building.net/city/info/2465.html",
+    "note": "施工 大和ハウス工業株式会社。三交イン京都八条口 雅 四季乃湯（2019年・地上10階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "大和ハウス工業",
+    "source_url": "https://bb-building.net/city/info/2465.html",
+    "note": "設計 大和ハウス工業株式会社。三交イン京都八条口 雅 四季乃湯（2019年・地上10階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "三交不動産",
+    "source_url": "https://bb-building.net/city/info/2465.html",
+    "note": "建築主 三交不動産株式会社。三交イン京都八条口 雅 四季乃湯（2019年・地上10階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2019
+ },
+ "way/955517757": {
+  "name": "ダイワロイネットホテル 京都テラス八条PREMIER",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大和ハウス工業",
+    "source_url": "https://bb-building.net/city/info/2466.html",
+    "note": "未確認（位置だけで対応）。施工 大和ハウス工業。ダイワロイネットホテル 京都テラス八条PREMIER（2019年・地上9階・地下1階／31.0m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "梓設計",
+    "source_url": "https://bb-building.net/city/info/2466.html",
+    "note": "未確認（位置だけで対応）。設計 梓設計・大和ハウス工業。ダイワロイネットホテル 京都テラス八条PREMIER（2019年・地上9階・地下1階／31.0m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "大和ハウス工業",
+    "source_url": "https://bb-building.net/city/info/2466.html",
+    "note": "未確認（位置だけで対応）。設計 梓設計・大和ハウス工業。ダイワロイネットホテル 京都テラス八条PREMIER（2019年・地上9階・地下1階／31.0m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "三井住友トラスト・パナソニックファイナンス",
+    "source_url": "https://bb-building.net/city/info/2466.html",
+    "note": "未確認（位置だけで対応）。建築主 三井住友トラスト・パナソニックファイナンス。ダイワロイネットホテル 京都テラス八条PREMIER（2019年・地上9階・地下1階／31.0m）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2019
+ },
+ "relation/20184203": {
+  "name": "デュシタニ 京都",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://bb-building.net/city/info/2480.html",
+    "note": "施工 戸田建設。デュシタニ 京都（2023年・地上4階・地下2階／14.95m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "戸田建設一級建築士事務所",
+    "source_url": "https://bb-building.net/city/info/2480.html",
+    "note": "設計 戸田建設一級建築士事務所。デュシタニ 京都（2023年・地上4階・地下2階／14.95m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "安田不動産",
+    "source_url": "https://bb-building.net/city/info/2480.html",
+    "note": "建築主 安田不動産。デュシタニ 京都（2023年・地上4階・地下2階／14.95m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2023
+ },
+ "way/187657239": {
+  "name": "洛南会館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "山下組",
+    "source_url": "https://bb-building.net/city/info/3315.html",
+    "note": "施工 山下組。京都東寺洛南会館（1968年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "山下組",
+    "source_url": "https://bb-building.net/city/info/3315.html",
+    "note": "設計 山下組。京都東寺洛南会館（1968年・地上4階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1968
+ },
+ "way/266080801": {
+  "name": "積貞棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店など",
+    "source_url": "https://bb-building.net/city/info/2290.html",
+    "note": "施工 竹中工務店など。京大病院 積貞棟（2010年・8階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2010
+ },
+ "way/188463210": {
+  "name": "下京区総合庁舎",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "京都市",
+    "source_url": "https://bb-building.net/city/info/2211.html",
+    "note": "建築主 京都市。下京区総合庁舎（1979年・地上5階・地下1階）bb-building.net。照合:名前一致・22m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1979
+ },
+ "way/192384100": {
+  "name": "資生堂京都ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "松井建設",
+    "source_url": "https://bb-building.net/city/info/2213.html",
+    "note": "未確認（位置だけで対応）。施工 松井建設。資生堂京都ビル（1999年・地上8階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1999
+ },
+ "way/565465705": {
+  "name": "WAKATOビル（駿台予備学校 京都南校）",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "増田組",
+    "source_url": "https://bb-building.net/city/info/2220.html",
+    "note": "未確認（位置だけで対応）。施工 増田組。WAKATOビル（駿台予備学校 京都南校）（2010年・地上6階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "大建設計",
+    "source_url": "https://bb-building.net/city/info/2220.html",
+    "note": "未確認（位置だけで対応）。設計 大建設計。WAKATOビル（駿台予備学校 京都南校）（2010年・地上6階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "若藤",
+    "source_url": "https://bb-building.net/city/info/2220.html",
+    "note": "未確認（位置だけで対応）。建築主 若藤。WAKATOビル（駿台予備学校 京都南校）（2010年・地上6階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2010
+ },
+ "way/202640207": {
+  "name": "烏丸二条ビル",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "東洋設計事務所",
+    "source_url": "https://bb-building.net/city/info/2228.html",
+    "note": "設計 東洋設計事務所。河原町二条ビル（1991年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1991
+ },
+ "way/550639264": {
+  "name": "コスモシティ御池富小路",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://bb-building.net/city/info/2230.html",
+    "note": "施工 鹿島建設。コスモシティ御池富小路（2003年・15階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "コスモスイニシア",
+    "source_url": "https://bb-building.net/city/info/2230.html",
+    "note": "建築主 コスモスイニシア。コスモシティ御池富小路（2003年・15階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2003
+ },
+ "way/478096734": {
+  "name": "京都朝日ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2231.html",
+    "note": "未確認（位置だけで対応）。施工 竹中工務店。京都朝日ビル（1972年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2231.html",
+    "note": "未確認（位置だけで対応）。設計 竹中工務店・株式会社建築デザイン。京都朝日ビル（1972年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "建築デザイン",
+    "source_url": "https://bb-building.net/city/info/2231.html",
+    "note": "未確認（位置だけで対応）。設計 竹中工務店・株式会社建築デザイン。京都朝日ビル（1972年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "朝日ビルディング",
+    "source_url": "https://bb-building.net/city/info/2231.html",
+    "note": "未確認（位置だけで対応）。建築主 朝日ビルディング。京都朝日ビル（1972年・地上10階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1972
+ },
+ "way/268366783": {
+  "name": "御池ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/2236.html",
+    "note": "施工 大成建設。千代田生命京都御池ビル（1987年・地上9階・地下1階）bb-building.net。照合:名前一致・48m"
+   },
+   {
+    "role": "designer",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/2236.html",
+    "note": "設計 大成建設。千代田生命京都御池ビル（1987年・地上9階・地下1階）bb-building.net。照合:名前一致・48m"
+   },
+   {
+    "role": "developer",
+    "company": "千代田生命保険",
+    "source_url": "https://bb-building.net/city/info/2236.html",
+    "note": "建築主 千代田生命保険。千代田生命京都御池ビル（1987年・地上9階・地下1階）bb-building.net。照合:名前一致・48m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1987
+ },
+ "way/476325653": {
+  "name": "京都御池第一生命ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2237.html",
+    "note": "未確認（位置だけで対応）。施工 竹中工務店・鹿島建設。京都御池第一生命ビル（1984年・10階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://bb-building.net/city/info/2237.html",
+    "note": "未確認（位置だけで対応）。施工 竹中工務店・鹿島建設。京都御池第一生命ビル（1984年・10階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "松田平田設計",
+    "source_url": "https://bb-building.net/city/info/2237.html",
+    "note": "未確認（位置だけで対応）。設計 松田平田設計。京都御池第一生命ビル（1984年・10階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "第一生命保険",
+    "source_url": "https://bb-building.net/city/info/2237.html",
+    "note": "未確認（位置だけで対応）。建築主 第一生命保険。京都御池第一生命ビル（1984年・10階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1984
+ },
+ "way/205732553": {
+  "name": "日土地京都ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2240.html",
+    "note": "未確認（位置だけで対応）。施工 清水建設・日土地建設。日土地京都ビル（1999年・地上8階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "日土地建設",
+    "source_url": "https://bb-building.net/city/info/2240.html",
+    "note": "未確認（位置だけで対応）。施工 清水建設・日土地建設。日土地京都ビル（1999年・地上8階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "日本土地建物",
+    "source_url": "https://bb-building.net/city/info/2240.html",
+    "note": "未確認（位置だけで対応）。建築主 日本土地建物（現・中央日本土地建物）。日土地京都ビル（1999年・地上8階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "中央日本土地建物)",
+    "source_url": "https://bb-building.net/city/info/2240.html",
+    "note": "未確認（位置だけで対応）。建築主 日本土地建物（現・中央日本土地建物）。日土地京都ビル（1999年・地上8階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1999
+ },
+ "way/205732322": {
+  "name": "アーバネックス御池ビル西館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/2241.html",
+    "note": "施工 大林組。アーバネックス御池ビル西館（1995年・8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "安井建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/2241.html",
+    "note": "設計 安井建築設計事務所。アーバネックス御池ビル西館（1995年・8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "アーバネックス",
+    "source_url": "https://bb-building.net/city/info/2241.html",
+    "note": "建築主 アーバネックス。アーバネックス御池ビル西館（1995年・8階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1995
+ },
+ "way/205732560": {
+  "name": "井門明治安田生命ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "長谷工",
+    "source_url": "https://bb-building.net/city/info/2243.html",
+    "note": "施工 長谷工・飛鳥組・松本組。井門明治安田生命ビル（1985年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "飛鳥組",
+    "source_url": "https://bb-building.net/city/info/2243.html",
+    "note": "施工 長谷工・飛鳥組・松本組。井門明治安田生命ビル（1985年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "松本組",
+    "source_url": "https://bb-building.net/city/info/2243.html",
+    "note": "施工 長谷工・飛鳥組・松本組。井門明治安田生命ビル（1985年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "入江三宅設計事務所",
+    "source_url": "https://bb-building.net/city/info/2243.html",
+    "note": "設計 入江三宅設計事務所。井門明治安田生命ビル（1985年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "日本リクルート",
+    "source_url": "https://bb-building.net/city/info/2243.html",
+    "note": "建築主 日本リクルート（現・リクルート）。井門明治安田生命ビル（1985年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "リクルート)",
+    "source_url": "https://bb-building.net/city/info/2243.html",
+    "note": "建築主 日本リクルート（現・リクルート）。井門明治安田生命ビル（1985年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1985
+ },
+ "way/273065518": {
+  "name": "京都河原町ガーデン",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2247.html",
+    "note": "施工 竹中工務店・鴻池組。京都住友ビル（京都河原町ガーデン）（1976年・地上8階・地下3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "鴻池組",
+    "source_url": "https://bb-building.net/city/info/2247.html",
+    "note": "施工 竹中工務店・鴻池組。京都住友ビル（京都河原町ガーデン）（1976年・地上8階・地下3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2247.html",
+    "note": "設計 日建設計。京都住友ビル（京都河原町ガーデン）（1976年・地上8階・地下3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "住友不動産",
+    "source_url": "https://bb-building.net/city/info/2247.html",
+    "note": "建築主 住友不動産。京都住友ビル（京都河原町ガーデン）（1976年・地上8階・地下3階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1976
+ },
+ "way/370684002": {
+  "name": "京都銀行京都駅前ビル",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2257.html",
+    "note": "設計 日建設計。京都銀行京都駅前ビル（2003年・8階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2003
+ },
+ "way/370684023": {
+  "name": "中信駅前ビル",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "京都中央信用金庫",
+    "source_url": "https://bb-building.net/city/info/2258.html",
+    "note": "建築主 京都中央信用金庫。中信駅前ビル（1993年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1993
+ },
+ "way/370684004": {
+  "name": "ニッセイ京都駅前ビル",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "日本生命保険",
+    "source_url": "https://bb-building.net/city/info/2259.html",
+    "note": "建築主 日本生命保険。ニッセイ京都駅前ビル（1991年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1991
+ },
+ "way/205749165": {
+  "name": "大和証券京都ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://bb-building.net/city/info/2266.html",
+    "note": "施工 鹿島建設。旧・大和証券京都支店（1971年・4階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2266.html",
+    "note": "設計 日建設計。旧・大和証券京都支店（1971年・4階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "大和証券",
+    "source_url": "https://bb-building.net/city/info/2266.html",
+    "note": "建築主 大和証券。旧・大和証券京都支店（1971年・4階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1971
+ },
+ "way/587797675": {
+  "name": "太陽生命ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/2270.html",
+    "note": "施工 大林組。太陽生命京都ビル（2010年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/2270.html",
+    "note": "設計 大林組。太陽生命京都ビル（2010年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "太陽生命保険",
+    "source_url": "https://bb-building.net/city/info/2270.html",
+    "note": "建築主 太陽生命保険。太陽生命京都ビル（2010年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2010
+ },
+ "way/205748927": {
+  "name": "京都野村證券ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組JV",
+    "source_url": "https://bb-building.net/city/info/2268.html",
+    "note": "施工 大林組JV。京都野村證券ビル（1987年・地上8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "野村不動産建築部",
+    "source_url": "https://bb-building.net/city/info/2268.html",
+    "note": "設計 野村不動産建築部。京都野村證券ビル（1987年・地上8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "野村土地建物",
+    "source_url": "https://bb-building.net/city/info/2268.html",
+    "note": "建築主 野村土地建物。京都野村證券ビル（1987年・地上8階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1987
+ },
+ "way/205748723": {
+  "name": "京都フコク生命四条烏丸ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2272.html",
+    "note": "施工 清水建設。京都フコク生命四条烏丸ビル（2007年・地上8階・地下1階／34.33m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2272.html",
+    "note": "設計 清水建設。京都フコク生命四条烏丸ビル（2007年・地上8階・地下1階／34.33m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "富国生命保険相互会社",
+    "source_url": "https://bb-building.net/city/info/2272.html",
+    "note": "建築主 富国生命保険相互会社。京都フコク生命四条烏丸ビル（2007年・地上8階・地下1階／34.33m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2007
+ },
+ "way/205748825": {
+  "name": "京都証券ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2274.html",
+    "note": "施工 竹中工務店。京都証券ビル（1962年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2274.html",
+    "note": "設計 竹中工務店。京都証券ビル（1962年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "平和不動産",
+    "source_url": "https://bb-building.net/city/info/2274.html",
+    "note": "建築主 平和不動産。京都証券ビル（1962年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1962
+ },
+ "way/291541734": {
+  "name": "阿含宗関西総本部",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "阿含宗",
+    "source_url": "https://bb-building.net/city/info/2275.html",
+    "note": "建築主 阿含宗。阿含宗関西総本部（1983年・地上2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1983
+ },
+ "way/489504214": {
+  "name": "日新河原町ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2277.html",
+    "note": "施工 竹中工務店。日新河原町ビル（2007年・8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "佐藤総合計画",
+    "source_url": "https://bb-building.net/city/info/2277.html",
+    "note": "設計 佐藤総合計画。日新河原町ビル（2007年・8階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2007
+ },
+ "way/205749237": {
+  "name": "K.I.四条ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2281.html",
+    "note": "施工 竹中工務店・住友建設。K.I.四条ビル（1993年・地上8階・地下2階／31m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "住友建設",
+    "source_url": "https://bb-building.net/city/info/2281.html",
+    "note": "施工 竹中工務店・住友建設。K.I.四条ビル（1993年・地上8階・地下2階／31m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "三信建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/2281.html",
+    "note": "設計 三信建築設計事務所・日建設計。K.I.四条ビル（1993年・地上8階・地下2階／31m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2281.html",
+    "note": "設計 三信建築設計事務所・日建設計。K.I.四条ビル（1993年・地上8階・地下2階／31m）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "ケイアイ興産",
+    "source_url": "https://bb-building.net/city/info/2281.html",
+    "note": "建築主 ケイアイ興産株式会社。K.I.四条ビル（1993年・地上8階・地下2階／31m）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1993
+ },
+ "way/205732369": {
+  "name": "烏丸中央ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://bb-building.net/city/info/2282.html",
+    "note": "未確認（位置だけで対応）。施工 大林組・石黒建設。烏丸中央ビル（1993年・地上9階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "石黒建設",
+    "source_url": "https://bb-building.net/city/info/2282.html",
+    "note": "未確認（位置だけで対応）。施工 大林組・石黒建設。烏丸中央ビル（1993年・地上9階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "北銀不動産サービス",
+    "source_url": "https://bb-building.net/city/info/2282.html",
+    "note": "未確認（位置だけで対応）。建築主 北銀不動産サービス。烏丸中央ビル（1993年・地上9階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1993
+ },
+ "way/205749278": {
+  "name": "京都フコク生命四条柳馬場ビル",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "富国生命保険",
+    "source_url": "https://bb-building.net/city/info/2283.html",
+    "note": "建築主 富国生命保険。京都フコク生命四条柳馬場ビル（2002年・地上10階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2002
+ },
+ "way/205749104": {
+  "name": "三光ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2288.html",
+    "note": "施工 清水建設。三光ビル（2005年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2288.html",
+    "note": "設計 日建設計。三光ビル（2005年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "三光",
+    "source_url": "https://bb-building.net/city/info/2288.html",
+    "note": "建築主 三光有限会社。三光ビル（2005年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2005
+ },
+ "way/205732486": {
+  "name": "Cocon Karasuma",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "勝呂組",
+    "source_url": "https://bb-building.net/city/info/2289.html",
+    "note": "施工 勝呂組。COCON KARASUMA（古今烏丸）（1938年・8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "長谷部竹腰建築事務所",
+    "source_url": "https://bb-building.net/city/info/2289.html",
+    "note": "設計 長谷部竹腰建築事務所。COCON KARASUMA（古今烏丸）（1938年・8階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "丸紅商店",
+    "source_url": "https://bb-building.net/city/info/2289.html",
+    "note": "建築主 丸紅商店。COCON KARASUMA（古今烏丸）（1938年・8階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1938
+ },
+ "way/205732396": {
+  "name": "KDX烏丸ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2292.html",
+    "note": "施工 竹中工務店。KDX烏丸ビル（1982年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "松田平田坂本設計事務所",
+    "source_url": "https://bb-building.net/city/info/2292.html",
+    "note": "設計 松田平田坂本設計事務所。KDX烏丸ビル（1982年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1982
+ },
+ "way/550021939": {
+  "name": "大同生命京都ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "銭高組",
+    "source_url": "https://bb-building.net/city/info/2293.html",
+    "note": "施工 銭高組・清水建設・大末建設。大同生命京都ビル（1991年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2293.html",
+    "note": "施工 銭高組・清水建設・大末建設。大同生命京都ビル（1991年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大末建設",
+    "source_url": "https://bb-building.net/city/info/2293.html",
+    "note": "施工 銭高組・清水建設・大末建設。大同生命京都ビル（1991年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "指宿真智雄建築デザイン研究所",
+    "source_url": "https://bb-building.net/city/info/2293.html",
+    "note": "設計 指宿真智雄建築デザイン研究所。大同生命京都ビル（1991年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "大同生命保険",
+    "source_url": "https://bb-building.net/city/info/2293.html",
+    "note": "建築主 大同生命保険。大同生命京都ビル（1991年・地上10階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1991
+ },
+ "way/205732321": {
+  "name": "ONEST京都烏丸スクエア",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2295.html",
+    "note": "施工 竹中工務店。ONEST京都烏丸スクエア（旧カラスマプラザ21）（1986年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "一粒社ヴォーリズ建築事務所",
+    "source_url": "https://bb-building.net/city/info/2295.html",
+    "note": "設計 一粒社ヴォーリズ建築事務所。ONEST京都烏丸スクエア（旧カラスマプラザ21）（1986年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "野村",
+    "source_url": "https://bb-building.net/city/info/2295.html",
+    "note": "建築主 野村株式会社。ONEST京都烏丸スクエア（旧カラスマプラザ21）（1986年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1986
+ },
+ "way/171687208": {
+  "name": "京都ケイズビル",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "キング商事",
+    "source_url": "https://bb-building.net/city/info/2300.html",
+    "note": "建築主 キング商事（現・キング）。京都K'sビル（京都ケイズビル）（1972年・地上5階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "キング)",
+    "source_url": "https://bb-building.net/city/info/2300.html",
+    "note": "建築主 キング商事（現・キング）。京都K'sビル（京都ケイズビル）（1972年・地上5階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1972
+ },
+ "way/279961174": {
+  "name": "京都水族館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/2303.html",
+    "note": "施工 大成建設。京都水族館（2012年・3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "東洋設計事務所",
+    "source_url": "https://bb-building.net/city/info/2303.html",
+    "note": "設計 東洋設計事務所・大成建設。京都水族館（2012年・3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/2303.html",
+    "note": "設計 東洋設計事務所・大成建設。京都水族館（2012年・3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "オリックス不動産",
+    "source_url": "https://bb-building.net/city/info/2303.html",
+    "note": "建築主 オリックス不動産。京都水族館（2012年・3階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2012
+ },
+ "way/613575095": {
+  "name": "ニトリ京都西院店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "東急建設",
+    "source_url": "https://bb-building.net/city/info/2304.html",
+    "note": "未確認（位置だけで対応）。施工 東急建設。ニトリ京都西院店（2012年・地上4階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "T&N北海道設計事務所",
+    "source_url": "https://bb-building.net/city/info/2304.html",
+    "note": "未確認（位置だけで対応）。設計 T＆N北海道設計事務所。ニトリ京都西院店（2012年・地上4階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "ニトリ",
+    "source_url": "https://bb-building.net/city/info/2304.html",
+    "note": "未確認（位置だけで対応）。建築主 ニトリ。ニトリ京都西院店（2012年・地上4階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2012
+ },
+ "way/205732371": {
+  "name": "三井住友海上京都ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2306.html",
+    "note": "施工 竹中工務店・住友建設。三井住友海上京都ビル（1981年・地上8階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "住友建設",
+    "source_url": "https://bb-building.net/city/info/2306.html",
+    "note": "施工 竹中工務店・住友建設。三井住友海上京都ビル（1981年・地上8階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2306.html",
+    "note": "設計 日建設計。三井住友海上京都ビル（1981年・地上8階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "住友海上火災保険",
+    "source_url": "https://bb-building.net/city/info/2306.html",
+    "note": "建築主 住友海上火災保険。三井住友海上京都ビル（1981年・地上8階・地下2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1981
+ },
+ "relation/2131193": {
+  "name": "京都テルサ",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "京都府",
+    "source_url": "https://bb-building.net/city/info/2315.html",
+    "note": "建築主 京都府。京都テルサ（京都府民総合交流プラザ）西館（1996年・5階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/2316.html",
+    "note": "設計 日建設計。京都テルサ（京都府民総合交流プラザ）東館（1995年・地上5階・地下2階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "京都府",
+    "source_url": "https://bb-building.net/city/info/2316.html",
+    "note": "建築主 京都府。京都テルサ（京都府民総合交流プラザ）東館（1995年・地上5階・地下2階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": []
+ },
+ "way/484397717": {
+  "name": "京都BAL",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2322.html",
+    "note": "施工 清水建設。京都BAL（2015年・6階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2322.html",
+    "note": "設計 清水建設。京都BAL（2015年・6階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "中澤",
+    "source_url": "https://bb-building.net/city/info/2322.html",
+    "note": "建築主 中澤。京都BAL（2015年・6階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2015
+ },
+ "way/205748950": {
+  "name": "ホテルグランバッハ京都",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://bb-building.net/city/info/2323.html",
+    "note": "未確認（位置だけで対応）。施工 熊谷組。ホテルグランバッハ京都（2014年・10階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "東洋設計事務所",
+    "source_url": "https://bb-building.net/city/info/2323.html",
+    "note": "未確認（位置だけで対応）。設計 東洋設計事務所。ホテルグランバッハ京都（2014年・10階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "MID都市開発",
+    "source_url": "https://bb-building.net/city/info/2323.html",
+    "note": "未確認（位置だけで対応）。建築主 MID都市開発。ホテルグランバッハ京都（2014年・10階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2014
+ },
+ "way/1550349268": {
+  "name": "iPS細胞研究所 第2研究棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "錢高組",
+    "source_url": "https://bb-building.net/city/info/2326.html",
+    "note": "施工 錢高組。京都大学iPS細胞研究所 第2研究棟（2015年・5階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "京都大学施設整備課",
+    "source_url": "https://bb-building.net/city/info/2326.html",
+    "note": "設計 京都大学施設整備課。京都大学iPS細胞研究所 第2研究棟（2015年・5階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "京都大学",
+    "source_url": "https://bb-building.net/city/info/2326.html",
+    "note": "建築主 京都大学。京都大学iPS細胞研究所 第2研究棟（2015年・5階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2015
+ },
+ "way/479874179": {
+  "name": "iPS細胞研究所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "京都大学環境施設部",
+    "source_url": "https://bb-building.net/city/info/2327.html",
+    "note": "施工 京都大学環境施設部。京都大学iPS細胞研究所 第1研究棟（2010年・5階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "大木建設",
+    "source_url": "https://bb-building.net/city/info/2327.html",
+    "note": "設計 大木建設。京都大学iPS細胞研究所 第1研究棟（2010年・5階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "京都大学",
+    "source_url": "https://bb-building.net/city/info/2327.html",
+    "note": "建築主 京都大学。京都大学iPS細胞研究所 第1研究棟（2010年・5階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2010
+ },
+ "way/160731912": {
+  "name": "ワコール 新京都ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "飛鳥建設",
+    "source_url": "https://bb-building.net/city/info/2331.html",
+    "note": "施工 飛鳥建設。ワコール新京都ビル（2016年・7階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "飛鳥建設",
+    "source_url": "https://bb-building.net/city/info/2331.html",
+    "note": "設計 飛鳥建設。ワコール新京都ビル（2016年・7階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "ワコールホールディングス",
+    "source_url": "https://bb-building.net/city/info/2331.html",
+    "note": "建築主 ワコールホールディングス。ワコール新京都ビル（2016年・7階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2016
+ },
+ "relation/15752395": {
+  "name": "京都鉄道博物館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/2335.html",
+    "note": "施工 大成建設。京都鉄道博物館（2016年・3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/2335.html",
+    "note": "設計 大成建設。京都鉄道博物館（2016年・3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "西日本旅客鉄道",
+    "source_url": "https://bb-building.net/city/info/2335.html",
+    "note": "建築主 西日本旅客鉄道。京都鉄道博物館（2016年・3階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2016
+ },
+ "way/205748780": {
+  "name": "京都ゼロゲート",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "平成ビルディング",
+    "source_url": "https://bb-building.net/city/info/2340.html",
+    "note": "建築主 平成ビルディング、ヒューリック。京都ゼロゲート（2017年・7階（地下2階））bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "ヒューリック",
+    "source_url": "https://bb-building.net/city/info/2340.html",
+    "note": "建築主 平成ビルディング、ヒューリック。京都ゼロゲート（2017年・7階（地下2階））bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2017
+ },
+ "way/220729943": {
+  "name": "ザ・パークハウス 京都鴨川御所東",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://bb-building.net/city/info/2342.html",
+    "note": "施工 熊谷組。ザ・パークハウス 京都鴨川御所東（2017年・5階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "三菱地所設計",
+    "source_url": "https://bb-building.net/city/info/2342.html",
+    "note": "設計 三菱地所設計。ザ・パークハウス 京都鴨川御所東（2017年・5階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "三菱地所レジデンス",
+    "source_url": "https://bb-building.net/city/info/2342.html",
+    "note": "建築主 三菱地所レジデンス。ザ・パークハウス 京都鴨川御所東（2017年・5階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2017
+ },
+ "way/565486545": {
+  "name": "リーガグラン京都・京都JAビル",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "東畑建築事務所",
+    "source_url": "https://bb-building.net/city/info/2352.html",
+    "note": "設計 東畑建築事務所。京都JA会館（1967年・6階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1967
+ },
+ "way/370684016": {
+  "name": "若林仏具製作所京都本店ビル",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "若林仏具製作所",
+    "source_url": "https://bb-building.net/city/info/2387.html",
+    "note": "未確認（位置だけで対応）。建築主 若林仏具製作所。若林仏具製作所京都本店ビル（・7階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/99130350": {
+  "name": "同朋会館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "東海興業",
+    "source_url": "https://bb-building.net/city/info/2388.html",
+    "note": "施工 東海興業。東本願寺同朋会館（1959年・地上3階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "建築研究協会",
+    "source_url": "https://bb-building.net/city/info/2388.html",
+    "note": "設計 財団法人建築研究協会。東本願寺同朋会館（1959年・地上3階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1959
+ },
+ "way/205749264": {
+  "name": "日土地京都四条ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2397.html",
+    "note": "施工 清水建設・坂田建設・日土地建設。日土地京都四条通ビル（2004年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "坂田建設",
+    "source_url": "https://bb-building.net/city/info/2397.html",
+    "note": "施工 清水建設・坂田建設・日土地建設。日土地京都四条通ビル（2004年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "日土地建設",
+    "source_url": "https://bb-building.net/city/info/2397.html",
+    "note": "施工 清水建設・坂田建設・日土地建設。日土地京都四条通ビル（2004年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/2397.html",
+    "note": "設計 清水建設（設計・監理）。日土地京都四条通ビル（2004年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "監理)",
+    "source_url": "https://bb-building.net/city/info/2397.html",
+    "note": "設計 清水建設（設計・監理）。日土地京都四条通ビル（2004年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "日本土地建物",
+    "source_url": "https://bb-building.net/city/info/2397.html",
+    "note": "建築主 日本土地建物（現・中央日本土地建物）。日土地京都四条通ビル（2004年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "中央日本土地建物)",
+    "source_url": "https://bb-building.net/city/info/2397.html",
+    "note": "建築主 日本土地建物（現・中央日本土地建物）。日土地京都四条通ビル（2004年・地上8階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2399.html",
+    "note": "施工 竹中工務店。源吉兆庵京都四条ビル（2025年・地上8階・地下1階）bb-building.net。照合:名前一致・64m"
+   },
+   {
+    "role": "designer",
+    "company": "大建設計",
+    "source_url": "https://bb-building.net/city/info/2399.html",
+    "note": "設計 大建設計。源吉兆庵京都四条ビル（2025年・地上8階・地下1階）bb-building.net。照合:名前一致・64m"
+   },
+   {
+    "role": "developer",
+    "company": "源吉兆庵ホールディングス",
+    "source_url": "https://bb-building.net/city/info/2399.html",
+    "note": "建築主 源吉兆庵ホールディングス。源吉兆庵京都四条ビル（2025年・地上8階・地下1階）bb-building.net。照合:名前一致・64m"
+   }
+  ],
+  "unknown": []
+ },
+ "way/205749103": {
+  "name": "福寿園京都館（京都本店）",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2454.html",
+    "note": "未確認（位置だけで対応）。施工 竹中工務店。福寿園京都館（京都本店）（2008年・地上9階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2454.html",
+    "note": "未確認（位置だけで対応）。設計 竹中工務店。福寿園京都館（京都本店）（2008年・地上9階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2008
+ },
+ "way/1238634416": {
+  "name": "宗務所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "佐藤工業",
+    "source_url": "https://bb-building.net/city/info/2476.html",
+    "note": "施工 佐藤工業。東本願寺会館（真宗大谷派宗務所）（1973年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "日新建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/2476.html",
+    "note": "設計 日新建築設計事務所。東本願寺会館（真宗大谷派宗務所）（1973年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1973
+ },
+ "way/372432924": {
+  "name": "宇佐美松鶴堂ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "藤木工務店",
+    "source_url": "https://bb-building.net/city/info/2490.html",
+    "note": "未確認（位置だけで対応）。施工 藤木工務店。宇佐美松鶴堂ビル（1987年・4階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "designer",
+    "company": "モチケンコーポレーション",
+    "source_url": "https://bb-building.net/city/info/2490.html",
+    "note": "未確認（位置だけで対応）。設計 モチケンコーポレーション。宇佐美松鶴堂ビル（1987年・4階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "宇佐美松鶴堂",
+    "source_url": "https://bb-building.net/city/info/2490.html",
+    "note": "未確認（位置だけで対応）。建築主 宇佐美松鶴堂。宇佐美松鶴堂ビル（1987年・4階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1987
+ },
+ "way/490262695": {
+  "name": "サントリーワールドリサーチセンター",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2328.html",
+    "note": "施工 竹中工務店。サントリーワールドリサーチセンター（2015年・4階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2328.html",
+    "note": "設計 竹中工務店。サントリーワールドリサーチセンター（2015年・4階）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "サントリーホールディングス",
+    "source_url": "https://bb-building.net/city/info/2328.html",
+    "note": "建築主 サントリーホールディングス。サントリーワールドリサーチセンター（2015年・4階）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2015
+ },
+ "way/1124853027": {
+  "name": "国立国会図書館 関西館 書庫棟",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "日本設計",
+    "source_url": "https://bb-building.net/city/info/2333.html",
+    "note": "設計 日本設計。国立国会図書館関西館増築棟（書庫棟）（・6階）bb-building.net。照合:名前一致・108m"
+   }
+  ],
+  "unknown": []
+ },
+ "way/490262679": {
+  "name": "大幸薬品京都工場",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/2334.html",
+    "note": "施工 大成建設。大幸薬品京都工場（2017年）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "designer",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/2334.html",
+    "note": "設計 大成建設。大幸薬品京都工場（2017年）bb-building.net。照合:名前一致・0m"
+   },
+   {
+    "role": "developer",
+    "company": "大幸薬品",
+    "source_url": "https://bb-building.net/city/info/2334.html",
+    "note": "建築主 大幸薬品。大幸薬品京都工場（2017年）bb-building.net。照合:名前一致・0m"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2017
+ }
+}
