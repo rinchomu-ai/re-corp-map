@@ -41,3 +41,15 @@ describe("計画中の建物のカード文", () => {
     expect(t).toContain("約385m（予定）");
   });
 });
+
+import { plannedSearchPlaces } from "../src/domain/planned";
+import { normalizeText } from "../src/domain/search";
+describe("計画中の建物の検索", () => {
+  it("名前で引け、（予定）付きで返る", () => {
+    const fc = plannedFeatureCollection([b({ name: "東京トーチタワー", completion: "2028年度" })]);
+    const hit = plannedSearchPlaces(fc, normalizeText, "トーチ");
+    expect(hit[0].name).toBe("（予定）東京トーチタワー");
+    expect(hit[0].completion).toBe("2028年度（予定）");
+    expect(plannedSearchPlaces(fc, normalizeText, "ほげ").length).toBe(0);
+  });
+});

@@ -1,5 +1,6 @@
 import { useEffect, useId, useMemo, useRef, useState } from "react";
-import { search, type CandidateLite, type Place } from "../domain/search";
+import { normalizeText, search, type CandidateLite, type Place } from "../domain/search";
+import { plannedSearchPlaces } from "../domain/planned";
 import type { Building, Company } from "../domain/types";
 
 interface Props {
@@ -108,7 +109,17 @@ export function SearchBox(p: Props) {
       }),
     [q, p.buildings, p.companies, p.candidates, p.companyCounts],
   );
-  const total = r.buildings.length + r.candidates.length + r.companies.length + r.places.length;
+  // 計画中・工事中の建物（public/data/planned.json）。検索に「（予定）」付きで出す
+  const [plannedFc, setPlannedFc] = useState<Parameters<typeof plannedSearchPlaces>[0] | null>(null);
+  useEffect(() => {
+    if (!open || plannedFc) return;
+    fetch(`${import.meta.env.BASE_URL}data/planned.json`)
+      .then((x) => (x.ok ? x.json() : null))
+      .then((j) => j && setPlannedFc(j))
+      .catch(() => {});
+  }, [open, plannedFc]);
+  const plannedHits = useMemo(() => (plannedFc ? plannedSearchPlaces(plannedFc, normalizeText, q) : []), [plannedFc, q]);
+  const total = r.buildings.length + r.candidates.length + r.companies.length + r.places.length + plannedHits.length;
   const close = () => {
     setOpen(false);
     setGsi(null);
@@ -162,6 +173,10 @@ export function SearchBox(p: Props) {
           {r.places.length > 0 && <Group title="場所" />}
           {r.places.map((pl) => (
             <Item key={pl.id} title={pl.name} sub="地図を移動" onClick={() => (p.onPlace(pl), remember({ kind: "place", place: pl, title: pl.name, sub: "場所" }), close())} />
+          ))}
+          {plannedHits.length > 0 && <Group title="計画中・工事中" />}
+          {plannedHits.map((pl) => (
+            <Item key={pl.id} title={pl.name} sub={`計画中・工事中　竣工 ${pl.completion}`} onClick={() => (p.onPlace(pl), close())} />
           ))}
           {r.buildings.length > 0 && <Group title="建物" />}
           {r.buildings.map(({ building: b, matchedOn }) => (

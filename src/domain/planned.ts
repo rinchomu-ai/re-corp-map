@@ -73,3 +73,17 @@ export function plannedNotice(p: { name?: unknown; completion?: unknown; levels?
   if (s(p.note)) parts.push(s(p.note));
   return parts.join("\n");
 }
+
+/** 検索用：計画中の建物を「場所」として返す（押すとその建物へ地図が飛ぶ）。名前は「（予定）」付き */
+export function plannedSearchPlaces(fc: { features: { properties: { id: string; name: string; completion: string }; geometry: { coordinates: number[][][] } }[] }, normalize: (s: string) => string, query: string) {
+  const q = normalize(query.trim());
+  if (!q) return [];
+  return fc.features
+    .filter((f) => normalize(f.properties.name).includes(q) || normalize("予定計画中工事中").includes(q))
+    .map((f) => {
+      const ring = f.geometry.coordinates[0];
+      const lng = ring.reduce((a, c) => a + c[0], 0) / ring.length;
+      const lat = ring.reduce((a, c) => a + c[1], 0) / ring.length;
+      return { id: f.properties.id, name: f.properties.name, aliases: [] as string[], lng, lat, zoom: 16.5, completion: f.properties.completion };
+    });
+}
