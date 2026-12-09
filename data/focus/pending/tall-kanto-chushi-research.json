@@ -380,5 +380,220 @@
   "unknown": [
    "owner"
   ]
+ },
+ "way/285378715": {
+  "name": "NTTドコモさいたまビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "http://www.tatemonokiroku.com/2017/04/ntt.html",
+    "note": "鹿島・ハザマ・前田・安藤・奥村組・ナカノコーポレーションJV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "ハザマ",
+    "source_url": "http://www.tatemonokiroku.com/2017/04/ntt.html",
+    "note": "同JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "前田建設工業",
+    "source_url": "http://www.tatemonokiroku.com/2017/04/ntt.html",
+    "note": "同JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "安藤建設",
+    "source_url": "http://www.tatemonokiroku.com/2017/04/ntt.html",
+    "note": "同JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "奥村組",
+    "source_url": "http://www.tatemonokiroku.com/2017/04/ntt.html",
+    "note": "同JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "ナカノコーポレーション",
+    "source_url": "http://www.tatemonokiroku.com/2017/04/ntt.html",
+    "note": "同JV"
+   },
+   {
+    "role": "designer",
+    "company": "NTTファシリティーズ",
+    "source_url": "http://www.eonet.ne.jp/~building-pc/saitama/saitamantt.htm"
+   },
+   {
+    "role": "developer",
+    "company": "NTTドコモ",
+    "source_url": "http://www.eonet.ne.jp/~building-pc/saitama/saitamantt.htm",
+    "note": "建築主"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/129619925": {
+  "name": "ソリッドスクエア（西館）",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/kawasaki/birukawasaki7.htm",
+    "note": "鹿島・清水と3社JVとする資料もあり"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%AA%E3%83%83%E3%83%89%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2"
+   },
+   {
+    "role": "developer",
+    "company": "明治製菓",
+    "source_url": "https://www.ugtk.co.jp/projects/kawasaki-solid-square/",
+    "note": "第一生命と"
+   },
+   {
+    "role": "developer",
+    "company": "第一生命保険",
+    "source_url": "https://www.ugtk.co.jp/projects/kawasaki-solid-square/",
+    "note": "明治製菓と"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/123458551": {
+  "name": "ルネッサンスシティ（川崎）",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "「ルネッサンスシティ武蔵小杉 施工 事業主」で検索1回、該当なし（名称は川崎駅周辺の可能性。2026-12-10）"
+ },
+ "relation/2736237": {
+  "name": "S4タワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "錢高組",
+    "source_url": "https://skyskysky.net/building-japan/11saitama/01/014.html"
+   },
+   {
+    "role": "designer",
+    "company": "山下設計",
+    "source_url": "https://skyskysky.net/building-japan/11saitama/01/014.html"
+   },
+   {
+    "role": "designer",
+    "company": "アイテック計画",
+    "source_url": "https://skyskysky.net/building-japan/11saitama/01/014.html"
+   },
+   {
+    "role": "developer",
+    "company": "後原中央東地区市街地再開発組合",
+    "source_url": "https://skyskysky.net/building-japan/11saitama/01/014.html",
+    "note": "建築主"
+   },
+   {
+    "role": "developer",
+    "company": "コスモスイニシア",
+    "source_url": "https://skyskysky.net/building-japan/11saitama/01/014.html",
+    "note": "売主"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/913875858": {
+  "name": "ヒルトン・ガーデン・イン横浜みなとみらい",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://skyskysky.net/construction/201762.html",
+    "note": "新築時（ホテルビスタプレミオ横浜）"
+   },
+   {
+    "role": "designer",
+    "company": "久米設計",
+    "source_url": "https://skyskysky.net/construction/201762.html"
+   },
+   {
+    "role": "owner",
+    "company": "三菱HCキャピタルリアルティ",
+    "source_url": "https://skyskysky.net/construction/201762.html",
+    "note": "施主（リブランド時）"
+   }
+  ],
+  "unknown": [
+   "developer"
+  ]
+ },
+ "relation/3766943": {
+  "name": "びゅうサイトタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000034159/",
+    "note": "熊谷組・戸田建設JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000034159/",
+    "note": "同JV"
+   },
+   {
+    "role": "developer",
+    "company": "東日本旅客鉄道",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000034159/",
+    "note": "分譲（三菱商事と）"
+   },
+   {
+    "role": "developer",
+    "company": "三菱商事",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000034159/",
+    "note": "分譲（JR東日本と）"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ },
+ "way/57932446": {
+  "name": "パシフィコ横浜 会議センター",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://www.obayashi.co.jp/works/detail/work_2556.html",
+    "note": "建物の特定は確度中（会議センター棟・ホテル棟の可能性）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "http://www.tanikenchiku.com/202.htm",
+    "note": "1991年の建設。戸田・飛島・大日本土木ほか共同企業体（確度中）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "飛島建設",
+    "source_url": "http://www.tanikenchiku.com/202.htm",
+    "note": "同JV"
+   }
+  ],
+  "unknown": [
+   "developer",
+   "owner"
+  ]
  }
 }
