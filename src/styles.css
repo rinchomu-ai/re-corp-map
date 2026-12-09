@@ -2054,3 +2054,4 @@ a.iconbtn {
 .name-inline { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0; }
 .name-inline input { flex: 1 1 140px; min-width: 0; }
 .name-inline__open { margin: 4px 0; }
+.map-link { margin-left: 6px; white-space: nowrap; }

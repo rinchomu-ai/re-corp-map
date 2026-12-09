@@ -12,12 +12,25 @@ export function AddressText({ lng, lat }: { lng: number; lat: number }) {
       alive = false;
     };
   }, [key, lng, lat]);
-  if (!REVERSE_GEOCODER_ENABLED) return <>不明</>;
+  const link = <> <MapLink lng={lng} lat={lat} /></>;
+  if (!REVERSE_GEOCODER_ENABLED) return <>不明{link}</>;
   if (!state || state.key !== key) return <span className="muted">住所を取得中…</span>;
-  if (!state.text) return <>不明</>;
+  if (!state.text) return <>不明{link}</>;
   return (
     <>
-      {state.text}付近<span className="muted">（目安・国土地理院）</span>
+      {state.text}付近<span className="muted">（目安・国土地理院）</span>{link}
     </>
+  );
+}
+
+/** Googleマップでその建物の位置を開く短いリンク（所在地の横に出す） */
+export function mapUrl(lng: number, lat: number): string {
+  return `https://www.google.com/maps/search/?api=1&query=${lat.toFixed(6)},${lng.toFixed(6)}`;
+}
+export function MapLink({ lng, lat }: { lng: number; lat: number }) {
+  return (
+    <a className="map-link small" href={mapUrl(lng, lat)} target="_blank" rel="noreferrer noopener">
+      Googleマップ
+    </a>
   );
 }
