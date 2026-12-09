@@ -62751,7 +62751,7 @@
    "memo": "位置と階数が近い物件「アルシオン文京小石川」（東京都文京区小石川１丁目８－６、12階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 岡部マイカ工業所・施工 前田建設工業、https://t23m-navi.jp/indexes/d/8890）と対応する可能性（推定・距離3m）。名前で確認できないため未登録"
   },
   "way/995756239": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "文京ガーデン ザ ウエスト",
    "relations": [
@@ -62826,6 +62826,12 @@
      "company": "税経ビル",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02457keikakusyo.pdf",
      "note": "未確認（名前の一部一致・指摘で直します）。東京都 地球温暖化対策計画書（2025年度）・事業所「文京ガーデン ゲートタワー・文京ガーデン センターテラス・」（東京都文京区小石川一丁目1番1号他）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）・資料上の名称「税経ビル株式会社」"
+    },
+    {
+     "role": "developer",
+     "company": "春日・後楽園駅前地区市街地再開発組合",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0187184/",
+     "note": "未確認（分譲主体）"
     }
    ]
   },
@@ -804335,6 +804341,25 @@
     }
    ],
    "completed_year": 1992
+  },
+  "way/569827330": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "Brillia本郷弓町",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0122220/",
+     "note": "未確認（分譲会社）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "川口土木建築工業",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0122220/",
+     "note": "未確認"
+    }
+   ]
   }
  }
 }
