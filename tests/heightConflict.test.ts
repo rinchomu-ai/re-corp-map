@@ -10,7 +10,11 @@ describe("階数と高さの矛盾（2026-12-09）", () => {
     expect(classifyConflict(S({ plateau: 4, osmLevels: 9, textLevels: 9 }))).toMatchObject({ kind: "plateau_low", autoFix: true });
   });
   it("階数が1つの出どころだけなら管理者が決める", () => {
-    expect(classifyConflict(S({ plateau: 4, osmLevels: 9 }))).toMatchObject({ kind: "plateau_low", autoFix: false });
+    expect(classifyConflict(S({ plateau: 15, osmLevels: 9 }))).toMatchObject({ kind: "plateau_low", autoFix: false });
+  });
+  it("階数が1つでも、1階あたり1.5m未満なら自動で直す", () => {
+    expect(classifyConflict(S({ plateau: 4.7, osmLevels: 43 }))?.autoFix).toBe(true);
+    expect(classifyConflict(S({ plateau: 4.7, osmHeight: 5, osmLevels: 43 }))?.autoFix).toBe(false);
   });
   it("OSM の高さが階数と合っていれば自動で直す", () => {
     expect(classifyConflict(S({ plateau: 4, osmHeight: 30, osmLevels: 9 }))?.autoFix).toBe(true);

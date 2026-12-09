@@ -12,6 +12,8 @@ export interface HeightSources {
 }
 export const MIN_PER_FLOOR = 2.2;
 export const MAX_PER_FLOOR = 6;
+/** 階数の出どころが1つでも自動で直す、1階あたりの高さの上限（m） */
+export const SINGLE_SOURCE_RATIO = 1.5;
 export type ConflictKind = "plateau_low" | "plateau_high" | "osm_low" | "osm_high" | "text_low" | "text_high";
 export interface Conflict {
   kind: ConflictKind;
@@ -54,7 +56,10 @@ export function classifyConflict(s: HeightSources): Conflict | null {
         lv.forEach((l) => counts.set(l.n, (counts.get(l.n) ?? 0) + 1));
         const agreed = [...counts.entries()].some(([n, c]) => c >= 2 && lowFor(h, n));
         const osmOk = !!s.osmHeight && lv.some((l) => l.n >= 3) && !lv.some((l) => lowFor(s.osmHeight!, l.n) || highFor(s.osmHeight!, l.n)) && s.osmHeight > h;
-        autoFix = agreed || osmOk;
+        // 階数の出どころが1つでも、1階あたり1.5 m 未満（43階で4.7 m など）は実測が一部の棟だけを測ったと見なす（2026-12-09 ユーザー指示「名前なしも直して」）。
+        // ただし実測を外したあとに使われる OSM の高さ・資料の高さが、階数と合っていること
+        const restOk = [s.osmHeight, s.textHeight].every((x) => !x || !lv.some((l) => lowFor(x, l.n) || highFor(x, l.n)));
+        autoFix = agreed || osmOk || (ratio < SINGLE_SOURCE_RATIO && restOk);
       }
       return { kind: `${k}_${dir}` as ConflictKind, ratio, reason, autoFix };
     }
