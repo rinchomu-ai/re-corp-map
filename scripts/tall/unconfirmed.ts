@@ -14,6 +14,9 @@ export interface Unconfirmed {
   lat: number;
   basis: string;
   sources: string[];
+  /** 名前を1つにしぼれなかった建物の候補（管理ページで選ぶ）と、どこの建物かの説明 */
+  candidates?: { name: string; note?: string }[];
+  where?: string;
 }
 
 export function buildUnconfirmed(root: string): Unconfirmed[] {
@@ -25,6 +28,12 @@ export function buildUnconfirmed(root: string): Unconfirmed[] {
     const b = tn.buildings[cid];
     if (r.confidence !== "medium" || !b) continue;
     out.push({ cid, name: r.name, lng: b.lng, lat: b.lat, basis: r.basis ?? "", sources: (r.sources ?? []).filter((u) => /^https?:\/\//.test(u)) });
+  }
+  // 名前を1つにしぼれなかった建物（data/curated/tall-name-candidates.json：cid → { lng, lat, where, candidates, sources }）
+  const cands = rd<Record<string, { lng: number; lat: number; where: string; candidates: { name: string; note?: string }[]; sources?: string[] }>>("data/curated/tall-name-candidates.json", {});
+  for (const [cid, c] of Object.entries(cands)) {
+    if (cur.buildings[cid]) continue;
+    out.push({ cid, name: "（候補から選ぶ）", lng: c.lng, lat: c.lat, basis: "", sources: (c.sources ?? []).filter((u) => /^https?:\/\//.test(u)), candidates: c.candidates, where: c.where });
   }
   return out;
 }

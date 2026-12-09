@@ -15,6 +15,8 @@ export interface UnconfirmedName {
   lat: number;
   basis: string;
   sources: string[];
+  candidates?: { name: string; note?: string }[];
+  where?: string;
 }
 
 async function api(path: string, init: RequestInit = {}) {
@@ -49,6 +51,15 @@ function NameCard({ u, onDone }: { u: UnconfirmedName; onDone: (c: Check) => voi
     if (!r.ok) return setErr(r.data?.error ?? "送れませんでした");
     onDone({ building_key: u.cid, role: "name", company: u.name, source: "tall-research", estimated: true, verdict, fixed_to: verdict === "fixed" ? to.trim() : null });
   };
+  const sendTo = async (name: string) => {
+    setBusy(true);
+    setErr(null);
+    const body = { building_key: u.cid, role: "name", company: u.name, source: "tall-research", estimated: true, verdict: "fixed", fix: { company: name } };
+    const r = await api("/api/admin-checks", { method: "POST", body: JSON.stringify(body) });
+    setBusy(false);
+    if (!r.ok) return setErr(r.data?.error ?? "送れませんでした");
+    onDone({ building_key: u.cid, role: "name", company: u.name, source: "tall-research", estimated: true, verdict: "fixed", fixed_to: name });
+  };
   return (
     // 地図のカード（.card は画面の下に重ねて出す）ではなく、ほかの管理タブと同じ縦に並ぶ枠にする（2026-12-06：1件ずつしか見えなかった）
     <article className="admin__report">
@@ -58,6 +69,23 @@ function NameCard({ u, onDone }: { u: UnconfirmedName; onDone: (c: Check) => voi
           地図で見る
         </a>
       </p>
+      {u.where && <p className="small">場所：{u.where}</p>}
+      {u.candidates && (
+        <div>
+          <p className="muted small">候補（地図の建物を見て、合うものを選んでください。どれも違えば「決められない」）</p>
+          {u.candidates.map((c) => (
+            <p key={c.name} className="small">
+              <button className="btn btn--primary" disabled={busy} onClick={() => sendTo(c.name)}>
+                {c.name}
+              </button>{" "}
+              <span className="muted">{c.note}</span>
+            </p>
+          ))}
+          <button className="btn" disabled={busy} onClick={() => send("wrong")}>
+            決められない
+          </button>
+        </div>
+      )}
       {u.basis && <p className="muted small">根拠：{u.basis}</p>}
       {u.sources.length > 0 && (
         <p className="small">
@@ -73,7 +101,7 @@ function NameCard({ u, onDone }: { u: UnconfirmedName; onDone: (c: Check) => voi
           <input aria-label="正しい名前" value={to} onChange={(e) => setTo(e.target.value)} />
         </p>
       )}
-      <div className="admin__action-row">
+      {!u.candidates && <div className="admin__action-row">
         <button className="btn" disabled={busy} onClick={() => send("ok")}>
           ○ 正しい
         </button>
@@ -89,7 +117,7 @@ function NameCard({ u, onDone }: { u: UnconfirmedName; onDone: (c: Check) => voi
             修正
           </button>
         )}
-      </div>
+      </div>}
       {err && <p className="account__err">{err}</p>}
     </article>
   );
