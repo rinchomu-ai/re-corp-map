@@ -8,6 +8,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { applyOverrides, mergeOverridesIntoHints, useBuildingOverride, useOverrideMap } from "../data/overrides";
 import { canonicalCompany, companyKey } from "../domain/companyName";
+import { isSuspectName } from "../domain/companyClean";
 import { formatPeriod, isEnded } from "../domain/period";
 import { facilityItems, isSiblingItem, siblingIndex, siblingItems, type SiblingSource } from "../domain/siblings";
 import { facilityDisplayName, useFacility } from "../data/facilities";
@@ -469,7 +470,10 @@ export function rankCompanyEntries(items: HintItem[], now = new Date()): Company
     // 先に出たものに期間がなければ、同じ会社のほかの情報の期間を使う
     else if (!e.period && period) Object.assign(e, { period, ended: isEnded(i.valid_to, now) });
   }
-  const list = [...byKey.values()];
+  // 怪しい名前（共同体・2社連結・など・事業部付き）は、ほかに会社があれば出さない（なければそのまま）
+  const all = [...byKey.values()];
+  const clean = all.filter((e) => !isSuspectName(e.name));
+  const list = clean.length ? clean : all;
   return [...list.filter((e) => !e.ended), ...list.filter((e) => e.ended)];
 }
 

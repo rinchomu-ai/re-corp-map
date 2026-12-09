@@ -1,0 +1,39 @@
+import { describe, expect, it } from "vitest";
+import { buildKnown, cleanCompany, fixBrackets, isSuspectName } from "../src/domain/companyClean";
+
+const known = buildKnown(["清水建設", "飛島建設", "日建設計", "鹿島建設", "三菱地所", "三菱地所設計", "東京ガス"]);
+const solid = new Set(["三菱地所設計"]);
+const c = (n: string) => cleanCompany(n, known, solid);
+
+describe("企業名の掃除", () => {
+  it("2社の連結は分ける", () => expect(c("清水建設飛島建設")).toEqual({ kind: "concat", names: ["清水建設", "飛島建設"] }));
+  it("JV・設計共同体は構成会社に分ける", () => {
+    expect(c("清水建設日建設計設計共同企業体").names).toEqual(["清水建設", "日建設計"]);
+    expect(c("清水建設・鹿島建設設計共同体").names).toEqual(["清水建設", "鹿島建設"]);
+  });
+  it("など・ほか・括弧の欠けは外す", () => {
+    expect(c("清水建設など").names).toEqual(["清水建設"]);
+    expect(c("清水建設ほか").names).toEqual(["清水建設"]);
+    expect(c("清水建設)").names).toEqual(["清水建設"]);
+    expect(c("「ほくでんエコエナジー株式会社").names).toEqual(["ほくでんエコエナジー株式会社"]);
+    expect(fixBrackets("安藤ハザマ)")).toBe("安藤ハザマ");
+  });
+  it("事業部・支店付きは親会社に寄せる", () => {
+    expect(c("清水建設東京建築第三事業部")).toEqual({ kind: "dept", names: ["清水建設"] });
+    expect(c("鹿島建設関西支店").names).toEqual(["鹿島建設"]);
+  });
+  it("清水建設設計は親会社に", () => expect(c("清水建設設計").names).toEqual(["清水建設"]));
+  it("実在の別会社・件数の多い名前は触らない", () => {
+    expect(c("三菱地所設計").kind).toBe("ok");
+    expect(c("東京ガス").kind).toBe("ok");
+  });
+  it("記号・数字だけは外す。住所は外す", () => {
+    expect(c("*").kind).toBe("junk");
+    expect(c("株式会社").kind).toBe("junk");
+    expect(c("〒669-5215 兵庫県朝来市和田山町玉置１０７０").kind).toBe("address");
+  });
+  it("怪しい名前の判定", () => {
+    for (const n of ["清水建設設計共同体", "清水建設など", "清水建設)", "清水建設東京支店", "清水建設日建設計設計"]) expect(isSuspectName(n)).toBe(true);
+    for (const n of ["清水建設", "三菱地所設計", "竹中工務店", "名駅2丁目開発特定目的会社"]) expect(isSuspectName(n)).toBe(false);
+  });
+});

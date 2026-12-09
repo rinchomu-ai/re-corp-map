@@ -11,6 +11,7 @@ import { join } from "node:path";
 import type { BuildingCandidate } from "./lib/candidate";
 import { nameSimilarity } from "./lib/locate";
 import { isJvName, splitJv, splitMulti } from "../src/domain/jv";
+import { buildKnown, cleanCompany } from "../src/domain/companyClean";
 import { shardHintsIndex, splitHints, type HintsFile } from "../src/domain/hints";
 import { applyPublishGate, type BundleMode } from "../src/domain/publish";
 import { isPublishableSponsor, type ReitSponsorsFile } from "../src/domain/reitSponsors";
@@ -514,6 +515,38 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
     h.items = out as never;
   }
   console.log({ jv_split: jvSplit, jv_kept_unsplit: jvKept });
+}
+
+// 企業名の候補の掃除（2026-12-09 利用者指示：2社連結・変な文字・「など」・事業部付き・共同体は候補に出さない。基準は src/domain/companyClean.ts）
+// 利用者・管理者が直したもの（利用者の指摘で修正）は触らない。JV は構成会社に分け、JV名は注記に残す
+{
+  const cnt = new Map<string, number>();
+  for (const h of Object.values(hints)) for (const i of h.items as { company: string }[]) cnt.set(i.company, (cnt.get(i.company) ?? 0) + 1);
+  const known = buildKnown([...cnt].filter(([, c]) => c >= 2).map(([n]) => n));
+  const solid = new Set([...cnt].filter(([, c]) => c >= 5).map(([n]) => n.normalize("NFKC").replace(/株式会社|有限会社|s/g, "")));
+  const nk2 = (n: string) => n.normalize("NFKC").replace(/株式会社|有限会社|(株)|(有)|s/g, "");
+  const stat: Record<string, number> = {};
+  for (const h of Object.values(hints)) {
+    const items = h.items as { key: string; role: string; company: string; company_wikidata: string; flags: string[]; reference_urls: string[] }[];
+    const out: typeof items = [];
+    const add = (it: (typeof items)[number]) => {
+      const same = out.find((x) => x.role === it.role && nk2(x.company) === nk2(it.company));
+      if (same) {
+        for (const u of it.reference_urls) if (!same.reference_urls.includes(u)) same.reference_urls.push(u);
+        for (const f of it.flags) if (!same.flags.includes(f)) same.flags.push(f);
+      } else out.push(it);
+    };
+    for (const it of items) {
+      if (it.flags.includes("利用者の指摘で修正")) { add(it); continue; }
+      const r = cleanCompany(it.company, known, solid);
+      stat[r.kind] = (stat[r.kind] ?? 0) + 1;
+      if (r.kind === "junk" || r.kind === "address") continue;
+      if (r.kind === "ok" || !r.names.length) { add(it); continue; }
+      for (const c of r.names) add({ ...it, key: `${it.role}|research:${c}`, company: c, company_wikidata: `research:${c}`, flags: [r.kind === "jv" ? `JV（${it.company}）の構成会社` : `原文：${it.company}`, ...it.flags] });
+    }
+    h.items = out as never;
+  }
+  console.log({ company_name_clean: stat });
 }
 
 // 吸収合併で消えた会社は、合併先の会社として「旧：○○」と書く（2026-12-08 利用者指示：TAKリアルティは竹中工務店に。説明は詳細欄に）

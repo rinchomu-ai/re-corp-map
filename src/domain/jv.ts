@@ -30,7 +30,7 @@ export function splitJv(name: string, known: ReadonlySet<string>): string[] | nu
     const memo = new Map<number, string[] | null>();
     const go = (i: number): string[] | null => {
       if (i >= s.length) return [];
-      if (/^(?:建設|工事|建設工事)$/.test(s.slice(i))) return [];
+      if (/^(?:建設|工事|建設工事|設計|施工|設計施工)$/.test(s.slice(i))) return [];
       if (memo.has(i)) return memo.get(i)!;
       let best: string[] | null = null;
       for (let j = s.length; j > i + 2; j--) {

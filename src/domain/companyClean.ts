@@ -1,0 +1,173 @@
+/**
+ * 企業名の候補に出る「怪しい名前」の判定と直し方（2026-12-09 利用者指示：「清水建設」と打つと
+ * 「清水建設設計共同体」「清水建設飛島建設」「清水建設)」「清水建設など」「清水建設東京建築第三事業部」などが出る）
+ *
+ * 種類と直し方：
+ *   jv        共同企業体・設計共同体・JV の連結名       → 構成会社に分け、各社を関係に入れる（JV名は注記）
+ *   concat    2社以上が区切りなしでつながった名前       → 各社に分ける（全部が知っている会社のときだけ）
+ *   etc       「など」「ほか」「等」付き                 → 外す
+ *   bracket   括弧の欠け・余り                          → 欠けた括弧を取り除く
+ *   dept      親会社＋部署・事業部・支店                 → 親会社に寄せる（親会社が知っている会社のときだけ）
+ *   generic   親会社＋「設計」「施工」「共同体」などの語だけ → 親会社に寄せる
+ *   junk      1文字・記号・数字だけ・「不明」など       → 候補から外す
+ *   address   住所・番地が混じる                        → 候補から外す
+ *   ok        そのまま
+ * 管理者・利用者が直したデータ（「利用者の指摘で修正」）は呼び出し側で除外する
+ */
+import { isJvName, splitJv } from "./jv";
+
+export type CleanKind = "jv" | "concat" | "etc" | "bracket" | "dept" | "generic" | "junk" | "address" | "ok";
+export const KIND_LABEL: Record<CleanKind, string> = {
+  jv: "共同企業体・設計共同体の連結名",
+  concat: "2社以上が連結した名前",
+  etc: "「など」「ほか」「等」付き",
+  bracket: "括弧の欠け・余り",
+  dept: "部署・事業部・支店付き",
+  generic: "親会社＋「設計」「施工」などの語だけ",
+  junk: "1文字・記号・数字だけ・不明",
+  address: "住所・番地が混じる",
+  ok: "問題なし",
+};
+
+export interface CleanResult {
+  kind: CleanKind;
+  /** 直した後の会社名（外すときは空） */
+  names: string[];
+}
+
+const COMPANY_TAIL = /(?:建設|工務店|組|不動産|地所|電鉄|鉄道|銀行|商事|電機|重工|製作所|設計|事務所|土木|工業|開発|住宅|ホーム|ハウス)$/;
+const GENERIC_TAIL = /^(?:設計|施工|設計施工|建築|建築設計|土木|工事|建設工事|共同体|設計共同体|など|ほか|他|等)$/;
+const DEPT_TAIL = /^[\s　]*(?:[^\s　]{0,8}?)(?:第?[一二三四五六七八九十0-9０-９]+)?(?:事業部|事業本部|事業所|営業本部|営業部|営業所|本部|支店|支社|本社|出張所|設計部|技術部|工事部|建築部|開発部|統括部|統括|担当|部門|課)$/;
+
+const strip = (s: string) => s.normalize("NFKC").replace(/株式会社|有限会社|\(株\)|\(有\)/g, "").replace(/\s+/g, "").trim();
+
+/** 知っている会社名の集合（比較用に株式会社を外した形）。くずれた名前を除いた名前から作る */
+export function buildKnown(names: Iterable<string>): Set<string> {
+  const known = new Set<string>();
+  for (const n of names) {
+    const s = strip(n);
+    if (s.length < 3 || isJvName(n)) continue;
+    if (/[・、／/（）()]|など$|ほか$|等$|部$|課$|支店$|営業所$/.test(s) && !/^[^（）()]+（[^（）()]+）$/.test(s)) continue;
+    if (/\d{1,}[-−ー]\d|丁目|番地|〒/.test(s)) continue;
+    known.add(s);
+  }
+  // 自分自身が連結名・部署付きなどで怪しいものは、親会社の候補から外す（二段目）
+  const nextKnown = new Set<string>();
+  for (const k of known) if (!isSuspectName(k) && !splitsByKnown(k, known)) nextKnown.add(k);
+  return nextKnown;
+}
+
+/** k が、知っている会社2つ（または会社＋語・部署）に区切れるか */
+function splitsByKnown(k: string, known: ReadonlySet<string>): boolean {
+  for (let j = k.length - 1; j >= 3; j--) {
+    const p = k.slice(0, j);
+    if (!known.has(p) || !COMPANY_TAIL.test(p)) continue;
+    const r = k.slice(j);
+    if (GENERIC_TAIL.test(r) || DEPT_TAIL.test(r)) return true;
+    if (r.length >= 4 && known.has(r) && /[一-龥]/.test(r) && COMPANY_TAIL.test(r)) return true;
+  }
+  return false;
+}
+
+function bracketBalance(s: string): number {
+  let d = 0;
+  for (const ch of s) {
+    if (ch === "(" || ch === "（" || ch === "[" || ch === "【" || ch === "「") d++;
+    else if (ch === ")" || ch === "）" || ch === "]" || ch === "】" || ch === "」") d--;
+  }
+  return d;
+}
+
+/** 欠けた括弧・余った括弧を外す（対になった括弧はそのまま） */
+export function fixBrackets(name: string): string {
+  const s = name.normalize("NFKC").trim();
+  if (bracketBalance(s) === 0 && !/^[)\]】」]|[(\[【「]$/.test(s)) return name;
+  // 閉じ括弧だけ余る：先頭側から対応のない閉じ括弧を外す／開き括弧だけ余る：その括弧以降を外す
+  let out = "";
+  const stack: number[] = [];
+  const chars = [...s];
+  const drop = new Set<number>();
+  chars.forEach((ch, i) => {
+    if (/[(\[【「（]/.test(ch)) stack.push(i);
+    else if (/[)\]】」）]/.test(ch)) {
+      if (stack.length) stack.pop();
+      else drop.add(i);
+    }
+  });
+  for (const i of stack) {
+    if (i === 0) drop.add(0);
+    else for (let k = i; k < chars.length; k++) drop.add(k);
+  }
+  chars.forEach((ch, i) => {
+    if (!drop.has(i)) out += ch;
+  });
+  return out.trim();
+}
+
+/** 名前を点検する。known は buildKnown の結果 */
+export function cleanCompany(name: string, known: ReadonlySet<string>, solid?: ReadonlySet<string>): CleanResult {
+  // 何度も使われている名前（5件以上）は実在の会社として触らない（三菱地所設計など）
+  if (solid?.has(strip(name)) && !isSuspectName(name)) return { kind: "ok", names: [name] };
+  const raw = name.normalize("NFKC").trim();
+  const s = strip(raw);
+  // 無意味
+  if (!s || /^[\d\s\-ー・.,_/\\()（）\[\]【】*＊?？!！…。、]+$/.test(s) || /^(不明|未定|なし|無し|ー|－|—|その他|他|ほか|など|N\/A|NA|n\/a|null|undefined)$/i.test(s)) return { kind: "junk", names: [] };
+  if (/〒|\d+丁目|\d+番地|\d+-\d+-\d+|[都道府県].{1,6}[市区町村].{1,8}\d+-\d+/.test(raw)) return { kind: "address", names: [] };
+  // 共同企業体・設計共同体
+  const jvTailExt = /(?:共同企業体|共同事業体|設計共同体|共同体|ジョイントベンチャー|JV)$/i;
+  if (jvTailExt.test(s.replace(/[（(][^）)]*[）)]$/, ""))) {
+    const parts = splitJv(raw.replace(/設計共同体$|共同体$/, "共同企業体"), known);
+    // 構成会社の名前が全部「知っている会社」のときだけ分ける（「菊竹」「久米」のような略称は新しい候補にしない）
+    return parts && parts.every((p) => known.has(p) && p.length >= 3 && !/^(?:グループ|共同体|協会|組合)$/.test(p)) ? { kind: "jv", names: parts } : { kind: "jv", names: [] };
+  }
+  // 括弧
+  if (bracketBalance(s) !== 0 || /^[)\]】」]|[(\[【「]$/.test(s)) {
+    const f = fixBrackets(raw);
+    const r = cleanCompany(f, known);
+    return r.kind === "ok" ? { kind: "bracket", names: [f] } : r.names.length || r.kind === "junk" ? { kind: r.kind, names: r.names } : { kind: "bracket", names: [f] };
+  }
+  // など・ほか・等
+  const em = /^(.{2,}?)(?:など|ほか|他|等|その他)$/.exec(s);
+  if (em && !/^(その他|その他.*)$/.test(s)) return { kind: "etc", names: [em[1]] };
+  if (known.has(s)) return { kind: "ok", names: [raw] };
+  // 親会社＋語／部署／別の会社（区切りなしの連結）
+  for (let j = s.length - 1; j >= 3; j--) {
+    const p = s.slice(0, j);
+    if (!known.has(p)) continue;
+    const r = s.slice(j);
+    if (!COMPANY_TAIL.test(p)) continue;
+    if (GENERIC_TAIL.test(r) && (/^(?:設計|施工|設計施工|建築|建築設計|土木|工事|建設工事)$/.test(r) ? /(?:建設|組|工務店)$/.test(p) : true)) return { kind: "generic", names: [p] };
+    if (DEPT_TAIL.test(r)) return { kind: "dept", names: [p] };
+    if (r.length >= 4 && known.has(r) && /[一-龥]/.test(r) && COMPANY_TAIL.test(r)) return { kind: "concat", names: [p, r] };
+  }
+  return { kind: "ok", names: [raw] };
+}
+
+/**
+ * 名前だけで分かる怪しさ（画面の候補から下げる・隠す用。会社の一覧は要らない）
+ * 共同体・企業体、2社連結の目印（建設・設計・工務店・組が2回）、など・ほか、括弧の欠け、事業部・支店付き、記号だけ
+ */
+export function isSuspectName(name: string): boolean {
+  const s = strip(name);
+  if (!s || /^[d-ー・.,_/\()（）[]【】*＊?？!！…。、]+$/.test(s)) return true;
+  if (/共同体|企業体|共同事業|ジョイントベンチャー|JV$/i.test(s)) return true;
+  if (/(?:など|ほか|等|その他)$/.test(s)) return true;
+  if (bracketBalance(s) !== 0) return true;
+  if ((s.match(/建設|設計|工務店|組(?![合織])/g) ?? []).length >= 2) return true;
+  if (/(?:事業部|事業本部|営業部|営業所|支店|支社|出張所)$/.test(s)) return true;
+  if (/〒|番地|d+-d+/.test(s)) return true;
+  return false;
+}
+
+/** 統計用：種類だけ（known は会社名の一覧から buildKnown で作る） */
+let _known: Set<string> | null = null;
+export function setKnownForAudit(k: Set<string>) {
+  _known = k;
+}
+let _solid: Set<string> | undefined;
+export function setSolidForAudit(s: Set<string>) {
+  _solid = s;
+}
+export function classifyCompanyName(name: string): CleanResult {
+  return cleanCompany(name, _known ?? new Set(), _solid);
+}

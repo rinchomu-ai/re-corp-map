@@ -17,6 +17,7 @@ import { AUTH_CONFIGURED, useAuth } from "../auth/auth";
 import { fetchTrust, submitReport } from "./reportSubmit";
 import { formatCompletion, ROLE_OPTIONS, useReloadOverrides } from "../data/overrides";
 import { normalizePeriod, periodOrderOk } from "../domain/period";
+import { isSuspectName } from "../domain/companyClean";
 import { companyKey, rankCompanyEntries, useHintIndex, useHints } from "./Hints";
 
 /** この数だけ採用されたら翌月無料（functions/api/admin-reports.ts の REWARD_COUNT と同じ） */
@@ -85,7 +86,12 @@ const searchKey = (s: string) => toKatakana(companyKey(s));
 export function CompanyInput({ value, onChange, label }: { value: string; onChange: (v: string) => void; label: string }) {
   const index = useHintIndex();
   const [focus, setFocus] = useState(false);
-  const names = useMemo(() => [...new Set([...index.companies.values()].map((c) => c.name))], [index]);
+  // 候補：怪しい名前（共同体・2社連結・など・事業部付き・括弧の欠け）は出さない。よく使われる会社を先に、1件だけの名前は後に（2026-12-09）
+  const names = useMemo(() => {
+    const use = new Map<string, number>();
+    for (const c of index.companies.values()) if (!isSuspectName(c.name)) use.set(c.name, Math.max(use.get(c.name) ?? 0, c.cids.size));
+    return [...use].sort((a, b) => b[1] - a[1] || a[0].length - b[0].length).map(([n]) => n);
+  }, [index]);
   const q = searchKey(value);
   const hits = useMemo(() => {
     if (q.length < 1) return [];
