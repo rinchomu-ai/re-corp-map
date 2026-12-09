@@ -1,4 +1,4 @@
-import { useId, useMemo, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { search, type CandidateLite, type Place } from "../domain/search";
 import type { Building, Company } from "../domain/types";
 
@@ -52,6 +52,23 @@ interface GsiHit {
 export function SearchBox(p: Props) {
   const [q, setQ] = useState("");
   const [open, setOpen] = useState(false);
+  const rootRef = useRef<HTMLDivElement>(null);
+  // 検索欄の外を押したら候補を閉じる（地図を押しても閉じる。入力した文字は残す）
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (e: Event) => {
+      if (rootRef.current && e.target instanceof Node && !rootRef.current.contains(e.target)) {
+        setOpen(false);
+        setGsi(null);
+      }
+    };
+    document.addEventListener("pointerdown", onDown, true);
+    document.addEventListener("touchstart", onDown, true);
+    return () => {
+      document.removeEventListener("pointerdown", onDown, true);
+      document.removeEventListener("touchstart", onDown, true);
+    };
+  }, [open]);
   const [gsi, setGsi] = useState<GsiHit[] | null>(null);
   const [history, setHistory] = useState<HistoryItem[]>(() => loadHistory());
   const remember = (h: HistoryItem) => {
@@ -105,7 +122,7 @@ export function SearchBox(p: Props) {
   }
 
   return (
-    <div className="search" role="search">
+    <div className="search" role="search" ref={rootRef}>
       <svg className="search__icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
         <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" strokeWidth="2.2" />
         <path d="m15.5 15.5 5 5" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
