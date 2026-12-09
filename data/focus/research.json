@@ -3615,6 +3615,12 @@
      "company": "清水建設日建設計設計共同企業体",
      "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal36_05.pdf",
      "note": "日本エレベーター協会 Elevator Journal クローズアップ「日比谷FORT　TOWER（日比谷フォートタワー）」・所在地 東京都港区西新橋一丁目500番・竣工 2021年6月30日・照合：所在地（東京都港区西新橋一丁目）から156m以内で名前が一致"
+    },
+    {
+     "role": "owner",
+     "company": "新橋田村町地区市街地再開発組合",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal36_05.pdf",
+     "note": "未確認（事業主。三井物産都市開発が参画）"
     }
    ],
    "completed_year": 2021
@@ -3973,6 +3979,12 @@
      "company": "新日本エンジニアリング設計",
      "source_url": "https://bb-building.net/tokyo/deta/1171.html",
      "note": "設計 久米設計・大成建設・新日本エンジニアリング設計。霞が関コモンゲート西館（2007年・38階）bb-building。照合:座標から24m（名前未照合・未確認）"
+    },
+    {
+     "role": "owner",
+     "company": "国（国土交通省・文部科学省）",
+     "source_url": "https://www.mlit.go.jp/gobuild/history_7goukan.html",
+     "note": "未確認（PFI事業・BTO方式。施工者は未確認）"
     }
    ],
    "completed_year": 2007
@@ -7263,6 +7275,12 @@
      "company": "管理運営",
      "source_url": "http://www.tatemonokiroku.com/2017/10/7_27.html",
      "note": "管理 管理運営 霞が関7号館PFI。霞が関コモンゲート東館（中央合同庁舎第7号館 東館）（東京都千代田区霞が関3-2-2、竣工2007年09月28日）建物記録。照合:名前一致"
+    },
+    {
+     "role": "owner",
+     "company": "国（国土交通省・文部科学省）",
+     "source_url": "https://www.mlit.go.jp/gobuild/history_7goukan.html",
+     "note": "未確認（PFI事業・BTO方式）"
     }
    ],
    "completed_year": 2007
@@ -20155,7 +20173,7 @@
    ]
   },
   "relation/21279116": {
-   "checked_at": "2026-11-15",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "ヴィナシス金町",
    "relations": [
@@ -20188,6 +20206,12 @@
      "company": "大和ライフネクスト",
      "source_url": "https://t23m-navi.jp/indexes/d/4303",
      "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "owner",
+     "company": "コスモスイニシア",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000070040/",
+     "note": "未確認（分譲会社。丸紅と共同）"
     }
    ]
   },
@@ -26365,7 +26389,7 @@
    ]
   },
   "way/155510017": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "ワールドシティタワーズアクアタワー",
    "relations": [
@@ -26380,6 +26404,12 @@
      "company": "住友不動産",
      "source_url": "https://www.livable.co.jp/mansion/library/M000000090440/",
      "note": "旧分譲"
+    },
+    {
+     "role": "owner",
+     "company": "住友不動産",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000090440/",
+     "note": "未確認（施主・分譲。現在の所有は住戸ごと）"
     }
    ]
   },
@@ -34594,6 +34624,12 @@
      "company": "清水建設設計共同体",
      "source_url": "http://www.tatemonokiroku.com/2019/06/blog-post_8.html",
      "note": "設計者 松田平田設計・清水建設設計共同体。クレストプライムタワー芝（〒105-0014 東京都港区芝1-2-1、竣工2007年8月16日）建物記録。照合:名前一致"
+    },
+    {
+     "role": "owner",
+     "company": "ゴールドクレスト",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000084003/",
+     "note": "未確認（施主・分譲会社。現在の所有は住戸ごと）"
     }
    ],
    "completed_year": 2007
