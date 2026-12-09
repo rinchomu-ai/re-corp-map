@@ -881885,6 +881885,170 @@
    "name": "九州フィナンシャルグループ本社ビル",
    "relations": [],
    "memo": "標準検索1回で出ず（11階・2019年着工・2021年完成）"
+  },
+  "way/234990175": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "ベルマージュ堺壱番館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.mec-h.com/selection/detail/B07024",
+     "note": "施工会社欄"
+    },
+    {
+     "role": "developer",
+     "company": "住宅都市整備公団",
+     "source_url": "https://www.mec-h.com/selection/detail/B07024",
+     "note": "分譲会社（分譲時。現・都市再生機構）"
+    }
+   ]
+  },
+  "way/127528801": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "キングスクエア ザ・タワー ランドレックス",
+   "relations": [],
+   "memo": "「施工会社」で検索・公開資料に出ず（e-mansion掲示板にも名前なし）"
+  },
+  "way/415418133": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "MEGA CITY TOWERS THE EAST",
+   "relations": [],
+   "memo": "「施工会社 売主」で検索・出ず（M.M.TOWERSは別物件）"
+  },
+  "way/465797934": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "The Kusatsu Tower",
+   "relations": [],
+   "memo": "ザ・草津タワーで検索・不動産サイトに会社名なし"
+  },
+  "way/162158418": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "developer"
+   ],
+   "name": "ハービスOSAKA",
+   "relations": [],
+   "memo": "「事業主 施工会社」で検索・出ず"
+  },
+  "way/314214468": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "designer"
+   ],
+   "name": "神戸阪急ビル東館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/thinking/detail/project65.html",
+     "note": "建て替え工事（現・神戸三宮阪急ビル）の施工"
+    }
+   ]
+  },
+  "way/178958662": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "name": "NTT DATA 堂島ビル",
+   "relations": [],
+   "memo": "「施工会社 設計」で検索・1974年竣工で資料に出ず"
+  },
+  "way/585828639": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "name": "KDDI大阪第2ビル",
+   "relations": [],
+   "memo": "「施工」で検索・出ず（KDDI自社ビル・2015年竣工）"
+  },
+  "way/968643529": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "designer"
+   ],
+   "name": "アパホテル&リゾート 大阪梅田駅タワー",
+   "relations": [],
+   "memo": "「施工会社 設計」で検索・出ず"
+  },
+  "way/146693120": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "パークスタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://en.wikipedia.org/wiki/Parks_Tower_(Namba_Parks)",
+     "note": "なんばパークス パークスタワー（149m）の施工・Wikipedia記載・同名別建物の可能性あり未確認"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://en.wikipedia.org/wiki/Parks_Tower_(Namba_Parks)",
+     "note": "同上・未確認"
+    }
+   ]
+  },
+  "way/631494721": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "ローレルタワー夕陽丘 ウエストレジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0025673/",
+     "note": "施工"
+    },
+    {
+     "role": "developer",
+     "company": "近鉄不動産",
+     "source_url": "https://smtrc.jp/detail/printPage?propertyId=941051",
+     "note": "分譲会社"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://smtrc.jp/detail/printPage?propertyId=941051",
+     "note": "分譲会社"
+    },
+    {
+     "role": "developer",
+     "company": "大阪ガス都市開発",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000231660/",
+     "note": "ウエスト掲載の事業主・未確認"
+    }
+   ]
+  },
+  "way/657632738": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "D棟 ルナタワーレジデンス",
+   "relations": [],
+   "memo": "「施工会社 売主」で検索・出ず"
   }
  }
 }
