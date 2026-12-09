@@ -1,0 +1,120 @@
+{
+ "way/286436850": {
+  "name": "パークハウス北4条知事公館前",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0120083/",
+    "note": "「大成建設ほか」と掲載（共同施工の可能性・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "三菱地所",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0120083/",
+    "note": "分譲会社として掲載"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ },
+ "way/223084360": {
+  "name": "パークハウス北四条 公園通",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://mansion-market.com/mansions/detail/105292"
+   },
+   {
+    "role": "developer",
+    "company": "三菱地所",
+    "source_url": "https://mansion-market.com/mansions/detail/105292",
+    "note": "分譲会社として掲載"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ },
+ "way/342409972": {
+  "name": "ブランズ円山北",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "栗本建設工業",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0050505/",
+    "note": "分譲時パンフレット由来"
+   }
+  ],
+  "unknown": [
+   "developer",
+   "owner",
+   "designer"
+  ]
+ },
+ "way/211664614": {
+  "name": "ディークラディア大通",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0050591/",
+    "note": "中央区南一条東3丁目・2004年竣工15階"
+   },
+   {
+    "role": "developer",
+    "company": "大和ハウス工業",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0050591/",
+    "note": "分譲会社として掲載"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ },
+ "way/224312432": {
+  "name": "クリーンリバーフィネス桑園レジデンス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "飛島建設",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0120112/"
+   },
+   {
+    "role": "developer",
+    "company": "クリーンリバー",
+    "source_url": "https://mansion-market.com/mansions/detail/112503",
+    "note": "分譲会社として掲載"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ },
+ "way/359639427": {
+  "name": "シティハウス琴似3条レジデンス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "伊藤組土建",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0051842/"
+   },
+   {
+    "role": "developer",
+    "company": "住友不動産",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0051842/",
+    "note": "分譲会社として掲載"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ }
+}
