@@ -384,9 +384,9 @@ export default function App() {
       <AdminPage />
     ) : route.page === "reits" ? (
       <ReitListPage />
-    ) : route.page === "brands" ? (
     ) : route.page === "planned" ? (
       <PlannedListPage />
+    ) : route.page === "brands" ? (
       <BrandListPage kind={route.kind} />
     ) : route.page === "account" ? (
       <AccountPage />
