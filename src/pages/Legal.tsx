@@ -13,7 +13,7 @@ export const OPERATOR = "「建物と企業マップ」運営者";
 
 export const LEGAL_INFO = {
   /** 問い合わせ先メールアドレス */
-  email: "recorpmap.info@gmail.com",
+  email: "fudousanmap.info@gmail.com",
   /** 管轄裁判所（例：東京地方裁判所） */
   court: "長崎地方裁判所",
   /** 制定日（例：2026年12月1日） */
