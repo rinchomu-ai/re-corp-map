@@ -4699,6 +4699,62 @@
    "sources": [
     "https://www.nomu.com/mansion/library/id/P0006103/"
    ]
+  },
+  "way/512993388": {
+   "name": "東陽町セントラルタワー",
+   "confidence": "high",
+   "basis": "東陽四丁目で地上19階（高さ65m）。住所 東陽4-3-3、2004年竣工",
+   "sources": [
+    "https://www.nomu.com/mansion/library/id/P0003417/"
+   ]
+  },
+  "way/649374535": {
+   "name": "ニューライズシティ東京ベイハイライズ",
+   "confidence": "high",
+   "basis": "新砂三丁目で地上20階（高さ59.8m）。住所 新砂3-4-35、2006年竣工",
+   "sources": [
+    "https://www.rehouse.co.jp/mansionlibrary/ABM0006102/"
+   ]
+  },
+  "way/1429708898": {
+   "name": "サンクタス1010タワー",
+   "confidence": "high",
+   "basis": "千住寿町で19階建て（高さ63.5m）。住所 千住寿町6-15、2009年竣工",
+   "sources": [
+    "https://www.nomu.com/mansion/library/id/P0016170/"
+   ]
+  },
+  "way/1572448174": {
+   "name": "バンベールルフォン辰巳",
+   "confidence": "high",
+   "basis": "辰巳一丁目で地上17階（高さ60.7m）。2012年12月竣工",
+   "sources": [
+    "https://www.rehouse.co.jp/mansionlibrary/ABM0082476/"
+   ]
+  },
+  "relation/21408229": {
+   "name": "パークアクシス池袋",
+   "confidence": "medium",
+   "basis": "西池袋三丁目の19階建て（高さ57.5m）。同じ町名の19階建てはこの1棟だけ見つかった。高さは未確認",
+   "sources": [
+    "https://www.chintai.net/detail/bk-C010089720000004570891740001/"
+   ]
+  },
+  "way/887389187": {
+   "name": "MJR深川住吉",
+   "confidence": "medium",
+   "basis": "千石一丁目の地上14階建て（高さ50.5m・住所 千石1-9-17）。2024年竣工。町内に14階建てが他にもあり要確認",
+   "sources": [
+    "https://www.rehouse.co.jp/mansionlibrary/ABM0081321/"
+   ]
+  },
+  "way/447340335": {
+   "name": "木場サニータウン",
+   "confidence": "medium",
+   "basis": "枝川三丁目の地上14階建て（高さ50.3m）。1983年竣工。棟が複数ある団地で、どの棟かは未確認",
+   "sources": [
+    "https://www.nomu.com/mansion/id/R5472044/"
+   ]
   }
  }
 }
