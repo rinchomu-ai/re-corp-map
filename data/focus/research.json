@@ -18011,7 +18011,7 @@
    "memo": "再調査（2026-11-09）：「ミツワバイナリー 西新宿 施工」で検索したが確認できず"
   },
   "way/89877420": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "東京都庁舎 第二本庁舎",
    "relations": [
@@ -18068,6 +18068,18 @@
      "company": "東京都下水道局",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00016keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「東京都庁舎」（東京都新宿区西新宿二丁目8番1号）・主たる用途 事務所・区分：特定テナント等事業者（事業所＝テナント区画）"
+    },
+    {
+     "role": "developer",
+     "company": "東京都",
+     "source_url": "https://ja.wikid.org/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E8%88%8E",
+     "note": "未確認（庁舎）"
+    },
+    {
+     "role": "designer",
+     "company": "丹下健三・都市・建築設計研究所",
+     "source_url": "https://ja.wikid.org/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E8%88%8E",
+     "note": ""
     }
    ],
    "memo": "「東京都庁 第二本庁舎 施工」で検索。地上34階・地下3階、1991年竣工"
@@ -18169,7 +18181,7 @@
    "memo": "「渋谷ストリームホール 施工」で検索"
   },
   "way/313815246": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "大展望台",
    "relations": [
@@ -18184,6 +18196,12 @@
      "company": "TOKYO TOWER",
      "source_url": "https://www.takenaka.co.jp/solution/asset/project/07/",
      "note": "旧 日本電波塔"
+    },
+    {
+     "role": "developer",
+     "company": "日本電波塔",
+     "source_url": "https://ja.wikid.org/%E6%9D%B1%E4%BA%AC%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "未確認（現・TOKYO TOWER。東京タワーの建築主）"
     }
    ],
    "memo": "東京タワー本体と同じ位置（芝公園4丁目）にある展望台部分"
@@ -44876,7 +44894,7 @@
    ]
   },
   "way/1059984885": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "JR東急目黒ビル",
    "relations": [
@@ -44933,6 +44951,18 @@
      "company": "JR東日本ビルディング",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00309keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「JR東急目黒ビル」（東京都品川区上大崎3丁目1番1号）・主たる用途 事務所・区分：特定テナント等事業者（事業所＝テナント区画）・資料上の名称「株式会社JR東日本ビルディング」"
+    },
+    {
+     "role": "developer",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "未確認（事業者・所有者。東急と共同）"
+    },
+    {
+     "role": "developer",
+     "company": "東急",
+     "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building",
+     "note": "未確認（事業者・所有者）"
     }
    ]
   },
@@ -320651,7 +320681,7 @@
    ]
   },
   "way/145497917": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "アパホテルプライド国会議事堂前",
    "relations": [
@@ -320660,6 +320690,12 @@
      "company": "イチケン",
      "source_url": "https://www.ichiken.co.jp/works/detail/3343/",
      "note": "未確認・施設名の地点の位置の建物／アパホテルプライド＜国会議事堂前＞／竣工2010年代～／新築（ページに工事種別の明記なし）／Yahoo!の地域検索で「アパホテルプライド国会議事堂前」（東京都千代田区永田町2-10-2）と一致し、その位置の建物／一覧ページのみ（物件名・所在）"
+    },
+    {
+     "role": "designer",
+     "company": "日企設計",
+     "source_url": "https://www.traicy.com/?p=58880",
+     "note": ""
     }
    ]
   },

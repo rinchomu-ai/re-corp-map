@@ -1,0 +1,17 @@
+{
+"way/1059984885":{"name":"JR東急目黒ビル","relations":[
+{"role":"developer","company":"東日本旅客鉄道","source_url":"https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building","note":"未確認（事業者・所有者。東急と共同）"},
+{"role":"developer","company":"東急","source_url":"https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building","note":"未確認（事業者・所有者）"},
+{"role":"general_contractor","company":"鹿島建設","source_url":"https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building","note":"未確認（東急建設・鉄建建設との3社）"},
+{"role":"general_contractor","company":"東急建設","source_url":"https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building","note":"未確認"},
+{"role":"general_contractor","company":"鉄建建設","source_url":"https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r3_jr-tokyu-meguro-building","note":"未確認"}]},
+"way/145497917":{"name":"アパホテルプライド国会議事堂前","relations":[
+{"role":"general_contractor","company":"イチケン","source_url":"https://www.traicy.com/?p=58880","note":"未確認（着工時の報道）"},
+{"role":"designer","company":"日企設計","source_url":"https://www.traicy.com/?p=58880","note":""}]},
+"way/89877420":{"name":"東京都庁舎 第二本庁舎","relations":[
+{"role":"developer","company":"東京都","source_url":"https://ja.wikid.org/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E8%88%8E","note":"未確認（庁舎）"},
+{"role":"general_contractor","company":"鹿島建設","source_url":"https://ja.wikid.org/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E8%88%8E","note":"未確認（大林組・西松建設・住友建設ほか10社とJV）"},
+{"role":"designer","company":"丹下健三・都市・建築設計研究所","source_url":"https://ja.wikid.org/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E8%88%8E","note":""}]},
+"way/313815246":{"name":"大展望台","relations":[
+{"role":"developer","company":"日本電波塔","source_url":"https://ja.wikid.org/%E6%9D%B1%E4%BA%AC%E3%82%BF%E3%83%AF%E3%83%BC","note":"未確認（現・TOKYO TOWER。東京タワーの建築主）"}]}
+}
