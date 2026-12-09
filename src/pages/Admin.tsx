@@ -10,6 +10,7 @@ import { countNewReports, ReportsPanel } from "./AdminReports";
 import { PoiOnlyPanel, usePoiOnlyCount } from "./AdminPoiOnly";
 import { ChecksPanel } from "./AdminChecks";
 import { TallNamesPanel } from "./AdminTallNames";
+import { HeightConflictsPanel } from "./AdminHeightConflicts";
 import { HeldPanel } from "./AdminHeld";
 
 type Stat = { people: number; views: number };
@@ -385,7 +386,7 @@ export function AdminPage() {
   const [memberId, setMemberId] = useState<string | null>(null);
   const [reload, setReload] = useState(0);
   const [openDay, setOpenDay] = useState<string | null>(null);
-  const [tab, setTab] = useState<"stats" | "reports" | "sure" | "checks" | "names" | "held" | "poi">("stats");
+  const [tab, setTab] = useState<"stats" | "reports" | "sure" | "checks" | "names" | "heights" | "held" | "poi">("stats");
   // 名前のない建物（「〇〇が入る建物」）の件数
   const poiCount = usePoiOnlyCount();
   // 新着の指摘の件数（タブの頭に出す。反映・保留・破棄したら数え直す）
@@ -455,6 +456,9 @@ export function AdminPage() {
               <button role="tab" aria-selected={tab === "names"} className={tab === "names" ? "btn btn--primary" : "btn"} onClick={() => setTab("names")}>
                 未確認の名前
               </button>
+              <button role="tab" aria-selected={tab === "heights"} className={tab === "heights" ? "btn btn--primary" : "btn"} onClick={() => setTab("heights")}>
+                高さの矛盾
+              </button>
               <button role="tab" aria-selected={tab === "held"} className={tab === "held" ? "btn btn--primary" : "btn"} onClick={() => setTab("held")}>
                 保留
               </button>
@@ -470,6 +474,8 @@ export function AdminPage() {
               <ReportsPanel key="sure" initial="sure" onChanged={() => setReportsTick((n) => n + 1)} />
             ) : tab === "held" ? (
               <HeldPanel />
+            ) : tab === "heights" ? (
+              <HeightConflictsPanel />
             ) : tab === "names" ? (
               <TallNamesPanel />
             ) : tab === "checks" ? (
