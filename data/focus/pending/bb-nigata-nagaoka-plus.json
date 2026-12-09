@@ -1,0 +1,78 @@
+{
+ "way/502274737": {
+  "name": "フェニックス大手業務棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/1735.html",
+    "note": "未確認（位置だけ（階数不明））。施工 大成建設。フェニックス大手業務棟（2009年・地上6階・地下1階）bb-building.net。照合:位置だけ（階数不明）"
+   },
+   {
+    "role": "designer",
+    "company": "タカハ都市科学研究所",
+    "source_url": "https://bb-building.net/city/info/1735.html",
+    "note": "未確認（位置だけ（階数不明））。設計 タカハ都市科学研究所。フェニックス大手業務棟（2009年・地上6階・地下1階）bb-building.net。照合:位置だけ（階数不明）"
+   },
+   {
+    "role": "developer",
+    "company": "大手通中央東地区市街地再開発組合",
+    "source_url": "https://bb-building.net/city/info/1735.html",
+    "note": "未確認（位置だけ（階数不明））。建築主 大手通中央東地区市街地再開発組合。フェニックス大手業務棟（2009年・地上6階・地下1階）bb-building.net。照合:位置だけ（階数不明）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2009
+ },
+ "way/387217841": {
+  "name": "北越銀行本店ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://bb-building.net/city/info/1737.html",
+    "note": "未確認（位置だけ（階数不明））。施工 清水建設。北越銀行本店ビル（1965年・7階）bb-building.net。照合:位置だけ（階数不明）"
+   },
+   {
+    "role": "designer",
+    "company": "松田平田設計事務所",
+    "source_url": "https://bb-building.net/city/info/1737.html",
+    "note": "未確認（位置だけ（階数不明））。設計 松田平田設計事務所。北越銀行本店ビル（1965年・7階）bb-building.net。照合:位置だけ（階数不明）"
+   },
+   {
+    "role": "developer",
+    "company": "北越銀行",
+    "source_url": "https://bb-building.net/city/info/1737.html",
+    "note": "未確認（位置だけ（階数不明））。建築主 北越銀行。北越銀行本店ビル（1965年・7階）bb-building.net。照合:位置だけ（階数不明）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1965
+ },
+ "way/502300001": {
+  "name": "高野不動産駅前ビル",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "長岡商工会議所",
+    "source_url": "https://bb-building.net/city/info/1742.html",
+    "note": "未確認（位置だけ（階数不明））。建築主 長岡商工会議所。高野不動産駅前ビル（1972年・6階）bb-building.net。照合:位置だけ（階数不明）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1972
+ },
+ "way/502265470": {
+  "name": "長岡信用金庫本店ビル",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "長岡信用金庫",
+    "source_url": "https://bb-building.net/city/info/1753.html",
+    "note": "未確認（位置だけ（階数不明））。建築主 長岡信用金庫。長岡信用金庫本店ビル（1975年・6階）bb-building.net。照合:位置だけ（階数不明）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1975
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "way/591193068": {
+  "name": "メトロ会館",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "仙坊光男",
+    "source_url": "https://bb-building.net/city/info/0360.html",
+    "note": "未確認（位置だけ（階数不明））。設計 仙坊光男（センボー建築事務所）。メトロ会館（1971年・地上4階）bb-building.net。照合:位置だけ（階数不明）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1971
+ },
+ "way/1329500574": {
+  "name": "FUKUMACHI BLOCK CENTER",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/0380.html",
+    "note": "未確認（名称違い（地図上は「FUKUMACHI BLOCK CENTER」・階数一致））。施工 竹中工務店・村中建設共同企業体。ユアーズホテルフクイ（1979年・地上10階・地下2階）bb-building.net。照合:名称違い（地図上は「FUKUMACHI BLOCK CENTER」・階数一致）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "村中建設共同企業体",
+    "source_url": "https://bb-building.net/city/info/0380.html",
+    "note": "未確認（名称違い（地図上は「FUKUMACHI BLOCK CENTER」・階数一致））。施工 竹中工務店・村中建設共同企業体。ユアーズホテルフクイ（1979年・地上10階・地下2階）bb-building.net。照合:名称違い（地図上は「FUKUMACHI BLOCK CENTER」・階数一致）"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/0380.html",
+    "note": "未確認（名称違い（地図上は「FUKUMACHI BLOCK CENTER」・階数一致））。設計 竹中工務店。ユアーズホテルフクイ（1979年・地上10階・地下2階）bb-building.net。照合:名称違い（地図上は「FUKUMACHI BLOCK CENTER」・階数一致）"
+   },
+   {
+    "role": "developer",
+    "company": "ユアーズホテルフクイ",
+    "source_url": "https://bb-building.net/city/info/0380.html",
+    "note": "未確認（名称違い（地図上は「FUKUMACHI BLOCK CENTER」・階数一致））。建築主 ユアーズホテルフクイ。ユアーズホテルフクイ（1979年・地上10階・地下2階）bb-building.net。照合:名称違い（地図上は「FUKUMACHI BLOCK CENTER」・階数一致）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1979
+ },
+ "way/209497744": {
+  "name": "北陸労働金庫福井支店",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "村中建設",
+    "source_url": "https://bb-building.net/city/info/0396.html",
+    "note": "未確認（位置だけ（階数不明））。施工 村中建設。北陸労働金庫福井支店（2005年・地上4階）bb-building.net。照合:位置だけ（階数不明）"
+   },
+   {
+    "role": "developer",
+    "company": "北陸労働金庫",
+    "source_url": "https://bb-building.net/city/info/0396.html",
+    "note": "未確認（位置だけ（階数不明））。建築主 北陸労働金庫。北陸労働金庫福井支店（2005年・地上4階）bb-building.net。照合:位置だけ（階数不明）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2005
+ },
+ "way/1217526813": {
+  "name": "嶋田病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "タッセイ",
+    "source_url": "https://bb-building.net/city/info/0406.html",
+    "note": "未確認（位置だけ（階数不明））。施工 タッセイ。嶋田病院（・7階）bb-building.net。照合:位置だけ（階数不明）"
+   },
+   {
+    "role": "designer",
+    "company": "走坂建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/0406.html",
+    "note": "未確認（位置だけ（階数不明））。設計 走坂建築設計事務所。嶋田病院（・7階）bb-building.net。照合:位置だけ（階数不明）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/353250528": {
+  "name": "三谷ビル（三谷商事本社）",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "三谷商事",
+    "source_url": "https://bb-building.net/city/info/0408.html",
+    "note": "未確認（位置だけ（階数不明））。建築主 三谷商事。三谷ビル（三谷商事本社）（1975年・12階）bb-building.net。照合:位置だけ（階数不明）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1975
+ },
+ "way/1259711141": {
+  "name": "福井県福井健康福祉センター",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "福井県",
+    "source_url": "https://bb-building.net/city/info/0414.html",
+    "note": "未確認（位置だけ（階数不明））。建築主 福井県。福井県福井健康福祉センター（1993年・4階）bb-building.net。照合:位置だけ（階数不明）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1993
+ },
+ "way/1050459341": {
+  "name": "福井赤十字病院",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "飛島建設",
+    "source_url": "https://bb-building.net/city/info/0415.html",
+    "note": "未確認（位置だけ（階数不明））。施工 飛島建設。福井赤十字病院（2003年（新本館）・地上8階・地下1階）bb-building.net。照合:位置だけ（階数不明）"
+   },
+   {
+    "role": "designer",
+    "company": "横河建築設計事務所",
+    "source_url": "https://bb-building.net/city/info/0415.html",
+    "note": "未確認（位置だけ（階数不明））。設計 横河建築設計事務所。福井赤十字病院（2003年（新本館）・地上8階・地下1階）bb-building.net。照合:位置だけ（階数不明）"
+   },
+   {
+    "role": "developer",
+    "company": "福井赤十字病院",
+    "source_url": "https://bb-building.net/city/info/0415.html",
+    "note": "未確認（位置だけ（階数不明））。建築主 福井赤十字病院。福井赤十字病院（2003年（新本館）・地上8階・地下1階）bb-building.net。照合:位置だけ（階数不明）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2003
+ }
+}

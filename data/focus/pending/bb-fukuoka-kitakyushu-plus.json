@@ -1,0 +1,77 @@
+{
+ "way/292060751": {
+  "name": "NRCCビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "奥村組",
+    "source_url": "https://bb-building.net/city/info/3310.html",
+    "note": "未確認（位置だけ（階数不明））。施工 奥村組。NRCCビル（1980年・地上4階）bb-building.net。照合:位置だけ（階数不明）"
+   },
+   {
+    "role": "designer",
+    "company": "葉祥栄",
+    "source_url": "https://bb-building.net/city/info/3310.html",
+    "note": "未確認（位置だけ（階数不明））。設計 葉祥栄/葉デザイン事務所。NRCCビル（1980年・地上4階）bb-building.net。照合:位置だけ（階数不明）"
+   },
+   {
+    "role": "designer",
+    "company": "葉デザイン事務所",
+    "source_url": "https://bb-building.net/city/info/3310.html",
+    "note": "未確認（位置だけ（階数不明））。設計 葉祥栄/葉デザイン事務所。NRCCビル（1980年・地上4階）bb-building.net。照合:位置だけ（階数不明）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1980
+ },
+ "way/295800767": {
+  "name": "サンシャイン南国",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/3311.html",
+    "note": "未確認（名称違い（地図上は「サンシャイン南国」・階数一致））。施工 竹中工務店。明治安田生命小倉ビル（1973年・地上12階・地下2階）bb-building.net。照合:名称違い（地図上は「サンシャイン南国」・階数一致）"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://bb-building.net/city/info/3311.html",
+    "note": "未確認（名称違い（地図上は「サンシャイン南国」・階数一致））。設計 竹中工務店。明治安田生命小倉ビル（1973年・地上12階・地下2階）bb-building.net。照合:名称違い（地図上は「サンシャイン南国」・階数一致）"
+   },
+   {
+    "role": "developer",
+    "company": "明治生命保険",
+    "source_url": "https://bb-building.net/city/info/3311.html",
+    "note": "未確認（名称違い（地図上は「サンシャイン南国」・階数一致））。建築主 明治生命保険。明治安田生命小倉ビル（1973年・地上12階・地下2階）bb-building.net。照合:名称違い（地図上は「サンシャイン南国」・階数一致）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1973
+ },
+ "way/1259343618": {
+  "name": "アーティックス馬借ヘリテイジ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "福屋建設",
+    "source_url": "https://bb-building.net/city/info/3313.html",
+    "note": "未確認（位置だけ（階数不明））。施工 福屋建設。アーティックス馬借ヘリテイジ（2016年・地上19階）bb-building.net。照合:位置だけ（階数不明）"
+   },
+   {
+    "role": "designer",
+    "company": "スズキ設計",
+    "source_url": "https://bb-building.net/city/info/3313.html",
+    "note": "未確認（位置だけ（階数不明））。設計 スズキ設計。アーティックス馬借ヘリテイジ（2016年・地上19階）bb-building.net。照合:位置だけ（階数不明）"
+   },
+   {
+    "role": "developer",
+    "company": "なかやしき",
+    "source_url": "https://bb-building.net/city/info/3313.html",
+    "note": "未確認（位置だけ（階数不明））。建築主 なかやしき。アーティックス馬借ヘリテイジ（2016年・地上19階）bb-building.net。照合:位置だけ（階数不明）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2016
+ }
+}

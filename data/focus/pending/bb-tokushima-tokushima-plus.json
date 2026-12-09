@@ -1,0 +1,46 @@
+{
+ "way/203686617": {
+  "name": "徳島中央郵便局",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://bb-building.net/city/info/1626.html",
+    "note": "未確認（位置だけ（階数不明））。施工 大成建設。徳島中央郵便局（1981年・地上6階・地下1階）bb-building.net。照合:位置だけ（階数不明）"
+   },
+   {
+    "role": "designer",
+    "company": "郵政省",
+    "source_url": "https://bb-building.net/city/info/1626.html",
+    "note": "未確認（位置だけ（階数不明））。設計 郵政省。徳島中央郵便局（1981年・地上6階・地下1階）bb-building.net。照合:位置だけ（階数不明）"
+   },
+   {
+    "role": "developer",
+    "company": "郵政省",
+    "source_url": "https://bb-building.net/city/info/1626.html",
+    "note": "未確認（位置だけ（階数不明））。建築主 郵政省。徳島中央郵便局（1981年・地上6階・地下1階）bb-building.net。照合:位置だけ（階数不明）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1981
+ },
+ "way/351022324": {
+  "name": "徳島県JA会館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://bb-building.net/city/info/1630.html",
+    "note": "未確認（位置だけ（階数不明））。施工 西松建設。徳島県JA会館（1971年・10階）bb-building.net。照合:位置だけ（階数不明）"
+   },
+   {
+    "role": "designer",
+    "company": "東畑建築事務所",
+    "source_url": "https://bb-building.net/city/info/1630.html",
+    "note": "未確認（位置だけ（階数不明））。設計 東畑建築事務所。徳島県JA会館（1971年・10階）bb-building.net。照合:位置だけ（階数不明）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1971
+ }
+}

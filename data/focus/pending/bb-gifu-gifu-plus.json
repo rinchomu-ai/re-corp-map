@@ -1,0 +1,72 @@
+{
+ "way/371659379": {
+  "name": "三井生命ビルディング",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "三井生命",
+    "source_url": "https://bb-building.net/city/info/0944.html",
+    "note": "未確認（名称違い（地図上は「三井生命ビルディング」・階数一致））。建築主 三井生命。大樹生命岐阜駅前ビル（1986年・地上9階・地下1階）bb-building.net。照合:名称違い（地図上は「三井生命ビルディング」・階数一致）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1986
+ },
+ "way/371658582": {
+  "name": "Comfort Hotel Gifu",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "マルセンビル",
+    "source_url": "https://bb-building.net/city/info/0947.html",
+    "note": "未確認（名称違い（地図上は「Comfort Hotel Gifu」・階数一致））。施工 マルセンビル。リブラ21/コンフォートホテル岐阜（2004年・地上13階）bb-building.net。照合:名称違い（地図上は「Comfort Hotel Gifu」・階数一致）"
+   },
+   {
+    "role": "designer",
+    "company": "大建設計",
+    "source_url": "https://bb-building.net/city/info/0947.html",
+    "note": "未確認（名称違い（地図上は「Comfort Hotel Gifu」・階数一致））。設計 大建設計。リブラ21/コンフォートホテル岐阜（2004年・地上13階）bb-building.net。照合:名称違い（地図上は「Comfort Hotel Gifu」・階数一致）"
+   },
+   {
+    "role": "developer",
+    "company": "マルセンビル",
+    "source_url": "https://bb-building.net/city/info/0947.html",
+    "note": "未確認（名称違い（地図上は「Comfort Hotel Gifu」・階数一致））。建築主 マルセンビル。リブラ21/コンフォートホテル岐阜（2004年・地上13階）bb-building.net。照合:名称違い（地図上は「Comfort Hotel Gifu」・階数一致）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2004
+ },
+ "way/779964469": {
+  "name": "岐阜中日ビル",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://bb-building.net/city/info/0961.html",
+    "note": "未確認（位置だけ（階数不明））。設計 日建設計。岐阜中日ビル（2004年・8階）bb-building.net。照合:位置だけ（階数不明）"
+   },
+   {
+    "role": "developer",
+    "company": "中日新聞社",
+    "source_url": "https://bb-building.net/city/info/0961.html",
+    "note": "未確認（位置だけ（階数不明））。建築主 中日新聞社。岐阜中日ビル（2004年・8階）bb-building.net。照合:位置だけ（階数不明）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 2004
+ },
+ "way/1044154743": {
+  "name": "大垣共立銀行岐阜駅前支店",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "大垣共立銀行",
+    "source_url": "https://bb-building.net/city/info/1879.html",
+    "note": "未確認（位置だけ（階数不明））。建築主 大垣共立銀行。大垣共立銀行岐阜駅前支店（1966年・4階）bb-building.net。照合:位置だけ（階数不明）"
+   }
+  ],
+  "unknown": [],
+  "completed_year": 1966
+ }
+}
