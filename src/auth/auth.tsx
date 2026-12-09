@@ -103,7 +103,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       email: session?.user.email ?? null,
       paid: isPaidStatus(planStatus) || (!!grant && grantActive(grant.until)),
       planStatus,
-      planLoaded: !userId || planFor === userId,
+      planLoaded: !loading && (!userId || planFor === userId),
       userId,
       refreshPlan: () => setPlanNonce((n) => n + 1),
       grantUntil: grant && grantActive(grant.until) ? (grant.until ?? "none") : null,

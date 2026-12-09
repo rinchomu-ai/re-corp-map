@@ -155,7 +155,7 @@ export function AccountPage() {
               <dd>{auth.email}</dd>
               <dt>プラン</dt>
               <dd>{!planLoaded ? "確認中…" : auth.grantUntil && !auth.planStatus ? `有料プラン（無料で付与・${auth.grantUntil === "none" ? "期限なし" : `${auth.grantUntil}まで`}）` : auth.paid ? "有料プラン（契約中）" : auth.planStatus ? `無料（有料プランは${auth.planStatus === "canceled" ? "解約済み" : "停止中"}）` : "無料"}</dd>
-              {adopted !== null && !auth.paid && (
+              {planLoaded && adopted !== null && !auth.paid && (
                 <>
                   <dt>今月採用された指摘</dt>
                   <dd>
@@ -178,7 +178,7 @@ export function AccountPage() {
                 </>
               )}
             </dl>
-            {!auth.paid && (
+            {planLoaded && !auth.paid && (
               <p className="muted small">
                 無料の会員は、建物の会社の情報（運営・所有・設計・施工など）を月{quota.unlimited ? "" : quota.memberLimit}件まで見られます（同じ建物は何度開いても1件）。指摘が採用されると、1件ごとにその月の上限が{quota.reportBonus}件増えます。有料プラン（{PLAN_PRICE_TEXT}）なら無制限です。
               </p>
@@ -189,12 +189,12 @@ export function AccountPage() {
                   支払いの管理（カードの変更・解約）
                 </button>
               ) : null}
-              {!auth.paid && (
+              {planLoaded && !auth.paid && (
                 <button className="btn" onClick={async () => { const e = await openBilling("checkout"); setMsg(e ? { tone: "err", text: e } : null); }}>
                   {auth.planStatus ? `有料プランにする（${PLAN_PRICE_TEXT}・無制限）` : `有料プランを試す（初回1か月無料・その後${PLAN_PRICE_TEXT}）`}
                 </button>
               )}
-              {!auth.paid && (
+              {planLoaded && !auth.paid && (
                 <p className="muted small">
                   お申し込みの前に、<a href={href.legal("terms")}>利用規約</a>と<a href={href.legal("tokushoho")}>特定商取引法に基づく表記</a>をご確認ください。お申し込みをもって同意したものとみなします。
                 </p>
