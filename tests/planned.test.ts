@@ -30,3 +30,14 @@ describe("計画中の建物", () => {
     expect(plannedFeatureCollection([t]).features.length).toBe(1);
   });
 });
+
+import { plannedNotice } from "../src/domain/planned";
+describe("計画中の建物のカード文", () => {
+  it("名前・竣工・高さに「予定」が付く", () => {
+    const f = plannedFeatureCollection([b({ name: "東京トーチタワー", completion: "2028年度", height: 385, levels: 62 })]).features[0];
+    const t = plannedNotice(f.properties);
+    expect(t).toContain("（予定）東京トーチタワー");
+    expect(t).toContain("2028年度（予定）");
+    expect(t).toContain("約385m（予定）");
+  });
+});

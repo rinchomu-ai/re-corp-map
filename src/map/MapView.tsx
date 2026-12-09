@@ -28,6 +28,7 @@ import { DEFAULT_RENDER_HEIGHT_M } from "../components/info";
 import { pickFrontmost } from "./frontmost";
 import { replayFS, setFS } from "./featureStateMemo";
 import { loadExtraBuildingsIn, loadMeasuredHeightsIn, measuredHeightOf } from "../domain/plateau";
+import { plannedNotice } from "../domain/planned";
 import { loadTextHeights } from "../domain/textHeights";
 
 const LOCAL_TAPPABLE = tappableExpression({ building: "building", name: "name", height: "height_m", levels: "levels" });
@@ -752,6 +753,11 @@ export function MapView(p: Props) {
     };
     map.on("click", (e) => {
       if (map.getLayer(L_PIN_DOT) && map.queryRenderedFeatures(e.point, { layers: [L_PIN_DOT] }).length) return;
+      // 計画中・工事中の建物：「予定」と分かる案内をカードに出す
+      if (map.getLayer(L_PLANNED)) {
+        const ph = map.queryRenderedFeatures(e.point, { layers: [L_PLANNED] })[0];
+        if (ph) return latest.current.onNotice?.(plannedNotice(ph.properties as never), { lng: e.lngLat.lng, lat: e.lngLat.lat });
+      }
       setExtraSelected(null);
       const pt = e.point;
       const at = { lng: e.lngLat.lng, lat: e.lngLat.lat };

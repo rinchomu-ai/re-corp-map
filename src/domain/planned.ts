@@ -60,3 +60,16 @@ export function plannedFeatureCollection(list: PlannedBuilding[]) {
     });
   return { type: "FeatureCollection" as const, features };
 }
+
+/** カードに出す案内文（「予定」と分かるように。竣工も「（予定）」付き） */
+export function plannedNotice(p: { name?: unknown; completion?: unknown; levels?: unknown; h?: unknown; developer?: unknown; designer?: unknown; general_contractor?: unknown; confidence?: unknown; note?: unknown }): string {
+  const s = (v: unknown) => (typeof v === "string" ? v : "");
+  const parts = [`${s(p.name)}：計画中・工事中の建物です（形・位置はおおまか）。`, `竣工：${s(p.completion) || "（予定）"}`];
+  const h = Number(p.h);
+  if (h > 0) parts.push(`高さ：約${Math.round(h)}m（予定）`);
+  if (Number(p.levels) > 0) parts.push(`階数：地上${Number(p.levels)}階（予定）`);
+  for (const [k, v] of [["事業者", p.developer], ["設計", p.designer], ["施工", p.general_contractor]] as const) if (s(v)) parts.push(`${k}：${s(v)}`);
+  parts.push(`確度：${s(p.confidence) || "未確認"}`);
+  if (s(p.note)) parts.push(s(p.note));
+  return parts.join("\n");
+}
