@@ -882149,6 +882149,330 @@
    "name": "エイルマンション大分駅前ロゼア",
    "relations": [],
    "memo": "標準検索1回で出ず"
+  },
+  "way/354434863": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "owner",
+    "designer"
+   ],
+   "name": "スカイタワー41",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://mansion-market.com/mansions/detail/77077",
+     "note": "不動産相場サイト1件のみ（未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "アーバンフロント",
+     "source_url": "https://bunshun.jp/articles/-/79219",
+     "note": "山万の子会社（山万アーバンフロント）。2014年破産"
+    }
+   ]
+  },
+  "way/354061007": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ライオンズマンション青葉通",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "古久根建設",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0052930/",
+     "note": "仙台市青葉区大町2丁目の同名物件。階数の一致は未確認"
+    },
+    {
+     "role": "designer",
+     "company": "古久根建設一級建築士事務所",
+     "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/575746/"
+    }
+   ]
+  },
+  "way/1084562818": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "owner",
+    "designer"
+   ],
+   "name": "クレアホームズ琴似駅前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鈴木東建",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0120736/"
+    },
+    {
+     "role": "developer",
+     "company": "セントラル総合開発",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0120736/",
+     "note": "分譲会社「セントラル総合開発 他」"
+    }
+   ]
+  },
+  "way/170403954": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "クリスタルタワー",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/271914048": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ティアラタワー 中島倶楽部",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/214872688": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グランドタワー札幌",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/506840490": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "パシフィックタワー札幌",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/327551363": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ホテルエミシア札幌",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/864078049": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "山形駅西口ワシントンホテル",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/1009056406": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アエル",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/15056008": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ソララガーデン",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/768980935": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "知事公館前タワーレジデンス",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/507126301": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ラフィネタワー札幌南3条",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/378887282": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "PRIMEURBAN札幌リバーフロント",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/759132618": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "NSPタワー",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/1034139442": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ホテルフォルツァ札幌駅前",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/189780207": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "読売北海道ビル",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/271908778": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "AMS TOWER 南6条",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/109963740": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "JMFビル仙台01",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/208977628": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "APA Towers 札幌大通公園",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/189780742": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "北農ビル",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/109828473": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "大樹生命仙台本町ビル",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/109847453": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アパヴィラホテル 仙台駅五橋",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/1123338648": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グレースコートコトニ",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/233453612": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "Brillia Tower 近代美術館前",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/109847456": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "レジディアタワー仙台",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/501289408": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "プライムメゾン大通公園",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/271909002": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "メルキュールホテル札幌",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/108453353": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "ドゥーエ仙台イースト",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/30614286": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "仙台国際ホテル",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/110485337": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グランカーサ仙台五橋",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+  },
+  "way/36185928": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "北海道警察本部",
+   "relations": [],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
   }
  }
 }
