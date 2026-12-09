@@ -153,7 +153,7 @@ export function isSuspectName(name: string): boolean {
   if (/共同体|企業体|共同事業|ジョイントベンチャー|JV$/i.test(s)) return true;
   if (/(?:など|ほか|等|その他)$/.test(s)) return true;
   if (bracketBalance(s) !== 0) return true;
-  if ((s.match(/建設|設計|工務店|組(?![合織])/g) ?? []).length >= 2) return true;
+  if ((s.replace(/建設省|建設局|建設設計/g, "").match(/建設|設計|工務店|組(?![合織])/g) ?? []).length >= 2) return true;
   if (/(?:事業部|事業本部|営業部|営業所|支店|支社|出張所)$/.test(s)) return true;
   if (/〒|番地|d+-d+/.test(s)) return true;
   return false;
