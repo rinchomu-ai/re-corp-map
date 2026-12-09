@@ -18,6 +18,8 @@ export async function onRequestPost({ request, env }: Ctx) {
   // 契約が続いている人はもう一度申し込ませない（二重の課金を防ぐ）。支払いの管理はポータルから
   if (current?.status && LIVE_STATUSES.has(current.status)) return json({ error: "すでに契約中です。支払いの管理から確認してください" }, 409);
   const customer = current?.stripe_customer_id ?? null;
+  // 初回かどうか：記録がない、または顧客IDのない記録（テスト用の古い記録を掃除したあとなど）は、本番ではまだ契約したことがないので初回扱い
+  const firstTime = !current || !current.stripe_customer_id;
   try {
     const s = await stripe(env, "checkout/sessions", {
       mode: "subscription",
@@ -27,7 +29,7 @@ export async function onRequestPost({ request, env }: Ctx) {
       "metadata[user_id]": user.id,
       "subscription_data[metadata][user_id]": user.id,
       // 初めて申し込む人は最初の1か月を無料にする（お試し期間。カードは登録してもらい、終わると自動で課金）
-      ...(current ? {} : { "subscription_data[trial_period_days]": String(TRIAL_DAYS) }),
+      ...(firstTime ? { "subscription_data[trial_period_days]": String(TRIAL_DAYS) } : {}),
       ...(customer ? { customer } : user.email ? { customer_email: user.email } : {}),
       locale: "ja",
       // Stripe が販売者になって各国の税を扱う仕組み（Managed Payments）は使わない。国内向けの月額プランなので自分で販売する

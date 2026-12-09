@@ -48,3 +48,33 @@ describe("テスト用の鍵で作った古い顧客IDの掃除", () => {
     expect(calls.some((c) => c.startsWith("PATCH"))).toBe(true);
   });
 });
+
+import { onRequestPost as checkout } from "../functions/api/checkout";
+
+describe("申し込み：初回の無料期間", () => {
+  const run = async (row: any) => {
+    let body = "";
+    vi.stubGlobal("fetch", async (url: string, init?: any) => {
+      if (url.includes("/auth/v1/user")) return new Response(JSON.stringify({ id: "u1", email: "a@b.c" }), { status: 200 });
+      if (url.includes("/rest/v1/subscriptions") && (init?.method ?? "GET") === "GET") return new Response(JSON.stringify(row ? [row] : []), { status: 200 });
+      if (url.includes("api.stripe.com/v1/customers/")) return new Response(JSON.stringify({ id: "cus_ok" }), { status: 200 });
+      if (url.includes("api.stripe.com/v1/checkout/sessions")) { body = String(init?.body ?? ""); return new Response(JSON.stringify({ url: "https://checkout.test" }), { status: 200 }); }
+      return new Response("", { status: 204 });
+    });
+    const res = await checkout({ request: new Request("https://x.test/api/checkout", { method: "POST", headers: { authorization: "Bearer t" } }), env } as any);
+    return { res, body };
+  };
+  it("記録がない人は初回扱い（30日無料）", async () => {
+    const { res, body } = await run(null);
+    expect(res.status).toBe(200);
+    expect(body).toContain("trial_period_days");
+  });
+  it("テスト用の古い記録を掃除したあと（顧客IDなし・解約済み）も初回扱い", async () => {
+    const { body } = await run({ stripe_customer_id: null, status: "canceled" });
+    expect(body).toContain("trial_period_days");
+  });
+  it("本番で一度契約して解約した人（顧客IDあり）には無料期間を付けない", async () => {
+    const { body } = await run({ stripe_customer_id: "cus_ok", status: "canceled" });
+    expect(body).not.toContain("trial_period_days");
+  });
+});
