@@ -19,7 +19,7 @@ const get = async (u) => {
   writeFileSync(f, t);
   return t;
 };
-const rows = JSON.parse(readFileSync(join(ROOT, "data/focus/pending/tall-23ku-gaps.json"), "utf8")).buildings;
+const rows = JSON.parse(readFileSync(join(ROOT, process.env.GAPS ?? "data/focus/pending/tall-23ku-gaps.json"), "utf8")).buildings;
 const KU = ["minato", "chuo", "chiyoda", "shinjuku", "shibuya", "shinagawa", "bunkyo", "sumida"];
 const ids = new Set();
 for (const ku of KU) for (const m of (await get(`https://bb-building.net/tokyo/${ku}.html`)).matchAll(/deta\/(\d+)\.html/g)) ids.add(m[1]);
@@ -64,6 +64,6 @@ for (const id of ids) {
   const prev = out[hit.x.cid];
   out[hit.x.cid] = { name: hit.x.name ?? title, relations: [...(prev?.relations ?? []), ...rel], unknown: [], ...(y && !prev ? { completed_year: y } : {}) };
 }
-writeFileSync(join(ROOT, "data/focus/pending/tall-23ku-bb.json"), JSON.stringify(out, null, 1) + "\n");
+writeFileSync(join(ROOT, process.env.OUT ?? "data/focus/pending/tall-23ku-bb.json"), JSON.stringify(out, null, 1) + "\n");
 writeFileSync(join(process.env.TEMP ?? "/tmp", "tall-23ku-bb-miss.json"), JSON.stringify(miss, null, 1));
 console.log({ 一覧: ids.size, 取得ページ: pages, 範囲内: n, 照合: Object.keys(out).length, 関係: Object.values(out).reduce((s, b) => s + b.relations.length, 0), 未照合: miss.length });

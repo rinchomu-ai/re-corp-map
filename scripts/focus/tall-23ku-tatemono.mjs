@@ -45,7 +45,7 @@ const clean = (s0) => {
   return ({ 鹿島: "鹿島建設", 竹中: "竹中工務店", 大林: "大林組", 清水: "清水建設", 大成: "大成建設", 戸田: "戸田建設", 安藤: "安藤ハザマ", 間: "安藤ハザマ", 東海興業: "東海興業" })[s] ?? s;
 };
 const norm = (s) => (s ?? "").normalize("NFKC").toLowerCase().replace(/[\s・\-ー‐()（）「」]/g, "").replace(/ビルディング/g, "ビル").replace(/building|bldg\.?/g, "ビル");
-const rows = JSON.parse(readFileSync(join(ROOT, "data/focus/pending/tall-23ku-gaps.json"), "utf8")).buildings;
+const rows = JSON.parse(readFileSync(join(ROOT, process.env.GAPS ?? "data/focus/pending/tall-23ku-gaps.json"), "utf8")).buildings;
 const byName = new Map(rows.filter((r) => r.name).map((r) => [norm(r.name), r]));
 const recs = [];
 for (const s of SITES) for (const p of await all(s)) {
@@ -93,6 +93,6 @@ for (const r of recs) {
   if (rel.length) out[row.cid] = { name: row.name, relations: [...(prev?.relations ?? []), ...rel.filter((x) => x.company)], unknown: [], ...(y && !prev ? { completed_year: y } : {}) };
 }
 writeFileSync(GEO, JSON.stringify(geo));
-writeFileSync(join(ROOT, "data/focus/pending/tall-23ku-tatemono.json"), JSON.stringify(out, null, 1) + "\n");
+writeFileSync(join(ROOT, process.env.OUT ?? "data/focus/pending/tall-23ku-tatemono.json"), JSON.stringify(out, null, 1) + "\n");
 writeFileSync(join(process.env.TEMP ?? "/tmp", "tall-23ku-tatemono-miss.json"), JSON.stringify(miss, null, 1));
 console.log({ 地区内の記事: recs.length, 照合: Object.keys(out).length, 関係: Object.values(out).reduce((s, b) => s + b.relations.length, 0), 未照合: miss.length });
