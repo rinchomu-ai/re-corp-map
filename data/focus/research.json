@@ -359,6 +359,24 @@
      "company": "24時間有人管理",
      "source_url": "http://www.tatemonokiroku.com/2019/02/blog-post_22.html",
      "note": "管理 24時間有人管理。丸の内二重橋ビル（〒100-0005 東京都千代田区丸の内3-2-3、竣工2018年10月12日）建物記録。照合:名前一致"
+    },
+    {
+     "role": "owner",
+     "company": "三菱地所",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal23_06.pdf",
+     "note": "未確認（建築主。高層部は三菱地所と東京會舘の共同所有）"
+    },
+    {
+     "role": "owner",
+     "company": "東京會舘",
+     "source_url": "https://data-max.co.jp/article/26433",
+     "note": "未確認（建築主）"
+    },
+    {
+     "role": "owner",
+     "company": "東京商工会議所",
+     "source_url": "https://data-max.co.jp/article/26433",
+     "note": "未確認（建築主。低層部を区分所有）"
     }
    ],
    "unknown": [],
@@ -508,6 +526,18 @@
      "company": "久米設計",
      "source_url": "https://bb-building.net/tokyo/deta/1509.html",
      "note": "設計 三菱地所設計・日本設計・久米設計。みずほ丸の内タワー・銀行会館（2020年・地上29階・地下4階／約149.7m）bb-building。照合:名前一致・58m"
+    },
+    {
+     "role": "owner",
+     "company": "三菱地所",
+     "source_url": "https://www.watch.impress.co.jp/docs/news/1287652.html",
+     "note": "未確認（みずほFG・全国銀行協会との3者共同事業）"
+    },
+    {
+     "role": "owner",
+     "company": "みずほフィナンシャルグループ",
+     "source_url": "https://www.watch.impress.co.jp/docs/news/1287652.html",
+     "note": "未確認（同上）"
     }
    ],
    "completed_year": 2020
@@ -2251,7 +2281,7 @@
    "completed_year": 2015
   },
   "way/1322157808": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "TODA BUILDING",
    "relations": [
@@ -2272,6 +2302,12 @@
      "company": "戸田建設",
      "source_url": "https://www.toda.co.jp/works/toda_building.html",
      "note": "設計（施工会社自身）／TODA BUILDING／竣工2024／新築（ページに工事種別の明記なし）／設計:戸田建設株式会社／規模:S造（一部RC造・SRC造）地上28階 地下3階 延94,913㎡"
+    },
+    {
+     "role": "owner",
+     "company": "戸田建設",
+     "source_url": "https://decn.co.jp/inc/jigyo_data/TODA%20BUILDING%EF%BC%882024%E5%B9%B410%E6%9C%8831%E6%97%A5%EF%BC%89.pdf",
+     "note": "未確認（本社ビル建て替え。発注者と施工の対応は資料で不明確）"
     }
    ]
   },
@@ -5617,6 +5653,12 @@
      "company": "黒川紀章建築都市計画事務所",
      "source_url": "https://bb-building.net/tokyo/deta/356.html",
      "note": "設計 黒川紀章建築都市計画事務所。コンシェリア西新宿 TOWER'S WEST（2008年・44階）bb-building。照合:座標から20m（名前未照合・未確認）"
+    },
+    {
+     "role": "owner",
+     "company": "クレアスライフ",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000074696/",
+     "note": "未確認（施主・分譲会社。現在の所有は住戸ごと）"
     }
    ],
    "completed_year": 2008
@@ -19336,7 +19378,7 @@
    ]
   },
   "way/1031574148": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "白金ザ・スカイ（東棟）",
    "relations": [
@@ -19363,6 +19405,18 @@
      "company": "梓設計",
      "source_url": "https://www.obayashi.co.jp/works/detail/work_2712.html",
      "note": "設計／白金ザ・スカイ／竣工2023／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:梓設計"
+    },
+    {
+     "role": "owner",
+     "company": "白金一丁目東部北地区市街地再開発組合",
+     "source_url": "https://www2.panasonic.biz/jp/solution/report/archi/vol45/adr45_15_16.pdf",
+     "note": "未確認（施主。東棟の分譲は野村不動産ほか）"
+    },
+    {
+     "role": "owner",
+     "company": "野村不動産",
+     "source_url": "https://www.nomu.com/pro/bukken_local_id/R7570226/",
+     "note": "未確認（分譲会社。現在の所有は住戸ごと）"
     }
    ]
   },
@@ -20110,7 +20164,7 @@
    ]
   },
   "way/1158764428": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-09",
    "unknown": [
     "property_manager"
    ],
@@ -20139,6 +20193,12 @@
      "company": "十条駅西口地区市街地再開発組合",
      "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
      "note": "東京都 建築物環境計画書の建築主（建物番号200336・「ザ・タワー十条」・完了・竣工2024.9・延べ81128.83㎡）"
+    },
+    {
+     "role": "owner",
+     "company": "十条駅西口地区市街地再開発組合",
+     "source_url": "https://www.watch.impress.co.jp/docs/news/1643675.html",
+     "note": "未確認（施行者）"
     }
    ]
   },
@@ -21076,6 +21136,12 @@
      "company": "高輪一丁目開発計画設計監理共同体",
      "source_url": "http://www.tatemonokiroku.com/2017/09/takanawa-residence-1-27-37-152132003.html",
      "note": "設計者 （仮称）高輪一丁目開発計画設計監理共同体（株式会社長谷工コーポレーション、株式会社三菱地所設計）。高輪ザ・レジデンス、TAKANAWA The RESIDENCE（東京都港区高輪1-27-37、竣工平成17年11月18日（2005年））建物記録。照合:住所から45m・地上47階が一致（名前未照合・未確認）"
+    },
+    {
+     "role": "owner",
+     "company": "東京建物",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000059886/overview/",
+     "note": "未確認（分譲会社。近鉄不動産・相模鉄道・東武鉄道と共同）"
     }
    ],
    "completed_year": 2005
@@ -24187,7 +24253,7 @@
    "completed_year": 1997
   },
   "way/591371371": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "ブリリアタワーズ目黒ノースレジデンス",
    "relations": [
@@ -24220,6 +24286,12 @@
      "company": "大成建設、竹中工務店",
      "source_url": "https://t23m-navi.jp/indexes/d/4189630",
      "note": "2017年12月築・40階（マンションナビ「ブリリアタワーズ目黒ノースレジデンス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "owner",
+     "company": "東京建物",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000074418/",
+     "note": "未確認（施主。首都圏不燃建築公社と共同）"
     }
    ]
   },
@@ -25381,6 +25453,12 @@
      "company": "東五反田二丁目第二地区市街地再開発組合",
      "source_url": "https://bb-building.net/tokyo/deta/699.html",
      "note": "建築主 東五反田二丁目第二地区市街地再開発組合。パークタワーグランスカイ（2010年・44階）bb-building。照合:名前一致・29m"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000070898/",
+     "note": "未確認（施主。現在の所有は住戸ごと）"
     }
    ],
    "completed_year": 2010
@@ -26948,6 +27026,18 @@
      "company": "三菱地所設計",
      "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal51_01.pdf",
      "note": "日本エレベーター協会 Elevator Journal クローズアップ「田町タワー」・所在地 東京都港区芝五丁目33番11号・竣工 2023年9月25日・照合：所在地（東京都港区芝五丁目３３番）から122m以内で名前が一致"
+    },
+    {
+     "role": "owner",
+     "company": "三菱重工業",
+     "source_url": "https://www.mhi.com/jp/group/tmcbldg/business/building/tower",
+     "note": "未確認（建築主は田町ビル・徳栄商事・三菱重工の3社連名）"
+    },
+    {
+     "role": "owner",
+     "company": "徳栄商事",
+     "source_url": "https://travel.watch.impress.co.jp/docs/news/1534147.html",
+     "note": "未確認"
     }
    ],
    "completed_year": 2023
@@ -27271,7 +27361,7 @@
    ]
   },
   "way/1064807205": {
-   "checked_at": "2026-11-15",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "パークコート文京小石川ザタワー",
    "relations": [
@@ -27304,6 +27394,12 @@
      "company": "三井不動産レジデンシャルサービス",
      "source_url": "https://t23m-navi.jp/indexes/d/4211157",
      "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000407074/overview/",
+     "note": "未確認（施主。三菱地所レジデンス・新日鉄興和不動産と共同）"
     }
    ]
   },
@@ -28793,7 +28889,7 @@
    "memo": "日建連サステナブル建築事例集に施工者の記載があったが、資料が「記載内容の二次利用を禁止」としているため出典に使わず未登録"
   },
   "way/1028684458": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "パークタワー勝どきミッド",
    "relations": [
@@ -28820,6 +28916,18 @@
      "company": "三井不動産レジデンシャルサービス",
      "source_url": "https://t23m-navi.jp/indexes/d/4210923",
      "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000810919/",
+     "note": "未確認（施主。勝どき東地区再開発組合の事業）"
+    },
+    {
+     "role": "owner",
+     "company": "清水建設",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000810919/",
+     "note": "未確認（施主・分譲会社に併記）"
     }
    ]
   },
@@ -28849,7 +28957,7 @@
    ]
   },
   "way/381147498": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "ザ・パークハウス晴海タワーズ・ティアロレジデンス",
    "relations": [
@@ -28870,6 +28978,12 @@
      "company": "三菱地所コミュニティ",
      "source_url": "https://t23m-navi.jp/indexes/d/3210876",
      "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "owner",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000073955/overview/",
+     "note": "未確認（分譲会社。現在の所有は住戸ごと）"
     }
    ]
   },
@@ -116908,6 +117022,18 @@
      "company": "鹿島建設建築設計本部",
      "source_url": "http://www.tatemonokiroku.com/2022/09/hareza-tower.html",
      "note": "設計者 鹿島建設株式会社建築設計本部。Hareza Tower（ハレザタワー）（〒170-0013 東京都豊島区東池袋1-18-1、竣工2020年5月）建物記録。照合:名前一致"
+    },
+    {
+     "role": "owner",
+     "company": "東京建物",
+     "source_url": "https://office.tatemono.com/wp-content/uploads/2024/02/e1742a3831de586aa72b6f01bd28926f.pdf",
+     "note": "未確認（発注者。サンケイビルと共同）"
+    },
+    {
+     "role": "owner",
+     "company": "サンケイビル",
+     "source_url": "https://www.nikkenren.com/kenchiku/sb/pdf/622/05-067.pdf",
+     "note": "未確認（発注者。東京建物と共同）"
     }
    ],
    "completed_year": 2020

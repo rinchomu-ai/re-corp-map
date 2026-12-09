@@ -1,0 +1,27 @@
+{
+"way/381147498":{"name":"ザ・パークハウス晴海タワーズ・ティアロレジデンス","relations":[
+{"role":"owner","company":"三菱地所レジデンス","source_url":"https://www.livable.co.jp/mansion/library/000000073955/overview/","note":"未確認（分譲会社。現在の所有は住戸ごと）"}]},
+"way/1322157808":{"name":"TODA BUILDING","relations":[
+{"role":"owner","company":"戸田建設","source_url":"https://decn.co.jp/inc/jigyo_data/TODA%20BUILDING%EF%BC%882024%E5%B9%B410%E6%9C%8831%E6%97%A5%EF%BC%89.pdf","note":"未確認（本社ビル建て替え。発注者と施工の対応は資料で不明確）"}]},
+"way/1028684458":{"name":"パークタワー勝どきミッド","relations":[
+{"role":"owner","company":"三井不動産レジデンシャル","source_url":"https://www.livable.co.jp/mansion/library/000000810919/","note":"未確認（施主。勝どき東地区再開発組合の事業）"},
+{"role":"owner","company":"清水建設","source_url":"https://www.livable.co.jp/mansion/library/000000810919/","note":"未確認（施主・分譲会社に併記）"},
+{"role":"general_contractor","company":"清水建設","source_url":"https://www.livable.co.jp/mansion/library/000000810919/","note":"未確認"}]},
+"way/99293081":{"name":"HarezaTower","relations":[
+{"role":"owner","company":"東京建物","source_url":"https://office.tatemono.com/wp-content/uploads/2024/02/e1742a3831de586aa72b6f01bd28926f.pdf","note":"未確認（発注者。サンケイビルと共同）"},
+{"role":"owner","company":"サンケイビル","source_url":"https://www.nikkenren.com/kenchiku/sb/pdf/622/05-067.pdf","note":"未確認（発注者。東京建物と共同）"}]},
+"way/1031574148":{"name":"白金ザ・スカイ（東棟）","relations":[
+{"role":"owner","company":"白金一丁目東部北地区市街地再開発組合","source_url":"https://www2.panasonic.biz/jp/solution/report/archi/vol45/adr45_15_16.pdf","note":"未確認（施主。東棟の分譲は野村不動産ほか）"},
+{"role":"owner","company":"野村不動産","source_url":"https://www.nomu.com/pro/bukken_local_id/R7570226/","note":"未確認（分譲会社。現在の所有は住戸ごと）"}]},
+"way/1031568319":{"name":"田町タワー","relations":[
+{"role":"owner","company":"三菱重工業","source_url":"https://www.mhi.com/jp/group/tmcbldg/business/building/tower","note":"未確認（建築主は田町ビル・徳栄商事・三菱重工の3社連名）"},
+{"role":"owner","company":"徳栄商事","source_url":"https://travel.watch.impress.co.jp/docs/news/1534147.html","note":"未確認"},
+{"role":"designer","company":"三菱地所設計","source_url":"https://mag.tecture.jp/project/20240828-tamachi-tower/","note":""}]},
+"way/170810743":{"name":"ステーションガーデンタワー","relations":[
+{"role":"general_contractor","company":"西松建設","source_url":"https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Station_Garden_Tower","note":"未確認（Wikipedia系）"},
+{"role":"designer","company":"日本設計","source_url":"https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Station_Garden_Tower","note":""}]},
+"way/187653511":{"name":"パークタワーグランスカイ","relations":[
+{"role":"owner","company":"三井不動産レジデンシャル","source_url":"https://www.livable.co.jp/mansion/library/000000070898/","note":"未確認（施主。現在の所有は住戸ごと）"},
+{"role":"general_contractor","company":"鹿島建設","source_url":"https://www.livable.co.jp/mansion/library/000000070898/","note":"未確認（奥村建設との共同）"},
+{"role":"general_contractor","company":"奥村組","source_url":"https://www.livable.co.jp/mansion/library/000000070898/","note":"未確認（資料表記は奥村建設）"}]}
+}
