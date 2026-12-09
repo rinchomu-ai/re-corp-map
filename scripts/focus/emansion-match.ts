@@ -24,7 +24,7 @@ async function geocode(q: string) {
     return (cache[q] = g ? { pt: g.geometry.coordinates, title: (g.properties.title ?? "").normalize("NFKC") } : null);
   } catch { return null; }
 }
-const cleanAddr = (a: string) => a.normalize("NFKC").split(/（|\(|、|及び/)[0].replace(/他.*$/, "").replace(/番地?(\d+)?/, (m, d) => (d ? "-" + d : "")).replace(/(\d)丁目(\d)/, "$1-$2").replace(/-+$/, "");
+const cleanAddr = (a: string) => a.normalize("NFKC").split(/（|\(|、|及び/)[0].replace(/他.*$/, "").replace(/番地?(\d+)?/, (_m, d) => (d ? "-" + d : "")).replace(/(\d)丁目(\d)/, "$1-$2").replace(/-+$/, "");
 const clean = (c: string) => c.replace(/^\[[^\]]*\]/, "").replace(/株式会社|有限会社/g, "").replace(/\s+.*$/, "").trim();
 const bad = (c: string) => !c || /共同企業体|JV|・|、|\/|,|など|等|他/.test(c);
 
