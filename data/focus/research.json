@@ -881176,6 +881176,283 @@
      "note": "施主（分譲時）"
     }
    ]
+  },
+  "way/508060182": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "owner",
+    "designer"
+   ],
+   "name": "D'グラフォート札幌ステーションタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大和ハウス工業",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000403384/",
+     "note": "大成建設・東急建設・住友石炭鉱業とのJV（掲載1サイトのみ・未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0000027/",
+     "note": "分譲会社として掲載"
+    }
+   ]
+  },
+  "way/378066770": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ココノススキノ",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://www.fashionsnap.com/article/2023-05-08/coconosusukino-2023autumn/",
+     "note": "東急不動産・竹中工務店ほかが開発に参画（竹中の役割は未確認）"
+    }
+   ]
+  },
+  "way/1441895176": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "owner"
+   ],
+   "name": "パークホームズ仙台中央",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM2063719/"
+    },
+    {
+     "role": "designer",
+     "company": "INA新建築研究所",
+     "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/2332494/",
+     "note": "大林組と設計"
+    }
+   ]
+  },
+  "way/919965237": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "owner",
+    "designer"
+   ],
+   "name": "ザ・タワーズフロンティア札幌ノースタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0171824/",
+     "note": "岩田地崎建設・田中組とのJVの可能性（未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://kyodonewsprwire.jp/release/201709286213",
+     "note": "住友不動産・大京との3社共同"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://kyodonewsprwire.jp/release/201709286213",
+     "note": "3社共同"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://kyodonewsprwire.jp/release/201709286213",
+     "note": "3社共同"
+    }
+   ]
+  },
+  "way/368942514": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "designer"
+   ],
+   "name": "ツインタワー広瀬川春圃 North23",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000460058/",
+     "note": "錢高組とのJV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000460058/",
+     "note": "鹿島建設とのJV"
+    },
+    {
+     "role": "developer",
+     "company": "住友商事",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000460058/",
+     "note": "施主として掲載"
+    }
+   ]
+  },
+  "way/368942447": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "designer"
+   ],
+   "name": "ツインタワー広瀬川春圃 SOUTH21",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000460058/",
+     "note": "錢高組とのJV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000460058/",
+     "note": "鹿島建設とのJV"
+    },
+    {
+     "role": "developer",
+     "company": "住友商事",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000460058/",
+     "note": "施主として掲載"
+    }
+   ]
+  },
+  "way/908951548": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "owner",
+    "designer"
+   ],
+   "name": "レーベン山形THE MIDTOWER",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大豊建設",
+     "source_url": "https://www.homes.co.jp/archive/c-25883/",
+     "note": "LIFULL HOME'S掲載（参考情報）"
+    },
+    {
+     "role": "developer",
+     "company": "タカラレーベン",
+     "source_url": "https://leben.co.jp/pdf/news/press_20190531.pdf"
+    }
+   ]
+  },
+  "way/1561085091": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "name": "レーベン福島 ザ ミッドタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "タカラレーベン",
+     "source_url": "https://www.leben.co.jp/pdf/news/press_20201007-2.pdf",
+     "note": "レーベン福島THE MID TOWER（2020年販売）"
+    }
+   ]
+  },
+  "way/256136815": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "owner",
+    "designer"
+   ],
+   "name": "ヴェルビュタワー琴似",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0000059/",
+     "note": "マンションナビでは鉄建建設も併記（JVの可能性・未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0000059/",
+     "note": "旧分譲主として掲載"
+    }
+   ]
+  },
+  "way/113382186": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "owner",
+    "designer"
+   ],
+   "name": "シティハウス仙台榴岡ツインタワーズSKYWING",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0053134/",
+     "note": "分譲時パンフレット由来"
+    }
+   ]
+  },
+  "way/1015018023": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "name": "ホテルグランバッハ仙台",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "宮城商事",
+     "source_url": "https://www.value-press.com/pressrelease/227723",
+     "note": "商業・オフィスビルの所有者として2020年プレスリリースに記載"
+    }
+   ]
+  },
+  "way/712086440": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "owner",
+    "designer"
+   ],
+   "name": "D'グラフォート長町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0052595/",
+     "note": "分譲時パンフレット由来"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0052595/",
+     "note": "分譲会社として掲載"
+    }
+   ]
+  },
+  "way/106203905": {
+   "checked_at": "2026-12-10",
+   "unknown": [
+    "owner",
+    "designer"
+   ],
+   "name": "パークホームズ定禅寺通",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0000079/",
+     "note": "青葉区春日町・17階の同名物件（分譲時パンフレット由来）"
+    }
+   ]
   }
  }
 }

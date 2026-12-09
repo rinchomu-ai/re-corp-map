@@ -1,0 +1,9984 @@
+{
+ "about": "北海道・東北の高さ50m以上（不明は15階以上）で施工・開発・所有・設計のどれかが未確認",
+ "buildings": [
+  {
+   "cid": "way/254461663",
+   "pref": "fukushima",
+   "name": null,
+   "height": 230,
+   "levels": null,
+   "lng": 141.01921498775482,
+   "lat": 37.2390197828164,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/555329080",
+   "pref": "hokkaido",
+   "name": null,
+   "height": 200,
+   "levels": null,
+   "lng": 141.5882295370102,
+   "lat": 42.63612535721381,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1120633662",
+   "pref": "hokkaido",
+   "name": "ONE札幌ステーションタワー",
+   "height": 175.2,
+   "levels": 48,
+   "lng": 141.35299444198608,
+   "lat": 43.07087853564186,
+   "need": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/199758828",
+   "pref": "hokkaido",
+   "name": "さっぽろテレビ塔",
+   "height": 147.2,
+   "levels": null,
+   "lng": 141.3562399148941,
+   "lat": 43.061218035575834,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/354434863",
+   "pref": "yamagata",
+   "name": "スカイタワー41",
+   "height": null,
+   "levels": 41,
+   "lng": 140.28182208538055,
+   "lat": 38.13864089160047,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/261438085",
+   "pref": "hokkaido",
+   "name": "プレミスト琴似スカイクロスタワー",
+   "height": null,
+   "levels": 40,
+   "lng": 141.3019037246704,
+   "lat": 43.08212042158838,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/508060182",
+   "pref": "hokkaido",
+   "name": "D'グラフォート札幌ステーションタワー",
+   "height": null,
+   "levels": 40,
+   "lng": 141.35030686855316,
+   "lat": 43.07077272908037,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/210554210",
+   "pref": "hokkaido",
+   "name": "シティタワー 札幌大通",
+   "height": null,
+   "levels": 40,
+   "lng": 141.35949611663818,
+   "lat": 43.06265251032661,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/817295234",
+   "pref": "akita",
+   "name": null,
+   "height": null,
+   "levels": 40,
+   "lng": 140.15267372131348,
+   "lat": 39.71484997921415,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/377671970",
+   "pref": "hokkaido",
+   "name": "さっぽろ創世スクエア",
+   "height": 131,
+   "levels": 28,
+   "lng": 141.35482370853424,
+   "lat": 43.06346379676095,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "operator",
+    "designer",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/378919418",
+   "pref": "hokkaido",
+   "name": "プレミスト 札幌ターミナルタワー",
+   "height": 128.1,
+   "levels": 38,
+   "lng": 141.35506510734558,
+   "lat": 43.07080799795449,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/481384876",
+   "pref": "hokkaido",
+   "name": "JRタワー",
+   "height": null,
+   "levels": 38,
+   "lng": 141.3518625497818,
+   "lat": 43.06838223586347,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "designer",
+    "general_contractor",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/170403954",
+   "pref": "hokkaido",
+   "name": "クリスタルタワー",
+   "height": null,
+   "levels": 37,
+   "lng": 141.34581685066223,
+   "lat": 43.057945269461676,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1086603435",
+   "pref": "hokkaido",
+   "name": "ザ・タワー",
+   "height": null,
+   "levels": 36,
+   "lng": 142.63093829154968,
+   "lat": 43.06348339291885,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1086603442",
+   "pref": "hokkaido",
+   "name": "ザ・タワー",
+   "height": null,
+   "levels": 36,
+   "lng": 142.63152837753296,
+   "lat": 43.063495150610585,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1158906642",
+   "pref": "hokkaido",
+   "name": "ライオンズタワー札幌",
+   "height": 117.14,
+   "levels": 28,
+   "lng": 141.35304808616638,
+   "lat": 43.0577806466715,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/864078049",
+   "pref": "yamagata",
+   "name": "山形駅西口ワシントンホテル",
+   "height": 114.65,
+   "levels": 24,
+   "lng": 140.32673835754395,
+   "lat": 38.24979568267173,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/106615855",
+   "pref": "miyagi",
+   "name": "ライオンズタワー仙台長町",
+   "height": 113,
+   "levels": 31,
+   "lng": 140.88472366333008,
+   "lat": 38.22853488547453,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/271914048",
+   "pref": "hokkaido",
+   "name": "ティアラタワー 中島倶楽部",
+   "height": null,
+   "levels": 33,
+   "lng": 141.3536113500595,
+   "lat": 43.05031728268614,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "relation/21811869",
+   "pref": "miyagi",
+   "name": null,
+   "height": 108.8,
+   "levels": null,
+   "lng": 140.78306794166565,
+   "lat": 38.23626718682024,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/105141900",
+   "pref": "miyagi",
+   "name": "ドコモ東北ビル",
+   "height": 108,
+   "levels": 21,
+   "lng": 140.87416112422943,
+   "lat": 38.270022637389935,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "operator",
+    "designer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1086603424",
+   "pref": "hokkaido",
+   "name": "リゾナーレトマム",
+   "height": null,
+   "levels": 32,
+   "lng": 142.63462901115417,
+   "lat": 43.06685775789811,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1086603437",
+   "pref": "hokkaido",
+   "name": "リゾナーレトマム",
+   "height": null,
+   "levels": 32,
+   "lng": 142.63396382331848,
+   "lat": 43.067026275321155,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "relation/15066295",
+   "pref": "miyagi",
+   "name": "ライオンズタワー仙台広瀬",
+   "height": null,
+   "levels": 32,
+   "lng": 140.8563244342804,
+   "lat": 38.270077388266266,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/783521034",
+   "pref": "hokkaido",
+   "name": "シティタワー札幌",
+   "height": 105.35,
+   "levels": 31,
+   "lng": 141.3560575246811,
+   "lat": 43.06687343395701,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/214872688",
+   "pref": "hokkaido",
+   "name": "グランドタワー札幌",
+   "height": null,
+   "levels": 31,
+   "lng": 141.35974824428558,
+   "lat": 43.05852144574682,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/506840490",
+   "pref": "hokkaido",
+   "name": "パシフィックタワー札幌",
+   "height": null,
+   "levels": 31,
+   "lng": 141.35673880577087,
+   "lat": 43.06679897264155,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/327551363",
+   "pref": "hokkaido",
+   "name": "ホテルエミシア札幌",
+   "height": null,
+   "levels": 31,
+   "lng": 141.47278726100922,
+   "lat": 43.040316362402834,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/108228612",
+   "pref": "miyagi",
+   "name": "パークタワー台原",
+   "height": null,
+   "levels": 31,
+   "lng": 140.87461709976196,
+   "lat": 38.293081737805394,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1009056406",
+   "pref": "miyagi",
+   "name": "アエル",
+   "height": null,
+   "levels": 31,
+   "lng": 140.88088810443878,
+   "lat": 38.26270670680212,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "other"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/783515135",
+   "pref": "hokkaido",
+   "name": "ラ・トゥール札幌伊藤ガーデン",
+   "height": 99.99,
+   "levels": 30,
+   "lng": 141.34310245513916,
+   "lat": 43.06657558815248,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator",
+    "general_contractor"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/338580899",
+   "pref": "miyagi",
+   "name": "シティタワー仙台一番町レジデンス",
+   "height": 99.98,
+   "levels": 30,
+   "lng": 140.87387144565582,
+   "lat": 38.25785007195758,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "designer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "relation/15056008",
+   "pref": "miyagi",
+   "name": "ソララガーデン",
+   "height": 99.28,
+   "levels": 29,
+   "lng": 140.88196635246277,
+   "lat": 38.263877642169724,
+   "need": [
+    "general_contractor",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "owner"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/256136815",
+   "pref": "hokkaido",
+   "name": "琴似タワープラザヴェルビュタワー琴似",
+   "height": null,
+   "levels": 30,
+   "lng": 141.30602896213531,
+   "lat": 43.08141517045601,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/194940092",
+   "pref": "hokkaido",
+   "name": "ザ・ライオンズ大通公園タワー",
+   "height": null,
+   "levels": 30,
+   "lng": 141.34202420711517,
+   "lat": 43.059861916561495,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/768980935",
+   "pref": "hokkaido",
+   "name": "知事公館前タワーレジデンス",
+   "height": null,
+   "levels": 30,
+   "lng": 141.33099496364594,
+   "lat": 43.0620215023442,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/507126301",
+   "pref": "hokkaido",
+   "name": "ラフィネタワー札幌南3条",
+   "height": null,
+   "levels": 30,
+   "lng": 141.3605099916458,
+   "lat": 43.05873702051613,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/304649162",
+   "pref": "hokkaido",
+   "name": "ザ・タワー中島公園ラピス・ライオンズスクエア",
+   "height": null,
+   "levels": 30,
+   "lng": 141.3570338487625,
+   "lat": 43.044115414396636,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/378887282",
+   "pref": "hokkaido",
+   "name": "PRIMEURBAN札幌リバーフロント",
+   "height": null,
+   "levels": 30,
+   "lng": 141.35844469070435,
+   "lat": 43.050035036813384,
+   "need": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/366340843",
+   "pref": "miyagi",
+   "name": "ライオンズタワー勾当台通",
+   "height": null,
+   "levels": 30,
+   "lng": 140.86679577827454,
+   "lat": 38.278247440976024,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "designer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/358587567",
+   "pref": "miyagi",
+   "name": "ザ・ライオンズ定禅寺タワー",
+   "height": null,
+   "levels": 30,
+   "lng": 140.86776673793793,
+   "lat": 38.26712078188118,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/109847446",
+   "pref": "miyagi",
+   "name": "アップルタワーズ仙台ブローディアタワー",
+   "height": null,
+   "levels": 30,
+   "lng": 140.88218092918396,
+   "lat": 38.25423581730814,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1079666214",
+   "pref": "hokkaido",
+   "name": "ファインシティ札幌 ザ・タワー大通公園",
+   "height": 98.6,
+   "levels": 31,
+   "lng": 141.34688436985016,
+   "lat": 43.057898234423874,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [
+    "property_manager"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/1130136498",
+   "pref": "hokkaido",
+   "name": "プレミストタワー新さっぽろ",
+   "height": 98.51,
+   "levels": 30,
+   "lng": 141.47598445415497,
+   "lat": 43.03839910443701,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1158907593",
+   "pref": "hokkaido",
+   "name": "ザ・札幌タワーズ ウエストタワー",
+   "height": 96,
+   "levels": 30,
+   "lng": 141.3575702905655,
+   "lat": 43.06941682142043,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1158907594",
+   "pref": "hokkaido",
+   "name": "ザ・札幌タワーズ イーストタワー",
+   "height": 96,
+   "levels": 30,
+   "lng": 141.35781705379486,
+   "lat": 43.06928749918081,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/155592634",
+   "pref": "hokkaido",
+   "name": "北洋大通センター",
+   "height": 96,
+   "levels": 19,
+   "lng": 141.35203957557678,
+   "lat": 43.06164524604649,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/108087856",
+   "pref": "hokkaido",
+   "name": null,
+   "height": 96,
+   "levels": null,
+   "lng": 145.80849766731262,
+   "lat": 43.385097691869625,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/110239779",
+   "pref": "miyagi",
+   "name": "ザ・レジデンス一番町",
+   "height": null,
+   "levels": 29,
+   "lng": 140.87621569633484,
+   "lat": 38.25562172408262,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/177146143",
+   "pref": "akita",
+   "name": "ベルドゥムール ランドマーク秋田",
+   "height": 95.33,
+   "levels": 30,
+   "lng": 140.1190710067749,
+   "lat": 39.71800667381097,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "operator",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1158905251",
+   "pref": "hokkaido",
+   "name": null,
+   "height": 94.33,
+   "levels": 29,
+   "lng": 141.34251236915588,
+   "lat": 43.0567341057412,
+   "need": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner",
+    "operator"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「ブランズタワー札幌大通公園」（北海道札幌市中央区南二条西１０丁目１－１、29階、管理会社 東急コミュニティー・旧分譲主 東急不動産・施工 佐藤工業、https://t23m-navi.jp/indexes/d/4212162）と対応する可能性（推定・距離4m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/711615343",
+   "pref": "miyagi",
+   "name": "パークタワーあすと長町",
+   "height": 92.84,
+   "levels": 28,
+   "lng": 140.8865261077881,
+   "lat": 38.22829890040818,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/340028874",
+   "pref": "hokkaido",
+   "name": "シティタワー円山神宮鳥居前",
+   "height": null,
+   "levels": 28,
+   "lng": 141.31773948669434,
+   "lat": 43.058494008903644,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "designer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/507865783",
+   "pref": "hokkaido",
+   "name": "ブランズタワー札幌",
+   "height": null,
+   "levels": 28,
+   "lng": 141.34717404842377,
+   "lat": 43.06974600407188,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "designer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/219725142",
+   "pref": "hokkaido",
+   "name": "ライオンズマンション札幌スカイタワー",
+   "height": null,
+   "levels": 28,
+   "lng": 141.3724136352539,
+   "lat": 43.06503930786203,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/109963975",
+   "pref": "miyagi",
+   "name": "シティタワー仙台五橋",
+   "height": null,
+   "levels": 28,
+   "lng": 140.87969183921814,
+   "lat": 38.255090954398426,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/225775687",
+   "pref": "miyagi",
+   "name": "仙台第一生命タワービルディング",
+   "height": 91.8,
+   "levels": 21,
+   "lng": 140.87175250053406,
+   "lat": 38.264357804453645,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "operator"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/105141906",
+   "pref": "miyagi",
+   "name": "宮城県庁",
+   "height": 89.8,
+   "levels": 18,
+   "lng": 140.8715808391571,
+   "lat": 38.26865385206762,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "operator",
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1499882742",
+   "pref": "hokkaido",
+   "name": "プレミストタワーズ札幌苗穂ブライトゲート",
+   "height": 89.69,
+   "levels": 27,
+   "lng": 141.3723224401474,
+   "lat": 43.0679002070838,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/51840122",
+   "pref": "iwate",
+   "name": "湯田ダム",
+   "height": 89.5,
+   "levels": null,
+   "lng": 140.88465929031372,
+   "lat": 39.303018159276164,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1441895176",
+   "pref": "miyagi",
+   "name": "パークホームズ仙台中央",
+   "height": 89.07,
+   "levels": 25,
+   "lng": 140.88098466396332,
+   "lat": 38.257091851617574,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/919963360",
+   "pref": "hokkaido",
+   "name": "ザ・グランアルト札幌 苗穂ステーションタワー",
+   "height": 88.99,
+   "levels": 27,
+   "lng": 141.37144267559052,
+   "lat": 43.0695461433872,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1115672520",
+   "pref": "miyagi",
+   "name": "アーバンネット仙台中央ビル",
+   "height": 88.7,
+   "levels": 19,
+   "lng": 140.87732076644897,
+   "lat": 38.25792168124743,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/36185928",
+   "pref": "hokkaido",
+   "name": "北海道警察本部",
+   "height": 87.6,
+   "levels": null,
+   "lng": 141.3462996482849,
+   "lat": 43.06347555445644,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1061896740",
+   "pref": "hokkaido",
+   "name": "札幌ホテルバイグランベル",
+   "height": null,
+   "levels": 26,
+   "lng": 141.35745227336884,
+   "lat": 43.06947168531845,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/711615353",
+   "pref": "miyagi",
+   "name": "シティタワー長町新都心",
+   "height": 85.5,
+   "levels": 24,
+   "lng": 140.88803887367249,
+   "lat": 38.22470846174849,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/961446403",
+   "pref": "hokkaido",
+   "name": "プレミストタワーズ札幌苗穂 アクアゲート",
+   "height": 85.29,
+   "levels": 25,
+   "lng": 141.37379229068756,
+   "lat": 43.068103992071066,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1158339092",
+   "pref": "hokkaido",
+   "name": "ブランズタワー アイム札幌大通公園",
+   "height": 83.3,
+   "levels": 26,
+   "lng": 141.3407850265503,
+   "lat": 43.061394407231845,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/711615361",
+   "pref": "miyagi",
+   "name": null,
+   "height": 83,
+   "levels": 5,
+   "lng": 140.887593626976,
+   "lat": 38.22360432409133,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/190439262",
+   "pref": "hokkaido",
+   "name": "札幌センタービル",
+   "height": null,
+   "levels": 25,
+   "lng": 141.34596705436707,
+   "lat": 43.066520721662215,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 鹿島建設の実績「札幌センタービル共用部（リニューアル）」（https://www.kajima.co.jp/project/detail/202108scb.html）。施工:鹿島建設 発注:明治安田生命保険。"
+  },
+  {
+   "cid": "way/238064679",
+   "pref": "iwate",
+   "name": null,
+   "height": null,
+   "levels": 25,
+   "lng": 141.13863229751587,
+   "lat": 39.700269540238544,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/229400042",
+   "pref": "miyagi",
+   "name": "ライオンズタワー仙台大手町",
+   "height": null,
+   "levels": 25,
+   "lng": 140.86351811885834,
+   "lat": 38.2580606873145,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/112791924",
+   "pref": "miyagi",
+   "name": "シティタワー勾当台公園",
+   "height": null,
+   "levels": 25,
+   "lng": 140.86748242378235,
+   "lat": 38.26807684867964,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/338580757",
+   "pref": "miyagi",
+   "name": null,
+   "height": null,
+   "levels": 25,
+   "lng": 140.86923122406006,
+   "lat": 38.258583010765236,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「ザ・青葉通レジデンス」（宮城県仙台市青葉区一番町２丁目９－２８、24階、管理会社 住友不動産建物サービス・旧分譲主 野村不動産・施工 大林組、https://t23m-navi.jp/indexes/d/2993221）と対応する可能性（推定・距離56m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/304524095",
+   "pref": "fukushima",
+   "name": null,
+   "height": null,
+   "levels": 25,
+   "lng": 140.38794100284576,
+   "lat": 37.40160924654173,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「D&#039;グラフォートザタワー郡山」（福島県郡山市駅前２丁目１３－１３、26階、管理会社 大和ライフネクスト・旧分譲主 大和ハウス工業・施工 鹿島建設、https://t23m-navi.jp/indexes/d/439100）と対応する可能性（推定・距離34m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/711615363",
+   "pref": "miyagi",
+   "name": "シティタワーあすとレジデンシャル",
+   "height": 80.75,
+   "levels": 24,
+   "lng": 140.8881515264511,
+   "lat": 38.22369703858493,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor"
+   ],
+   "checked": true,
+   "unk": [
+    "property_manager"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/759132618",
+   "pref": "aomori",
+   "name": "NSPタワー",
+   "height": 80,
+   "levels": null,
+   "lng": 141.52255296707153,
+   "lat": 40.516429604550126,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1090672095",
+   "pref": "miyagi",
+   "name": "プラウドタワー仙台晩翠通セントラル",
+   "height": 79.99,
+   "levels": 24,
+   "lng": 140.86595356464386,
+   "lat": 38.27031744931367,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1077613881",
+   "pref": "miyagi",
+   "name": "グランドメゾン勾当台通ザ・タワー",
+   "height": 79.99,
+   "levels": 24,
+   "lng": 140.86744487285614,
+   "lat": 38.27760313515637,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/198902947",
+   "pref": "hokkaido",
+   "name": "クルーザーバレータワーS2",
+   "height": null,
+   "levels": 24,
+   "lng": 141.34524285793304,
+   "lat": 43.057149588548086,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/597738371",
+   "pref": "miyagi",
+   "name": "仙台ファーストタワー",
+   "height": null,
+   "levels": 24,
+   "lng": 140.87419867515564,
+   "lat": 38.26039426461182,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "relation/15056007",
+   "pref": "miyagi",
+   "name": "シティタワー仙台",
+   "height": 79.05,
+   "levels": 24,
+   "lng": 140.88244378566742,
+   "lat": 38.26432832089609,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/378066770",
+   "pref": "hokkaido",
+   "name": "ココノススキノ",
+   "height": 79,
+   "levels": 18,
+   "lng": 141.35203957557678,
+   "lat": 43.05478992237094,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1064503653",
+   "pref": "miyagi",
+   "name": "パークホームズ仙台卸町",
+   "height": 78.72,
+   "levels": 24,
+   "lng": 140.9219741821289,
+   "lat": 38.25167455833036,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/711615359",
+   "pref": "miyagi",
+   "name": "ワンパーク レジデンシャル タワーズ",
+   "height": 78.7,
+   "levels": 24,
+   "lng": 140.88792622089386,
+   "lat": 38.22317867876343,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/109843972",
+   "pref": "miyagi",
+   "name": "パークハウス仙台五橋タワー",
+   "height": null,
+   "levels": 23,
+   "lng": 140.87953090667725,
+   "lat": 38.25578600915156,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "designer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/338580786",
+   "pref": "miyagi",
+   "name": "ザ・仙台タワー",
+   "height": null,
+   "levels": 23,
+   "lng": 140.87244987487793,
+   "lat": 38.25944230891727,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/368942514",
+   "pref": "miyagi",
+   "name": "ツインタワー広瀬川春圃 North23",
+   "height": null,
+   "levels": 23,
+   "lng": 140.8877009153366,
+   "lat": 38.23970537390889,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1388921195",
+   "pref": "miyagi",
+   "name": null,
+   "height": null,
+   "levels": 23,
+   "lng": 140.96873581409454,
+   "lat": 38.565167484347924,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/366402587",
+   "pref": "miyagi",
+   "name": "ザ・ガーデンズ勾当台通タワーレジデンス",
+   "height": 75.6,
+   "levels": 23,
+   "lng": 140.86768090724945,
+   "lat": 38.27474369589502,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/109864514",
+   "pref": "miyagi",
+   "name": "ホテルモントレ仙台",
+   "height": 73.8,
+   "levels": 18,
+   "lng": 140.8802980184555,
+   "lat": 38.257879558144296,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "operator",
+    "designer",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/355756097",
+   "pref": "miyagi",
+   "name": "シエリアタワー仙台青葉通",
+   "height": 73.25,
+   "levels": 23,
+   "lng": 140.86969792842865,
+   "lat": 38.25967398069929,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/293157890",
+   "pref": "hokkaido",
+   "name": "黒光 建設 株式会社",
+   "height": null,
+   "levels": 22,
+   "lng": 141.0277658700943,
+   "lat": 42.348117734416405,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/444237099",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 22,
+   "lng": 141.40101671218872,
+   "lat": 43.03054124963521,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/112655531",
+   "pref": "miyagi",
+   "name": "ライオンズタワー仙台青葉",
+   "height": null,
+   "levels": 22,
+   "lng": 140.86978912353516,
+   "lat": 38.28036139769302,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/817742019",
+   "pref": "akita",
+   "name": "理容こばやし",
+   "height": null,
+   "levels": 22,
+   "lng": 140.11808395385742,
+   "lat": 39.6995472476319,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/261175357",
+   "pref": "hokkaido",
+   "name": "シエスタハコダテ",
+   "height": 72.3,
+   "levels": 19,
+   "lng": 140.7518470287323,
+   "lat": 41.78984886843952,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1090672096",
+   "pref": "miyagi",
+   "name": "ル・サンクタワー仙台勾当台公園",
+   "height": 72.18,
+   "levels": 23,
+   "lng": 140.86771845817566,
+   "lat": 38.268851801079,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1034139442",
+   "pref": "hokkaido",
+   "name": "ホテルフォルツァ札幌駅前",
+   "height": 70.4,
+   "levels": 19,
+   "lng": 141.3526564836502,
+   "lat": 43.06548216811987,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/919965237",
+   "pref": "hokkaido",
+   "name": "ザ・タワーズフロンティア札幌ノースタワー",
+   "height": 69.99,
+   "levels": 21,
+   "lng": 141.36359453201294,
+   "lat": 43.06704195133695,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/919965238",
+   "pref": "hokkaido",
+   "name": "ザ・タワーズフロンティア札幌",
+   "height": 69.99,
+   "levels": 21,
+   "lng": 141.3633692264557,
+   "lat": 43.066603021379194,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/189780207",
+   "pref": "hokkaido",
+   "name": "読売北海道ビル",
+   "height": 69.4,
+   "levels": 16,
+   "lng": 141.34974360466003,
+   "lat": 43.066505045513125,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/374823161",
+   "pref": "hokkaido",
+   "name": "ラジェストタワー琴似",
+   "height": null,
+   "levels": 21,
+   "lng": 141.30783677101135,
+   "lat": 43.07915831227783,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/271908778",
+   "pref": "hokkaido",
+   "name": "AMS TOWER 南6条",
+   "height": null,
+   "levels": 21,
+   "lng": 141.3568353652954,
+   "lat": 43.05379820832407,
+   "need": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/785293518",
+   "pref": "iwate",
+   "name": null,
+   "height": null,
+   "levels": 21,
+   "lng": 141.13914728164673,
+   "lat": 39.70061623800459,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「プレミスト盛岡駅前ゲートタワー」（岩手県盛岡市盛岡駅前通３ー１、21階、管理会社 大和ライフネクスト・旧分譲主 大和ハウス工業・施工 大林組、https://t23m-navi.jp/indexes/d/4196115）と対応する可能性（推定・距離50m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/109978250",
+   "pref": "miyagi",
+   "name": "仙台本町三井ビルディング",
+   "height": null,
+   "levels": 21,
+   "lng": 140.87378561496735,
+   "lat": 38.26346908053423,
+   "need": [
+    "developer"
+   ],
+   "have": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/995975162",
+   "pref": "miyagi",
+   "name": "パークホームズ仙台定禅寺通",
+   "height": null,
+   "levels": 21,
+   "lng": 140.8772724866867,
+   "lat": 38.26754616998427,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor"
+   ],
+   "checked": true,
+   "unk": [
+    "property_manager"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/368942447",
+   "pref": "miyagi",
+   "name": "ツインタワー広瀬川春圃 SOUTH21",
+   "height": null,
+   "levels": 21,
+   "lng": 140.88805496692657,
+   "lat": 38.23925032907027,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/104352674",
+   "pref": "miyagi",
+   "name": "アクロスタワー",
+   "height": null,
+   "levels": 21,
+   "lng": 140.96621990203857,
+   "lat": 38.27241900249773,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/109963740",
+   "pref": "miyagi",
+   "name": "JMFビル仙台01",
+   "height": 66.6,
+   "levels": 18,
+   "lng": 140.88054478168488,
+   "lat": 38.25768579155534,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/228374845",
+   "pref": "miyagi",
+   "name": "東二番丁スクエア",
+   "height": 66.2,
+   "levels": 14,
+   "lng": 140.87222456932068,
+   "lat": 38.26356174419943,
+   "need": [
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "owner",
+    "general_contractor"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/208977628",
+   "pref": "hokkaido",
+   "name": "APA Towers 札幌大通公園",
+   "height": null,
+   "levels": 20,
+   "lng": 141.34405195713043,
+   "lat": 43.05537396780397,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/295330079",
+   "pref": "hokkaido",
+   "name": "札幌三井JPビルディング",
+   "height": null,
+   "levels": 20,
+   "lng": 141.3500815629959,
+   "lat": 43.0640320827967,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/189780742",
+   "pref": "hokkaido",
+   "name": "北農ビル",
+   "height": null,
+   "levels": 20,
+   "lng": 141.35456085205078,
+   "lat": 43.0666147784726,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/114939598",
+   "pref": "hokkaido",
+   "name": "ライオンズステーションタワー東札幌",
+   "height": null,
+   "levels": 20,
+   "lng": 141.3837593793869,
+   "lat": 43.05265360142484,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/106726872",
+   "pref": "iwate",
+   "name": "マリオス",
+   "height": null,
+   "levels": 20,
+   "lng": 141.13303184509277,
+   "lat": 39.70109500824672,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "operator",
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/109828473",
+   "pref": "miyagi",
+   "name": "大樹生命仙台本町ビル",
+   "height": null,
+   "levels": 20,
+   "lng": 140.87969183921814,
+   "lat": 38.263309024834115,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/109847453",
+   "pref": "miyagi",
+   "name": "アパヴィラホテル 仙台駅五橋",
+   "height": null,
+   "levels": 20,
+   "lng": 140.88209509849548,
+   "lat": 38.25516677887638,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/311353798",
+   "pref": "miyagi",
+   "name": "東京建物仙台ビル",
+   "height": null,
+   "levels": 20,
+   "lng": 140.87949872016907,
+   "lat": 38.26290046000061,
+   "need": [
+    "developer"
+   ],
+   "have": [
+    "general_contractor",
+    "owner",
+    "designer",
+    "operator"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/995975195",
+   "pref": "miyagi",
+   "name": "プラウドタワー仙台勾当台公園",
+   "height": null,
+   "levels": 20,
+   "lng": 140.87509989738464,
+   "lat": 38.268578041665066,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/109847470",
+   "pref": "miyagi",
+   "name": "パークシティ仙台五橋",
+   "height": null,
+   "levels": 20,
+   "lng": 140.88271737098694,
+   "lat": 38.253869326903185,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "designer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1347767388",
+   "pref": "miyagi",
+   "name": "あすとレジデンシャル ザ・タワー",
+   "height": null,
+   "levels": 20,
+   "lng": 140.88564097881317,
+   "lat": 38.22349475226477,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/986181441",
+   "pref": "miyagi",
+   "name": "ライオンズタワー榴岡公園桜美邸",
+   "height": null,
+   "levels": 20,
+   "lng": 140.89412212371826,
+   "lat": 38.259657131867314,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1015018023",
+   "pref": "miyagi",
+   "name": "ホテルグランバッハ仙台",
+   "height": 64.948,
+   "levels": 16,
+   "lng": 140.88855922222137,
+   "lat": 38.25998568338586,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1154973791",
+   "pref": "akita",
+   "name": "ウィザースレジデンス秋田ザ・タワー",
+   "height": 64.87,
+   "levels": 22,
+   "lng": 140.12487530708313,
+   "lat": 39.715683525681236,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/963521134",
+   "pref": "hokkaido",
+   "name": "大同生命札幌ビル miredo",
+   "height": 64.7,
+   "levels": 14,
+   "lng": 141.35124564170837,
+   "lat": 43.06483551268622,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/109878801",
+   "pref": "miyagi",
+   "name": "七十七銀行 本店",
+   "height": 64.6,
+   "levels": 14,
+   "lng": 140.87630152702332,
+   "lat": 38.260112048958895,
+   "need": [
+    "general_contractor",
+    "designer"
+   ],
+   "have": [
+    "owner",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1052007633",
+   "pref": "miyagi",
+   "name": "パークホームズ北仙台",
+   "height": 64.3,
+   "levels": 21,
+   "lng": 140.86831390857697,
+   "lat": 38.28125412586863,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "designer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/109878816",
+   "pref": "miyagi",
+   "name": "青葉通プラザ",
+   "height": 63.4,
+   "levels": 15,
+   "lng": 140.87805032730103,
+   "lat": 38.26037320378005,
+   "need": [
+    "developer"
+   ],
+   "have": [
+    "general_contractor",
+    "owner",
+    "property_manager",
+    "designer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": "ジャパンエクセレント投資法人が匿名組合出資等を通じて関与（建物の所有ではない。開示 https://www.excellent-reit.co.jp/file/tmp-xcNAQ.pdf）。"
+  },
+  {
+   "cid": "way/1112186136",
+   "pref": "akita",
+   "name": "医療棟",
+   "height": 63.2,
+   "levels": 13,
+   "lng": 140.10367512702942,
+   "lat": 39.71221310004787,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/245579889",
+   "pref": "miyagi",
+   "name": "プラウドタワー仙台勾当台通",
+   "height": 63.19,
+   "levels": 20,
+   "lng": 140.86840510368347,
+   "lat": 38.27595654986367,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1211523611",
+   "pref": "miyagi",
+   "name": "プラウドタワー本町二丁目",
+   "height": 63,
+   "levels": 20,
+   "lng": 140.87538957595825,
+   "lat": 38.264513645916196,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1123338648",
+   "pref": "hokkaido",
+   "name": "グレースコートコトニ",
+   "height": null,
+   "levels": 19,
+   "lng": 141.3013243675232,
+   "lat": 43.075431963459735,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/777709914",
+   "pref": "hokkaido",
+   "name": "シティタワーズ円山",
+   "height": null,
+   "levels": 19,
+   "lng": 141.3211190700531,
+   "lat": 43.057259338253466,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "designer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/233453612",
+   "pref": "hokkaido",
+   "name": "Brillia Tower 近代美術館前",
+   "height": null,
+   "levels": 19,
+   "lng": 141.3293695449829,
+   "lat": 43.059419015703675,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1566502772",
+   "pref": "hokkaido",
+   "name": "シティタワー札幌ザ・レジデンス",
+   "height": null,
+   "levels": 19,
+   "lng": 141.35869145393372,
+   "lat": 43.07131743498364,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/271913998",
+   "pref": "hokkaido",
+   "name": "リビオ中島公園アルファタワー",
+   "height": null,
+   "levels": 19,
+   "lng": 141.35440528392792,
+   "lat": 43.049066766796,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/261303581",
+   "pref": "iwate",
+   "name": "ANAクラウンプラザリゾート安比高原 タワー館",
+   "height": null,
+   "levels": 19,
+   "lng": 140.96920251846313,
+   "lat": 40.002523977582406,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/108584905",
+   "pref": "miyagi",
+   "name": "アゼリアヒルズ仙台",
+   "height": null,
+   "levels": 19,
+   "lng": 140.88681042194366,
+   "lat": 38.26110190501037,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/108585390",
+   "pref": "miyagi",
+   "name": "ライオンズタワー榴岡",
+   "height": null,
+   "levels": 19,
+   "lng": 140.88852167129517,
+   "lat": 38.26135463205375,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/110240163",
+   "pref": "miyagi",
+   "name": null,
+   "height": null,
+   "levels": 19,
+   "lng": 140.87529838085175,
+   "lat": 38.256106153346906,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「サーパスタワー一番町」（宮城県仙台市青葉区一番町１丁目１０－３０、19階、管理会社 穴吹コミュニティ・旧分譲主 穴吹工務店・施工 穴吹工務店、https://t23m-navi.jp/indexes/d/394396）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/356297955",
+   "pref": "miyagi",
+   "name": null,
+   "height": null,
+   "levels": 19,
+   "lng": 140.87146282196045,
+   "lat": 38.26313212075529,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/365784693",
+   "pref": "miyagi",
+   "name": "ロイヤルタワー北四番丁",
+   "height": null,
+   "levels": 19,
+   "lng": 140.86800813674927,
+   "lat": 38.27217473691445,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/109847456",
+   "pref": "miyagi",
+   "name": "レジディアタワー仙台",
+   "height": null,
+   "levels": 19,
+   "lng": 140.88230967521667,
+   "lat": 38.254724468306236,
+   "need": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1247509530",
+   "pref": "miyagi",
+   "name": "ライオンズ仙台五橋",
+   "height": null,
+   "levels": 19,
+   "lng": 140.8826208114624,
+   "lat": 38.25286252190979,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "designer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/113382186",
+   "pref": "miyagi",
+   "name": "シティハウス仙台榴岡ツインタワーズSKYWING",
+   "height": null,
+   "levels": 19,
+   "lng": 140.89289903640747,
+   "lat": 38.26105557162373,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/501289408",
+   "pref": "hokkaido",
+   "name": "プライムメゾン大通公園",
+   "height": 62.13,
+   "levels": 19,
+   "lng": 141.34798407554626,
+   "lat": 43.05946213008702,
+   "need": [
+    "general_contractor",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "owner"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/176163816",
+   "pref": "akita",
+   "name": "秋田拠点センターアルヴェ",
+   "height": 61.9,
+   "levels": 14,
+   "lng": 140.13098537921906,
+   "lat": 39.71551021486904,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "designer",
+    "general_contractor",
+    "developer",
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/908951548",
+   "pref": "yamagata",
+   "name": "レーベン山形THEMIDTOWER",
+   "height": 61,
+   "levels": 20,
+   "lng": 140.33716678619385,
+   "lat": 38.24605885062359,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1561085091",
+   "pref": "fukushima",
+   "name": "レーベン福島 ザ ミッドタワー",
+   "height": 60.2,
+   "levels": 19,
+   "lng": 140.46849310398102,
+   "lat": 37.75948530210885,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/818074361",
+   "pref": "akita",
+   "name": null,
+   "height": 60,
+   "levels": null,
+   "lng": 140.1320743560791,
+   "lat": 39.71554735293689,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/190024071",
+   "pref": "fukushima",
+   "name": "いわきマリンタワー",
+   "height": 60,
+   "levels": null,
+   "lng": 140.91991424560547,
+   "lat": 36.939396398567126,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/191521840",
+   "pref": "hokkaido",
+   "name": "桂和大通ビル51",
+   "height": 59.95,
+   "levels": 14,
+   "lng": 141.35312855243683,
+   "lat": 43.06016371442831,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1017819441",
+   "pref": "miyagi",
+   "name": "JR仙台イーストゲートビル",
+   "height": 59.95,
+   "levels": 13,
+   "lng": 140.8831250667572,
+   "lat": 38.26044481058315,
+   "need": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1008802465",
+   "pref": "miyagi",
+   "name": "デュオヒルズ仙台花京院ザ・タワー",
+   "height": 59.85,
+   "levels": 20,
+   "lng": 140.88302314281464,
+   "lat": 38.265124372749725,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/803766524",
+   "pref": "akita",
+   "name": "天王スカイタワー",
+   "height": 59.8,
+   "levels": null,
+   "lng": 140.00946521759033,
+   "lat": 39.85634224612276,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/273825567",
+   "pref": "yamagata",
+   "name": "デュオヒルズ山形七日町タワー",
+   "height": 59.8,
+   "levels": 20,
+   "lng": 140.33913016319275,
+   "lat": 38.252879372317345,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/546156368",
+   "pref": "hokkaido",
+   "name": "The TOWER OBIHIRO",
+   "height": 59.62,
+   "levels": 19,
+   "lng": 143.1991481781006,
+   "lat": 42.92164342675782,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/574499021",
+   "pref": "hokkaido",
+   "name": "ワザック函館・五稜郭ミヤビコート",
+   "height": null,
+   "levels": 18,
+   "lng": 140.74589252471924,
+   "lat": 41.78873694822484,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/655931411",
+   "pref": "iwate",
+   "name": null,
+   "height": null,
+   "levels": 18,
+   "lng": 141.1392116546631,
+   "lat": 39.700182865524894,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/995065793",
+   "pref": "miyagi",
+   "name": "デュオヒルズ仙台ザ・マークス",
+   "height": null,
+   "levels": 18,
+   "lng": 140.88439643383026,
+   "lat": 38.264635791693685,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1017580572",
+   "pref": "miyagi",
+   "name": "ザ・パークハウス仙台駅前",
+   "height": null,
+   "levels": 18,
+   "lng": 140.88443398475647,
+   "lat": 38.261893780141264,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/109847474",
+   "pref": "miyagi",
+   "name": "アップルタワーズ仙台アベリアタワー",
+   "height": null,
+   "levels": 18,
+   "lng": 140.88279247283936,
+   "lat": 38.25418947954292,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/712086440",
+   "pref": "miyagi",
+   "name": "D'グラフォート長町",
+   "height": null,
+   "levels": 18,
+   "lng": 140.88357031345367,
+   "lat": 38.220030511737825,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/755356426",
+   "pref": "akita",
+   "name": "ダイアパレスパークサイド千秋外苑",
+   "height": null,
+   "levels": 18,
+   "lng": 140.11989176273346,
+   "lat": 39.72140253818107,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/983550402",
+   "pref": "hokkaido",
+   "name": "東急ステイ函館朝市 灯の湯",
+   "height": 59.3,
+   "levels": null,
+   "lng": 140.7235711812973,
+   "lat": 41.772267872129255,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/729440117",
+   "pref": "akita",
+   "name": "大館市立総合病院",
+   "height": 59.12,
+   "levels": 11,
+   "lng": 140.55456519126892,
+   "lat": 40.273861395870625,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/498964537",
+   "pref": "hokkaido",
+   "name": "札幌フコク生命越山ビル",
+   "height": 59,
+   "levels": 13,
+   "lng": 141.35149240493774,
+   "lat": 43.064286829999254,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/764549430",
+   "pref": "akita",
+   "name": "クロッセ秋田",
+   "height": 58.88,
+   "levels": 17,
+   "lng": 140.12551367282867,
+   "lat": 39.716735760549966,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/919965559",
+   "pref": "hokkaido",
+   "name": "D-LIFEPLACE札幌",
+   "height": 58.39,
+   "levels": 13,
+   "lng": 141.3500815629959,
+   "lat": 43.06534499935546,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1441895175",
+   "pref": "miyagi",
+   "name": "シエリア仙台五橋",
+   "height": 57.5,
+   "levels": 18,
+   "lng": 140.88009417057037,
+   "lat": 38.252576064383696,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1090672094",
+   "pref": "miyagi",
+   "name": "プラウドタワー仙台晩翠通サウス",
+   "height": 57.01,
+   "levels": 19,
+   "lng": 140.8660125732422,
+   "lat": 38.26982890318845,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "designer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/196296650",
+   "pref": "hokkaido",
+   "name": "シティハウス大通西7丁目",
+   "height": null,
+   "levels": 17,
+   "lng": 141.34616553783417,
+   "lat": 43.05891731883206,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/271909002",
+   "pref": "hokkaido",
+   "name": "メルキュールホテル札幌",
+   "height": null,
+   "levels": 17,
+   "lng": 141.35590195655823,
+   "lat": 43.05580905843734,
+   "need": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1476157883",
+   "pref": "hokkaido",
+   "name": "スターバックスが入る建物",
+   "height": null,
+   "levels": 17,
+   "lng": 141.35079503059387,
+   "lat": 43.06299740635456,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/141910757",
+   "pref": "hokkaido",
+   "name": "ツルハ旭川中央ビル",
+   "height": null,
+   "levels": 17,
+   "lng": 142.3593270778656,
+   "lat": 43.76543020563088,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/143596689",
+   "pref": "hokkaido",
+   "name": "ホテルルートインGrand旭川駅前",
+   "height": null,
+   "levels": 17,
+   "lng": 142.35938608646393,
+   "lat": 43.76433383572485,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/409238880",
+   "pref": "aomori",
+   "name": "ミッドライフタワー",
+   "height": null,
+   "levels": 17,
+   "lng": 140.7352066040039,
+   "lat": 40.82755900171419,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "operator",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/655931409",
+   "pref": "iwate",
+   "name": null,
+   "height": null,
+   "levels": 17,
+   "lng": 141.13949060440063,
+   "lat": 39.69941104303605,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/106203905",
+   "pref": "miyagi",
+   "name": "パークホームズ定禅寺通",
+   "height": null,
+   "levels": 17,
+   "lng": 140.86330890655518,
+   "lat": 38.26610152500317,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/354060988",
+   "pref": "miyagi",
+   "name": "プラウド仙台青葉通",
+   "height": null,
+   "levels": 17,
+   "lng": 140.8660340309143,
+   "lat": 38.25910111822048,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1068253200",
+   "pref": "miyagi",
+   "name": "仙台桜ヶ岡市街地住宅",
+   "height": null,
+   "levels": 17,
+   "lng": 140.86315870285034,
+   "lat": 38.26466948704443,
+   "need": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner",
+    "operator"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/108453353",
+   "pref": "miyagi",
+   "name": "ドゥーエ仙台イースト",
+   "height": null,
+   "levels": 17,
+   "lng": 140.8851796388626,
+   "lat": 38.26148520734837,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/112791926",
+   "pref": "miyagi",
+   "name": "シティハウス勾当台公園",
+   "height": null,
+   "levels": 17,
+   "lng": 140.86806178092957,
+   "lat": 38.26800946112372,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/338580859",
+   "pref": "miyagi",
+   "name": null,
+   "height": null,
+   "levels": 17,
+   "lng": 140.87023437023163,
+   "lat": 38.25833869865085,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/307097629",
+   "pref": "miyagi",
+   "name": "橋本店が入る建物",
+   "height": 56,
+   "levels": null,
+   "lng": 140.86586773395538,
+   "lat": 38.26477899682641,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/225788115",
+   "pref": "miyagi",
+   "name": "仙台パルコ2",
+   "height": 55.4,
+   "levels": 9,
+   "lng": 140.87904274463654,
+   "lat": 38.25892841614591,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/109971078",
+   "pref": "miyagi",
+   "name": "仙台東宝ビル",
+   "height": 55.3,
+   "levels": 13,
+   "lng": 140.87881743907928,
+   "lat": 38.26124090499302,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/30614286",
+   "pref": "miyagi",
+   "name": "仙台国際ホテル",
+   "height": 55.2,
+   "levels": 12,
+   "lng": 140.8772885799408,
+   "lat": 38.256990754974424,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/109864678",
+   "pref": "miyagi",
+   "name": "イービーンズ",
+   "height": 54.9,
+   "levels": 9,
+   "lng": 140.88024973869324,
+   "lat": 38.25893262839652,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/225757239",
+   "pref": "miyagi",
+   "name": "旧仙台フォーラス",
+   "height": 54.5,
+   "levels": 8,
+   "lng": 140.8724445104599,
+   "lat": 38.26242871217994,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1203430426",
+   "pref": "miyagi",
+   "name": "ヨドバシ仙台第1ビル",
+   "height": 54.2,
+   "levels": 12,
+   "lng": 140.88330745697021,
+   "lat": 38.25942546003158,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1115454676",
+   "pref": "miyagi",
+   "name": "ダイワロイネットホテル仙台西口",
+   "height": 53.3,
+   "levels": 13,
+   "lng": 140.87884426116943,
+   "lat": 38.25929488103499,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/261020410",
+   "pref": "hokkaido",
+   "name": "キラリス函館",
+   "height": null,
+   "levels": 16,
+   "lng": 140.72850108146667,
+   "lat": 41.77317604163784,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/305838338",
+   "pref": "hokkaido",
+   "name": "パークスクエア琴似Side-A",
+   "height": null,
+   "levels": 16,
+   "lng": 141.30524575710297,
+   "lat": 43.076634921022766,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1084562818",
+   "pref": "hokkaido",
+   "name": "クレアホームズ琴似駅前",
+   "height": null,
+   "levels": 16,
+   "lng": 141.304172873497,
+   "lat": 43.075404534184564,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/374823372",
+   "pref": "hokkaido",
+   "name": "クレアシティ琴似",
+   "height": null,
+   "levels": 16,
+   "lng": 141.3093066215515,
+   "lat": 43.07904468353955,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/374925442",
+   "pref": "hokkaido",
+   "name": "クレアシティラビール",
+   "height": null,
+   "levels": 16,
+   "lng": 141.30972504615784,
+   "lat": 43.07195618466008,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/154444597",
+   "pref": "hokkaido",
+   "name": "アスティ45",
+   "height": null,
+   "levels": 16,
+   "lng": 141.34759783744812,
+   "lat": 43.06621111697532,
+   "need": [
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "owner"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/190437329",
+   "pref": "hokkaido",
+   "name": "NCO札幌",
+   "height": null,
+   "levels": 16,
+   "lng": 141.35318219661713,
+   "lat": 43.06986356887608,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/455763022",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 16,
+   "lng": 141.46007895469666,
+   "lat": 43.03139217370634,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「クリオひばりが丘1番館」（北海道札幌市厚別区厚別中央一条２丁目１－４８、15階、管理会社 明和地所コミュニティ・旧分譲主 明和地所・施工 日本鋪道、https://t23m-navi.jp/indexes/d/373298）と対応する可能性（推定・距離29m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/354061007",
+   "pref": "miyagi",
+   "name": "ライオンズマンション青葉通",
+   "height": null,
+   "levels": 16,
+   "lng": 140.86580872535706,
+   "lat": 38.25924854649593,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1047797129",
+   "pref": "miyagi",
+   "name": "プレミスト",
+   "height": null,
+   "levels": 16,
+   "lng": 140.88033020496368,
+   "lat": 38.32407954166887,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/359167928",
+   "pref": "miyagi",
+   "name": "オンワード樫山 仙台支店・Sunny Site Coffee Standが入る建物",
+   "height": null,
+   "levels": 16,
+   "lng": 140.869402885437,
+   "lat": 38.270237429052706,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/840676879",
+   "pref": "miyagi",
+   "name": "プラウド本町ディアージュ",
+   "height": null,
+   "levels": 16,
+   "lng": 140.8743542432785,
+   "lat": 38.26877177920319,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "designer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/110485337",
+   "pref": "miyagi",
+   "name": "グランカーサ仙台五橋",
+   "height": null,
+   "levels": 16,
+   "lng": 140.8817571401596,
+   "lat": 38.25243704782439,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1126670766",
+   "pref": "miyagi",
+   "name": "東北学院大学 五橋キャンパス",
+   "height": null,
+   "levels": 16,
+   "lng": 140.88167667388916,
+   "lat": 38.250751977473506,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/985471034",
+   "pref": "miyagi",
+   "name": "JR東日本宮城野原アパート3号棟",
+   "height": null,
+   "levels": 16,
+   "lng": 140.90120315551758,
+   "lat": 38.254539118314455,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/461357527",
+   "pref": "akita",
+   "name": "サーバス千秋矢留",
+   "height": null,
+   "levels": 16,
+   "lng": 140.11987030506134,
+   "lat": 39.72272700374234,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/755356427",
+   "pref": "akita",
+   "name": "ライオンズマンション千秋公園第２",
+   "height": null,
+   "levels": 16,
+   "lng": 140.12035310268402,
+   "lat": 39.72125812451017,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/817295233",
+   "pref": "akita",
+   "name": null,
+   "height": null,
+   "levels": 16,
+   "lng": 140.15280783176422,
+   "lat": 39.714874738165264,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/109878804",
+   "pref": "miyagi",
+   "name": "ホテル京阪 仙台",
+   "height": 52.4,
+   "levels": 15,
+   "lng": 140.87680578231812,
+   "lat": 38.25988037857375,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/307097625",
+   "pref": "miyagi",
+   "name": "コーポパシフィック立町",
+   "height": 52,
+   "levels": null,
+   "lng": 140.86519718170166,
+   "lat": 38.26449258627864,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/109977792",
+   "pref": "miyagi",
+   "name": "仙台東京海上日動ビルディング",
+   "height": 52,
+   "levels": 11,
+   "lng": 140.87448298931122,
+   "lat": 38.261809538516346,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1561080795",
+   "pref": "fukushima",
+   "name": "庁舎棟",
+   "height": 51.9,
+   "levels": 9,
+   "lng": 140.47478020191193,
+   "lat": 37.76052859198166,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/348463497",
+   "pref": "miyagi",
+   "name": "仙台市立病院",
+   "height": 51.7,
+   "levels": null,
+   "lng": 140.8881837129593,
+   "lat": 38.232432742316284,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "operator",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/767783898",
+   "pref": "miyagi",
+   "name": "本棟",
+   "height": 51.3,
+   "levels": 12,
+   "lng": 140.90558052062988,
+   "lat": 38.26081126782364,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/109977963",
+   "pref": "miyagi",
+   "name": "セントレ東北",
+   "height": 50.8,
+   "levels": 11,
+   "lng": 140.87448835372925,
+   "lat": 38.26212965617137,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/554444097",
+   "pref": "aomori",
+   "name": null,
+   "height": 50,
+   "levels": null,
+   "lng": 141.52513325214386,
+   "lat": 40.54491341124095,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/554444096",
+   "pref": "aomori",
+   "name": null,
+   "height": 50,
+   "levels": null,
+   "lng": 141.5264904499054,
+   "lat": 40.5452069116302,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/176308412",
+   "pref": "akita",
+   "name": "西武",
+   "height": 50,
+   "levels": 12,
+   "lng": 140.1262003183365,
+   "lat": 39.71751151558487,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/228400662",
+   "pref": "fukushima",
+   "name": "竹田綜合病院 総合医療センター",
+   "height": 50,
+   "levels": null,
+   "lng": 139.9220198392868,
+   "lat": 37.49035734876888,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/252835808",
+   "pref": "fukushima",
+   "name": "ウィングタワー",
+   "height": 50,
+   "levels": null,
+   "lng": 140.14982521533966,
+   "lat": 37.5423400320604,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/329738258",
+   "pref": "fukushima",
+   "name": null,
+   "height": 50,
+   "levels": null,
+   "lng": 140.36178410053253,
+   "lat": 37.40761343214034,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/304172327",
+   "pref": "fukushima",
+   "name": "ネオステージ",
+   "height": 50,
+   "levels": null,
+   "lng": 140.36846280097961,
+   "lat": 37.39920147132207,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/158971976",
+   "pref": "fukushima",
+   "name": "ビッグアイ駐車場",
+   "height": 50,
+   "levels": null,
+   "lng": 140.3882199525833,
+   "lat": 37.40050125339465,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/983550400",
+   "pref": "hokkaido",
+   "name": "HOTEL&SPA センチュリーマリーナ函館",
+   "height": null,
+   "levels": 15,
+   "lng": 140.72301864624023,
+   "lat": 41.771199656294804,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/328236972",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 140.75628876686096,
+   "lat": 41.788752947213595,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「クレアシティ五稜郭」（北海道函館市杉並町４－２２、15階、管理会社 日本ハウズイング・旧分譲主 セントラル総合開発・施工 東海興業、https://t23m-navi.jp/indexes/d/369059）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/224350281",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 140.9995436668396,
+   "lat": 43.20036221951093,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「クリーンリバーフィネス小樽中央通」（北海道小樽市色内２丁目２－２、15階、管理会社 クリーンリバー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/324586）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/261438092",
+   "pref": "hokkaido",
+   "name": "東急ドエルフロントシティ琴似D棟",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3047844171524,
+   "lat": 43.08231240521306,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/261438101",
+   "pref": "hokkaido",
+   "name": "東急ドエルフロントシティ琴似C棟",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3048380613327,
+   "lat": 43.082237962654496,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/261438109",
+   "pref": "hokkaido",
+   "name": "東急ドエルフロントシティ琴似B棟",
+   "height": null,
+   "levels": 15,
+   "lng": 141.30514919757843,
+   "lat": 43.081830485994445,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/261438121",
+   "pref": "hokkaido",
+   "name": "東急ドエルフロントシティ琴似A棟",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3057178258896,
+   "lat": 43.08169727188315,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/305544480",
+   "pref": "hokkaido",
+   "name": "クレアホームズ琴似",
+   "height": null,
+   "levels": 15,
+   "lng": 141.30169987678528,
+   "lat": 43.07386063804558,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/305583715",
+   "pref": "hokkaido",
+   "name": "ブランズ琴似",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3049614429474,
+   "lat": 43.0787390603703,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/305838344",
+   "pref": "hokkaido",
+   "name": "パークスクエア琴似Side-B",
+   "height": null,
+   "levels": 15,
+   "lng": 141.30574464797974,
+   "lat": 43.07732455379669,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/311548773",
+   "pref": "hokkaido",
+   "name": "琴似2条シティハウスA棟",
+   "height": null,
+   "levels": 15,
+   "lng": 141.30479514598846,
+   "lat": 43.07916223050643,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/312732471",
+   "pref": "hokkaido",
+   "name": "ライオンズマンション琴似壱番館",
+   "height": null,
+   "levels": 15,
+   "lng": 141.30350768566132,
+   "lat": 43.07803768861603,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/359639426",
+   "pref": "hokkaido",
+   "name": "サーパス琴似3条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.2997418642044,
+   "lat": 43.07834331528362,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/359639427",
+   "pref": "hokkaido",
+   "name": "シティハウス琴似3条レジデンス",
+   "height": null,
+   "levels": 15,
+   "lng": 141.30118489265442,
+   "lat": 43.077496960777445,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1086816074",
+   "pref": "hokkaido",
+   "name": "レーベン琴似THE PRIME",
+   "height": null,
+   "levels": 15,
+   "lng": 141.30367398262024,
+   "lat": 43.08121534782591,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/1123338645",
+   "pref": "hokkaido",
+   "name": "ブランズ琴似中央",
+   "height": null,
+   "levels": 15,
+   "lng": 141.29997789859772,
+   "lat": 43.07574935846519,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor"
+   ],
+   "checked": true,
+   "unk": [
+    "property_manager"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/1123338646",
+   "pref": "hokkaido",
+   "name": "パークナード琴似",
+   "height": null,
+   "levels": 15,
+   "lng": 141.30078256130219,
+   "lat": 43.07581205358047,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/351297202",
+   "pref": "hokkaido",
+   "name": "ラピス神宮外苑グランヒルタワー",
+   "height": null,
+   "levels": 15,
+   "lng": 141.30617916584015,
+   "lat": 43.05609911714456,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/305822388",
+   "pref": "hokkaido",
+   "name": "アルス琴似",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3072520494461,
+   "lat": 43.07697582001174,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/342668336",
+   "pref": "hokkaido",
+   "name": "シティハウス円山北",
+   "height": null,
+   "levels": 15,
+   "lng": 141.31812036037445,
+   "lat": 43.0689230441284,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/374823158",
+   "pref": "hokkaido",
+   "name": "メイゾン琴似",
+   "height": null,
+   "levels": 15,
+   "lng": 141.30895793437958,
+   "lat": 43.07850788285784,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/374855638",
+   "pref": "hokkaido",
+   "name": "じょうてつドエルアイム二十四軒",
+   "height": null,
+   "levels": 15,
+   "lng": 141.30987524986267,
+   "lat": 43.0691895276055,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/374925188",
+   "pref": "hokkaido",
+   "name": "ロジェ二十四軒パークプレイス",
+   "height": null,
+   "levels": 15,
+   "lng": 141.31005227565765,
+   "lat": 43.07230102834399,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/329228830",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス近代美術館",
+   "height": null,
+   "levels": 15,
+   "lng": 141.32712185382843,
+   "lat": 43.06092408168832,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/329228831",
+   "pref": "hokkaido",
+   "name": "ロイヤルヴィーゼ北2条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3268268108368,
+   "lat": 43.06089664592024,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/329229311",
+   "pref": "hokkaido",
+   "name": "ライオンズマンション美術館通りパークビュー棟",
+   "height": null,
+   "levels": 15,
+   "lng": 141.32831275463104,
+   "lat": 43.06224490342845,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/331943448",
+   "pref": "hokkaido",
+   "name": "円山公園シティタワー",
+   "height": null,
+   "levels": 15,
+   "lng": 141.31659150123596,
+   "lat": 43.055750262586194,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/331944002",
+   "pref": "hokkaido",
+   "name": "サンタの館裏参道",
+   "height": null,
+   "levels": 15,
+   "lng": 141.31977260112762,
+   "lat": 43.05507214636195,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/331944003",
+   "pref": "hokkaido",
+   "name": "アルス円山",
+   "height": null,
+   "levels": 15,
+   "lng": 141.31947219371796,
+   "lat": 43.0550329486631,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/331944262",
+   "pref": "hokkaido",
+   "name": "円山坂下シティハウス",
+   "height": null,
+   "levels": 15,
+   "lng": 141.31672024726868,
+   "lat": 43.05450377727624,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/339465240",
+   "pref": "hokkaido",
+   "name": "グレイスコート円山公園",
+   "height": null,
+   "levels": 15,
+   "lng": 141.31532549858093,
+   "lat": 43.05473896512303,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/339701055",
+   "pref": "hokkaido",
+   "name": "クレアシティ円山北2条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.32560908794403,
+   "lat": 43.060755547490494,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/339701767",
+   "pref": "hokkaido",
+   "name": "デュオーレ円山",
+   "height": null,
+   "levels": 15,
+   "lng": 141.32436990737915,
+   "lat": 43.058799733033986,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/339701768",
+   "pref": "hokkaido",
+   "name": "ザ・センチュリーステイツ円山",
+   "height": null,
+   "levels": 15,
+   "lng": 141.32396757602692,
+   "lat": 43.058756618184844,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/341082020",
+   "pref": "hokkaido",
+   "name": "パークホームズ円山",
+   "height": null,
+   "levels": 15,
+   "lng": 141.31948292255402,
+   "lat": 43.06048510792586,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/341082508",
+   "pref": "hokkaido",
+   "name": "アルス円山北四条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.31916642189026,
+   "lat": 43.06184121315635,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/341085155",
+   "pref": "hokkaido",
+   "name": "シティハウス円山北3条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.31834030151367,
+   "lat": 43.06012843942964,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/341088302",
+   "pref": "hokkaido",
+   "name": "クリオ円山壱番館",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3172459602356,
+   "lat": 43.06205285693145,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/342221855",
+   "pref": "hokkaido",
+   "name": "西28丁目シティハウス",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3147622346878,
+   "lat": 43.06403992118795,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/342228610",
+   "pref": "hokkaido",
+   "name": "レジディア円山北五条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3190644979477,
+   "lat": 43.06280928148894,
+   "need": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/342409972",
+   "pref": "hokkaido",
+   "name": "ブランズ円山北",
+   "height": null,
+   "levels": 15,
+   "lng": 141.31710648536682,
+   "lat": 43.06434169848894,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/342665200",
+   "pref": "hokkaido",
+   "name": "D'レスティア北円山イーストステージ",
+   "height": null,
+   "levels": 15,
+   "lng": 141.31849586963654,
+   "lat": 43.067386822670294,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/342665255",
+   "pref": "hokkaido",
+   "name": "クリオ円山北9条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.31794333457947,
+   "lat": 43.068523316740425,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/346401298",
+   "pref": "hokkaido",
+   "name": "エバ・メゾン宮の森神宮前",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3107818365097,
+   "lat": 43.06019115052436,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/364839786",
+   "pref": "hokkaido",
+   "name": "ラピスガーデン宮の森",
+   "height": null,
+   "levels": 15,
+   "lng": 141.30667805671692,
+   "lat": 43.066171926397125,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/765842711",
+   "pref": "hokkaido",
+   "name": "円山ザ・レジデンス",
+   "height": null,
+   "levels": 15,
+   "lng": 141.31500363349915,
+   "lat": 43.062166517175804,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/777709915",
+   "pref": "hokkaido",
+   "name": "シティハウス円山",
+   "height": null,
+   "levels": 15,
+   "lng": 141.32027685642242,
+   "lat": 43.05698104397523,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/794423124",
+   "pref": "hokkaido",
+   "name": "グランカーサ裏参道",
+   "height": null,
+   "levels": 15,
+   "lng": 141.32537841796875,
+   "lat": 43.056028562450166,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/429074991",
+   "pref": "hokkaido",
+   "name": "C棟",
+   "height": null,
+   "levels": 15,
+   "lng": 141.32946074008942,
+   "lat": 43.107762538362934,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/429075226",
+   "pref": "hokkaido",
+   "name": "B棟",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33025467395782,
+   "lat": 43.10764504627853,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/429434763",
+   "pref": "hokkaido",
+   "name": "ベラビスタアサブ",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3361018896103,
+   "lat": 43.113080777224134,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/430252089",
+   "pref": "hokkaido",
+   "name": "パークスクエア麻生ペタール",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33509874343872,
+   "lat": 43.104394342511945,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/430386786",
+   "pref": "hokkaido",
+   "name": "ラ・クラッセ麻生ステーションタワー",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3374000787735,
+   "lat": 43.109861692261106,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/523529747",
+   "pref": "hokkaido",
+   "name": "A棟",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33108615875244,
+   "lat": 43.10863980546469,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/327991418",
+   "pref": "hokkaido",
+   "name": "ブランズ北24条イースト",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3421529531479,
+   "lat": 43.089219497445995,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/327991435",
+   "pref": "hokkaido",
+   "name": "ブランズ北24条ウエスト",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3421207666397,
+   "lat": 43.089211662274955,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/429652867",
+   "pref": "hokkaido",
+   "name": "ラファイエタワー",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3359570503235,
+   "lat": 43.092047928702186,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/430051178",
+   "pref": "hokkaido",
+   "name": "北34条シティータワー",
+   "height": null,
+   "levels": 15,
+   "lng": 141.34221732616425,
+   "lat": 43.09791983632003,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/510326503",
+   "pref": "hokkaido",
+   "name": "プレステージ北二十条創韻",
+   "height": null,
+   "levels": 15,
+   "lng": 141.34843468666077,
+   "lat": 43.085862034855104,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/189782691",
+   "pref": "hokkaido",
+   "name": "第27ビッグ札幌北スカイビル",
+   "height": null,
+   "levels": 15,
+   "lng": 141.34687900543213,
+   "lat": 43.069048448261945,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/192016910",
+   "pref": "hokkaido",
+   "name": "アルファタワー札幌ステーションフロント",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3461172580719,
+   "lat": 43.069028853883005,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/224315384",
+   "pref": "hokkaido",
+   "name": "セレナール桑園ツインコートアーバンコート",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33505582809448,
+   "lat": 43.0688564230781,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/224315390",
+   "pref": "hokkaido",
+   "name": "セレナール桑園ツインコートステーションコート",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3348412513733,
+   "lat": 43.0691033124897,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/224315392",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス桑園南",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33539378643036,
+   "lat": 43.06871142407126,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/282692231",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.3489818572998,
+   "lat": 43.073237582649156,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「ラクラッセ札幌ステーションタワー」（北海道札幌市北区北十条西３丁目１４、15階、管理会社 日動・旧分譲主 不明・施工 淺沼組、https://t23m-navi.jp/indexes/d/389441）と対応する可能性（推定・距離58m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/329477218",
+   "pref": "hokkaido",
+   "name": "リーベンデール13",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3498830795288,
+   "lat": 43.07637238832482,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [
+    "property_manager"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/330331116",
+   "pref": "hokkaido",
+   "name": "ブランズ札幌桑園駅前ウエスト",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3297826051712,
+   "lat": 43.07125081653588,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/343407573",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス桑園ウエスト",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33095741271973,
+   "lat": 43.07233629633866,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/343407575",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス桑園イースト",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33163332939148,
+   "lat": 43.07233629633866,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/360890424",
+   "pref": "hokkaido",
+   "name": "スカイヒルズN15",
+   "height": null,
+   "levels": 15,
+   "lng": 141.34794652462006,
+   "lat": 43.07897807349155,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/360975446",
+   "pref": "hokkaido",
+   "name": "ビッグパレス北14条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.34722232818604,
+   "lat": 43.077269696928354,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/506315722",
+   "pref": "hokkaido",
+   "name": "ブランズ札幌桑園駅前イースト",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33011519908905,
+   "lat": 43.0709216419664,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/506586229",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス桑園中央ステーションビュー",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33169770240784,
+   "lat": 43.06870358627732,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/506586243",
+   "pref": "hokkaido",
+   "name": "ラピス桑園",
+   "height": null,
+   "levels": 15,
+   "lng": 141.32999181747437,
+   "lat": 43.06968722158521,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor"
+   ],
+   "checked": true,
+   "unk": [
+    "property_manager"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/508295311",
+   "pref": "hokkaido",
+   "name": "バロンドール",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3483166694641,
+   "lat": 43.07108231072713,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/508305198",
+   "pref": "hokkaido",
+   "name": "カーサ・セレブ札幌ステーション",
+   "height": null,
+   "levels": 15,
+   "lng": 141.34852588176727,
+   "lat": 43.07293584914286,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/191401554",
+   "pref": "hokkaido",
+   "name": "シティハウス道庁前",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3447868824005,
+   "lat": 43.06462779767523,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/194288272",
+   "pref": "hokkaido",
+   "name": "レジディア大通西",
+   "height": null,
+   "levels": 15,
+   "lng": 141.34510338306427,
+   "lat": 43.06052822155956,
+   "need": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/203043624",
+   "pref": "hokkaido",
+   "name": "ライオンズマンション 札幌植物園前",
+   "height": null,
+   "levels": 15,
+   "lng": 141.34051144123077,
+   "lat": 43.06572515203481,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/203043634",
+   "pref": "hokkaido",
+   "name": "カーサ・セレブ植物園",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3411980867386,
+   "lat": 43.0657761001529,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/203044113",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス札幌駅西",
+   "height": null,
+   "levels": 15,
+   "lng": 141.34025931358337,
+   "lat": 43.06696749022619,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/208988368",
+   "pref": "hokkaido",
+   "name": "パークホームズ大通公園",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33710503578186,
+   "lat": 43.06114356739096,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/208988369",
+   "pref": "hokkaido",
+   "name": "パークホームズ知事公館",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33449256420135,
+   "lat": 43.06043807483632,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/209143693",
+   "pref": "hokkaido",
+   "name": "じょうてつドエル・アイム知事公館",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3341385126114,
+   "lat": 43.06188824516951,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/222080378",
+   "pref": "hokkaido",
+   "name": "D'クラディア植物園",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33871972560883,
+   "lat": 43.06420452717265,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/223084360",
+   "pref": "hokkaido",
+   "name": "パークハウス北四条 公園通",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3367885351181,
+   "lat": 43.064173173685816,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/224312432",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス桑園レジデンス",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33449792861938,
+   "lat": 43.066834243802255,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/286436850",
+   "pref": "hokkaido",
+   "name": "パークハウス北4条知事公館前",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33156895637512,
+   "lat": 43.06324823861074,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/286667483",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス桑園北６条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33020102977753,
+   "lat": 43.06621111697532,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/329229312",
+   "pref": "hokkaido",
+   "name": "ライオンズマンション美術館通りプロムナード棟",
+   "height": null,
+   "levels": 15,
+   "lng": 141.32870972156525,
+   "lat": 43.06213124332942,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/329229314",
+   "pref": "hokkaido",
+   "name": "ダイアパレス知事公館西",
+   "height": null,
+   "levels": 15,
+   "lng": 141.32851660251617,
+   "lat": 43.061802019784494,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/340127033",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス知事公館",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33072674274445,
+   "lat": 43.06270738027903,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/502219738",
+   "pref": "hokkaido",
+   "name": "ライオンズ大通公園ステーションレジデンス",
+   "height": null,
+   "levels": 15,
+   "lng": 141.34186327457428,
+   "lat": 43.058415617855445,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/506586231",
+   "pref": "hokkaido",
+   "name": "ザ・パークハウス札幌桑園",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33280813694,
+   "lat": 43.06843710068755,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/506586365",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス桑園北7条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33589267730713,
+   "lat": 43.06817453287035,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/562497786",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス 札幌植物園",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3416165113449,
+   "lat": 43.06583880547088,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/754413044",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス桑園スクエア",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33402585983276,
+   "lat": 43.065932863327575,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/766492808",
+   "pref": "hokkaido",
+   "name": "グランファーレ知事公館レジデンス",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3328242301941,
+   "lat": 43.0640320827967,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/766492811",
+   "pref": "hokkaido",
+   "name": "パークホームズ北四条知事公館前",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3321214914322,
+   "lat": 43.063467715993035,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/769378776",
+   "pref": "hokkaido",
+   "name": "ライフプラザ北2条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33744299411774,
+   "lat": 43.06173539099482,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/772812710",
+   "pref": "hokkaido",
+   "name": "ライオンズ大通グランゼ",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33335530757904,
+   "lat": 43.0586076757455,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/792350293",
+   "pref": "hokkaido",
+   "name": "クレアホームズ札幌医大前プレステージ",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33102178573608,
+   "lat": 43.056624355095764,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1117784429",
+   "pref": "hokkaido",
+   "name": "プレシス知事公館前EAST",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3321965932846,
+   "lat": 43.05909369710639,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager",
+    "designer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1117784430",
+   "pref": "hokkaido",
+   "name": "プレシス知事公館前WEST",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33188009262085,
+   "lat": 43.05905450197816,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1570345560",
+   "pref": "hokkaido",
+   "name": "ザ・ライオンズ札幌植物園YAYOIGARDENS",
+   "height": null,
+   "levels": 15,
+   "lng": 141.33782386779785,
+   "lat": 43.063420685191545,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/352226732",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.3504034280777,
+   "lat": 43.04498183190649,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/383255598",
+   "pref": "hokkaido",
+   "name": "ステイツ南14条グランバレーヌ",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3366812467575,
+   "lat": 43.04024971026808,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/383588553",
+   "pref": "hokkaido",
+   "name": "リビオ 山鼻公園",
+   "height": null,
+   "levels": 15,
+   "lng": 141.344695687294,
+   "lat": 43.039810588511564,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/380394123",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.33429944515228,
+   "lat": 43.03500356807998,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「じょうてつドエルアイム伏見」（北海道札幌市中央区南十八条西１６丁目１－２６、15階、管理会社 東急コミュニティー・旧分譲主 不明・施工 淺沼組、https://t23m-navi.jp/indexes/d/322724）と対応する可能性（推定・距離36m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/380394130",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.3370406627655,
+   "lat": 43.031490205675574,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「クリーンリバーフィネス伏見」（北海道札幌市中央区南二十一条西１５丁目１－１、15階、管理会社 クリーンリバー・旧分譲主 クリーンリバー・施工 佐藤工業、https://t23m-navi.jp/indexes/d/322908）と対応する可能性（推定・距離44m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/381709926",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.33908987045288,
+   "lat": 43.03407427191936,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「ライフプラザ南19条」（北海道札幌市中央区南十九条西１３丁目１－２５、15階、管理会社 メンテックカンザイ・旧分譲主 日鉄ライフ・施工 佐伯建設工業、https://t23m-navi.jp/indexes/d/367073）と対応する可能性（推定・距離2m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/383250756",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.3371479511261,
+   "lat": 43.036356315819425,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/454745941",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.33267402648926,
+   "lat": 43.034729093885105,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/189781267",
+   "pref": "hokkaido",
+   "name": "札幌北ビル",
+   "height": null,
+   "levels": 15,
+   "lng": 141.35155141353607,
+   "lat": 43.069777354708386,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/189782786",
+   "pref": "hokkaido",
+   "name": "ラ・クラッセ札幌ステーションフロント",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3506019115448,
+   "lat": 43.07139189081016,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/205869107",
+   "pref": "hokkaido",
+   "name": "リビオ札幌",
+   "height": null,
+   "levels": 15,
+   "lng": 141.35324120521545,
+   "lat": 43.07355890760687,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/379338591",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.3631010055542,
+   "lat": 43.06981654298147,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/508544506",
+   "pref": "hokkaido",
+   "name": "シェルピア北12条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.35163724422455,
+   "lat": 43.07563572340525,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/508545065",
+   "pref": "hokkaido",
+   "name": "アイム札幌ステーションサイト",
+   "height": null,
+   "levels": 15,
+   "lng": 141.35058045387268,
+   "lat": 43.07533792017945,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/871790230",
+   "pref": "hokkaido",
+   "name": "アルファスクエア北15条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3528335094452,
+   "lat": 43.079354223400706,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/197778174",
+   "pref": "hokkaido",
+   "name": "シティーコート北1条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.35805308818817,
+   "lat": 43.06398113322916,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/210312663",
+   "pref": "hokkaido",
+   "name": "レジディア札幌駅前",
+   "height": null,
+   "levels": 15,
+   "lng": 141.357484459877,
+   "lat": 43.068519397831565,
+   "need": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/210313508",
+   "pref": "hokkaido",
+   "name": "TEADA北4条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.35752201080322,
+   "lat": 43.06731236197847,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/210326148",
+   "pref": "hokkaido",
+   "name": "プライムアーバン北3条通",
+   "height": null,
+   "levels": 15,
+   "lng": 141.35772585868835,
+   "lat": 43.066367879037536,
+   "need": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/210328017",
+   "pref": "hokkaido",
+   "name": "ラピス札幌N3マンション",
+   "height": null,
+   "levels": 15,
+   "lng": 141.35945856571198,
+   "lat": 43.0666147784726,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/210537229",
+   "pref": "hokkaido",
+   "name": "レジディア北二条イースト",
+   "height": null,
+   "levels": 15,
+   "lng": 141.35909378528595,
+   "lat": 43.064498465331724,
+   "need": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/210541165",
+   "pref": "hokkaido",
+   "name": "シティハウス札幌大通東",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36013984680176,
+   "lat": 43.0640164060112,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/211663032",
+   "pref": "hokkaido",
+   "name": "レジディア南一条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.35842859745026,
+   "lat": 43.0602107477283,
+   "need": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/211664614",
+   "pref": "hokkaido",
+   "name": "ディークラディア大通",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36031687259674,
+   "lat": 43.06070067579123,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/211664622",
+   "pref": "hokkaido",
+   "name": "大通シティハウス",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3600218296051,
+   "lat": 43.06026953930256,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/211671596",
+   "pref": "hokkaido",
+   "name": "ル・サンク大通",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36383593082428,
+   "lat": 43.06133561673622,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/211671601",
+   "pref": "hokkaido",
+   "name": "レジディア南一条イースト",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3648819923401,
+   "lat": 43.06170403624522,
+   "need": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/214872732",
+   "pref": "hokkaido",
+   "name": "リビオ大通",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3598394393921,
+   "lat": 43.058117730958315,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/217434744",
+   "pref": "hokkaido",
+   "name": "クレジデンス札幌・南4条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3599842786789,
+   "lat": 43.05754547049026,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/217436260",
+   "pref": "hokkaido",
+   "name": "アルファタワー札幌南4条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36170625686646,
+   "lat": 43.057529792046104,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/219724828",
+   "pref": "hokkaido",
+   "name": "ラピスアクアシティー大通",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36712431907654,
+   "lat": 43.06145319767111,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/219725922",
+   "pref": "hokkaido",
+   "name": "クリオ レジダンス札幌大通イースト",
+   "height": null,
+   "levels": 15,
+   "lng": 141.370267868042,
+   "lat": 43.064126143425526,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/219848261",
+   "pref": "hokkaido",
+   "name": "エッジウォーターテラス",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36069774627686,
+   "lat": 43.05459393272412,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/506843533",
+   "pref": "hokkaido",
+   "name": "ラ・クラッセ札幌ステーションプレイス",
+   "height": null,
+   "levels": 15,
+   "lng": 141.35907769203186,
+   "lat": 43.06531756556576,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/506848194",
+   "pref": "hokkaido",
+   "name": "クリオ札幌北1条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3641631603241,
+   "lat": 43.06472969569309,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/506849971",
+   "pref": "hokkaido",
+   "name": "パークホームズ札幌大通東",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36049926280975,
+   "lat": 43.0618725678358,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/506856580",
+   "pref": "hokkaido",
+   "name": "じょうてつアイム 札幌北2条ネオシティ",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36892676353455,
+   "lat": 43.06607003077657,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [
+    "property_manager"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/507124064",
+   "pref": "hokkaido",
+   "name": "グレートヒル大通",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36305272579193,
+   "lat": 43.061084776654795,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/507124068",
+   "pref": "hokkaido",
+   "name": "ライフシティ大通",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36450111865997,
+   "lat": 43.061707955589796,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/507124803",
+   "pref": "hokkaido",
+   "name": "シティハウス大通東",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36045098304749,
+   "lat": 43.059638506794144,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/507125753",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス大通東",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36259138584137,
+   "lat": 43.059932466845225,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/507125759",
+   "pref": "hokkaido",
+   "name": "パークホームズ札幌大通イーストレジデンス",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36496245861053,
+   "lat": 43.05991286955234,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/507126302",
+   "pref": "hokkaido",
+   "name": "リビオ札幌大通",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3612985610962,
+   "lat": 43.058901640738675,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/646882155",
+   "pref": "hokkaido",
+   "name": "グランカーサ北3条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36009693145752,
+   "lat": 43.06654423587834,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/646900572",
+   "pref": "hokkaido",
+   "name": "ライオンズ札幌クロスタウン",
+   "height": null,
+   "levels": 15,
+   "lng": 141.35954976081848,
+   "lat": 43.068237235734884,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/663659732",
+   "pref": "hokkaido",
+   "name": "クレアホームズ札幌大通東エスシート",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3636589050293,
+   "lat": 43.05957187565331,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/664544349",
+   "pref": "hokkaido",
+   "name": "ライオンズ 札幌大通グランフォート",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36060118675232,
+   "lat": 43.05814516796988,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1121078627",
+   "pref": "hokkaido",
+   "name": "ドエル札幌アクシア",
+   "height": null,
+   "levels": 15,
+   "lng": 141.35842859745026,
+   "lat": 43.064886461543686,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1485712541",
+   "pref": "hokkaido",
+   "name": "ブランズ札幌南7条",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3584715127945,
+   "lat": 43.052912315811746,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1497374116",
+   "pref": "hokkaido",
+   "name": "レガロ札幌ステーション",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3579511642456,
+   "lat": 43.06715952132766,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1508044772",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス北1条イースト",
+   "height": null,
+   "levels": 15,
+   "lng": 141.37006402015686,
+   "lat": 43.06485118926225,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager",
+    "designer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1518197855",
+   "pref": "hokkaido",
+   "name": "アヴァンセ大通",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36922180652618,
+   "lat": 43.06295821372183,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1539990824",
+   "pref": "hokkaido",
+   "name": "カーサ大通りB棟",
+   "height": null,
+   "levels": 15,
+   "lng": 141.366485953331,
+   "lat": 43.06182945514742,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/1545072877",
+   "pref": "hokkaido",
+   "name": "ユニーブル大通アルファスクエア",
+   "height": null,
+   "levels": 15,
+   "lng": 141.360182762146,
+   "lat": 43.05975217151435,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/328167272",
+   "pref": "hokkaido",
+   "name": "カルム静修学園前",
+   "height": null,
+   "levels": 15,
+   "lng": 141.3507091999054,
+   "lat": 43.03902643470099,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/352271924",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.3507467508316,
+   "lat": 43.048525783369435,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/378886531",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.35833740234375,
+   "lat": 43.0506308876881,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/385254074",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.36008620262146,
+   "lat": 43.03824227086888,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「リビオ中の島」（北海道札幌市豊平区中の島一条１丁目６－１３、15階、管理会社 日鉄興和不動産コミュニティ・旧分譲主 日鉄興和不動産・施工 青木あすなろ建設、https://t23m-navi.jp/indexes/d/1838284）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/385258487",
+   "pref": "hokkaido",
+   "name": "ラ・クラッセ中島公園通り",
+   "height": null,
+   "levels": 15,
+   "lng": 141.35655641555786,
+   "lat": 43.041359262846,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1174207860",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.36418461799622,
+   "lat": 43.048463060344645,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/380547227",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.3514655828476,
+   "lat": 43.03328612364091,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「カルム山鼻南20条」（北海道札幌市中央区南二十条西７丁目２－１、15階、管理会社 三菱地所コミュニティ・旧分譲主 不明・施工 西松建設、https://t23m-navi.jp/indexes/d/2844646）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/385254000",
+   "pref": "hokkaido",
+   "name": "ラポール 中の島",
+   "height": null,
+   "levels": 15,
+   "lng": 141.36277377605438,
+   "lat": 43.03491338383707,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/386003154",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.3683420419693,
+   "lat": 43.0341644573954,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「クリーンリバーフィネス平岸駅前」（北海道札幌市豊平区平岸二条８丁目４－１、15階、管理会社 クリーンリバー・旧分譲主 クリーンリバー・施工 東海興業・川田工業共同企業体、https://t23m-navi.jp/indexes/d/4197901）と対応する可能性（推定・距離37m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/385722615",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス 菊水 リヴェール",
+   "height": null,
+   "levels": 15,
+   "lng": 141.37475788593292,
+   "lat": 43.061660923438325,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/388469681",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.37719333171844,
+   "lat": 43.055569954957846,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「シティハウス菊水駅前」（北海道札幌市白石区菊水四条３丁目２－２５－１、15階、管理会社 住友不動産建物サービス・旧分譲主 住友不動産・施工 日特建設、https://t23m-navi.jp/indexes/d/369099）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/444259585",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.39550745487213,
+   "lat": 43.032050945530116,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/445679458",
+   "pref": "hokkaido",
+   "name": "ライオンズ南郷ステーションマークスWest",
+   "height": null,
+   "levels": 15,
+   "lng": 141.43273651599884,
+   "lat": 43.03132943316387,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/445281650",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.43447995185852,
+   "lat": 43.019893898311004,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「ロジェ北野西公園」（北海道札幌市清田区北野六条２丁目１２－１、15階、管理会社 エムエムエスマンションマネージメントサービス・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/430536）と対応する可能性（推定・距離41m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/453335127",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.45767033100128,
+   "lat": 43.032074472964474,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「さくらガーデンロジェひばりが丘」（北海道札幌市厚別区厚別中央二条１丁目５－３０、15階、管理会社 エムエムエスマンションマネージメントサービス・旧分譲主 高野観光開発・施工 坂本建設、https://t23m-navi.jp/indexes/d/343592）と対応する可能性（推定・距離56m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/453335339",
+   "pref": "hokkaido",
+   "name": "ロイヤルコート大谷地アネックス",
+   "height": null,
+   "levels": 15,
+   "lng": 141.45638823509216,
+   "lat": 43.026913906407806,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/453335476",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.4540332555771,
+   "lat": 43.02701586709135,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「クリオ大谷地1番館」（北海道札幌市厚別区大谷地東５丁目１－１、15階、管理会社 明和地所コミュニティ・旧分譲主 明和地所・施工 戸田建設、https://t23m-navi.jp/indexes/d/334252）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/456040124",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.46971344947815,
+   "lat": 43.03922639487462,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「ロジェセラ新札幌」（北海道札幌市厚別区厚別中央二条５丁目２－１５、15階、管理会社 不明・旧分譲主 タカノ・施工 坂本建設、https://t23m-navi.jp/indexes/d/2986411）と対応する可能性（推定・距離12m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/456419904",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.47878468036652,
+   "lat": 43.03678369948591,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「グランジュール新札幌ノースヒル」（北海道札幌市厚別区青葉町１１丁目１－１、15階、管理会社 エムエムエスマンションマネージメントサービス・旧分譲主 アサヒ住宅・施工 日本国土開発、https://t23m-navi.jp/indexes/d/352755）と対応する可能性（推定・距離62m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/456792534",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.47686958312988,
+   "lat": 43.04449569870184,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「クリーンリバーフィネス新さっぽろ」（北海道札幌市厚別区厚別東四条１丁目１－３０、15階、管理会社 クリーンリバー・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/362978）と対応する可能性（推定・距離37m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/453335156",
+   "pref": "hokkaido",
+   "name": "ブランズひばりヶ丘フロントガーデン",
+   "height": null,
+   "levels": 15,
+   "lng": 141.4622139930725,
+   "lat": 43.02781586042327,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/455762747",
+   "pref": "hokkaido",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.46281480789185,
+   "lat": 43.03560740698745,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「アルスひばりが丘」（北海道札幌市厚別区厚別中央二条３丁目５－５５、15階、管理会社 東急コミュニティー・旧分譲主 東急不動産・施工 不明、https://t23m-navi.jp/indexes/d/449872）と対応する可能性（推定・距離59m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/768382162",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス北広島",
+   "height": null,
+   "levels": 15,
+   "lng": 141.56190097332,
+   "lat": 42.980512075804704,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/768382164",
+   "pref": "hokkaido",
+   "name": "ロイヤルシャトー北広島N",
+   "height": null,
+   "levels": 15,
+   "lng": 141.56198680400848,
+   "lat": 42.98336514373292,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/768382165",
+   "pref": "hokkaido",
+   "name": "ロイヤルシャトー北広島C",
+   "height": null,
+   "levels": 15,
+   "lng": 141.5620082616806,
+   "lat": 42.9829413125791,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/768382166",
+   "pref": "hokkaido",
+   "name": "ロイヤルシャトー北広島S",
+   "height": null,
+   "levels": 15,
+   "lng": 141.56208872795105,
+   "lat": 42.98240367070766,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/786566224",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス北広島アネックス",
+   "height": null,
+   "levels": 15,
+   "lng": 141.56176686286926,
+   "lat": 42.9814421826459,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1329052307",
+   "pref": "hokkaido",
+   "name": "クリーンリバーフィネス北広島アネックス",
+   "height": null,
+   "levels": 15,
+   "lng": 141.56174540519714,
+   "lat": 42.98168942386936,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/141910754",
+   "pref": "hokkaido",
+   "name": "アートホテル旭川",
+   "height": null,
+   "levels": 15,
+   "lng": 142.36007809638977,
+   "lat": 43.77281758776764,
+   "need": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "operator",
+    "owner"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/141805631",
+   "pref": "hokkaido",
+   "name": "旭川グランドホテル",
+   "height": null,
+   "levels": 15,
+   "lng": 142.36389219760895,
+   "lat": 43.77034618969804,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/161644454",
+   "pref": "hokkaido",
+   "name": "東横イン",
+   "height": null,
+   "levels": 15,
+   "lng": 143.19963097572327,
+   "lat": 42.91956139966173,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/401702170",
+   "pref": "hokkaido",
+   "name": "ドーミーイン帯広",
+   "height": null,
+   "levels": 15,
+   "lng": 143.2019966840744,
+   "lat": 42.92192233447783,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/401702192",
+   "pref": "hokkaido",
+   "name": "ホテルルートイン 帯広駅前",
+   "height": null,
+   "levels": 15,
+   "lng": 143.20106327533722,
+   "lat": 42.91929033812796,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "operator"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/524784550",
+   "pref": "aomori",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 140.48217236995697,
+   "lat": 40.60011367802617,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「ポレスター弘前駅前レジデンス」（青森県弘前市大字駅前２丁目１ー４、15階、管理会社 GMアソシエ・旧分譲主 マリモ・施工 藤本建設・阿部重組、https://t23m-navi.jp/indexes/d/4206717）と対応する可能性（推定・距離54m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/844099048",
+   "pref": "aomori",
+   "name": "ポレスター弘前プレミアム",
+   "height": null,
+   "levels": 15,
+   "lng": 140.47932922840118,
+   "lat": 40.60127855782102,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1558512906",
+   "pref": "aomori",
+   "name": "レーベン弘前 THE MID TOWER",
+   "height": null,
+   "levels": 15,
+   "lng": 140.48170566558838,
+   "lat": 40.601233755127346,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/409239005",
+   "pref": "aomori",
+   "name": "ジェネラス青森駅前",
+   "height": null,
+   "levels": 15,
+   "lng": 140.73352754116058,
+   "lat": 40.82772948585637,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/651516775",
+   "pref": "aomori",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 140.7443743944168,
+   "lat": 40.82528989722732,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「ポレスター新町レジデンス」（青森県青森市新町２丁目８－１、15階、管理会社 不明・旧分譲主 マリモ・施工 不明、https://t23m-navi.jp/indexes/d/1388608）と対応する可能性（推定・距離51m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/351536554",
+   "pref": "aomori",
+   "name": "ポレスターアーバンシティ番町",
+   "height": null,
+   "levels": 15,
+   "lng": 141.48814022541046,
+   "lat": 40.51002662485983,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/533949568",
+   "pref": "iwate",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.12551629543304,
+   "lat": 39.68778726070975,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「ランドシティ西南3アベニュー」（岩手県盛岡市本宮６－１－６、15階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/1813405）と対応する可能性（推定・距離11m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "way/1127941629",
+   "pref": "iwate",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 141.1258864402771,
+   "lat": 39.68798128166088,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "relation/9629870",
+   "pref": "miyagi",
+   "name": "東北大学病院 病棟",
+   "height": null,
+   "levels": 15,
+   "lng": 140.85981130599976,
+   "lat": 38.27280224511916,
+   "need": [
+    "developer",
+    "designer"
+   ],
+   "have": [
+    "owner",
+    "general_contractor"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/105819456",
+   "pref": "miyagi",
+   "name": "ダイアパレス広瀬通",
+   "height": null,
+   "levels": 15,
+   "lng": 140.8649718761444,
+   "lat": 38.26156944934938,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/105819468",
+   "pref": "miyagi",
+   "name": "プレミスト仙台西公園",
+   "height": null,
+   "levels": 15,
+   "lng": 140.8630406856537,
+   "lat": 38.2630141844634,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/229400037",
+   "pref": "miyagi",
+   "name": "ファミールグラン片平丁",
+   "height": null,
+   "levels": 15,
+   "lng": 140.86664021015167,
+   "lat": 38.25740777772079,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/350072729",
+   "pref": "miyagi",
+   "name": "プラウド片平西公園",
+   "height": null,
+   "levels": 15,
+   "lng": 140.86438179016113,
+   "lat": 38.25819126852922,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/357796033",
+   "pref": "miyagi",
+   "name": "アーバンプラザ立町",
+   "height": null,
+   "levels": 15,
+   "lng": 140.8658730983734,
+   "lat": 38.2628878239382,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/358898966",
+   "pref": "miyagi",
+   "name": "シュロスミーナ晩翠通",
+   "height": null,
+   "levels": 15,
+   "lng": 140.86555123329163,
+   "lat": 38.26870439229203,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/359167859",
+   "pref": "miyagi",
+   "name": "MA仙台ビル",
+   "height": null,
+   "levels": 15,
+   "lng": 140.86346447467804,
+   "lat": 38.26778202766089,
+   "need": [
+    "designer"
+   ],
+   "have": [
+    "owner",
+    "general_contractor",
+    "developer"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/359167882",
+   "pref": "miyagi",
+   "name": "パークホームズ定禅寺アーバンフォート",
+   "height": null,
+   "levels": 15,
+   "lng": 140.8634912967682,
+   "lat": 38.2689276111958,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/359167902",
+   "pref": "miyagi",
+   "name": "プラウド木町通",
+   "height": null,
+   "levels": 15,
+   "lng": 140.86454808712006,
+   "lat": 38.26789995621199,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/359569920",
+   "pref": "miyagi",
+   "name": "ザ・パークハウス仙台晩翠通",
+   "height": null,
+   "levels": 15,
+   "lng": 140.8653688430786,
+   "lat": 38.269306660592875,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1003751013",
+   "pref": "miyagi",
+   "name": "グランスイート八幡中央",
+   "height": null,
+   "levels": 15,
+   "lng": 140.84599792957306,
+   "lat": 38.26953830091725,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1090159066",
+   "pref": "miyagi",
+   "name": "パークホームズ仙台大町ザレジデンス",
+   "height": null,
+   "levels": 15,
+   "lng": 140.86407601833344,
+   "lat": 38.259572887648886,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1090420192",
+   "pref": "miyagi",
+   "name": "ライオンズ定禅寺グランフォート",
+   "height": null,
+   "levels": 15,
+   "lng": 140.86377024650574,
+   "lat": 38.26553713694309,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/444419045",
+   "pref": "miyagi",
+   "name": "サンデュエル岩沼駅前ザ・タワー",
+   "height": null,
+   "levels": 15,
+   "lng": 140.86513817310333,
+   "lat": 38.1114176589515,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/245579878",
+   "pref": "miyagi",
+   "name": "プラウド仙台上杉山",
+   "height": null,
+   "levels": 15,
+   "lng": 140.86883425712585,
+   "lat": 38.27616290147371,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/299511129",
+   "pref": "miyagi",
+   "name": "サンライズ東照宮",
+   "height": null,
+   "levels": 15,
+   "lng": 140.88277637958527,
+   "lat": 38.280428773787364,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/366402737",
+   "pref": "miyagi",
+   "name": "ナイスプレジデントスクエア北四番丁",
+   "height": null,
+   "levels": 15,
+   "lng": 140.867418050766,
+   "lat": 38.273446593539155,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/110538541",
+   "pref": "miyagi",
+   "name": "レジデンス仙台駅東",
+   "height": null,
+   "levels": 15,
+   "lng": 140.884889960289,
+   "lat": 38.25535633972513,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/112790800",
+   "pref": "miyagi",
+   "name": "仙台第二合同庁舎",
+   "height": null,
+   "levels": 15,
+   "lng": 140.8738124370575,
+   "lat": 38.26708287588971,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/338580869",
+   "pref": "miyagi",
+   "name": "ワールドインテック 仙台営業所・SBテクノロジー 仙台オフィスなど4件が入る建物",
+   "height": null,
+   "levels": 15,
+   "lng": 140.87308287620544,
+   "lat": 38.259572887648886,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/351902465",
+   "pref": "miyagi",
+   "name": "グランスイート一番町",
+   "height": null,
+   "levels": 15,
+   "lng": 140.87138235569,
+   "lat": 38.25638417216172,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/354587806",
+   "pref": "miyagi",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 140.86825489997864,
+   "lat": 38.261257753457706,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/995975174",
+   "pref": "miyagi",
+   "name": "グランステイツ勾当台公園",
+   "height": null,
+   "levels": 15,
+   "lng": 140.87639808654785,
+   "lat": 38.26763882844857,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1090878897",
+   "pref": "miyagi",
+   "name": "プラウド勾当台公園",
+   "height": null,
+   "levels": 15,
+   "lng": 140.86840510368347,
+   "lat": 38.27122714713459,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor"
+   ],
+   "checked": true,
+   "unk": [
+    "property_manager"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/1092271591",
+   "pref": "miyagi",
+   "name": "クレアホームズ一番町プレステージ",
+   "height": null,
+   "levels": 15,
+   "lng": 140.87029337882996,
+   "lat": 38.256990754974424,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "designer",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1092271592",
+   "pref": "miyagi",
+   "name": "レーベン仙台一番町THEFAVE",
+   "height": null,
+   "levels": 15,
+   "lng": 140.87236940860748,
+   "lat": 38.25633362336542,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1272967622",
+   "pref": "miyagi",
+   "name": "デュオヒルズ上杉勾当台公園",
+   "height": null,
+   "levels": 15,
+   "lng": 140.8709317445755,
+   "lat": 38.27001842578236,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1554610040",
+   "pref": "miyagi",
+   "name": "シーズンフラッツ仙台鉄砲町",
+   "height": null,
+   "levels": 15,
+   "lng": 140.88641345500946,
+   "lat": 38.26357859212586,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/108442718",
+   "pref": "miyagi",
+   "name": "パークハウスシェルテ",
+   "height": null,
+   "levels": 15,
+   "lng": 140.88516354560852,
+   "lat": 38.25362078638141,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer"
+   ],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/114059207",
+   "pref": "miyagi",
+   "name": "クレアホームズフラン五橋",
+   "height": null,
+   "levels": 15,
+   "lng": 140.87665557861328,
+   "lat": 38.25361657382286,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/227925730",
+   "pref": "miyagi",
+   "name": "ライオンズマンション愛宕大橋リバーサイド",
+   "height": null,
+   "levels": 15,
+   "lng": 140.88064670562744,
+   "lat": 38.24757972653469,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/936984074",
+   "pref": "miyagi",
+   "name": "プラウドシティ仙台長町南",
+   "height": null,
+   "levels": 15,
+   "lng": 140.87308287620544,
+   "lat": 38.22501188595542,
+   "need": [
+    "owner"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "designer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/993568111",
+   "pref": "miyagi",
+   "name": "シティハウス長町南ステーションコート",
+   "height": null,
+   "levels": 15,
+   "lng": 140.87481021881104,
+   "lat": 38.22410582380673,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/993821550",
+   "pref": "miyagi",
+   "name": "長町南パークホームズ サザンクレスト西館",
+   "height": null,
+   "levels": 15,
+   "lng": 140.8742094039917,
+   "lat": 38.2289267875539,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/994822626",
+   "pref": "miyagi",
+   "name": "プラウド長町ファーストマークス",
+   "height": null,
+   "levels": 15,
+   "lng": 140.88603258132935,
+   "lat": 38.23419829737317,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/995124048",
+   "pref": "miyagi",
+   "name": "グリーンキャピタル長町2",
+   "height": null,
+   "levels": 15,
+   "lng": 140.88246524333954,
+   "lat": 38.22657112927795,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/995142940",
+   "pref": "miyagi",
+   "name": "長町街苑パークマンション",
+   "height": null,
+   "levels": 15,
+   "lng": 140.88266909122467,
+   "lat": 38.22783957013711,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1216373029",
+   "pref": "miyagi",
+   "name": "ノブレスあすと長町",
+   "height": null,
+   "levels": 15,
+   "lng": 140.8832859992981,
+   "lat": 38.221100988099984,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/107947961",
+   "pref": "miyagi",
+   "name": "ナイスブライトピア 南光台ヒルズコート",
+   "height": null,
+   "levels": 15,
+   "lng": 140.89804887771606,
+   "lat": 38.29869802054139,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/365784921",
+   "pref": "miyagi",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 140.8955705165863,
+   "lat": 38.27246532863635,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": true,
+   "unk": [],
+   "memo": "位置と階数が近い物件「ライオンズ青葉東クレアシティ」（宮城県仙台市青葉区中江２丁目２２－２０、15階、管理会社 大京アステージ・旧分譲主 大京・施工 大林組、https://t23m-navi.jp/indexes/d/845755）と対応する可能性（推定・距離10m）。名前で確認できないため未登録"
+  },
+  {
+   "cid": "relation/13635509",
+   "pref": "miyagi",
+   "name": "ダイアパレス榴岡3セントラルコート",
+   "height": null,
+   "levels": 15,
+   "lng": 140.8934462070465,
+   "lat": 38.26414720735144,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/106211241",
+   "pref": "miyagi",
+   "name": "ナイスパークフィールド宮城野原公園",
+   "height": null,
+   "levels": 15,
+   "lng": 140.89930951595306,
+   "lat": 38.25516677887638,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/991413758",
+   "pref": "miyagi",
+   "name": "S-Fort榴岡公園",
+   "height": null,
+   "levels": 15,
+   "lng": 140.89941680431366,
+   "lat": 38.26374285920375,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/992591764",
+   "pref": "miyagi",
+   "name": "セレーノ榴ヶ岡",
+   "height": null,
+   "levels": 15,
+   "lng": 140.89241087436676,
+   "lat": 38.263898701985575,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1011527709",
+   "pref": "miyagi",
+   "name": "ナイスシティアリーナ仙台ステーションイースト",
+   "height": null,
+   "levels": 15,
+   "lng": 140.8911770582199,
+   "lat": 38.26432832089609,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1013683205",
+   "pref": "miyagi",
+   "name": "レーベン仙台SILVISTA",
+   "height": null,
+   "levels": 15,
+   "lng": 140.89464247226715,
+   "lat": 38.26363755983759,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1013683213",
+   "pref": "miyagi",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 140.8945244550705,
+   "lat": 38.2638060387502,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1018368490",
+   "pref": "miyagi",
+   "name": "プレシス仙台榴ヶ岡公園",
+   "height": null,
+   "levels": 15,
+   "lng": 140.895516872406,
+   "lat": 38.2628878239382,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/986514013",
+   "pref": "miyagi",
+   "name": "ダイアパレス萩野町",
+   "height": null,
+   "levels": 15,
+   "lng": 140.91407239437103,
+   "lat": 38.26105978375101,
+   "need": [
+    "general_contractor",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [
+    "general_contractor"
+   ],
+   "memo": null
+  },
+  {
+   "cid": "way/368448799",
+   "pref": "miyagi",
+   "name": "サンクレイドル大和町",
+   "height": null,
+   "levels": 15,
+   "lng": 140.92360496520996,
+   "lat": 38.24685931559616,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/986031377",
+   "pref": "miyagi",
+   "name": "ナイスシティアリーナ大和町",
+   "height": null,
+   "levels": 15,
+   "lng": 140.92038094997406,
+   "lat": 38.248826736779385,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1041023164",
+   "pref": "miyagi",
+   "name": "杜の都信用金庫 古川支店が入る建物",
+   "height": null,
+   "levels": 15,
+   "lng": 140.95642983913422,
+   "lat": 38.57660899576826,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/1036770757",
+   "pref": "miyagi",
+   "name": "リリーベル国府多賀城サーモス",
+   "height": null,
+   "levels": 15,
+   "lng": 140.993133187294,
+   "lat": 38.3001462268445,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/343787693",
+   "pref": "akita",
+   "name": "クルーザーバレー八橋弐番館",
+   "height": null,
+   "levels": 15,
+   "lng": 140.09765088558197,
+   "lat": 39.735693869316115,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/484149571",
+   "pref": "akita",
+   "name": "クルーザーバレー八橋",
+   "height": null,
+   "levels": 15,
+   "lng": 140.1012235879898,
+   "lat": 39.72897764271051,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "developer",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/808066788",
+   "pref": "akita",
+   "name": null,
+   "height": null,
+   "levels": 15,
+   "lng": 140.10447442531586,
+   "lat": 39.73644053467931,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/343787643",
+   "pref": "akita",
+   "name": "ジェネラス大町",
+   "height": null,
+   "levels": 15,
+   "lng": 140.11512279510498,
+   "lat": 39.717082375580055,
+   "need": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/760123317",
+   "pref": "akita",
+   "name": "レーベン秋田 The Mid Tower",
+   "height": null,
+   "levels": 15,
+   "lng": 140.1188564300537,
+   "lat": 39.71544419158794,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/463013594",
+   "pref": "akita",
+   "name": "LANDCITY AKITAEKIMAE II",
+   "height": null,
+   "levels": 15,
+   "lng": 140.12917757034302,
+   "lat": 39.71947149608221,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/760123307",
+   "pref": "akita",
+   "name": "ライオンズマンション中通第３",
+   "height": null,
+   "levels": 15,
+   "lng": 140.12516498565674,
+   "lat": 39.712976526135925,
+   "need": [
+    "owner",
+    "designer"
+   ],
+   "have": [
+    "developer",
+    "general_contractor",
+    "property_manager"
+   ],
+   "checked": true,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/780128583",
+   "pref": "akita",
+   "name": "アークシティ築地第一",
+   "height": null,
+   "levels": 15,
+   "lng": 140.127015709877,
+   "lat": 39.71186233387738,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/780128584",
+   "pref": "akita",
+   "name": "アークシティ築地第二",
+   "height": null,
+   "levels": 15,
+   "lng": 140.12764871120453,
+   "lat": 39.711878840560686,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/885433431",
+   "pref": "akita",
+   "name": "レーベン秋田駅前グランリベラ",
+   "height": null,
+   "levels": 15,
+   "lng": 140.12792766094208,
+   "lat": 39.71856784883636,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  },
+  {
+   "cid": "way/497803511",
+   "pref": "fukushima",
+   "name": "レーベン会津若松 THE MID TOWER",
+   "height": null,
+   "levels": 15,
+   "lng": 139.93399858474731,
+   "lat": 37.50552997499591,
+   "need": [
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "have": [],
+   "checked": false,
+   "unk": [],
+   "memo": null
+  }
+ ]
+}
