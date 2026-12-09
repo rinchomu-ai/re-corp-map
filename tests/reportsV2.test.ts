@@ -104,3 +104,11 @@ describe("確実の項目の反映は、送った指摘そのものだけ（2026
     expect(allDone).toBe(true);
   });
 });
+
+import { validateReport as validateReportSure } from "../src/components/ReportIssue";
+describe("詳細欄だけの「確定」", () => {
+  it("項目なしで確定と書くと断る", () => {
+    expect(validateReportSure([], "確定：日本橋三越本店")).toMatch(/確実/);
+    expect(validateReportSure([], "施工は大成建設です")).toBeNull();
+  });
+});

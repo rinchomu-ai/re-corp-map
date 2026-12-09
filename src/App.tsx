@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from "react";
 import { loadBundle, loadCandidates, centroidOfFeature, type CandidateCollection, type DataMode } from "./data/load";
 import {
   DIMMED_COLOR,
@@ -10,7 +10,7 @@ import type { CandidateLite } from "./domain/search";
 import { isTappableCandidate } from "./domain/candidateRules";
 import { isLastingRole, type PublicBundle } from "./domain/types";
 import { INITIAL_VIEW } from "./domain/area";
-import { MapView, type FlyRequest, type NationalBuilding } from "./map/MapView";
+import type { FlyRequest, NationalBuilding } from "./map/MapView";
 import { NationalCard, NationalDetailPage } from "./components/National";
 import { HINTS_INDEX_URL, useHintIndex } from "./components/Hints";
 import { hintCompaniesAsCompanies, hintCounts, hintMatches, isHintCompanyId, pinLabel } from "./domain/hints";
@@ -47,6 +47,7 @@ const STYLE_URL = import.meta.env.VITE_BASEMAP_STYLE_URL || "https://tiles.openf
 const DEFAULT_MODE = (import.meta.env.VITE_DEFAULT_MODE || "auto") as "auto" | DataMode;
 const GSI_ENABLED = import.meta.env.VITE_ENABLE_GSI_GEOCODER === "true";
 const NATIONAL_TILES_URL: string | undefined = import.meta.env.VITE_NATIONAL_TILES_URL || undefined;
+const MapView = lazy(() => import("./map/MapView").then(({ MapView }) => ({ default: MapView })));
 
 function initialMode(): DataMode | "auto" {
   const q = new URLSearchParams(location.search).get("mode");
@@ -422,6 +423,7 @@ export default function App() {
   return (
     <div className={`app ${isDemo ? "app--demo" : ""}`}>
       {candidates && vm && (
+        <Suspense fallback={null}>
         <MapView
           styleUrl={STYLE_URL}
           candidates={candidates}
@@ -466,6 +468,7 @@ export default function App() {
             setNotice("この地域の建物は形状の表示のみです（地図タイル由来で1棟ずつ識別できません）。建物ごとの情報は、建物候補データの整備後に表示します。");
           }}
         />
+        </Suspense>
       )}
       {!mapReady && (
         <div className="loading" role="status">

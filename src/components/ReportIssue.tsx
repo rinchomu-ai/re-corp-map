@@ -60,6 +60,8 @@ const onlyDigits = (s: string) => s.normalize("NFKC").replace(/[^0-9]/g, "");
 
 export function validateReport(changes: ReportChange[], message: string): string | null {
   if (!changes.length && !message.trim()) return "直したい項目にチェックを入れるか、詳細を書いてください";
+  // 詳細欄に「確定」とだけ書いて項目を選ばないと、反映する中身が空のまま保存だけになる（2026-12-09 指摘 #303・#304・#316・#317）
+  if (!changes.length && /確定|確実/.test(message)) return "「確定」は詳細欄では反映されません。直す項目（会社・名前など）にチェックを入れて、その「確実」にチェックしてください";
   for (const c of changes) {
     if (c.action === "remove") continue;
     const v = (c.after ?? "").trim();

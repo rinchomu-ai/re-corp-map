@@ -19,7 +19,7 @@ import { isWithheldUrl } from "../src/domain/withheld";
 import { buildTrivia } from "./trivia/build";
 import type { Building, BuildingImage, Company, Evidence, Facility, PublicBundle, Relationship } from "../src/domain/types";
 import { writeUnconfirmed } from "./tall/unconfirmed";
-import { plannedFeatureCollection, type PlannedBuilding } from "../src/domain/planned";
+import { plannedFeatureCollection, plannedHintEntries, type PlannedBuilding } from "../src/domain/planned";
 
 const ROOT = join(import.meta.dirname, "..");
 const read = <T>(p: string, fb: T): T => (existsSync(join(ROOT, p)) ? (JSON.parse(readFileSync(join(ROOT, p), "utf8")) as T) : fb);
@@ -576,6 +576,14 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
     }
   }
   console.log({ former_company_renamed: n });
+}
+
+// 計画中・工事中の建物の事業者・設計・施工を、参考情報（hints）に入れる（cid "planned/<id>"）。色・凡例・カードの会社欄・検索が通常の建物と同じ仕組みで出る
+{
+  const src = read<{ buildings: PlannedBuilding[] }>("data/curated/planned-buildings.json", { buildings: [] });
+  const pe = plannedHintEntries(src.buildings);
+  Object.assign(hints, pe);
+  console.log({ planned_hints: Object.keys(pe).length });
 }
 
 // 会社の売上高（並び順専用の概算。jawiki-revenue.ts で取得）

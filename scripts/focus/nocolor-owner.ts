@@ -151,7 +151,10 @@ async function post(url: string, body: string) {
     if (!res) { await sleep(attempt * 10_000); continue; }
     await sleep((Number(res.headers.get("retry-after")) || attempt * 20) * 1000);
   }
-  throw new Error(`API failed: ${url}`);
+  // 何度やり直してもつながらないときは、この塊を飛ばして続ける（全体を止めない）
+  console.error(`
+つながらないので飛ばす: ${url}`);
+  return null;
 }
 const dist = (a: [number, number], b: [number, number]) => Math.hypot((a[0] - b[0]) * Math.cos((a[1] * Math.PI) / 180), a[1] - b[1]) * 111;
 
@@ -183,6 +186,7 @@ async function fetchPages(titles: string[]): Promise<Map<string, Page>> {
   for (let i = 0; i < titles.length; i += 20) {
     const batch = titles.slice(i, i + 20);
     const j = await post("https://ja.wikipedia.org/w/api.php", `action=query&prop=revisions|coordinates&rvprop=content&rvslots=main&redirects=1&titles=${encodeURIComponent(batch.join("|"))}`);
+    if (!j) continue;
     const to = new Map<string, string>();
     for (const r of [...(j.query.normalized ?? []), ...(j.query.redirects ?? [])] as { from: string; to: string }[]) to.set(r.from, r.to);
     const byTitle = new Map<string, { title: string; revisions?: { slots: { main: { content: string } } }[]; coordinates?: { lat: number; lon: number }[] }>();
@@ -207,6 +211,7 @@ async function sitelinks(qids: string[]): Promise<Map<string, string>> {
   const out = new Map<string, string>();
   for (let i = 0; i < qids.length; i += 50) {
     const j = await post("https://www.wikidata.org/w/api.php", `action=wbgetentities&props=sitelinks&sitefilter=jawiki&ids=${qids.slice(i, i + 50).join("|")}`);
+    if (!j) continue;
     for (const [q, e] of Object.entries(j.entities ?? {}) as [string, { sitelinks?: { jawiki?: { title: string } } }][]) if (e.sitelinks?.jawiki) out.set(q, e.sitelinks.jawiki.title);
     await sleep(1000);
   }

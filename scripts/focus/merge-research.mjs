@@ -35,6 +35,7 @@ for (const [cid, b] of Object.entries(add)) {
   cur.unknown = [...u];
   if (cur.memo && /^検索1回で確認できず/.test(cur.memo)) delete cur.memo;
   if (b.memo && !cur.memo) cur.memo = b.memo;
+  if (Number.isInteger(b.completed_year) && !cur.completed_year) cur.completed_year = b.completed_year; // 竣工年（既にあれば上書きしない）
   cur.checked_at = date;
   db.buildings[cid] = cur;
   n++;

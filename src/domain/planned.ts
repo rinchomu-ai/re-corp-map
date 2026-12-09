@@ -87,3 +87,44 @@ export function plannedSearchPlaces(fc: { features: { properties: { id: string; 
       return { id: f.properties.id, name: f.properties.name, aliases: [] as string[], lng, lat, zoom: 16.5, completion: f.properties.completion };
     });
 }
+
+/**
+ * 計画中の建物を「参考情報（hints）」の1建物として返す。cid は "planned/<id>"。
+ * 事業者・設計・施工が、通常の建物と同じ仕組みで色・凡例・カードの会社欄・検索に出る（未確認の印つき）
+ */
+export function plannedHintEntries(list: PlannedBuilding[]) {
+  const out: Record<string, { building_label: string; wikidata_item: string; lng: number; lat: number; items: Record<string, unknown>[] }> = {};
+  const roles: [keyof PlannedBuilding, string, string][] = [["developer", "developer", "開発"], ["designer", "designer", "設計"], ["general_contractor", "general_contractor", "施工"]];
+  for (const b of plannedFeatureCollection(list).features) {
+    const src = list.find((x) => x.id === b.properties.id)!;
+    const ring = b.geometry.coordinates[0];
+    const items: Record<string, unknown>[] = [];
+    for (const [field, role, label] of roles) {
+      const names = String(src[field] ?? "").split(/[・、／]/).map((s) => s.trim()).filter(Boolean);
+      for (const company of [...new Set(names)]) {
+        const wd = `research:${company}`;
+        items.push({
+          key: `${role}|${wd}`,
+          role,
+          role_label: label,
+          company,
+          company_wikidata: wd,
+          valid_from: null,
+          valid_to: null,
+          reference_urls: src.source_urls ?? [],
+          flags: ["計画中・工事中の建物（予定）", `確度：${src.confidence ?? "未確認"}`],
+          source: "research",
+        });
+      }
+    }
+    if (!items.length) continue;
+    out[`planned/${b.properties.id}`] = {
+      building_label: b.properties.name,
+      wikidata_item: "",
+      lng: ring.reduce((a, c) => a + c[0], 0) / ring.length,
+      lat: ring.reduce((a, c) => a + c[1], 0) / ring.length,
+      items,
+    };
+  }
+  return out;
+}

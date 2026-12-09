@@ -53,3 +53,16 @@ describe("計画中の建物の検索", () => {
     expect(plannedSearchPlaces(fc, normalizeText, "ほげ").length).toBe(0);
   });
 });
+
+import { plannedHintEntries } from "../src/domain/planned";
+describe("計画中の建物の会社（hints）", () => {
+  it("事業者・設計・施工が planned/<id> の関係になる。複数社は分かれる", () => {
+    const e = plannedHintEntries([b({ id: "t", name: "T", developer: "京浜急行電鉄・トヨタ自動車", general_contractor: "鹿島建設", designer: "鹿島建設" })]);
+    const items = e["planned/t"].items as { role: string; company: string }[];
+    expect(items.map((i) => `${i.role}:${i.company}`).sort()).toEqual(["designer:鹿島建設", "developer:トヨタ自動車", "developer:京浜急行電鉄", "general_contractor:鹿島建設"]);
+    expect(e["planned/t"].building_label).toBe("（予定）T");
+  });
+  it("会社がない建物は入れない", () => {
+    expect(Object.keys(plannedHintEntries([b({})])).length).toBe(0);
+  });
+});
