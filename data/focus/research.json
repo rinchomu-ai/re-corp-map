@@ -2036,6 +2036,12 @@
      "company": "第一生命保険",
      "source_url": "http://www.tatemonokiroku.com/2016/03/blog-post_26.html",
      "note": "建築主 京橋開発特定目的会社、第一生命保険株式会社、片倉工業株式会社、清水地所株式会社、。東京スクエアガーデン（東京都中央区京橋3-1-1、竣工2013年3月（平成25年））建物記録。照合:名前一致"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://tatemono-office.com/property/64/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 清水・大成（仮称）京橋3-1プロジェクト設計監理共同企業体）。住所照合で未確認"
     }
    ],
    "completed_year": 2013
@@ -9139,6 +9145,12 @@
      "company": "西新宿六丁目西第3地区市街地再開発組合",
      "source_url": "https://bb-building.net/tokyo/deta/349.html",
      "note": "建築主 西新宿六丁目西第3地区市街地再開発組合。新宿スクエアタワー（1994年・地上31階・地下4階／123.40m）bb-building。照合:名前一致・17m"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/89/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
    ],
    "completed_year": 1994
@@ -18519,10 +18531,8 @@
    "memo": "施工は「長崎市役所 新庁舎 施工会社」「長崎市新庁舎建設工事 共同企業体 落札」「長崎市新庁舎 竣工 施工者 設計者 建築概要」「長崎市新市庁舎建設工事 請負契約の締結 議案」「長崎市役所 新庁舎 ゼネコン JV 着工」で検索したが確認できず"
   },
   "way/216963115": {
-   "checked_at": "2026-11-27",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-12-09",
+   "unknown": [],
    "name": "前川ビル",
    "relations": [
     {
@@ -18530,6 +18540,24 @@
      "company": "前川",
      "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=9010401027764",
      "note": "未確認：ビル名と同じ名前の法人（株式会社前川・法人番号9010401027764）の本店が同じ町（港区高輪３丁目２５番２９号Ａｖｅ．Ｔａｋａｎａｗａ５階）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    },
+    {
+     "role": "designer",
+     "company": "安井建築設計事務所",
+     "source_url": "https://tatemono-office.com/property/390/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社安井建築設計事務所・戸田建設株式会社一級建築士事務所設計共同企業体・MOUNT FUJI ARCHITECTS STUDIO）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://tatemono-office.com/property/390/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 戸田建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/390/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
    ],
    "memo": "旧「アベニュー高輪前川ビル」（高輪三丁目）は東京建物が建て替え、2026年に地上10階の「Ave.Takanawa」として開業（https://www.watch.impress.co.jp/docs/news/2088878.html）。地図の建物（14階）は建替え前のものとみられ、建物の範囲が違うため関係は登録していない。施工は「前川ビル 高輪 港区 施工」で検索"
@@ -59239,11 +59267,31 @@
    "memo": "位置と階数が近い物件「ライオンズマンション池袋第3」（東京都豊島区東池袋３丁目１１－７、11階、管理会社 大京アステージ・旧分譲主 大京・施工 不明、https://t23m-navi.jp/indexes/d/1208）と対応する可能性（推定・距離51m）。名前で確認できないため未登録"
   },
   "way/182540219": {
-   "checked_at": "2026-11-15",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "サニーハイム池袋",
-   "relations": [],
-   "memo": "位置と階数が近い物件「サニーハイム池袋」（東京都豊島区東池袋１丁目４７－２、10階、管理会社 菱サ･ビルウェア・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/11408）と対応する可能性（推定・距離14m）。名前で確認できないため未登録"
+   "relations": [
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/583/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 大成建設一級建築士事務所）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/583/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 大成建設）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/583/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "memo": "位置と階数が近い物件「サニーハイム池袋」（東京都豊島区東池袋１丁目４７－２、10階、管理会社 菱サ･ビルウェア・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/11408）と対応する可能性（推定・距離14m）。名前で確認できないため未登録",
+   "completed_year": 1973
   },
   "way/214001829": {
    "checked_at": "2026-11-15",
@@ -141240,7 +141288,7 @@
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 奥村組の実績「ＪＡ東京むさし三鷹支店」（https://www.okumuragumi.co.jp/works/JAmusashi.html）。施工:奥村組 発注:全国農業協同組合連合会東京都本部。"
   },
   "way/1115454678": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "T-PLUS仙台広瀬通",
    "relations": [
@@ -141261,8 +141309,21 @@
      "company": "奥村組",
      "source_url": "https://www.okumuragumi.co.jp/works/design/2023t-plus_sendai_hirosetoori.html",
      "note": "設計施工／T-PLUS仙台広瀬通／竣工2023年／新築（ページに工事種別の明記なし）／規模:S造 地上９階"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/660/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/660/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 2024
   },
   "way/744226331": {
    "checked_at": "2026-11-25",
@@ -143649,7 +143710,7 @@
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「リコージャパン 秋田支社」（https://www.shimz.co.jp/works/jp_off_202408_richoakita.html）。施工:清水建設 発注:リコージャパン。"
   },
   "way/123674146": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "SG恵比寿ビル",
    "relations": [
@@ -143664,9 +143725,28 @@
      "company": "エス・ジー・インベストメント",
      "source_url": "https://www.shimz.co.jp/works/jp_off_202407_sgebisu.html",
      "note": "未確認・名前の一部一致／建築主（発注者）／SG恵比寿ビル／竣工2024年／新築（ページに工事種別の明記なし）／設計:ハイデザインスタジオ 一級建築士事務所／規模:S造 11F"
+    },
+    {
+     "role": "designer",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://tatemono-office.com/property/467/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社長谷工コーポレーション）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "日本国土開発",
+     "source_url": "https://tatemono-office.com/property/467/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 日本国土開発株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/467/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
    ],
-   "memo": "[ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「SG恵比寿ビル」（https://www.shimz.co.jp/works/jp_off_202407_sgebisu.html）。施工:清水建設 発注:エス・ジー・インベストメント。"
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「SG恵比寿ビル」（https://www.shimz.co.jp/works/jp_off_202407_sgebisu.html）。施工:清水建設 発注:エス・ジー・インベストメント。",
+   "completed_year": 1992
   },
   "way/228791145": {
    "checked_at": "2026-11-25",
@@ -144742,6 +144822,12 @@
      "company": "丸紅",
      "source_url": "https://bb-building.net/city/info/2729.html",
      "note": "建築主 名駅2丁目開発特定目的会社・東京建物・丸紅。名古屋プライムセントラルタワー（2009年・23階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/691/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
    ],
    "completed_year": 2009
@@ -144902,7 +144988,7 @@
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 清水建設の実績「旧門司税関庁舎」（https://www.shimz.co.jp/works/jp_off_199411_kyumojizeikan.html）。施工:清水建設 発注:北九州市。"
   },
   "way/187797587": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "兼松ビルディング",
    "relations": [
@@ -144935,8 +145021,15 @@
      "company": "清水建設",
      "source_url": "https://www.shimz.co.jp/works/jp_off_199302_kanematsu.html",
      "note": "設計（施工会社自身）／兼松ビルディング／竣工1993年／新築（ページに工事種別の明記なし）／設計:清水建設"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/72/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 1993
   },
   "way/149860763": {
    "checked_at": "2026-12-09",
@@ -155134,7 +155227,7 @@
    "memo": "対応する可能性：日本プライムリアルティ投資法人の「所有形態 所有権 竣工年月 1992年2月」（東京都渋谷区神宮前四丁目32番13号地積全体敷地198.10m2、住所の位置から10m。名前で確認できず関係は入れていない）出典 https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf"
   },
   "way/132161250": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "立川ビジネスセンタービル",
    "relations": [
@@ -155143,9 +155236,34 @@
      "company": "日本プライムリアルティ投資法人",
      "source_url": "https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf",
      "note": "物件名「立川ビジネスセンタービル」。日本プライムリアルティ投資法人の開示「有価証券報告書（2026-06-30時点）」（2026-06-30）の所有者欄。有価証券報告書（2026-06-30時点）の保有物件一覧に記載（2026-06-30時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（東京都立川市曙町二丁目）の位置から182m。"
+    },
+    {
+     "role": "designer",
+     "company": "都市基盤整備公団",
+     "source_url": "https://tatemono-office.com/property/605/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 住宅・都市基盤整備公団）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://tatemono-office.com/property/605/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社熊谷組・株式会社奥村組共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://tatemono-office.com/property/605/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社熊谷組・株式会社奥村組共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/605/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
    ],
-   "memo": "対応する可能性：日本プライムリアルティ投資法人の「川口センタービル」（東京都立川市曙町二丁目38番5号地積、住所の位置から28m。名前で確認できず関係は入れていない）出典 https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf"
+   "memo": "対応する可能性：日本プライムリアルティ投資法人の「川口センタービル」（東京都立川市曙町二丁目38番5号地積、住所の位置から28m。名前で確認できず関係は入れていない）出典 https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf",
+   "completed_year": 1994
   },
   "way/203853816": {
    "checked_at": "2026-11-17",
@@ -155210,7 +155328,7 @@
    "memo": "対応する可能性：日本プライムリアルティ投資法人の「所有形態 所有権 竣工年月 2017年7月」（東京都大田区蒲田五丁目11番10号地積、住所の位置から4m。名前で確認できず関係は入れていない）出典 https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf"
   },
   "way/153132931": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "ビッグス新宿ビル",
    "relations": [
@@ -155219,8 +155337,27 @@
      "company": "日本プライムリアルティ投資法人",
      "source_url": "https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf",
      "note": "物件名「ビッグス新宿ビル」。日本プライムリアルティ投資法人の開示「有価証券報告書（2026-06-30時点）」（2026-06-30）の所有者欄。有価証券報告書（2026-06-30時点）の保有物件一覧に記載（2026-06-30時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（東京都新宿区新宿二丁目）の位置から184m。"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://tatemono-office.com/property/505/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社日建設計）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://tatemono-office.com/property/505/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 五洋建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/505/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 1985
   },
   "way/144852518": {
    "checked_at": "2026-12-06",
@@ -155268,7 +155405,7 @@
    "memo": "対応する可能性：日本プライムリアルティ投資法人の「JPR銀座並木通りビル」（東京都中央区銀座五丁目、住所の位置から58m。名前で確認できず関係は入れていない）出典 https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf"
   },
   "way/172386978": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "JPR大宮ビル",
    "relations": [
@@ -155277,8 +155414,27 @@
      "company": "日本プライムリアルティ投資法人",
      "source_url": "https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf",
      "note": "物件名「JPR大宮ビル」。日本プライムリアルティ投資法人の開示「有価証券報告書（2026-06-30時点）」（2026-06-30）の所有者欄。有価証券報告書（2026-06-30時点）の保有物件一覧に記載（2026-06-30時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（埼玉県さいたま市大宮区下町二丁目）の位置から103m。"
+    },
+    {
+     "role": "designer",
+     "company": "鹿島建設",
+     "source_url": "https://tatemono-office.com/property/635/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 鹿島建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://tatemono-office.com/property/635/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 鹿島建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/635/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 2009
   },
   "way/169244458": {
    "checked_at": "2026-11-17",
@@ -155307,7 +155463,7 @@
    ]
   },
   "way/189613302": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "JPR那覇ビル",
    "relations": [
@@ -155316,11 +155472,24 @@
      "company": "日本プライムリアルティ投資法人",
      "source_url": "https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf",
      "note": "物件名「JPR那覇ビル」。日本プライムリアルティ投資法人の開示「有価証券報告書（2026-06-30時点）」（2026-06-30）の所有者欄。有価証券報告書（2026-06-30時点）の保有物件一覧に記載（2026-06-30時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（沖縄県那覇市松山一丁目）の位置から261m。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "國場組",
+     "source_url": "https://tatemono-office.com/property/793/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社國場組）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/793/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 1991
   },
   "way/108584751": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "損保ジャパン仙台ビル",
    "relations": [
@@ -155329,8 +155498,39 @@
      "company": "日本プライムリアルティ投資法人",
      "source_url": "https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf",
      "note": "物件名「損保ジャパン仙台ビル」。日本プライムリアルティ投資法人の開示「有価証券報告書（2026-06-30時点）」（2026-06-30）の所有者欄。有価証券報告書（2026-06-30時点）の保有物件一覧に記載（2026-06-30時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（宮城県仙台市宮城野区榴岡三丁目）の位置から114m。"
+    },
+    {
+     "role": "designer",
+     "company": "久米設計",
+     "source_url": "https://tatemono-office.com/property/669/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 久米設計）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://tatemono-office.com/property/669/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 鹿島・大成・清水建設他共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/669/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 鹿島・大成・清水建設他共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://tatemono-office.com/property/669/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 鹿島・大成・清水建設他共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/669/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 1997
   },
   "way/523942526": {
    "checked_at": "2026-11-17",
@@ -155346,7 +155546,7 @@
    ]
   },
   "way/798643293": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "薬院ビジネスガーデン",
    "relations": [
@@ -155355,8 +155555,27 @@
      "company": "日本プライムリアルティ投資法人",
      "source_url": "https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf",
      "note": "物件名「薬院ビジネスガーデン」。日本プライムリアルティ投資法人の開示「有価証券報告書（2026-06-30時点）」（2026-06-30）の所有者欄。有価証券報告書（2026-06-30時点）の保有物件一覧に記載（2026-06-30時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（福岡県福岡市中央区薬院一丁目）の位置から124m。"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://tatemono-office.com/property/756/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 清水建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://tatemono-office.com/property/756/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 清水建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/756/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 2009
   },
   "way/174789686": {
    "checked_at": "2026-12-09",
@@ -211063,10 +211282,29 @@
    "memo": "位置と階数が近い物件「パセオ平野」（大阪府大阪市平野区流町３丁目１－１、10階、管理会社 互光建物管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/477525）と対応する可能性（推定・距離28m）。名前で確認できないため未登録"
   },
   "way/388997614": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "ユニハイム喜連",
-   "relations": [],
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    }
+   ],
    "memo": "位置と階数が近い物件「ユニハイム喜連」（大阪府大阪市平野区喜連２丁目５－４１、10階、管理会社 伊藤忠アーバンコミュニティ・旧分譲主 ユニチカエステート・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/481292）と対応する可能性（推定・距離30m）。名前で確認できないため未登録"
   },
   "way/1271316715": {
@@ -211084,10 +211322,29 @@
    "memo": "位置と階数が近い物件「ユニハイム平野南」（大阪府大阪市平野区喜連４丁目８－７１、15階、管理会社 ニューライフサービス・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/485173）と対応する可能性（推定・距離51m）。名前で確認できないため未登録"
   },
   "way/388997570": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "朝日プラザ平野南",
-   "relations": [],
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    }
+   ],
    "memo": "位置と階数が近い物件「朝日プラザ平野南」（大阪府大阪市平野区喜連２丁目５－２３、6階、管理会社 グローシップ・旧分譲主 朝日住建・施工 不明、https://t23m-navi.jp/indexes/d/1194498）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
   },
   "way/1272667017": {
@@ -212479,11 +212736,31 @@
    ]
   },
   "way/226318151": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "ダイドーメゾン大阪堂島",
-   "relations": [],
-   "memo": "位置と階数が近い物件「ダイドーメゾン大阪堂島」（大阪府大阪市北区堂島２丁目３－４、11階、管理会社 ダイドー管理・旧分譲主 ダイドーサービス・施工 不明、https://t23m-navi.jp/indexes/d/478158）と対応する可能性（推定・距離24m）。名前で確認できないため未登録"
+   "relations": [
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/720/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/720/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/720/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "memo": "位置と階数が近い物件「ダイドーメゾン大阪堂島」（大阪府大阪市北区堂島２丁目３－４、11階、管理会社 ダイドー管理・旧分譲主 ダイドーサービス・施工 不明、https://t23m-navi.jp/indexes/d/478158）と対応する可能性（推定・距離24m）。名前で確認できないため未登録",
+   "completed_year": 1996
   },
   "way/611406817": {
    "checked_at": "2026-11-21",
@@ -218169,7 +218446,7 @@
    ]
   },
   "way/492715068": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "セレッソコート南千里佐竹台グランヒルズ",
    "relations": [
@@ -218190,6 +218467,24 @@
      "company": "日本ハウズイング",
      "source_url": "https://t23m-navi.jp/indexes/d/401066",
      "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=9",
+     "note": "大阪府住宅供給公社の賃貸住宅「ＯＰＨ千里佐竹台」（吹田市佐竹台１丁目５番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=9",
+     "note": "大阪府住宅供給公社の賃貸住宅「ＯＰＨ千里佐竹台」（吹田市佐竹台１丁目５番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=9",
+     "note": "大阪府住宅供給公社の賃貸住宅「ＯＰＨ千里佐竹台」（吹田市佐竹台１丁目５番）。公社の団地一覧"
     }
    ]
   },
@@ -271934,7 +272229,7 @@
    ]
   },
   "way/145397107": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "グランキューブ",
    "relations": [
@@ -271949,8 +272244,21 @@
      "company": "三菱地所",
      "source_url": "https://www.toda.co.jp/works/otemachi-financial-city-grand-cube.html",
      "note": "未確認・施設名の地点の位置の建物／建築主（発注者）／大手町フィナンシャルシティ グランキューブ／竣工2016／新築（ページに工事種別の明記なし）／規模:地上Ｓ造（一部CFT柱） 地下SRC造 地上31階 地下4階 延床面積193,600㎡／Yahoo!の地域検索で「ローソン大手町フィナンシャルシティグランキューブ店」（東京都千代田区大手町1丁目9-2）と一致し、その位置の建物"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所設計",
+     "source_url": "https://tatemono-office.com/property/312/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: （株）三菱地所設計・（株）NTTファシリティーズ設計監理共同企業体）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/312/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 2016
   },
   "way/495767988": {
    "checked_at": "2026-11-25",
@@ -313902,6 +314210,24 @@
      "company": "松田平田設計",
      "source_url": "https://bb-building.net/city/info/3026.html",
      "note": "設計 松田平田設計。横浜ベイシェラトン・ホテル&タワーズ（1998年・地上27階・地下6階／115m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://tatemono-office.com/property/625/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 西松建設・大成建設共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/625/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 西松建設・大成建設共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/625/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
    ],
    "completed_year": 1998
@@ -354211,7 +354537,7 @@
    ]
   },
   "way/147398845": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "パシフィックキャピタルプラザ",
    "relations": [
@@ -354226,6 +354552,18 @@
      "company": "小田急不動産",
      "source_url": "https://www.odakyu-fudosan.co.jp/business/office/property/1922/",
      "note": "未確認・所在地の近くの建物（名前は不一致）／建築主（発注者）／パシフィックキャピタルプラザ／竣工1992年1月／新築（ページに工事種別の明記なし）／規模:地上9階地下1階建"
+    },
+    {
+     "role": "designer",
+     "company": "鹿島建設",
+     "source_url": "https://tatemono-office.com/property/427/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 鹿島建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/427/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
    ]
   },
@@ -444378,6 +444716,24 @@
      "company": "入江三宅設計事務所",
      "source_url": "https://bb-building.net/tatemono/osaka/134.html",
      "note": "設計 入江三宅設計事務所。東京建物梅田ビル（旧・渡辺リクルートビル）（1989年・14階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "新井組",
+     "source_url": "https://tatemono-office.com/property/127/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 竹中・新井・三井共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://tatemono-office.com/property/127/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 竹中・新井・三井共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/127/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
    ],
    "completed_year": 1989
@@ -463351,13 +463707,31 @@
    "memo": "検索語：「ARAYA HOUSE 京橋 設計 施工」"
   },
   "way/134971953": {
-   "checked_at": "2026-11-27",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-12-09",
+   "unknown": [],
    "name": "東京建物八重洲さくら通りビル",
-   "relations": [],
-   "memo": "検索語：「東京建物八重洲さくら通りビル 施工」"
+   "relations": [
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/239/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/239/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/239/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "memo": "検索語：「東京建物八重洲さくら通りビル 施工」",
+   "completed_year": 1974
   },
   "way/187600923": {
    "checked_at": "2026-11-28",
@@ -474800,7 +475174,7 @@
    ]
   },
   "way/182534375": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "菊邑 91 ビル",
    "relations": [
@@ -474809,8 +475183,27 @@
      "company": "菊邑",
      "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=5013302002625",
      "note": "未確認：ビル名と同じ名前の法人（有限会社菊邑・法人番号5013302002625）の本店が同じ町（豊島区東池袋１丁目４１番６号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    },
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/575/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 大成建設株式会社一級建築士事務所・明成建設株式会社一級建築士事務所）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/575/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 大成建設株式会社・明成建設株式会社）。JV。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/575/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 1986
   },
   "way/214001982": {
    "checked_at": "2026-11-27",
@@ -508733,7 +509126,7 @@
    ]
   },
   "way/373357768": {
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "ラ・メール三番町",
    "relations": [
@@ -508742,8 +509135,27 @@
      "company": "三菱地所レジデンス",
      "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
      "note": "未確認（位置だけで対応・名前の確認なし）。東京都 建築物環境計画書の建築主（建物番号230461・「ザ・パークハウス千代田三番町」・計画・竣工2027.4・延べ8658.43㎡）"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/336/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/336/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/336/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 1986
   },
   "relation/2812947": {
    "checked_at": "2026-11-28",
@@ -511803,7 +512215,7 @@
    ]
   },
   "way/1222533296": {
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "Daiwa神保町ビル",
    "relations": [
@@ -511812,8 +512224,33 @@
      "company": "大和証券オフィス投資法人",
      "source_url": "https://www.daiwa-office.co.jp/file/news-tmp-TW3t3.pdf",
      "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「Daiwa神保町ビル」。大和証券オフィス投資法人の開示（取得日 2020-05-21）。所有者欄。取得時点の情報。"
+    },
+    {
+     "role": "designer",
+     "company": "松田平田設計事務所",
+     "source_url": "https://tatemono-office.com/property/346/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社松田平田設計事務所、飛島建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "designer",
+     "company": "飛島建設",
+     "source_url": "https://tatemono-office.com/property/346/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社松田平田設計事務所、飛島建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "飛島建設",
+     "source_url": "https://tatemono-office.com/property/346/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 飛島建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/346/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 1978
   },
   "way/844495198": {
    "checked_at": "2026-11-28",
@@ -511900,7 +512337,7 @@
    ]
   },
   "way/199946669": {
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "本州名駅ビル 上大岡アイマークビル",
    "relations": [
@@ -511909,8 +512346,27 @@
      "company": "大和証券オフィス投資法人",
      "source_url": "https://www.daiwa-office.co.jp/file/news-tmp-jSCtm.pdf",
      "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「本州名駅ビル 上大岡アイマークビル」。大和証券オフィス投資法人の開示（取得日 2013-02-01）。所有者欄。取得時点の情報。"
+    },
+    {
+     "role": "designer",
+     "company": "奥村組",
+     "source_url": "https://tatemono-office.com/property/699/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社奥村組東日本支社一級建築士事務所）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://tatemono-office.com/property/699/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社奥村組）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/699/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 2027
   },
   "way/139089204": {
    "checked_at": "2026-11-28",
@@ -512792,7 +513248,7 @@
    ]
   },
   "way/429786219": {
-   "checked_at": "2026-12-06",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "品川キャナルビル(追加取得分:4.6%)",
    "relations": [
@@ -512819,8 +513275,15 @@
      "company": "東京建物",
      "source_url": "https://www2.jpx.co.jp/disc/89550/140120190214476962.pdf",
      "note": "物件名「品川キャナルビル(追加取得分:4.6%)」。日本プライムリアルティ投資法人の開示「資産の取得(契約締結)に関するお知らせ」（2019-02-14）のPM会社欄。取得時点（2019-02-14）のPM会社。地図との対応付け：名前が一致・住所（東京都港区港南二丁目12番33号）の位置から0m。"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/399/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 2008
   },
   "way/208043020": {
    "checked_at": "2026-11-28",
@@ -525093,7 +525556,7 @@
    ]
   },
   "way/187797441": {
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "日本橋長門ビル",
    "relations": [
@@ -525102,8 +525565,21 @@
      "company": "日本橋長門",
      "source_url": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010001062672",
      "note": "未確認：ビル名と同じ名前の法人（株式会社日本橋長門・法人番号2010001062672）の本店が同じ町（東京都中央区日本橋３丁目１番３号）にある。自社ビルの可能性（本店を借りているだけの場合もある）。出典：国税庁法人番号公表サイト"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/248/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/248/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 1991
   },
   "way/225517536": {
    "checked_at": "2026-11-28",
@@ -687348,7 +687824,7 @@
    ]
   },
   "way/187797431": {
-   "checked_at": "2026-12-06",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "兼松ビル別館",
    "relations": [
@@ -687357,11 +687833,30 @@
      "company": "日本プライムリアルティ投資法人",
      "source_url": "https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf",
      "note": "物件名「兼松ビル別館」。日本プライムリアルティ投資法人の開示「有価証券報告書（2026-06-30時点）」（2026-06-30）の所有者欄。有価証券報告書（2026-06-30時点）の保有物件一覧に記載（2026-06-30時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（東京都中央区京橋二丁目）の位置から186m。"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://tatemono-office.com/property/242/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 清水建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://tatemono-office.com/property/242/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 清水建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/242/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 1993
   },
   "way/229033335": {
-   "checked_at": "2026-12-06",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "JPR人形町ビル",
    "relations": [
@@ -687370,8 +687865,33 @@
      "company": "日本プライムリアルティ投資法人",
      "source_url": "https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf",
      "note": "物件名「JPR人形町ビル」。日本プライムリアルティ投資法人の開示「有価証券報告書（2026-06-30時点）」（2026-06-30）の所有者欄。有価証券報告書（2026-06-30時点）の保有物件一覧に記載（2026-06-30時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（東京都中央区日本橋人形町一丁目）の位置から62m。"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://tatemono-office.com/property/245/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社日建設計）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://tatemono-office.com/property/245/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 西松建設・前田建設工業共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://tatemono-office.com/property/245/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 西松建設・前田建設工業共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/245/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 1989
   },
   "way/252127007": {
    "checked_at": "2026-12-06",
@@ -687400,7 +687920,7 @@
    ]
   },
   "way/227933637": {
-   "checked_at": "2026-12-06",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "JPR日本橋堀留ビル",
    "relations": [
@@ -687409,11 +687929,30 @@
      "company": "日本プライムリアルティ投資法人",
      "source_url": "https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf",
      "note": "物件名「JPR日本橋堀留ビル」。日本プライムリアルティ投資法人の開示「有価証券報告書（2026-06-30時点）」（2026-06-30）の所有者欄。有価証券報告書（2026-06-30時点）の保有物件一覧に記載（2026-06-30時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（東京都中央区日本橋堀留町一丁目）の位置から120m。"
+    },
+    {
+     "role": "designer",
+     "company": "熊谷組",
+     "source_url": "https://tatemono-office.com/property/77/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社熊谷組一級建築士事務所）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://tatemono-office.com/property/77/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社熊谷組）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/77/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 2002
   },
   "way/161870342": {
-   "checked_at": "2026-12-06",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "JPR心斎橋ビル",
    "relations": [
@@ -687422,8 +687961,27 @@
      "company": "日本プライムリアルティ投資法人",
      "source_url": "https://www.jpr-reit.co.jp/file/ir_library_term-6b9c3e9f14d78ac0ce692d709af9d03223efe92d.pdf",
      "note": "物件名「JPR心斎橋ビル」。日本プライムリアルティ投資法人の開示「有価証券報告書（2026-06-30時点）」（2026-06-30）の所有者欄。有価証券報告書（2026-06-30時点）の保有物件一覧に記載（2026-06-30時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（大阪府大阪市中央区南船場四丁目）の位置から98m。"
+    },
+    {
+     "role": "designer",
+     "company": "鹿島建設",
+     "source_url": "https://tatemono-office.com/property/729/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 鹿島建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://tatemono-office.com/property/729/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 鹿島建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/729/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
     }
-   ]
+   ],
+   "completed_year": 2003
   },
   "way/209971835": {
    "checked_at": "2026-12-06",
@@ -811887,11 +812445,31 @@
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 錢高組の実績「野村不動産 四谷ビル」（https://www.zenitaka.co.jp/works/achievements/05-24.html）。施工:錢高組 発注:野村不動産。"
   },
   "relation/17372631": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "オリナスモール",
-   "relations": [],
-   "memo": "[ゼネコン実績・名前の一部一致で未確定] 大成建設の実績「オリナス」（https://www.taisei.co.jp/works/01453.html）。施工:大成建設 発注:錦糸町プロジェクト。"
+   "relations": [
+    {
+     "role": "designer",
+     "company": "久米設計",
+     "source_url": "https://tatemono-office.com/property/591/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社久米設計）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/591/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 大成建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/591/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 大成建設の実績「オリナス」（https://www.taisei.co.jp/works/01453.html）。施工:大成建設 発注:錦糸町プロジェクト。",
+   "completed_year": 2006
   },
   "way/154824056": {
    "checked_at": "2026-11-25",
@@ -812280,11 +812858,31 @@
    "memo": "対応する可能性：ユナイテッド・アーバン投資法人の「アクティオーレ関内」（神奈川県横浜市中区真砂町三丁目31番、住所の位置から41m。名前で確認できず関係は入れていない）出典 https://www.united-reit.co.jp/file/news-bad363ecb803ddad6bf5917844e09d4a6c3c0dba.pdf"
   },
   "way/138876453": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "東信青山ビル",
-   "relations": [],
-   "memo": "対応する可能性：ユナイテッド・アーバン投資法人の「クオーツタワー」（東京都渋谷区渋谷二丁目10番10号、住所の位置から18m。名前で確認できず関係は入れていない）出典 https://www.united-reit.co.jp/file/news-7f5d6c85a2547c17531d6ad0860cddd220e660d1.pdf"
+   "relations": [
+    {
+     "role": "designer",
+     "company": "東急設計コンサルタント",
+     "source_url": "https://tatemono-office.com/property/477/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 東急設計コンサルタント）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://tatemono-office.com/property/477/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 長谷工コーポレーション）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/477/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "memo": "対応する可能性：ユナイテッド・アーバン投資法人の「クオーツタワー」（東京都渋谷区渋谷二丁目10番10号、住所の位置から18m。名前で確認できず関係は入れていない）出典 https://www.united-reit.co.jp/file/news-7f5d6c85a2547c17531d6ad0860cddd220e660d1.pdf",
+   "completed_year": 1987
   },
   "way/161829353": {
    "checked_at": "2026-11-17",
@@ -876203,6 +876801,1913 @@
     }
    ],
    "completed_year": 1980
+  },
+  "way/317812894": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "あすと松ノ浜",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=1",
+     "note": "大阪府住宅供給公社の賃貸住宅「あすと松之浜」（泉大津市二田町１ー１３ー１）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=1",
+     "note": "大阪府住宅供給公社の賃貸住宅「あすと松之浜」（泉大津市二田町１ー１３ー１）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=1",
+     "note": "大阪府住宅供給公社の賃貸住宅「あすと松之浜」（泉大津市二田町１ー１３ー１）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/445127465": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "あすと松之浜（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=1",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「あすと松之浜」（泉大津市二田町１ー１３ー１）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=1",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「あすと松之浜」（泉大津市二田町１ー１３ー１）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=1",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「あすと松之浜」（泉大津市二田町１ー１３ー１）。公社の団地一覧"
+    }
+   ]
+  },
+  "relation/21609961": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "鴨谷台Ｂ団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=2",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「鴨谷台Ｂ団地」（堺市南区鴨谷台３丁２番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=2",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「鴨谷台Ｂ団地」（堺市南区鴨谷台３丁２番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=2",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「鴨谷台Ｂ団地」（堺市南区鴨谷台３丁２番）。公社の団地一覧"
+    }
+   ]
+  },
+  "relation/21609960": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "鴨谷台Ｂ団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=2",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「鴨谷台Ｂ団地」（堺市南区鴨谷台３丁２番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=2",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「鴨谷台Ｂ団地」（堺市南区鴨谷台３丁２番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=2",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「鴨谷台Ｂ団地」（堺市南区鴨谷台３丁２番）。公社の団地一覧"
+    }
+   ]
+  },
+  "relation/21609965": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "鴨谷台Ｂ団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=2",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「鴨谷台Ｂ団地」（堺市南区鴨谷台３丁２番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=2",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「鴨谷台Ｂ団地」（堺市南区鴨谷台３丁２番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=2",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「鴨谷台Ｂ団地」（堺市南区鴨谷台３丁２番）。公社の団地一覧"
+    }
+   ]
+  },
+  "relation/21609962": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "鴨谷台Ｂ団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=2",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「鴨谷台Ｂ団地」（堺市南区鴨谷台３丁２番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=2",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「鴨谷台Ｂ団地」（堺市南区鴨谷台３丁２番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=2",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「鴨谷台Ｂ団地」（堺市南区鴨谷台３丁２番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/840172304": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "OPH豊野",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=3",
+     "note": "大阪府住宅供給公社の賃貸住宅「ＯＰＨ寝屋川豊野」（寝屋川市豊野町２５番１）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=3",
+     "note": "大阪府住宅供給公社の賃貸住宅「ＯＰＨ寝屋川豊野」（寝屋川市豊野町２５番１）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=3",
+     "note": "大阪府住宅供給公社の賃貸住宅「ＯＰＨ寝屋川豊野」（寝屋川市豊野町２５番１）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/388997532": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "喜連団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/388997472": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "喜連団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/388997554": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "喜連団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/388997581": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "喜連団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/388997486": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "喜連団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/388997557": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "喜連団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=4",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「喜連団地」（大阪市平野区喜連２丁目４番　他）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1038813011": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "ＯＰＨ堺少林寺（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=5",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「ＯＰＨ堺少林寺」（堺市堺区少林寺町東３丁２番８）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=5",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「ＯＰＨ堺少林寺」（堺市堺区少林寺町東３丁２番８）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=5",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「ＯＰＨ堺少林寺」（堺市堺区少林寺町東３丁２番８）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/615910527": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "府公社村野団地A-1",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=7",
+     "note": "大阪府住宅供給公社の賃貸住宅「村野団地」（枚方市村野南町１番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=7",
+     "note": "大阪府住宅供給公社の賃貸住宅「村野団地」（枚方市村野南町１番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=7",
+     "note": "大阪府住宅供給公社の賃貸住宅「村野団地」（枚方市村野南町１番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1498085814": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "OPH山本",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=7",
+     "note": "大阪府住宅供給公社の賃貸住宅「ＯＰＨ山本」（八尾市若草町２番１）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=7",
+     "note": "大阪府住宅供給公社の賃貸住宅「ＯＰＨ山本」（八尾市若草町２番１）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=7",
+     "note": "大阪府住宅供給公社の賃貸住宅「ＯＰＨ山本」（八尾市若草町２番１）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1186315213": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "茶山台Ｂ団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1186315204": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "茶山台Ｂ団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1186315139": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "茶山台Ｂ団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1186315140": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "茶山台Ｂ団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1186315205": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "茶山台Ｂ団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1186315212": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "茶山台Ｂ団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1186315138": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "茶山台Ｂ団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1186315206": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "茶山台Ｂ団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1186315216": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "茶山台Ｂ団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1186315141": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "茶山台Ｂ団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=8",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台Ｂ団地」（堺市南区茶山台２丁８番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/498155167": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "ＯＰＨ杉本町（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=10",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「ＯＰＨ杉本町」（大阪市住吉区遠里小野3丁目10番11）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=10",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「ＯＰＨ杉本町」（大阪市住吉区遠里小野3丁目10番11）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=10",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「ＯＰＨ杉本町」（大阪市住吉区遠里小野3丁目10番11）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1577590850": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "府公社晴美台団地14-3",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=10",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台団地」（堺市南区晴美台３丁１４番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=10",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台団地」（堺市南区晴美台３丁１４番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=10",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台団地」（堺市南区晴美台３丁１４番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1577590856": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "府公社晴美台団地14-2",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=10",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台団地」（堺市南区晴美台３丁１４番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=10",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台団地」（堺市南区晴美台３丁１４番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=10",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台団地」（堺市南区晴美台３丁１４番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1577590841": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "府公社晴美台団地14-4",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=10",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台団地」（堺市南区晴美台３丁１４番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=10",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台団地」（堺市南区晴美台３丁１４番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=10",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台団地」（堺市南区晴美台３丁１４番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/52101309": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "茶山台団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/52101308": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "茶山台団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/52101310": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "茶山台団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1186315217": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "茶山台団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1186315218": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "茶山台団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/52101307": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "茶山台団地（公社）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "未確認（住所の位置だけで対応）。大阪府住宅供給公社の賃貸住宅「茶山台団地」（堺市南区茶山台２丁１番　他）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/89922330": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "府公社晴美台B団地29-13棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台Ｂ団地」（堺市南区晴美台１丁２９番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台Ｂ団地」（堺市南区晴美台１丁２９番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台Ｂ団地」（堺市南区晴美台１丁２９番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1191880420": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "府公社晴美台B団地29-14棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台Ｂ団地」（堺市南区晴美台１丁２９番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台Ｂ団地」（堺市南区晴美台１丁２９番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台Ｂ団地」（堺市南区晴美台１丁２９番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/1191880419": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "府公社晴美台B団地29-15棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台Ｂ団地」（堺市南区晴美台１丁２９番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台Ｂ団地」（堺市南区晴美台１丁２９番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台Ｂ団地」（堺市南区晴美台１丁２９番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/89922337": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "府公社晴美台B団地29-12棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台Ｂ団地」（堺市南区晴美台１丁２９番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台Ｂ団地」（堺市南区晴美台１丁２９番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台Ｂ団地」（堺市南区晴美台１丁２９番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/89922338": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "府公社晴美台B団地29-11棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台Ｂ団地」（堺市南区晴美台１丁２９番）。公社の団地一覧"
+    },
+    {
+     "role": "owner",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台Ｂ団地」（堺市南区晴美台１丁２９番）。公社の団地一覧"
+    },
+    {
+     "role": "operator",
+     "company": "大阪府住宅供給公社",
+     "source_url": "https://www.osaka-kousha.or.jp/oph-search/list/?p=11",
+     "note": "大阪府住宅供給公社の賃貸住宅「晴美台Ｂ団地」（堺市南区晴美台１丁２９番）。公社の団地一覧"
+    }
+   ]
+  },
+  "way/178942508": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "北館",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://tatemono-office.com/property/707/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社日建設計、株式会社NTTファシリティーズ、株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "designer",
+     "company": "NTTファシリティーズ",
+     "source_url": "https://tatemono-office.com/property/707/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社日建設計、株式会社NTTファシリティーズ、株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/707/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社日建設計、株式会社NTTファシリティーズ、株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/707/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 2013
+  },
+  "way/229035613": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "東京建物室町ビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/74/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/74/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/74/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1966
+  },
+  "way/652810035": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "中野セントラルパーク　サウス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://tatemono-office.com/property/544/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 鹿島建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/544/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 2012
+  },
+  "way/1300915724": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "エンパイヤビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "久米設計",
+     "source_url": "https://tatemono-office.com/property/85/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 基本設計：久米設計株式会社、実施設計：三井住友建設株式会社一級建築士事務所）。住所照合で未確認"
+    },
+    {
+     "role": "designer",
+     "company": "三井住友建設",
+     "source_url": "https://tatemono-office.com/property/85/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 基本設計：久米設計株式会社、実施設計：三井住友建設株式会社一級建築士事務所）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://tatemono-office.com/property/85/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 三井住友建設株式会社東京建築支店）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/85/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 2017
+  },
+  "way/310896246": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "東京建物町田ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://tatemono-office.com/property/133/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 西松建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/133/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1992
+  },
+  "way/186156895": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "東京建物ファーレ立川ビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "鹿島建設",
+     "source_url": "https://tatemono-office.com/property/615/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 鹿島建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://tatemono-office.com/property/615/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 鹿島建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/615/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 2009
+  },
+  "way/155991023": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "ゆめおおおか",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "石本建築事務所",
+     "source_url": "https://tatemono-office.com/property/629/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社石本建築事務所）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://tatemono-office.com/property/629/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 鹿島・清水・奥村・鉄建・村本・馬渕・松尾・山岸共同事業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://tatemono-office.com/property/629/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 鹿島・清水・奥村・鉄建・村本・馬渕・松尾・山岸共同事業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://tatemono-office.com/property/629/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 鹿島・清水・奥村・鉄建・村本・馬渕・松尾・山岸共同事業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://tatemono-office.com/property/629/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 鹿島・清水・奥村・鉄建・村本・馬渕・松尾・山岸共同事業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "村本建設",
+     "source_url": "https://tatemono-office.com/property/629/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 鹿島・清水・奥村・鉄建・村本・馬渕・松尾・山岸共同事業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "馬渕建設",
+     "source_url": "https://tatemono-office.com/property/629/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 鹿島・清水・奥村・鉄建・村本・馬渕・松尾・山岸共同事業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "松尾建設",
+     "source_url": "https://tatemono-office.com/property/629/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 鹿島・清水・奥村・鉄建・村本・馬渕・松尾・山岸共同事業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "山岸建設",
+     "source_url": "https://tatemono-office.com/property/629/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 鹿島・清水・奥村・鉄建・村本・馬渕・松尾・山岸共同事業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/629/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1997
+  },
+  "way/739089520": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "イーストスクエア大森",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "西松建設",
+     "source_url": "https://tatemono-office.com/property/535/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 西松建設株式会社一級建築士事務所・株式会社核建築設計事務所）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://tatemono-office.com/property/535/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 西松建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/535/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1993
+  },
+  "way/259000468": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "河田町安田ビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/508/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 大成建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/508/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 大成建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/508/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1988
+  },
+  "way/135173558": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "ルシマン田町",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/411/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 東京建物株式会社一級建築士事務所）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://tatemono-office.com/property/411/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 西松建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/411/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1988
+  },
+  "way/144844493": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "ＪＰＲ市ヶ谷ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://tatemono-office.com/property/365/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 清水建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/365/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1989
+  },
+  "way/654688643": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "アクロス新川ビル・アネックス",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "類設計室",
+     "source_url": "https://tatemono-office.com/property/306/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社類設計室）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://tatemono-office.com/property/306/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: フジタ・竹中工務店・清水建設・松井建設建設共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/306/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: フジタ・竹中工務店・清水建設・松井建設建設共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://tatemono-office.com/property/306/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: フジタ・竹中工務店・清水建設・松井建設建設共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/306/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1994
+  },
+  "way/187797327": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "八重洲香川ビルディング",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "安藤建設",
+     "source_url": "https://tatemono-office.com/property/299/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 安藤建設株式会社一級建築士事務所）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "安藤建設",
+     "source_url": "https://tatemono-office.com/property/299/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 安藤建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/299/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 2007
+  },
+  "way/187797302": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "東京建物八重洲仲通りビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://tatemono-office.com/property/265/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 大林組）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://tatemono-office.com/property/265/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 大林組）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/265/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 2020
+  },
+  "way/187797798": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "田中八重洲ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/260/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1987
+  },
+  "way/187797260": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "京橋中央ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/253/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1990
+  },
+  "way/187797664": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "京橋ＹＳビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "日本設計",
+     "source_url": "https://tatemono-office.com/property/237/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社日本設計）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://tatemono-office.com/property/237/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 清水建設株式会社・戸田建設株式会社）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://tatemono-office.com/property/237/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 清水建設株式会社・戸田建設株式会社）。JV。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/237/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1990
+  },
+  "way/297863276": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "ヤブ原ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/87/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 2027
+  },
+  "way/187797512": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "T-PLUS八丁堀",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "日本国土開発",
+     "source_url": "https://tatemono-office.com/property/83/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 日本国土開発株式会社一級建築士事務所）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "日本国土開発",
+     "source_url": "https://tatemono-office.com/property/83/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 日本国土開発株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/83/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 2026
+  },
+  "way/1382981447": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "日本橋ＴＩビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "鹿島建設",
+     "source_url": "https://tatemono-office.com/property/81/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 鹿島建設株式会社一級建築士事務所）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://tatemono-office.com/property/81/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 鹿島建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/81/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 2012
+  },
+  "way/225517898": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "東京建物第３室町ビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/79/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 大成建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/79/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 大成建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/79/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1971
+  },
+  "way/145246987": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "新麹町ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://tatemono-office.com/property/354/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 明成建設・東急建設共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/354/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1984
+  },
+  "way/1158747229": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "TOFROM YAESU THE FRONT",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/274/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 大成建設株式会社一級建築士事務所）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/274/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 大成建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/274/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 2026
+  },
+  "way/313552496": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "東京建物博多ビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://tatemono-office.com/property/177/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 清水建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://tatemono-office.com/property/177/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 清水建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/177/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1985
+  },
+  "way/233086708": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "東京建物ビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/733/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 大成建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/733/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 大成建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/733/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1970
+  },
+  "way/549921407": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "グリーンビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "鴻池組",
+     "source_url": "https://tatemono-office.com/property/747/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社鴻池組一級建築士事務所）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://tatemono-office.com/property/747/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社鴻池組）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/747/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 2026
+  },
+  "way/1087566893": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "井門博多ビルウエスト",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/789/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/789/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/789/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1986
+  },
+  "way/1322082043": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "ＴＴ天神南ビル（旧NMF天神南ビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://tatemono-office.com/property/783/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 東急建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/783/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 2008
+  },
+  "way/1380582654": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "井門博多ビルイースト",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/773/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/773/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社竹中工務店）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/773/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1984
+  },
+  "way/307879671": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "博多祇園センタープレイス",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "梓設計",
+     "source_url": "https://tatemono-office.com/property/766/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社梓設計、大成建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/766/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社梓設計、大成建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/766/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 大成建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/766/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 2009
+  },
+  "way/311353798": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "東京建物仙台ビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "東畑建築事務所",
+     "source_url": "https://tatemono-office.com/property/651/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社東畑建築事務所、株式会社大林組）。住所照合で未確認"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://tatemono-office.com/property/651/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社東畑建築事務所、株式会社大林組）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://tatemono-office.com/property/651/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社大林組東北支店）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/651/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 2009
+  },
+  "way/243604829": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "UEROKU-F-BLDG.",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/723/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 大成建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/723/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 大成建設株式会社）。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/723/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1993
+  },
+  "way/619294237": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "ＪＰＲ堂島ビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "松田平田設計",
+     "source_url": "https://tatemono-office.com/property/726/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（設計: 株式会社松田平田設計）。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://tatemono-office.com/property/726/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社竹中工務店・飛島建設株式会社共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "飛島建設",
+     "source_url": "https://tatemono-office.com/property/726/",
+     "note": "東京建物の賃貸オフィスサイトの物件概要（施工: 株式会社竹中工務店・飛島建設株式会社共同企業体）。JV。住所照合で未確認"
+    },
+    {
+     "role": "operator",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/726/",
+     "note": "東京建物の賃貸オフィスサイトに掲載（所有・管理の別は未確認）"
+    }
+   ],
+   "completed_year": 1993
   }
  }
 }
