@@ -18,6 +18,7 @@ import { isWithheldUrl } from "../src/domain/withheld";
 import { buildTrivia } from "./trivia/build";
 import type { Building, BuildingImage, Company, Evidence, Facility, PublicBundle, Relationship } from "../src/domain/types";
 import { writeUnconfirmed } from "./tall/unconfirmed";
+import { plannedFeatureCollection, type PlannedBuilding } from "../src/domain/planned";
 
 const ROOT = join(import.meta.dirname, "..");
 const read = <T>(p: string, fb: T): T => (existsSync(join(ROOT, p)) ? (JSON.parse(readFileSync(join(ROOT, p), "utf8")) as T) : fb);
@@ -595,6 +596,14 @@ console.log({ reit_sponsors: Object.keys(sponsorsOut).length, withheld: Object.k
   const brands = Object.fromEntries(Object.entries(src.brands).filter(([, b]) => (b.sources ?? []).some((u) => /^https?:\/\//.test(u))));
   write("public/data/brand-profiles.json", { note: src.note, brands });
   console.log({ brand_profiles: Object.keys(brands).length });
+}
+
+// 計画中・工事中の建物（data/curated/planned-buildings.json。形を手で入れたもの）。replaced_by があるものは出さない
+{
+  const src = read<{ buildings: PlannedBuilding[] }>("data/curated/planned-buildings.json", { buildings: [] });
+  const fc = plannedFeatureCollection(src.buildings);
+  write("public/data/planned.json", fc);
+  console.log({ planned_buildings: fc.features.length });
 }
 
 // 豆知識（動画内の発言・未確認）。検査して配信する（scripts/trivia/build.ts）

@@ -250,6 +250,10 @@ function extraColor(defaultColor: string, nonTarget: string) {
 }
 const L_PIN_DOT = "hint-pin-dot";
 const L_PIN_LABEL = "hint-pin-label";
+/** 計画中・工事中の建物（半透明の立体＋点線の縁。public/data/planned.json） */
+const SRC_PLANNED = "planned-buildings";
+const L_PLANNED = "planned-buildings-3d";
+const L_PLANNED_LINE = "planned-buildings-line";
 const EMPTY_FC = { type: "FeatureCollection", features: [] };
 
 /** 独自データの建物候補に、読み込み済みの PLATEAU の実測の高さ（feature-state "ph"）を入れる */
@@ -427,6 +431,14 @@ export function MapView(p: Props) {
         },
         firstSymbol,
       );
+      // 計画中・工事中の建物（形を手で入れたもの）。既存の建物と見分けがつくよう半透明＋点線
+      map.addSource(SRC_PLANNED, { type: "geojson", data: EMPTY_FC as never });
+      map.addLayer({ id: L_PLANNED, type: "fill-extrusion", source: SRC_PLANNED, paint: { "fill-extrusion-color": "#8fb8e8", "fill-extrusion-height": ["get", "h"], "fill-extrusion-base": 0, "fill-extrusion-opacity": 0.4 } }, firstSymbol);
+      map.addLayer({ id: L_PLANNED_LINE, type: "line", source: SRC_PLANNED, paint: { "line-color": "#1d5fb8", "line-width": 2, "line-dasharray": [2, 2] } });
+      fetch(`${import.meta.env.BASE_URL}data/planned.json`)
+        .then((r) => (r.ok ? r.json() : EMPTY_FC))
+        .then((fc) => { if (mapRef.current === map) (map.getSource(SRC_PLANNED) as GeoJSONSource | undefined)?.setData(fc as never); })
+        .catch(() => {});
       // 地面の輪郭線（フィルター該当・選択中は太線。色だけに頼らない識別）
       map.addLayer({
         id: L_OUTLINE,

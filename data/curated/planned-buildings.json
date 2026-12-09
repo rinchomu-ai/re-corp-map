@@ -1,0 +1,109 @@
+{
+  "note": "計画中・工事中の建物（形がまだ地図にないもの）。手で足す。publish で public/data/planned.json に出る。実際の建物が OSM に入ったら replaced_by に cid を入れると表示が消える。",
+  "buildings": [
+    {
+      "id": "planned-tokyo-torch-tower",
+      "name": "東京トーチタワー",
+      "polygon": [
+        [
+          139.76625,
+          35.68655
+        ],
+        [
+          139.76695,
+          35.68655
+        ],
+        [
+          139.76695,
+          35.68735
+        ],
+        [
+          139.76625,
+          35.68735
+        ]
+      ],
+      "height": 385,
+      "levels": 62,
+      "completion": "2028年度",
+      "developer": "三菱地所",
+      "designer": "",
+      "general_contractor": "清水建設",
+      "source_urls": [
+        "https://tokyotorch.mec.co.jp/pickup/2520/",
+        "https://tokyotorch.mec.co.jp/about/"
+      ],
+      "note": "高さ約385m・地上62階・全体竣工2028年5月末予定は公式（2025-06-27 記事）。2020年発表時の約390m・63階は旧計画。清水建設は公式記事の「清水建設による建設」の記述から。設計者・住所は公式で未確認。形と位置はおおまかな四角形（未確認）で、実際の敷地に合わせて直す必要あり。",
+      "confidence": "未確認",
+      "replaced_by": ""
+    },
+    {
+      "id": "planned-yaesu2-naka",
+      "name": "八重洲二丁目中地区第一種市街地再開発事業",
+      "polygon": [
+        [
+          139.7696,
+          35.6796
+        ],
+        [
+          139.7716,
+          35.6796
+        ],
+        [
+          139.7716,
+          35.681200000000004
+        ],
+        [
+          139.7696,
+          35.681200000000004
+        ]
+      ],
+      "height": 226,
+      "levels": 43,
+      "completion": "2029年度",
+      "developer": "八重洲二丁目中地区市街地再開発組合",
+      "designer": "鹿島建設",
+      "general_contractor": "鹿島建設",
+      "source_urls": [
+        "https://office.sumitomo-rd.co.jp/building/detail/chuou/yaesu-naka",
+        "https://xtech.nikkei.com/atcl/nxt/column/18/00110/00439/"
+      ],
+      "note": "地上43階・地下3階、高さは資料により約223〜227m（組合資料の約226mを採用）、2024-08 着工・竣工予定2029年1月末（検索結果の要約から。公式ページ本文は未精読）。所在は中央区八重洲二丁目4〜7番、敷地約2.0ha。形と位置はおおまかな四角形（未確認）で要修正。",
+      "confidence": "未確認",
+      "replaced_by": ""
+    },
+    {
+      "id": "planned-shinagawa-nishiguchi-a",
+      "name": "品川駅西口地区A地区新築計画",
+      "polygon": [
+        [
+          139.7418,
+          35.6274
+        ],
+        [
+          139.74290000000002,
+          35.6274
+        ],
+        [
+          139.74290000000002,
+          35.6284
+        ],
+        [
+          139.7418,
+          35.6284
+        ]
+      ],
+      "height": 152,
+      "levels": 29,
+      "completion": "2029年度",
+      "developer": "京浜急行電鉄・トヨタ自動車",
+      "designer": "",
+      "general_contractor": "",
+      "source_urls": [
+        "https://www.keikyu.co.jp/company/development/"
+      ],
+      "note": "旧ホテルパシフィック東京跡地。地上29階・地下4階・約152m・竣工予定2029年は京急の公式開発ページ。トヨタ新東京本社が入る予定。設計・施工は未確認。形と位置はおおまかな四角形（未確認）で要修正。B-1地区（西武HD、2035年度）は別計画で未登録。",
+      "confidence": "未確認",
+      "replaced_by": ""
+    }
+  ]
+}
