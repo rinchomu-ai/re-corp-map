@@ -71,7 +71,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
           <h2 className="card__title">
             <a href={detailHref}>{name}</a>
           </h2>
-          {!hasName && poi && <PoiNote label={poi} />}
+          {!hasName && poi && <PoiNote label={poi} cid={f.properties.candidate_id} />}
           <div className="badges">
             {isDemo && b?.is_fictional && <span className="badge badge--demo">架空データ</span>}
             {[...byRole.keys()].map((r) => (

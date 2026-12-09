@@ -2049,3 +2049,8 @@ a.iconbtn {
   border-color: #1d2b53;
   color: #fff;
 }
+
+/* 名前のない建物に、その場で建物名を入れる欄（NameInline） */
+.name-inline { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0; }
+.name-inline input { flex: 1 1 140px; min-width: 0; }
+.name-inline__open { margin: 4px 0; }

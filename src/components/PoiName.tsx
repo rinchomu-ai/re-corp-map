@@ -4,6 +4,7 @@
  */
 import { useEffect, useState } from "react";
 import { hintRegion } from "../domain/hints";
+import { NameInline } from "./NameInline";
 import { poiLabel, type Poi, type PoiLabel } from "../domain/poiNames";
 
 const cache = new Map<string, Promise<Record<string, Poi[]>>>();
@@ -68,7 +69,19 @@ export function useHintName(cid: string | null | undefined, lng: number | null |
 }
 
 /** カードなどで使う小さな注記 */
-export function PoiNote({ label }: { label: PoiLabel }) {
+export function PoiNote({ label, cid }: { label: PoiLabel; cid?: string | null }) {
+  const note = <PoiNoteText label={label} />;
+  return cid ? (
+    <>
+      {note}
+      <NameInline cid={cid} currentLabel={label.label} />
+    </>
+  ) : (
+    note
+  );
+}
+
+function PoiNoteText({ label }: { label: PoiLabel }) {
   if (label.source) return <span className="muted poi-note">（地図に建物名なし。{label.source}の名前を位置から推定）</span>;
   return <span className="muted poi-note">（建物名は未登録。{label.asName ? "中の施設名から推定" : "入っている施設"}・OSM）</span>;
 }

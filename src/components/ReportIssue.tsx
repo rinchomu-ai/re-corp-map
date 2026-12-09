@@ -13,10 +13,10 @@
  *   /api/admin-reports（action: "submit"）で送り、確実の項目は送信と同時にサイトの表示に反映する。残りの項目は今までどおり管理ページで見る
  */
 import { useEffect, useMemo, useState } from "react";
-import { AUTH_CONFIGURED, supabase, useAuth } from "../auth/auth";
+import { AUTH_CONFIGURED, useAuth } from "../auth/auth";
+import { fetchTrust, submitReport } from "./reportSubmit";
 import { formatCompletion, ROLE_OPTIONS, useReloadOverrides } from "../data/overrides";
 import { normalizePeriod, periodOrderOk } from "../domain/period";
-import { visitorId } from "../plan/quota";
 import { companyKey, rankCompanyEntries, useHintIndex, useHints } from "./Hints";
 
 /** この数だけ採用されたら翌月無料（functions/api/admin-reports.ts の REWARD_COUNT と同じ） */
@@ -255,24 +255,13 @@ export function ReportIssue({
     let alive = true;
     setCheckingTrust(true);
     void (async () => {
-      const sb = supabase();
-      let token = (await sb?.auth.getSession())?.data.session?.access_token;
-      // 管理者か、管理者が許可したアカウントか（サーバーが判定する）
-      let r = token ? await fetch("/api/reporter", { headers: { authorization: `Bearer ${token}` } }).catch(() => null) : null;
-      let d = r?.ok ? await r.json().catch(() => null) : null;
-      // ログインの期限が切れていると「確実」が出ないので、更新してもう一度だけ聞く
-      if (!d?.trusted && sb) {
-        token = (await sb.auth.refreshSession().catch(() => null))?.data.session?.access_token ?? token;
-        if (token) {
-          r = await fetch("/api/reporter", { headers: { authorization: `Bearer ${token}` } }).catch(() => null);
-          d = r?.ok ? await r.json().catch(() => null) : d;
-        }
-      }
+      // 管理者か、管理者が許可したアカウントか（サーバーが判定する。期限切れなら更新して聞き直す）
+      const d = await fetchTrust();
       if (alive) {
-        setIsAdmin(!!d?.trusted);
-        setIsOwner(!!d?.admin);
+        setIsAdmin(d.trusted);
+        setIsOwner(d.admin);
         // 管理者は「確実」を最初からオン：聞き終わる前に選んだ項目もオンにする
-        if (d?.admin) {
+        if (d.admin) {
           setPicked((p) => Object.fromEntries(Object.entries(p).map(([k, v]) => [k, { ...v, sure: true }])));
           setAdds((x) => x.map((a) => ({ ...a, sure: true })));
         }
@@ -367,49 +356,22 @@ export function ReportIssue({
     const v = validateReport(cs, message);
     if (v) return setErr(v);
     if (!window.confirm(cs.length ? `${cs.length}項目の内容で送信しますか？` : "この内容で送信しますか？")) return;
-    const sb = supabase();
-    if (!sb) return;
     setState("sending");
     setErr(null);
-    const row = {
-      building_id: String(cid ?? buildingId).replace(/^osm:/, "").slice(0, 200),
-      building_name: buildingName ? buildingName.slice(0, 200) : null,
-      kind: "edit",
-      changes: cs,
-      message: message.trim() || null,
-      source_url: source.trim().slice(0, 500) || null,
-      visitor_id: visitorId() || null,
-    };
-    // 指摘はいつも利用者の権限で先に保存する（確実の項目があっても同じ。2026-12-03 作り直し）
-    let { error } = await sb.from("building_reports").insert(row);
-    // ログインの期限切れで断られたときは、ログインを更新してもう一度だけ送る
-    if (error && /jwt|token|expired/i.test(error.message)) {
-      await sb.auth.refreshSession().catch(() => undefined);
-      ({ error } = await sb.from("building_reports").insert(row));
-    }
-    if (error) {
+    // 指摘はいつも利用者の権限で先に保存し、確実の項目だけすぐ反映する（共通の送信：reportSubmit.ts）
+    const res = await submitReport({ buildingId: cid ?? buildingId, buildingName, changes: cs, message, source });
+    if (!res.ok) {
       setState("error");
-      setErr(`送信できませんでした（${error.message}）。時間をおいてもう一度お試しください。`);
+      setErr(`送信できませんでした（${res.error}）。時間をおいてもう一度お試しください。`);
       return;
     }
-    // 管理者が「確実」にした項目があれば、保存できたあとで、その項目だけすぐ反映するようサーバーに頼む。
-    // 指摘はもう保存されているので、ここで失敗しても消えない（管理ページで反映できる）
-    if (cs.some((c) => c.sure)) {
-      const token = (await sb.auth.getSession()).data.session?.access_token;
-      const r = await fetch("/api/admin-reports", {
-        method: "POST",
-        headers: { authorization: `Bearer ${token ?? ""}`, "content-type": "application/json" },
-        body: JSON.stringify({ action: "apply_sure", building_id: row.building_id, changes: cs }),
-      }).catch(() => null);
-      const data = r ? await r.json().catch(() => ({})) : {};
-      if (r?.ok) {
-        setAppliedNow(Number(data?.applied ?? 0));
-        const sureCount = cs.filter((c) => c.sure).length;
-        if (Number(data?.applied ?? 0) < sureCount) setErr(`確実の${sureCount}項目のうち${sureCount - Number(data?.applied ?? 0)}項目は形が合わずすぐには反映できませんでした。管理ページで反映してください。`);
+    if (res.sureCount) {
+      if (res.reload) {
+        setAppliedNow(res.applied);
+        if (res.applied < res.sureCount) setErr(`確実の${res.sureCount}項目のうち${res.sureCount - res.applied}項目は形が合わずすぐには反映できませんでした。管理ページで反映してください。`);
         // 反映した修正を読み直す（ページを開き直さなくても、カードと地図に出る）
         reloadOverrides();
-      }
-      else setErr(`指摘は保存しました。確実の項目をすぐ反映できなかったので、管理ページで反映してください（${data?.error ?? "回線を確かめてください"}）。`);
+      } else setErr(`指摘は保存しました。確実の項目をすぐ反映できなかったので、管理ページで反映してください（${res.applyError}）。`);
     }
     setState("sent");
   };

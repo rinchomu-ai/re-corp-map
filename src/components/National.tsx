@@ -56,7 +56,7 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
           <h2 className="card__title">
             <a href={href.national(b.cid)}>{name}</a>
           </h2>
-          {!b.name && !hintName && poi && <PoiNote label={poi} />}
+          {!b.name && !hintName && poi && <PoiNote label={poi} cid={b.cid} />}
           <div className="badges">
             {!hasInfo && <span className="badge badge--status badge--warn">企業関係未確認</span>}
           </div>
@@ -149,7 +149,7 @@ export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }
           <dl className="kv kv--wide">
             <dt>名称</dt>
             <dd>
-              {b.name ?? hintName ?? (poi ? <>{poi.label} <PoiNote label={poi} /></> : UNKNOWN)}
+              {b.name ?? hintName ?? (poi ? <>{poi.label} <PoiNote label={poi} cid={b.cid} /></> : UNKNOWN)}
             </dd>
             <dt>高さ</dt>
             {/* 地図の立体と同じ高さ（以前は OSM の高さタグだけで、実測の高さがあっても「不明」と出ていた。2026-12-06） */}
