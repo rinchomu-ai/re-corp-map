@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:37:16.476Z",
+ "generated_at": "2026-12-09T16:02:34.920Z",
  "note": "建物名のブランドから推定した開発・事業主（scripts/tiles/brand-all.ts）。すべて未確認",
  "buildings": [
   {
@@ -26953,6 +26953,28 @@
    ]
   },
   {
+   "title": "グランピア箱崎５",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 130.445593,
+   "lat": 33.617394,
+   "located_by": "建物名",
+   "osm_cid": "way/668671933",
+   "osm_name": "グランピア箱崎５",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大倉建設",
+     "company_id": "name:大倉建設",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「グランピア」から推定（大倉建設・未確認）"
+   ]
+  },
+  {
    "title": "ファミリーマート",
    "url": "",
    "wikidata_item": null,
@@ -33418,6 +33440,28 @@
    ],
    "review_flags": [
     "建物名のブランド「ローソン」から推定（ローソン・未確認）"
+   ]
+  },
+  {
+   "title": "ZOOM 太宰府店",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 130.53615,
+   "lat": 33.494662,
+   "located_by": "建物名",
+   "osm_cid": "way/1150585338",
+   "osm_name": "ZOOM 太宰府店",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "トーシンパートナーズ",
+     "company_id": "name:トーシンパートナーズ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ZOOM」から推定（トーシンパートナーズ・未確認）"
    ]
   },
   {
@@ -62989,6 +63033,28 @@
    ]
   },
   {
+   "title": "メイゾン北浜",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 131.501998,
+   "lat": 33.278485,
+   "located_by": "建物名",
+   "osm_cid": "way/1387402521",
+   "osm_name": "メイゾン北浜",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "山一不動産",
+     "company_id": "name:山一不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「メイゾン」から推定（山一不動産・未確認）"
+   ]
+  },
+  {
    "title": "セブン-イレブン 別府新宮通り店",
    "url": "",
    "wikidata_item": null,
@@ -74954,6 +75020,28 @@
    ],
    "review_flags": [
     "建物名のブランド「パークシティ」から推定（三井不動産レジデンシャル・未確認）"
+   ]
+  },
+  {
+   "title": "セントヒルズ大手町",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 132.455079,
+   "lat": 34.393033,
+   "located_by": "建物名",
+   "osm_cid": "way/140633726",
+   "osm_name": "セントヒルズ大手町",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "香陵商事",
+     "company_id": "name:香陵商事",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「セントヒルズ」から推定（香陵商事・未確認）"
    ]
   },
   {
@@ -94999,6 +95087,28 @@
    ]
   },
   {
+   "title": "ルネサンス",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 133.684356,
+   "lat": 34.547995,
+   "located_by": "建物名",
+   "osm_cid": "way/573013781",
+   "osm_name": "ルネサンス",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "新日本建物",
+     "company_id": "name:新日本建物",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルネサンス」から推定（新日本建物・未確認）"
+   ]
+  },
+  {
    "title": "セブン-イレブン",
    "url": "",
    "wikidata_item": null,
@@ -111565,6 +111675,28 @@
    ]
   },
   {
+   "title": "ロワイヤル辻井",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 134.670482,
+   "lat": 34.848055,
+   "located_by": "建物名",
+   "osm_cid": "way/146696059",
+   "osm_name": "ロワイヤル辻井",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アカシカハウス",
+     "company_id": "name:アカシカハウス",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ロワイヤル」から推定（アカシカハウス・未確認）"
+   ]
+  },
+  {
    "title": "ユニクロ",
    "url": "",
    "wikidata_item": null,
@@ -111914,6 +112046,28 @@
    ],
    "review_flags": [
     "建物名のブランド「朝日生命○○ビル」から推定（朝日生命・未確認）"
+   ]
+  },
+  {
+   "title": "ロワイヤル SENBA",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 134.686417,
+   "lat": 34.837427,
+   "located_by": "建物名",
+   "osm_cid": "way/250896397",
+   "osm_name": "ロワイヤル SENBA",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アカシカハウス",
+     "company_id": "name:アカシカハウス",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ロワイヤル」から推定（アカシカハウス・未確認）"
    ]
   },
   {
@@ -112288,6 +112442,28 @@
    ],
    "review_flags": [
     "建物名のブランド「ヴェルドール」から推定（大洋ホーム・未確認）"
+   ]
+  },
+  {
+   "title": "ロワイヤル綿町",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 134.693751,
+   "lat": 34.8324,
+   "located_by": "建物名",
+   "osm_cid": "way/238074796",
+   "osm_name": "ロワイヤル綿町",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アカシカハウス",
+     "company_id": "name:アカシカハウス",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ロワイヤル」から推定（アカシカハウス・未確認）"
    ]
   },
   {
@@ -114818,6 +114994,28 @@
    ],
    "review_flags": [
     "建物名のブランド「セブン」から推定（セブン-イレブン・ジャパン・未確認）"
+   ]
+  },
+  {
+   "title": "ロワイヤル森田",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 134.868951,
+   "lat": 34.747494,
+   "located_by": "建物名",
+   "osm_cid": "way/435425657",
+   "osm_name": "ロワイヤル森田",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アカシカハウス",
+     "company_id": "name:アカシカハウス",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ロワイヤル」から推定（アカシカハウス・未確認）"
    ]
   },
   {
@@ -129957,6 +130155,28 @@
    ]
   },
   {
+   "title": "アリスト北昭和",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.35247,
+   "lat": 34.749315,
+   "located_by": "建物名",
+   "osm_cid": "way/387740261",
+   "osm_name": "アリスト北昭和",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "日本レイト",
+     "company_id": "name:日本レイト",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「アリスト」から推定（日本レイト・未確認）"
+   ]
+  },
+  {
    "title": "ファミリーマート",
    "url": "",
    "wikidata_item": null,
@@ -130812,6 +131032,28 @@
    ],
    "review_flags": [
     "建物名のブランド「プレサンス」から推定（プレサンスコーポレーション・未確認）"
+   ]
+  },
+  {
+   "title": "パビリオン甲子園口Ⅰ",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.373316,
+   "lat": 34.734462,
+   "located_by": "建物名",
+   "osm_cid": "way/746381578",
+   "osm_name": "パビリオン甲子園口Ⅰ",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "矢作地所",
+     "company_id": "name:矢作地所",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「パビリオン」から推定（矢作地所・未確認）"
    ]
   },
   {
@@ -136183,6 +136425,28 @@
    ]
   },
   {
+   "title": "エーベル　立花",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.403852,
+   "lat": 34.735592,
+   "located_by": "建物名",
+   "osm_cid": "way/464480200",
+   "osm_name": "エーベル　立花",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "神崎建設工業",
+     "company_id": "name:神崎建設工業",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「エーベル」から推定（神崎建設工業・未確認）"
+   ]
+  },
+  {
    "title": "セブン-イレブン",
    "url": "",
    "wikidata_item": null,
@@ -138163,6 +138427,28 @@
    ]
   },
   {
+   "title": "エーベル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.419226,
+   "lat": 34.750714,
+   "located_by": "建物名",
+   "osm_cid": "way/204886802",
+   "osm_name": "エーベル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "神崎建設工業",
+     "company_id": "name:神崎建設工業",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「エーベル」から推定（神崎建設工業・未確認）"
+   ]
+  },
+  {
    "title": "ファミリーマート",
    "url": "",
    "wikidata_item": null,
@@ -138380,6 +138666,28 @@
    ],
    "review_flags": [
     "建物名のブランド「ファミリーマート」から推定（ファミリーマート・未確認）"
+   ]
+  },
+  {
+   "title": "エーベル潮江",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.435292,
+   "lat": 34.734909,
+   "located_by": "建物名",
+   "osm_cid": "way/205018578",
+   "osm_name": "エーベル潮江",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "神崎建設工業",
+     "company_id": "name:神崎建設工業",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「エーベル」から推定（神崎建設工業・未確認）"
    ]
   },
   {
@@ -140495,6 +140803,28 @@
    ]
   },
   {
+   "title": "エーベル刀根山",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.454778,
+   "lat": 34.793961,
+   "located_by": "建物名",
+   "osm_cid": "way/1444799409",
+   "osm_name": "エーベル刀根山",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "神崎建設工業",
+     "company_id": "name:神崎建設工業",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「エーベル」から推定（神崎建設工業・未確認）"
+   ]
+  },
+  {
    "title": "エンゼルハイム豊中",
    "url": "",
    "wikidata_item": null,
@@ -140844,6 +141174,28 @@
    ],
    "review_flags": [
     "建物名のブランド「シャーメゾン」から推定（積水ハウス不動産グループ・未確認）"
+   ]
+  },
+  {
+   "title": "ルモン五月",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.454519,
+   "lat": 34.785874,
+   "located_by": "建物名",
+   "osm_cid": "way/1451479285",
+   "osm_name": "ルモン五月",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "富士地所",
+     "company_id": "name:富士地所",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルモン」から推定（富士地所・未確認）"
    ]
   },
   {
@@ -143487,6 +143839,28 @@
    ]
   },
   {
+   "title": "グランピア諏訪ノ森",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.453524,
+   "lat": 34.5506,
+   "located_by": "建物名",
+   "osm_cid": "way/1536373106",
+   "osm_name": "グランピア諏訪ノ森",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大倉建設",
+     "company_id": "name:大倉建設",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「グランピア」から推定（大倉建設・未確認）"
+   ]
+  },
+  {
    "title": "レオパレス浜寺ドット輝",
    "url": "",
    "wikidata_item": null,
@@ -144584,6 +144958,28 @@
    ],
    "review_flags": [
     "建物名のブランド「フジパレス」から推定（フジ住宅・未確認）"
+   ]
+  },
+  {
+   "title": "リシェ",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.456676,
+   "lat": 34.534522,
+   "located_by": "建物名",
+   "osm_cid": "way/1540837509",
+   "osm_name": "リシェ",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "マツヤハウジング",
+     "company_id": "name:マツヤハウジング",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「リシェ」から推定（マツヤハウジング・未確認）"
    ]
   },
   {
@@ -146039,6 +146435,28 @@
    ]
   },
   {
+   "title": "アリスト豊中少路",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.477494,
+   "lat": 34.805783,
+   "located_by": "建物名",
+   "osm_cid": "way/1447011489",
+   "osm_name": "アリスト豊中少路",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "日本レイト",
+     "company_id": "name:日本レイト",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「アリスト」から推定（日本レイト・未確認）"
+   ]
+  },
+  {
    "title": "サンクタス豊中上野坂",
    "url": "",
    "wikidata_item": null,
@@ -146806,6 +147224,28 @@
    ],
    "review_flags": [
     "建物名のブランド「ベレオ」から推定（大東建託・未確認）"
+   ]
+  },
+  {
+   "title": "ルモン北桜塚",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.46991,
+   "lat": 34.785576,
+   "located_by": "建物名",
+   "osm_cid": "way/1450817088",
+   "osm_name": "ルモン北桜塚",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "富士地所",
+     "company_id": "name:富士地所",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルモン」から推定（富士地所・未確認）"
    ]
   },
   {
@@ -155521,6 +155961,28 @@
    ]
   },
   {
+   "title": "ルモン肥後橋公園前",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.493373,
+   "lat": 34.687896,
+   "located_by": "建物名",
+   "osm_cid": "way/249113133",
+   "osm_name": "ルモン肥後橋公園前",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "富士地所",
+     "company_id": "name:富士地所",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルモン」から推定（富士地所・未確認）"
+   ]
+  },
+  {
    "title": "ファミール江戸堀",
    "url": "",
    "wikidata_item": null,
@@ -157501,6 +157963,28 @@
    ]
   },
   {
+   "title": "ディークラディア堺浅香山",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.493307,
+   "lat": 34.58403,
+   "located_by": "建物名",
+   "osm_cid": "way/1512303727",
+   "osm_name": "ディークラディア堺浅香山",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大和ハウス工業",
+     "company_id": "name:大和ハウス工業",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ディークラディア」から推定（大和ハウス工業・未確認）"
+   ]
+  },
+  {
    "title": "フジパレス堺今池",
    "url": "",
    "wikidata_item": null,
@@ -157699,6 +158183,28 @@
    ]
   },
   {
+   "title": "アリスト堺ガーデンプレイス",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.495676,
+   "lat": 34.585012,
+   "located_by": "建物名",
+   "osm_cid": "way/1513241209",
+   "osm_name": "アリスト堺ガーデンプレイス",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "日本レイト",
+     "company_id": "name:日本レイト",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「アリスト」から推定（日本レイト・未確認）"
+   ]
+  },
+  {
    "title": "メロディーハイム浅香",
    "url": "",
    "wikidata_item": null,
@@ -157871,7 +158377,7 @@
     }
    ],
    "review_flags": [
-    "建物名の頭の「グリフィン」から推定（地図の分譲会社のデータで、名前が「グリフィン」で始まる建物の9/9棟が陽光都市開発・未確認）"
+    "建物名の頭の「グリフィン」から推定（地図の分譲会社のデータで、名前が「グリフィン」で始まる建物の10/10棟が陽光都市開発・未確認）"
    ]
   },
   {
@@ -158026,6 +158532,28 @@
    ],
    "review_flags": [
     "建物名のブランド「ファミリーマート」から推定（ファミリーマート・未確認）"
+   ]
+  },
+  {
+   "title": "アリスト堺市駅前",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.500787,
+   "lat": 34.576871,
+   "located_by": "建物名",
+   "osm_cid": "way/590803358",
+   "osm_name": "アリスト堺市駅前",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "日本レイト",
+     "company_id": "name:日本レイト",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「アリスト」から推定（日本レイト・未確認）"
    ]
   },
   {
@@ -161241,6 +161769,50 @@
    ]
   },
   {
+   "title": "ファインシティ千里津雲台",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.514014,
+   "lat": 34.804935,
+   "located_by": "建物名",
+   "osm_cid": "way/549702376",
+   "osm_name": "ファインシティ千里津雲台",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "京阪電鉄不動産",
+     "company_id": "name:京阪電鉄不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ファインシティ」から推定（京阪電鉄不動産・未確認）"
+   ]
+  },
+  {
+   "title": "ファインシティ千里津雲台",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.514385,
+   "lat": 34.805281,
+   "located_by": "建物名",
+   "osm_cid": "way/1301531869",
+   "osm_name": "ファインシティ千里津雲台",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "京阪電鉄不動産",
+     "company_id": "name:京阪電鉄不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ファインシティ」から推定（京阪電鉄不動産・未確認）"
+   ]
+  },
+  {
    "title": "マクドナルド",
    "url": "",
    "wikidata_item": null,
@@ -161942,6 +162514,28 @@
    ],
    "review_flags": [
     "建物名のブランド「ロイヤルシャトー」から推定（大和ハウス工業・未確認）"
+   ]
+  },
+  {
+   "title": "ルネサンス",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.516776,
+   "lat": 34.742849,
+   "located_by": "建物名",
+   "osm_cid": "way/384665622",
+   "osm_name": "ルネサンス",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "新日本建物",
+     "company_id": "name:新日本建物",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルネサンス」から推定（新日本建物・未確認）"
    ]
   },
   {
@@ -165773,6 +166367,28 @@
    ]
   },
   {
+   "title": "グランピア 天王寺",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.521372,
+   "lat": 34.650205,
+   "located_by": "建物名",
+   "osm_cid": "way/258480383",
+   "osm_name": "グランピア 天王寺",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大倉建設",
+     "company_id": "name:大倉建設",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「グランピア」から推定（大倉建設・未確認）"
+   ]
+  },
+  {
    "title": "マクドナルド",
    "url": "",
    "wikidata_item": null,
@@ -168303,6 +168919,28 @@
    ]
   },
   {
+   "title": "ディークラディア泉ヶ丘ウエスト",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.506093,
+   "lat": 34.503923,
+   "located_by": "建物名",
+   "osm_cid": "way/1584722002",
+   "osm_name": "ディークラディア泉ヶ丘ウエスト",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大和ハウス工業",
+     "company_id": "name:大和ハウス工業",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ディークラディア」から推定（大和ハウス工業・未確認）"
+   ]
+  },
+  {
    "title": "セジュール竹越",
    "url": "",
    "wikidata_item": null,
@@ -169136,6 +169774,28 @@
    ],
    "review_flags": [
     "建物名のブランド「レオパレス」から推定（レオパレス21・未確認）"
+   ]
+  },
+  {
+   "title": "ロワイヤル千里丘10",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.547459,
+   "lat": 34.788967,
+   "located_by": "建物名",
+   "osm_cid": "way/601340674",
+   "osm_name": "ロワイヤル千里丘10",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アカシカハウス",
+     "company_id": "name:アカシカハウス",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ロワイヤル」から推定（アカシカハウス・未確認）"
    ]
   },
   {
@@ -173495,6 +174155,28 @@
    ]
   },
   {
+   "title": "ディークラディア茨木駅前",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.561125,
+   "lat": 34.819614,
+   "located_by": "建物名",
+   "osm_cid": "way/236956098",
+   "osm_name": "ディークラディア茨木駅前",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大和ハウス工業",
+     "company_id": "name:大和ハウス工業",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ディークラディア」から推定（大和ハウス工業・未確認）"
+   ]
+  },
+  {
    "title": "ステイツ茨木フロントステージ",
    "url": "",
    "wikidata_item": null,
@@ -173821,7 +174503,7 @@
     }
    ],
    "review_flags": [
-    "建物名の頭の「メロディーハイム」から推定（地図の分譲会社のデータで、名前が「メロディーハイム」で始まる建物の8/8棟が近藤産業・未確認）"
+    "建物名の頭の「メロディーハイム」から推定（地図の分譲会社のデータで、名前が「メロディーハイム」で始まる建物の9/9棟が近藤産業・未確認）"
    ]
   },
   {
@@ -181437,6 +182119,28 @@
    ]
   },
   {
+   "title": "グランピア小畑",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.613933,
+   "lat": 34.642512,
+   "located_by": "建物名",
+   "osm_cid": "way/1485152424",
+   "osm_name": "グランピア小畑",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大倉建設",
+     "company_id": "name:大倉建設",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「グランピア」から推定（大倉建設・未確認）"
+   ]
+  },
+  {
    "title": "シャーメゾン長池B",
    "url": "",
    "wikidata_item": null,
@@ -182028,6 +182732,28 @@
    ],
    "review_flags": [
     "建物名のブランド「シャーメゾン」から推定（積水ハウス不動産グループ・未確認）"
+   ]
+  },
+  {
+   "title": "グランピア万翠園",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.597805,
+   "lat": 34.63069,
+   "located_by": "建物名",
+   "osm_cid": "way/1498947324",
+   "osm_name": "グランピア万翠園",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大倉建設",
+     "company_id": "name:大倉建設",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「グランピア」から推定（大倉建設・未確認）"
    ]
   },
   {
@@ -184624,6 +185350,28 @@
    ],
    "review_flags": [
     "建物名のブランド「シャーメゾン」から推定（積水ハウス不動産グループ・未確認）"
+   ]
+  },
+  {
+   "title": "ルネサンス",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.619744,
+   "lat": 34.614342,
+   "located_by": "建物名",
+   "osm_cid": "way/1503215509",
+   "osm_name": "ルネサンス",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "新日本建物",
+     "company_id": "name:新日本建物",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルネサンス」から推定（新日本建物・未確認）"
    ]
   },
   {
@@ -187707,6 +188455,28 @@
    ]
   },
   {
+   "title": "ロワイヤル太秦",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.706271,
+   "lat": 35.013562,
+   "located_by": "建物名",
+   "osm_cid": "way/683168606",
+   "osm_name": "ロワイヤル太秦",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アカシカハウス",
+     "company_id": "name:アカシカハウス",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ロワイヤル」から推定（アカシカハウス・未確認）"
+   ]
+  },
+  {
    "title": "セブン-イレブン",
    "url": "",
    "wikidata_item": null,
@@ -190369,6 +191139,28 @@
    ]
   },
   {
+   "title": "ルシエル西ノ京二条",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.738709,
+   "lat": 35.009962,
+   "located_by": "建物名",
+   "osm_cid": "way/455583119",
+   "osm_name": "ルシエル西ノ京二条",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "千代田土地",
+     "company_id": "name:千代田土地",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルシエル」から推定（千代田土地・未確認）"
+   ]
+  },
+  {
    "title": "スギ薬局",
    "url": "",
    "wikidata_item": null,
@@ -191224,6 +192016,28 @@
    ],
    "review_flags": [
     "建物名のブランド「ユニーブル」から推定（ユニホー・未確認）"
+   ]
+  },
+  {
+   "title": "ディークラディア学園前Bright Court",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.740337,
+   "lat": 34.6895,
+   "located_by": "建物名",
+   "osm_cid": "way/330176104",
+   "osm_name": "ディークラディア学園前Bright Court",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大和ハウス工業",
+     "company_id": "name:大和ハウス工業",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ディークラディア」から推定（大和ハウス工業・未確認）"
    ]
   },
   {
@@ -234215,6 +235029,28 @@
    ]
   },
   {
+   "title": "セントヒルズ",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 136.903351,
+   "lat": 35.172702,
+   "located_by": "建物名",
+   "osm_cid": "way/228792830",
+   "osm_name": "セントヒルズ",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "香陵商事",
+     "company_id": "name:香陵商事",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「セントヒルズ」から推定（香陵商事・未確認）"
+   ]
+  },
+  {
    "title": "プレサンス錦エボリューション",
    "url": "",
    "wikidata_item": null,
@@ -240221,6 +241057,28 @@
    ]
   },
   {
+   "title": "ルネサンス小幡店",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 136.97614,
+   "lat": 35.199391,
+   "located_by": "建物名",
+   "osm_cid": "way/382424540",
+   "osm_name": "ルネサンス小幡店",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "新日本建物",
+     "company_id": "name:新日本建物",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルネサンス」から推定（新日本建物・未確認）"
+   ]
+  },
+  {
    "title": "ファミリーマート",
    "url": "",
    "wikidata_item": null,
@@ -243320,6 +244178,28 @@
    ],
    "review_flags": [
     "建物名のブランド「ローソン」から推定（ローソン・未確認）"
+   ]
+  },
+  {
+   "title": "アステール",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 136.988824,
+   "lat": 34.989589,
+   "located_by": "建物名",
+   "osm_cid": "way/525982003",
+   "osm_name": "アステール",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "近藤不動産",
+     "company_id": "name:近藤不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「アステール」から推定（近藤不動産・未確認）"
    ]
   },
   {
@@ -247588,6 +248468,50 @@
    ],
    "review_flags": [
     "建物名のブランド「ガスト」から推定（すかいらーくホールディングス・未確認）"
+   ]
+  },
+  {
+   "title": "パビリオンながしのA棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 137.036476,
+   "lat": 35.001233,
+   "located_by": "建物名",
+   "osm_cid": "way/504273321",
+   "osm_name": "パビリオンながしのA棟",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "矢作地所",
+     "company_id": "name:矢作地所",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「パビリオン」から推定（矢作地所・未確認）"
+   ]
+  },
+  {
+   "title": "パビリオンながしのB棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 137.036746,
+   "lat": 35.001455,
+   "located_by": "建物名",
+   "osm_cid": "way/504273322",
+   "osm_name": "パビリオンながしのB棟",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "矢作地所",
+     "company_id": "name:矢作地所",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「パビリオン」から推定（矢作地所・未確認）"
    ]
   },
   {
@@ -268073,6 +268997,28 @@
    ]
   },
   {
+   "title": "パビリオン アオシマ",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 137.699615,
+   "lat": 34.697231,
+   "located_by": "建物名",
+   "osm_cid": "way/757846074",
+   "osm_name": "パビリオン アオシマ",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "矢作地所",
+     "company_id": "name:矢作地所",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「パビリオン」から推定（矢作地所・未確認）"
+   ]
+  },
+  {
    "title": "ミニストップ",
    "url": "",
    "wikidata_item": null,
@@ -268290,6 +269236,28 @@
    ],
    "review_flags": [
     "建物名のブランド「ディスカウントドラッグコスモス」から推定（コスモス薬品・未確認）"
+   ]
+  },
+  {
+   "title": "ディークラディア葵東",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 137.7213,
+   "lat": 34.761518,
+   "located_by": "建物名",
+   "osm_cid": "way/424506079",
+   "osm_name": "ディークラディア葵東",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大和ハウス工業",
+     "company_id": "name:大和ハウス工業",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ディークラディア」から推定（大和ハウス工業・未確認）"
    ]
   },
   {
@@ -280719,7 +281687,7 @@
     }
    ],
    "review_flags": [
-    "建物名の頭の「ポレスター」から推定（地図の分譲会社のデータで、名前が「ポレスター」で始まる建物の40/41棟がマリモ・未確認）"
+    "建物名の頭の「ポレスター」から推定（地図の分譲会社のデータで、名前が「ポレスター」で始まる建物の40/42棟がマリモ・未確認）"
    ]
   },
   {
@@ -294429,6 +295397,28 @@
    ]
   },
   {
+   "title": "ルネサンス・トーア沼津",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 138.87602,
+   "lat": 35.101061,
+   "located_by": "建物名",
+   "osm_cid": "way/384945842",
+   "osm_name": "ルネサンス・トーア沼津",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "新日本建物",
+     "company_id": "name:新日本建物",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルネサンス」から推定（新日本建物・未確認）"
+   ]
+  },
+  {
    "title": "セブン-イレブン",
    "url": "",
    "wikidata_item": null,
@@ -296516,6 +297506,28 @@
    ],
    "review_flags": [
     "建物名のブランド「ローソン」から推定（ローソン・未確認）"
+   ]
+  },
+  {
+   "title": "ファーストクラス大学前",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 138.946224,
+   "lat": 37.866774,
+   "located_by": "建物名",
+   "osm_cid": "way/1543949043",
+   "osm_name": "ファーストクラス大学前",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "一休商事",
+     "company_id": "name:一休商事",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ファーストクラス」から推定（一休商事・未確認）"
    ]
   },
   {
@@ -302521,7 +303533,7 @@
     }
    ],
    "review_flags": [
-    "建物名の頭の「ポレスター」から推定（地図の分譲会社のデータで、名前が「ポレスター」で始まる建物の40/41棟がマリモ・未確認）"
+    "建物名の頭の「ポレスター」から推定（地図の分譲会社のデータで、名前が「ポレスター」で始まる建物の40/42棟がマリモ・未確認）"
    ]
   },
   {
@@ -302543,7 +303555,7 @@
     }
    ],
    "review_flags": [
-    "建物名の頭の「ポレスター」から推定（地図の分譲会社のデータで、名前が「ポレスター」で始まる建物の40/41棟がマリモ・未確認）"
+    "建物名の頭の「ポレスター」から推定（地図の分譲会社のデータで、名前が「ポレスター」で始まる建物の40/42棟がマリモ・未確認）"
    ]
   },
   {
@@ -305121,6 +306133,28 @@
    ]
   },
   {
+   "title": "グランピア紫竹",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.077316,
+   "lat": 37.907494,
+   "located_by": "建物名",
+   "osm_cid": "way/1377688956",
+   "osm_name": "グランピア紫竹",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大倉建設",
+     "company_id": "name:大倉建設",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「グランピア」から推定（大倉建設・未確認）"
+   ]
+  },
+  {
    "title": "ケーズデンキ",
    "url": "",
    "wikidata_item": null,
@@ -306085,7 +307119,7 @@
     }
    ],
    "review_flags": [
-    "建物名の頭の「ポレスター」から推定（地図の分譲会社のデータで、名前が「ポレスター」で始まる建物の40/41棟がマリモ・未確認）"
+    "建物名の頭の「ポレスター」から推定（地図の分譲会社のデータで、名前が「ポレスター」で始まる建物の40/42棟がマリモ・未確認）"
    ]
   },
   {
@@ -306944,6 +307978,28 @@
    ],
    "review_flags": [
     "建物名のブランド「レオパレス」から推定（レオパレス21・未確認）"
+   ]
+  },
+  {
+   "title": "ファーストクラス牡丹山",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.094618,
+   "lat": 37.921961,
+   "located_by": "建物名",
+   "osm_cid": "way/1427026728",
+   "osm_name": "ファーストクラス牡丹山",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "一休商事",
+     "company_id": "name:一休商事",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ファーストクラス」から推定（一休商事・未確認）"
    ]
   },
   {
@@ -325537,6 +326593,28 @@
    ]
   },
   {
+   "title": "セントヒルズ橋本第2",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.356602,
+   "lat": 35.591542,
+   "located_by": "建物名",
+   "osm_cid": "way/1425754788",
+   "osm_name": "セントヒルズ橋本第2",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "香陵商事",
+     "company_id": "name:香陵商事",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「セントヒルズ」から推定（香陵商事・未確認）"
+   ]
+  },
+  {
    "title": "ナイスアーバンスクエア橋本",
    "url": "",
    "wikidata_item": null,
@@ -328723,7 +329801,7 @@
     }
    ],
    "review_flags": [
-    "建物名の頭の「グリフィン」から推定（地図の分譲会社のデータで、名前が「グリフィン」で始まる建物の9/9棟が陽光都市開発・未確認）"
+    "建物名の頭の「グリフィン」から推定（地図の分譲会社のデータで、名前が「グリフィン」で始まる建物の10/10棟が陽光都市開発・未確認）"
    ]
   },
   {
@@ -330264,6 +331342,28 @@
    ],
    "review_flags": [
     "建物名のブランド「マクドナルド」から推定（日本マクドナルド・未確認）"
+   ]
+  },
+  {
+   "title": "ファーストクラス厚木",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.376523,
+   "lat": 35.450071,
+   "located_by": "建物名",
+   "osm_cid": "way/627811830",
+   "osm_name": "ファーストクラス厚木",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "一休商事",
+     "company_id": "name:一休商事",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ファーストクラス」から推定（一休商事・未確認）"
    ]
   },
   {
@@ -334403,6 +335503,28 @@
    ]
   },
   {
+   "title": "ファーストクラス海老名第3",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.395918,
+   "lat": 35.448106,
+   "located_by": "建物名",
+   "osm_cid": "way/598252409",
+   "osm_name": "ファーストクラス海老名第3",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "一休商事",
+     "company_id": "name:一休商事",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ファーストクラス」から推定（一休商事・未確認）"
+   ]
+  },
+  {
    "title": "ファミール根下",
    "url": "",
    "wikidata_item": null,
@@ -335874,6 +336996,28 @@
    ],
    "review_flags": [
     "建物名のブランド「セブン」から推定（セブン-イレブン・ジャパン・未確認）"
+   ]
+  },
+  {
+   "title": "メイゾン新狭山",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.434883,
+   "lat": 35.87623,
+   "located_by": "建物名",
+   "osm_cid": "way/1304440165",
+   "osm_name": "メイゾン新狭山",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "山一不動産",
+     "company_id": "name:山一不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「メイゾン」から推定（山一不動産・未確認）"
    ]
   },
   {
@@ -341883,6 +343027,28 @@
    ]
   },
   {
+   "title": "ゼファー北鴻巣オレンジステージ",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.475415,
+   "lat": 36.086612,
+   "located_by": "建物名",
+   "osm_cid": "way/1568119803",
+   "osm_name": "ゼファー北鴻巣オレンジステージ",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "ゼファー",
+     "company_id": "name:ゼファー",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ゼファー」から推定（ゼファー・未確認）"
+   ]
+  },
+  {
    "title": "ロイヤルガーデンすみれ野A",
    "url": "",
    "wikidata_item": null,
@@ -343247,6 +344413,28 @@
    ]
   },
   {
+   "title": "セントヒルズ鶴川",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.472414,
+   "lat": 35.581429,
+   "located_by": "建物名",
+   "osm_cid": "way/1238178619",
+   "osm_name": "セントヒルズ鶴川",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "香陵商事",
+     "company_id": "name:香陵商事",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「セントヒルズ」から推定（香陵商事・未確認）"
+   ]
+  },
+  {
    "title": "三井住友海上玉川研修所",
    "url": "",
    "wikidata_item": null,
@@ -343555,6 +344743,28 @@
    ]
   },
   {
+   "title": "ファーストクラス大和東",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.46257,
+   "lat": 35.472349,
+   "located_by": "建物名",
+   "osm_cid": "way/459947616",
+   "osm_name": "ファーストクラス大和東",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "一休商事",
+     "company_id": "name:一休商事",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ファーストクラス」から推定（一休商事・未確認）"
+   ]
+  },
+  {
    "title": "サンクレイドル大和中央通り",
    "url": "",
    "wikidata_item": null,
@@ -343706,6 +344916,28 @@
    ],
    "review_flags": [
     "建物名のブランド「グレーシア」から推定（相鉄不動産・未確認）"
+   ]
+  },
+  {
+   "title": "セントヒルズ桜ヶ丘駅前",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.464113,
+   "lat": 35.450123,
+   "located_by": "建物名",
+   "osm_cid": "way/430291302",
+   "osm_name": "セントヒルズ桜ヶ丘駅前",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "香陵商事",
+     "company_id": "name:香陵商事",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「セントヒルズ」から推定（香陵商事・未確認）"
    ]
   },
   {
@@ -345202,6 +346434,28 @@
    ],
    "review_flags": [
     "建物名のブランド「パークハイム」から推定（三井不動産・未確認）"
+   ]
+  },
+  {
+   "title": "メイゾンゆうAOKI",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.503215,
+   "lat": 36.069299,
+   "located_by": "建物名",
+   "osm_cid": "way/1567232748",
+   "osm_name": "メイゾンゆうAOKI",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "山一不動産",
+     "company_id": "name:山一不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「メイゾン」から推定（山一不動産・未確認）"
    ]
   },
   {
@@ -348392,6 +349646,28 @@
    ],
    "review_flags": [
     "建物名のブランド「レオパレス」から推定（レオパレス21・未確認）"
+   ]
+  },
+  {
+   "title": "メイゾン小松",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.526285,
+   "lat": 36.040811,
+   "located_by": "建物名",
+   "osm_cid": "way/1564961977",
+   "osm_name": "メイゾン小松",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "山一不動産",
+     "company_id": "name:山一不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「メイゾン」から推定（山一不動産・未確認）"
    ]
   },
   {
@@ -361353,6 +362629,28 @@
    ]
   },
   {
+   "title": "メイゾン・シマムラ",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.613135,
+   "lat": 35.94374,
+   "located_by": "建物名",
+   "osm_cid": "way/1346750206",
+   "osm_name": "メイゾン・シマムラ",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "山一不動産",
+     "company_id": "name:山一不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「メイゾン」から推定（山一不動産・未確認）"
+   ]
+  },
+  {
    "title": "カルム松原",
    "url": "",
    "wikidata_item": null,
@@ -363355,6 +364653,28 @@
    ]
   },
   {
+   "title": "セントヒルズ久我山",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.604213,
+   "lat": 35.693001,
+   "located_by": "建物名",
+   "osm_cid": "way/147427434",
+   "osm_name": "セントヒルズ久我山",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "香陵商事",
+     "company_id": "name:香陵商事",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「セントヒルズ」から推定（香陵商事・未確認）"
+   ]
+  },
+  {
    "title": "グローリオ杉並宮前",
    "url": "",
    "wikidata_item": null,
@@ -364653,6 +365973,28 @@
    ]
   },
   {
+   "title": "ZOOM横浜",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.61313,
+   "lat": 35.467245,
+   "located_by": "建物名",
+   "osm_cid": "way/431480597",
+   "osm_name": "ZOOM横浜",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "トーシンパートナーズ",
+     "company_id": "name:トーシンパートナーズ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ZOOM」から推定（トーシンパートナーズ・未確認）"
+   ]
+  },
+  {
    "title": "ファミリーマート",
    "url": "",
    "wikidata_item": null,
@@ -364672,6 +366014,28 @@
    ],
    "review_flags": [
     "建物名のブランド「ファミリーマート」から推定（ファミリーマート・未確認）"
+   ]
+  },
+  {
+   "title": "ルネサンス天王町",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.601275,
+   "lat": 35.45404,
+   "located_by": "建物名",
+   "osm_cid": "way/296989923",
+   "osm_name": "ルネサンス天王町",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "新日本建物",
+     "company_id": "name:新日本建物",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルネサンス」から推定（新日本建物・未確認）"
    ]
   },
   {
@@ -367004,6 +368368,28 @@
    ],
    "review_flags": [
     "建物名のブランド「セブン」から推定（セブン-イレブン・ジャパン・未確認）"
+   ]
+  },
+  {
+   "title": "ファーストクラス",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.619621,
+   "lat": 35.909095,
+   "located_by": "建物名",
+   "osm_cid": "way/794850192",
+   "osm_name": "ファーストクラス",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "一休商事",
+     "company_id": "name:一休商事",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ファーストクラス」から推定（一休商事・未確認）"
    ]
   },
   {
@@ -373959,6 +375345,28 @@
    ]
   },
   {
+   "title": "ゼファー木崎",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.656583,
+   "lat": 35.885737,
+   "located_by": "建物名",
+   "osm_cid": "way/1358781789",
+   "osm_name": "ゼファー木崎",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "ゼファー",
+     "company_id": "name:ゼファー",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ゼファー」から推定（ゼファー・未確認）"
+   ]
+  },
+  {
    "title": "レーベンさいたま新都心DUAL ARENA",
    "url": "",
    "wikidata_item": null,
@@ -373978,6 +375386,28 @@
    ],
    "review_flags": [
     "建物名のブランド「レーベン」から推定（MIRARTH HD（旧 タカラレーベン）・未確認）"
+   ]
+  },
+  {
+   "title": "ルシエル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.646804,
+   "lat": 35.883866,
+   "located_by": "建物名",
+   "osm_cid": "way/1470092458",
+   "osm_name": "ルシエル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "千代田土地",
+     "company_id": "name:千代田土地",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルシエル」から推定（千代田土地・未確認）"
    ]
   },
   {
@@ -375122,6 +376552,28 @@
    ],
    "review_flags": [
     "建物名のブランド「コスモ」から推定（コスモスイニシア・未確認）"
+   ]
+  },
+  {
+   "title": "ロワイヤル新町",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.640459,
+   "lat": 35.771201,
+   "located_by": "建物名",
+   "osm_cid": "way/584341008",
+   "osm_name": "ロワイヤル新町",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "アカシカハウス",
+     "company_id": "name:アカシカハウス",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ロワイヤル」から推定（アカシカハウス・未確認）"
    ]
   },
   {
@@ -380229,6 +381681,28 @@
    ]
   },
   {
+   "title": "ルネサンス雪谷",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.679017,
+   "lat": 35.587712,
+   "located_by": "建物名",
+   "osm_cid": "way/262803504",
+   "osm_name": "ルネサンス雪谷",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "新日本建物",
+     "company_id": "name:新日本建物",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルネサンス」から推定（新日本建物・未確認）"
+   ]
+  },
+  {
    "title": "ダイアパレス武蔵小杉Ⅱ",
    "url": "",
    "wikidata_item": null,
@@ -382668,6 +384142,28 @@
    ],
    "review_flags": [
     "建物名のブランド「日本生命○○ビル」から推定（日本生命・未確認）"
+   ]
+  },
+  {
+   "title": "メイゾン初台",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.680883,
+   "lat": 35.679573,
+   "located_by": "建物名",
+   "osm_cid": "way/164534382",
+   "osm_name": "メイゾン初台",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "山一不動産",
+     "company_id": "name:山一不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「メイゾン」から推定（山一不動産・未確認）"
    ]
   },
   {
@@ -387595,7 +389091,7 @@
     }
    ],
    "review_flags": [
-    "建物名の頭の「グランドヒルズ」から推定（地図の分譲会社のデータで、名前が「グランドヒルズ」で始まる建物の9/10棟が住友不動産・未確認）"
+    "建物名の頭の「グランドヒルズ」から推定（地図の分譲会社のデータで、名前が「グランドヒルズ」で始まる建物の11/12棟が住友不動産・未確認）"
    ]
   },
   {
@@ -388124,6 +389620,28 @@
    ],
    "review_flags": [
     "建物名のブランド「シャンボール」から推定（大蔵屋・未確認）"
+   ]
+  },
+  {
+   "title": "長原第一マンションズ",
+   "url": "https://www.rehouse.co.jp/mansionlibrary/ABM0004975/",
+   "wikidata_item": null,
+   "lng": 139.704484,
+   "lat": 35.597273,
+   "located_by": "建物名",
+   "osm_cid": "way/209725948",
+   "osm_name": "長原第一マンションズ",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "相互住宅",
+     "company_id": "name:相互住宅",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「○○第一マンションズ」から推定（相互住宅（旧 第一生命住宅）・未確認）"
    ]
   },
   {
@@ -391537,6 +393055,28 @@
    ]
   },
   {
+   "title": "ルネサンス赤坂プレミアムコート",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.739652,
+   "lat": 35.672273,
+   "located_by": "建物名",
+   "osm_cid": "way/148435276",
+   "osm_name": "ルネサンス赤坂プレミアムコート",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "新日本建物",
+     "company_id": "name:新日本建物",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルネサンス」から推定（新日本建物・未確認）"
+   ]
+  },
+  {
    "title": "麻布パークハウス",
    "url": "https://www.mec-r.com/story/04.html",
    "wikidata_item": null,
@@ -391622,6 +393162,28 @@
    ],
    "review_flags": [
     "建物名のブランド「パークコート」から推定（三井不動産レジデンシャル・未確認）"
+   ]
+  },
+  {
+   "title": "ベルファース東麻布",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.744028,
+   "lat": 35.65794,
+   "located_by": "建物名",
+   "osm_cid": "way/281310760",
+   "osm_name": "ベルファース東麻布",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "オリックス不動産",
+     "company_id": "name:オリックス不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ベルファース」から推定（オリックス不動産・未確認）"
    ]
   },
   {
@@ -391732,6 +393294,28 @@
    ],
    "review_flags": [
     "建物名のブランド「シティハウス」から推定（住友不動産・未確認）"
+   ]
+  },
+  {
+   "title": "アステール白金",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.727793,
+   "lat": 35.642703,
+   "located_by": "建物名",
+   "osm_cid": "way/192029021",
+   "osm_name": "アステール白金",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "近藤不動産",
+     "company_id": "name:近藤不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「アステール」から推定（近藤不動産・未確認）"
    ]
   },
   {
@@ -393118,6 +394702,28 @@
    ],
    "review_flags": [
     "建物名のブランド「ツルハドラッグ」から推定（ツルハ・未確認）"
+   ]
+  },
+  {
+   "title": "ルシエル",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.739909,
+   "lat": 35.555825,
+   "located_by": "建物名",
+   "osm_cid": "way/1555359263",
+   "osm_name": "ルシエル",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "千代田土地",
+     "company_id": "name:千代田土地",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルシエル」から推定（千代田土地・未確認）"
    ]
   },
   {
@@ -394617,6 +396223,28 @@
    ]
   },
   {
+   "title": "ルモン東川口壱番館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.749282,
+   "lat": 35.88056,
+   "located_by": "建物名",
+   "osm_cid": "way/943782508",
+   "osm_name": "ルモン東川口壱番館",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "富士地所",
+     "company_id": "name:富士地所",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルモン」から推定（富士地所・未確認）"
+   ]
+  },
+  {
    "title": "セブン-イレブン",
    "url": "",
    "wikidata_item": null,
@@ -395186,6 +396814,28 @@
    ],
    "review_flags": [
     "建物名のブランド「オープンレジデンシア」から推定（オープンハウス・ディベロップメント・未確認）"
+   ]
+  },
+  {
+   "title": "セントヒルズ本郷弥生",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.763145,
+   "lat": 35.71577,
+   "located_by": "建物名",
+   "osm_cid": "way/174315933",
+   "osm_name": "セントヒルズ本郷弥生",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "香陵商事",
+     "company_id": "name:香陵商事",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「セントヒルズ」から推定（香陵商事・未確認）"
    ]
   },
   {
@@ -396088,6 +397738,28 @@
    ],
    "review_flags": [
     "建物名のブランド「グランイーグル」から推定（グランイーグル・未確認）"
+   ]
+  },
+  {
+   "title": "ルシエル羽田",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.746541,
+   "lat": 35.54823,
+   "located_by": "建物名",
+   "osm_cid": "way/224993273",
+   "osm_name": "ルシエル羽田",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "千代田土地",
+     "company_id": "name:千代田土地",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルシエル」から推定（千代田土地・未確認）"
    ]
   },
   {
@@ -397914,6 +399586,28 @@
    ],
    "review_flags": [
     "建物名のブランド「クレヴィア」から推定（JR東日本伊藤忠不動産開発（旧 伊藤忠都市開発）・未確認）"
+   ]
+  },
+  {
+   "title": "ZOOM東神田",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.779577,
+   "lat": 35.696301,
+   "located_by": "建物名",
+   "osm_cid": "way/583250445",
+   "osm_name": "ZOOM東神田",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "トーシンパートナーズ",
+     "company_id": "name:トーシンパートナーズ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ZOOM」から推定（トーシンパートナーズ・未確認）"
    ]
   },
   {
@@ -400733,6 +402427,28 @@
    ]
   },
   {
+   "title": "ベルファース錦糸町South",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.809402,
+   "lat": 35.694255,
+   "located_by": "建物名",
+   "osm_cid": "way/157477367",
+   "osm_name": "ベルファース錦糸町South",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "オリックス不動産",
+     "company_id": "name:オリックス不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ベルファース」から推定（オリックス不動産・未確認）"
+   ]
+  },
+  {
    "title": "ワコーレ錦糸町マンション",
    "url": "",
    "wikidata_item": null,
@@ -403128,6 +404844,28 @@
    ],
    "review_flags": [
     "建物名のブランド「レオパレス」から推定（レオパレス21・未確認）"
+   ]
+  },
+  {
+   "title": "ルネサンス 北砂",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.825721,
+   "lat": 35.684282,
+   "located_by": "建物名",
+   "osm_cid": "way/89365373",
+   "osm_name": "ルネサンス 北砂",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "新日本建物",
+     "company_id": "name:新日本建物",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルネサンス」から推定（新日本建物・未確認）"
    ]
   },
   {
@@ -407769,7 +409507,7 @@
     }
    ],
    "review_flags": [
-    "建物名の頭の「ポレスター」から推定（地図の分譲会社のデータで、名前が「ポレスター」で始まる建物の40/41棟がマリモ・未確認）"
+    "建物名の頭の「ポレスター」から推定（地図の分譲会社のデータで、名前が「ポレスター」で始まる建物の40/42棟がマリモ・未確認）"
    ]
   },
   {
@@ -409552,6 +411290,28 @@
    ],
    "review_flags": [
     "建物名のブランド「ファミリーマート」から推定（ファミリーマート・未確認）"
+   ]
+  },
+  {
+   "title": "ルネサンス",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.867507,
+   "lat": 35.94488,
+   "located_by": "建物名",
+   "osm_cid": "way/1117950662",
+   "osm_name": "ルネサンス",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "新日本建物",
+     "company_id": "name:新日本建物",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルネサンス」から推定（新日本建物・未確認）"
    ]
   },
   {
@@ -412811,6 +414571,28 @@
    ]
   },
   {
+   "title": "ルネサンス号",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.885643,
+   "lat": 35.62568,
+   "located_by": "建物名",
+   "osm_cid": "way/1074503253",
+   "osm_name": "ルネサンス号",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "新日本建物",
+     "company_id": "name:新日本建物",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルネサンス」から推定（新日本建物・未確認）"
+   ]
+  },
+  {
    "title": "ファミリーマート",
    "url": "",
    "wikidata_item": null,
@@ -414875,7 +416657,7 @@
     }
    ],
    "review_flags": [
-    "建物名の頭の「ポレスター」から推定（地図の分譲会社のデータで、名前が「ポレスター」で始まる建物の40/41棟がマリモ・未確認）"
+    "建物名の頭の「ポレスター」から推定（地図の分譲会社のデータで、名前が「ポレスター」で始まる建物の40/42棟がマリモ・未確認）"
    ]
   },
   {
@@ -416045,6 +417827,28 @@
    ]
   },
   {
+   "title": "ルモン初石",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.919497,
+   "lat": 35.886095,
+   "located_by": "建物名",
+   "osm_cid": "way/599582244",
+   "osm_name": "ルモン初石",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "富士地所",
+     "company_id": "name:富士地所",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルモン」から推定（富士地所・未確認）"
+   ]
+  },
+  {
    "title": "ファミール東初石B",
    "url": "",
    "wikidata_item": null,
@@ -416196,6 +418000,28 @@
    ],
    "review_flags": [
     "建物名のブランド「ファミリーマート」から推定（ファミリーマート・未確認）"
+   ]
+  },
+  {
+   "title": "ルネサンス初石",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.914254,
+   "lat": 35.88656,
+   "located_by": "建物名",
+   "osm_cid": "way/785161496",
+   "osm_name": "ルネサンス初石",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "新日本建物",
+     "company_id": "name:新日本建物",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルネサンス」から推定（新日本建物・未確認）"
    ]
   },
   {
@@ -419782,6 +421608,28 @@
    ],
    "review_flags": [
     "建物名のブランド「セブン」から推定（セブン-イレブン・ジャパン・未確認）"
+   ]
+  },
+  {
+   "title": "パビリオン中央B",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.92756,
+   "lat": 35.827827,
+   "located_by": "建物名",
+   "osm_cid": "way/1013481749",
+   "osm_name": "パビリオン中央B",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "矢作地所",
+     "company_id": "name:矢作地所",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「パビリオン」から推定（矢作地所・未確認）"
    ]
   },
   {
@@ -459011,6 +460859,28 @@
    ]
   },
   {
+   "title": "ルネサンス棚倉",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.398379,
+   "lat": 37.03564,
+   "located_by": "建物名",
+   "osm_cid": "way/686516348",
+   "osm_name": "ルネサンス棚倉",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "新日本建物",
+     "company_id": "name:新日本建物",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルネサンス」から推定（新日本建物・未確認）"
+   ]
+  },
+  {
    "title": "セブン-イレブン",
    "url": "",
    "wikidata_item": null,
@@ -466315,6 +468185,28 @@
    ]
   },
   {
+   "title": "Zoomore",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.482751,
+   "lat": 40.615958,
+   "located_by": "建物名",
+   "osm_cid": "way/1558312040",
+   "osm_name": "Zoomore",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "トーシンパートナーズ",
+     "company_id": "name:トーシンパートナーズ",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ZOOM」から推定（トーシンパートナーズ・未確認）"
+   ]
+  },
+  {
    "title": "サンデュエル弘前駅前Ⅱ",
    "url": "",
    "wikidata_item": null,
@@ -466355,7 +468247,7 @@
     }
    ],
    "review_flags": [
-    "建物名の頭の「ポレスター」から推定（地図の分譲会社のデータで、名前が「ポレスター」で始まる建物の40/41棟がマリモ・未確認）"
+    "建物名の頭の「ポレスター」から推定（地図の分譲会社のデータで、名前が「ポレスター」で始まる建物の40/42棟がマリモ・未確認）"
    ]
   },
   {
@@ -492297,6 +494189,28 @@
    ]
   },
   {
+   "title": "メイゾン青葉",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.866266,
+   "lat": 38.278286,
+   "located_by": "建物名",
+   "osm_cid": "way/1005124580",
+   "osm_name": "メイゾン青葉",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "山一不動産",
+     "company_id": "name:山一不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「メイゾン」から推定（山一不動産・未確認）"
+   ]
+  },
+  {
    "title": "シャーメゾン通町",
    "url": "",
    "wikidata_item": null,
@@ -492557,7 +494471,7 @@
     }
    ],
    "review_flags": [
-    "建物名の頭の「グリフィン」から推定（地図の分譲会社のデータで、名前が「グリフィン」で始まる建物の9/9棟が陽光都市開発・未確認）"
+    "建物名の頭の「グリフィン」から推定（地図の分譲会社のデータで、名前が「グリフィン」で始まる建物の10/10棟が陽光都市開発・未確認）"
    ]
   },
   {
@@ -492602,6 +494516,28 @@
    ],
    "review_flags": [
     "建物名のブランド「ダイアパレス」から推定（ダイア建設・未確認）"
+   ]
+  },
+  {
+   "title": "ベルファース晩翠通",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.866058,
+   "lat": 38.266685,
+   "located_by": "建物名",
+   "osm_cid": "way/358587606",
+   "osm_name": "ベルファース晩翠通",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "オリックス不動産",
+     "company_id": "name:オリックス不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ベルファース」から推定（オリックス不動産・未確認）"
    ]
   },
   {
@@ -494560,6 +496496,28 @@
    ],
    "review_flags": [
     "建物名のブランド「パークハイム」から推定（三井不動産・未確認）"
+   ]
+  },
+  {
+   "title": "メイゾン西多賀",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.85538,
+   "lat": 38.222976,
+   "located_by": "建物名",
+   "osm_cid": "way/1004520468",
+   "osm_name": "メイゾン西多賀",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "山一不動産",
+     "company_id": "name:山一不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「メイゾン」から推定（山一不動産・未確認）"
    ]
   },
   {
@@ -504925,6 +506883,28 @@
    ]
   },
   {
+   "title": "メイゾン・ブルベール",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.896711,
+   "lat": 38.290157,
+   "located_by": "建物名",
+   "osm_cid": "way/995994060",
+   "osm_name": "メイゾン・ブルベール",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "山一不動産",
+     "company_id": "name:山一不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「メイゾン」から推定（山一不動産・未確認）"
+   ]
+  },
+  {
    "title": "シャーメゾン67",
    "url": "",
    "wikidata_item": null,
@@ -507562,6 +509542,28 @@
    ],
    "review_flags": [
     "建物名のブランド「セジュール」から推定（大和ハウス工業・未確認）"
+   ]
+  },
+  {
+   "title": "メイゾン高橋",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.902873,
+   "lat": 38.241879,
+   "located_by": "建物名",
+   "osm_cid": "way/983435175",
+   "osm_name": "メイゾン高橋",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "山一不動産",
+     "company_id": "name:山一不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「メイゾン」から推定（山一不動産・未確認）"
    ]
   },
   {
@@ -510579,6 +512581,28 @@
    ]
   },
   {
+   "title": "メイゾン松浦",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.91198,
+   "lat": 38.282646,
+   "located_by": "建物名",
+   "osm_cid": "way/991822826",
+   "osm_name": "メイゾン松浦",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "山一不動産",
+     "company_id": "name:山一不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「メイゾン」から推定（山一不動産・未確認）"
+   ]
+  },
+  {
    "title": "レオパレス東仙台第2",
    "url": "",
    "wikidata_item": null,
@@ -511302,6 +513326,28 @@
    ],
    "review_flags": [
     "建物名のブランド「シャーメゾン」から推定（積水ハウス不動産グループ・未確認）"
+   ]
+  },
+  {
+   "title": "ルシエル花咲",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.914796,
+   "lat": 38.248628,
+   "located_by": "建物名",
+   "osm_cid": "way/985379840",
+   "osm_name": "ルシエル花咲",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "千代田土地",
+     "company_id": "name:千代田土地",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ルシエル」から推定（千代田土地・未確認）"
    ]
   },
   {
@@ -513065,6 +515111,28 @@
    ]
   },
   {
+   "title": "アステールA",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.936996,
+   "lat": 38.30177,
+   "located_by": "建物名",
+   "osm_cid": "way/929730284",
+   "osm_name": "アステールA",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "近藤不動産",
+     "company_id": "name:近藤不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「アステール」から推定（近藤不動産・未確認）"
+   ]
+  },
+  {
    "title": "カルム・クレール3",
    "url": "",
    "wikidata_item": null,
@@ -513150,6 +515218,28 @@
    ],
    "review_flags": [
     "建物名のブランド「レオパレス」から推定（レオパレス21・未確認）"
+   ]
+  },
+  {
+   "title": "アステールB",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.936823,
+   "lat": 38.301728,
+   "located_by": "建物名",
+   "osm_cid": "way/1029960844",
+   "osm_name": "アステールB",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "近藤不動産",
+     "company_id": "name:近藤不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「アステール」から推定（近藤不動産・未確認）"
    ]
   },
   {
@@ -513414,6 +515504,28 @@
    ],
    "review_flags": [
     "建物名のブランド「セジュール」から推定（大和ハウス工業・未確認）"
+   ]
+  },
+  {
+   "title": "アステール・2",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.95349,
+   "lat": 38.305171,
+   "located_by": "建物名",
+   "osm_cid": "way/1034371393",
+   "osm_name": "アステール・2",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "近藤不動産",
+     "company_id": "name:近藤不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「アステール」から推定（近藤不動産・未確認）"
    ]
   },
   {
@@ -514932,6 +517044,50 @@
    ],
    "review_flags": [
     "建物名のブランド「レオパレス」から推定（レオパレス21・未確認）"
+   ]
+  },
+  {
+   "title": "アステールA",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.966186,
+   "lat": 38.558324,
+   "located_by": "建物名",
+   "osm_cid": "way/1047054486",
+   "osm_name": "アステールA",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "近藤不動産",
+     "company_id": "name:近藤不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「アステール」から推定（近藤不動産・未確認）"
+   ]
+  },
+  {
+   "title": "アステールB",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.966006,
+   "lat": 38.558129,
+   "located_by": "建物名",
+   "osm_cid": "way/1047054488",
+   "osm_name": "アステールB",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "近藤不動産",
+     "company_id": "name:近藤不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「アステール」から推定（近藤不動産・未確認）"
    ]
   },
   {
@@ -519420,6 +521576,28 @@
    ],
    "review_flags": [
     "建物名のブランド「アーベイン」から推定（リブラン・未確認）"
+   ]
+  },
+  {
+   "title": "アリスト",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 141.009266,
+   "lat": 38.309013,
+   "located_by": "建物名",
+   "osm_cid": "way/972810487",
+   "osm_name": "アリスト",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "日本レイト",
+     "company_id": "name:日本レイト",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「アリスト」から推定（日本レイト・未確認）"
    ]
   },
   {
@@ -530001,7 +532179,7 @@
     }
    ],
    "review_flags": [
-    "建物名の頭の「クリーンリバーフィネス」から推定（地図の分譲会社のデータで、名前が「クリーンリバーフィネス」で始まる建物の17/17棟がクリーンリバー・未確認）"
+    "建物名の頭の「クリーンリバーフィネス」から推定（地図の分譲会社のデータで、名前が「クリーンリバーフィネス」で始まる建物の16/16棟がクリーンリバー・未確認）"
    ]
   },
   {
@@ -532909,6 +535087,28 @@
    ]
   },
   {
+   "title": "ディークラディア大通",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 141.360406,
+   "lat": 43.060603,
+   "located_by": "建物名",
+   "osm_cid": "way/211664614",
+   "osm_name": "ディークラディア大通",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "大和ハウス工業",
+     "company_id": "name:大和ハウス工業",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ディークラディア」から推定（大和ハウス工業・未確認）"
+   ]
+  },
+  {
    "title": "住友生命札幌中央ビル",
    "url": "",
    "wikidata_item": null,
@@ -533390,6 +535590,28 @@
    ],
    "review_flags": [
     "建物名のブランド「チサンマンション」から推定（地産・未確認）"
+   ]
+  },
+  {
+   "title": "ファインシティ札幌 URBAN FORWARD",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 141.359157,
+   "lat": 43.034812,
+   "located_by": "建物名",
+   "osm_cid": "way/385253923",
+   "osm_name": "ファインシティ札幌 URBAN FORWARD",
+   "relations": [
+    {
+     "role": "developer",
+     "label": "開発・事業主",
+     "company": "京阪電鉄不動産",
+     "company_id": "name:京阪電鉄不動産",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名のブランド「ファインシティ」から推定（京阪電鉄不動産・未確認）"
    ]
   },
   {
