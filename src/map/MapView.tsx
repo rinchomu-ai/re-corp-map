@@ -28,7 +28,6 @@ import { DEFAULT_RENDER_HEIGHT_M } from "../components/info";
 import { pickFrontmost } from "./frontmost";
 import { replayFS, setFS } from "./featureStateMemo";
 import { loadExtraBuildingsIn, loadMeasuredHeightsIn, measuredHeightOf } from "../domain/plateau";
-import { plannedNotice } from "../domain/planned";
 import { loadTextHeights } from "../domain/textHeights";
 
 const LOCAL_TAPPABLE = tappableExpression({ building: "building", name: "name", height: "height_m", levels: "levels" });
@@ -251,10 +250,16 @@ function extraColor(defaultColor: string, nonTarget: string) {
 }
 const L_PIN_DOT = "hint-pin-dot";
 const L_PIN_LABEL = "hint-pin-label";
-/** 計画中・工事中の建物（半透明の立体＋点線の縁。public/data/planned.json） */
+/** 計画中・工事中の建物（通常の建物と同じ見た目。public/data/planned.json。会社の色は companyColorByCid の "planned/<id>"） */
 const SRC_PLANNED = "planned-buildings";
 const L_PLANNED = "planned-buildings-3d";
-const L_PLANNED_LINE = "planned-buildings-line";
+const plannedCid = (id: unknown) => `planned/${String(id)}`;
+/** 計画中の建物のデータを地図に入れる（会社の色があれば "color" に入れる） */
+function applyPlanned(map: MLMap, fc: { features?: { properties: Record<string, unknown> }[] } | null, colors?: Map<string, string> | null) {
+  if (!fc?.features) return;
+  const features = fc.features.map((f) => ({ ...f, properties: { ...f.properties, color: colors?.get(plannedCid(f.properties.id)) ?? null } }));
+  (map.getSource(SRC_PLANNED) as GeoJSONSource | undefined)?.setData({ ...fc, features } as never);
+}
 const EMPTY_FC = { type: "FeatureCollection", features: [] };
 
 /** 独自データの建物候補に、読み込み済みの PLATEAU の実測の高さ（feature-state "ph"）を入れる */
@@ -281,6 +286,7 @@ export function MapView(p: Props) {
   addFacilityRef.current = addFacility;
   const ref = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
+  const plannedFc = useRef<{ features?: { properties: Record<string, unknown> }[] } | null>(null);
   const readyRef = useRef(false);
   /** 地図の準備完了（feature-state を使う効果を、準備完了後にもう一度走らせるため） */
   const [ready, setReady] = useState(false);
@@ -434,11 +440,10 @@ export function MapView(p: Props) {
       );
       // 計画中・工事中の建物（形を手で入れたもの）。既存の建物と見分けがつくよう半透明＋点線
       map.addSource(SRC_PLANNED, { type: "geojson", data: EMPTY_FC as never });
-      map.addLayer({ id: L_PLANNED, type: "fill-extrusion", source: SRC_PLANNED, paint: { "fill-extrusion-color": "#8fb8e8", "fill-extrusion-height": ["get", "h"], "fill-extrusion-base": 0, "fill-extrusion-opacity": 0.4 } }, firstSymbol);
-      map.addLayer({ id: L_PLANNED_LINE, type: "line", source: SRC_PLANNED, paint: { "line-color": "#1d5fb8", "line-width": 2, "line-dasharray": [2, 2] } });
+      map.addLayer({ id: L_PLANNED, type: "fill-extrusion", source: SRC_PLANNED, paint: { "fill-extrusion-color": ["coalesce", ["get", "color"], latest.current.defaultColor] as never, "fill-extrusion-height": ["get", "h"], "fill-extrusion-base": 0, "fill-extrusion-opacity": 0.92 } }, firstSymbol);
       fetch(`${import.meta.env.BASE_URL}data/planned.json`)
         .then((r) => (r.ok ? r.json() : EMPTY_FC))
-        .then((fc) => { if (mapRef.current === map) (map.getSource(SRC_PLANNED) as GeoJSONSource | undefined)?.setData(fc as never); })
+        .then((fc) => { if (mapRef.current !== map) return; plannedFc.current = fc; applyPlanned(map, fc, latest.current.companyColorByCid); })
         .catch(() => {});
       // 地面の輪郭線（フィルター該当・選択中は太線。色だけに頼らない識別）
       map.addLayer({
@@ -753,10 +758,14 @@ export function MapView(p: Props) {
     };
     map.on("click", (e) => {
       if (map.getLayer(L_PIN_DOT) && map.queryRenderedFeatures(e.point, { layers: [L_PIN_DOT] }).length) return;
-      // 計画中・工事中の建物：「予定」と分かる案内をカードに出す
+      // 計画中・工事中の建物：通常の建物と同じカード（名前は「（予定）」付き）
       if (map.getLayer(L_PLANNED)) {
         const ph = map.queryRenderedFeatures(e.point, { layers: [L_PLANNED] })[0];
-        if (ph) return latest.current.onNotice?.(plannedNotice(ph.properties as never), { lng: e.lngLat.lng, lat: e.lngLat.lat });
+        if (ph) {
+          const pr = ph.properties as Record<string, unknown>;
+          const lv = Number(pr.levels);
+          return latest.current.onNationalSelect?.({ cid: plannedCid(pr.id), name: String(pr.name), height: Number(pr.h) || null, levels: lv > 0 ? lv : null, building: "yes", lng: e.lngLat.lng, lat: e.lngLat.lat });
+        }
       }
       setExtraSelected(null);
       const pt = e.point;
@@ -936,6 +945,7 @@ export function MapView(p: Props) {
     for (const cid of appliedCompany.current.keys()) if (!next.has(cid)) set(cid, null);
     for (const [cid, c] of next) if (appliedCompany.current.get(cid) !== c) set(cid, c);
     appliedCompany.current = new Map(next);
+    applyPlanned(map, plannedFc.current, p.companyColorByCid);
   }, [p.companyColorByCid, p.candidates, ready]);
 
   // 企業情報がある建物（feature-state "info"）。差分だけ更新する
