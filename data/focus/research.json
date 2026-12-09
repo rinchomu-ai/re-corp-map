@@ -64,6 +64,12 @@
      "company": "三菱地所設計",
      "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal36_04.pdf",
      "note": "日本エレベーター協会 Elevator Journal クローズアップ「TOKYO　TORCH　常盤橋タワー」・所在地 東京都千代田区大手町二丁目6番4号・竣工 2021年6月30日・照合：所在地（東京都千代田区大手町二丁目６番）から117m以内で名前が一致"
+    },
+    {
+     "role": "owner",
+     "company": "三菱地所",
+     "source_url": "https://newswitch.jp/image/28089",
+     "note": "未確認（建築主）"
     }
    ],
    "unknown": [],
@@ -3203,8 +3209,10 @@
    "completed_year": 2001
   },
   "way/889456113": {
-   "checked_at": "2026-11-26",
-   "unknown": [],
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "owner"
+   ],
    "name": "The Okura Prestige Tower",
    "relations": [
     {
@@ -4107,6 +4115,12 @@
      "company": "竹中工務店東京一級建築士事務所",
      "source_url": "https://bb-building.net/tokyo/deta/2144.html",
      "note": "設計 久米設計・竹中工務店東京一級建築士事務所。虎ノ門ヒルズ レジデンシャルタワー（2022年・地上54階・地下4階／約220m）bb-building。照合:名前一致・40m"
+    },
+    {
+     "role": "owner",
+     "company": "森ビル",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0188761/",
+     "note": "未確認（分譲会社。現在の所有は住戸ごと）"
     }
    ],
    "completed_year": 2022
@@ -18991,6 +19005,12 @@
      "company": "5番地区市街地再開発組合",
      "source_url": "http://www.tatemonokiroku.com/2018/07/blog-post_12.html",
      "note": "建築主 月島一丁目3、4、5番地区市街地再開発組合。キャピタルゲートプレイス ザ・タワー、キャピタルゲートプレイス ザ・レジデンス（東京都中央区月島1-5-1（タワー棟）、東京都中央区月島1-5-2（レジデンス棟）、竣工2013年08月（レジデンス棟）、2015年08月01日（タワー棟））建物記録。照合:名前部分一致・住所から59m"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0027014/",
+     "note": "未確認（施主。野村不動産と共同。現在の所有は住戸ごと）"
     }
    ],
    "completed_year": 2013
@@ -19096,6 +19116,12 @@
      "company": "三井不動産レジデンシャルサービス",
      "source_url": "http://www.tatemonokiroku.com/2018/03/blog-post_97.html",
      "note": "管理 三井不動産レジデンシャルサービス株式会社。アウルタワー（OWL TOWER）（東京都豊島区東池袋4-90（地番）、東京都豊島区東池袋4-21-1（住所）、竣工2011年（平成23年）1月26日）建物記録。照合:名前一致"
+    },
+    {
+     "role": "owner",
+     "company": "ゴールドクレスト",
+     "source_url": "https://www.livable.co.jp/mansion/library/0000071522/",
+     "note": "未確認（施主・旧分譲。現在の所有は住戸ごと）"
     }
    ],
    "completed_year": 2011
@@ -19225,6 +19251,12 @@
      "company": "西富久地区市街地再開発組合",
      "source_url": "http://www.tatemonokiroku.com/2019/05/blog-post_49.html",
      "note": "建築主 西富久地区市街地再開発組合（新宿区新宿5丁目1番1号 ﾛｰﾔﾙﾏﾝｼｮﾝﾋﾞﾙ101号）。富久クロスコンフォートタワー（〒162-0067 東京都新宿区富久町500番（地番）、東京都新宿区富久町15-1（住所）、竣工2015年05月（入居開始日：2015年9月））建物記録。照合:名前一致"
+    },
+    {
+     "role": "owner",
+     "company": "野村不動産",
+     "source_url": "https://www.nomu.com/english/id/F85C6023/",
+     "note": "未確認（分譲4社の一つ。ほか三井不動産レジデンシャル・積水ハウス・阪急不動産）"
     }
    ],
    "memo": "施工は「富久クロスコンフォートタワー 施工会社」で検索。戸田建設・五洋建設共同体とする掲載が検索結果に出たが、そのページは開けず（404）確認できないため未登録",
@@ -28416,7 +28448,7 @@
    ]
   },
   "way/119563859": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [
     "developer"
    ],
@@ -36121,7 +36153,7 @@
    ]
   },
   "way/956558501": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "パークタワー勝どきサウス",
    "relations": [
@@ -36142,6 +36174,12 @@
      "company": "三井不動産レジデンシャルサービス",
      "source_url": "https://t23m-navi.jp/indexes/d/4210924",
      "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.livable.co.jp/mansion/library/0000810918/",
+     "note": "未確認（分譲会社。鹿島建設と共同。現在の所有は住戸ごと）"
     }
    ]
   },
@@ -37397,7 +37435,7 @@
    "memo": "位置と階数が近い物件「高田マンション」（東京都新宿区中落合２丁目４ー２、5階、管理会社 不明・旧分譲主 不明・施工 原田建設、https://t23m-navi.jp/indexes/d/4203881）と対応する可能性（推定・距離63m）。名前で確認できないため未登録"
   },
   "way/568802787": {
-   "checked_at": "2026-11-12",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "ザ・パークハウス　西新宿タワー60",
    "relations": [
@@ -37418,6 +37456,12 @@
      "company": "三菱地所コミュニティ",
      "source_url": "https://t23m-navi.jp/indexes/d/3520096",
      "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "owner",
+     "company": "西新宿五丁目中央北地区市街地再開発組合",
+     "source_url": "https://nikkenren.com/kenchiku/sb/pdf/511/21-016.pdf",
+     "note": "未確認（発注者。分譲は三菱地所レジデンス・相鉄不動産・丸紅）"
     }
    ]
   },
@@ -44813,6 +44857,12 @@
      "company": "住友生命保険",
      "source_url": "http://www.tatemonokiroku.com/2017/10/blog-post_25.html",
      "note": "建築主 住友生命保険・住友不動産株式会社。新宿住友ビルディング、住友三角ビル（愛称）（東京都新宿区西新宿2-6-1、竣工1974年3月6日）建物記録。照合:名前部分一致・住所から81m"
+    },
+    {
+     "role": "owner",
+     "company": "住友不動産",
+     "source_url": "https://ja.wikid.org/%E6%96%B0%E5%AE%BF%E4%BD%8F%E5%8F%8B%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "未確認（デベロッパーは住友生命・住友不動産、管理運営は住友不動産）"
     }
    ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 大成建設の実績「新宿住友ビル［リ・イノベーション工事］」（https://www.taisei.co.jp/works/32103.html）。施工:大成建設 発注:住友不動産(基本構想・総合監修)。",
@@ -45868,6 +45918,12 @@
      "company": "麻布台地区市街地再開発組合",
      "source_url": "https://bb-building.net/tokyo/deta/2064.html",
      "note": "建築主 虎ノ門・麻布台地区市街地再開発組合。麻布台ヒルズ 森JPタワー（2023年・地上64階・地下5階／約330m）bb-building。照合:名前一致・29m"
+    },
+    {
+     "role": "owner",
+     "company": "森ビル",
+     "source_url": "https://www.kenken.go.jp/shouco2/pdf/ppt/R1-1/01kanryou.pdf",
+     "note": "未確認（再開発組合の事業。完了報告は森ビル名義）"
     }
    ],
    "memo": "[ゼネコン実績・所在地と階数だけ一致で未確定] 安藤大理石の工事経歴（第三者）の実績「東京本社」（https://ando-m-t.co.jp/works-history/works-history-13000/）の所在地の70m以内にある、階数の合う建物。施工: 発注:乃村工藝社。",
@@ -48544,7 +48600,7 @@
    ]
   },
   "way/436096964": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "東京ポートシティー竹芝オフィスタワー",
    "relations": [
@@ -48601,6 +48657,12 @@
      "company": "鹿島・久米設計工事監理業務共同企業体",
      "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal33_01.pdf",
      "note": "未確認（所在地（東京都港区海岸一丁目７番）から84m以内で名前が一致・同じ施設名の複数棟すべてに付けた・名前の一致が部分的、または所在地が町名まで）・日本エレベーター協会 Elevator Journal クローズアップ「東京ポートシティ竹芝」・所在地 東京都港区海岸一丁目7番1号・竣工 2020年5月29日"
+    },
+    {
+     "role": "owner",
+     "company": "アルベログランデ",
+     "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal33_01.pdf",
+     "note": "未確認（建築主。東急不動産と鹿島建設の事業会社。現在の所有は不明）"
     }
    ]
   },
@@ -116836,6 +116898,18 @@
      "company": "スキッドモア・オーウイングス・アンド・メリル",
      "source_url": "https://bb-building.net/tokyo/deta/1317.html",
      "note": "設計 日建設計・鹿島建設、スキッドモア・オーウイングス・アンド・メリル（SOM）。Otemachi One タワー（2020年・地上40階・地下5階／200.0m）bb-building。照合:名前一致・74m"
+    },
+    {
+     "role": "owner",
+     "company": "三井物産",
+     "source_url": "https://nikkenren.com/publication/ACe/ce/ace2503/pdf/P30-31_202503.pdf",
+     "note": "未確認（建築主。三井不動産との共同）"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://nikkenren.com/publication/ACe/ce/ace2503/pdf/P30-31_202503.pdf",
+     "note": "未確認（建築主。三井物産との共同）"
     }
    ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 鹿島建設の実績「Otemachi One」（https://www.kajima.co.jp/project/detail/202002oo.html）。施工:鹿島建設 発注:三井物産・三井不動産。",
@@ -119232,6 +119306,12 @@
      "company": "日本テレビ放送網",
      "source_url": "http://www.tatemonokiroku.com/2015/11/blog-post_18.html",
      "note": "建築主 日本テレビ放送網。日本テレビタワー（計画名：日本テレビ放送網株式会社新社屋建設工事）（東京都港区東新橋1-6-1、竣工2003年04月30日（平成15年））建物記録。照合:名前一致"
+    },
+    {
+     "role": "owner",
+     "company": "日本テレビホールディングス",
+     "source_url": "https://en.wikipedia.org/wiki/Nittele_Tower",
+     "note": "未確認（資料により日本テレビ放送網とも）"
     }
    ],
    "completed_year": 2003
