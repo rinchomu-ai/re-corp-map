@@ -1,0 +1,37 @@
+{
+"way/754309187":{"name":"パークシティ武蔵小山 ザ タワー","relations":[
+{"role":"owner","company":"三井不動産レジデンシャル","source_url":"https://www.livable.co.jp/mansion/library/000000807784/","note":"未確認（分譲会社。旭化成不動産レジデンスと共同。現在の所有は住戸ごと）"},
+{"role":"owner","company":"旭化成不動産レジデンス","source_url":"https://www.livable.co.jp/mansion/library/000000807784/","note":"未確認（分譲会社）"},
+{"role":"general_contractor","company":"鹿島建設","source_url":"https://www.livable.co.jp/mansion/library/000000807784/","note":"未確認"}]},
+"way/979980274":{"name":"シティタワー武蔵小山・タワー棟","relations":[
+{"role":"owner","company":"武蔵小山駅前通り地区市街地再開発組合","source_url":"https://www.decn.co.jp/inc/jigyo_data/20210726%E3%82%B7%E3%83%86%E3%82%A3%E3%83%BC%E3%82%BF%E3%83%AF%E3%83%BC%E6%AD%A6%E8%94%B5%E5%B0%8F%E5%B1%B1.pdf","note":"未確認（建築主）"},
+{"role":"owner","company":"住友不動産","source_url":"https://www.nomu.com/mansion/id/FB4C7007/","note":"未確認（分譲会社）"},
+{"role":"general_contractor","company":"五洋建設","source_url":"https://www.decn.co.jp/inc/jigyo_data/20210726%E3%82%B7%E3%83%86%E3%82%A3%E3%83%BC%E3%82%BF%E3%83%AF%E3%83%BC%E6%AD%A6%E8%94%B5%E5%B0%8F%E5%B1%B1.pdf","note":"未確認"}]},
+"way/116596175":{"name":"京王プラザホテル","relations":[
+{"role":"owner","company":"京王電鉄","source_url":"https://the-shashi.com/tse/9008/decisions/keio-plaza-hotel-1968/","note":"未確認（1968年の事業主体。運営は京王プラザホテル）"}]},
+"way/740991257":{"name":"パークコート渋谷ザ・タワー","relations":[
+{"role":"owner","company":"三井不動産レジデンシャル","source_url":"https://www.livable.co.jp/mansion/library/000000809197/overview/","note":"未確認（施主。定期借地権マンション）"},
+{"role":"general_contractor","company":"東急建設","source_url":"https://www.livable.co.jp/mansion/library/000000809197/overview/","note":"未確認"}]},
+"relation/2102189":{"name":"品川Vタワー","relations":[
+{"role":"owner","company":"三菱商事","source_url":"https://www.livable.co.jp/mansion/library/000000045893/overview/","note":"未確認（施主。東京建物と共同）"},
+{"role":"owner","company":"東京建物","source_url":"https://www.livable.co.jp/mansion/library/000000045893/overview/","note":"未確認（施主）"},
+{"role":"general_contractor","company":"大林組","source_url":"https://www.obayashi.co.jp/chronicle/works/37110.html","note":"未確認"}]},
+"way/382838698":{"name":"パークシティ大崎ザタワー","relations":[
+{"role":"owner","company":"三井不動産レジデンシャル","source_url":"https://www.livable.co.jp/mansion/library/000000073774/","note":"未確認（分譲会社の中心。他に日本土地建物販売など）"},
+{"role":"general_contractor","company":"西松建設","source_url":"https://www.rehouse.co.jp/buy/mansion/bkdetail/FXIBGA0A/","note":"未確認（大成建設とする情報もあり）"}]},
+"way/449621789":{"name":"日本橋室町三井タワー [COREDO室町テラス]","relations":[
+{"role":"owner","company":"三井不動産","source_url":"https://www.watch.impress.co.jp/docs/news/1177088.html","note":"未確認（日本橋室町三丁目地区市街地再開発組合と建設）"},
+{"role":"general_contractor","company":"鹿島建設","source_url":"https://nikkenren.com/kenchiku/sb/pdf/572/05-061.pdf","note":"未確認（鹿島・清水・佐藤工業の特定業務代行JV）"},
+{"role":"general_contractor","company":"清水建設","source_url":"https://nikkenren.com/kenchiku/sb/pdf/572/05-061.pdf","note":"未確認（同JV）"},
+{"role":"designer","company":"日本設計","source_url":"https://www.watch.impress.co.jp/docs/news/1177088.html","note":"基本設計"}]},
+"way/187653009":{"name":"ThinkPark","relations":[
+{"role":"owner","company":"世界貿易センタービルディング","source_url":"https://ja.wikid.org/ThinkPark","note":"未確認（デベロッパー。明電舎と共同）"},
+{"role":"owner","company":"明電舎","source_url":"https://ja.wikid.org/ThinkPark","note":"未確認（デベロッパー。工場跡地）"},
+{"role":"general_contractor","company":"鹿島建設","source_url":"https://ja.wikid.org/ThinkPark","note":"未確認（鹿島・大林組・三井住友建設・鴻池組・熊谷組のJV）"},
+{"role":"designer","company":"日建設計","source_url":"https://en.wikipedia.org/wiki/ThinkPark_Tower","note":""}]},
+"way/155509991":{"name":"ワールドシティタワーズブリーズタワー","relations":[
+{"role":"owner","company":"住友不動産","source_url":"https://www.livable.co.jp/mansion/library/000000090441/","note":"未確認（施主・分譲。現在の所有は住戸ごと）"},
+{"role":"general_contractor","company":"清水建設","source_url":"https://www.livable.co.jp/mansion/library/000000090441/","note":"未確認（西武建設ほかとの共同）"}]},
+"way/173022741":{"name":"トウキョウタイムズタワー","relations":[
+{"role":"developer","company":"鹿島建設","source_url":"https://www.skyscrapercenter.com/building/tokyo-times-tower/32764","note":"未確認（Skyscraper Center のデベロッパー欄）"}]}
+}

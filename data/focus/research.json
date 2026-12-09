@@ -2435,7 +2435,7 @@
    "completed_year": 2016
   },
   "way/449621789": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "日本橋室町三井タワー",
    "relations": [
@@ -2480,6 +2480,12 @@
      "company": "KAJIMA DESIGN",
      "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal27_04.pdf",
      "note": "日本エレベーター協会 Elevator Journal クローズアップ「日本橋室町三井タワー」・所在地 東京都中央区日本橋室町三丁目2番1号・竣工 2019年3月28日・照合：所在地（東京都中央区日本橋室町三丁目２番１号）から96m以内で名前が一致"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産",
+     "source_url": "https://www.watch.impress.co.jp/docs/news/1177088.html",
+     "note": "未確認（日本橋室町三丁目地区市街地再開発組合と建設）"
     }
    ]
   },
@@ -3454,7 +3460,7 @@
    "completed_year": 2018
   },
   "way/740991257": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "パークコート渋谷ザ・タワー",
    "relations": [
@@ -3481,6 +3487,12 @@
      "company": "日本設計",
      "source_url": "https://www.tokyu-cnst.co.jp/works/post_34.html",
      "note": "設計／パークコート渋谷 ザ タワー／竣工2020年／新築（ページに工事種別の明記なし）／設計:日本設計"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000809197/overview/",
+     "note": "未確認（施主。定期借地権マンション）"
     }
    ]
   },
@@ -6145,9 +6157,7 @@
   },
   "relation/2102189": {
    "checked_at": "2026-12-09",
-   "unknown": [
-    "owner"
-   ],
+   "unknown": [],
    "name": "品川Vタワー",
    "relations": [
     {
@@ -6215,6 +6225,18 @@
      "company": "不動建設",
      "source_url": "http://www.tatemonokiroku.com/2016/10/blog-post_5.html",
      "note": "施工者 大林組・大日本土木・不動建設。品川Ｖタワー（東京都港区港南2-16-7、竣工2003年（平成15年）5月）建物記録。照合:名前一致"
+    },
+    {
+     "role": "owner",
+     "company": "三菱商事",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000045893/overview/",
+     "note": "未確認（施主。東京建物と共同）"
+    },
+    {
+     "role": "owner",
+     "company": "東京建物",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000045893/overview/",
+     "note": "未確認（施主）"
     }
    ],
    "completed_year": 2003
@@ -11599,7 +11621,7 @@
    ]
   },
   "way/382838698": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "パークシティ大崎 ザ タワー",
    "relations": [
@@ -11608,6 +11630,12 @@
      "company": "西松建設",
      "source_url": "https://www.mitsui-chintai.co.jp/resident/original/parkcity_osaki/tower/outline.html",
      "note": "設計 日本設計。北品川五丁目第1地区再開発"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000073774/",
+     "note": "未確認（分譲会社の中心。他に日本土地建物販売など）"
     }
    ]
   },
@@ -24492,7 +24520,7 @@
    "completed_year": 2007
   },
   "way/754309187": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "パークシティ武蔵小山 ザ タワー",
    "relations": [
@@ -24519,12 +24547,24 @@
      "company": "武蔵小山パルム駅前地区市街地再開発組合",
      "source_url": "https://www.kajima.co.jp/project/detail/202001pcmk.html",
      "note": "未確認・名前の一部一致／建築主（発注者）／パークシティ武蔵小山／竣工2020年1月／新築（ページに工事種別の明記なし）／設計:基本設計・実施設計：日本設計 構造設計協力：鹿島"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000807784/",
+     "note": "未確認（分譲会社。旭化成不動産レジデンスと共同。現在の所有は住戸ごと）"
+    },
+    {
+     "role": "owner",
+     "company": "旭化成不動産レジデンス",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000807784/",
+     "note": "未確認（分譲会社）"
     }
    ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 鹿島建設の実績「パークシティ武蔵小山」（https://www.kajima.co.jp/project/detail/202001pcmk.html）。施工:鹿島建設 発注:武蔵小山パルム駅前地区市街地再開発組合。"
   },
   "way/979980274": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "シティタワー武蔵小山・タワー棟",
    "relations": [
@@ -24533,6 +24573,18 @@
      "company": "五洋建設",
      "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0188564",
      "note": "2021年4月築・地上41階"
+    },
+    {
+     "role": "owner",
+     "company": "武蔵小山駅前通り地区市街地再開発組合",
+     "source_url": "https://www.decn.co.jp/inc/jigyo_data/20210726%E3%82%B7%E3%83%86%E3%82%A3%E3%83%BC%E3%82%BF%E3%83%AF%E3%83%BC%E6%AD%A6%E8%94%B5%E5%B0%8F%E5%B1%B1.pdf",
+     "note": "未確認（建築主）"
+    },
+    {
+     "role": "owner",
+     "company": "住友不動産",
+     "source_url": "https://www.nomu.com/mansion/id/FB4C7007/",
+     "note": "未確認（分譲会社）"
     }
    ]
   },
@@ -26031,6 +26083,18 @@
      "company": "熊谷建設",
      "source_url": "http://www.tatemonokiroku.com/2017/05/think-park-tower.html",
      "note": "施工者 鹿島・大林・三井住友・鴻池・熊谷建設共同企業体。Think Park Tower（シンクパークタワー）（東京都品川区大崎2-276-1他（地番）、東京都品川区大崎2-1-1（住所）、竣工2007年8月23日）建物記録。照合:名前部分一致・住所から95m"
+    },
+    {
+     "role": "owner",
+     "company": "世界貿易センタービルディング",
+     "source_url": "https://ja.wikid.org/ThinkPark",
+     "note": "未確認（デベロッパー。明電舎と共同）"
+    },
+    {
+     "role": "owner",
+     "company": "明電舎",
+     "source_url": "https://ja.wikid.org/ThinkPark",
+     "note": "未確認（デベロッパー。工場跡地）"
     }
    ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 鹿島建設の実績「ThinkPark Tower」（https://www.kajima.co.jp/project/detail/200708thi.html）。施工:鹿島建設 発注:明電舎・世界貿易センタービルディング。",
@@ -26590,7 +26654,7 @@
    ]
   },
   "way/155509991": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "ワールドシティタワーズブリーズタワー",
    "relations": [
@@ -26605,6 +26669,12 @@
      "company": "住友不動産",
      "source_url": "https://t23m-navi.jp/indexes/d/1942",
      "note": "分譲時会社"
+    },
+    {
+     "role": "owner",
+     "company": "住友不動産",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000090441/",
+     "note": "未確認（施主・分譲。現在の所有は住戸ごと）"
     }
    ]
   },
@@ -45220,7 +45290,7 @@
    "memo": "1978年竣工時の施工会社は確認できず。2015〜2016年の長周期地震動対策工事は竹中工務店が設計・施工（野村不動産・野村不動産オフィスファンド投資法人・竹中工務店の共同発表 https://www.takenaka.co.jp/news/2015/02/02/20150219.pdf）"
   },
   "way/116596175": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-09",
    "unknown": [
     "general_contractor"
    ],
@@ -45243,6 +45313,12 @@
      "company": "日建設計",
      "source_url": "https://www.n-elekyo.or.jp/about/elevatorjournal/pdf/Journal20_03.pdf",
      "note": "日本エレベーター協会 Elevator Journal クローズアップ「京王プラザホテル（南館）」・所在地 東京都新宿区西新宿二丁目2-1・竣工 1980年9月・照合：所在地（東京都新宿区西新宿二丁目２番）から71m以内で名前が一致"
+    },
+    {
+     "role": "owner",
+     "company": "京王電鉄",
+     "source_url": "https://the-shashi.com/tse/9008/decisions/keio-plaza-hotel-1968/",
+     "note": "未確認（1968年の事業主体。運営は京王プラザホテル）"
     }
    ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 鹿島建設の実績「京王プラザホテル リニューアル」（https://www.kajima.co.jp/project/detail/kd056.html）。施工:鹿島建設。"
