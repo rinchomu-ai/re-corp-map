@@ -3,7 +3,7 @@
  *   npx tsx scripts/focus/bb-cities-match.ts   → data/focus/pending/bb-cities.json
  * 名前が近い建物（点から約90m以内）→ 確認扱い。名前がなければ、点を含む名前のない建物で階数が±1 → 「未確認（位置だけで対応）」。
  */
-import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { TileLocator, nameSimilarity } from "../lib/locate";
 const ROOT = join(import.meta.dirname, "..", "..");
