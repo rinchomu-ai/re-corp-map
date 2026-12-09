@@ -1,0 +1,384 @@
+{
+ "way/160012372": {
+  "name": "ナビューレ横浜タワーレジデンス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000059151/",
+    "note": "複数の不動産サイトが一致"
+   },
+   {
+    "role": "developer",
+    "company": "三菱地所",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/yokohama/yokohama150a3.htm",
+    "note": "売主"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ },
+ "way/265410973": {
+  "name": "パークシティ武蔵小杉 ザ グランドウイングタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://www.takenaka.co.jp/majorworks/23004352014.html"
+   },
+   {
+    "role": "designer",
+    "company": "日本設計",
+    "source_url": "https://www.takenaka.co.jp/majorworks/23004352014.html",
+    "note": "竹中工務店と共同"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://www.takenaka.co.jp/majorworks/23004352014.html",
+    "note": "日本設計と共同"
+   },
+   {
+    "role": "developer",
+    "company": "三井不動産レジデンシャル",
+    "source_url": "https://www.takenaka.co.jp/majorworks/23004352014.html",
+    "note": "建築主は武蔵小杉駅南口地区東街区市街地再開発組合、分譲は三井不動産レジデンシャル・三井都市開発"
+   },
+   {
+    "role": "developer",
+    "company": "三井都市開発",
+    "source_url": "https://www.takenaka.co.jp/majorworks/23004352014.html",
+    "note": "同上"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/129620284": {
+  "name": "ミューザ川崎シンフォニーホール",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.j-fab.co.jp/works/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B6%E5%B7%9D%E5%B4%8E/",
+    "note": "清水・大成・安藤建設JV（建設時）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://www.j-fab.co.jp/works/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B6%E5%B7%9D%E5%B4%8E/",
+    "note": "同JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "安藤建設",
+    "source_url": "https://www.j-fab.co.jp/works/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B6%E5%B7%9D%E5%B4%8E/",
+    "note": "同JV"
+   },
+   {
+    "role": "developer",
+    "company": "都市再生機構",
+    "source_url": "https://www.j-fab.co.jp/works/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B6%E5%B7%9D%E5%B4%8E/",
+    "note": "発注者（建設時）。建築主を川崎市とする資料もあり"
+   },
+   {
+    "role": "owner",
+    "company": "川崎市",
+    "source_url": "https://www.city.kawasaki.jp/250/cmsfiles/contents/0000001/1388/torikumi.pdf",
+    "note": "ホールの所有・改修発注"
+   }
+  ],
+  "unknown": [
+   "designer"
+  ]
+ },
+ "relation/2427416": {
+  "name": "ライオンズマンションコスタ・タワー浦和",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%B9%E3%82%BF%E3%83%BB%E3%82%BF%E3%83%AF%E3%83%BC%E6%B5%A6%E5%92%8C"
+   },
+   {
+    "role": "designer",
+    "company": "日本設計",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%B9%E3%82%BF%E3%83%BB%E3%82%BF%E3%83%AF%E3%83%BC%E6%B5%A6%E5%92%8C"
+   },
+   {
+    "role": "developer",
+    "company": "大京",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%B9%E3%82%BF%E3%83%BB%E3%82%BF%E3%83%AF%E3%83%BC%E6%B5%A6%E5%92%8C",
+    "note": "浦和駅西口南第四地区再開発組合と"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/1300659717": {
+  "name": "大宮スカイ＆スクエア ザ・タワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "前田建設工業",
+    "source_url": "https://skyskysky.net/construction/202122.html"
+   },
+   {
+    "role": "designer",
+    "company": "松田平田設計",
+    "source_url": "https://skyskysky.net/construction/202122.html"
+   },
+   {
+    "role": "developer",
+    "company": "大宮駅西口第3-B地区市街地再開発組合",
+    "source_url": "https://skyskysky.net/construction/202122.html",
+    "note": "建築主"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/149546718": {
+  "name": "ひろしまガーデンガーデン ノースタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://skyskysky.net/building-japan/34hiroshima/01/010.html"
+   },
+   {
+    "role": "designer",
+    "company": "アール・アイ・エー",
+    "source_url": "https://skyskysky.net/building-japan/34hiroshima/01/010.html"
+   },
+   {
+    "role": "developer",
+    "company": "トータテ東千田特定目的会社",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/hirosima/hi-100garden.htm",
+    "note": "建築主"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/1391274907": {
+  "name": "ライブタワー武蔵浦和",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%83%96%E3%82%BF%E3%83%AF%E3%83%BC%E6%AD%A6%E8%94%B5%E6%B5%A6%E5%92%8C",
+    "note": "清水・佐藤・東亜建設JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "佐藤建設",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%83%96%E3%82%BF%E3%83%AF%E3%83%BC%E6%AD%A6%E8%94%B5%E6%B5%A6%E5%92%8C",
+    "note": "同JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "東亜建設工業",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%83%96%E3%82%BF%E3%83%AF%E3%83%BC%E6%AD%A6%E8%94%B5%E6%B5%A6%E5%92%8C",
+    "note": "同JV"
+   }
+  ],
+  "unknown": [
+   "developer",
+   "owner",
+   "designer"
+  ]
+ },
+ "way/913804932": {
+  "name": "ブルーハーバータワーみなとみらい",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://skyskysky.net/construction/201739.html"
+   },
+   {
+    "role": "designer",
+    "company": "久米設計",
+    "source_url": "https://skyskysky.net/construction/201739.html"
+   },
+   {
+    "role": "developer",
+    "company": "岡田ビル",
+    "source_url": "https://skyskysky.net/construction/201739.html",
+    "note": "建築主"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/249663927": {
+  "name": "エイペックスタワー浦和（西館）",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "「エイペックスタワー西館 さいたま新都心 施工」で検索1回、施工の記載なし（2026-12-10）"
+ },
+ "way/47574838": {
+  "name": "横浜マリンタワー",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://www.city.yokohama.lg.jp/business/bunyabetsu/kenchiku/kokyokenchiku/picture/picture/r03/yokohamamarinetower.html",
+    "note": "改修の設計監理"
+   },
+   {
+    "role": "general_contractor",
+    "company": "渡辺組",
+    "source_url": "https://www.city.yokohama.lg.jp/business/bunyabetsu/kenchiku/kokyokenchiku/picture/picture/r03/yokohamamarinetower.html",
+    "note": "2019〜2022年の大規模改修の建築工事。建設時（1961年）は清水建設設計部・施工は清水建設と石川島播磨重工業"
+   }
+  ],
+  "unknown": [
+   "developer",
+   "owner"
+  ]
+ },
+ "relation/12386941": {
+  "name": "村田製作所みなとみらいイノベーションセンター",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://skyskysky.net/construction/202012.html",
+    "note": "設計・施工"
+   },
+   {
+    "role": "designer",
+    "company": "戸田建設",
+    "source_url": "https://skyskysky.net/construction/202012.html"
+   }
+  ],
+  "unknown": [
+   "developer"
+  ]
+ },
+ "way/902252722": {
+  "name": "村田製作所みなとみらいイノベーションセンター",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://skyskysky.net/construction/202012.html",
+    "note": "設計・施工"
+   },
+   {
+    "role": "designer",
+    "company": "戸田建設",
+    "source_url": "https://skyskysky.net/construction/202012.html"
+   }
+  ],
+  "unknown": [
+   "developer"
+  ]
+ },
+ "way/912793676": {
+  "name": "村田製作所みなとみらいイノベーションセンター",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://skyskysky.net/construction/202012.html",
+    "note": "設計・施工"
+   },
+   {
+    "role": "designer",
+    "company": "戸田建設",
+    "source_url": "https://skyskysky.net/construction/202012.html"
+   }
+  ],
+  "unknown": [
+   "developer"
+  ]
+ },
+ "way/212363637": {
+  "name": "ヨコハマ・シーナリータワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "前田建設工業",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000080305/",
+    "note": "前田・東洋・西武・山岸・千代田JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "東洋建設",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000080305/",
+    "note": "同JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "西武建設",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000080305/",
+    "note": "同JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "山岸建設",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000080305/",
+    "note": "同JV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "千代田建設",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000080305/",
+    "note": "同JV"
+   },
+   {
+    "role": "designer",
+    "company": "東急建設",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000080305/"
+   },
+   {
+    "role": "developer",
+    "company": "横浜市住宅供給公社",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000080305/",
+    "note": "分譲・施主"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/1378463170": {
+  "name": "プラウドタワー武蔵浦和マークス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%A9%E3%82%A6%E3%83%89%E3%82%BF%E3%83%AF%E3%83%BC%E6%AD%A6%E8%94%B5%E6%B5%A6%E5%92%8C%E3%83%9E%E3%83%BC%E3%82%AF%E3%82%B9",
+    "note": "建物名が近い同一物件と推定（確度中）"
+   },
+   {
+    "role": "designer",
+    "company": "戸田建設",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%A9%E3%82%A6%E3%83%89%E3%82%BF%E3%83%AF%E3%83%BC%E6%AD%A6%E8%94%B5%E6%B5%A6%E5%92%8C%E3%83%9E%E3%83%BC%E3%82%AF%E3%82%B9",
+    "note": "同上"
+   },
+   {
+    "role": "developer",
+    "company": "野村不動産",
+    "source_url": "https://www.kurasumai.jp/search/rslt/detail.php?bunjo_number=pxm0000981",
+    "note": "同上"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ }
+}
