@@ -1,0 +1,410 @@
+{
+ "way/94188457": {
+  "name": "中之島フェスティバルタワーウエスト",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://www.nikkenren.com/about/shibiru/c_33/19_20.pdf",
+    "note": "施工者（日本建築学会関西支部資料）・未確認"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/22132/p13-14.pdf",
+    "note": "大阪府資料の設計者"
+   },
+   {
+    "role": "developer",
+    "company": "朝日新聞社",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/22132/p13-14.pdf",
+    "note": "建築主（朝日新聞社・竹中工務店）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/179071315": {
+  "name": "関電ビルディング",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://www.nikkenren.com/kenchiku/sb/pdf/836/03-088.pdf",
+    "note": "空調学会十年賞の計画・設計者から推定・未確認"
+   }
+  ],
+  "unknown": [
+   "general_contractor"
+  ]
+ },
+ "way/1147394015": {
+  "name": "GRAND GREEN OSAKA THE NORTH RESIDENCE",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "うめきた2期共同企業体",
+    "source_url": "https://www.nomu.com/mansion/library/id/P0043442/",
+    "note": "物件情報の施工会社欄・構成員は竹中工務店・大林組との記載あり・未確認"
+   }
+  ],
+  "unknown": []
+ },
+ "way/248018591": {
+  "name": "大阪福島タワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "五洋建設",
+    "source_url": "https://www.mec-h.com/selection/detail/B03300",
+    "note": "分譲時データの施工会社欄"
+   }
+  ],
+  "unknown": []
+ },
+ "way/164671597": {
+  "name": "OBP キャッスル タワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://ja.wikid.org/OBP%E3%82%AD%E3%83%A3%E3%83%83%E3%82%B9%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC",
+    "note": "JV（竹中工務店・鹿島建設・熊谷組・住友建設）。ウィキ系サイトの記載・未確認"
+   },
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://ja.wikid.org/OBP%E3%82%AD%E3%83%A3%E3%83%83%E3%82%B9%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC",
+    "note": "JV構成員・未確認"
+   },
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://ja.wikid.org/OBP%E3%82%AD%E3%83%A3%E3%83%83%E3%82%B9%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC",
+    "note": "JV構成員・未確認"
+   },
+   {
+    "role": "general_contractor",
+    "company": "住友建設",
+    "source_url": "https://ja.wikid.org/OBP%E3%82%AD%E3%83%A3%E3%83%83%E3%82%B9%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC",
+    "note": "JV構成員（現・三井住友建設）・未確認"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://ja.wikid.org/OBP%E3%82%AD%E3%83%A3%E3%83%83%E3%82%B9%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC",
+    "note": "未確認"
+   }
+  ],
+  "unknown": []
+ },
+ "way/249541037": {
+  "name": "シティタワー神戸三宮",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://www.e-mansion.co.jp/bbs/thread/32349/",
+    "note": "掲示板の書き込み（販売前）・未確認"
+   },
+   {
+    "role": "developer",
+    "company": "住友不動産",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0127787",
+    "note": "売主"
+   }
+  ],
+  "unknown": []
+ },
+ "way/176306975": {
+  "name": "ツイン21 パナソニックタワー",
+  "relations": [],
+  "unknown": [
+   "general_contractor"
+  ],
+  "memo": "「ツイン21 パナソニックタワー 施工会社」で検索1回・公開資料に出ず"
+ },
+ "relation/3389505": {
+  "name": "梅田スカイビル",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "原広司＋アトリエ・ファイ建築研究所",
+    "source_url": "https://www.city.osaka.lg.jp/toshiseibi/cmsfiles/contents/0000266/266754/Umeda_Sky_Building.pdf",
+    "note": "大阪市資料の設計者"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1146510724": {
+  "name": "JPタワー大阪",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/96901/05jp_presen.pdf",
+    "note": "大阪府資料の設計者"
+   }
+  ],
+  "unknown": []
+ },
+ "way/502411898": {
+  "name": "大阪梅田ツインタワーズ・サウス",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "日本設計",
+    "source_url": "https://www.kenken.go.jp/shouco2/pdf/summary/27-02/27-2-1.pdf",
+    "note": "設計者（日本設計・竹中工務店・UDS）"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://www.kenken.go.jp/shouco2/pdf/summary/27-02/27-2-1.pdf",
+    "note": "設計者に併記"
+   }
+  ],
+  "unknown": []
+ },
+ "way/194051674": {
+  "name": "ザ・タワー大阪",
+  "relations": [
+   {
+    "role": "owner",
+    "company": "三菱地所",
+    "source_url": "https://www.mec-h.com/selection/detail/M00643",
+    "note": "分譲会社5社の1社（分譲時）・未確認"
+   },
+   {
+    "role": "owner",
+    "company": "オリックス・リアルエステート",
+    "source_url": "https://www.mec-h.com/selection/detail/M00643",
+    "note": "分譲会社・未確認"
+   },
+   {
+    "role": "owner",
+    "company": "住友商事",
+    "source_url": "https://www.mec-h.com/selection/detail/M00643",
+    "note": "分譲会社・未確認"
+   },
+   {
+    "role": "owner",
+    "company": "関電不動産",
+    "source_url": "https://www.mec-h.com/selection/detail/M00643",
+    "note": "分譲会社・未確認"
+   },
+   {
+    "role": "owner",
+    "company": "京阪電鉄不動産",
+    "source_url": "https://www.mec-h.com/selection/detail/M00643",
+    "note": "分譲会社・未確認"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1137814182": {
+  "name": "ザ・梅田タワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://www.nomu.com/mansion/library/id/P0004959/",
+    "note": "物件情報の施工会社欄"
+   },
+   {
+    "role": "developer",
+    "company": "丸紅",
+    "source_url": "https://www.nomu.com/mansion/library/id/P0004959/",
+    "note": "売主（分譲時）"
+   },
+   {
+    "role": "developer",
+    "company": "東京建物",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000219409/",
+    "note": "売主（分譲時）・未確認"
+   }
+  ],
+  "unknown": []
+ },
+ "way/162157312": {
+  "name": "ザ・梅田タワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://www.nomu.com/mansion/library/id/P0004959/",
+    "note": "物件情報の施工会社欄"
+   },
+   {
+    "role": "developer",
+    "company": "丸紅",
+    "source_url": "https://www.nomu.com/mansion/library/id/P0004959/",
+    "note": "売主（分譲時）"
+   },
+   {
+    "role": "developer",
+    "company": "東京建物",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000219409/",
+    "note": "売主（分譲時）・未確認"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1270372195": {
+  "name": "大阪堂島浜タワー",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "三菱地所",
+    "source_url": "https://www.watch.impress.co.jp/docs/news/1586219.html",
+    "note": "大阪三菱ビル建替の開発4社の1社"
+   },
+   {
+    "role": "developer",
+    "company": "三菱商事都市開発",
+    "source_url": "https://www.watch.impress.co.jp/docs/news/1586219.html",
+    "note": "開発4社の1社"
+   },
+   {
+    "role": "developer",
+    "company": "積水ハウス",
+    "source_url": "https://www.watch.impress.co.jp/docs/news/1586219.html",
+    "note": "開発4社の1社"
+   },
+   {
+    "role": "developer",
+    "company": "三菱HCキャピタル",
+    "source_url": "https://www.watch.impress.co.jp/docs/news/1586219.html",
+    "note": "開発4社の1社"
+   }
+  ],
+  "unknown": [
+   "general_contractor"
+  ]
+ },
+ "way/42031364": {
+  "name": "大阪東京海上日動ビル",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "designer"
+  ],
+  "memo": "「大阪東京海上日動ビル 施工会社 設計」で検索・公開資料に出ず"
+ },
+ "way/773687428": {
+  "name": "プラウドタワー明石",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://www.nomu.com/mansion/library/id/P0033267/",
+    "note": "物件情報の施工会社欄"
+   },
+   {
+    "role": "developer",
+    "company": "野村不動産",
+    "source_url": "https://www.nomu.com/mansion/library/id/P0033267/",
+    "note": "プラウドの売主"
+   }
+  ],
+  "unknown": []
+ },
+ "way/224656053": {
+  "name": "アルグラッドザ・タワー心斎橋",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "「施工会社 売主」で検索・賃貸サイトのみで出ず"
+ },
+ "way/233086725": {
+  "name": "クラッシイタワー淀屋橋",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://www.mec-h.com/mt-selection/detail/M00907",
+    "note": "施工会社欄"
+   },
+   {
+    "role": "developer",
+    "company": "住友商事",
+    "source_url": "https://www.mec-h.com/mt-selection/detail/M00907",
+    "note": "分譲会社（分譲時）"
+   },
+   {
+    "role": "developer",
+    "company": "三菱地所レジデンス",
+    "source_url": "https://www.mec-h.com/mt-selection/detail/M00907",
+    "note": "分譲会社（分譲時）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/279300089": {
+  "name": "上本町ヒルズマーク",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000230047/",
+    "note": "施工"
+   },
+   {
+    "role": "developer",
+    "company": "関電不動産",
+    "source_url": "https://smtrc.jp/detail/printPage?propertyId=940596",
+    "note": "分譲会社"
+   },
+   {
+    "role": "developer",
+    "company": "野村不動産",
+    "source_url": "https://smtrc.jp/detail/printPage?propertyId=940596",
+    "note": "分譲会社"
+   }
+  ],
+  "unknown": []
+ },
+ "way/175763951": {
+  "name": "レジデンス梅田ローレルタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000230256/overview/",
+    "note": "施工"
+   },
+   {
+    "role": "developer",
+    "company": "近鉄不動産",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000230256/overview/",
+    "note": "施主（分譲時）"
+   },
+   {
+    "role": "developer",
+    "company": "長谷工コーポレーション",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000230256/overview/",
+    "note": "施主（分譲時）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/248805234": {
+  "name": "D'グラフォート",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://www.mec-h.com/selection/detail/B00629",
+    "note": "施工会社欄（D'グラフォート神戸三宮タワー）"
+   },
+   {
+    "role": "developer",
+    "company": "大和ハウス工業",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000218955/",
+    "note": "施主（分譲時）"
+   }
+  ],
+  "unknown": []
+ }
+}
