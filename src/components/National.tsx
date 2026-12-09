@@ -151,6 +151,10 @@ export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }
             <dd>
               {b.name ?? hintName ?? (poi ? <>{poi.label} <PoiNote label={poi} cid={b.cid} /></> : UNKNOWN)}
             </dd>
+            <dt>所在地</dt>
+            <dd>
+              <AddressText lng={b.lng} lat={b.lat} note />
+            </dd>
             <dt>高さ</dt>
             {/* 地図の立体と同じ高さ（以前は OSM の高さタグだけで、実測の高さがあっても「不明」と出ていた。2026-12-06） */}
             <dd>{ov?.height ? `${ov.height} m` : heightText(b.height, ovLevels ?? b.levels, measured, ovLevels ? null : textH)}</dd>
