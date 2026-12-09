@@ -18,7 +18,7 @@ export function AddressText({ lng, lat }: { lng: number; lat: number }) {
   if (!state.text) return <>不明{link}</>;
   return (
     <>
-      {state.text}付近<span className="muted">（目安・国土地理院）</span>{link}
+      {state.text}付近{link}<span className="muted">（目安・国土地理院）</span>
     </>
   );
 }
