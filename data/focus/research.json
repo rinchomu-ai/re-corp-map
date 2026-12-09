@@ -154843,7 +154843,7 @@
    ]
   },
   "way/315989289": {
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "大博多ビル",
    "relations": [
@@ -255569,7 +255569,7 @@
    "memo": "位置と階数が近い物件「ライオンズマンション薬院駅南」（福岡県福岡市中央区薬院３丁目３－２９、11階、管理会社 新日本ネットワーク・旧分譲主 大京・施工 不明、https://t23m-navi.jp/indexes/d/375710）と対応する可能性（推定・距離51m）。名前で確認できないため未登録"
   },
   "way/1245163416": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "グランドメゾン薬院レジデンス",
    "relations": [
@@ -883261,6 +883261,119 @@
    "name": "マザックアートプラザ",
    "relations": [],
    "memo": "施工・設計は検索で出ず"
+  },
+  "way/1083026589": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "フォレストプレイス香椎照葉ザ・テラス02棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/1935374/",
+     "note": "マンションライブラリー（6丁目4番2号18階建と照合・未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "積水ハウス",
+     "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/1935374/",
+     "note": "分譲会社"
+    }
+   ]
+  },
+  "way/721316641": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "グランドメゾン浄水ガーデンシティ フォレストゲートⅢ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.mec-h.com/selection/detail/B04989",
+     "note": "ポータル掲載"
+    },
+    {
+     "role": "developer",
+     "company": "積水ハウス",
+     "source_url": "https://www.mec-h.com/selection/detail/B04989",
+     "note": "分譲会社"
+    },
+    {
+     "role": "developer",
+     "company": "福岡商事",
+     "source_url": "https://www.mec-h.com/selection/detail/B04989",
+     "note": "分譲会社"
+    }
+   ]
+  },
+  "way/215486224": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "アイランドシティ インフィニガーデン サウス棟",
+   "relations": [],
+   "memo": "標準検索1回で出ず（名称ヒットなし）"
+  },
+  "way/802059529": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "ザ･レジデンシャルスイート･福岡",
+   "relations": [],
+   "memo": "標準検索1回で出ず"
+  },
+  "way/802059533": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "ザ･レジデンシャルスイート･福岡",
+   "relations": [],
+   "memo": "標準検索1回で出ず"
+  },
+  "way/661095768": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "リファレンス箱崎",
+   "relations": [],
+   "memo": "標準検索1回で出ず（2007年4月築15階のみ）"
+  },
+  "way/661626333": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "Aden箱崎駅前",
+   "relations": [],
+   "memo": "標準検索1回で出ず"
+  },
+  "way/705432504": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "姪浜電気ビル",
+   "relations": [],
+   "memo": "標準検索1回で出ず"
+  },
+  "way/179063253": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "福岡センタービル",
+   "relations": [],
+   "memo": "標準検索1回で出ず（建替計画の別名と混同注意）"
   }
  }
 }
