@@ -327104,7 +327104,7 @@
    ]
   },
   "way/1415678836": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-09",
    "unknown": [],
    "name": "グランドパレスかんまちタワーレジデンス",
    "relations": [
@@ -327113,6 +327113,12 @@
      "company": "イチケン",
      "source_url": "https://www.ichiken.co.jp/works/detail/8578/",
      "note": "未確認・施設名の地点の位置の建物／グランドパレスかんまちタワーレジデンス／竣工2020年代～／新築（ページに工事種別の明記なし）／Yahoo!の地域検索で「グランドパレスかんまちタワーレジデンス」（鹿児島県鹿児島市下竜尾町１－２５）と一致し、その位置の建物／一覧ページのみ（物件名・所在）"
+    },
+    {
+     "role": "developer",
+     "company": "第一交通産業",
+     "source_url": "https://t23m-navi.jp/indexes/d/4212672",
+     "note": "旧分譲主"
     }
    ]
   },
@@ -431646,8 +431652,10 @@
    "memo": "位置と階数が近い物件「タカラマンションマキシー1」（沖縄県那覇市牧志２丁目１６－４６、14階、管理会社 自主管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/441906）と対応する可能性（推定・距離38m）。名前で確認できないため未登録"
   },
   "way/419084504": {
-   "checked_at": "2026-11-25",
-   "unknown": [],
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "developer"
+   ],
    "name": "プレサンスロジェ国際通りレーヴタワー",
    "relations": [
     {
@@ -431662,7 +431670,8 @@
      "source_url": "https://t23m-navi.jp/indexes/d/4209066",
      "note": "管理会社（マンションナビ物件概要）"
     }
-   ]
+   ],
+   "memo": "標準検索1回で出ず（別物件のみ）"
   },
   "way/541579425": {
    "checked_at": "2026-11-25",
@@ -882049,6 +882058,97 @@
    "name": "D棟 ルナタワーレジデンス",
    "relations": [],
    "memo": "「施工会社 売主」で検索・出ず"
+  },
+  "way/394747112": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "THE TOSU TOWER TWENTY",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "福田組",
+     "source_url": "https://www.e-mansion.co.jp/bbs/%E4%BD%90%E8%B3%80%E7%9C%8C%20%E9%B3%A5%E6%A0%96%E5%B8%82/",
+     "note": "掲示板情報（2014年・未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "第一交通産業",
+     "source_url": "https://www.e-mansion.co.jp/bbs/%E4%BD%90%E8%B3%80%E7%9C%8C%20%E9%B3%A5%E6%A0%96%E5%B8%82/",
+     "note": "売主（掲示板情報）"
+    }
+   ]
+  },
+  "way/761227527": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "センテラス天文館",
+   "relations": [],
+   "memo": "標準検索1回で出ず（2019着工・2022完成・15階のみ）"
+  },
+  "way/291250979": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "よかど鹿児島",
+   "relations": [],
+   "memo": "標準検索1回で出ず"
+  },
+  "relation/14642996": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "ストークマンション鹿児島",
+   "relations": [],
+   "memo": "標準検索1回で出ず（1990年竣工20階のみ）"
+  },
+  "way/169531984": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "おきでん那覇ビル",
+   "relations": [],
+   "memo": "標準検索1回で出ず"
+  },
+  "way/375503717": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "OMO5沖縄那覇",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "佐々木達郎建築設計事務所",
+     "source_url": "https://mag.tecture.jp/project/20221025-omo5-okinawa-naha/",
+     "note": "設計"
+    },
+    {
+     "role": "operator",
+     "company": "星野リゾート",
+     "source_url": "https://hoshinoresorts.com/ja/hotels/omo5okinawanaha/",
+     "note": "運営"
+    }
+   ],
+   "memo": "標準検索1回で出ず（設計は佐々木達郎建築設計事務所・運営は星野リゾート）"
+  },
+  "way/126367799": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "エイルマンション大分駅前ロゼア",
+   "relations": [],
+   "memo": "標準検索1回で出ず"
   }
  }
 }

@@ -591,5 +591,118 @@
    "general_contractor"
   ],
   "memo": "標準検索1回で出ず（11階・2019年着工・2021年完成）"
+ },
+ "way/1415678836": {
+  "name": "グランドパレスかんまちタワーレジデンス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "イチケン",
+    "source_url": "https://t23m-navi.jp/indexes/d/4212672",
+    "note": "マンションナビ（掲示板では施工未定とあり・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "第一交通産業",
+    "source_url": "https://t23m-navi.jp/indexes/d/4212672",
+    "note": "旧分譲主"
+   }
+  ],
+  "unknown": [],
+  "memo": ""
+ },
+ "way/394747112": {
+  "name": "THE TOSU TOWER TWENTY",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "福田組",
+    "source_url": "https://www.e-mansion.co.jp/bbs/%E4%BD%90%E8%B3%80%E7%9C%8C%20%E9%B3%A5%E6%A0%96%E5%B8%82/",
+    "note": "掲示板情報（2014年・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "第一交通産業",
+    "source_url": "https://www.e-mansion.co.jp/bbs/%E4%BD%90%E8%B3%80%E7%9C%8C%20%E9%B3%A5%E6%A0%96%E5%B8%82/",
+    "note": "売主（掲示板情報）"
+   }
+  ],
+  "unknown": [],
+  "memo": ""
+ },
+ "way/761227527": {
+  "name": "センテラス天文館",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず（2019着工・2022完成・15階のみ）"
+ },
+ "way/291250979": {
+  "name": "よかど鹿児島",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず"
+ },
+ "relation/14642996": {
+  "name": "ストークマンション鹿児島",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず（1990年竣工20階のみ）"
+ },
+ "way/419084504": {
+  "name": "プレサンスロジェ国際通りレーヴタワー",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず（別物件のみ）"
+ },
+ "way/169531984": {
+  "name": "おきでん那覇ビル",
+  "relations": [],
+  "unknown": [
+   "general_contractor"
+  ],
+  "memo": "標準検索1回で出ず"
+ },
+ "way/375503717": {
+  "name": "OMO5沖縄那覇",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "佐々木達郎建築設計事務所",
+    "source_url": "https://mag.tecture.jp/project/20221025-omo5-okinawa-naha/",
+    "note": "設計"
+   },
+   {
+    "role": "operator",
+    "company": "星野リゾート",
+    "source_url": "https://hoshinoresorts.com/ja/hotels/omo5okinawanaha/",
+    "note": "運営"
+   }
+  ],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず（設計は佐々木達郎建築設計事務所・運営は星野リゾート）"
+ },
+ "way/126367799": {
+  "name": "エイルマンション大分駅前ロゼア",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず"
  }
 }
