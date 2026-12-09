@@ -496432,8 +496432,11 @@
    "memo": "対応する可能性：One リート投資法人の「(物件番号) コンフォートイン名古屋栄駅前(H-1)」（愛知県名古屋市中区錦三丁目16番30号、住所の位置から39m。名前で確認できず関係は入れていない）出典 https://one-reit.com/file/news-5f2b08cb76148e5b50a111ab52ecfc4657f95bae.pdf"
   },
   "way/246617774": {
-   "checked_at": "2026-11-28",
-   "unknown": [],
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "designer"
+   ],
    "name": "肥後橋センタービル",
    "relations": [
     {
@@ -496442,7 +496445,8 @@
      "source_url": "https://one-reit.com/file/news-8b1d6745f072aab72ac91da535e8dcee899d2940.pdf",
      "note": "物件名「肥後橋センタービル」。One リート投資法人の開示「物件取得に関する優先交渉権の取得に関するお知らせ（肥後橋センタービル）」（2016-12-22）の所有者欄。取得時点（2016-12-22）の所有者。地図との対応付け：名前が一致・住所（大阪府大阪市西区江戸堀一丁目9番1号）の位置から54m。"
     }
-   ]
+   ],
+   "memo": "「施工会社 設計」で検索・出ず"
   },
   "way/247610520": {
    "checked_at": "2026-12-09",
@@ -880181,7 +880185,10 @@
   },
   "way/135624700": {
    "checked_at": "2026-12-09",
-   "unknown": [],
+   "unknown": [
+    "general_contractor",
+    "designer"
+   ],
    "name": "大阪駅前第4ビル",
    "relations": [
     {
@@ -880190,7 +880197,8 @@
      "source_url": "https://tatemono-office.com/property/127/",
      "note": "未確認・所在地の近くの建物（名前は不一致）／建築主（発注者）／東京建物梅田ビル／竣工1989年4月（平成1年4月）／新築工事／竹中・新井・三井共同企業体／設計:入江三宅設計事務所／規模:地下4階・地上14階・塔屋1階"
     }
-   ]
+   ],
+   "memo": "「施工会社 設計」で検索・出ず"
   },
   "way/379867538": {
    "checked_at": "2026-12-09",
@@ -883374,6 +883382,198 @@
    "name": "福岡センタービル",
    "relations": [],
    "memo": "標準検索1回で出ず（建替計画の別名と混同注意）"
+  },
+  "way/1147393980": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "グラングリーン大阪 北館",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000160/160077/gaiyou2025.pdf",
+     "note": "大阪市資料の設計者（日建設計・三菱地所設計・大林組・竹中工務店の4社）"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所設計",
+     "source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000160/160077/gaiyou2025.pdf",
+     "note": "同上"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000160/160077/gaiyou2025.pdf",
+     "note": "同上"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000160/160077/gaiyou2025.pdf",
+     "note": "同上"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000160/160077/gaiyou2025.pdf",
+     "note": "事業者JV代表（ほか大阪ガス都市開発・オリックス不動産・関電不動産開発・積水ハウス・竹中工務店・阪急電鉄・三菱地所レジデンス・うめきた開発特定目的会社）"
+    }
+   ],
+   "memo": "北館の施工会社は公開資料に出ず（うめきた2期共同企業体は公園部分）"
+  },
+  "way/1071278816": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "designer"
+   ],
+   "name": "帝国ホテル大阪",
+   "relations": [],
+   "memo": "「施工会社 設計」で検索・出ず（京都の情報のみ）"
+  },
+  "way/194059963": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "リバーサイドタワー中之島",
+   "relations": [],
+   "memo": "「施工会社 売主」で検索・賃貸サイトのみ"
+  },
+  "way/161549957": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ぷららてんま",
+   "relations": [],
+   "memo": "「施工会社 設計」で検索・無関係な結果のみ"
+  },
+  "way/238182407": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "本町サンケイビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.kenken.go.jp/shouco2/pdf/summary/R1-01/R1-1-2.pdf",
+     "note": "国交省事例の施工者"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店大阪一級建築士事務所",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/2510/p21-22honmachisannkeibill.pdf",
+     "note": "大阪府資料の設計者"
+    },
+    {
+     "role": "developer",
+     "company": "サンケイビル",
+     "source_url": "https://www.kenken.go.jp/shouco2/pdf/summary/R1-01/R1-1-2.pdf",
+     "note": "建築主"
+    }
+   ]
+  },
+  "way/41758955": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer",
+    "designer"
+   ],
+   "name": "クリスタル タワー",
+   "relations": [],
+   "memo": "「施工 設計」で検索・出ず（大阪ビジネスパーク1990年竣工）"
+  },
+  "way/254340559": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "designer"
+   ],
+   "name": "肥後橋センタービル",
+   "relations": [],
+   "memo": "「施工会社 設計」で検索・出ず"
+  },
+  "way/109949444": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ホテル日航大阪",
+   "relations": [],
+   "memo": "「施工会社 設計」で検索・建物本体は出ず"
+  },
+  "way/721237107": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "サンメゾン北野田サンタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://house.goo.ne.jp/sp/mansion-library/detail/44017/",
+     "note": "施工"
+    },
+    {
+     "role": "developer",
+     "company": "三洋ホームズ",
+     "source_url": "https://house.goo.ne.jp/sp/mansion-library/detail/44017/",
+     "note": "分譲会社"
+    }
+   ]
+  },
+  "way/254578130": {
+   "checked_at": "2026-12-09",
+   "unknown": [],
+   "name": "ベル・パークシティ J棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000206430/",
+     "note": "施工（現・三井住友建設）"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0032176/",
+     "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "カネボウ不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0032176/",
+     "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "デベロッパー三信",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0032176/",
+     "note": "分譲時会社"
+    },
+    {
+     "role": "developer",
+     "company": "進和不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0032176/",
+     "note": "分譲時会社"
+    }
+   ]
+  },
+  "way/320807481": {
+   "checked_at": "2026-12-09",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "コトノハコ神戸",
+   "relations": [],
+   "memo": "「施工会社 売主」で検索・出ず"
   }
  }
 }
