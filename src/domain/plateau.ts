@@ -28,6 +28,19 @@ function areasReady(): Promise<AreaRef[]> {
 }
 const overlaps = (a: AreaRef, view: [number, number, number, number]) => !(view[2] < a.bbox[0] || view[0] > a.bbox[2] || view[3] < a.bbox[1] || view[1] > a.bbox[3]);
 
+/**
+ * 階数と矛盾する実測は使わない建物（public/data/heights/fix.json。scripts/heights/height-conflicts.ts。2026-12-09）。
+ * 使わないと、地図もカードも OSM の高さ→階数×3.3m の順に戻る。指摘で直した高さ・階数（overrides）は別に常に優先される
+ */
+let fixSet: Promise<Set<string>> | null = null;
+function fixesReady(): Promise<Set<string>> {
+  fixSet ??= fetch(`${import.meta.env.BASE_URL}data/heights/fix.json`)
+    .then((r) => (r.ok ? r.json() : null))
+    .catch(() => null)
+    .then((f: { cids?: string[] } | null) => new Set(Array.isArray(f?.cids) ? f!.cids : []));
+  return fixSet;
+}
+
 const heights = new Map<string, number>();
 const requested = new Set<string>();
 const listeners = new Set<() => void>();
@@ -38,6 +51,7 @@ export function loadMeasuredHeightsIn(view: [number, number, number, number]): P
     areasReady().then(async (areas) => {
       const todo = areas.filter((a) => overlaps(a, view) && !requested.has(a.key));
       todo.forEach((a) => requested.add(a.key));
+      const skip = await fixesReady();
       const out = new Map<string, number>();
       await Promise.all(
         todo.map((a) =>
@@ -47,6 +61,7 @@ export function loadMeasuredHeightsIn(view: [number, number, number, number]): P
             .then((f: { heights?: Record<string, number> }) => {
               for (const [cid, h] of Object.entries(f.heights ?? {})) {
                 if (!(h > 0 && h < 700)) continue; // 壊れた値（1e+298 など）は使わない（2026-12-03）
+                if (skip.has(cid)) continue; // 階数と矛盾する実測は使わない（2026-12-09）
                 heights.set(cid, h);
                 out.set(cid, h);
               }

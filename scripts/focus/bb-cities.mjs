@@ -33,6 +33,15 @@ const LISTS = {
   sapporo: ["city/list-hokkaido-sapporo.html"],
   kobe: ["city/list-hyogo-kobe.html"],
   kyoto: ["city/list-kyoto-kyoto.html"],
+  hiroshima: ["city/list-hiroshima-hiroshima.html"],
+  sendai: ["city/list-miyagi-sendai.html"],
+  kawasaki: ["city/list-kanagawa-kawasaki.html"],
+  saitama: ["city/list-saitama-saitama.html"],
+  chiba: ["city/list-chiba-chiba.html"],
+  kitakyushu: ["city/list-fukuoka-kitakyushu.html"],
+  okayama: ["city/list-okayama-okayama.html"],
+  kumamoto: ["city/list-kumamoto-kumamoto.html"],
+  niigata: ["city/list-nigata-nigata.html"],
 };
 const only = process.argv.slice(3);
 const recFile = join(OUT, "records.json");

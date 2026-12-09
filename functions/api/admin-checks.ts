@@ -39,6 +39,14 @@ export function overridesForCheck(c: Required<Pick<CheckInput, "building_key" | 
     const to = c.verdict === "fixed" ? clip(c.fix?.company) : null;
     return to ? [{ ...nb, action: "change", before: c.company, after: to }] : [];
   }
+  // 階数と高さの矛盾（role = "height"、company = "矛盾"。2026-12-09）：○ は記録だけ、修正は fix.company = "高さm/階数"（階数は省略可）で高さ・階数を直す
+  if (c.role === "height") {
+    if (c.verdict !== "fixed") return [];
+    const m = String(c.fix?.company ?? "").match(/^\s*(\d{1,3}(?:\.\d)?)\s*(?:\/\s*(\d{1,3}))?\s*$/);
+    if (!m) return [];
+    const hb = { building_key: key, role: null, floors: null, report_id: null, action: "change", before: null } as const;
+    return [{ ...hb, field: "height", after: m[1] }, ...(m[2] ? [{ ...hb, field: "levels", after: m[2] }] : [])];
+  }
   // 調査で保留にした関係（role = "hold:<役割>"、company = 新しい会社。2026-12-09）：○ は採用（その役割に会社を足す）、× は却下（記録だけ）
   if (c.role.startsWith("hold:")) {
     const real = c.role.slice(5);
