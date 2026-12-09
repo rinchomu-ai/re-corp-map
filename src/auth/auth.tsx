@@ -83,12 +83,14 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     }
     let alive = true;
     void Promise.all([
-      sb.from("subscriptions").select("status").eq("user_id", userId).maybeSingle(),
+      sb.from("subscriptions").select("status,stripe_customer_id").eq("user_id", userId).maybeSingle(),
       // 管理者が無料で付けた有料プラン（表がまだなければ付与なし）
       sb.from("plan_grants").select("until").eq("user_id", userId).maybeSingle(),
     ]).then(([s, g]) => {
       if (!alive) return;
-      setPlanStatus((s.data as { status?: string } | null)?.status ?? null);
+      // 顧客IDのない記録（古いテスト用の記録を掃除したあと）は、契約したことがないのと同じ扱い
+      const row = s.data as { status?: string; stripe_customer_id?: string | null } | null;
+      setPlanStatus(row?.stripe_customer_id ? (row.status ?? null) : null);
       setGrant(g.error || !g.data ? null : { until: (g.data as { until: string | null }).until ?? null });
       setPlanFor(userId);
     });
