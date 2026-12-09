@@ -82,6 +82,32 @@ export async function customerOf(env: Env, userId: string): Promise<string | nul
   return (await subscriptionOf(env, userId))?.stripe_customer_id ?? null;
 }
 
+/** Stripe の「この顧客はない」エラーか（テスト用の鍵で作った顧客IDを本番の鍵で呼んだときなど） */
+export const isNoSuchCustomer = (e: unknown) => /No such customer/i.test(String((e as Error)?.message ?? e));
+
+/** 利用者の契約の行を消す（別の Stripe 環境（テスト用など）の古い記録の掃除。service_role キー） */
+export async function clearSubscription(env: Env, userId: string) {
+  await fetch(`${env.SUPABASE_URL}/rest/v1/subscriptions?user_id=eq.${encodeURIComponent(userId)}`, { method: "DELETE", headers: sbHeaders(env) }).catch(() => null);
+}
+
+/**
+ * いまの Stripe の鍵で、その顧客IDが実在するか確かめる。ないとき（テスト用の鍵で作った記録が残っている等）は
+ * 古い記録を消して false を返す。通信の失敗などで分からないときは true（消さない）
+ */
+export async function customerExistsOrClear(env: Env, userId: string, customerId: string | null): Promise<boolean> {
+  if (!customerId) return true;
+  try {
+    await stripe(env, `customers/${encodeURIComponent(customerId)}`);
+    return true;
+  } catch (e) {
+    if (isNoSuchCustomer(e)) {
+      await clearSubscription(env, userId);
+      return false;
+    }
+    return true;
+  }
+}
+
 /** 契約が続いている状態（もう一度申し込ませない）。past_due（支払い待ち）も含む */
 export const LIVE_STATUSES = new Set(["active", "trialing", "past_due", "unpaid", "incomplete"]);
 

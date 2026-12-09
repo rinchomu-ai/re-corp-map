@@ -2,7 +2,7 @@
  * POST /api/checkout：有料プランの申し込み（Stripe の決済画面の URL を返す）
  * ログイン中の利用者だけ。金額・プランはサーバー側の STRIPE_PRICE_ID で決める（ブラウザからは受け取らない）
  */
-import { configured, currentUser, json, LIVE_STATUSES, stripe, subscriptionOf, type Ctx } from "./_lib";
+import { configured, currentUser, customerExistsOrClear, json, LIVE_STATUSES, stripe, subscriptionOf, type Ctx } from "./_lib";
 
 /** 初回の無料期間（日数） */
 export const TRIAL_DAYS = 30;
@@ -12,7 +12,9 @@ export async function onRequestPost({ request, env }: Ctx) {
   const user = await currentUser(request, env);
   if (!user) return json({ error: "ログインしてください" }, 401);
   const app = env.APP_URL ?? new URL(request.url).origin;
-  const current = await subscriptionOf(env, user.id);
+  let current = await subscriptionOf(env, user.id);
+  // テスト用の鍵で作った古い記録が残っていると、「すでに契約中」と誤判定したり、存在しない顧客IDで失敗したりする。実在しなければ記録を消して新規として扱う
+  if (current && !(await customerExistsOrClear(env, user.id, current.stripe_customer_id))) current = null;
   // 契約が続いている人はもう一度申し込ませない（二重の課金を防ぐ）。支払いの管理はポータルから
   if (current?.status && LIVE_STATUSES.has(current.status)) return json({ error: "すでに契約中です。支払いの管理から確認してください" }, 409);
   const customer = current?.stripe_customer_id ?? null;
