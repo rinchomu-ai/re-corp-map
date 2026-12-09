@@ -30,6 +30,7 @@ import { useQuota } from "./plan/quota";
 import { AdminPage } from "./pages/Admin";
 import { ReitListPage } from "./pages/ReitList";
 import { BrandListPage } from "./pages/BrandList";
+import { PlannedListPage } from "./pages/PlannedList";
 import { NotTargetInfo } from "./components/NotTargetInfo";
 import { LegalPage } from "./pages/Legal";
 import { AboutPage, BuildingDetailPage, CandidateDetailPage, CompanyDetailPage } from "./pages/Pages";
@@ -384,6 +385,8 @@ export default function App() {
     ) : route.page === "reits" ? (
       <ReitListPage />
     ) : route.page === "brands" ? (
+    ) : route.page === "planned" ? (
+      <PlannedListPage />
       <BrandListPage kind={route.kind} />
     ) : route.page === "account" ? (
       <AccountPage />

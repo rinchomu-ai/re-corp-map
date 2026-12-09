@@ -182,6 +182,10 @@ export function FilterBar({
         <a className="tab tab--link" href={href.brands("office")}>
           オフィスビルブランド
         </a>
+        {/* 計画中・工事中の建物の一覧（予定表示） */}
+        <a className="tab tab--link" href={href.planned()}>
+          計画中の建物
+        </a>
       </div>
 
       <div className="chips" role="toolbar" aria-label={tab === "all" ? "会社で絞り込む" : tab === "estate" ? "不動産会社で絞り込む" : tab === "reit" ? "REITで絞り込む" : "ゼネコンで絞り込む"}>
