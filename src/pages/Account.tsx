@@ -154,7 +154,7 @@ export function AccountPage() {
               <dt>メールアドレス</dt>
               <dd>{auth.email}</dd>
               <dt>プラン</dt>
-              <dd>{auth.grantUntil && !auth.planStatus ? `有料プラン（無料で付与・${auth.grantUntil === "none" ? "期限なし" : `${auth.grantUntil}まで`}）` : auth.paid ? "有料プラン（契約中）" : auth.planStatus ? `無料（有料プランは${auth.planStatus === "canceled" ? "解約済み" : "停止中"}）` : "無料"}</dd>
+              <dd>{!planLoaded ? "確認中…" : auth.grantUntil && !auth.planStatus ? `有料プラン（無料で付与・${auth.grantUntil === "none" ? "期限なし" : `${auth.grantUntil}まで`}）` : auth.paid ? "有料プラン（契約中）" : auth.planStatus ? `無料（有料プランは${auth.planStatus === "canceled" ? "解約済み" : "停止中"}）` : "無料"}</dd>
               {adopted !== null && !auth.paid && (
                 <>
                   <dt>今月採用された指摘</dt>

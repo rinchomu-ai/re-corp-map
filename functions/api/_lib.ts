@@ -85,9 +85,17 @@ export async function customerOf(env: Env, userId: string): Promise<string | nul
 /** Stripe の「この顧客はない」エラーか（テスト用の鍵で作った顧客IDを本番の鍵で呼んだときなど） */
 export const isNoSuchCustomer = (e: unknown) => /No such customer/i.test(String((e as Error)?.message ?? e));
 
-/** 利用者の契約の行を消す（別の Stripe 環境（テスト用など）の古い記録の掃除。service_role キー） */
+/**
+ * 別の Stripe 環境（テスト用の鍵など）で作った古い契約の記録を片づける。
+ * subscriptions 表には service_role の delete 権限がない（select・insert・update のみ）ので、行は消さず「解約済み」に書き換える
+ */
 export async function clearSubscription(env: Env, userId: string) {
-  await fetch(`${env.SUPABASE_URL}/rest/v1/subscriptions?user_id=eq.${encodeURIComponent(userId)}`, { method: "DELETE", headers: sbHeaders(env) }).catch(() => null);
+  const r = await fetch(`${env.SUPABASE_URL}/rest/v1/subscriptions?user_id=eq.${encodeURIComponent(userId)}`, {
+    method: "PATCH",
+    headers: { ...sbHeaders(env), "content-type": "application/json" },
+    body: JSON.stringify({ status: "canceled", stripe_customer_id: null, stripe_subscription_id: null, current_period_end: null, updated_at: new Date().toISOString() }),
+  }).catch(() => null);
+  if (!r?.ok) throw new Error(`契約の記録を直せませんでした（${r?.status ?? "通信エラー"}）`);
 }
 
 /**
@@ -101,7 +109,7 @@ export async function customerExistsOrClear(env: Env, userId: string, customerId
     return true;
   } catch (e) {
     if (isNoSuchCustomer(e)) {
-      await clearSubscription(env, userId);
+      await clearSubscription(env, userId).catch(() => null);
       return false;
     }
     return true;

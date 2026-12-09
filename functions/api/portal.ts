@@ -15,7 +15,7 @@ export async function onRequestPost({ request, env }: Ctx) {
   } catch (e) {
     // 別の環境（テスト用の鍵など）で作った古い顧客IDが残っているとき：記録を消して、申し込みからやり直せるようにする
     if (isNoSuchCustomer(e)) {
-      await clearSubscription(env, user.id);
+      await clearSubscription(env, user.id).catch(() => null);
       return json({ error: "契約が見つかりません。以前のテスト用の記録を消しました。有料プランの申し込みからやり直してください" }, 404);
     }
     return json({ error: String((e as Error).message) }, 502);
