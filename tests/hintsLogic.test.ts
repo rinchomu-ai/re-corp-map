@@ -72,7 +72,7 @@ describe("参考情報の地域分割", () => {
     expect(regions.get(hintRegion(139.7, 35.66))!.buildings["way/1"].wikidata_item).toBe("Q9");
     expect(back.company_revenue_million_jpy).toEqual({ Q1: 100 });
     expect(regions.get(hintRegion(139.7, 35.66))!.buildings["way/1"].items[0].reference_urls).toEqual(["https://example.com"]);
-    expect(regions.get("x")!.buildings["way/3"]).toBeTruthy();
+    expect(regions.get(hintRegion(null, null, "way/3"))!.buildings["way/3"]).toBeTruthy();
     expect(regions.size).toBe(3);
   });
 });

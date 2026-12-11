@@ -167,8 +167,14 @@ export function isEstimatedItem(i: Pick<HintItem, "source" | "flags">): boolean 
 // 出典URL・注意書きなどの詳細は、建物を開いたときにその地域のファイル（hints/r/{地域}.json）だけを読む。
 
 /** 地域キー（緯度・経度0.25度の格子。位置不明は "x"） */
-export function hintRegion(lng: number | null, lat: number | null): string {
-  if (lng == null || lat == null) return "x";
+export function hintRegion(lng: number | null, lat: number | null, cid?: string): string {
+  if (lng == null || lat == null) {
+    // 位置不明の建物は2万件を超え、1ファイルでは Cloudflare Pages の25MiB上限を超えるため、建物IDで4つに分ける（x0〜x3）
+    if (!cid) return "x";
+    let h = 0;
+    for (let i = 0; i < cid.length; i++) h = (h * 31 + cid.charCodeAt(i)) >>> 0;
+    return `x${h % 4}`;
+  }
   return `${Math.floor(lat * 4)}_${Math.floor(lng * 4)}`;
 }
 
@@ -216,7 +222,7 @@ export function splitHints(file: HintsFile): { index: HintsIndexFile; regions: M
     // 位置は小数5桁（約1m）に丸める
     const r5 = (n: number | null) => (n == null ? null : Math.round(n * 1e5) / 1e5);
     buildings[cid] = [b.building_label, "", r5(b.lng), r5(b.lat), items];
-    const key = hintRegion(b.lng, b.lat);
+    const key = hintRegion(b.lng, b.lat, cid);
     let reg = regions.get(key);
     if (!reg) regions.set(key, (reg = { buildings: {} }));
     reg.buildings[cid] = b;
@@ -235,7 +241,7 @@ export interface HintsDictFile extends Omit<HintsIndexFile, "buildings"> {
 export function shardHintsIndex(ix: HintsIndexFile): { dict: HintsDictFile; shards: Map<string, { buildings: Record<string, HintIndexBuilding> }> } {
   const shards = new Map<string, { buildings: Record<string, HintIndexBuilding> }>();
   for (const [cid, b] of Object.entries(ix.buildings)) {
-    const key = hintRegion(b[2], b[3]);
+    const key = hintRegion(b[2], b[3], cid);
     let sh = shards.get(key);
     if (!sh) shards.set(key, (sh = { buildings: {} }));
     sh.buildings[cid] = b;
