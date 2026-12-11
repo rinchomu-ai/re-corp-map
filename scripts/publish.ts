@@ -12,6 +12,7 @@ import type { BuildingCandidate } from "./lib/candidate";
 import { nameSimilarity } from "./lib/locate";
 import { isJvName, splitJv, splitMulti } from "../src/domain/jv";
 import { buildKnown, cleanCompany } from "../src/domain/companyClean";
+import { buildTenure } from "./lib/tenure";
 import { shardHintsIndex, splitHints, type HintsFile } from "../src/domain/hints";
 import { applyBuildingGroups, type BuildingGroup } from "../src/domain/buildingGroups";
 import { applyPublishGate, type BundleMode } from "../src/domain/publish";
@@ -599,6 +600,12 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
 const size = read<{ companies: Record<string, { revenue_jpy: number }> }>("data/ingest/company-size.json", { companies: {} }).companies;
 const company_revenue = Object.fromEntries(Object.entries(size).map(([q, v]) => [q, Math.round(v.revenue_jpy / 1e6)])); // 百万円単位
 const hintsFile = { generated_at: new Date().toISOString(), status: "unverified", source: "Wikidata (CC0 1.0) / 各社公式サイトの物件一覧（自動取得）", company_revenue_million_jpy: company_revenue, company_real_estate: Object.keys(read<{ real_estate: Record<string, string> }>("data/ingest/company-industry.json", { real_estate: {} }).real_estate), buildings: hints };
+// 建物ごとの区分（分譲・賃貸・オフィス）。hints とは別の小さなファイルに分ける（scripts/lib/tenure.ts）
+{
+  const codes = buildTenure(hints as never);
+  write("public/data/tenure.json", { note: "s分譲 c賃貸 o オフィス。大文字は建物名のブランドからの推定", codes });
+  console.log({ tenure: Object.keys(codes).length });
+}
 // 全件（取込スクリプトが会社IDの対応に使う。配信しない）
 write("data/ingest/hints-full.json", hintsFile);
 // 配信用：軽い索引 ＋ 地域ごとの詳細（0.25度格子）

@@ -2055,3 +2055,7 @@ a.iconbtn {
 .name-inline input { flex: 1 1 140px; min-width: 0; }
 .name-inline__open { margin: 4px 0; }
 .map-link { margin-left: 6px; white-space: nowrap; }
+.badge--tenure {
+  background: #e8f0fe;
+  color: #1a4fa0;
+}

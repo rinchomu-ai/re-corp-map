@@ -5,6 +5,8 @@ import { href } from "../router";
 import type { ViewModel } from "../viewModel";
 import { companyNames, floorNumber, floorsText, heightText, latestCheckedDate, operatorSummary, relationshipStatusLabel, UNKNOWN } from "./info";
 import { HintFields, useHints } from "./Hints";
+import { useTenure } from "../data/tenure";
+import { tenureInfo } from "../domain/tenure";
 import { AddressText, MapLink } from "./Address";
 import { ringCenter } from "../domain/address";
 import { PoiNote, usePoiLabel } from "./PoiName";
@@ -54,6 +56,8 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
   const others = nearby.filter((x) => x !== fid);
   // 会社の情報（確認済みの関係、または参考情報）がある建物だけ、無料の件数に数える
   const hintCount = useHints(hintsOn && !b?.is_fictional ? f.properties.candidate_id : undefined)?.items.length ?? 0;
+  const tenure = useTenure(hintsOn && !b?.is_fictional ? f.properties.candidate_id : undefined);
+  const tn = tenure ? tenureInfo(tenure) : null;
   const locked = useLocked(b?.building_id ?? f.properties.candidate_id ?? String(fid), rels.length > 0 || hintCount > 0);
 
   return (
@@ -79,6 +83,12 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
                 {ROLE_LABELS[r]}
               </span>
             ))}
+            {tn && (
+              <span className="badge badge--tenure" title={tn.estimated ? "建物名のブランドからの推定" : "資料に記載あり"}>
+                {tn.label}
+                {tn.estimated ? "（推定）" : ""}
+              </span>
+            )}
             <span className={`badge badge--status badge--${status.tone}`}>{status.text}</span>
           </div>
           <dl className="kv">
