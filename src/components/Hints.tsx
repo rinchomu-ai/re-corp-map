@@ -129,7 +129,7 @@ export function useHints(cid: string | null | undefined) {
   const { details, load } = useContext(DetailCtx);
   const key = cid?.replace(/^osm:/, "") ?? "";
   const light = data?.buildings[key] ?? null;
-  const region = light ? hintRegion(light.lng, light.lat) : null;
+  const region = light ? hintRegion(light.lng, light.lat, key) : null;
   useEffect(() => {
     if (region) load(region);
   }, [region, load]);
