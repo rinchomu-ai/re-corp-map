@@ -837,5 +837,214 @@
    "developer"
   ],
   "memo": "標準検索1回で出ず（建替計画の別名と混同注意）"
+ },
+ "way/1393270677": {
+  "name": "PREMIST CHUO-CHO",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "飛島建設",
+    "source_url": "https://t23m-navi.jp/indexes/d/4203088",
+    "note": "掲示板・相場サイト（「飛鳥建設」表記の掲載もあり・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "大和ハウス工業",
+    "source_url": "https://t23m-navi.jp/indexes/d/4203088",
+    "note": "分譲会社"
+   }
+  ],
+  "unknown": [],
+  "memo": ""
+ },
+ "way/1098177535": {
+  "name": "エイルマンション高麗町Ⅲ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "増田工務店",
+    "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/771247/",
+    "note": "マンションライブラリー（高麗町3と同一か未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "宝州興産",
+    "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/771247/",
+    "note": "分譲会社（未確認）"
+   }
+  ],
+  "unknown": [],
+  "memo": ""
+ },
+ "way/894128453": {
+  "name": "エイルマンション高麗町Ⅱ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "共立建設",
+    "source_url": "https://t23m-navi.jp/indexes/d/2988506",
+    "note": "マンションナビ（高麗町2リバーコートと同一か未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "作州商事",
+    "source_url": "https://t23m-navi.jp/indexes/d/2988506",
+    "note": "旧分譲主（未確認）"
+   }
+  ],
+  "unknown": [],
+  "memo": ""
+ },
+ "way/1029578301": {
+  "name": "クレアホームズ上之園",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "セントラル総合開発",
+    "source_url": "https://www.e-mansion.co.jp/bbs/thread/634417/",
+    "note": "「杜の邸」の売主。同一物件か未確認"
+   }
+  ],
+  "unknown": [],
+  "memo": ""
+ },
+ "way/881075612": {
+  "name": "GRAND PALACE RIVERSTAGE 下荒田",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず"
+ },
+ "way/972863678": {
+  "name": "サーパスシティ天保山一番館",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず（大阪の同名ばかりヒット）"
+ },
+ "way/289522993": {
+  "name": "ライオンズマンション交通局前",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず"
+ },
+ "way/546688965": {
+  "name": "モントーレ新宮中央セントラル・ステーション",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "旭工務店",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0130684/",
+    "note": "リハウス・掲示板（「モントーレ新宮セントラルステーション」と同一か未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "西武ハウス",
+    "source_url": "https://www.e-mansion.co.jp/bbs/thread/163884/",
+    "note": "売主・事業主（同上・未確認）"
+   }
+  ],
+  "unknown": [],
+  "memo": ""
+ },
+ "way/738987370": {
+  "name": "ピュアドームグランディー博多",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "井上組",
+    "source_url": "https://t23m-navi.jp/indexes/d/585420",
+    "note": "マンションナビ"
+   },
+   {
+    "role": "developer",
+    "company": "シックス",
+    "source_url": "https://t23m-navi.jp/indexes/d/585420",
+    "note": "分譲会社"
+   }
+  ],
+  "unknown": [],
+  "memo": ""
+ },
+ "way/738987371": {
+  "name": "ピュアドームグランディー博多",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "井上組",
+    "source_url": "https://t23m-navi.jp/indexes/d/585420",
+    "note": "マンションナビ"
+   },
+   {
+    "role": "developer",
+    "company": "シックス",
+    "source_url": "https://t23m-navi.jp/indexes/d/585420",
+    "note": "分譲会社"
+   }
+  ],
+  "unknown": [],
+  "memo": ""
+ },
+ "way/660928399": {
+  "name": "のむら貝塚ガーデンシティ弐番館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://www.livable.co.jp/mansion/C40266185/",
+    "note": "貳番館の掲載（表記ゆれ・未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "野村不動産",
+    "source_url": "https://www.livable.co.jp/mansion/C40266185/",
+    "note": "旧分譲（貳番館の掲載・未確認）"
+   }
+  ],
+  "unknown": [],
+  "memo": ""
+ },
+ "way/661328510": {
+  "name": "プレスタイル箱崎ステーション",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず"
+ },
+ "way/661733510": {
+  "name": "アクタス箱崎ステーションコート",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず"
+ },
+ "way/662556862": {
+  "name": "グランフォーレLUXE博多",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず（グランフォーレラグゼ博多は施工福島工務店・分譲コーセーアールイー他だが同一か不明）"
+ },
+ "way/1043615970": {
+  "name": "No.63オリエントキャピタルタワー",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず"
  }
 }
