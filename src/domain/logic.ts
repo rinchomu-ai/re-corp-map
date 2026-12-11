@@ -137,7 +137,9 @@ export type MapMode =
   | { kind: "company"; companyId: string; roles: Role[] | null }
   | { kind: "gc"; companyId: string }
   /** REIT（投資法人）が所有する建物だけを強調 */
-  | { kind: "reit" };
+  | { kind: "reit" }
+  /** 建物の区分（分譲・賃貸・オフィスなど。domain/tenure.ts のコード）で絞る */
+  | { kind: "tenure"; kinds: string[] };
 
 /** REIT（不動産投資法人）の名前か */
 export function isReitName(name: string | null | undefined): boolean {
@@ -166,6 +168,7 @@ export function buildColorPlan(
   let matched: Set<string> | null = null;
   if (mode.kind === "company") matched = companyFilterBuildings(mode.companyId, rels, today, mode.roles);
   if (mode.kind === "gc") matched = generalContractorBuildings(mode.companyId, rels);
+  if (mode.kind === "tenure") matched = new Set();
   if (mode.kind === "reit")
     matched = new Set(rels.filter((r) => r.role === "owner" && isActive(r, today) && isReitName(companiesById.get(r.company_id)?.name)).map((r) => r.building_id));
 

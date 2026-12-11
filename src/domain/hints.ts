@@ -2,6 +2,7 @@
  * 未検証の参考情報（Wikidata 由来）の索引と、フィルター判定。
  * 確認済み関係（Relationship）とは別系統で扱い、結果も別集合として返す。
  */
+import { tenureMatches } from "./tenure";
 import { isReitName, type MapMode } from "./logic";
 import { canonicalCompany, companyKey } from "./companyName";
 import { isLastingRole, type Company, type Role } from "./types";
@@ -97,9 +98,14 @@ function current(i: HintItem, today: string) {
 }
 
 /** フィルター（企業別・ゼネコン）に該当する参考情報の建物（cid 集合）。通常時は null */
-export function hintMatches(index: HintIndex, mode: MapMode, today: string): Set<string> | null {
+export function hintMatches(index: HintIndex, mode: MapMode, today: string, tenure?: Record<string, string> | null): Set<string> | null {
   if (mode.kind === "normal") return null;
   const out = new Set<string>();
+  if (mode.kind === "tenure") {
+    const ks = new Set(mode.kinds);
+    if (tenure) for (const cid of index.byCid.keys()) if (tenureMatches(tenure[cid], ks)) out.add(cid);
+    return out;
+  }
   if (mode.kind === "reit") {
     for (const [cid, b] of index.byCid) if (b.items.some((i) => i.role === "owner" && isReitName(i.company) && current(i, today))) out.add(cid);
     return out;

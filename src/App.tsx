@@ -14,7 +14,8 @@ import type { FlyRequest, NationalBuilding } from "./map/MapView";
 import { NationalCard, NationalDetailPage } from "./components/National";
 import { HINTS_INDEX_URL, useHintIndex } from "./components/Hints";
 import { hintCompaniesAsCompanies, hintCounts, hintMatches, isHintCompanyId, pinLabel } from "./domain/hints";
-import { generalContractorBuildings } from "./domain/logic";
+import { generalContractorBuildings, FILTER_HIGHLIGHT_COLOR } from "./domain/logic";
+import { useTenureMap } from "./data/tenure";
 import { buildingCompanyColor, buildingGcColor, buildingReitColor, companyMajorColor } from "./domain/companyColors";
 import { useCompanyNoteIndex } from "./components/CompanyNotes";
 import { normalizeCompany } from "./domain/companyNotes";
@@ -181,7 +182,8 @@ export default function App() {
     for (const [id, n] of gcCounts) if (isGeneralContractorCompany(n, other.get(id)?.size ?? 0)) ids.add(id);
     return ids;
   }, [vm, hintsActive, hintIndex, gcCounts]);
-  const hintMatched = useMemo(() => (hintsActive ? hintMatches(hintIndex, mapMode, today) : null), [hintsActive, hintIndex, mapMode, today]);
+  const tenureMap = useTenureMap(hintsActive);
+  const hintMatched = useMemo(() => (hintsActive ? hintMatches(hintIndex, mapMode, today, tenureMap) : null), [hintsActive, hintIndex, mapMode, today, tenureMap]);
   const listRowsBase = useMemo(() => {
     if (!vm || !isListMode(mapMode)) return null;
     return matchRows({
@@ -220,6 +222,10 @@ export default function App() {
     const m = new Map<string, string>();
     if (!hintsActive) return m;
     // REIT タブでは、該当する REIT の建物を、スポンサー（何系か）の不動産会社と同じ色で塗る
+    if (mapMode.kind === "tenure") {
+      for (const cid of hintMatchedShown ?? []) m.set(cid, FILTER_HIGHLIGHT_COLOR);
+      return m;
+    }
     if (mapMode.kind === "reit") {
       for (const [cid, b] of hintIndex.byCid) {
         if (hintMatchedShown && !hintMatchedShown.has(cid)) continue;

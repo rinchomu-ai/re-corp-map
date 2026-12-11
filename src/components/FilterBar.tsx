@@ -6,6 +6,7 @@ import { companyMajorColor } from "../domain/companyColors";
 import { normalizeCompany } from "../domain/companyNotes";
 import { availableGroups, isGroupOn, toggleGroup } from "../domain/roleGroups";
 import { href } from "../router";
+import { TENURE_KINDS } from "../domain/tenure";
 import { ESTATE_MIN_BUILDINGS_UNVERIFIED, isEstateCompany } from "../domain/estateCompany";
 
 type ChipCompany = Company & { is_unverified?: boolean; revenue?: number | null; is_real_estate?: boolean };
@@ -188,6 +189,27 @@ export function FilterBar({
         </a>
       </div>
 
+      <div className="chips" role="toolbar" aria-label="区分で絞り込む">
+        <span className="chip__count">区分</span>
+        {TENURE_KINDS.map((k) => {
+          const cur = mode.kind === "tenure" ? mode.kinds : [];
+          const on = cur.includes(k.code);
+          return (
+            <button
+              key={k.code}
+              className={`chip ${on ? "chip--on" : ""}`}
+              aria-pressed={on}
+              onClick={() => {
+                const next = on ? cur.filter((c) => c !== k.code) : [...cur, k.code];
+                onChange(next.length ? { kind: "tenure", kinds: next } : { kind: "normal" });
+              }}
+            >
+              {k.label}
+            </button>
+          );
+        })}
+      </div>
+
       <div className="chips" role="toolbar" aria-label={tab === "all" ? "会社で絞り込む" : tab === "estate" ? "不動産会社で絞り込む" : tab === "reit" ? "REITで絞り込む" : "ゼネコンで絞り込む"}>
         <button className={`chip chip--all ${allOn ? "chip--on" : ""}`} aria-pressed={allOn} onClick={() => onChange(allMode)}>
           {tab === "reit" ? "REITすべて" : "絞り込みなし"}
@@ -243,6 +265,17 @@ export function FilterBar({
               })}
             </div>
           )}
+        </div>
+      )}
+      {mode.kind === "tenure" && (
+        <div className="filterbar" aria-live="polite">
+          <div className="filterbar__head">
+            <strong>区分</strong>：{mode.kinds.map((c) => TENURE_KINDS.find((k) => k.code === c)?.label).join("・")}（推定を含む）
+            <span className="filterbar__count">該当 {matchedCount ?? 0}棟</span>
+            <button className="btn btn--small" onClick={() => onChange({ kind: "normal" })}>
+              解除
+            </button>
+          </div>
         </div>
       )}
       {mode.kind === "reit" && (

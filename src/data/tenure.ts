@@ -13,6 +13,15 @@ function load() {
   return promise;
 }
 
+/** 全建物の区分表（絞り込み用。読み込めるまで null） */
+export function useTenureMap(enabled: boolean): Record<string, string> | null {
+  const [m, setM] = useState<Record<string, string> | null>(null);
+  useEffect(() => {
+    if (enabled) load().then(setM);
+  }, [enabled]);
+  return m;
+}
+
 export function useTenure(cid: string | undefined): string | null {
   const [code, setCode] = useState<string | null>(null);
   useEffect(() => {
