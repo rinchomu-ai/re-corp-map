@@ -1111,5 +1111,330 @@
   "unknown": [
    "owner"
   ]
+ },
+ "way/129533470": {
+  "name": "ザ・タワー＆パークス田園都市溝の口",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "三井住友建設",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0013049/"
+   },
+   {
+    "role": "designer",
+    "company": "三井住友建設",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0013049/"
+   },
+   {
+    "role": "developer",
+    "company": "住友不動産",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/kawasaki/kawa-103mizono.htm",
+    "note": "大京と（建築主）"
+   },
+   {
+    "role": "developer",
+    "company": "大京",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/kawasaki/kawa-103mizono.htm",
+    "note": "住友不動産と（建築主）"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/129533462": {
+  "name": "ザ・タワー＆パークス田園都市溝の口",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "三井住友建設",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0013049/",
+    "note": "同名の別棟（高さ近い）"
+   },
+   {
+    "role": "developer",
+    "company": "住友不動産",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/kawasaki/kawa-103mizono.htm",
+    "note": "大京と"
+   },
+   {
+    "role": "developer",
+    "company": "大京",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/kawasaki/kawa-103mizono.htm",
+    "note": "住友不動産と"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/225816495": {
+  "name": "パークタワー東戸塚（ニューシティ東戸塚タワーズシティ）",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/yokohama/yokohama103tozuka.htm"
+   },
+   {
+    "role": "designer",
+    "company": "熊谷組",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/yokohama/yokohama103tozuka.htm"
+   },
+   {
+    "role": "developer",
+    "company": "三井不動産",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/yokohama/yokohama103tozuka.htm",
+    "note": "相模鉄道・新日石不動産と"
+   },
+   {
+    "role": "developer",
+    "company": "相模鉄道",
+    "source_url": "https://www.eonet.ne.jp/~building-pc/yokohama/yokohama103tozuka.htm",
+    "note": "同"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/1383933417": {
+  "name": "アーバンビュー渚ガーデンタワーヴィレッジ2番館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.athome.co.jp/bldg-library/hiroshima/hiroshima_saeki/101054/"
+   },
+   {
+    "role": "designer",
+    "company": "坂倉建築研究所",
+    "source_url": "https://library.smtrc.jp/mansion/1107129.html",
+    "note": "8番館の記載。同団地"
+   }
+  ],
+  "unknown": [
+   "developer",
+   "owner"
+  ]
+ },
+ "way/249490974": {
+  "name": "スカイレジデンシャルタワーズ ノースウイング",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "佐藤工業",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0001996/"
+   },
+   {
+    "role": "developer",
+    "company": "住友不動産",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0001996/",
+    "note": "分譲"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ },
+ "way/528029542": {
+  "name": "パークホームズ浦和仲町",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "川口土木建築工業",
+    "source_url": "https://www.athome.co.jp/bldg-library/saitama/saitama_urawa/39001/",
+    "note": "19階・2013年竣工の棟と推定"
+   },
+   {
+    "role": "developer",
+    "company": "三井不動産レジデンシャル",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%BC%E3%82%AF%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%BA%E6%B5%A6%E5%92%8C%E4%BB%B2%E7%94%BA",
+    "note": "パークホームズは三井不動産レジデンシャルのブランド"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ },
+ "way/686274950": {
+  "name": "プラウド与野",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鴻池組",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000063832/"
+   },
+   {
+    "role": "developer",
+    "company": "野村不動産",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000063832/",
+    "note": "分譲"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ },
+ "way/169207136": {
+  "name": "パークサイドタワーコスモ川口ステーションフロント",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "前田建設工業",
+    "source_url": "https://www.athome.co.jp/bldg-library/saitama/kawaguchi/35944/"
+   },
+   {
+    "role": "designer",
+    "company": "コプラン設計事務所",
+    "source_url": "https://myhome.nifty.com/ouchi-research/mansion/gr_35979/",
+    "note": "千代田設計と"
+   },
+   {
+    "role": "designer",
+    "company": "千代田設計",
+    "source_url": "https://myhome.nifty.com/ouchi-research/mansion/gr_35979/",
+    "note": "コプランと"
+   },
+   {
+    "role": "developer",
+    "company": "リクルートコスモス",
+    "source_url": "https://www.athome.co.jp/bldg-library/saitama/kawaguchi/35944/",
+    "note": "施主（埼玉建興と）"
+   },
+   {
+    "role": "developer",
+    "company": "埼玉建興",
+    "source_url": "https://www.athome.co.jp/bldg-library/saitama/kawaguchi/35944/",
+    "note": "施主（リクルートコスモスと）"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/262686794": {
+  "name": "東急ドエル・コンセールタワー所沢",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://www.athome.co.jp/bldg-library/saitama/tokorozawa/2099/"
+   },
+   {
+    "role": "developer",
+    "company": "東急不動産",
+    "source_url": "https://www.athome.co.jp/bldg-library/saitama/tokorozawa/2099/",
+    "note": "施主・分譲"
+   }
+  ],
+  "unknown": [
+   "owner",
+   "designer"
+  ]
+ },
+ "way/1015712906": {
+  "name": "東急ドエル・スカイマークタワー川口",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000021222/",
+    "note": "大林組・東急建設ほか"
+   },
+   {
+    "role": "general_contractor",
+    "company": "東急建設",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000021222/",
+    "note": "同"
+   },
+   {
+    "role": "designer",
+    "company": "東急設計コンサルタント",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000021222/",
+    "note": "GA建築設計社とする掲載もあり"
+   },
+   {
+    "role": "developer",
+    "company": "東急不動産",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000021222/",
+    "note": "分譲"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
+ },
+ "way/564024351": {
+  "name": "リズムタワーⅠ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "佐藤工業",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000005885/",
+    "note": "ふじみ野市"
+   },
+   {
+    "role": "designer",
+    "company": "久米設計",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000005885/"
+   },
+   {
+    "role": "designer",
+    "company": "佐藤工業",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000005885/"
+   }
+  ],
+  "unknown": [
+   "developer",
+   "owner"
+  ]
+ },
+ "way/564024350": {
+  "name": "リズムタワーⅡ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "佐藤工業",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000005885/",
+    "note": "ふじみ野市。Ⅰ・Ⅱの2棟構成"
+   },
+   {
+    "role": "designer",
+    "company": "久米設計",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000005885/"
+   }
+  ],
+  "unknown": [
+   "developer",
+   "owner"
+  ]
+ },
+ "way/545062487": {
+  "name": "ナイスロイヤルタワー宇都宮中央",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "東武建設",
+    "source_url": "https://www.adcore.co.jp/works/13123/"
+   },
+   {
+    "role": "designer",
+    "company": "エイワ設計コンサルタント",
+    "source_url": "https://www.adcore.co.jp/works/13123/"
+   },
+   {
+    "role": "developer",
+    "company": "ナイス",
+    "source_url": "https://www.adcore.co.jp/works/13123/",
+    "note": "事業主"
+   }
+  ],
+  "unknown": [
+   "owner"
+  ]
  }
 }
