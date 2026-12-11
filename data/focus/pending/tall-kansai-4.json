@@ -1,0 +1,271 @@
+{
+ "way/721237104": {
+  "name": "タワーズランド北野田 セントラルタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "長谷工コーポレーション",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000218679/",
+    "note": "施工（他社との共同の可能性あり）"
+   },
+   {
+    "role": "developer",
+    "company": "スペースデザイン",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000218679/",
+    "note": "施主（分譲時）"
+   },
+   {
+    "role": "developer",
+    "company": "広成建設",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000218679/",
+    "note": "施主に併記（分譲時）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1071278817": {
+  "name": "ジオ天六ツインタワーズ　EASTTOWER",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "フジタ",
+    "source_url": "https://www.livable.co.jp/mansion/library/0000232553/",
+    "note": "設計・施工"
+   },
+   {
+    "role": "developer",
+    "company": "阪急阪神不動産",
+    "source_url": "https://smtrc.jp/detail/printPage?propertyId=941429",
+    "note": "売主（旧・阪急不動産）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1071278818": {
+  "name": "ジオ天六ツインタワーズ　WESTTOWER",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "フジタ",
+    "source_url": "https://www.livable.co.jp/mansion/library/0000232553/",
+    "note": "設計・施工"
+   },
+   {
+    "role": "developer",
+    "company": "阪急阪神不動産",
+    "source_url": "https://smtrc.jp/detail/printPage?propertyId=941429",
+    "note": "売主（旧・阪急不動産）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1491390177": {
+  "name": "ザ・タワー枚方",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "同名の物件が資料に出ず"
+ },
+ "way/1297139783": {
+  "name": "パデシオン六地蔵ザ・タワーレジデンス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "睦備建設",
+    "source_url": "https://www.nomu.com/mansion/library/id/P0033711/",
+    "note": "施工・掲示板では売主も同社・未確認"
+   },
+   {
+    "role": "developer",
+    "company": "睦備建設",
+    "source_url": "https://www.e-mansion.co.jp/bbs/thread/147553/",
+    "note": "売主・掲示板の書き込み・未確認"
+   }
+  ],
+  "unknown": []
+ },
+ "way/292312314": {
+  "name": "クロスレジデンス大阪新町",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "旧名ベルファース大阪新町。賃貸サイトのみで出ず"
+ },
+ "way/293485728": {
+  "name": "ワコーレ大阪新町タワーレジデンス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鴻池組",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000808935/overview/",
+    "note": "施工"
+   },
+   {
+    "role": "developer",
+    "company": "和田興産",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000808935/overview/",
+    "note": "売主"
+   }
+  ],
+  "unknown": []
+ },
+ "way/914036646": {
+  "name": "ジオ福島野田TheMarks",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "長谷工コーポレーション",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000809131/",
+    "note": "施工"
+   },
+   {
+    "role": "developer",
+    "company": "阪急阪神不動産",
+    "source_url": "https://www.e-mansion.co.jp/bbs/thread/628715/",
+    "note": "売主（旧・阪急不動産）"
+   },
+   {
+    "role": "developer",
+    "company": "阪神電気鉄道",
+    "source_url": "https://www.e-mansion.co.jp/bbs/thread/628715/",
+    "note": "売主・掲示板・未確認"
+   },
+   {
+    "role": "developer",
+    "company": "住友商事",
+    "source_url": "https://www.e-mansion.co.jp/bbs/thread/628715/",
+    "note": "売主・掲示板のみ・未確認"
+   }
+  ],
+  "unknown": []
+ },
+ "way/288137030": {
+  "name": "ノルデンタワー新大阪",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "同名の資料が出ず"
+ },
+ "way/241873785": {
+  "name": "ザ・ビー大阪御堂筋",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "東京建物",
+    "source_url": "https://honichi.com/news/2019/05/22/o-saka-no-sho-ch/",
+    "note": "ホテルの開発主体"
+   }
+  ],
+  "unknown": [
+   "general_contractor"
+  ]
+ },
+ "way/231660876": {
+  "name": "ノルデンタワー南森町プレミアム",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "賃貸サイトのみで出ず"
+ },
+ "way/657632739": {
+  "name": "G棟 サンタワーレジデンス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000230566/",
+    "note": "サンマークスだいにち全体の施工（他社併記）・未確認"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000230566/",
+    "note": "同上・未確認"
+   },
+   {
+    "role": "developer",
+    "company": "東急不動産",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000230566/",
+    "note": "施主（団地全体・他社併記）・未確認"
+   },
+   {
+    "role": "developer",
+    "company": "三洋ホームズ",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000230566/",
+    "note": "同上・未確認"
+   }
+  ],
+  "unknown": []
+ },
+ "way/260689738": {
+  "name": "ローレルタワー夕陽丘 イーストレジデンス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "フジタ",
+    "source_url": "https://smtrc.jp/detail/printPage?propertyId=941051",
+    "note": "施工"
+   },
+   {
+    "role": "developer",
+    "company": "近鉄不動産",
+    "source_url": "https://smtrc.jp/detail/printPage?propertyId=941051",
+    "note": "分譲会社"
+   },
+   {
+    "role": "developer",
+    "company": "三井不動産レジデンシャル",
+    "source_url": "https://smtrc.jp/detail/printPage?propertyId=941051",
+    "note": "分譲会社"
+   },
+   {
+    "role": "developer",
+    "company": "アーバネックス",
+    "source_url": "https://smtrc.jp/detail/printPage?propertyId=941051",
+    "note": "分譲会社"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1134396429": {
+  "name": "ローレルスクエア八戸ノ里",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大日本土木",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000230741/",
+    "note": "施工"
+   },
+   {
+    "role": "developer",
+    "company": "近畿日本鉄道",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000230741/",
+    "note": "旧分譲主"
+   },
+   {
+    "role": "developer",
+    "company": "近鉄不動産",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000230741/",
+    "note": "施主に併記"
+   }
+  ],
+  "unknown": []
+ },
+ "way/496909113": {
+  "name": "ファミールハイツ2番館",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "2番館の資料は出ず（1番館のみ）"
+ }
+}
