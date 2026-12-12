@@ -1,0 +1,262 @@
+{
+ "way/608174195": {
+  "name": "グランドメゾン新梅田タワーTHECLUBRESIDENCE",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0201314/",
+    "note": "施工会社欄"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/2510/p17-18guranmezonnshinnumeda.pdf",
+    "note": "大阪府資料の設計者（竹中工務店大阪一級建築士事務所）"
+   }
+  ],
+  "unknown": []
+ },
+ "way/179071374": {
+  "name": "ローレルタワーサンクタス梅田",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0016314/",
+    "note": "施工会社欄"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0016314/",
+    "note": "設計会社欄"
+   },
+   {
+    "role": "developer",
+    "company": "近鉄不動産",
+    "source_url": "https://www.mec-h.com/selection/detail/B03367",
+    "note": "分譲会社"
+   },
+   {
+    "role": "developer",
+    "company": "オリックス・リアルエステート",
+    "source_url": "https://www.mec-h.com/selection/detail/B03367",
+    "note": "分譲会社"
+   }
+  ],
+  "unknown": []
+ },
+ "way/246617789": {
+  "name": "N.Y.タワーHIGOBASHI",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "錢高組",
+    "source_url": "https://www.mec-h.com/selection/detail/B05005",
+    "note": "施工会社欄（D'グラフォート大阪N.Y.タワーHIGOBASHI）"
+   },
+   {
+    "role": "developer",
+    "company": "大和ハウス工業",
+    "source_url": "https://www.mec-h.com/selection/detail/B05005",
+    "note": "分譲会社"
+   }
+  ],
+  "unknown": []
+ },
+ "way/249342093": {
+  "name": "シティタワー大阪福島",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "奥村組",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0042875/",
+    "note": "施工会社欄"
+   },
+   {
+    "role": "developer",
+    "company": "住友不動産",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0042875/",
+    "note": "分譲会社"
+   }
+  ],
+  "unknown": []
+ },
+ "way/289009961": {
+  "name": "福島ガーデンタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "奥村組",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0042876/",
+    "note": "施工（福島ガーデンズタワー）"
+   },
+   {
+    "role": "developer",
+    "company": "野村不動産",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0042876/",
+    "note": "分譲会社"
+   },
+   {
+    "role": "developer",
+    "company": "中央商事",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0042876/",
+    "note": "分譲会社"
+   },
+   {
+    "role": "developer",
+    "company": "東京建物",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0042876/",
+    "note": "分譲会社"
+   }
+  ],
+  "unknown": []
+ },
+ "way/254415107": {
+  "name": "グランドメゾン京町堀タワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "長谷工コーポレーション",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000230418/overview/",
+    "note": "施工"
+   },
+   {
+    "role": "developer",
+    "company": "積水ハウス",
+    "source_url": "https://www.livable.co.jp/mansion/library/000000230418/overview/",
+    "note": "事業主"
+   }
+  ],
+  "unknown": [
+   "designer"
+  ]
+ },
+ "way/697898873": {
+  "name": "ローレルスクエア健都ザ・レジデンスC棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "長谷工コーポレーション",
+    "source_url": "https://nikkenren.com/kenchiku/sb/pdf/607/20-037.pdf",
+    "note": "ローレルスクエア健都ザ・レジデンス全体の施工・棟別は未確認"
+   },
+   {
+    "role": "developer",
+    "company": "近鉄不動産",
+    "source_url": "https://www.atpress.ne.jp/news/127686",
+    "note": "事業者（主幹事・他に大和ハウス工業・名鉄不動産）・棟別は未確認"
+   },
+   {
+    "role": "developer",
+    "company": "大和ハウス工業",
+    "source_url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/016/148/116111895045.pdf",
+    "note": "事業者・棟別は未確認"
+   },
+   {
+    "role": "developer",
+    "company": "名鉄不動産",
+    "source_url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/016/148/116111895045.pdf",
+    "note": "事業者・棟別は未確認"
+   }
+  ],
+  "unknown": []
+ },
+ "way/707568416": {
+  "name": "ローレルスクエア健都ザ・レジデンスD棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "長谷工コーポレーション",
+    "source_url": "https://nikkenren.com/kenchiku/sb/pdf/607/20-037.pdf",
+    "note": "ローレルスクエア健都ザ・レジデンス全体の施工・棟別は未確認"
+   },
+   {
+    "role": "developer",
+    "company": "近鉄不動産",
+    "source_url": "https://www.atpress.ne.jp/news/127686",
+    "note": "事業者（主幹事・他に大和ハウス工業・名鉄不動産）・棟別は未確認"
+   },
+   {
+    "role": "developer",
+    "company": "大和ハウス工業",
+    "source_url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/016/148/116111895045.pdf",
+    "note": "事業者・棟別は未確認"
+   },
+   {
+    "role": "developer",
+    "company": "名鉄不動産",
+    "source_url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/016/148/116111895045.pdf",
+    "note": "事業者・棟別は未確認"
+   }
+  ],
+  "unknown": []
+ },
+ "way/697898874": {
+  "name": "ローレルスクエア健都ザ・レジデンスE棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "長谷工コーポレーション",
+    "source_url": "https://nikkenren.com/kenchiku/sb/pdf/607/20-037.pdf",
+    "note": "ローレルスクエア健都ザ・レジデンス全体の施工・棟別は未確認"
+   },
+   {
+    "role": "developer",
+    "company": "近鉄不動産",
+    "source_url": "https://www.atpress.ne.jp/news/127686",
+    "note": "事業者（主幹事・他に大和ハウス工業・名鉄不動産）・棟別は未確認"
+   },
+   {
+    "role": "developer",
+    "company": "大和ハウス工業",
+    "source_url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/016/148/116111895045.pdf",
+    "note": "事業者・棟別は未確認"
+   },
+   {
+    "role": "developer",
+    "company": "名鉄不動産",
+    "source_url": "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/016/148/116111895045.pdf",
+    "note": "事業者・棟別は未確認"
+   }
+  ],
+  "unknown": []
+ },
+ "way/257216670": {
+  "name": "バリタワー",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "同名の資料が出ず"
+ },
+ "way/228010151": {
+  "name": "本町南ガーデンシティ",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "同名の資料が出ず"
+ },
+ "way/657632741": {
+  "name": "A棟 ジアスタワーレジデンス",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "同名の資料が出ず"
+ },
+ "way/657632742": {
+  "name": "B棟 エアタワーレジデンス",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "サンマークスだいにちの記載が出ず"
+ }
+}
