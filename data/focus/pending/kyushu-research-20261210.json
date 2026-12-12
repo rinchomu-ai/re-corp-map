@@ -284,7 +284,38 @@
  },
  "way/717026549": {
   "name": "ライオンズタワー新大工町（新大工町ファンスクエア）",
-  "relations": [],
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://sumaity.com/mansion_new/prop_7652/",
+    "note": "戸田・上滝・谷川特定建設工事共同企業体（物件概要）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "谷川建設",
+    "source_url": "https://sumaity.com/mansion_new/prop_7652/",
+    "note": "同上（谷川は建設会社名と見られ未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "新大工町地区市街地再開発組合",
+    "source_url": "https://sumaity.com/mansion_new/prop_7652/",
+    "note": "事業主"
+   },
+   {
+    "role": "developer",
+    "company": "大京",
+    "source_url": "https://sumaity.com/mansion_new/prop_7652/",
+    "note": "売主"
+   },
+   {
+    "role": "developer",
+    "company": "三菱地所レジデンス",
+    "source_url": "https://sumaity.com/mansion_new/prop_7652/",
+    "note": "売主"
+   }
+  ],
   "unknown": [
    "general_contractor"
   ],
@@ -1040,6 +1071,129 @@
  },
  "way/1043615970": {
   "name": "No.63オリエントキャピタルタワー",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず"
+ },
+ "way/184515452": {
+  "name": "ダイアパレスグランデージ文教",
+  "relations": [],
+  "unknown": [
+   "general_contractor"
+  ],
+  "memo": "標準検索1回で出ず（別地域のダイアパレスのみ）"
+ },
+ "way/717612132": {
+  "name": "ダイアパレス長崎ステーションプラザ",
+  "relations": [],
+  "unknown": [
+   "general_contractor"
+  ],
+  "memo": "標準検索1回で出ず"
+ },
+ "way/787401248": {
+  "name": "GLOBAL VIEW 長崎",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず"
+ },
+ "way/528438810": {
+  "name": "ドエル五島町",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず"
+ },
+ "way/832828911": {
+  "name": "ＶＥＧＡ岩屋ツインタワー",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず"
+ },
+ "way/662069595": {
+  "name": "GRANFOREHAKOZAKIPREMIERE",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "上村建設",
+    "source_url": "https://t23m-navi.jp/indexes/d/4207979",
+    "note": "マンションナビ（箱崎1丁目14階建と照合）"
+   },
+   {
+    "role": "developer",
+    "company": "コーセーアールイー",
+    "source_url": "https://t23m-navi.jp/indexes/d/4207979",
+    "note": "旧分譲主"
+   },
+   {
+    "role": "developer",
+    "company": "コーセーアセットプラン",
+    "source_url": "https://t23m-navi.jp/indexes/d/4207979",
+    "note": "旧分譲主"
+   }
+  ],
+  "unknown": [],
+  "memo": ""
+ },
+ "way/668420897": {
+  "name": "JGMベリテュード箱崎公園セカンドステージ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "九州建設",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0090328/",
+    "note": "分譲時パンフ掲載"
+   },
+   {
+    "role": "developer",
+    "company": "じゅう",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0090328/",
+    "note": "分譲会社"
+   }
+  ],
+  "unknown": [],
+  "memo": ""
+ },
+ "way/661095744": {
+  "name": "セゾンドール貝塚",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず（大阪の貝塚ばかりヒット）"
+ },
+ "way/247848813": {
+  "name": "西新ヴィンテージ山口",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず"
+ },
+ "way/1088695874": {
+  "name": "Royal River View",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "標準検索1回で出ず"
+ },
+ "way/268876429": {
+  "name": "シェーネブルク",
   "relations": [],
   "unknown": [
    "general_contractor",
