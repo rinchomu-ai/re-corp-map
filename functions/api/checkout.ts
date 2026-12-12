@@ -34,7 +34,7 @@ export async function onRequestPost({ request, env }: Ctx) {
       locale: "ja",
       // Stripe が販売者になって各国の税を扱う仕組み（Managed Payments）は使わない。国内向けの月額プランなので自分で販売する
       "managed_payments[enabled]": "false",
-      success_url: `${app}/#/account?paid=1`,
+      success_url: `${app}/?paid=1#/account`,
       cancel_url: `${app}/#/account`,
     });
     return json({ url: s.url });
