@@ -917975,8 +917975,11 @@
    ]
   },
   "way/660928355": {
-   "checked_at": "2026-12-09",
-   "unknown": [],
+   "checked_at": "2026-12-12",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
    "name": "アーベインルネス貝塚８号棟",
    "relations": [
     {
@@ -917991,7 +917994,8 @@
      "source_url": "https://www.ur-net.go.jp/chintai/kyushu/fukuoka/90_1760.html",
      "note": "UR賃貸住宅の団地「アーベインルネス貝塚」（福岡県）の座標付近。UR都市機構の賃貸住宅ページ"
     }
-   ]
+   ],
+   "memo": "標準検索1回で出ず（ポータルの分譲・施工欄が空）"
   },
   "way/660928382": {
    "checked_at": "2026-12-09",
@@ -927834,6 +927838,56 @@
     "developer"
    ],
    "name": "シェーネブルク",
+   "relations": [],
+   "memo": "標準検索1回で出ず"
+  },
+  "way/556952705": {
+   "checked_at": "2026-12-12",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "エバーライフリバーサイド飯塚壱番館",
+   "relations": [],
+   "memo": "標準検索1回で出ず（ポータルの分譲・施工欄が空）"
+  },
+  "way/666387968": {
+   "checked_at": "2026-12-12",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "ベイサージュ箱崎",
+   "relations": [],
+   "memo": "標準検索1回で出ず"
+  },
+  "way/662556878": {
+   "checked_at": "2026-12-12",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "ＲＵＳＳＩＥ筥崎宮前",
+   "relations": [],
+   "memo": "標準検索1回で出ず"
+  },
+  "way/661639283": {
+   "checked_at": "2026-12-12",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "モア・フィールド箱崎2",
+   "relations": [],
+   "memo": "標準検索1回で出ず"
+  },
+  "way/661095749": {
+   "checked_at": "2026-12-12",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "クラブオリエントNo.102マリナゲート2",
    "relations": [],
    "memo": "標準検索1回で出ず"
   }
