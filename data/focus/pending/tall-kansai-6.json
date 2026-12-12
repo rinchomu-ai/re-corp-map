@@ -1,0 +1,135 @@
+{
+ "way/248656862": {
+  "name": "エステムコート大阪中之島南",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鴻池組",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0043028/",
+    "note": "施工会社欄（大阪本店）"
+   },
+   {
+    "role": "developer",
+    "company": "日商エステム",
+    "source_url": "https://t23m-navi.jp/indexes/d/421882",
+    "note": "旧分譲主"
+   }
+  ],
+  "unknown": []
+ },
+ "way/247762770": {
+  "name": "セントプレイス グランドプレミオ",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "東レ建設",
+    "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+    "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "栄泉不動産",
+    "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+    "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "名鉄不動産",
+    "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+    "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "三洋ホームズ",
+    "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+    "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "阪急不動産",
+    "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+    "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "長谷工コーポレーション",
+    "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+    "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+   }
+  ],
+  "unknown": [
+   "general_contractor"
+  ]
+ },
+ "way/247762691": {
+  "name": "セントプレイス グランドプレミオ",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "東レ建設",
+    "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+    "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "栄泉不動産",
+    "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+    "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "名鉄不動産",
+    "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+    "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "三洋ホームズ",
+    "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+    "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "阪急不動産",
+    "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+    "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+   },
+   {
+    "role": "developer",
+    "company": "長谷工コーポレーション",
+    "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+    "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+   }
+  ],
+  "unknown": [
+   "general_contractor"
+  ]
+ },
+ "way/234990136": {
+  "name": "ベルマージュ堺弐番館",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "弐番館の資料が出ず（壱番館のみ）"
+ },
+ "way/157630123": {
+  "name": "アメニティコート西宮北口",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "同名の資料が出ず"
+ },
+ "way/227894858": {
+  "name": "BPRレジデンス江坂",
+  "relations": [],
+  "unknown": [
+   "general_contractor",
+   "developer"
+  ],
+  "memo": "同名の資料が出ず"
+ }
+}

@@ -592402,7 +592402,7 @@
    ]
   },
   "way/248656862": {
-   "checked_at": "2026-11-29",
+   "checked_at": "2026-12-12",
    "unknown": [],
    "name": "エステムコート大阪中之島南",
    "relations": [
@@ -592411,6 +592411,12 @@
      "company": "日商エステム",
      "source_url": "https://t23m-navi.jp/indexes/d/860641",
      "note": "2002年3月築・13階（マンションナビ「エステムコート大阪中之島」大阪府大阪市西区土佐堀１丁目５－１５）。旧分譲主"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0043028/",
+     "note": "施工会社欄（大阪本店）"
     }
    ]
   },
@@ -830861,7 +830867,7 @@
    "completed_year": 2003
   },
   "way/247762691": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-12",
    "unknown": [],
    "name": "セントプレイス グランドプレミオ",
    "relations": [
@@ -830888,6 +830894,36 @@
      "company": "阪急不動産ほか",
      "source_url": "https://bb-building.net/tatemono/osaka/299.html",
      "note": "建築主 三洋ホームズ・阪急不動産ほか。セントプレイスシティ（2009年・19階 15階）bb-building.net。照合:名前一致・41m"
+    },
+    {
+     "role": "developer",
+     "company": "東レ建設",
+     "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+     "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "栄泉不動産",
+     "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+     "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "名鉄不動産",
+     "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+     "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "阪急不動産",
+     "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+     "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+     "note": "分譲会社（敷地全体の6社・棟別は未確認）"
     }
    ],
    "completed_year": 2009
@@ -898652,8 +898688,11 @@
    ]
   },
   "way/234990136": {
-   "checked_at": "2026-12-09",
-   "unknown": [],
+   "checked_at": "2026-12-12",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
    "name": "ベルマージュ堺弐番館",
    "relations": [
     {
@@ -898668,7 +898707,8 @@
      "source_url": "https://www.ur-net.go.jp/chintai/kansai/osaka/80_4370.html",
      "note": "UR賃貸住宅の団地「ベルマージュ堺弐番館」（大阪府）の座標付近。UR都市機構の賃貸住宅ページ"
     }
-   ]
+   ],
+   "memo": "弐番館の資料が出ず（壱番館のみ）"
   },
   "way/234990146": {
    "checked_at": "2026-12-09",
@@ -927890,6 +927930,71 @@
    "name": "クラブオリエントNo.102マリナゲート2",
    "relations": [],
    "memo": "標準検索1回で出ず"
+  },
+  "way/247762770": {
+   "checked_at": "2026-12-12",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "セントプレイス グランドプレミオ",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東レ建設",
+     "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+     "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "栄泉不動産",
+     "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+     "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "名鉄不動産",
+     "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+     "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "三洋ホームズ",
+     "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+     "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "阪急不動産",
+     "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+     "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.mec-h.com/selection/detail/B05128/2",
+     "note": "分譲会社（敷地全体の6社・棟別は未確認）"
+    }
+   ]
+  },
+  "way/157630123": {
+   "checked_at": "2026-12-12",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "アメニティコート西宮北口",
+   "relations": [],
+   "memo": "同名の資料が出ず"
+  },
+  "way/227894858": {
+   "checked_at": "2026-12-12",
+   "unknown": [
+    "general_contractor",
+    "developer"
+   ],
+   "name": "BPRレジデンス江坂",
+   "relations": [],
+   "memo": "同名の資料が出ず"
   }
  }
 }
