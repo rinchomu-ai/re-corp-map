@@ -82,6 +82,17 @@ export function analyze(polys: Poly[], informed: (cid: string) => boolean) {
   return { groups, mpu };
 }
 
+/** 全部のリング（外周・穴・複数部分）で偶奇判定。穴（中庭）の中は内側とみなさない */
+function pointInRings(x: number, y: number, rings: [number, number][][]) {
+  let c = false;
+  for (const r of rings) if (pointIn(x, y, r)) c = !c;
+  return c;
+}
+function pointIn(x: number, y: number, r: [number, number][]) {
+  let c = false;
+  for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const a = r[i], b = r[j]; if (a[1] > y !== b[1] > y && x < ((b[0] - a[0]) * (y - a[1])) / (b[1] - a[1]) + a[0]) c = !c; }
+  return c;
+}
 /** 確認用：会社情報のある建物 A のまわりで、情報のない B が「名前が包含」または「無名で壁を大きく共有」 */
 export function reviewPairs(polys: Poly[], informed: (cid: string) => boolean, autoMembers: Set<string>): Review[] {
   const out: Review[] = [];
@@ -104,14 +115,17 @@ export function reviewPairs(polys: Poly[], informed: (cid: string) => boolean, a
       if (a.bbox[0] > b.bbox[2] + TOL || b.bbox[0] > a.bbox[2] + TOL || a.bbox[1] > b.bbox[3] + TOL || b.bbox[1] > a.bbox[3] + TOL) continue;
       const ka = sameNameKey(a.name), kb = sameNameKey(b.name);
       let kind: string | null = null;
-      if (kb && ka && ka !== kb && (ka.includes(kb) || kb.includes(ka)) && !differsOnlyBySerial(a.name!, b.name!)) kind = "名前が片方を含む";
+      // 真上に重なる：無名の B が A の枠の中に収まり、中心が A の内側（上部・屋根・低層部が別の形のとき）
+      const overlap = !b.name && b.bbox[0] >= a.bbox[0] - 2 && b.bbox[2] <= a.bbox[2] + 2 && b.bbox[1] >= a.bbox[1] - 2 && b.bbox[3] <= a.bbox[3] + 2 && b.area < a.area && pointInRings((b.bbox[0] + b.bbox[2]) / 2, (b.bbox[1] + b.bbox[3]) / 2, a.rings);
+      if (overlap) kind = "真上に重なる";
+      else if (kb && ka && ka !== kb && (ka.includes(kb) || kb.includes(ka)) && !differsOnlyBySerial(a.name!, b.name!)) kind = "名前が片方を含む";
       else if (!b.name && b.area * mpu * mpu >= 30) kind = "無名で壁を大きく共有";
       if (!kind) continue;
       const key = a.cid + ">" + b.cid;
       if (seen.has(key)) continue;
-      const s = Math.min(sharedLength(a, b, TOL), sharedLength(b, a, TOL));
+      const s = kind === "真上に重なる" ? b.perim : Math.min(sharedLength(a, b, TOL), sharedLength(b, a, TOL));
       const m = s * mpu;
-      if (kind === "無名で壁を大きく共有" ? !(m >= 8 && s >= 0.3 * b.perim) : s < MIN_SHARED) continue;
+      if (kind === "真上に重なる") { /* 条件は上で確認済み */ } else if (kind === "無名で壁を大きく共有" ? !(m >= 8 && s >= 0.3 * b.perim) : s < MIN_SHARED) continue;
       seen.add(key);
       out.push({ kind, informed: a.cid, informedName: a.name, other: b.cid, otherName: b.name, sharedM: +m.toFixed(1), distM: 0, lng: +b.lng.toFixed(6), lat: +b.lat.toFixed(6), frac: +(s / b.perim).toFixed(2), aH: a.height ?? (a.levels ? a.levels * 3.5 : null), bH: b.height ?? (b.levels ? b.levels * 3.5 : null), bType: b.building });
     }
@@ -125,7 +139,7 @@ export function reviewPairs(polys: Poly[], informed: (cid: string) => boolean, a
  * Bが2つ以上の情報ありの建物に当てはまる（どちらの部分か決められない）ものは除く。
  */
 export function unnamedParts(review: Review[]): Group[] {
-  const ok = review.filter((v) => v.kind === "無名で壁を大きく共有" && ((v.frac ?? 0) >= 0.5 && v.sharedM >= 10 || (v.frac ?? 0) >= 0.3 && v.sharedM >= 25) && (v.aH ?? 0) >= 30 && (v.bH == null || v.bH <= v.aH!) && v.informedName);
+  const ok = review.filter((v) => v.kind === "真上に重なる" ? v.bH == null || v.bH <= (v.aH ?? 1e9) : v.kind === "無名で壁を大きく共有" && ((v.frac ?? 0) >= 0.5 && v.sharedM >= 10 || (v.frac ?? 0) >= 0.3 && v.sharedM >= 25) && (v.aH ?? 0) >= 30 && (v.bH == null || v.bH <= v.aH!) && v.informedName);
   const byB = new Map<string, Review[]>();
   for (const v of ok) (byB.get(v.other) ?? byB.set(v.other, []).get(v.other)!).push(v);
   const byA = new Map<string, Group>();

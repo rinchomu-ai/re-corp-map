@@ -28,3 +28,15 @@ describe("名前の判定", () => {
     expect(differsOnlyBySerial("A棟", "A棟")).toBe(false);
   });
 });
+
+import { unnamedParts, type Review } from "../scripts/groups/build-groups";
+describe("unnamedParts（無名の足元・屋根）", () => {
+  const v = (o: Partial<Review>): Review => ({ kind: "真上に重なる", informed: "a", informedName: "塔", other: "b", otherName: null, sharedM: 5, distM: 0, lng: 1, lat: 2, aH: 100, bH: null, ...o });
+  it("真上に重なる無名の形を入れる。本体より高いものは入れない", () => {
+    expect(unnamedParts([v({})])[0].members.map((m) => m.cid)).toEqual(["a", "b"]);
+    expect(unnamedParts([v({ bH: 150 })])).toEqual([]);
+  });
+  it("2つの建物に当てはまる形は入れない", () => {
+    expect(unnamedParts([v({}), v({ informed: "c" })])).toEqual([]);
+  });
+});
