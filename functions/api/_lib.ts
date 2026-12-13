@@ -7,7 +7,7 @@
  *   SUPABASE_URL             Supabase の URL（公開してよい値）
  *   SUPABASE_ANON_KEY        Supabase の anon キー（公開してよい値。ログイン中の利用者の確認に使う）
  *   SUPABASE_SERVICE_ROLE_KEY Supabase の service_role キー（契約状態の書き込みだけに使う）
- *   APP_URL                  公開URL（例: https://re-corp-map.pages.dev）
+ *   APP_URL                  公開URL（例: https://fudousanmap.pages.dev）
  *   ADMIN_EMAILS             管理ページを開ける会員のメールアドレス（カンマ区切り）
  */
 export interface Env {

@@ -1,6 +1,6 @@
 # 建物と企業マップ（re-corp-map）
 
-全国の建物を3D地図で表示し、建物ごとに運営・所有・開発・設計・施工などの関係企業を調べるWebサービスです。公開URLは https://re-corp-map.pages.dev です。
+全国の建物を3D地図で表示し、建物ごとに運営・所有・開発・設計・施工などの関係企業を調べるWebサービスです。公開URLは https://fudousanmap.pages.dev です（旧 https://re-corp-map.pages.dev も同じ内容を配信し、案内を出す）。
 
 今の状態（2026-11-29）：
 

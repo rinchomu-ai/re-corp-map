@@ -20,7 +20,7 @@
     "tiles:stats": "tsx scripts/tiles/stats.ts ../re-corp-map-work/out/japan-buildings.pmtiles",
     "update": "tsx scripts/update-all.ts",
     "update:full": "tsx scripts/update-all.ts --full",
-    "deploy:pages": "node scripts/check-deploy-env.mjs && npm run build && npx wrangler pages deploy dist --project-name re-corp-map --branch master"
+    "deploy:pages": "node scripts/check-deploy-env.mjs && npm run build && npx wrangler pages deploy dist --project-name fudousanmap --branch master && npx wrangler pages deploy dist --project-name re-corp-map --branch master"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.119.0",

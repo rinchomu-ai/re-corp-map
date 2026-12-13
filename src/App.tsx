@@ -26,6 +26,7 @@ import { BuildingCard } from "./components/BuildingCard";
 import { TriviaListPage } from "./components/Trivia";
 import { AccountPage } from "./pages/Account";
 import { PaidWelcome } from "./components/PaidWelcome";
+import { MovedNotice } from "./components/MovedNotice";
 import { useAuth } from "./auth/auth";
 import { FilterLimitNote, FREE_FILTER_LIMIT, QuotaBadge } from "./plan/QuotaUI";
 import { useQuota } from "./plan/quota";
@@ -629,6 +630,7 @@ export default function App() {
       )}
       {page}
       <PaidWelcome />
+      <MovedNotice />
     </div>
   );
 }
