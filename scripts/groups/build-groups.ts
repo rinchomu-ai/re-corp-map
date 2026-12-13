@@ -144,7 +144,9 @@ export function unnamedParts(review: Review[]): Group[] {
   for (const v of ok) (byB.get(v.other) ?? byB.set(v.other, []).get(v.other)!).push(v);
   const byA = new Map<string, Group>();
   for (const [, arr] of byB) {
-    if (arr.length > 1) continue;
+    // 複数の情報あり建物に当てはまるときは、接している長さが一番長いものが、2番目の2倍以上のときだけそれに入れる（そうでなければ決められないので入れない）
+    arr.sort((a, b) => b.sharedM - a.sharedM);
+    if (arr.length > 1 && arr[0].sharedM < 2 * arr[1].sharedM) continue;
     const v = arr[0];
     const g = byA.get(v.informed) ?? byA.set(v.informed, { id: v.informed, name: v.informedName!, members: [{ cid: v.informed, name: v.informedName, lng: 0, lat: 0, informed: true }], sharedM: 0 }).get(v.informed)!;
     g.members.push({ cid: v.other, name: null, lng: v.lng, lat: v.lat, informed: false });
