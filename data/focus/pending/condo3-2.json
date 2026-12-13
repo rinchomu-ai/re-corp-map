@@ -1,0 +1,20 @@
+{
+ "way/1245182876": {"name":"ローレルコート御器所駅前ザ・レジデンス","relations":[
+  {"role":"developer","company":"近鉄不動産","source_url":"https://www.rehouse.co.jp/mansionlibrary/ABM0196405/","note":"売主（分譲）。73戸。分譲時の記載"},
+  {"role":"general_contractor","company":"松井建設","source_url":"https://www.rehouse.co.jp/mansionlibrary/ABM0196405/","note":"施工。同上"}]},
+ "way/150705466": {"name":"ライオンズガーデン千種アーススクエア","relations":[
+  {"role":"developer","company":"大京","source_url":"https://www.rehouse.co.jp/mansionlibrary/ABM0014161/","note":"分譲会社（分譲当時の社名）。226戸"},
+  {"role":"general_contractor","company":"鴻池組","source_url":"https://www.rehouse.co.jp/mansionlibrary/ABM0014161/","note":"施工（名古屋支店）"}]},
+ "way/1271355817": {"name":"プレサンス ジェネ 千種内山II","relations":[
+  {"role":"developer","company":"プレサンスコーポレーション","source_url":"https://www.rehouse.co.jp/mansionlibrary/ABM2057730/","note":"分譲会社。80戸・2017年11月築"},
+  {"role":"general_contractor","company":"岩部建設","source_url":"https://www.rehouse.co.jp/mansionlibrary/ABM2057730/","note":"施工。別棟（千種内山・I）は真柄建設で別の建物"}]},
+ "way/1312700413": {"name":"プレサンス広小路通 葵","relations":[
+  {"role":"developer","company":"プレサンスコーポレーション","source_url":"https://mansion-market.com/mansions/detail/452196","note":"未確認：分譲会社。不動産データサイトの記載のみ"},
+  {"role":"general_contractor","company":"大鉄工業","source_url":"https://mansion-market.com/mansions/detail/452196","note":"未確認：同上"}]},
+ "way/150726742": {"name":"プレサンス鶴舞公園WEST","relations":[
+  {"role":"developer","company":"プレサンスコーポレーション","source_url":"https://www.rehouse.co.jp/mansionlibrary/ABM0047336/","note":"分譲会社。14階・82戸・2011年2月築"},
+  {"role":"general_contractor","company":"福田組","source_url":"https://www.rehouse.co.jp/mansionlibrary/ABM0047336/","note":"施工"}]},
+ "way/140216870": {"name":"パークハウス 比治山公園","relations":[
+  {"role":"developer","company":"三菱地所","source_url":"https://www.mec-h.com/selection/detail/M00267","note":"分譲会社（三菱地所グループ分譲）。広島市南区段原1丁目・14階・42戸・1999年2月築"},
+  {"role":"general_contractor","company":"大林組","source_url":"https://www.mec-h.com/selection/detail/M00267","note":"施工"}]}
+}
