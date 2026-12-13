@@ -71,7 +71,6 @@ export function AccountPage() {
       clearInterval(timer);
     };
   }, [waitConfirm]);
-  const redirect = `${location.origin}${location.pathname}#/account`;
 
   // 有料でない会員がマイページを開いたら、Stripe に契約を問い合わせ直す（支払い直後に通知より先に戻ってきた場合など）
   const { userId, paid, planLoaded, refreshPlan } = auth;
