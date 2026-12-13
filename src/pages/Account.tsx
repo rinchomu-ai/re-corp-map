@@ -100,7 +100,7 @@ export function AccountPage() {
       if (mode === "signup") {
         const { data, error } = await sb.auth.signUp({ email: email.trim(), password, options: { emailRedirectTo: redirect } });
         if (error) throw error;
-        setMsg({ tone: "ok", text: data.session ? "登録しました。ログインしています。" : "確認メールを送りました。メールのリンクを開くと登録が完了します。" });
+        setMsg({ tone: "ok", text: data.session ? "登録しました。ログインしています。" : "確認メールを送りました。メールのリンクを開くと登録が完了します。リンクを開いた端末（ブラウザ）でログインされます。別の端末で開いた場合は、この画面に戻って「ログイン」から入ってください。" });
       } else if (mode === "login") {
         // 1日（24時間）に10回失敗したら、そのアドレスではログインさせない（2026-12-03 ユーザー指示）
         const g = await loginGuard(email);
