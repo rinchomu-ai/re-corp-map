@@ -232,8 +232,13 @@ export function AccountPage() {
                 <div style={{ background: "#fff", color: "#222", borderRadius: 12, padding: "22px 20px", maxWidth: 380, width: "100%" }}>
                   <h2 style={{ margin: "0 0 10px", fontSize: 18 }}>本当に退会しますか？</h2>
                   <p style={{ margin: "0 0 12px", fontSize: 13, lineHeight: 1.6 }}>
-                    会員登録と記録（見た建物の記録など）が削除され、元に戻せません。{auth.planStatus ? "続いている有料プランの契約はすぐ解約され、日割りの返金はありません。" : ""}
+                    会員登録と記録（見た建物の記録など）が削除され、元に戻せません。
                   </p>
+                  {auth.planStatus && (
+                    <p style={{ margin: "0 0 12px", fontSize: 13, lineHeight: 1.6, background: "#f1f6fe", borderRadius: 8, padding: "8px 10px" }}>
+                      有料プランは、退会と同時に自動で解約されます。先に解約の手続きをする必要はなく、これ以降の請求もありません。（支払い済みの料金の日割りの返金はありません）
+                    </p>
+                  )}
                   <label style={{ display: "block", fontSize: 13, marginBottom: 14 }}>
                     差し支えなければ、理由を教えてください（任意）
                     <select value={leaveReason} onChange={(e) => setLeaveReason(e.target.value)} style={{ display: "block", width: "100%", marginTop: 4, padding: 6 }}>
