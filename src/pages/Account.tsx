@@ -40,6 +40,37 @@ export function AccountPage() {
   const [leaveReason, setLeaveReason] = useState("");
   const [leaveBusy, setLeaveBusy] = useState(false);
   const [msg, setMsg] = useState<{ tone: "ok" | "err"; text: string } | null>(null);
+  // 登録直後：確認メールのリンクが（スマホなど）別の端末で開かれても、この画面が自動でログインに切り替わるように、5秒ごとに最大3分、ログインを試す。
+  // 確認前は「メール未確認」のエラーが返るだけ（ログイン失敗の回数には数えない）。パスワードはこの画面を開いている間だけ覚える
+  const [waitConfirm, setWaitConfirm] = useState<{ email: string; password: string } | null>(null);
+  useEffect(() => {
+    const sb = supabase();
+    if (!waitConfirm || !sb) return;
+    let alive = true;
+    const until = Date.now() + 180_000;
+    const timer = setInterval(async () => {
+      if (!alive) return;
+      if (Date.now() > until) {
+        clearInterval(timer);
+        return setWaitConfirm(null);
+      }
+      const { error } = await sb.auth.signInWithPassword(waitConfirm);
+      if (!alive) return;
+      if (!error) {
+        clearInterval(timer);
+        setWaitConfirm(null);
+        setMsg({ tone: "ok", text: "メールの確認が済み、ログインしました。" });
+      } else if (!/confirm/i.test(error.message)) {
+        // 「メール未確認」以外（回数制限・パスワード違いなど）が出たら、試すのをやめる
+        clearInterval(timer);
+        setWaitConfirm(null);
+      }
+    }, 5000);
+    return () => {
+      alive = false;
+      clearInterval(timer);
+    };
+  }, [waitConfirm]);
   const redirect = `${location.origin}${location.pathname}#/account`;
 
   // 有料でない会員がマイページを開いたら、Stripe に契約を問い合わせ直す（支払い直後に通知より先に戻ってきた場合など）
@@ -100,7 +131,8 @@ export function AccountPage() {
       if (mode === "signup") {
         const { data, error } = await sb.auth.signUp({ email: email.trim(), password, options: { emailRedirectTo: redirect } });
         if (error) throw error;
-        setMsg({ tone: "ok", text: data.session ? "登録しました。ログインしています。" : "確認メールを送りました。メールのリンクを開くと登録が完了します。リンクを開いた端末（ブラウザ）でログインされます。別の端末で開いた場合は、この画面に戻って「ログイン」から入ってください。" });
+        if (!data.session) setWaitConfirm({ email: email.trim(), password });
+        setMsg({ tone: "ok", text: data.session ? "登録しました。ログインしています。" : "確認メールを送りました。メールのリンクを開くと登録が完了します。確認が済むと、この画面は自動でログインに切り替わります（3分以内）。切り替わらないときは、「ログイン」から入ってください。" });
       } else if (mode === "login") {
         // 1日（24時間）に10回失敗したら、そのアドレスではログインさせない（2026-12-03 ユーザー指示）
         const g = await loginGuard(email);
