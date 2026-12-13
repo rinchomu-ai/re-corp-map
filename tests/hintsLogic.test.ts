@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildHintIndex, hintCompanyId, hintCounts, hintMatches, pinLabel, type HintsFile } from "../src/domain/hints";
+import { buildHintIndex, hintDetailRegion, hintCompanyId, hintCounts, hintMatches, pinLabel, type HintsFile } from "../src/domain/hints";
 
 const item = (role: string, q: string, name: string, valid_to: string | null = null) => ({
   key: `${role}|${q}`, role, role_label: role, company: name, company_wikidata: q, valid_from: null, valid_to, reference_urls: [], flags: [],
@@ -41,7 +41,7 @@ describe("参考情報（未検証）のフィルター判定", () => {
   });
 });
 
-import { expandHintsIndex, hintRegion, splitHints, type HintsFile as HF } from "../src/domain/hints";
+import { expandHintsIndex, splitHints, type HintsFile as HF } from "../src/domain/hints";
 
 describe("参考情報の地域分割", () => {
   const file: HF = {
@@ -69,10 +69,20 @@ describe("参考情報の地域分割", () => {
     ]);
     expect(a.items[0].reference_urls).toEqual([]); // 詳細は索引に含めない
     expect(a.wikidata_item).toBe(""); // Wikidata の番号も地域ファイルだけ
-    expect(regions.get(hintRegion(139.7, 35.66))!.buildings["way/1"].wikidata_item).toBe("Q9");
+    expect(regions.get(hintDetailRegion(139.7, 35.66))!.buildings["way/1"].wikidata_item).toBe("Q9");
     expect(back.company_revenue_million_jpy).toEqual({ Q1: 100 });
-    expect(regions.get(hintRegion(139.7, 35.66))!.buildings["way/1"].items[0].reference_urls).toEqual(["https://example.com"]);
-    expect(regions.get(hintRegion(null, null, "way/3"))!.buildings["way/3"]).toBeTruthy();
+    expect(regions.get(hintDetailRegion(139.7, 35.66))!.buildings["way/1"].items[0].reference_urls).toEqual(["https://example.com"]);
+    expect(regions.get(hintDetailRegion(null, null, "way/3"))!.buildings["way/3"]).toBeTruthy();
     expect(regions.size).toBe(3);
+  });
+});
+
+describe("hintDetailRegion（混み合う地域の詳細ファイルを4つに分ける）", () => {
+  it("東京の都心の格子だけ _0〜_3 に分け、ほかは hintRegion と同じ", async () => {
+    const { hintDetailRegion, hintRegion } = await import("../src/domain/hints");
+    expect(hintDetailRegion(139.7, 35.66)).toMatch(/^142_558_[0-3]$/);
+    expect(new Set([139.51, 139.65, 139.51, 139.65].map((lng, i) => hintDetailRegion(lng, [35.51, 35.51, 35.65, 35.65][i]))).size).toBe(4);
+    expect(hintDetailRegion(135.5, 34.7)).toBe(hintRegion(135.5, 34.7));
+    expect(hintDetailRegion(null, null, "way/3")).toBe(hintRegion(null, null, "way/3"));
   });
 });

@@ -3,7 +3,7 @@
  * データは地域ごと（0.25度格子）に分けて配信し、必要な地域だけ読む
  */
 import { useEffect, useState } from "react";
-import { hintRegion } from "../domain/hints";
+import { hintRegion, hintDetailRegion } from "../domain/hints";
 import { NameInline } from "./NameInline";
 import { poiLabel, type Poi, type PoiLabel } from "../domain/poiNames";
 
@@ -55,7 +55,7 @@ function loadHintRegion(region: string) {
  */
 export function useHintName(cid: string | null | undefined, lng: number | null | undefined, lat: number | null | undefined, enabled = true): string | null {
   const key = cid?.replace(/^osm:/, "") ?? "";
-  const region = lng != null && lat != null ? hintRegion(lng, lat) : null;
+  const region = lng != null && lat != null ? hintDetailRegion(lng, lat) : null;
   const [state, setState] = useState<{ key: string; name: string | null } | null>(null);
   useEffect(() => {
     if (!enabled || !key || !region) return;

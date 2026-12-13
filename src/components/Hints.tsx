@@ -12,7 +12,7 @@ import { isSuspectName } from "../domain/companyClean";
 import { formatPeriod, isEnded } from "../domain/period";
 import { facilityItems, isSiblingItem, siblingIndex, siblingItems, type SiblingSource } from "../domain/siblings";
 import { facilityDisplayName, useFacility } from "../data/facilities";
-import { buildHintIndex, expandHintsIndex, hintRegion, isEstimatedItem, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
+import { buildHintIndex, expandHintsIndex, hintDetailRegion, isEstimatedItem, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
 
 import { loadHintShards } from "../data/hintShards";
 import { readSavedView } from "../map/viewControls";
@@ -129,7 +129,7 @@ export function useHints(cid: string | null | undefined) {
   const { details, load } = useContext(DetailCtx);
   const key = cid?.replace(/^osm:/, "") ?? "";
   const light = data?.buildings[key] ?? null;
-  const region = light ? hintRegion(light.lng, light.lat, key) : null;
+  const region = light ? hintDetailRegion(light.lng, light.lat, key) : null;
   useEffect(() => {
     if (region) load(region);
   }, [region, load]);
