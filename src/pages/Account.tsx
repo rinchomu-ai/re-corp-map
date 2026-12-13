@@ -59,9 +59,9 @@ export function AccountPage() {
       if (!error) {
         clearInterval(timer);
         setWaitConfirm(null);
-        setMsg({ tone: "ok", text: "メールの確認が済み、ログインしました。" });
-      } else if (!/confirm/i.test(error.message)) {
-        // 「メール未確認」以外（回数制限・パスワード違いなど）が出たら、試すのをやめる
+        location.hash = href.map(); // ログインできたら、地図へ移る
+      } else if (error.status === 429 || /rate.?limit/i.test(error.message)) {
+        // 回数制限にかかったら試すのをやめる。それ以外のエラー（メール未確認など）は、3分間そのまま試し続ける
         clearInterval(timer);
         setWaitConfirm(null);
       }
@@ -129,7 +129,7 @@ export function AccountPage() {
     setMsg(null);
     try {
       if (mode === "signup") {
-        const { data, error } = await sb.auth.signUp({ email: email.trim(), password, options: { emailRedirectTo: redirect } });
+        const { data, error } = await sb.auth.signUp({ email: email.trim(), password, options: { emailRedirectTo: `${location.origin}${location.pathname}` } });
         if (error) throw error;
         if (!data.session) setWaitConfirm({ email: email.trim(), password });
         setMsg({ tone: "ok", text: data.session ? "登録しました。ログインしています。" : "確認メールを送りました。メールのリンクを開くと登録が完了します。確認が済むと、この画面は自動でログインに切り替わります（3分以内）。切り替わらないときは、「ログイン」から入ってください。" });
