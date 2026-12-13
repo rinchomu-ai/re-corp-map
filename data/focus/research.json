@@ -927995,6 +927995,152 @@
    "name": "BPRレジデンス江坂",
    "relations": [],
    "memo": "同名の資料が出ず"
+  },
+  "way/231785783": {
+   "checked_at": "2026-12-13",
+   "unknown": [],
+   "name": "プラウド久屋大通",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.e-mansion.co.jp/bbs/thread/646371/",
+     "note": "売主（分譲）。検索結果の掲示板・物件ページの記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "矢作建設工業",
+     "source_url": "https://www.e-mansion.co.jp/bbs/thread/646371/",
+     "note": "施工。東区泉1丁目・2021年2月築・19階建て"
+    }
+   ]
+  },
+  "way/1128123104": {
+   "checked_at": "2026-12-13",
+   "unknown": [],
+   "name": "グランメゾン久屋大通",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "積水ハウス",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM2064156/",
+     "note": "未確認：資料上の名称は「グランドメゾン久屋大通」（東区泉1丁目・2020年11月築・17階建て・77戸）。地図の名前と1字違うため同一建物か要確認。分譲時パンフレット情報"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM2064156/",
+     "note": "未確認：同上。2019年の掲示板では施工「未定」だった"
+    }
+   ]
+  },
+  "way/322410191": {
+   "checked_at": "2026-12-13",
+   "unknown": [],
+   "name": "ファミアーレ名駅アクシス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "宝交通",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM2065374/",
+     "note": "未確認：資料上の名称は「ファミリアーレ名駅アクシス」（中村区中島町3丁目・2020年8月築・41戸）。分譲時パンフレット情報"
+    },
+    {
+     "role": "general_contractor",
+     "company": "岩部建設",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM2065374/",
+     "note": "未確認：同上"
+    }
+   ]
+  },
+  "way/338913418": {
+   "checked_at": "2026-12-13",
+   "unknown": [],
+   "name": "プレサンスロジェ名古屋駅ノースフロント",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "プレサンスコーポレーション",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM2065158/",
+     "note": "売主。資料上の名称「プレサンスロジェ名古屋駅NORTH FRONT」（中村区亀島1丁目・2023年8月築・98戸）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大末建設",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000606867/baikyaku-satei/",
+     "note": "施工。同上"
+    }
+   ]
+  },
+  "way/172737895": {
+   "checked_at": "2026-12-13",
+   "unknown": [],
+   "name": "FLORENCE ENOMACHI CEMTER COURT",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東海興業",
+     "source_url": "https://www.mec-h.com/selection/detail/B03233",
+     "note": "フローレンス榎町センターコート（広島市中区・15階・42戸・2008年築）。分譲時の記載"
+    },
+    {
+     "role": "developer",
+     "company": "章栄不動産",
+     "source_url": "https://www.mec-h.com/selection/detail/B03233",
+     "note": "分譲会社（分譲当時の社名）"
+    }
+   ]
+  },
+  "way/172737922": {
+   "checked_at": "2026-12-13",
+   "unknown": [],
+   "name": "KONZERT CITY ENOMACHI",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "松村組",
+     "source_url": "https://www.stepon.co.jp/mansion/library-detail/10838445/",
+     "note": "コンツェルトシティ榎町（広島市中区・14階・24戸・1999年築）。分譲時の記載"
+    },
+    {
+     "role": "developer",
+     "company": "エーティーケー",
+     "source_url": "https://www.stepon.co.jp/mansion/library-detail/10838445/",
+     "note": "分譲会社（分譲当時の社名）"
+    }
+   ]
+  },
+  "way/129836139": {
+   "checked_at": "2026-12-13",
+   "unknown": [],
+   "name": "ひろしまガーデンガーデン サウスタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.mec-h.com/selection/detail/B03057",
+     "note": "未確認：ノースタワーのページとリハウスのサウスタワー欄（階数・戸数が食い違う）の記載。同一街区の2棟のため竹中工務店の可能性が高い"
+    },
+    {
+     "role": "developer",
+     "company": "トータテ東千田特定目的会社",
+     "source_url": "https://www.mec-h.com/selection/detail/B03057",
+     "note": "未確認：分譲会社（特定目的会社）。同上"
+    }
+   ]
+  },
+  "way/544672042": {
+   "checked_at": "2026-12-13",
+   "unknown": [],
+   "name": "SJR六本松",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "九州旅客鉄道",
+     "source_url": "https://www.jrkyushu.co.jp/mjr/akasaka-tower/brand.html",
+     "note": "未確認：資料上の名称は「MJR六本松」（14階・351戸・2017年1月築）。地図は13階でずれがあり、同一建物か要確認。JR九州の分譲ブランドMJR。施工は共同企業体で社名不明"
+    }
+   ]
   }
  }
 }
