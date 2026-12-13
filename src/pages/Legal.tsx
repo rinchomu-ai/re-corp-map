@@ -9,7 +9,7 @@ import { href } from "../router";
 /** 販売者の氏名・住所・電話番号は載せず、請求があれば開示する（特商法の表示の省略。請求されたら遅滞なく開示する義務がある） */
 export const DISCLOSE_ON_REQUEST = "請求があれば遅滞なく開示します";
 /** 規約などで運営者を指す呼び方（氏名の代わり） */
-export const OPERATOR = "「建物と企業マップ」運営者";
+export const OPERATOR = "「不動産マップ」運営者";
 
 export const LEGAL_INFO = {
   /** 問い合わせ先メールアドレス */
@@ -19,7 +19,7 @@ export const LEGAL_INFO = {
   /** 制定日（例：2026年12月1日） */
   enactedAt: "2026年12月9日",
 };
-export const SERVICE_NAME = "建物と企業マップ（fudousanmap）";
+export const SERVICE_NAME = "不動産マップ";
 export const PRICE_TEXT = "月額980円（税込）";
 
 export type LegalDoc = "tokushoho" | "terms" | "privacy";
