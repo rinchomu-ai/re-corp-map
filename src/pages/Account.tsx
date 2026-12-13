@@ -36,6 +36,9 @@ export function AccountPage() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [busy, setBusy] = useState(false);
+  const [leaving, setLeaving] = useState(false);
+  const [leaveReason, setLeaveReason] = useState("");
+  const [leaveBusy, setLeaveBusy] = useState(false);
   const [msg, setMsg] = useState<{ tone: "ok" | "err"; text: string } | null>(null);
   const redirect = `${location.origin}${location.pathname}#/account`;
 
@@ -220,19 +223,50 @@ export function AccountPage() {
               ログアウト
             </button>
             <div className="account__withdraw">
-              <button
-                className="btn btn--danger"
-                onClick={async () => {
-                  const paidNote = auth.planStatus ? "続いている有料プランの契約はすぐ解約され、日割りの返金はありません。" : "";
-                  const typed = window.prompt(`退会すると、会員登録と記録（見た建物の記録など）が削除され、元に戻せません。${paidNote}続けるには「退会」と入力してください`);
-                  if (typed !== "退会") return;
-                  const e = await deleteAccount();
-                  setMsg(e ? { tone: "err", text: e } : { tone: "ok", text: "退会しました。ご利用ありがとうございました。" });
-                }}
-              >
+              <button className="btn btn--danger" onClick={() => setLeaving(true)}>
                 退会する
               </button>
             </div>
+            {leaving && (
+              <div role="dialog" aria-modal="true" aria-label="退会の確認" style={{ position: "fixed", inset: 0, zIndex: 3000, background: "rgba(0,0,0,.45)", display: "grid", placeItems: "center", padding: 16 }}>
+                <div style={{ background: "#fff", color: "#222", borderRadius: 12, padding: "22px 20px", maxWidth: 380, width: "100%" }}>
+                  <h2 style={{ margin: "0 0 10px", fontSize: 18 }}>本当に退会しますか？</h2>
+                  <p style={{ margin: "0 0 12px", fontSize: 13, lineHeight: 1.6 }}>
+                    会員登録と記録（見た建物の記録など）が削除され、元に戻せません。{auth.planStatus ? "続いている有料プランの契約はすぐ解約され、日割りの返金はありません。" : ""}
+                  </p>
+                  <label style={{ display: "block", fontSize: 13, marginBottom: 14 }}>
+                    差し支えなければ、理由を教えてください（任意）
+                    <select value={leaveReason} onChange={(e) => setLeaveReason(e.target.value)} style={{ display: "block", width: "100%", marginTop: 4, padding: 6 }}>
+                      <option value="">選ばない</option>
+                      <option value="使わなくなった">使わなくなった</option>
+                      <option value="料金が高い">料金が高い</option>
+                      <option value="欲しい情報がなかった">欲しい情報がなかった</option>
+                      <option value="使い方が分かりにくい">使い方が分かりにくい</option>
+                      <option value="その他">その他</option>
+                    </select>
+                  </label>
+                  <div style={{ display: "flex", gap: 8 }}>
+                    <button className="btn" style={{ flex: 1 }} disabled={leaveBusy} onClick={() => setLeaving(false)}>
+                      やめる
+                    </button>
+                    <button
+                      className="btn btn--danger"
+                      style={{ flex: 1 }}
+                      disabled={leaveBusy}
+                      onClick={async () => {
+                        setLeaveBusy(true);
+                        const e = await deleteAccount(leaveReason);
+                        setLeaveBusy(false);
+                        setLeaving(false);
+                        setMsg(e ? { tone: "err", text: e } : { tone: "ok", text: "退会しました。ご利用ありがとうございました。" });
+                      }}
+                    >
+                      {leaveBusy ? "処理中…" : "退会する"}
+                    </button>
+                  </div>
+                </div>
+              </div>
+            )}
           </>
         ) : (
           <>

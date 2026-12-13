@@ -10,7 +10,7 @@ export async function onRequestPost({ request, env }: Ctx) {
   if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) return json({ error: "設定がまだです" }, 503);
   const user = await currentUser(request, env);
   if (!user) return json({ error: "ログインしてください" }, 401);
-  const body = (await request.json().catch(() => ({}))) as { confirm?: string };
+  const body = (await request.json().catch(() => ({}))) as { confirm?: string; reason?: string };
   if (body.confirm !== "退会") return json({ error: "確認の文字が正しくありません" }, 400);
   try {
     const r = await fetch(`${env.SUPABASE_URL}/rest/v1/subscriptions?user_id=eq.${encodeURIComponent(user.id)}&select=status,stripe_subscription_id`, { headers: sbHeaders(env) });
@@ -20,6 +20,11 @@ export async function onRequestPost({ request, env }: Ctx) {
     if (live) {
       if (!env.STRIPE_SECRET_KEY) return json({ error: "支払いの設定がまだのため、今は退会できません。問い合わせ先へご連絡ください" }, 503);
       await stripe(env, `subscriptions/${encodeURIComponent(sub.stripe_subscription_id!)}`, undefined, "DELETE");
+    }
+    // 退会の理由（任意）。誰のものか分からない形で残す（失敗しても退会は止めない）
+    const reason = typeof body.reason === "string" ? body.reason.slice(0, 40) : "";
+    if (reason) {
+      await fetch(`${env.SUPABASE_URL}/rest/v1/leave_reasons`, { method: "POST", headers: { ...sbHeaders(env), "content-type": "application/json" }, body: JSON.stringify({ reason, was_paid: live }) }).catch(() => undefined);
     }
     const d = await fetch(`${env.SUPABASE_URL}/auth/v1/admin/users/${encodeURIComponent(user.id)}`, { method: "DELETE", headers: sbHeaders(env) });
     if (!d.ok) throw new Error(`Supabase Auth ${d.status} ${await d.text()}`);

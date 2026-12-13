@@ -164,7 +164,7 @@ export async function syncPlan(): Promise<string | null> {
  * 退会する（会員登録を削除。続いている有料プランの契約はすぐ解約される）。成功したらログアウトする。
  * 失敗したらエラーの文を返す
  */
-export async function deleteAccount(): Promise<string | null> {
+export async function deleteAccount(reason = ""): Promise<string | null> {
   const sb = supabase();
   const token = (await sb?.auth.getSession())?.data.session?.access_token;
   if (!token) return "ログインしてください";
@@ -172,7 +172,7 @@ export async function deleteAccount(): Promise<string | null> {
     const r = await fetch("/api/delete-account", {
       method: "POST",
       headers: { authorization: `Bearer ${token}`, "content-type": "application/json" },
-      body: JSON.stringify({ confirm: "退会" }),
+      body: JSON.stringify({ confirm: "退会", reason }),
     });
     const j = (await r.json().catch(() => ({}))) as { error?: string };
     if (!r.ok) return j.error ?? "退会できませんでした";
