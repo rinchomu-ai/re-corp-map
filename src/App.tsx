@@ -364,18 +364,18 @@ export default function App() {
   }, [listRows, vm, selected, national]);
   // 地図で建物を選んだら、アドレスバーを #/sel/<建物ID> にする（#/osm/ は詳細ページ用なので別にする。開き直したら地図でその建物を選ぶ）（そのまま共有できる）。画面は切り替えず、履歴も増やさない
   const selectedCidForUrl = selected ? vm?.featureByFid.get(selected.fid)?.properties.candidate_id.replace(/^osm:/, "") ?? null : national?.cid ?? (notice !== null ? noticeSize?.cid?.replace(/^osm:/, "") ?? null : null);
+  const initialSel = route.page === "map" ? (route.sel ?? null) : null;
+  const selDone = useRef<string | null>(null);
   useEffect(() => {
     if (route.page !== "map") return;
     const want = selectedCidForUrl && /^(way|relation)\/\d+$/.test(selectedCidForUrl) ? `#/sel/${selectedCidForUrl}` : null;
     if (want) {
       if (location.hash !== want) history.replaceState(null, "", want);
-    } else if (location.hash.startsWith("#/sel/")) {
+    } else if (location.hash.startsWith("#/sel/") && !(initialSel && selDone.current !== initialSel)) {
       history.replaceState(null, "", location.pathname + location.search);
     }
-  }, [route.page, selectedCidForUrl]);
+  }, [route.page, selectedCidForUrl, initialSel]);
   // #/sel/<建物ID> を開いたとき（共有リンク・読み込み直し）、地図でその建物を選んだ状態にする。位置が分からない建物は選べない
-  const initialSel = route.page === "map" ? (route.sel ?? null) : null;
-  const selDone = useRef<string | null>(null);
   useEffect(() => {
     if (!initialSel || selDone.current === initialSel || !vm) return;
     const f = vm.candidates.features.find((x) => x.properties.candidate_id === `osm:${initialSel}`);
