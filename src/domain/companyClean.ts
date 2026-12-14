@@ -111,7 +111,7 @@ export function cleanCompany(name: string, known: ReadonlySet<string>, solid?: R
   const raw = name.normalize("NFKC").trim();
   const s = strip(raw);
   // 無意味
-  if (!s || /^[\d\s\-ー・.,_/\\()（）\[\]【】*＊?？!！…。、]+$/.test(s) || /^(不明|未定|なし|無し|ー|－|—|その他|他|ほか|など|N\/A|NA|n\/a|null|undefined)$/i.test(s)) return { kind: "junk", names: [] };
+  if (!s || /^[\d\s\-ー・.,_/\\()（）\[\]【】*＊?？!！…。、]+$/.test(s) || /^(不明|未定|なし|無し|ー|－|—|その他|他|ほか|など|都市|都市設計事務所|都市建築設計事務所|東京工事|N\/A|NA|n\/a|null|undefined)$/i.test(s)) return { kind: "junk", names: [] };
   if (/〒|\d+丁目|\d+番地|\d+-\d+-\d+|[都道府県].{1,6}[市区町村].{1,8}\d+-\d+/.test(raw)) return { kind: "address", names: [] };
   // 共同企業体・設計共同体
   const jvTailExt = /(?:共同企業体|共同事業体|設計共同体|共同体|ジョイントベンチャー|JV)$/i;
