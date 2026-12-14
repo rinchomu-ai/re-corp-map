@@ -363,7 +363,7 @@ export default function App() {
     );
   }, [listRows, vm, selected, national]);
   // 地図で建物を選んだら、アドレスバーを #/osm/<建物ID> にする（そのまま共有できる）。画面は切り替えず、履歴も増やさない
-  const selectedCidForUrl = selected ? vm?.featureByFid.get(selected.fid)?.properties.candidate_id.replace(/^osm:/, "") ?? null : national?.cid ?? null;
+  const selectedCidForUrl = selected ? vm?.featureByFid.get(selected.fid)?.properties.candidate_id.replace(/^osm:/, "") ?? null : national?.cid ?? (notice !== null ? noticeSize?.cid?.replace(/^osm:/, "") ?? null : null);
   useEffect(() => {
     if (route.page !== "map") return;
     const want = selectedCidForUrl && /^(way|relation)\/\d+$/.test(selectedCidForUrl) ? `#/osm/${selectedCidForUrl}` : null;
