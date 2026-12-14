@@ -172,7 +172,23 @@ export function OverridesProvider({ children }: { children: React.ReactNode }) {
   const [nonce, setNonce] = useState(0);
   const reload = useCallback(() => setNonce((n) => n + 1), []);
   // 前回読めた修正を先に出す（読み込みが遅い・失敗したときに、名前・色・高さが消えないように。2026-12-06）
-  const [state, setState] = useState<Omit<OverrideState, "reload">>(() => toState(readCachedRows()));
+  const [dbRows, setDbRows] = useState<OverrideRow[]>(() => readCachedRows());
+  // 資料で確かめた建物名（data/curated/name-overrides.json → public/data/name-overrides.json）。利用者の修正より先に重ね、あとから入った修正が勝つ
+  const [fixedRows, setFixedRows] = useState<OverrideRow[]>([]);
+  useEffect(() => {
+    let alive = true;
+    fetch("/data/name-overrides.json")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j: { names?: Record<string, string> } | null) => {
+        if (!alive || !j?.names) return;
+        setFixedRows(Object.entries(j.names).map(([k, name], i) => ({ id: -1 - i, building_key: k, field: "name" as const, role: null, action: "change" as const, before: null, after: name })));
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
+  const state = useMemo(() => toState([...fixedRows, ...dbRows]), [fixedRows, dbRows]);
   useEffect(() => {
     const sb = supabase();
     if (!sb) return;
@@ -201,7 +217,7 @@ export function OverridesProvider({ children }: { children: React.ReactNode }) {
         if (!alive) return;
         if (!ok) continue;
         writeCachedRows(list);
-        setState(toState(list));
+        setDbRows(list);
         return;
       }
     })();

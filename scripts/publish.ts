@@ -663,6 +663,12 @@ console.log({ reit_sponsors: Object.keys(sponsorsOut).length, withheld: Object.k
   console.log({ planned_buildings: fc.features.length });
 }
 
+// 資料で確かめた建物名（建物の鍵 → 表示名）。画面の起動時に読み、利用者の修正より先に重ねる
+{
+  const nm = read<{ names: Record<string, { name: string }> }>("data/curated/name-overrides.json", { names: {} });
+  write("public/data/name-overrides.json", { names: Object.fromEntries(Object.entries(nm.names).map(([k, v]) => [k, v.name])) });
+}
+
 // 豆知識（動画内の発言・未確認）。検査して配信する（scripts/trivia/build.ts）
 console.log(buildTrivia(ROOT));
 
