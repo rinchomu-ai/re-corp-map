@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from "react";
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { loadBundle, loadCandidates, centroidOfFeature, type CandidateCollection, type DataMode } from "./data/load";
 import {
   DIMMED_COLOR,
@@ -362,17 +362,31 @@ export default function App() {
       listRows.find((r) => (r.fid !== undefined && r.fid === selected?.fid) || (r.cid !== undefined && r.cid === selCid))?.key ?? null
     );
   }, [listRows, vm, selected, national]);
-  // 地図で建物を選んだら、アドレスバーを #/osm/<建物ID> にする（そのまま共有できる）。画面は切り替えず、履歴も増やさない
+  // 地図で建物を選んだら、アドレスバーを #/sel/<建物ID> にする（#/osm/ は詳細ページ用なので別にする。開き直したら地図でその建物を選ぶ）（そのまま共有できる）。画面は切り替えず、履歴も増やさない
   const selectedCidForUrl = selected ? vm?.featureByFid.get(selected.fid)?.properties.candidate_id.replace(/^osm:/, "") ?? null : national?.cid ?? (notice !== null ? noticeSize?.cid?.replace(/^osm:/, "") ?? null : null);
   useEffect(() => {
     if (route.page !== "map") return;
-    const want = selectedCidForUrl && /^(way|relation)\/\d+$/.test(selectedCidForUrl) ? `#/osm/${selectedCidForUrl}` : null;
+    const want = selectedCidForUrl && /^(way|relation)\/\d+$/.test(selectedCidForUrl) ? `#/sel/${selectedCidForUrl}` : null;
     if (want) {
       if (location.hash !== want) history.replaceState(null, "", want);
-    } else if (location.hash.startsWith("#/osm/")) {
+    } else if (location.hash.startsWith("#/sel/")) {
       history.replaceState(null, "", location.pathname + location.search);
     }
   }, [route.page, selectedCidForUrl]);
+  // #/sel/<建物ID> を開いたとき（共有リンク・読み込み直し）、地図でその建物を選んだ状態にする。位置が分からない建物は選べない
+  const initialSel = route.page === "map" ? (route.sel ?? null) : null;
+  const selDone = useRef<string | null>(null);
+  useEffect(() => {
+    if (!initialSel || selDone.current === initialSel || !vm) return;
+    const f = vm.candidates.features.find((x) => x.properties.candidate_id === `osm:${initialSel}`);
+    const h = hintIndex.byCid.get(initialSel);
+    let at: [number, number] | null = null;
+    if (f) at = centroidOfFeature(f);
+    else if (h && h.lng !== null && h.lat !== null) at = [h.lng, h.lat];
+    if (!at) return;
+    selDone.current = initialSel;
+    openHintBuilding(initialSel, at[0], at[1]);
+  }, [initialSel, vm, hintIndex, openHintBuilding]);
   const pickListRow = useCallback(
     (r: MatchRow) => {
       setNotice(null);

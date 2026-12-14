@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 export type Route =
-  | { page: "map" }
+  | { page: "map"; sel?: string }
   | { page: "building"; id: string }
   | { page: "candidate"; fid: number }
   | { page: "company"; id: string }
@@ -20,6 +20,7 @@ export function parseHash(hash: string): Route {
   const [kind, raw, rest] = h.split("/");
   if (kind === "osm" && (raw === "way" || raw === "relation") && rest && /^\d+$/.test(rest))
     return { page: "national", cid: `${raw}/${rest}` };
+  if (kind === "sel" && (raw === "way" || raw === "relation") && rest && /^d+$/.test(rest)) return { page: "map", sel: `${raw}/${rest}` };
   const id = raw ? decodeURIComponent(raw) : "";
   if (kind === "building" && id) return { page: "building", id };
   if (kind === "candidate" && id && Number.isFinite(Number(id))) return { page: "candidate", fid: Number(id) };
