@@ -574,11 +574,11 @@ export function MapView(p: Props) {
             const nat = !!map.getSource(SRC_NATIONAL);
             for (const [cid, h] of hs) if (nat) setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { ph: h });
             // 独自データの建物候補にも入れる（候補の cid は "osm:way/…"、高さの表は "way/…"。2026-12-06：そろえずに引いていて、候補には実測の高さが1棟も入っていなかった）
-            applyCandidateHeights(map, latest.current.candidates);
+            if (hs.size) applyCandidateHeights(map, latest.current.candidates); // 新しい高さが届いたときだけ（毎回やると全候補に付け直して重い）
           });
         for (const p of loadExtraBuildingsIn([b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]))
           p.then((fc) => {
-            if (mapRef.current !== map) return;
+            if (mapRef.current !== map || !fc) return;
             (map.getSource(SRC_EXTRA) as GeoJSONSource | undefined)?.setData(fc as never);
           });
       };

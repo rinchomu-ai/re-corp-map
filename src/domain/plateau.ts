@@ -83,7 +83,7 @@ const extraRequested = new Set<string>();
 const extraFeatures: ExtraBuildings["features"] = [];
 
 /** 範囲に重なる地域のうち、まだ読んでいないものの「地図にない建物」を読む。読めたら、これまでの分と合わせた全体を返す */
-export function loadExtraBuildingsIn(view: [number, number, number, number]): Promise<ExtraBuildings>[] {
+export function loadExtraBuildingsIn(view: [number, number, number, number]): Promise<ExtraBuildings | null>[] {
   return [
     areasReady().then(async (areas) => {
       const todo = areas.filter((a) => overlaps(a, view) && !extraRequested.has(a.key));
@@ -98,6 +98,7 @@ export function loadExtraBuildingsIn(view: [number, number, number, number]): Pr
             }),
         ),
       );
+      if (!todo.length) return null; // 新しい地区がなければ何も返さない（呼び側が毎回 setData すると、全地区の再タイル化で動かすたびに重い）
       return { type: "FeatureCollection", features: [...extraFeatures] } as ExtraBuildings;
     }),
   ];
