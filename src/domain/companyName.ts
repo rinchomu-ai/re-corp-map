@@ -59,6 +59,11 @@ export function baseCanonical(name: string): string {
     if (!t || t === s) break;
     s = t;
   }
+  // 「○○建設一級建築士事務所」「○○設計・当社」「○○他」「・○○」は本体の会社名にそろえる（本体が2文字以上残るときだけ）
+  for (const re of [/一級建築士事務所$/, /[・･]当社$/, /(?<=[^\sー])他$/, /^[・･]/]) {
+    const t = s.replace(re, "").trim();
+    if (t.length >= 2) s = t;
+  }
   for (const [re, to] of ALIASES) if (re.test(s.replace(/\s/g, ""))) return to;
   // 表示では日本語のかっこに戻す（例：アスコットジャパン（22階以上））
   return (s || name).replace(/\(/g, "（").replace(/\)/g, "）");
