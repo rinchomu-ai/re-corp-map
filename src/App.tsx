@@ -362,6 +362,17 @@ export default function App() {
       listRows.find((r) => (r.fid !== undefined && r.fid === selected?.fid) || (r.cid !== undefined && r.cid === selCid))?.key ?? null
     );
   }, [listRows, vm, selected, national]);
+  // 地図で建物を選んだら、アドレスバーを #/osm/<建物ID> にする（そのまま共有できる）。画面は切り替えず、履歴も増やさない
+  const selectedCidForUrl = selected ? vm?.featureByFid.get(selected.fid)?.properties.candidate_id.replace(/^osm:/, "") ?? null : national?.cid ?? null;
+  useEffect(() => {
+    if (route.page !== "map") return;
+    const want = selectedCidForUrl && /^(way|relation)\/\d+$/.test(selectedCidForUrl) ? `#/osm/${selectedCidForUrl}` : null;
+    if (want) {
+      if (location.hash !== want) history.replaceState(null, "", want);
+    } else if (location.hash.startsWith("#/osm/")) {
+      history.replaceState(null, "", location.pathname + location.search);
+    }
+  }, [route.page, selectedCidForUrl]);
   const pickListRow = useCallback(
     (r: MatchRow) => {
       setNotice(null);
