@@ -385,6 +385,19 @@ export default function App() {
     else if (h && h.lng !== null && h.lat !== null) at = [h.lng, h.lat];
     if (!at) return;
     selDone.current = initialSel;
+    // 前回これを開いてページが落ちた（Safari の「問題が繰り返し起きました」）なら、同じ建物をまた選ばない。落ちて開き直すたびに繰り返さないため
+    try {
+      const k = "rcm-sel-try";
+      if (sessionStorage.getItem(k) === initialSel) {
+        sessionStorage.removeItem(k);
+        history.replaceState(null, "", location.pathname + location.search);
+        return;
+      }
+      sessionStorage.setItem(k, initialSel);
+      window.setTimeout(() => sessionStorage.removeItem(k), 20000);
+    } catch {
+      /* 使えないブラウザは気にしない */
+    }
     openHintBuilding(initialSel, at[0], at[1]);
   }, [initialSel, vm, hintIndex, openHintBuilding]);
   const pickListRow = useCallback(
