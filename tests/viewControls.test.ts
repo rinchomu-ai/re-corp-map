@@ -176,10 +176,16 @@ describe("更新しても見ていた場所を出す（2026-12-06）", () => {
   it("覚えた位置を読み直せる。壊れた値は使わない", async () => {
     const { readSavedView, storeSavedView } = await import("../src/map/viewControls");
     sessionStorage.removeItem("rcm-last-view");
+    localStorage.removeItem("rcm-last-view-local");
     expect(readSavedView()).toBeNull();
     storeSavedView({ center: [139.6678231, 35.6401884], zoom: 17.123, pitch: 55.04, bearing: -20.06 });
     expect(readSavedView()).toEqual({ center: [139.667823, 35.640188], zoom: 17.12, pitch: 55, bearing: -20.1 });
     sessionStorage.setItem("rcm-last-view", '{"center":[1],"zoom":3}');
+    localStorage.removeItem("rcm-last-view-local");
     expect(readSavedView()).toBeNull();
+    // 落ちて開き直され sessionStorage が空でも、直近10分の位置は localStorage から戻る
+    storeSavedView({ center: [139.7, 35.6], zoom: 15, pitch: 0, bearing: 0 });
+    sessionStorage.removeItem("rcm-last-view");
+    expect(readSavedView()?.center).toEqual([139.7, 35.6]);
   });
 });

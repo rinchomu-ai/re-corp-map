@@ -17,7 +17,7 @@ import { Protocol } from "pmtiles";
 let pmtilesRegistered = false;
 import type { CandidateCollection } from "../data/load";
 import { INITIAL_VIEW, isInJapan } from "../domain/area";
-import { LocateControl, PitchToggleControl, readSavedView, storeSavedView } from "./viewControls";
+import { LocateControl, markBooted, markBooting, PitchToggleControl, readSavedView, storeSavedView } from "./viewControls";
 import { HINT_MATCH_COLOR, INFO_COLOR, NAMED_COLOR, SELECTED_COLOR } from "../domain/logic";
 import { loadPoiRegion } from "../components/PoiName";
 import { facilityBaseName, useAddFacility, useFacility, useFacilityKeys } from "../data/facilities";
@@ -312,7 +312,10 @@ export function MapView(p: Props) {
       pmtilesRegistered = true;
     }
     // 更新したときは、さっきまで見ていた場所をそのまま出す（このタブの中だけ覚える。2026-12-06）
-    const saved = readSavedView();
+    const crashedBefore = markBooting();
+    const saved0 = readSavedView();
+    // 前回、地図が描ける前に落ちていたら、同じ場所へ戻すが拡大と傾きは抑える（重い場所で落ち続けるのを防ぐ。復元は1回だけ）
+    const saved = saved0 && crashedBefore ? { ...saved0, zoom: Math.min(saved0.zoom, 14), pitch: 0 } : saved0;
     const start = saved ?? INITIAL_VIEW;
     const map = new maplibregl.Map({
       container: ref.current,
@@ -333,6 +336,19 @@ export function MapView(p: Props) {
       },
     });
     mapRef.current = map;
+    // 位置は、地図が描ける前から（動かすたびに間引いて）覚える。落ちて開き直されても元の場所に戻る
+    let lastStore = 0;
+    const keepView = () => {
+      const now = Date.now();
+      if (now - lastStore < 1500) return;
+      lastStore = now;
+      storeSavedView({ center: map.getCenter().toArray() as [number, number], zoom: map.getZoom(), pitch: map.getPitch(), bearing: map.getBearing() });
+    };
+    map.on("move", keepView);
+    map.on("moveend", () => {
+      lastStore = 0;
+      keepView();
+    });
     // 狭い画面では地図の出典（帯）が最初から開いて下側を大きく覆うので、最初は閉じて「i」ボタンだけにする
     map.once("idle", () => {
       map.getContainer().querySelector(".maplibregl-ctrl-attrib.maplibregl-compact-show")?.classList.remove("maplibregl-compact-show");
@@ -677,6 +693,7 @@ export function MapView(p: Props) {
       // 会社の情報（数MB）は地図が描けてから読む（components/Hints.tsx）
       (window as { __rcmMapReady?: boolean }).__rcmMapReady = true;
       window.dispatchEvent(new Event("rcm:map-ready"));
+      markBooted();
       applyStates();
       applyPoi();
       applyPins();
