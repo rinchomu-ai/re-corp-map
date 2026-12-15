@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildingCompanyColor, buildingGcColor, MAJOR_COMPANIES, MAJOR_GCS, majorOf, OTHER_COMPANY_COLOR } from "../src/domain/companyColors";
+import { buildingCompanyColor, buildingGcColor, MAJOR_COMPANIES, MAJOR_GCS, majorOf, OTHER_COMPANY_COLOR, setParentCompanies } from "../src/domain/companyColors";
 import type { HintBuilding, HintItem } from "../src/domain/hints";
 
 const item = (role: string, company: string): HintItem => ({
@@ -95,6 +95,14 @@ describe("公共のまとめ色（都道府県・市区町村・財団法人系�
     expect(majorOf("独立行政法人都市再生機構")?.key).not.toBe("gov");
     expect(majorOf("東京都住宅供給公社")?.key).not.toBe("gov");
     expect(majorOf("省エネ株式会社")).toBeNull();
+  });
+  it("子会社は親会社（大手）の色にする。親の表にない会社は変わらない", () => {
+    setParentCompanies({ 東京ドーム: "三井不動産" });
+    expect(majorOf("東京ドーム")?.key).toBe("mitsui");
+    expect(majorOf("株式会社東京ドーム")?.key).toBe("mitsui");
+    expect(majorOf("どこかの会社")).toBeNull();
+    setParentCompanies(null);
+    expect(majorOf("東京ドーム")).toBeNull();
   });
   it("自治体と財団・社団法人を判定する", () => {
     expect(majorOf("東京都")?.key).toBe("gov");

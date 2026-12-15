@@ -15,6 +15,7 @@ import { facilityDisplayName, useFacility } from "../data/facilities";
 import { buildHintIndex, expandHintsIndex, hintDetailRegion, isEstimatedItem, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
 
 import { loadHintShards } from "../data/hintShards";
+import { setParentCompanies } from "../domain/companyColors";
 import { readSavedView } from "../map/viewControls";
 import { useCompanyLabel } from "./CompanyNotes";
 import { ReitProfileSection } from "./ReitProfile";
@@ -45,6 +46,11 @@ export function HintsProvider({ children }: { children: React.ReactNode }) {
   const [details, setDetails] = useState<Map<string, Record<string, HintBuilding>>>(new Map());
   const requested = useRef(new Set<string>());
   useEffect(() => {
+    // 子会社 → 親会社（大手）の表（小さい）。色の判定に使うので、会社データを反映する前に読んでおく
+    const parentsReady = fetch(`${import.meta.env.BASE_URL}data/parent-companies.json`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((t) => setParentCompanies(t))
+      .catch(() => undefined);
     // 数MBあるので、地図の表示に要るもの（アプリ本体・建物候補・地図の描画プログラム・地図タイル）の帯域を奪わないよう、
     // 地図が描けてから読む（MapView が "rcm:map-ready" を出す）。地図が出ないときも8秒で読み始める
     let started = false;
@@ -56,7 +62,7 @@ export function HintsProvider({ children }: { children: React.ReactNode }) {
       const get = (attempt: number): void => {
         fetch(HINTS_INDEX_URL, { priority: "low" })
           .then((r) => (r.ok ? (r.json() as Promise<HintsIndexFile>) : Promise.reject(new Error(String(r.status)))))
-          .then((ix) => setData(expandHintsIndex(ix)))
+          .then((ix) => parentsReady.then(() => setData(expandHintsIndex(ix))))
           .catch(() => {
             if (attempt < 3) setTimeout(() => get(attempt + 1), 3000 * (attempt + 1));
           });
@@ -67,7 +73,7 @@ export function HintsProvider({ children }: { children: React.ReactNode }) {
     // 色が付くまでの時間は「地図が描ける」「索引が届く」の遅いほうで決まるため（2026-12-08）。なければ（古い配信）従来の1ファイルを地図の後で読む
     const [lng, lat] = readSavedView()?.center ?? [139.7671, 35.6812]; // 初期表示は東京駅
     let sharded = true;
-    loadHintShards(import.meta.env.BASE_URL, () => [lng, lat], (ix) => setData(expandHintsIndex(ix)))
+    loadHintShards(import.meta.env.BASE_URL, () => [lng, lat], (ix) => void parentsReady.then(() => setData(expandHintsIndex(ix))))
       .then((ok) => {
         if (!ok) sharded = false;
       })

@@ -63,9 +63,18 @@ const ROLE_ORDER = ["owner", "developer", "operator"] as const;
 
 const norm = (s: string) => s.normalize("NFKC").replace(/^株式会社|株式会社$|\s/g, "");
 
+/** 子会社 → 親会社（大手）の対応表（public/data/parent-companies.json。scripts/parent-companies.ts が作る）。親会社に色があれば、子会社も親会社の色で塗る */
+let PARENTS = new Map<string, string>();
+export function setParentCompanies(table: Record<string, string> | null | undefined) {
+  PARENTS = new Map(Object.entries(table ?? {}).map(([c, p]) => [norm(c), p]));
+}
+
 export function majorOf(company: string): MajorCompany | null {
   const n = norm(company);
-  return MAJOR_COMPANIES.find((m) => m.match.test(n)) ?? null;
+  const own = MAJOR_COMPANIES.find((m) => m.match.test(n));
+  if (own) return own;
+  const parent = PARENTS.get(n);
+  return parent ? (MAJOR_COMPANIES.find((m) => m.name === parent) ?? null) : null;
 }
 
 /**
