@@ -25,6 +25,25 @@ async function failures(env: Env, hash: string): Promise<number | null> {
   return total && total !== "*" ? Number(total) : ((await r.json()) as unknown[]).length;
 }
 
+/** 接続元（IP）の SHA-256 の先頭。IP そのものは残さない。IP が分からなければ null */
+async function ipHash(request: Request): Promise<string | null> {
+  const ip = request.headers.get("cf-connecting-ip") ?? "";
+  if (!ip) return null;
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`login|${ip}`));
+  return [...new Uint8Array(buf)].slice(0, 16).map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+/** この接続元が1日に記録させた失敗の数。ip_hash 列がまだない・読めないときは 0（従来どおり） */
+async function ipFailures(env: Env, ip: string): Promise<number> {
+  const since = new Date(Date.now() - DAY_MS).toISOString();
+  const r = await fetch(`${env.SUPABASE_URL}/rest/v1/login_failures?ip_hash=eq.${ip}&created_at=gte.${encodeURIComponent(since)}&select=id`, {
+    headers: { ...sbHeaders(env), prefer: "count=exact", range: "0-0" },
+  }).catch(() => null);
+  if (!r?.ok) return 0;
+  const total = r.headers.get("content-range")?.split("/")[1];
+  return total && total !== "*" ? Number(total) : 0;
+}
+
 const state = (n: number | null) => ({ blocked: n !== null && n >= LOGIN_FAIL_LIMIT, remaining: n === null ? LOGIN_FAIL_LIMIT : Math.max(0, LOGIN_FAIL_LIMIT - n), limit: LOGIN_FAIL_LIMIT });
 
 export async function onRequestPost({ request, env }: Ctx) {
