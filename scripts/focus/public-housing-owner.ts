@@ -30,7 +30,8 @@ for (const full of Object.values(muniAll)) {
 export function muniFromName(name: string): { muni: string | null; kind: string } | null {
   const n = name.normalize("NFKC").replace(/\s/g, "");
   const m = n.match(OPERATED);
-  if (!m || /発電所/.test(n)) return null;
+  // 発電所、工事名（「〇〇住宅建設工事」「県営住宅建設(…)」。建物ではなく発注の名前で、運営者ではない）は対象にしない
+  if (!m || /発電所|(?:新築|改築|改修|建設|解体)?工事$|建設\(/.test(n)) return null;
   const head = n.slice(0, m.index! + 1); // 「那覇市」「沖縄県」「都」…（営の前まで）
   if (m[1] === "都") return { muni: "東京都", kind: "都" };
   // 名前の先頭が自治体名か（「那覇市営」→那覇市。1文字だけ「市営」は自治体名なし）

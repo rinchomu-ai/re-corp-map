@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T14:20:44.166Z",
+ "generated_at": "2026-12-15T14:28:00.910Z",
  "note": "「〇営」建物の自治体（scripts/focus/public-housing-owner.ts）。すべて未確認",
  "buildings": [
   {
@@ -22,50 +22,6 @@
    ],
    "review_flags": [
     "建物名の「都営」から推定（名前の自治体・未確認）"
-   ]
-  },
-  {
-   "title": "上白水市営住宅I棟建設工事",
-   "url": "",
-   "wikidata_item": null,
-   "lng": 130.44368,
-   "lat": 33.51975,
-   "located_by": "建物名",
-   "osm_cid": "pt:130.44368,33.51975",
-   "osm_name": "上白水市営住宅I棟建設工事",
-   "relations": [
-    {
-     "role": "operator",
-     "label": "運営者",
-     "company": "春日市",
-     "company_id": "name:春日市",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "建物名の「市営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
-   ]
-  },
-  {
-   "title": "欽修市営住宅E棟建設工事",
-   "url": "",
-   "wikidata_item": null,
-   "lng": 130.44981,
-   "lat": 33.54789,
-   "located_by": "建物名",
-   "osm_cid": "pt:130.44981,33.54789",
-   "osm_name": "欽修市営住宅E棟建設工事",
-   "relations": [
-    {
-     "role": "operator",
-     "label": "運営者",
-     "company": "春日市",
-     "company_id": "name:春日市",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "建物名の「市営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
    ]
   },
   {
@@ -462,28 +418,6 @@
    ],
    "review_flags": [
     "建物名の「市営」から推定（名前の自治体・未確認）"
-   ]
-  },
-  {
-   "title": "県営住宅建設(蓬莱16号)",
-   "url": "",
-   "wikidata_item": null,
-   "lng": 140.12325,
-   "lat": 35.60483,
-   "located_by": "建物名",
-   "osm_cid": "way/275609297",
-   "osm_name": "県営住宅建設(蓬莱16号)",
-   "relations": [
-    {
-     "role": "operator",
-     "label": "運営者",
-     "company": "千葉県",
-     "company_id": "name:千葉県",
-     "jv": null
-    }
-   ],
-   "review_flags": [
-    "建物名の「県営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
    ]
   },
   {
