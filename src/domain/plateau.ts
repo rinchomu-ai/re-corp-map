@@ -80,7 +80,9 @@ export interface ExtraBuildings {
   features: { type: "Feature"; properties: { id: string; h: number }; geometry: unknown }[];
 }
 const extraRequested = new Set<string>();
-const extraFeatures: ExtraBuildings["features"] = [];
+/** 読んだ地区ごとの建物。iPhone の Safari はメモリが小さいので、離れた古い地区は捨てて（また近づいたら読み直す）、積みっぱなしにしない */
+const extraByArea = new Map<string, { area: { key: string }; features: ExtraBuildings["features"] }>();
+const EXTRA_AREA_CAP = typeof navigator !== "undefined" && (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) ? 5 : Infinity;
 
 /** 範囲に重なる地域のうち、まだ読んでいないものの「地図にない建物」を読む。読めたら、これまでの分と合わせた全体を返す */
 export function loadExtraBuildingsIn(view: [number, number, number, number]): Promise<ExtraBuildings | null>[] {
@@ -94,12 +96,19 @@ export function loadExtraBuildingsIn(view: [number, number, number, number]): Pr
             .then((r) => (r.ok ? r.json() : { features: [] }))
             .catch(() => ({ features: [] }))
             .then((f: Partial<ExtraBuildings>) => {
-              extraFeatures.push(...(f.features ?? []));
+              extraByArea.set(a.key, { area: a, features: f.features ?? [] });
             }),
         ),
       );
       if (!todo.length) return null; // 新しい地区がなければ何も返さない（呼び側が毎回 setData すると、全地区の再タイル化で動かすたびに重い）
-      return { type: "FeatureCollection", features: [...extraFeatures] } as ExtraBuildings;
+      // 上限を超えたら、いま映っている地区以外の古いものから捨てる
+      for (const [k, v] of extraByArea) {
+        if (extraByArea.size <= EXTRA_AREA_CAP) break;
+        if (overlaps(v.area as never, view)) continue;
+        extraByArea.delete(k);
+        extraRequested.delete(k);
+      }
+      return { type: "FeatureCollection", features: [...extraByArea.values()].flatMap((v) => v.features) } as ExtraBuildings;
     }),
   ];
 }
