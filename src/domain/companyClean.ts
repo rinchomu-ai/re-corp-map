@@ -143,6 +143,9 @@ export function cleanCompany(name: string, known: ReadonlySet<string>, solid?: R
   return { kind: "ok", names: [raw] };
 }
 
+/** 連結名の判定に使う会社の語尾（ホーム・ハウス・事務所・コンサルタントは社名の一部にも多いので入れない） */
+const JOINED_TAIL = /(?:建設|不動産|設計|地所|商事|物産|銀行|電鉄|鉄道|リース|ガス|電力|生命|工務店|開発|興業|産業|信託|土地建物|組|工業)$/;
+
 /**
  * 名前だけで分かる怪しさ（画面の候補から下げる・隠す用。会社の一覧は要らない）
  * 共同体・企業体、2社連結の目印（建設・設計・工務店・組が2回）、など・ほか、括弧の欠け、事業部・支店付き、記号だけ
@@ -155,6 +158,13 @@ export function isSuspectName(name: string): boolean {
   if (bracketBalance(s) !== 0) return true;
   if ((s.replace(/建設省|建設局|建設設計/g, "").match(/建設|設計|工務店|組(?![合織])/g) ?? []).length >= 2) return true;
   if (/(?:事業部|事業本部|営業部|営業所|支店|支社|出張所)$/.test(s)) return true;
+  // ウィキペディア由来のゴミ（HTMLコメント・画像名・ファイル名）
+  if (/<!--|-->|\.(?:svg|png|jpg)|^(?:File|ファイル):/i.test(name)) return true;
+  // 複数の会社を区切りでつないだもの（三菱地所・日本生命保険・丸ノ内ホテル・中央不動産 など。区切りの前後が、どれも会社の語尾で終わる2つ以上）
+  if (/[、,，・･]/.test(s)) {
+    const parts = s.split(/[、,，・･]/).map((p) => p.replace(/^[^:：]*[:：]/, "").replace(/[）)]$/, "").trim()).filter((p) => p.length >= 3);
+    if (parts.length >= 2 && parts.filter((p) => JOINED_TAIL.test(p)).length >= 2) return true;
+  }
   if (/〒|番地|d+-d+/.test(s)) return true;
   return false;
 }

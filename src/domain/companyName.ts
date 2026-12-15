@@ -29,8 +29,11 @@ const ALIASES: [RegExp, string][] = [
  * 同じ会社・同じグループとしてまとめる表（2026-11-30。data/company-merge/merged_company_consolidated_oneline_arrays.json から scripts/company-merge-build.ts で作る。2026-12-03 利用者がまとめ直した版）
  * 例：東急コミュニテイー → 東急コミュニティー、北九州市港湾局 → 北九州市、野村不動産パートナーズ → 野村不動産
  */
+import VARIANTS from "./companyVariants.json";
 import MERGE from "./companyMerge.json";
 const MERGE_MAP = MERGE as Record<string, string>;
+/** 空白・中点・大文字小文字だけ違う書き方、「○○建設」と「○○建設工業」の両方がある場合を、多いほうの書き方にそろえる表（scripts/name-variants.ts が作る。2026-12-15） */
+const VARIANT_MAP = VARIANTS as Record<string, string>;
 
 /** 書き方違いをそろえた比べるための鍵（まとめる表は使わない） */
 export function nameKey(canonical: string): string {
@@ -43,14 +46,21 @@ export function nameKey(canonical: string): string {
 /** 画面に出す名前（法人の種類・支店などを外し、略称を正式名に寄せ、同じ会社・グループは本体の名前に） */
 export function canonicalCompany(name: string): string {
   const s = baseCanonical(name);
-  return MERGE_MAP[nameKey(s)] ?? s;
+  const k = nameKey(s);
+  return MERGE_MAP[k] ?? VARIANT_MAP[k] ?? s;
 }
 
 /** まとめる表を使う前の名前（法人の種類・支店などを外し、略称を正式名に寄せる） */
 export function baseCanonical(name: string): string {
   let s = name
     .normalize("NFKC")
+    // ウィキペディア由来の混入：HTMLコメント（<!-- … -->）、画像名（Kagoshima.svg 鹿児島市 → 鹿児島市）
+    .replace(/<!--.*?-->/g, "")
+    .replace(/<!--.*$/, "")
+    .replace(/^[A-Za-z]+ ?\.(?:svg|png|jpg)\s*/i, "")
     .replace(/株式会社|有限会社|合同会社|\(株\)|（株）|\(有\)|（有）/g, "")
+    // 英字だけの（）付き（ローソン (LAWSON)・みずほ銀行 (Mizuho Bank, Ltd.)）は本体の名前にする（JV は残す）
+    .replace(/\s*\((?!JV\))[A-Za-z0-9 ,.&'-]+\)$/, "")
     .replace(/[\s　]+/g, " ")
     .trim();
   // 支店などは2回まで外す（例：○○建設 東京支店 本店 のような重なり）
