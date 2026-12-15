@@ -21,15 +21,24 @@ export function setFS(map: MlMap, target: Target, state: Record<string, unknown>
   m.set(k, { target, state: cur ? { ...cur.state, ...state } : { ...state } });
 }
 
-/** 覚えている状態を全部付け直す（付け直した件数を返す） */
+/** 覚えている状態を付け直す。件数が多い（全国で数万〜）と一度にやるとスマホが固まり、戻った直後にメモリ不足で落ちるため、1回2000件ずつ間を空けて行う。最初に全件の数を返す */
 export function replayFS(map: MlMap): number {
   const m = memo.get(map);
   if (!m) return 0;
-  for (const { target, state } of m.values()) {
-    if (!map.getSource(target.source)) continue;
-    map.setFeatureState(target, state);
-  }
-  map.triggerRepaint();
+  const it = m.values();
+  const run = () => {
+    let n = 0;
+    for (let r = it.next(); !r.done; r = it.next()) {
+      const { target, state } = r.value;
+      if (map.getSource(target.source)) map.setFeatureState(target, state);
+      if (++n >= 2000) {
+        setTimeout(run, 16);
+        return;
+      }
+    }
+    map.triggerRepaint();
+  };
+  run();
   return m.size;
 }
 

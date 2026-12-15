@@ -276,6 +276,8 @@ export function shardHintsIndex(ix: HintsIndexFile): { dict: HintsDictFile; shar
 }
 
 /** アプリ用：索引を HintsFile 形に戻す（出典URL・注意書きは空。詳細は地域ファイルで補う） */
+/** 空の配列は全件で共有する（約35万件の項目ごとに2つ作るとメモリが数十MB増える。中身は書き換えない） */
+const NO_STR: string[] = Object.freeze([]) as unknown as string[];
 export function expandHintsIndex(ix: HintsIndexFile): HintsFile {
   const buildings: Record<string, HintBuilding> = {};
   for (const [cid, [label, wd, lng, lat, items]] of Object.entries(ix.buildings))
@@ -292,8 +294,8 @@ export function expandHintsIndex(ix: HintsIndexFile): HintsFile {
         company_wikidata: ix.companies[c][0],
         valid_from: null,
         valid_to: to || null,
-        reference_urls: [],
-        flags: [],
+        reference_urls: NO_STR,
+        flags: NO_STR,
         source: ix.sources[s] as HintItem["source"],
         estimated: est === 1,
       })),

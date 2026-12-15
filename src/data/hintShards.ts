@@ -7,6 +7,10 @@ import type { HintIndexBuilding, HintShard, HintsDictFile, HintsIndexFile } from
 
 const NEAR_DEG = 0.3; // この範囲（約30km四方。0.25度の地域で3×3ほど）を最初にまとめて読んで反映する。広いと東京のような大きい地域ばかりで反映が遅れる
 
+/** iPhone・iPad の Safari は、ページが使えるメモリが小さく（会社データ全件で約400MB超になると強制終了され、「問題が繰り返し起きました」になる）、読む建物の数に上限を置く。近い地域から読むので、見ている場所の周りは必ず入る */
+const isIOS = typeof navigator !== "undefined" && (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1));
+const IOS_BUILDING_CAP = 50000;
+
 function regionCenter(key: string): [number, number] | null {
   const m = /^(-?\d+)_(-?\d+)$/.exec(key);
   return m ? [(+m[2] + 0.5) / 4, (+m[1] + 0.5) / 4] : null; // [lng, lat]
@@ -35,11 +39,12 @@ export async function loadHintShards(base: string, center: () => [number, number
   let cur = center();
   let flushedAt = 0; // 最後に反映したときの読み込み済み数
   let failed = 0;
+  let loadedBuildings = 0;
   const flush = () => {
     flushedAt = done.size;
     const { regions: _r, ...rest } = d;
     void _r;
-    onData({ ...rest, buildings: { ...buildings } });
+    onData({ ...rest, buildings }); // 全件のコピーは作らない（約21万件のコピーで一時的にメモリが跳ねる）。受け側は読むだけ
   };
   const nearPending = () => keys.some((k) => !done.has(k) && dist(k, cur) <= NEAR_DEG);
   const load = async (k: string) => {
@@ -49,6 +54,7 @@ export async function loadHintShards(base: string, center: () => [number, number
       if (!r.ok) throw new Error(String(r.status));
       const j = (await r.json()) as HintShard;
       Object.assign(buildings, j.buildings);
+      loadedBuildings += Object.keys(j.buildings).length;
       // 会社の表は地域ごとに持つ（辞書は空）。届いた分を会社番号の位置に入れる
       for (const [n, c] of Object.entries(j.companies ?? {})) d.companies[+n] = c;
       done.add(k);
@@ -76,6 +82,13 @@ export async function loadHintShards(base: string, center: () => [number, number
         const q = queue();
         if (!q.length) return;
         const k = q[0];
+        // 遠い地域は、iOS では上限まで読んだらそれ以上読まない（近い地域は上限に関係なく読む）
+        if (isIOS && dist(k, cur) > NEAR_DEG && loadedBuildings >= IOS_BUILDING_CAP) {
+          // 反映してから、地図が動くのを待つ（新しい場所の近くの地域は読む）
+          if (done.size > flushedAt) flush();
+          await new Promise<void>((r) => window.addEventListener("rcm:view", () => r(), { once: true }));
+          continue;
+        }
         await load(k);
         const nearKey = `${Math.round(cur[0] * 4)}_${Math.round(cur[1] * 4)}`;
         if (nearKey !== lastNearKey) {
