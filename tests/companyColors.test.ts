@@ -87,6 +87,15 @@ describe("公共のまとめ色（都道府県・市区町村・財団法人系�
     expect(majorOf("千代田区")?.key).toBe("gov");
     expect(majorOf("会津若松市")?.key).toBe("gov");
   });
+  it("国の機関・独立行政法人も自治体と同じ色（UR・住宅供給公社は除く）", () => {
+    expect(majorOf("独立行政法人住宅金融支援機構")?.key).toBe("gov");
+    expect(majorOf("国土交通省")?.key).toBe("gov");
+    expect(majorOf("関東地方整備局")?.key).toBe("gov");
+    expect(majorOf("国立大学法人東京大学")?.key).toBe("gov");
+    expect(majorOf("独立行政法人都市再生機構")?.key).not.toBe("gov");
+    expect(majorOf("東京都住宅供給公社")?.key).not.toBe("gov");
+    expect(majorOf("省エネ株式会社")).toBeNull();
+  });
   it("自治体と財団・社団法人を判定する", () => {
     expect(majorOf("東京都")?.key).toBe("gov");
     expect(majorOf("長崎県")?.key).toBe("gov");
