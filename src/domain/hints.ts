@@ -255,17 +255,24 @@ export interface HintsDictFile extends Omit<HintsIndexFile, "buildings"> {
   /** 地域キー → 建物数（0.25度格子。位置不明は "x"） */
   regions: Record<string, number>;
 }
-export function shardHintsIndex(ix: HintsIndexFile): { dict: HintsDictFile; shards: Map<string, { buildings: Record<string, HintIndexBuilding> }> } {
-  const shards = new Map<string, { buildings: Record<string, HintIndexBuilding> }>();
+/** 地域ファイル：建物と、その地域の建物が使う会社だけの表（会社番号 → [ID, 名前]）。辞書に全会社（約6MB）を入れると最初の表示が遅れるため、使う分を地域ごとに持つ */
+export interface HintShard {
+  buildings: Record<string, HintIndexBuilding>;
+  companies?: Record<string, [string, string]>;
+}
+export function shardHintsIndex(ix: HintsIndexFile): { dict: HintsDictFile; shards: Map<string, HintShard> } {
+  const shards = new Map<string, HintShard>();
   for (const [cid, b] of Object.entries(ix.buildings)) {
     const key = hintRegion(b[2], b[3], cid);
     let sh = shards.get(key);
     if (!sh) shards.set(key, (sh = { buildings: {} }));
     sh.buildings[cid] = b;
+    const used = (sh.companies ??= {});
+    for (const it of b[4]) used[it[0]] = ix.companies[it[0]];
   }
   const { buildings: _omit, ...rest } = ix;
   void _omit;
-  return { dict: { ...rest, regions: Object.fromEntries([...shards].map(([k, v]) => [k, Object.keys(v.buildings).length])) }, shards };
+  return { dict: { ...rest, companies: [], regions: Object.fromEntries([...shards].map(([k, v]) => [k, Object.keys(v.buildings).length])) }, shards };
 }
 
 /** アプリ用：索引を HintsFile 形に戻す（出典URL・注意書きは空。詳細は地域ファイルで補う） */

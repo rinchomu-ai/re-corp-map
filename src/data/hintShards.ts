@@ -3,7 +3,7 @@
  * 地域（0.25度格子）ごとに分けた hints/ix/ を、見ている場所の周りから先に読み、残りは裏で読む。
  * 地図を動かしたら（rcm:view）、新しい場所に近い順に読み直す。
  */
-import type { HintIndexBuilding, HintsDictFile, HintsIndexFile } from "../domain/hints";
+import type { HintIndexBuilding, HintShard, HintsDictFile, HintsIndexFile } from "../domain/hints";
 
 const NEAR_DEG = 0.3; // この範囲（約30km四方。0.25度の地域で3×3ほど）を最初にまとめて読んで反映する。広いと東京のような大きい地域ばかりで反映が遅れる
 
@@ -47,8 +47,10 @@ export async function loadHintShards(base: string, center: () => [number, number
     try {
       const r = await fetch(`${base}data/hints/ix/${k}.json`, { priority: "low" } as RequestInit);
       if (!r.ok) throw new Error(String(r.status));
-      const j = (await r.json()) as { buildings: Record<string, HintIndexBuilding> };
+      const j = (await r.json()) as HintShard;
       Object.assign(buildings, j.buildings);
+      // 会社の表は地域ごとに持つ（辞書は空）。届いた分を会社番号の位置に入れる
+      for (const [n, c] of Object.entries(j.companies ?? {})) d.companies[+n] = c;
       done.add(k);
     } catch {
       failed++;
