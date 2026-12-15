@@ -1,0 +1,688 @@
+{
+ "generated_at": "2026-12-15T14:20:44.166Z",
+ "note": "「〇営」建物の自治体（scripts/focus/public-housing-owner.ts）。すべて未確認",
+ "buildings": [
+  {
+   "title": "都営バス小滝橋営業所",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.69356,
+   "lat": 35.71039,
+   "located_by": "建物名",
+   "osm_cid": "way/150914186",
+   "osm_name": "都営バス小滝橋営業所",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "東京都",
+     "company_id": "name:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「都営」から推定（名前の自治体・未確認）"
+   ]
+  },
+  {
+   "title": "上白水市営住宅I棟建設工事",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 130.44368,
+   "lat": 33.51975,
+   "located_by": "建物名",
+   "osm_cid": "pt:130.44368,33.51975",
+   "osm_name": "上白水市営住宅I棟建設工事",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "春日市",
+     "company_id": "name:春日市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「市営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
+   ]
+  },
+  {
+   "title": "欽修市営住宅E棟建設工事",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 130.44981,
+   "lat": 33.54789,
+   "located_by": "建物名",
+   "osm_cid": "pt:130.44981,33.54789",
+   "osm_name": "欽修市営住宅E棟建設工事",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "春日市",
+     "company_id": "name:春日市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「市営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
+   ]
+  },
+  {
+   "title": "岩手県営体育館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 141.11528,
+   "lat": 39.725,
+   "located_by": "建物名",
+   "osm_cid": "way/1156968795",
+   "osm_name": "岩手県営体育館",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "岩手県",
+     "company_id": "name:岩手県",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「県営」から推定（名前の自治体・未確認）"
+   ]
+  },
+  {
+   "title": "青森県営スケート場",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.75125,
+   "lat": 40.79744,
+   "located_by": "建物名",
+   "osm_cid": "way/345282552",
+   "osm_name": "青森県営スケート場",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "青森県",
+     "company_id": "name:青森県",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「県営」から推定（名前の自治体・未確認）"
+   ]
+  },
+  {
+   "title": "福島県営あづま総合体育館",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.36476,
+   "lat": 37.72491,
+   "located_by": "建物名",
+   "osm_cid": "way/105833005",
+   "osm_name": "福島県営あづま総合体育館",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "福島県",
+     "company_id": "name:福島県",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「県営」から推定（名前の自治体・未確認）"
+   ]
+  },
+  {
+   "title": "今治市営スポーツパーク",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 132.95798,
+   "lat": 34.04113,
+   "located_by": "建物名",
+   "osm_cid": "pt:132.95798,34.04113",
+   "osm_name": "今治市営スポーツパーク",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "今治市",
+     "company_id": "name:今治市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「市営」から推定（名前の自治体・未確認）"
+   ]
+  },
+  {
+   "title": "沖縄県営奥武山公園",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 127.67526,
+   "lat": 26.20333,
+   "located_by": "建物名",
+   "osm_cid": "pt:127.67526,26.20333",
+   "osm_name": "沖縄県営奥武山公園",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "沖縄県",
+     "company_id": "name:沖縄県",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「県営」から推定（名前の自治体・未確認）"
+   ]
+  },
+  {
+   "title": "市営桜町駐車場",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 129.87738,
+   "lat": 32.75076,
+   "located_by": "建物名",
+   "osm_cid": "way/549402925",
+   "osm_name": "市営桜町駐車場",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "長崎市",
+     "company_id": "name:長崎市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「市営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
+   ]
+  },
+  {
+   "title": "北九州市営天神島駐車場",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 130.88083,
+   "lat": 33.88018,
+   "located_by": "建物名",
+   "osm_cid": "way/295803773",
+   "osm_name": "北九州市営天神島駐車場",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "北九州市",
+     "company_id": "name:北九州市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「市営」から推定（名前の自治体・未確認）"
+   ]
+  },
+  {
+   "title": "府営住宅 高石綾井 3棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.44216,
+   "lat": 34.52303,
+   "located_by": "建物名",
+   "osm_cid": "way/1413099342",
+   "osm_name": "府営住宅 高石綾井 3棟",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "大阪府",
+     "company_id": "name:大阪府",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「府営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
+   ]
+  },
+  {
+   "title": "府営住宅 高石綾井 2棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.44177,
+   "lat": 34.5228,
+   "located_by": "建物名",
+   "osm_cid": "way/1413099343",
+   "osm_name": "府営住宅 高石綾井 2棟",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "大阪府",
+     "company_id": "name:大阪府",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「府営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
+   ]
+  },
+  {
+   "title": "府営住宅 高石綾井 4棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.44231,
+   "lat": 34.5226,
+   "located_by": "建物名",
+   "osm_cid": "way/1413099344",
+   "osm_name": "府営住宅 高石綾井 4棟",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "大阪府",
+     "company_id": "name:大阪府",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「府営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
+   ]
+  },
+  {
+   "title": "府営住宅 高石綾井 1棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.44206,
+   "lat": 34.52235,
+   "located_by": "建物名",
+   "osm_cid": "way/1413099345",
+   "osm_name": "府営住宅 高石綾井 1棟",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "大阪府",
+     "company_id": "name:大阪府",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「府営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
+   ]
+  },
+  {
+   "title": "大阪市営日東住宅第1集会所",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.50663,
+   "lat": 34.6574,
+   "located_by": "建物名",
+   "osm_cid": "way/249307809",
+   "osm_name": "大阪市営日東住宅第1集会所",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "大阪市",
+     "company_id": "name:大阪市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「市営」から推定（名前の自治体・未確認）"
+   ]
+  },
+  {
+   "title": "桜島市営住宅",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 135.7607,
+   "lat": 34.96737,
+   "located_by": "建物名",
+   "osm_cid": "way/830701230",
+   "osm_name": "桜島市営住宅",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "京都市",
+     "company_id": "name:京都市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「市営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
+   ]
+  },
+  {
+   "title": "名古屋市営住宅 南相生荘",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 136.96553,
+   "lat": 35.10244,
+   "located_by": "建物名",
+   "osm_cid": "way/904751630",
+   "osm_name": "名古屋市営住宅 南相生荘",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "名古屋市",
+     "company_id": "name:名古屋市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「市営」から推定（名前の自治体・未確認）"
+   ]
+  },
+  {
+   "title": "浜松市営駅北駐車場",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 137.74003,
+   "lat": 34.70641,
+   "located_by": "建物名",
+   "osm_cid": "way/176732322",
+   "osm_name": "浜松市営駅北駐車場",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "浜松市",
+     "company_id": "name:浜松市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「市営」から推定（名前の自治体・未確認）"
+   ]
+  },
+  {
+   "title": "県営栗橋しづか団地1号棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.69648,
+   "lat": 36.13288,
+   "located_by": "建物名",
+   "osm_cid": "way/1016890967",
+   "osm_name": "県営栗橋しづか団地1号棟",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "埼玉県",
+     "company_id": "name:埼玉県",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「県営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
+   ]
+  },
+  {
+   "title": "都営大森西一丁目第三アパート",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.72403,
+   "lat": 35.57786,
+   "located_by": "建物名",
+   "osm_cid": "way/451660792",
+   "osm_name": "都営大森西一丁目第三アパート",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "東京都",
+     "company_id": "name:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「都営」から推定（名前の自治体・未確認）"
+   ]
+  },
+  {
+   "title": "鶴岡市営駅前自転車駐車場",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.83677,
+   "lat": 38.73984,
+   "located_by": "建物名",
+   "osm_cid": "way/386891235",
+   "osm_name": "鶴岡市営駅前自転車駐車場",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "鶴岡市",
+     "company_id": "name:鶴岡市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「市営」から推定（名前の自治体・未確認）"
+   ]
+  },
+  {
+   "title": "県営住宅建設(蓬莱16号)",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.12325,
+   "lat": 35.60483,
+   "located_by": "建物名",
+   "osm_cid": "way/275609297",
+   "osm_name": "県営住宅建設(蓬莱16号)",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "千葉県",
+     "company_id": "name:千葉県",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「県営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
+   ]
+  },
+  {
+   "title": "都営南青山一丁目アパート",
+   "url": "",
+   "wikidata_item": null,
+   "lng": null,
+   "lat": null,
+   "located_by": "建物名",
+   "osm_cid": "way/146011040",
+   "osm_name": "都営南青山一丁目アパート",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "東京都",
+     "company_id": "name:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「都営」から推定（名前の自治体・未確認）"
+   ]
+  },
+  {
+   "title": "市営住宅2棟",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 140.1489,
+   "lat": 39.72902,
+   "located_by": "建物名",
+   "osm_cid": "way/736838334",
+   "osm_name": "市営住宅2棟",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "秋田市",
+     "company_id": "name:秋田市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「市営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
+   ]
+  },
+  {
+   "title": "県営上之屋市街地住宅",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 127.68352,
+   "lat": 26.22938,
+   "located_by": "建物名",
+   "osm_cid": "way/538835638",
+   "osm_name": "県営上之屋市街地住宅",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "沖縄県",
+     "company_id": "name:沖縄県",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「県営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
+   ]
+  },
+  {
+   "title": "県営三重城市街地住宅",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 127.66475,
+   "lat": 26.21535,
+   "located_by": "建物名",
+   "osm_cid": "way/164312912",
+   "osm_name": "県営三重城市街地住宅",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "沖縄県",
+     "company_id": "name:沖縄県",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「県営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
+   ]
+  },
+  {
+   "title": "栄ヤマヂビル市営若宮荘",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 136.8956,
+   "lat": 35.16284,
+   "located_by": "建物名",
+   "osm_cid": "way/199753111",
+   "osm_name": "栄ヤマヂビル市営若宮荘",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "名古屋市",
+     "company_id": "name:名古屋市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「市営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
+   ]
+  },
+  {
+   "title": "市営橋本駅北口第2自動車駐車場",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.34657,
+   "lat": 35.59492,
+   "located_by": "建物名",
+   "osm_cid": "way/1074366128",
+   "osm_name": "市営橋本駅北口第2自動車駐車場",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "相模原市",
+     "company_id": "name:相模原市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「市営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
+   ]
+  },
+  {
+   "title": "横浜市営本郷台住宅",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.54993,
+   "lat": 35.36701,
+   "located_by": "建物名",
+   "osm_cid": "way/620313166",
+   "osm_name": "横浜市営本郷台住宅",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "横浜市",
+     "company_id": "name:横浜市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「市営」から推定（名前の自治体・未確認）"
+   ]
+  },
+  {
+   "title": "安謝第一市営住宅",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 127.68953,
+   "lat": 26.24001,
+   "located_by": "建物名",
+   "osm_cid": "way/190679382",
+   "osm_name": "安謝第一市営住宅",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "那覇市",
+     "company_id": "name:那覇市",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「市営」から推定（座標から国土地理院の逆ジオコーダで自治体を引いた・未確認）"
+   ]
+  },
+  {
+   "title": "都営稲付第二アパート",
+   "url": "",
+   "wikidata_item": null,
+   "lng": 139.71263,
+   "lat": 35.76372,
+   "located_by": "建物名",
+   "osm_cid": "way/503673573",
+   "osm_name": "都営稲付第二アパート",
+   "relations": [
+    {
+     "role": "operator",
+     "label": "運営者",
+     "company": "東京都",
+     "company_id": "name:東京都",
+     "jv": null
+    }
+   ],
+   "review_flags": [
+    "建物名の「都営」から推定（名前の自治体・未確認）"
+   ]
+  }
+ ]
+}

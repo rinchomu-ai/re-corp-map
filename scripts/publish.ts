@@ -186,6 +186,8 @@ const jwAll = [
   ...read<{ buildings: JwBuilding[] }>("data/ingest/name-inferred/nocolor-name.json", { buildings: [] }).buildings,
   // 建物名のブランド・頭の言葉から推定した分譲会社（ほかの情報がない建物も。scripts/tiles/brand-all.ts。2026-12-03）
   ...read<{ buildings: JwBuilding[] }>("data/ingest/name-inferred/brand-all.json", { buildings: [] }).buildings,
+  // 「都営・県営・市営…」の建物の運営自治体（scripts/focus/public-housing-owner.ts）。推定・未確認
+  ...read<{ buildings: JwBuilding[] }>("data/ingest/name-inferred/public-housing.json", { buildings: [] }).buildings,
   // それでも分からなかった建物を、1棟ずつウェブ検索で調べた結果（scripts/focus/nocolor-web-add.mjs で記録）
   ...read<{ buildings: JwBuilding[] }>("data/ingest/web/nocolor-web.json", { buildings: [] }).buildings,
   // ゼネコン施工実績のうち、位置は分かるが地図の建物を特定できない実績（ピンで表示。2026-11-26 別セッション作成）
