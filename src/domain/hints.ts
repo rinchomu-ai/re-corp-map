@@ -287,7 +287,7 @@ export function expandHintsIndex(ix: HintsIndexFile): HintsFile {
       lng,
       lat,
       items: items.map(([c, r, to, s, est], n) => ({
-        key: `${ix.roles[r][0]}|${ix.companies[c][0]}|${n}`,
+        key: `${r}|${c}|${n}`, // 画面の並びの識別にしか使わない。長い文字列（約35万件分）を作るとメモリが増えるため、番号だけにする
         role: ix.roles[r][0],
         role_label: ix.roles[r][1],
         company: ix.companies[c][1],
