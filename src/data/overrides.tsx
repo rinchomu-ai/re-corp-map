@@ -42,7 +42,7 @@ export interface BuildingOverride {
 export const ROLE_OPTIONS: [string, string][] = [
   ["operator", "運営者"],
   ["owner", "所有者"],
-  ["developer", "開発・建築主"],
+  ["developer", "開発・分譲・建築主"],
   ["designer", "設計者"],
   ["general_contractor", "施工"],
   ["property_manager", "管理会社"],

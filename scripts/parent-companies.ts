@@ -50,7 +50,14 @@ for (let i = 0; i < ids.length; i += 8) {
   }
   await new Promise((r) => setTimeout(r, 1000));
 }
-const manualPath = join(ROOT, "data/curated/parent-companies.manual.json");
+// ウィキペディア日本語版の「親会社」欄から集めたもの（scripts/parent-companies-jawiki.ts）。Wikidata より優先、手書きより後
+const jawikiPath = join(ROOT, "data/curated/parent-companies.jawiki.json");
+if (existsSync(jawikiPath)) {
+  const jw = JSON.parse(readFileSync(jawikiPath, "utf8")) as Record<string, string>;
+  for (const [c, p] of Object.entries(jw)) if (!majorOf(c) && MAJOR_COMPANIES.some((m) => m.name === p)) result[c] = p;
+  console.log("jawiki:", Object.keys(jw).length);
+}
+const manualPath =join(ROOT, "data/curated/parent-companies.manual.json");
 const manual = existsSync(manualPath) ? (JSON.parse(readFileSync(manualPath, "utf8")) as Record<string, string>) : {};
 for (const [c, p] of Object.entries(manual)) {
   if (!MAJOR_COMPANIES.some((m) => m.name === p)) console.log("手書きの親が大手にない:", c, "→", p);

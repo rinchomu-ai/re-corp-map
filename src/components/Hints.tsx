@@ -334,7 +334,7 @@ const FIELD_ROLES: { role: string; label: string }[] = [
   { role: "general_contractor", label: "施工会社" },
   { role: "designer", label: "設計" },
   { role: "owner", label: "所有者" },
-  { role: "developer", label: "開発・建築主" },
+  { role: "developer", label: "開発・分譲・建築主" },
 ];
 
 /**

@@ -29,7 +29,7 @@ export interface HeldRow {
   proposed: HeldRelation[];
 }
 
-const ROLE_JA: Record<string, string> = { developer: "開発・建築主", owner: "所有", operator: "運営", property_manager: "管理", general_contractor: "施工", designer: "設計" };
+const ROLE_JA: Record<string, string> = { developer: "開発・分譲・建築主", owner: "所有", operator: "運営", property_manager: "管理", general_contractor: "施工", designer: "設計" };
 export const HOLD_ROLE = (role: string) => `hold:${role}`;
 
 async function api(path: string, init: RequestInit = {}) {
