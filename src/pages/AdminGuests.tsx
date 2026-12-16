@@ -8,10 +8,12 @@ import { peekVisitorId } from "../plan/quota";
 
 interface Counts {
   today: number;
+  yesterday?: number;
   d7: number;
   d30: number;
   total: number;
   ip_today: number;
+  ip_yesterday?: number;
   ip_d7: number;
   ip_d30: number;
   ip_total: number;
@@ -85,6 +87,7 @@ export function GuestVisitorsPanel() {
         <>
           <div className="admin__tiles">
             {tile("今日", counts?.today, counts?.ip_today)}
+            {tile("昨日", counts?.yesterday, counts?.ip_yesterday)}
             {tile("直近7日", counts?.d7, counts?.ip_d7)}
             {tile("直近30日", counts?.d30, counts?.ip_d30)}
             {tile("累計", counts?.total, counts?.ip_total)}

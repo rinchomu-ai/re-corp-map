@@ -25,10 +25,12 @@ as $$
   )
   select jsonb_build_object(
     'today',  (select count(distinct visitor_id) from v, t where visitor_id not like 'ip:%' and day = t.today),
+    'yesterday', (select count(distinct visitor_id) from v, t where visitor_id not like 'ip:%' and day = t.today - 1),
     'd7',     (select count(distinct visitor_id) from v, t where visitor_id not like 'ip:%' and day >= t.today - 6),
     'd30',    (select count(distinct visitor_id) from v, t where visitor_id not like 'ip:%' and day >= t.today - 29),
     'total',  (select count(distinct visitor_id) from v where visitor_id not like 'ip:%'),
     'ip_today', (select count(distinct visitor_id) from v, t where visitor_id like 'ip:%' and day = t.today),
+    'ip_yesterday', (select count(distinct visitor_id) from v, t where visitor_id like 'ip:%' and day = t.today - 1),
     'ip_d7',    (select count(distinct visitor_id) from v, t where visitor_id like 'ip:%' and day >= t.today - 6),
     'ip_d30',   (select count(distinct visitor_id) from v, t where visitor_id like 'ip:%' and day >= t.today - 29),
     'ip_total', (select count(distinct visitor_id) from v where visitor_id like 'ip:%')
