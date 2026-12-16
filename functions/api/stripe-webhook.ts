@@ -37,6 +37,11 @@ export async function onRequestPost({ request, env }: Ctx) {
     else if (ev.type?.startsWith("invoice.")) subId = o.subscription ?? o.parent?.subscription_details?.subscription ?? null;
     if (typeof subId === "string") await syncSubscription(env, subId);
   } catch (e) {
+    // 会員が退会済み（外部キー違反）なら書く先がない。再送しても直らないので処理済み（200）にする
+    if ((e as { userMissing?: boolean }).userMissing) {
+      console.warn(`stripe-webhook: 会員が存在しないため契約の書き込みを見送り (${ev.type} ${ev.id})`);
+      return json({ ok: true, skipped: "user_not_found" });
+    }
     // 500 を返すと Stripe が時間をおいて送り直してくれる
     return json({ error: String((e as Error).message) }, 500);
   }

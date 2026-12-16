@@ -65,7 +65,16 @@ export async function saveSubscription(env: Env, row: Record<string, unknown>) {
     },
     body: JSON.stringify({ ...row, updated_at: new Date().toISOString() }),
   });
-  if (!r.ok) throw new Error(`Supabase ${r.status} ${await r.text()}`);
+  if (!r.ok) {
+    const text = await r.text();
+    throw Object.assign(new Error(`Supabase ${r.status} ${text}`), { userMissing: isUserMissing(r.status, text) });
+  }
+}
+
+/** 外部キー違反（23503）＝会員がもういない、のときだけ true */
+export function isUserMissing(status: number, text: string): boolean {
+  if (status !== 409) return false;
+  try { return (JSON.parse(text) as { code?: string }).code === "23503"; } catch { return text.includes("23503"); }
 }
 
 /** 利用者の契約の行（subscriptions 表から）。なければ null */
