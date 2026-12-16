@@ -330,7 +330,7 @@ export function MapView(p: Props) {
       locale: {
         "NavigationControl.ZoomIn": "拡大",
         "NavigationControl.ZoomOut": "縮小",
-        "NavigationControl.ResetBearing": "北を上に戻す（指でドラッグすると回転）",
+        "NavigationControl.ResetBearing": "北を上に戻す（回転・傾き：パソコンは右クリックを押したままドラッグ、またはCtrl＋ドラッグ／スマホは2本指）",
         "AttributionControl.ToggleAttribution": "地図の出典を表示",
         "AttributionControl.MapFeedback": "地図の誤りを報告",
       },
