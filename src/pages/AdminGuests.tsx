@@ -1,5 +1,5 @@
 /**
- * 管理ページ「未会員の閲覧者数」：端末の番号（visitor_id）の重複なしの数。自分の端末（最大2台）は除く
+ * 管理ページ「未会員の閲覧者数」：端末の番号（visitor_id）の重複なしの数。自分の端末（最大5台）は除く
  * 集計は /api/admin-guests（管理者だけ）。SQL 未実行のときは「準備中」と出して壊れない
  */
 import { useEffect, useState } from "react";
@@ -92,7 +92,7 @@ export function GuestVisitorsPanel() {
           <p className="muted small">
             ログインせずに建物の会社の情報を開いた端末の数です（端末の番号の重複なし。日付は日本時間）。「接続元の記録」はサーバーが付ける参考値で、人数には入れていません。
           </p>
-          <h3 className="admin__h">自分の端末（集計から除く・最大2台）</h3>
+          <h3 className="admin__h">自分の端末（集計から除く・最大5台）</h3>
           {devices.length === 0 && <p className="muted small">まだ登録していません。</p>}
           <ul>
             {devices.map((d) => (
@@ -104,7 +104,7 @@ export function GuestVisitorsPanel() {
               </li>
             ))}
           </ul>
-          {devices.length < 2 && (
+          {devices.length < 5 && (
             <>
               <p className="muted small">
                 この端末の番号：{mine ? <code>{mine}</code> : "まだありません（この端末でログアウトして一度地図を見ると付きます）"}

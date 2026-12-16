@@ -1,13 +1,13 @@
 /**
  * 管理ページ「未会員の閲覧者数」（管理者だけ）
  * GET  /api/admin-guests                       → { counts, devices }   counts = 端末ごとの人数（今日・7日・30日・累計）と、接続元の参考値
- * POST /api/admin-guests { action:"add", visitor_id, label? }   自分の端末として登録（最大2台）
+ * POST /api/admin-guests { action:"add", visitor_id, label? }   自分の端末として登録（最大5台）
  * POST /api/admin-guests { action:"remove", visitor_id }        登録を解除
  * 表・関数は supabase/admin_guest_visitors_2026-12-16.sql。まだ無いときは { ready:false } を返す（画面は「準備中」）
  */
 import { json, requireAdmin, sbHeaders, type Ctx } from "./_lib";
 
-export const MAX_DEVICES = 2;
+export const MAX_DEVICES = 5;
 export const validDeviceId = (s: unknown): s is string => typeof s === "string" && s.length >= 8 && s.length <= 64 && !s.startsWith("ip:") && /^[\w-]+$/.test(s);
 
 export async function onRequest({ request, env }: Ctx) {
