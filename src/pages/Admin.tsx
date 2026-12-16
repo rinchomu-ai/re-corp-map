@@ -12,6 +12,7 @@ import { ChecksPanel } from "./AdminChecks";
 import { TallNamesPanel } from "./AdminTallNames";
 import { HeightConflictsPanel } from "./AdminHeightConflicts";
 import { HeldPanel } from "./AdminHeld";
+import { GuestVisitorsPanel } from "./AdminGuests";
 
 type Stat = { people: number; views: number };
 type Row = { guest: Stat; free: Stat; paid: Stat };
@@ -482,6 +483,7 @@ export function AdminPage() {
               <ChecksPanel />
             ) : (
             <>
+            <GuestVisitorsPanel />
             <label className="admin__month">
               集計する月{" "}
               <input type="month" value={month} max={monthKey()} onChange={(e) => e.target.value && setMonth(e.target.value)} />

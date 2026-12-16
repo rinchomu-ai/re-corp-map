@@ -65,6 +65,15 @@ function writeGuest(month: string, seen: Set<string>) {
   }
 }
 
+/** この端末の番号を、新しく作らずに読むだけ（管理ページが「未会員として見たときの番号」を登録するため。無ければ空） */
+export function peekVisitorId(): string {
+  try {
+    return localStorage.getItem("rcm-visitor") ?? "";
+  } catch {
+    return "";
+  }
+}
+
 /** この端末の番号（未会員の閲覧を端末ごとに数えるため。名前やメールとは結び付かない） */
 export function visitorId(): string {
   try {
