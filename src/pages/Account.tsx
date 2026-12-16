@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { authErrorMessage, deleteAccount, openBilling, supabase, syncPlan, useAuth, validateCredentials } from "../auth/auth";
 import { href } from "../router";
+import { isPasswordPwned, PWNED_MESSAGE } from "../auth/pwned";
 import { useQuota } from "../plan/quota";
 import { PLAN_PRICE_TEXT } from "../plan/QuotaUI";
 import { fetchAdmin } from "./Admin";
@@ -153,6 +154,7 @@ export function AccountPage() {
     setMsg(null);
     try {
       if (mode === "signup") {
+        if (await isPasswordPwned(password)) return setMsg({ tone: "err", text: PWNED_MESSAGE });
         const { data, error } = await sb.auth.signUp({ email: email.trim(), password, options: { emailRedirectTo: `${location.origin}${location.pathname}` } });
         if (error) throw error;
         if (!data.session) setWaitConfirm({ email: email.trim(), password });
@@ -408,6 +410,10 @@ function NewPasswordForm({ onDone }: { onDone?: () => void }) {
     if (pw !== pw2) return setMsg({ tone: "err", text: "確認用のパスワードが一致しません" });
     setBusy(true);
     setMsg(null);
+    if (await isPasswordPwned(pw)) {
+      setBusy(false);
+      return setMsg({ tone: "err", text: PWNED_MESSAGE });
+    }
     const { error } = await sb.auth.updateUser({ password: pw });
     setBusy(false);
     if (error) return setMsg({ tone: "err", text: /different from the old/i.test(error.message) ? "今までと同じパスワードです。別のものにしてください" : authErrorMessage(error.message) });
