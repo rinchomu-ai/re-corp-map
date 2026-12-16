@@ -4,7 +4,7 @@
  * 基準：出現回数が1回以上なら拒否（安全側。1回でも漏れたものは攻撃者の辞書に入るため）。
  * 失敗・3秒超過のときは false（通す）。正規の利用者を締め出さない。
  */
-export const PWNED_MESSAGE = "このパスワードは過去に漏れています。別のパスワードにしてください";
+export const PWNED_MESSAGE = "このパスワードは安全性が低い可能性があります。別のパスワードにしてください";
 
 export async function sha1Hex(text: string): Promise<string> {
   const buf = await crypto.subtle.digest("SHA-1", new TextEncoder().encode(text));
