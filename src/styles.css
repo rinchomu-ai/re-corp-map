@@ -2059,3 +2059,11 @@ a.iconbtn {
   background: #e8f0fe;
   color: #1a4fa0;
 }
+
+/* スマホ幅（〜520px）：検索欄を縮めて、現在地・「今月あと◯件」・マイページの入口が必ず画面内に収まるようにする（2026-12-16） */
+@media (max-width: 520px) {
+  .top__row { flex-wrap: nowrap; max-width: 100%; }
+  .top__row > .search { flex: 1 1 0; min-width: 0; }
+  .top__row > .iconbtn { flex: none; }
+  .top__row .quota-badge { flex: 0 1 auto; min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; padding: 4px 9px; font-size: 11px; line-height: 1.15; white-space: normal; text-align: center; }
+}
