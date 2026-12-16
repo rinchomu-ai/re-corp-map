@@ -2067,3 +2067,8 @@ a.iconbtn {
   .top__row > .iconbtn { flex: none; }
   .top__row .quota-badge { flex: 0 1 auto; min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; padding: 4px 9px; font-size: 11px; line-height: 1.15; white-space: normal; text-align: center; }
 }
+
+/* 回転・傾きのボタン（4つを2x2に並べて小さく） */
+.rcm-rt { display: grid; grid-template-columns: 1fr 1fr; }
+.rcm-rt .rcm-ctrl { width: 36px; height: 36px; font-size: 18px; line-height: 1; }
+@media (max-width: 520px) { .rcm-rt .rcm-ctrl { width: 32px; height: 32px; font-size: 16px; } }

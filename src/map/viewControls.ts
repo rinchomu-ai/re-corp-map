@@ -490,3 +490,21 @@ export class LocateControl implements maplibregl.IControl {
     this.map = undefined;
   }
 }
+
+/** 回転・傾きのボタン（タッチパッドなど、2本指や右クリックドラッグが使いにくい環境用）。左回転・右回転・傾きを増やす/減らす。コンパス（北に戻す）は既存 */
+export class RotateTiltControl implements maplibregl.IControl {
+  private container?: HTMLDivElement;
+  onAdd(map: MLMap) {
+    this.container = document.createElement("div");
+    this.container.className = "maplibregl-ctrl maplibregl-ctrl-group rcm-rt";
+    const add = (cls: string, label: string, text: string, fn: () => void) => this.container!.appendChild(button(cls, label, text, fn));
+    add("rcm-rt-l", "左に回す（30度）", "⟲", () => map.easeTo({ bearing: map.getBearing() - 30, duration: 300 }));
+    add("rcm-rt-r", "右に回す（30度）", "⟳", () => map.easeTo({ bearing: map.getBearing() + 30, duration: 300 }));
+    add("rcm-rt-u", "傾きを増やす（より斜めから見る）", "↗", () => map.easeTo({ pitch: Math.min(map.getMaxPitch(), map.getPitch() + 15), duration: 300 }));
+    add("rcm-rt-d", "傾きを減らす（より真上から見る）", "↘", () => map.easeTo({ pitch: Math.max(0, map.getPitch() - 15), duration: 300 }));
+    return this.container;
+  }
+  onRemove() {
+    this.container?.remove();
+  }
+}

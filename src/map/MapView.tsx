@@ -17,7 +17,7 @@ import { Protocol } from "pmtiles";
 let pmtilesRegistered = false;
 import type { CandidateCollection } from "../data/load";
 import { INITIAL_VIEW, isInJapan } from "../domain/area";
-import { LocateControl, markBooted, markBooting, PitchToggleControl, readSavedView, storeSavedView } from "./viewControls";
+import { LocateControl, markBooted, markBooting, PitchToggleControl, RotateTiltControl, readSavedView, storeSavedView } from "./viewControls";
 import { HINT_MATCH_COLOR, INFO_COLOR, NAMED_COLOR, SELECTED_COLOR } from "../domain/logic";
 import { loadPoiRegion } from "../components/PoiName";
 import { facilityBaseName, useAddFacility, useFacility, useFacilityKeys } from "../data/facilities";
@@ -359,6 +359,7 @@ export function MapView(p: Props) {
     locateRef.current = locate;
     map.addControl(locate, "bottom-right");
     map.addControl(new PitchToggleControl(), "bottom-right");
+    map.addControl(new RotateTiltControl(), "bottom-right");
     map.addControl(new maplibregl.NavigationControl({ visualizePitch: false }), "bottom-right");
 
     // 地図の見た目（スタイル）が読めた時点で独自レイヤーを足す。"load" は最初の画面の描画完了まで待つため、
