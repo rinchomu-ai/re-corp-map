@@ -56,3 +56,12 @@ describe("2社以上を区切りで並べた名前は候補に出さない", () 
     expect(isSuspectName(n)).toBe(false);
   });
 });
+
+describe("検索は旧字・新字を同じに扱う", () => {
+  it("浅沼組で淺沼組、高松建設で髙松建設が見つかる", async () => {
+    const { normalizeText } = await import("../src/domain/search");
+    expect(normalizeText("淺沼組").includes(normalizeText("浅沼組"))).toBe(true);
+    expect(normalizeText("髙松建設").includes(normalizeText("高松建設"))).toBe(true);
+    expect(normalizeText("藤澤建設").includes(normalizeText("藤沢"))).toBe(true);
+  });
+});

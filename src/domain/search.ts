@@ -4,9 +4,14 @@
  */
 import type { Building, Company } from "./types";
 
+/** 旧字・異体字 → 新字（検索だけ。淺沼組を「浅沼組」、髙松建設を「高松建設」で見つける。2026-12-17） */
+const OLD_KANJI: Record<string, string> = { 髙: "高", 淺: "浅", 澤: "沢", 濱: "浜", 﨑: "崎", 嵜: "崎", 齋: "斎", 齊: "斉", 國: "国", 冨: "富", 綜: "総", 槇: "槙", 邊: "辺", 邉: "辺", 廣: "広", 榮: "栄", 藝: "芸", 會: "会", 鐵: "鉄", 壽: "寿", 圓: "円", 實: "実", 舘: "館", 德: "徳", 黑: "黒" };
+const OLD_KANJI_RE = new RegExp(`[${Object.keys(OLD_KANJI).join("")}]`, "gu");
+
 export function normalizeText(s: string): string {
   return s
     .normalize("NFKC")
+    .replace(OLD_KANJI_RE, (c) => OLD_KANJI[c] ?? c)
     .toLowerCase()
     .replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60)) // カタカナ→ひらがな
     .replace(/(丁目|番地|番|号)/g, "") // 「2丁目24-12」と「2-24-12」を同一視
