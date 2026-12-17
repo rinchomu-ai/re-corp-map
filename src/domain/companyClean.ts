@@ -144,7 +144,9 @@ export function cleanCompany(name: string, known: ReadonlySet<string>, solid?: R
 }
 
 /** 連結名の判定に使う会社の語尾（ホーム・ハウス・事務所・コンサルタントは社名の一部にも多いので入れない） */
-const JOINED_TAIL = /(?:建設|不動産|設計|地所|商事|物産|銀行|電鉄|鉄道|リース|ガス|電力|生命|工務店|開発|興業|産業|信託|土地建物|組|工業)$/;
+const JOINED_TAIL = /(?:建設|不動産|設計|地所|商事|物産|銀行|電鉄|鉄道|鐵道|地下鉄|リース|ガス|電力|生命|工務店|開発|興業|産業|信託|土地建物|組|工業|住宅管理|コミュニティ|レジデンシャル|競馬会|[^公園]{2,}[都道府県市町村])$/;
+/** 語尾では分からないが、それだけで1社の名前（「大京・相鉄不動産」「三菱地所・丸紅」などの連結を見分ける。2026-12-17） */
+const JOINED_SOLO = /^(?:大京|丸紅|丸井|三越|鹿島|清水|熊谷|大林|竹中|東急|佐藤秀|丸増|長谷工コーポレーション|トヨタホーム|慶應義塾)$/;
 
 /**
  * 名前だけで分かる怪しさ（画面の候補から下げる・隠す用。会社の一覧は要らない）
@@ -162,8 +164,8 @@ export function isSuspectName(name: string): boolean {
   if (/<!--|-->|\.(?:svg|png|jpg)|^(?:File|ファイル):/i.test(name)) return true;
   // 複数の会社を区切りでつないだもの（三菱地所・日本生命保険・丸ノ内ホテル・中央不動産 など。区切りの前後が、どれも会社の語尾で終わる2つ以上）
   if (/[、,，・･]/.test(s)) {
-    const parts = s.split(/[、,，・･]/).map((p) => p.replace(/^[^:：]*[:：]/, "").replace(/[）)]$/, "").trim()).filter((p) => p.length >= 3);
-    if (parts.length >= 2 && parts.filter((p) => JOINED_TAIL.test(p)).length >= 2) return true;
+    const parts = s.split(/[、,，・･]/).map((p) => p.replace(/^[^:：]*[:：]/, "").replace(/[）)]$/, "").trim()).filter((p) => p.length >= 3 || JOINED_SOLO.test(p));
+    if (parts.length >= 2 && parts.filter((p) => JOINED_TAIL.test(p) || JOINED_SOLO.test(p)).length >= 2) return true;
   }
   if (/〒|番地|d+-d+/.test(s)) return true;
   return false;

@@ -3,7 +3,7 @@
  * 出力：src/domain/companyVariants.json（{ nameKey: 画面に出す名前 }）。canonicalCompany が使う。
  * 対象（どれも同じ会社として安全なものだけ）：
  *  1. 空白・中点・大文字小文字だけ違う書き方（長谷工コーポレ ーション → 長谷工コーポレーション）
- *  2. 「○○建設」と「○○建設工業」の両方がある場合（栗本建設 → 栗本建設工業）。2文字以上の○○のみ
+ *  （「○○建設」と「○○建設工業」を自動でそろえるのは 2026-12-17 にやめた。別会社が混ざるため）
  * 別の会社の可能性があるもの（佐藤／佐藤工業、○○ホールディングス）は対象外。
  * 注意：名前の規則（baseCanonical など）を変えたら、このスクリプトを実行し直す
  */
@@ -43,17 +43,7 @@ for (const [k, v] of byKey) {
   table[k] = best;
   spacing++;
 }
-// 2. ○○建設 と ○○建設工業 の両方がある
-let kogyo = 0;
-for (const n of cnt.keys()) {
-  const m = /^(.{2,}?建設)工業$/.exec(n.replace(/\s/g, ""));
-  if (!m) continue;
-  const short = [...cnt.keys()].find((x) => x.replace(/\s/g, "") === m[1]);
-  if (!short) continue;
-  const best = cnt.get(n)! >= cnt.get(short)! ? n : short;
-  table[nameKey(short)] = best;
-  table[nameKey(n)] = best;
-  kogyo++;
-}
+// 2.（2026-12-17 やめた）「○○建設」と「○○建設工業」を自動でそろえる決まりは、栗本建設（奈良・大阪に別法人）・第一建設／第一建設工業 のように
+//   別の会社を混ぜていたため外した。同じ会社と確かめたものだけ data/company-merge/merged_company_consolidated_oneline_arrays.json に足す（docs/会社名の表記ゆれの洗い出し.md）
 writeFileSync(join(ROOT, "src/domain/companyVariants.json"), JSON.stringify(table, null, 0) + "\n");
-console.log({ spacing, kogyo, total: Object.keys(table).length });
+console.log({ spacing, total: Object.keys(table).length });

@@ -3,9 +3,10 @@ import { canonicalCompany } from "../src/domain/companyName";
 import { isSuspectName } from "../src/domain/companyClean";
 
 describe("会社名の書き方違いをそろえる（2026-12-15）", () => {
-  it("○○建設と○○建設工業は多いほうにそろう", () => {
-    expect(canonicalCompany("栗本建設")).toBe(canonicalCompany("栗本建設工業"));
-    expect(canonicalCompany("前田建設")).toBe(canonicalCompany("前田建設工業"));
+  it("○○建設と○○建設工業は自動ではそろえない（2026-12-17：栗本建設は奈良・大阪に別法人がある）", () => {
+    expect(canonicalCompany("栗本建設")).not.toBe(canonicalCompany("栗本建設工業"));
+    expect(canonicalCompany("第一建設")).not.toBe(canonicalCompany("第一建設工業"));
+    expect(canonicalCompany("清水建設工業")).not.toBe(canonicalCompany("清水建設"));
   });
   it("別の会社（短い名前だけ・工務店）は混ぜない", () => {
     expect(canonicalCompany("佐藤")).not.toBe(canonicalCompany("佐藤工業"));
@@ -26,7 +27,7 @@ describe("会社名の書き方違いをそろえる（2026-12-15）", () => {
     expect(isSuspectName("File:Flag of Takarazuka")).toBe(true);
   });
   it("複数の会社を区切ってつないだ名前は怪しい名前として扱う。普通の社名は触らない", () => {
-    expect(isSuspectName("新日本建物・新日鉄都市開発・丸紅")).toBe(false); // 丸紅は語尾に当たらない（2つ以上が当たれば対象）
+    expect(isSuspectName("新日本建物・新日鉄都市開発・丸紅")).toBe(true); // 2026-12-17 丸紅など語尾のない大手も数える
     expect(isSuspectName("三菱地所・日本生命保険・丸ノ内ホテル・中央不動産")).toBe(true);
     expect(isSuspectName("京阪電気鉄道、京阪電気不動産")).toBe(true);
     expect(isSuspectName("三菱商事、三菱地所、三井物産")).toBe(true);
