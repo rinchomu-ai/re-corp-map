@@ -35,6 +35,34 @@ const MERGE_MAP = MERGE as Record<string, string>;
 /** 空白・中点・大文字小文字だけ違う書き方、「○○建設」と「○○建設工業」の両方がある場合を、多いほうの書き方にそろえる表（scripts/name-variants.ts が作る。2026-12-15） */
 const VARIANT_MAP = VARIANTS as Record<string, string>;
 
+/**
+ * 役割が施工・設計（・開発）のときだけ正式名に寄せる略称（2026-12-17）。
+ * 「鹿島」「竹中」などは JV の中の略称で、施工の役割では大手そのものだが、同じ名前の別の会社（テナントの「株式会社鹿島」など）がありうるので、
+ * 名前だけでまとめる表（companyMerge.json）には入れず、役割を見て寄せる。長谷川工務店は長谷工コーポレーションの1989年までの社名
+ */
+const BUILD_ROLES = new Set(["general_contractor", "designer"]);
+const ROLE_ALIAS: Record<string, { to: string; roles?: ReadonlySet<string> }> = {
+  鹿島: { to: "鹿島建設", roles: new Set(["general_contractor", "designer", "developer"]) },
+  竹中: { to: "竹中工務店" },
+  大林: { to: "大林組" },
+  熊谷: { to: "熊谷組" },
+  鴻池: { to: "鴻池組" },
+  西松: { to: "西松建設" },
+  飛島: { to: "飛島建設" },
+  五洋: { to: "五洋建設" },
+  大末: { to: "大末建設" },
+  鉄建: { to: "鉄建建設" },
+  前田建設: { to: "前田建設工業" },
+  矢作建設: { to: "矢作建設工業" },
+  東亜建設: { to: "東亜建設工業" },
+  長谷川工務店: { to: "長谷工コーポレーション" },
+};
+/** 役割を見て略称を正式名に寄せる（寄せないときは元の名前のまま） */
+export function roleAliasCompany(name: string, role: string): string {
+  const a = ROLE_ALIAS[baseCanonical(name)];
+  return a && (a.roles ?? BUILD_ROLES).has(role) ? a.to : name;
+}
+
 /** 書き方違いをそろえた比べるための鍵（まとめる表は使わない） */
 export function nameKey(canonical: string): string {
   return canonical

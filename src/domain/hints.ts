@@ -4,7 +4,7 @@
  */
 import { tenureMatches } from "./tenure";
 import { isReitName, type MapMode } from "./logic";
-import { canonicalCompany, companyKey } from "./companyName";
+import { canonicalCompany, companyKey, roleAliasCompany } from "./companyName";
 import { isLastingRole, type Company, type Role } from "./types";
 
 export interface HintItem {
@@ -73,6 +73,7 @@ export function buildHintIndex(file: HintsFile | null): HintIndex {
   for (const [cid, b] of Object.entries(file.buildings)) {
     byCid.set(cid, b);
     for (const i of b.items) {
+      i.company = roleAliasCompany(i.company, i.role); // 施工の「鹿島」→ 鹿島建設 など（役割を見て寄せる）
       let k = keyOf.get(i.company);
       if (k === undefined) keyOf.set(i.company, (k = companyKey(i.company)));
       let rep = repByKey.get(k);
