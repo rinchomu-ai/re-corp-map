@@ -19,6 +19,8 @@ export interface Env {
   SUPABASE_SERVICE_ROLE_KEY?: string;
   APP_URL?: string;
   ADMIN_EMAILS?: string;
+  /** 静的ファイル（Cloudflare Pages が付ける。/api/detail が直接は開けない詳細ファイルを読む） */
+  ASSETS?: { fetch: (input: string | Request) => Promise<Response> };
 }
 export type Ctx = { request: Request; env: Env };
 

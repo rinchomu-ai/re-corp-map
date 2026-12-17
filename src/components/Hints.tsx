@@ -12,7 +12,8 @@ import { isSuspectName } from "../domain/companyClean";
 import { formatPeriod, isEnded } from "../domain/period";
 import { facilityItems, isSiblingItem, siblingIndex, siblingItems, type SiblingSource } from "../domain/siblings";
 import { facilityDisplayName, useFacility } from "../data/facilities";
-import { buildHintIndex, expandHintsIndex, hintDetailRegion, isEstimatedItem, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile, type HintsRegionFile } from "../domain/hints";
+import { buildHintIndex, expandHintsIndex, isEstimatedItem, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile } from "../domain/hints";
+import { supabase } from "../auth/auth";
 
 import { loadHintShards } from "../data/hintShards";
 import { setParentCompanies } from "../domain/companyColors";
@@ -23,8 +24,8 @@ import { findSponsor, isPublishableSponsor, leadShareholders, reitNames, sortedS
 
 export type { HintItem, HintsFile } from "../domain/hints";
 const Ctx = createContext<HintsFile | null>(null);
-/** 地域ごとの詳細（出典URL・注意書き）。読み込み済みの地域だけ入る */
-const DetailCtx = createContext<{ details: Map<string, Record<string, HintBuilding>>; load: (region: string) => void }>({ details: new Map(), load: () => {} });
+/** 建物ごとの詳細（出典URL・注意書き）。サーバー（/api/detail）が無料の件数を確かめてから返したものだけ入る。上限を超えた建物は null */
+const DetailCtx = createContext<{ details: Map<string, HintBuilding | null>; load: (cid: string) => void }>({ details: new Map(), load: () => {} });
 
 /** 参考情報の索引（起動時に読む軽いファイル）の URL */
 export const HINTS_INDEX_URL = `${import.meta.env.BASE_URL}data/hints/index.json`;
@@ -43,7 +44,7 @@ export function useHintIndex() {
 
 export function HintsProvider({ children }: { children: React.ReactNode }) {
   const [data, setData] = useState<HintsFile | null>(null);
-  const [details, setDetails] = useState<Map<string, Record<string, HintBuilding>>>(new Map());
+  const [details, setDetails] = useState<Map<string, HintBuilding | null>>(new Map());
   const requested = useRef(new Set<string>());
   useEffect(() => {
     // 子会社 → 親会社（大手）の表（小さい）。色の判定に使うので、会社データを反映する前に読んでおく
@@ -92,13 +93,17 @@ export function HintsProvider({ children }: { children: React.ReactNode }) {
       clearTimeout(timer);
     };
   }, []);
-  const load = useCallback((region: string) => {
-    if (requested.current.has(region)) return;
-    requested.current.add(region);
-    fetch(`${import.meta.env.BASE_URL}data/hints/r/${region}.json`)
-      .then((r) => (r.ok ? (r.json() as Promise<HintsRegionFile>) : null))
-      .then((f) => f && setDetails((m) => new Map(m).set(region, f.buildings)))
-      .catch(() => requested.current.delete(region));
+  // 詳細は建物ごとにサーバーに聞く（ファイルを直接は開けない。サーバーが無料の件数を確かめる。2026-12-17）
+  const load = useCallback((cid: string) => {
+    if (requested.current.has(cid)) return;
+    requested.current.add(cid);
+    void (async () => {
+      const token = (await supabase()?.auth.getSession())?.data.session?.access_token;
+      const r = await fetch(`/api/detail?cid=${encodeURIComponent(cid)}`, token ? { headers: { authorization: `Bearer ${token}` } } : undefined);
+      if (!r.ok) return;
+      const j = (await r.json()) as { b?: HintBuilding | null };
+      setDetails((m) => new Map(m).set(cid, j.b ?? null));
+    })().catch(() => requested.current.delete(cid));
   }, []);
   // 会社の一覧・絞り込み・検索には、反映した修正の会社も重ねる（指摘で入れた新しい会社も会社数に入る。2026-12-03）
   const overrideMap = useOverrideMap();
@@ -130,18 +135,19 @@ export function HintsProvider({ children }: { children: React.ReactNode }) {
  * cid: "way/123" または "osm:way/123"
  * まず索引の情報（会社・役割）を返し、その地域の詳細が届いたら出典URL・注意書き付きに差し替える
  */
-export function useHints(cid: string | null | undefined) {
+export function useHints(cid: string | null | undefined, withDetail = false) {
   const data = useContext(Ctx);
   const { details, load } = useContext(DetailCtx);
   const key = cid?.replace(/^osm:/, "") ?? "";
   const light = data?.buildings[key] ?? null;
-  const region = light ? hintDetailRegion(light.lng, light.lat, key) : null;
+  // 詳細（出典URL・注意書き）は、それを出す部品（会社の欄・詳細ページ・指摘）だけが頼む。一覧の件数だけなら索引で足りる
+  const want = withDetail && !!light && light.items.length > 0;
   useEffect(() => {
-    if (region) load(region);
-  }, [region, load]);
+    if (want) load(key);
+  }, [want, key, load]);
   // 管理者が反映した修正（建物名・会社の変更・追加・削除）を重ねる
   const ov = useBuildingOverride(key);
-  const base = light ? (region && details.get(region)?.[key]) || light : null;
+  const base = light ? details.get(key) || light : null;
   const { index: sibIndex, named } = useContext(SiblingCtx);
   const reg = named.get(key);
   // 同じ施設（病院・学校・団地など）の棟。役割の違う棟は名前だけそろえ、会社は分けない
@@ -191,7 +197,7 @@ const isHqItem = (i: HintItem) => (i.flags ?? []).some((f) => f.includes("入居
 export const isTenantItem = (i: HintItem) => i.role === "operator" && (i.flags ?? []).some((f) => f.includes("特定テナント等事業者") || f.includes("入居（本店）"));
 
 export function HintsSection({ cid, compact = false }: { cid: string | null | undefined; compact?: boolean }) {
-  const h = useHints(cid);
+  const h = useHints(cid, true);
   const label = useCompanyLabel();
   if (!h) return null;
   const items = compact ? h.items.slice(0, 4) : h.items;
@@ -342,7 +348,7 @@ const FIELD_ROLES: { role: string; label: string }[] = [
  * skipRoles には確認済みの関係で既に表示している役割を渡す（確認済みを優先し、重ねて出さない）。
  */
 export function HintFields({ cid, skipRoles = [], reitsAlso = [] }: { cid: string | null | undefined; skipRoles?: string[]; reitsAlso?: string[] }) {
-  const h = useHints(cid);
+  const h = useHints(cid, true);
   const label = useCompanyLabel();
   const [openRoles, setOpenRoles] = useState<Set<string>>(new Set());
   if (!h) return reitsAlso.length ? (
@@ -486,4 +492,11 @@ export function rankCompanyEntries(items: HintItem[], now = new Date()): Company
 /** 役割の中の会社の名前を、確かな順に（rankCompanyEntries の名前だけ） */
 export function rankCompanies(items: HintItem[]): string[] {
   return rankCompanyEntries(items).map((e) => e.name);
+}
+
+/** 調査データにある建物名（索引から。詳細ファイルは直接開けないため。2026-12-17） */
+export function useHintLabel(cid: string | null | undefined): string | null {
+  const data = useContext(Ctx);
+  const key = cid?.replace(/^osm:/, "") ?? "";
+  return data?.buildings[key]?.building_label?.trim() || null;
 }

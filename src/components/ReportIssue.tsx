@@ -242,7 +242,7 @@ export function ReportIssue({
 }) {
   const auth = useAuth();
   const reloadOverrides = useReloadOverrides();
-  const hints = useHints(cid);
+  const hints = useHints(cid, true);
   const [open, setOpen] = useState(false);
   const [picked, setPicked] = useState<Record<string, Pick>>({});
   const [adds, setAdds] = useState<Add[]>([]);

@@ -26,10 +26,10 @@ const file = {
 
 describe("未検証の参考情報", () => {
   it("該当建物では公開資料から集めた情報として表示する（資料に書いてあるものには推定の印を付けない）", async () => {
-    // 起動時は索引、建物を表示すると、その地域の詳細ファイルを読む
+    // 起動時は索引、建物を表示すると、その建物の詳細をサーバー（/api/detail）に聞く
     const { index, regions } = splitHints(file as HintsFile);
-    const [[region, detail]] = [...regions];
-    const fetchMock = vi.fn(async (url: string) => ({ ok: true, json: async () => (url.endsWith("hints/index.json") ? index : url.endsWith(`hints/r/${region}.json`) ? detail : null) }));
+    const [[, detail]] = [...regions];
+    const fetchMock = vi.fn(async (url: string) => ({ ok: true, json: async () => (url.endsWith("hints/index.json") ? index : url.startsWith("/api/detail?cid=") ? { b: Object.values(detail.buildings)[0] } : null) }));
     vi.stubGlobal("fetch", fetchMock);
     render(
       <HintsProvider>
@@ -41,8 +41,8 @@ describe("未検証の参考情報", () => {
     expect(screen.queryByText("推定")).toBeNull();
     expect(screen.getByText(/人の確認を行っていない/)).toBeTruthy();
     await waitFor(() => expect(screen.getByRole("link", { name: /出典1/ }).getAttribute("href")).toBe("https://example.com/a"));
-    // 参考情報の索引 → その地域の詳細、の順で読む（会社名の補足データなど他のファイルは対象外）
-    expect(fetchMock.mock.calls.map((c) => String(c[0]).replace(/^.*data\//, "")).filter((u) => u.startsWith("hints/"))).toEqual(["hints/ix/dict.json", "hints/index.json", `hints/r/${region}.json`]);
+    // 参考情報の索引 → その建物の詳細（サーバーが件数を確かめて返す）、の順で読む（会社名の補足データなど他のファイルは対象外）
+    expect(fetchMock.mock.calls.map((c) => String(c[0]).replace(/^.*data\//, "")).filter((u) => u.startsWith("hints/") || u.startsWith("/api/detail"))).toEqual(["hints/ix/dict.json", "hints/index.json", "/api/detail?cid=way%2F1"]);
   });
 
   it("所有者がREITなら資産運用会社の株主と比率を会社ごとに出す（出典のまま、合計を補完しない）", async () => {
@@ -51,7 +51,7 @@ describe("未検証の参考情報", () => {
       buildings: { "way/2": { ...file.buildings["way/1"], items: [{ ...file.buildings["way/1"].items[0], company: "テスト投資法人" }] } },
     };
     const { index, regions } = splitHints(reitFile as HintsFile);
-    const [[region, detail]] = [...regions];
+    const [[, detail]] = [...regions];
     const sponsors = {
       reits: {
         "テスト投資法人": {
@@ -67,7 +67,7 @@ describe("未検証の参考情報", () => {
     };
     vi.stubGlobal(
       "fetch",
-      vi.fn(async (url: string) => ({ ok: true, json: async () => (url.endsWith("hints/index.json") ? index : url.endsWith(`hints/r/${region}.json`) ? detail : url.endsWith("reit-sponsors.json") ? sponsors : null) })),
+      vi.fn(async (url: string) => ({ ok: true, json: async () => (url.endsWith("hints/index.json") ? index : url.startsWith("/api/detail?cid=") ? { b: Object.values(detail.buildings)[0] } : url.endsWith("reit-sponsors.json") ? sponsors : null) })),
     );
     render(
       <HintsProvider>
@@ -87,7 +87,7 @@ describe("未検証の参考情報", () => {
       buildings: { "way/3": { ...file.buildings["way/1"], items: [{ ...file.buildings["way/1"].items[0], company: "カード投資法人" }] } },
     };
     const { index, regions } = splitHints(reitFile as HintsFile);
-    const [[region, detail]] = [...regions];
+    const [[, detail]] = [...regions];
     const sponsors = {
       reits: {
         "カード投資法人": { asset_manager: "カード運用株式会社", shareholders: [{ name: "C社", pct: 100 }], source_url: "https://example.com/c", checked_at: "2026-11-10" },
@@ -95,7 +95,7 @@ describe("未検証の参考情報", () => {
     };
     vi.stubGlobal(
       "fetch",
-      vi.fn(async (url: string) => ({ ok: true, json: async () => (url.endsWith("hints/index.json") ? index : url.endsWith(`hints/r/${region}.json`) ? detail : url.endsWith("reit-sponsors.json") ? sponsors : null) })),
+      vi.fn(async (url: string) => ({ ok: true, json: async () => (url.endsWith("hints/index.json") ? index : url.startsWith("/api/detail?cid=") ? { b: Object.values(detail.buildings)[0] } : url.endsWith("reit-sponsors.json") ? sponsors : null) })),
     );
     render(
       <HintsProvider>
@@ -114,7 +114,7 @@ describe("未検証の参考情報", () => {
       buildings: { "way/4": { ...file.buildings["way/1"], items: [{ ...file.buildings["way/1"].items[0], role: "operator", company: "カード・投資法人" }] } },
     };
     const { index, regions } = splitHints(reitFile as HintsFile);
-    const [[region, detail]] = [...regions];
+    const [[, detail]] = [...regions];
     const sponsors = {
       reits: {
         "カード投資法人": { asset_manager: "カード運用株式会社", shareholders: [{ name: "D社", pct: 46 }, { name: "E社", pct: 35 }], source_url: "https://example.com/d", checked_at: "2026-11-17" },
@@ -122,7 +122,7 @@ describe("未検証の参考情報", () => {
     };
     vi.stubGlobal(
       "fetch",
-      vi.fn(async (url: string) => ({ ok: true, json: async () => (url.endsWith("hints/index.json") ? index : url.endsWith(`hints/r/${region}.json`) ? detail : url.endsWith("reit-sponsors.json") ? sponsors : null) })),
+      vi.fn(async (url: string) => ({ ok: true, json: async () => (url.endsWith("hints/index.json") ? index : url.startsWith("/api/detail?cid=") ? { b: Object.values(detail.buildings)[0] } : url.endsWith("reit-sponsors.json") ? sponsors : null) })),
     );
     render(
       <HintsProvider>

@@ -14,6 +14,7 @@ import { isJvName, splitJv, splitMulti } from "../src/domain/jv";
 import { buildKnown, cleanCompany } from "../src/domain/companyClean";
 import { buildTenure } from "./lib/tenure";
 import { shardHintsIndex, splitHints, type HintsFile } from "../src/domain/hints";
+import { hintBucket } from "../src/domain/hintBucket";
 import { applyBuildingGroups, type BuildingGroup } from "../src/domain/buildingGroups";
 import { applyPublishGate, type BundleMode } from "../src/domain/publish";
 import { isPublishableSponsor, type ReitSponsorsFile } from "../src/domain/reitSponsors";
@@ -616,6 +617,20 @@ rmSync(join(ROOT, "public/data/hints.json"), { force: true });
 const split = splitHints(hintsFile as HintsFile);
 write("public/data/hints/index.json", split.index);
 for (const [key, reg] of split.regions) write(`public/data/hints/r/${key}.json`, reg);
+// 詳細（出典URL・注意書き）のサーバー用の置き場所。直接は開けず、/api/detail が件数を確かめてから1棟分だけ返す（src/domain/hintBucket.ts。2026-12-17）
+{
+  rmSync(join(ROOT, "public/data/hd"), { recursive: true, force: true });
+  const buckets = new Map<number, Record<string, unknown>>();
+  for (const reg of split.regions.values())
+    for (const [cid, b] of Object.entries(reg.buildings)) {
+      const n = hintBucket(cid);
+      let m = buckets.get(n);
+      if (!m) buckets.set(n, (m = {}));
+      m[cid] = b;
+    }
+  for (const [n, m] of buckets) write(`public/data/hd/${n}.json`, m);
+  console.log({ hd_buckets: buckets.size });
+}
 // 起動を速くするため、索引も地域ごとに分けて配信する（見ている場所の周りから先に読む。src/data/hintShards.ts）
 {
   const sh = shardHintsIndex(split.index);

@@ -3,7 +3,8 @@
  * データは地域ごと（0.25度格子）に分けて配信し、必要な地域だけ読む
  */
 import { useEffect, useState } from "react";
-import { hintRegion, hintDetailRegion } from "../domain/hints";
+import { hintRegion } from "../domain/hints";
+import { useHintLabel } from "./Hints";
 import { NameInline } from "./NameInline";
 import { poiLabel, type Poi, type PoiLabel } from "../domain/poiNames";
 
@@ -36,36 +37,14 @@ export function usePoiLabel(cid: string | null | undefined, lng: number | null |
   return state && state.key === key ? state.label : null;
 }
 
-const hintCache = new Map<string, Promise<Record<string, { building_label?: string }>>>();
-function loadHintRegion(region: string) {
-  let p = hintCache.get(region);
-  if (!p) {
-    p = fetch(`${import.meta.env.BASE_URL}data/hints/r/${region}.json`)
-      .then((r) => (r.ok ? r.json() : { buildings: {} }))
-      .then((j: { buildings?: Record<string, { building_label?: string }> }) => j.buildings ?? {})
-      .catch(() => ({}));
-    hintCache.set(region, p);
-  }
-  return p;
-}
-
 /**
  * 地図タイル（OSM）に名前のない建物でも、調査データ（配信している hints）に建物名があればそれを使う。
  * 例：京橋エドグランは OSM の建物に名前のタグがなく、中の店から「やまやが入る建物」と呼ばれていた
+ * 名前は起動時に読む索引から引く（詳細ファイルはサーバー経由でしか読めないため。2026-12-17）
  */
-export function useHintName(cid: string | null | undefined, lng: number | null | undefined, lat: number | null | undefined, enabled = true): string | null {
-  const key = cid?.replace(/^osm:/, "") ?? "";
-  const region = lng != null && lat != null ? hintDetailRegion(lng, lat) : null;
-  const [state, setState] = useState<{ key: string; name: string | null } | null>(null);
-  useEffect(() => {
-    if (!enabled || !key || !region) return;
-    let alive = true;
-    loadHintRegion(region).then((m) => alive && setState({ key, name: m[key]?.building_label?.trim() || null }));
-    return () => {
-      alive = false;
-    };
-  }, [enabled, key, region]);
-  return state && state.key === key ? state.name : null;
+export function useHintName(cid: string | null | undefined, _lng: number | null | undefined, _lat: number | null | undefined, enabled = true): string | null {
+  const name = useHintLabel(cid);
+  return enabled ? name : null;
 }
 
 /** カードなどで使う小さな注記 */

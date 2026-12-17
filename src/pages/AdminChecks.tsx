@@ -108,7 +108,7 @@ async function api(path: string, init: RequestInit = {}) {
 const roleText = (role: string) => ROLE_OPTIONS.find(([r]) => r === role)?.[1] ?? (role === "tenant" ? "入居（テナント）" : role);
 
 function CandidateCard({ c, onDone }: { c: Candidate; onDone: (ch: Check) => void }) {
-  const detail = useHints(c.cid);
+  const detail = useHints(c.cid, true);
   const item = detail?.items.find((i) => i.company === c.company && (i.role === c.role || i.role === "tenant"));
   const [mode, setMode] = useState<"view" | "fix">("view");
   const [to, setTo] = useState(c.company);
