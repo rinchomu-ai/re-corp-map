@@ -1,0 +1,32 @@
+{
+ "way/1096451582": {
+  "name": "中野ステーションレジデンス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://decn.co.jp/inc/jigyo_data/%E4%B8%AD%E9%87%8E%E4%BA%8C%E4%B8%81%E7%9B%AE%E5%9C%B0%E5%8C%BA%E7%AC%AC%E4%B8%80%E7%A8%AE%E5%B8%82%E8%A1%97%E5%9C%B0%E5%86%8D%E9%96%8B%E7%99%BA%E4%BA%8B%E6%A5%AD%EF%BC%882024%E5%B9%B47%E6%9C%8819%E6%97%A5%EF%BC%89.pdf",
+    "note": "日刊建設工業新聞の工事概要（中野二丁目地区第一種市街地再開発事業 施設建築物新築工事。2024年）。施工 西松建設関東建築支社。建物名との対応は再開発の場所から・未確認"
+   },
+   {
+    "role": "designer",
+    "company": "アール・アイ・エー",
+    "source_url": "https://decn.co.jp/inc/jigyo_data/%E4%B8%AD%E9%87%8E%E4%BA%8C%E4%B8%81%E7%9B%AE%E5%9C%B0%E5%8C%BA%E7%AC%AC%E4%B8%80%E7%A8%AE%E5%B8%82%E8%A1%97%E5%9C%B0%E5%86%8D%E9%96%8B%E7%99%BA%E4%BA%8B%E6%A5%AD%EF%BC%882024%E5%B9%B47%E6%9C%8819%E6%97%A5%EF%BC%89.pdf",
+    "note": "同じ工事概要。設計・監理 アール・アイ・エー・未確認"
+   }
+  ],
+  "unknown": []
+ },
+ "way/1238765955": {
+  "name": "目黒MARCレジデンスタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM2062639/",
+    "note": "プラウドタワー目黒MARC（2023年竣工・地上32階）。不動産情報サイトに施工 竹中工務店（設計・施工）"
+   }
+  ],
+  "unknown": []
+ }
+}

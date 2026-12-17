@@ -10,11 +10,13 @@ import { TileLocator } from "../lib/locate";
 const [inp, outp] = process.argv.slice(2);
 const ROOT = join(import.meta.dirname, "..", "..");
 const pts: [number, number][] = JSON.parse(readFileSync(inp, "utf8"));
+// NEAR_PX を付けると、点が建物の外（道路の上など）でも、その距離（z14 のタイル座標。1 ≒ 0.6m）までの一番近い建物を返す
+const NEAR = Number(process.env.NEAR_PX ?? 0);
 const tiles = await TileLocator.open(process.env.NATIONAL_TILES_FILE ?? join(ROOT, "../re-corp-map-work/out/japan-buildings.pmtiles"));
 const out = [];
 for (const [lng, lat] of pts) {
-  const t = await tiles.at(lng, lat, 0);
-  out.push(t?.exact && t.cid ? { cid: t.cid, name: t.name ?? null, levels: t.levels ?? null } : null);
+  const t = await tiles.at(lng, lat, NEAR);
+  out.push((t?.exact || NEAR > 0) && t?.cid ? { cid: t.cid, name: t.name ?? null, levels: t.levels ?? null } : null);
 }
 await tiles.close();
 writeFileSync(outp, JSON.stringify(out));
