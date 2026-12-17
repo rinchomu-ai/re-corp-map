@@ -6,7 +6,7 @@ import type { NationalBuilding } from "../map/MapView";
 import { href } from "../router";
 import { BuildingGlyph } from "./BuildingCard";
 import { floorNumber, floorsText, heightText, UNKNOWN } from "./info";
-import { useMeasuredHeight } from "../domain/plateau";
+import { plateauAttrsOf, useMeasuredHeight } from "../domain/plateau";
 import { tallInfoText, useTallInfo } from "../domain/tallInfo";
 import { HintFields, HintsSection, useHints, useRegisterBuildingName } from "./Hints";
 import { useLocked } from "../plan/quota";
@@ -32,6 +32,8 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
   const own = b.name ?? hintName ?? poi?.label ?? null;
   const name = ov?.name ?? (fac ? facilityDisplayName(fac, own) : own) ?? "名称未登録の建物";
   const measured = useMeasuredHeight(b.cid);
+  // PLATEAU の地上階・地下階・建築年（OSM の階数がないときに使う。2026-12-17）
+  const pa = plateauAttrsOf(b.cid);
   // 調査データの文章から取った階数・高さ（ほかに高さがないときだけ使う）
   const textH = useTextHeight(b.cid);
   // 高い建物の階数・完成年・設計者（Wikidata、位置から推定。2026-12-03）
@@ -75,11 +77,12 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
             <dd>
               {/* 地図の立体と同じ順：直した高さ > 実測 > 高さのタグ > 直した階数 > 階数（2026-12-02） */}
               {/* 直した階数があるときは資料の高さより先（地図の ol > th と同じ。2026-12-06） */}
-              {ov?.height ? `${ov.height} m` : heightText(b.height, ov?.levels ? floorNumber(ov.levels) : b.levels, measured, ov?.levels ? null : textH)}
+              {ov?.height ? `${ov.height} m` : heightText(b.height, ov?.levels ? floorNumber(ov.levels) : (b.levels ?? pa?.above ?? null), measured, ov?.levels ? null : textH)}
               {(() => {
                 // 地上の階数は、高さの文言にまだ出ていないときだけ。地下の階数（直した値 > 資料）はいつも（2026-12-06）
-                const showAbove = (ov?.levels ?? b.levels) !== null && (ov?.height || ov?.levels || b.height !== null || measured !== null);
-                const t = floorsText(showAbove ? (floorNumber(ov?.levels) ?? b.levels) : null, floorNumber(ov?.basement) ?? textH?.basement ?? null);
+                const lv = b.levels ?? pa?.above ?? null;
+                const showAbove = (ov?.levels ?? lv) !== null && (ov?.height || ov?.levels || b.height !== null || measured !== null);
+                const t = floorsText(showAbove ? (floorNumber(ov?.levels) ?? lv) : null, floorNumber(ov?.basement) ?? textH?.basement ?? pa?.below ?? null);
                 return t ? `（${t}）` : null;
               })()}
             </dd>
@@ -120,9 +123,11 @@ export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }
   const ov = useBuildingOverride(cid);
   const poi = ov?.nameRemoved ? null : poiFound;
   const measured = useMeasuredHeight(cid);
+  const pa = plateauAttrsOf(cid);
   const textH = useTextHeight(cid);
   const ovLevels = floorNumber(ov?.levels);
-  const below = floorNumber(ov?.basement) ?? textH?.basement ?? null;
+  const belowText = floorNumber(ov?.basement) ?? textH?.basement ?? null;
+  const below = belowText ?? pa?.below ?? null;
   useRegisterBuildingName(cid, b?.name ?? hintName ?? poi?.label ?? null, b?.lng, b?.lat);
   const fac = useFacility(cid);
   // useHints は毎回呼ぶ（hintsOn && useHints(...) だと、会社の情報を出す設定が変わったときに部品の数がずれてページが真っ白になった。2026-12-06）
@@ -157,13 +162,19 @@ export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }
             </dd>
             <dt>高さ</dt>
             {/* 地図の立体と同じ高さ（以前は OSM の高さタグだけで、実測の高さがあっても「不明」と出ていた。2026-12-06） */}
-            <dd>{ov?.height ? `${ov.height} m` : heightText(b.height, ovLevels ?? b.levels, measured, ovLevels ? null : textH)}</dd>
+            <dd>{ov?.height ? `${ov.height} m` : heightText(b.height, ovLevels ?? b.levels ?? pa?.above ?? null, measured, ovLevels ? null : textH)}</dd>
             <dt>階数</dt>
             <dd>
-              {ovLevels ? `${ovLevels}階` : b.levels !== null ? `${b.levels}階（OSMのタグ）` : UNKNOWN}
+              {ovLevels ? `${ovLevels}階` : b.levels !== null ? `${b.levels}階（OSMのタグ）` : pa?.above ? `${pa.above}階（PLATEAU）` : UNKNOWN}
               {/* 地下の階数（2026-12-06） */}
-              {below !== null && `・地下${below}階${ov?.basement ? "" : "（資料から・未確認）"}`}
+              {below !== null && `・地下${below}階${ov?.basement ? "" : belowText !== null ? "（資料から・未確認）" : "（PLATEAU）"}`}
             </dd>
+            {pa?.year && (
+              <>
+                <dt>建築年</dt>
+                <dd>{pa.year}年（PLATEAU）</dd>
+              </>
+            )}
             <dt>種別タグ</dt>
             <dd>{b.building ?? UNKNOWN}</dd>
             <dt>位置</dt>

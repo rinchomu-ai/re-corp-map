@@ -96,7 +96,7 @@ for (let i = 0; i < keep.length; i++) {
   const b = at[i], it = keep[i];
   if (!b) continue;
   if (!b.name) {
-    names.buildings[b.cid] = { name: it.name, addr: it.addr, src: `https://t23m-navi.jp/indexes/d/${it.id}` };
+    names.buildings[b.cid] = { name: it.name, addr: it.addr, src: `https://t23m-navi.jp/indexes/d/${it.id}`, lng: pts[i][0], lat: pts[i][1] };
     named++;
   }
   // 地図の建物に別の名前があるときは、ブランドを付けない（住所の点が隣の建物に落ちていることがある）

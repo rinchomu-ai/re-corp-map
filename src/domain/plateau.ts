@@ -42,6 +42,8 @@ function fixesReady(): Promise<Set<string>> {
 }
 
 const heights = new Map<string, number>();
+const floors = new Map<string, [number, number]>();
+const years = new Map<string, number>();
 const requested = new Set<string>();
 const listeners = new Set<() => void>();
 
@@ -58,7 +60,10 @@ export function loadMeasuredHeightsIn(view: [number, number, number, number]): P
           fetch(`${import.meta.env.BASE_URL}data/plateau/${a.key}.json`)
             .then((r) => (r.ok ? r.json() : { heights: {} }))
             .catch(() => ({ heights: {} }))
-            .then((f: { heights?: Record<string, number> }) => {
+            .then((f: { heights?: Record<string, number>; floors?: Record<string, [number, number]>; years?: Record<string, number> }) => {
+              // 階数・地下階・建築年（PLATEAU の属性。scripts/tiles/plateau-attrs-merge.ts。2026-12-17）
+              for (const [cid, v] of Object.entries(f.floors ?? {})) floors.set(cid, v);
+              for (const [cid, y] of Object.entries(f.years ?? {})) years.set(cid, y);
               for (const [cid, h] of Object.entries(f.heights ?? {})) {
                 if (!(h > 0 && h < 700)) continue; // 壊れた値（1e+298 など）は使わない（2026-12-03）
                 if (skip.has(cid)) continue; // 階数と矛盾する実測は使わない（2026-12-09）
@@ -116,6 +121,15 @@ export function loadExtraBuildingsIn(view: [number, number, number, number]): Pr
 /** cid は "way/123" でも "osm:way/123"（独自データの建物候補）でもよい（2026-12-06：候補の書き方だと引けていなかった） */
 export function measuredHeightOf(cid: string | null | undefined): number | null {
   return (cid && heights.get(cid.replace(/^osm:/, ""))) || null;
+}
+
+/** PLATEAU の地上階・地下階・建築年（ないものは null）。useMeasuredHeight と同じく、地域の読み込みで再描画される */
+export function plateauAttrsOf(cid: string | null | undefined): { above: number | null; below: number | null; year: number | null } | null {
+  if (!cid) return null;
+  const k = cid.replace(/^osm:/, "");
+  const f = floors.get(k), y = years.get(k);
+  if (!f && !y) return null;
+  return { above: f?.[0] || null, below: f?.[1] || null, year: y ?? null };
 }
 
 /** 建物（cid）の実測の高さ。地域の読み込みが終わったら再描画する */

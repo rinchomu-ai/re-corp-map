@@ -694,6 +694,25 @@ console.log(buildTrivia(ROOT));
     m[cid] = [...b.names.slice(0, 1), ...(m[cid] ?? [])].slice(0, 5);
   }
   console.log({ extra_named_buildings: Object.keys(en.buildings).length });
+  // 名前のない建物の名前の手がかり：PLATEAU の建物名（scripts/tiles/plateau-attrs-merge.ts）・マンションナビの全国一覧（scripts/focus/navi-names.mjs）。2026-12-17
+  {
+    const pl = read<{ buildings: Record<string, { lng: number; lat: number; names: [string, string][] }> }>("data/ingest/osm/plateau-names.json", { buildings: {} }).buildings;
+    const nv = read<{ buildings: Record<string, { name: string; lng?: number; lat?: number }> }>("data/ingest/name-inferred/navi-names.json", { buildings: {} }).buildings;
+    const more: [string, number, number, [string, string]][] = [
+      ...Object.entries(nv).filter(([, b]) => b.lng != null && b.lat != null).map(([cid, b]) => [cid, b.lng!, b.lat!, [b.name, "name:マンションナビ"]] as [string, number, number, [string, string]]),
+      ...Object.entries(pl).map(([cid, b]) => [cid, b.lng, b.lat, b.names[0]] as [string, number, number, [string, string]]),
+    ];
+    let added = 0;
+    for (const [cid, lng, lat, nm] of more) {
+      const key = `${Math.floor(lat * 4)}_${Math.floor(lng * 4)}`;
+      let m = byRegion.get(key);
+      if (!m) byRegion.set(key, (m = {}));
+      if ((m[cid] ?? []).some(([, k]) => k.startsWith("name:"))) continue;
+      m[cid] = [nm, ...(m[cid] ?? [])].slice(0, 5);
+      added++;
+    }
+    console.log({ navi_plateau_names: added });
+  }
   // 東京23区の高さ30m以上で名前のない建物の名前（地図の重なる建物・PLATEAU 2022年度・Wikidata から位置で推定。scripts/tall/tall-names.ts。2026-12-03）
   const tn = read<{ buildings: Record<string, { lng: number; lat: number; names: [string, string][] }> }>("data/ingest/osm/tall-names.json", { buildings: {} });
   for (const [cid, b] of Object.entries(tn.buildings)) {
