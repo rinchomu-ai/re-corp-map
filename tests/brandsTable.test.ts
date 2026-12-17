@@ -26,7 +26,10 @@ describe("ブランド → 会社の表（data/curated/brands.json）", () => {
   it("ブランドが名前の途中にあるだけの建物には付けない", () => {
     expect(brandOfName("mansion", "新宿パークタワー")).toBeNull();
     expect(inferBrandCompany("新宿パークタワー").company).toBe("");
-    expect(brandOfName("mansion", "ルネサンス東京")).toBeNull();
+    // 「ルネ」（総合地所）は「ルネサンス」に当てない。ルネサンスは 2026-12-10 から新日本建物のブランドとして別にある
+    expect(brandOfName("mansion", "ルネサンス東京")?.id).toBe("c-ルネサンス");
+    expect(brandOfName("mansion", "ルネサンス東京")?.company).not.toBe("総合地所");
+    expect(brandOfName("mansion", "ルネ東京")?.company).toBe("総合地所");
     // 見間違えにくいブランド（inside）は、地名が先に来る名前でも当てる
     expect(brandOfName("mansion", "岡本パークホームズ")?.company).toBe("三井不動産レジデンシャル");
     expect(inferBrandCompany("豊中立花町シティハウス").company).toBe("住友不動産");
