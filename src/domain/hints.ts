@@ -254,6 +254,8 @@ export function splitHints(file: HintsFile): { index: HintsIndexFile; regions: M
 export interface HintsDictFile extends Omit<HintsIndexFile, "buildings"> {
   /** 地域キー → 建物数（0.25度格子。位置不明は "x"） */
   regions: Record<string, number>;
+  /** 入居（本店・支店・店舗）だけの地域ファイル（ix/t_<地域>.json）の地域キー → 建物数。入居以外を読み終えてから裏で読む（2026-12-17） */
+  tenantRegions?: Record<string, number>;
 }
 /** 地域ファイル：建物と、その地域の建物が使う会社だけの表（会社番号 → [ID, 名前]）。辞書に全会社（約6MB）を入れると最初の表示が遅れるため、使う分を地域ごとに持つ */
 export interface HintShard {
@@ -261,18 +263,28 @@ export interface HintShard {
   companies?: Record<string, [string, string]>;
 }
 export function shardHintsIndex(ix: HintsIndexFile): { dict: HintsDictFile; shards: Map<string, HintShard> } {
+  // 入居（役割 tenant：法人番号の本店・OSM の支店や店舗）は項目の約4割・会社の大半を占めるので、別の地域ファイル t_<地域> に分ける。
+  // 画面は入居以外を先に読んで地図に反映し、入居はそのあと裏で読む（最初に読む量を減らす。2026-12-17）
+  const tenantRole = ix.roles.findIndex((r) => r[0] === "tenant");
   const shards = new Map<string, HintShard>();
-  for (const [cid, b] of Object.entries(ix.buildings)) {
-    const key = hintRegion(b[2], b[3], cid);
+  const put = (key: string, cid: string, b: HintIndexBuilding) => {
     let sh = shards.get(key);
     if (!sh) shards.set(key, (sh = { buildings: {} }));
     sh.buildings[cid] = b;
     const used = (sh.companies ??= {});
     for (const it of b[4]) used[it[0]] = ix.companies[it[0]];
+  };
+  for (const [cid, b] of Object.entries(ix.buildings)) {
+    const key = hintRegion(b[2], b[3], cid);
+    const main = tenantRole < 0 ? b[4] : b[4].filter((it) => it[1] !== tenantRole);
+    const ten = tenantRole < 0 ? [] : b[4].filter((it) => it[1] === tenantRole);
+    if (main.length || !ten.length) put(key, cid, ten.length ? [b[0], b[1], b[2], b[3], main] : b);
+    if (ten.length) put(`t_${key}`, cid, [b[0], b[1], b[2], b[3], ten]);
   }
   const { buildings: _omit, ...rest } = ix;
   void _omit;
-  return { dict: { ...rest, companies: [], regions: Object.fromEntries([...shards].map(([k, v]) => [k, Object.keys(v.buildings).length])) }, shards };
+  const count = (t: boolean) => Object.fromEntries([...shards].filter(([k]) => k.startsWith("t_") === t).map(([k, v]) => [t ? k.slice(2) : k, Object.keys(v.buildings).length]));
+  return { dict: { ...rest, companies: [], regions: count(false), tenantRegions: count(true) }, shards };
 }
 
 /** アプリ用：索引を HintsFile 形に戻す（出典URL・注意書きは空。詳細は地域ファイルで補う） */

@@ -106,6 +106,39 @@ export async function loadHintShards(base: string, center: () => [number, number
     };
     await Promise.all(Array.from({ length: 6 }, () => step()));
     if (done.size > flushedAt) flush();
+    // 入居（本店・支店・店舗）だけの地域ファイル（t_<地域>）は、入居以外を読み終えてから読む。今いる場所の周りを先に読んで1回反映し、最後にもう1回（2026-12-17）
+    // iOS はメモリが小さいので、今いる場所の周りだけ
+    const tenantKeys = Object.keys(d.tenantRegions ?? {});
+    if (tenantKeys.length) {
+      const tdone = new Set<string>();
+      let tNearFlushed = false;
+      const tstep = async (): Promise<void> => {
+        for (;;) {
+          const k = tenantKeys.filter((x) => !tdone.has(x)).sort((x, y) => dist(x, cur) - dist(y, cur))[0];
+          if (!k) return;
+          tdone.add(k);
+          if (isIOS && dist(k, cur) > NEAR_DEG) continue;
+          try {
+            const r = await fetch(`${base}data/hints/ix/t_${k}.json`, { priority: "low" } as RequestInit);
+            if (!r.ok) continue;
+            const j = (await r.json()) as HintShard;
+            for (const [cid, b] of Object.entries(j.buildings)) {
+              const m = buildings[cid];
+              buildings[cid] = m ? [m[0], m[1], m[2], m[3], [...m[4], ...b[4]]] : b;
+            }
+            for (const [n, c] of Object.entries(j.companies ?? {})) d.companies[+n] = c;
+          } catch {
+            // 入居が読めなくても、ほかの情報はそのまま使える
+          }
+          if (!tNearFlushed && !tenantKeys.some((x) => !tdone.has(x) && dist(x, cur) <= NEAR_DEG)) {
+            tNearFlushed = true;
+            flush();
+          }
+        }
+      };
+      await Promise.all(Array.from({ length: 6 }, () => tstep()));
+      flush();
+    }
     if (failed === total) return false;
     return true;
   } finally {
