@@ -189,3 +189,30 @@ describe("更新しても見ていた場所を出す（2026-12-06）", () => {
     expect(readSavedView()?.center).toEqual([139.7, 35.6]);
   });
 });
+
+describe("起動時に位置情報を聞かない（2026-12-17）", () => {
+  afterEach(() => vi.restoreAllMocks());
+
+  it("現在地ボタンを置いただけでは位置情報を求めない。押したときに初めて求める", () => {
+    sessionStorage.clear();
+    const geo = { getCurrentPosition: vi.fn(), watchPosition: vi.fn(), clearWatch: vi.fn() };
+    Object.defineProperty(navigator, "geolocation", { configurable: true, value: geo });
+    const map = { flyTo: vi.fn(), getZoom: () => 12, on: vi.fn(), off: vi.fn() };
+    const ctrl = new LocateControl(vi.fn());
+    const btn = ctrl.onAdd(map as never).querySelector("button")!;
+    expect(ctrl.afterReload()).toBe(false); // 読み込み直しの印がなければ何もしない
+    expect(geo.getCurrentPosition).not.toHaveBeenCalled();
+    expect(geo.watchPosition).not.toHaveBeenCalled();
+    expect(map.flyTo).not.toHaveBeenCalled();
+    btn.click();
+    expect(geo.getCurrentPosition).toHaveBeenCalledTimes(1);
+  });
+
+  it("地図の起動処理は、自動で現在地を取りにいかない", async () => {
+    const fs = await import("node:fs");
+    const src = fs.readFileSync("src/map/MapView.tsx", "utf8");
+    expect(src).not.toMatch(/locate\(\s*\{\s*silent/);
+    expect(src).not.toMatch(/autoLocate/);
+    expect(fs.readFileSync("src/App.tsx", "utf8")).not.toMatch(/autoLocate/);
+  });
+});

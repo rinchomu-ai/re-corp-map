@@ -487,7 +487,6 @@ export default function App() {
           selectedFid={selected?.fid ?? null}
           pins={vm.pins}
           hidePoiLabels={isDemo}
-          autoLocate
           fly={fly}
           locateReq={locateReq}
           extraAttribution={`建物形状: © OpenStreetMap contributors (ODbL) | ${PLATEAU_ATTRIBUTION}`}

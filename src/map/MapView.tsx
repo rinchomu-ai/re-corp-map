@@ -16,7 +16,7 @@ maplibregl.setWorkerUrl(workerUrl);
 import { Protocol } from "pmtiles";
 let pmtilesRegistered = false;
 import type { CandidateCollection } from "../data/load";
-import { INITIAL_VIEW, isInJapan } from "../domain/area";
+import { INITIAL_VIEW } from "../domain/area";
 import { LocateControl, markBooted, markBooting, PitchToggleControl, RotateTiltControl, readSavedView, storeSavedView } from "./viewControls";
 import { HINT_MATCH_COLOR, INFO_COLOR, NAMED_COLOR, SELECTED_COLOR } from "../domain/logic";
 import { loadPoiRegion } from "../components/PoiName";
@@ -163,8 +163,6 @@ interface Props {
   onNationalClick?: (at: { lng: number; lat: number }) => void;
   /** 案内メッセージ（対象外の建物をタップした等） */
   onNotice?: (msg: string, at?: { lng: number; lat: number }, size?: { height: number | null; levels: number | null; cid?: string }) => void;
-  /** 起動時に現在地を尋ね、許可されたら（日本国内なら）現在地周辺へ移動して青い丸を出す */
-  autoLocate?: boolean;
   /** 全国の建物候補タイル（PMTiles）のURL。未設定ならベースマップの建物を表示のみ */
   nationalTilesUrl?: string;
   /** 全国タイルから除外するソースID（独自GeoJSON側で描画している建物） */
@@ -680,9 +678,10 @@ export function MapView(p: Props) {
       };
       readyRef.current = true;
       setReady(true);
-      // 「許可しますか」で OK → 読み込み直した直後は、自動取得の代わりにボタンを押したのと同じ取り直し（断られたら手順を出す）
-      // 更新して前の場所を出したときは、現在地へは飛ばない（現在地ボタンを押せば飛ぶ）
-      if (!locate.afterReload() && latest.current.autoLocate && !saved) locate.locate({ silent: true, accept: isInJapan });
+      // 起動時には位置情報を聞かない（2026-12-17 ユーザー指示「いきなり位置情報を聞かれると不安になるので、現在地ボタンを押したときに聞く」）。
+      // 許可済みの人でも自動では動かさず、現在地ボタンを押したときだけ現在地へ移動する。
+      // 例外：現在地ボタン →「許可しますか」で OK → 読み込み直した直後だけは、ボタンの続きとして取り直す（断られたら手順を出す）
+      locate.afterReload();
       map.on("moveend", () => {
         storeSavedView({ center: map.getCenter().toArray() as [number, number], zoom: map.getZoom(), pitch: map.getPitch(), bearing: map.getBearing() });
         // 会社の索引を、見ている場所の周りから先に読むため（src/data/hintShards.ts）
