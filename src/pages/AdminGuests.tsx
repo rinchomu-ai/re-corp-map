@@ -5,6 +5,23 @@
 import { useEffect, useState } from "react";
 import { supabase } from "../auth/auth";
 import { peekVisitorId } from "../plan/quota";
+import { href } from "../router";
+
+interface RecentView {
+  viewed_at: string;
+  building_key: string;
+  device: string;
+}
+
+/** 日時を日本時間で「2026/12/17 09:05」の形に */
+export const jstDateTime = (s: string) =>
+  new Date(s).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" });
+
+/** 建物の記録のキーから地図のページへのリンク（OSM の建物だけ） */
+const buildingHref = (key: string) => {
+  const m = key.replace(/^osm:/, "").match(/^(way|relation)\/(\d+)$/);
+  return m ? href.national(`${m[1]}/${m[2]}`) : null;
+};
 
 interface Counts {
   today: number;
@@ -39,6 +56,8 @@ export function GuestVisitorsPanel() {
   const [state, setState] = useState<"loading" | "ready" | "pending">("loading");
   const [counts, setCounts] = useState<Counts | null>(null);
   const [devices, setDevices] = useState<Device[]>([]);
+  const [recent, setRecent] = useState<RecentView[]>([]);
+  const [recentLimit, setRecentLimit] = useState<number | null>(null);
   const [msg, setMsg] = useState<string | null>(null);
   const [manual, setManual] = useState("");
   const [label, setLabel] = useState("");
@@ -49,6 +68,8 @@ export function GuestVisitorsPanel() {
       if (r.ok && r.data.ready) {
         setCounts(r.data.counts);
         setDevices(r.data.devices ?? []);
+        setRecent(r.data.recent ?? []);
+        setRecentLimit(typeof r.data.recentLimit === "number" ? r.data.recentLimit : null);
         setState("ready");
       } else setState("pending");
     });
@@ -95,6 +116,35 @@ export function GuestVisitorsPanel() {
           <p className="muted small">
             ログインせずに建物の会社の情報を開いた端末の数です（端末の番号の重複なし。日付は日本時間）。「接続元の記録」はサーバーが付ける参考値で、人数には入れていません。
           </p>
+          <h3 className="admin__h">直近に見られた日時（新しい順・{recentLimit ?? recent.length}件まで）</h3>
+          {recent.length === 0 ? (
+            <p className="muted small">まだありません。</p>
+          ) : (
+            <table className="admin-table admin-table--left">
+              <thead>
+                <tr>
+                  <th>日時（日本時間）</th>
+                  <th>建物</th>
+                  <th>端末</th>
+                </tr>
+              </thead>
+              <tbody>
+                {recent.map((v, i) => {
+                  const link = buildingHref(v.building_key);
+                  return (
+                    <tr key={`${v.viewed_at}-${v.building_key}-${i}`}>
+                      <td>{jstDateTime(v.viewed_at)}</td>
+                      <td>{link ? <a href={link}>{v.building_key}</a> : v.building_key}</td>
+                      <td>
+                        <code>{v.device}…</code>
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          )}
+          <p className="muted small">ログインせずに会社の情報を開いた記録です（自分の端末は除く）。同じ建物は同じ月の1回目だけ記録されます。</p>
           <h3 className="admin__h">自分の端末（集計から除く・最大5台）</h3>
           {devices.length === 0 && <p className="muted small">まだ登録していません。</p>}
           <ul>
