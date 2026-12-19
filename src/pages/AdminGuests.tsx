@@ -17,10 +17,12 @@ interface RecentView {
 export const jstDateTime = (s: string) =>
   new Date(s).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" });
 
-/** 建物の記録のキーから地図のページへのリンク（OSM の建物だけ） */
+/** 建物の記録のキーから、地図でその建物を選んだ状態へのリンク（計画中の建物は「計画中の建物」の一覧へ） */
 const buildingHref = (key: string) => {
-  const m = key.replace(/^osm:/, "").match(/^(way|relation)\/(\d+)$/);
-  return m ? href.national(`${m[1]}/${m[2]}`) : null;
+  const k = key.replace(/^osm:/, "");
+  const m = k.match(/^(way|relation)\/(\d+)$/);
+  if (m) return href.sel(`${m[1]}/${m[2]}`);
+  return k.startsWith("planned/") ? href.planned() : null;
 };
 
 interface Counts {

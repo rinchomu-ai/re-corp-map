@@ -38,6 +38,8 @@ export function parseHash(hash: string): Route {
 
 export const href = {
   map: () => "#/",
+  /** 地図でその建物を選んだ状態（共有用。cid は "way/123" など） */
+  sel: (cid: string) => `#/sel/${cid}`,
   building: (id: string) => `#/building/${encodeURIComponent(id)}`,
   candidate: (fid: number) => `#/candidate/${fid}`,
   company: (id: string) => `#/company/${encodeURIComponent(id)}`,
