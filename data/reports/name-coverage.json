@@ -1,0 +1,57 @@
+{
+ "measured_at": "2026-12-21T20:12:22.205Z",
+ "file": "C:\\Users\\Owner\\Downloads\\re-corp-map-work\\out\\japan-buildings.pmtiles",
+ "total": {
+  "tappable": 1371459,
+  "osm": 463205,
+  "inferred": 65019,
+  "osm_pct": 33.8,
+  "shown_pct": 38.5
+ },
+ "band": {
+  "50m以上": {
+   "tappable": 3280,
+   "osm": 1975,
+   "inferred": 520,
+   "osm_pct": 60.2,
+   "shown_pct": 76.1
+  },
+  "30〜50m": {
+   "tappable": 26537,
+   "osm": 4167,
+   "inferred": 5317,
+   "osm_pct": 15.7,
+   "shown_pct": 35.7
+  },
+  "10階以上（高さ不明）": {
+   "tappable": 16258,
+   "osm": 9468,
+   "inferred": 2731,
+   "osm_pct": 58.2,
+   "shown_pct": 75
+  },
+  "その他": {
+   "tappable": 1325384,
+   "osm": 447595,
+   "inferred": 56451,
+   "osm_pct": 33.8,
+   "shown_pct": 38
+  }
+ },
+ "area": {
+  "東京23区（概略矩形）": {
+   "tappable": 217187,
+   "osm": 39760,
+   "inferred": 9733,
+   "osm_pct": 18.3,
+   "shown_pct": 22.8
+  },
+  "大阪市（概略矩形）": {
+   "tappable": 71770,
+   "osm": 21622,
+   "inferred": 5362,
+   "osm_pct": 30.1,
+   "shown_pct": 37.6
+  }
+ }
+}

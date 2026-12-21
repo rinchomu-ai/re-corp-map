@@ -728,6 +728,25 @@ console.log(buildTrivia(ROOT));
     }
     console.log({ navi_plateau_names: added });
   }
+  // 本店の住所に書かれたビル名（国税庁 法人番号公表データ。号の位置から一番近い建物。scripts/ingest/houjin-names.ts。2026-12-21）
+  // 地図に名前のある建物の一致は約7割なので、ほかの資料の名前がない建物にだけ、いちばん後ろの順で付ける
+  {
+    // houjin-names.json は東京都、houjin-names-other1〜3.json はそれ以外の道府県（地域で3本に分けて流したもの）
+    const hn = Object.assign(
+      {},
+      ...["data/ingest/osm/houjin-names-other1.json", "data/ingest/osm/houjin-names-other2.json", "data/ingest/osm/houjin-names-other3.json", "data/ingest/osm/houjin-names.json"].map((f) => read<{ buildings: Record<string, { lng: number; lat: number; names: [string, string][] }> }>(f, { buildings: {} }).buildings),
+    ) as Record<string, { lng: number; lat: number; names: [string, string][] }>;
+    let added = 0;
+    for (const [cid, b] of Object.entries(hn)) {
+      const key = `${Math.floor(b.lat * 4)}_${Math.floor(b.lng * 4)}`;
+      let m = byRegion.get(key);
+      if (!m) byRegion.set(key, (m = {}));
+      if ((m[cid] ?? []).some(([, k]) => k.startsWith("name:"))) continue;
+      m[cid] = [[b.names[0][0], "name:国税庁法人番号の本店所在地"] as [string, string], ...(m[cid] ?? [])].slice(0, 5);
+      added++;
+    }
+    console.log({ houjin_names: added });
+  }
   // 東京23区の高さ30m以上で名前のない建物の名前（地図の重なる建物・PLATEAU 2022年度・Wikidata から位置で推定。scripts/tall/tall-names.ts。2026-12-03）
   const tn = read<{ buildings: Record<string, { lng: number; lat: number; names: [string, string][] }> }>("data/ingest/osm/tall-names.json", { buildings: {} });
   for (const [cid, b] of Object.entries(tn.buildings)) {
