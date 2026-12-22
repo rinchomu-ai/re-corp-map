@@ -11,5 +11,6 @@
   Cache-Control: public, max-age=3600
 /bt/*
   Cache-Control: public, max-age=31536000, immutable
+# 1年覚えさせると、公開の切り替え中に間違って受け取った分もずっと残る。1時間で確かめ直す（変わっていなければ中身は送られない）
 /assets/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400

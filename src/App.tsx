@@ -15,6 +15,7 @@ import { readSavedView } from "./map/savedView";
 import { whenMapIdle } from "./map/calm";
 import type { FlyRequest, NationalBuilding } from "./map/MapView";
 import { NationalCard, NationalDetailPage } from "./components/National";
+import { loadOrHeal, MapBoundary } from "./components/MapBoundary";
 import { HINTS_INDEX_URL, useHintIndex } from "./components/Hints";
 import { hintCompaniesAsCompanies, hintCounts, hintMatches, isHintCompanyId, pinLabel } from "./domain/hints";
 import { generalContractorBuildings, FILTER_HIGHLIGHT_COLOR } from "./domain/logic";
@@ -54,7 +55,7 @@ const STYLE_URL = import.meta.env.VITE_BASEMAP_STYLE_URL || "https://tiles.openf
 const DEFAULT_MODE = (import.meta.env.VITE_DEFAULT_MODE || "auto") as "auto" | DataMode;
 const GSI_ENABLED = import.meta.env.VITE_ENABLE_GSI_GEOCODER === "true";
 const NATIONAL_TILES_URL: string | undefined = import.meta.env.VITE_NATIONAL_TILES_URL || undefined;
-const MapView = lazy(() => import("./map/MapView").then(({ MapView }) => ({ default: MapView })));
+const MapView = lazy(() => loadOrHeal(() => import("./map/MapView")).then(({ MapView }) => ({ default: MapView })));
 
 function initialMode(): DataMode | "auto" {
   const q = new URLSearchParams(location.search).get("mode");
@@ -539,6 +540,7 @@ export default function App() {
   return (
     <div className={`app ${isDemo ? "app--demo" : ""}`}>
       {candidates && vm && (
+        <MapBoundary>
         <Suspense fallback={null}>
         <MapView
           styleUrl={STYLE_URL}
@@ -585,6 +587,7 @@ export default function App() {
           }}
         />
         </Suspense>
+        </MapBoundary>
       )}
       {!mapReady && (
         <div className="loading" role="status">

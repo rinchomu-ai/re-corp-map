@@ -17,6 +17,38 @@
     <meta property="og:image" content="https://fudousanmap.pages.dev/og-image.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://fudousanmap.pages.dev/og-image.png" />
+    <script>
+      // アプリの部品（/assets/）が読めないときは、ブラウザが覚えた分を捨てて取り直し、1回だけ開き直す（2026-12-23）。
+      // 公開の切り替え中に開くと、まだ無い部品の代わりに別のページを受け取って覚え、ずっと真っ白になることがあった
+      window.__rcmHeal = function () {
+        var KEY = "rcm-heal", now = Date.now();
+        try {
+          if (now - Number(sessionStorage.getItem(KEY) || 0) < 60000) return false;
+          sessionStorage.setItem(KEY, String(now));
+        } catch (e) {
+          return false;
+        }
+        var root = document.getElementById("root");
+        if (root && !root.childNodes.length) root.textContent = "読み込み直しています…";
+        var urls = [].map
+          .call(document.querySelectorAll("script[src],link[rel=modulepreload],link[rel=stylesheet]"), function (x) { return x.src || x.href; })
+          .filter(function (u) { return u.indexOf(location.origin + "/assets/") === 0; });
+        var get = function (u, n) {
+          return fetch(u, { cache: "reload" })
+            .then(function (r) { return r.ok && !/html/.test(r.headers.get("content-type") || ""); }, function () { return false; })
+            .then(function (ok) {
+              if (ok || n <= 0) return;
+              return new Promise(function (f) { setTimeout(f, 3000); }).then(function () { return get(u, n - 1); });
+            });
+        };
+        Promise.all(urls.map(function (u) { return get(u, 4); })).then(function () { location.reload(); });
+        return true;
+      };
+      addEventListener("error", function (e) {
+        var t = e.target, u = t && (t.tagName === "SCRIPT" ? t.src : t.tagName === "LINK" ? t.href : "");
+        if (u && u.indexOf(location.origin + "/assets/") === 0) window.__rcmHeal();
+      }, true);
+    </script>
   </head>
   <body>
     <div id="root"></div>
