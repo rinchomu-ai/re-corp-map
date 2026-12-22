@@ -16,7 +16,9 @@ import { facilityDisplayName, useFacility } from "../data/facilities";
 import { expandHintsIndex, hintIndexSteps, isEstimatedItem, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile } from "../domain/hints";
 import { supabase } from "../auth/auth";
 
+import { loadBuildingPlace } from "../data/buildingPlace";
 import { loadHintShards } from "../data/hintShards";
+import { parseHash } from "../router";
 import { setParentCompanies } from "../domain/companyColors";
 import { readSavedView } from "../map/savedView";
 import { useCompanyLabel } from "./CompanyNotes";
@@ -98,8 +100,19 @@ export function HintsProvider({ children }: { children: React.ReactNode }) {
     // 地域ごとに分けた索引（軽い。見ている場所の周りから先に届く）は、地図の準備を待たずにすぐ読み始める。
     // 色が付くまでの時間は「地図が描ける」「索引が届く」の遅いほうで決まるため（2026-12-08）。なければ（古い配信）従来の1ファイルを地図の後で読む
     const [lng, lat] = readSavedView()?.center ?? [139.7671, 35.6812]; // 初期表示は東京駅
+    let at: [number, number] = [lng, lat];
+    // 建物のリンク・詳細ページで開いたときは、前に見ていた場所ではなく、その建物の周りから読む（2026-12-23）
+    const route = parseHash(location.hash);
+    const cid = route.page === "map" ? route.sel : route.page === "national" ? route.cid : undefined;
+    if (route.page === "map" && route.at) at = route.at;
+    else if (cid)
+      void loadBuildingPlace(cid).then((p) => {
+        if (!p) return;
+        at = [p.lng, p.lat];
+        window.dispatchEvent(new CustomEvent("rcm:view", { detail: { lng: p.lng, lat: p.lat } }));
+      });
     let sharded = true;
-    loadHintShards(import.meta.env.BASE_URL, () => [lng, lat], (ix) => void parentsReady.then(() => setData(expandHintsIndex(ix))))
+    loadHintShards(import.meta.env.BASE_URL, () => at, (ix) => void parentsReady.then(() => setData(expandHintsIndex(ix))))
       .then((ok) => {
         if (!ok) sharded = false;
       })

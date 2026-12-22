@@ -20,9 +20,44 @@ function regionCenter(key: string): [number, number] | null {
   return m ? [(+m[2] + 0.5) / 4, (+m[1] + 0.5) / 4] : null; // [lng, lat]
 }
 
+/** 会社データを読んでいる途中か、と、画面に反映し終わった地域（null は、まだ地域の一覧も届いていない） */
+let loading = false;
+let shown: Set<string> | null = null;
+let known: Set<string> = new Set();
+/** この場所の会社データがまだ届いていないか。届く前に「企業関係未確認」と出すと、情報があるのに無いように見えるため（2026-12-23） */
+export function isAreaPending(lng: number, lat: number): boolean {
+  if (!loading) return false;
+  if (!shown) return true;
+  const k = `${Math.floor(lat * 4)}_${Math.floor(lng * 4)}`;
+  return known.has(k) && !shown.has(k);
+}
+
 /** 分割された索引を読む。使えない（古い配信・失敗）ときは false を返し、呼び出し側が index.json に切り替える */
 export async function loadHintShards(base: string, center: () => [number, number], onData: (ix: HintsIndexFile) => void): Promise<boolean> {
   let dict: HintsDictFile | null = null;
+  // 地図の移動は、地域の一覧が届く前から聞いておく。前は届いてから聞いていたため、長崎の建物リンクを開いても東京の周りから読み、
+  // 長崎の会社データがいつまでも出なかった（2026-12-23）
+  let moved: [number, number] | null = null;
+  let wake: () => void = () => {};
+  let nextView = new Promise<void>((r) => (wake = r));
+  const onView = (e: Event) => {
+    const dt = (e as CustomEvent<{ lng: number; lat: number }>).detail;
+    if (dt) moved = [dt.lng, dt.lat];
+    const w = wake;
+    nextView = new Promise<void>((r) => (wake = r));
+    w();
+  };
+  window.addEventListener("rcm:view", onView);
+  loading = true;
+  shown = null;
+  try {
+    return await run();
+  } finally {
+    loading = false;
+    window.removeEventListener("rcm:view", onView);
+  }
+
+  async function run(): Promise<boolean> {
   try {
     const r = await fetch(versioned(`${base}data/hints/ix/dict.json`), { priority: "low" } as RequestInit);
     dict = r.ok ? ((await r.json()) as HintsDictFile | null) : null;
@@ -40,12 +75,14 @@ export async function loadHintShards(base: string, center: () => [number, number
     const p = regionCenter(k);
     return p ? Math.max(Math.abs(p[0] - c[0]), Math.abs(p[1] - c[1])) : 1e9; // 位置不明（x）は最後
   };
-  let cur = center();
+  known = new Set(keys);
+  const here = (): [number, number] => moved ?? center();
   let flushedAt = 0; // 最後に反映したときの読み込み済み数
   let failed = 0;
   let loadedBuildings = 0;
   const flush = () => {
     flushedAt = done.size;
+    shown = new Set(done);
     const { regions: _r, ...rest } = d;
     void _r;
     onData({ ...rest, buildings }); // 全件のコピーは作らない（約21万件のコピーで一時的にメモリが跳ねる）。受け側は読むだけ
@@ -63,7 +100,7 @@ export async function loadHintShards(base: string, center: () => [number, number
       }
     }
   };
-  const nearPending = () => keys.some((k) => !done.has(k) && dist(k, cur) <= NEAR_DEG);
+  const nearPending = () => keys.some((k) => !done.has(k) && dist(k, here()) <= NEAR_DEG);
   const load = async (k: string) => {
     inflight.add(k);
     try {
@@ -84,17 +121,11 @@ export async function loadHintShards(base: string, center: () => [number, number
       inflight.delete(k);
     }
   };
-  const onView = (e: Event) => {
-    const dt = (e as CustomEvent<{ lng: number; lat: number }>).detail;
-    if (dt) cur = [dt.lng, dt.lat];
-  };
-  window.addEventListener("rcm:view", onView);
-  try {
     // 反映は大きい処理（全件の索引・色・ピンの作り直し）なので、①今いる場所の周り（動かしたら新しい場所の周り）②全部読み終わったとき、にとどめる
     // 動かして新しい場所の周りが読み終わったときも、1回だけ反映する
     let nextBulk = 2; // 途中の大きな反映はしない（反映のたびに全件の索引を作り直すため、約2秒止まる）。今いる場所の周りと、最後だけ
     let nearFlushed = false;
-    const queue = () => keys.filter((k) => !done.has(k) && !inflight.has(k)).sort((a, b) => dist(a, cur) - dist(b, cur));
+    const queue = () => keys.filter((k) => !done.has(k) && !inflight.has(k)).sort((a, b) => dist(a, here()) - dist(b, here()));
     let lastNearKey = "";
     const step = async (): Promise<void> => {
       for (;;) {
@@ -102,20 +133,21 @@ export async function loadHintShards(base: string, center: () => [number, number
         if (!q.length) return;
         const k = q[0];
         // 遠い地域は、iOS では上限まで読んだらそれ以上読まない（近い地域は上限に関係なく読む）
-        if (isIOS && dist(k, cur) > NEAR_DEG && loadedBuildings >= IOS_BUILDING_CAP) {
+        if (isIOS && dist(k, here()) > NEAR_DEG && loadedBuildings >= IOS_BUILDING_CAP) {
           // 反映してから、地図が動くのを待つ（新しい場所の近くの地域は読む）
           if (done.size > flushedAt) flush();
-          await new Promise<void>((r) => window.addEventListener("rcm:view", () => r(), { once: true }));
+          await nextView;
           continue;
         }
         // 遠い地域は、最初の地図が出そろってから・地図を動かしていないときに読む（地図の表示と動きを優先。2026-12-22）
-        if (dist(k, cur) > NEAR_DEG) {
-          await whenMapIdle();
-          await whenCalm();
-          if (done.has(k) || inflight.has(k)) continue;
+        if (dist(k, here()) > NEAR_DEG) {
+          let calm = false;
+          await Promise.race([whenMapIdle().then(whenCalm).then(() => void (calm = true)), nextView]);
+          // 待っている間に地図が動いたら、新しい場所の近くから選び直す。ここから load までの間で待たない（待つと6本が同じ地域を読む）
+          if (!calm || queue()[0] !== k) continue;
         }
         await load(k);
-        const nearKey = `${Math.round(cur[0] * 4)}_${Math.round(cur[1] * 4)}`;
+        const nearKey = `${Math.round(here()[0] * 4)}_${Math.round(here()[1] * 4)}`;
         if (nearKey !== lastNearKey) {
           lastNearKey = nearKey;
           nearFlushed = false;
@@ -143,10 +175,10 @@ export async function loadHintShards(base: string, center: () => [number, number
       let tNearFlushed = false;
       const tstep = async (): Promise<void> => {
         for (;;) {
-          const k = tenantKeys.filter((x) => !tdone.has(x)).sort((x, y) => dist(x, cur) - dist(y, cur))[0];
+          const k = tenantKeys.filter((x) => !tdone.has(x)).sort((x, y) => dist(x, here()) - dist(y, here()))[0];
           if (!k) return;
           tdone.add(k);
-          if (isIOS && dist(k, cur) > NEAR_DEG) continue;
+          if (isIOS && dist(k, here()) > NEAR_DEG) continue;
           try {
             const r = await fetch(versioned(`${base}data/hints/ix/t_${k}.json`), { priority: "low" } as RequestInit);
             if (!r.ok) continue;
@@ -160,7 +192,7 @@ export async function loadHintShards(base: string, center: () => [number, number
           } catch {
             // 入居が読めなくても、ほかの情報はそのまま使える
           }
-          if (!tNearFlushed && !tenantKeys.some((x) => !tdone.has(x) && dist(x, cur) <= NEAR_DEG)) {
+          if (!tNearFlushed && !tenantKeys.some((x) => !tdone.has(x) && dist(x, here()) <= NEAR_DEG)) {
             tNearFlushed = true;
             await whenCalm();
             flush();
@@ -173,7 +205,5 @@ export async function loadHintShards(base: string, center: () => [number, number
     }
     if (failed === total) return false;
     return true;
-  } finally {
-    window.removeEventListener("rcm:view", onView);
   }
 }

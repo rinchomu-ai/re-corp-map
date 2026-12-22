@@ -5,6 +5,7 @@
 import type { NationalBuilding } from "../map/MapView";
 import { href } from "../router";
 import { useBuildingPlace } from "../data/buildingPlace";
+import { isAreaPending } from "../data/hintShards";
 import { BuildingGlyph } from "./BuildingCard";
 import { floorNumber, floorsText, heightText, UNKNOWN } from "./info";
 import { plateauAttrsOf, useMeasuredHeight } from "../domain/plateau";
@@ -61,7 +62,12 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
           </h2>
           {!b.name && !hintName && poi && <PoiNote label={poi} cid={b.cid} />}
           <div className="badges">
-            {!hasInfo && <span className="badge badge--status badge--warn">企業関係未確認</span>}
+            {!hasInfo &&
+              (hintsOn && isAreaPending(b.lng, b.lat) ? (
+                <span className="badge badge--status">会社の情報を読み込み中…</span>
+              ) : (
+                <span className="badge badge--status badge--warn">企業関係未確認</span>
+              ))}
           </div>
           <dl className="kv">
             <dt>所在地</dt>
