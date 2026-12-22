@@ -75,7 +75,7 @@ export default defineConfig(({ mode, command }) => {
   const env = loadEnv(mode, process.cwd(), "");
   const v = command === "build" ? dataVersion() : "";
   return {
-    define: { "import.meta.env.VITE_DATA_V": JSON.stringify(v) },
+    define: { __DATA_V__: JSON.stringify(v) },
     plugins: [react(), nationalTiles(env.NATIONAL_TILES_DIR), preloadMap(env.VITE_BASEMAP_STYLE_URL || "https://tiles.openfreemap.org/styles/positron", v)],
     worker: { format: "es" },
     // 自分の端末から Tailscale Serve（https://<PC名>.<tailnet>.ts.net）経由で開くため。サーバー自体は 127.0.0.1 のみで待ち受ける
