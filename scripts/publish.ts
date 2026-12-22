@@ -22,6 +22,8 @@ import { isWithheldUrl } from "../src/domain/withheld";
 import { buildTrivia } from "./trivia/build";
 import type { Building, BuildingImage, Company, Evidence, Facility, PublicBundle, Relationship } from "../src/domain/types";
 import { writeUnconfirmed } from "./tall/unconfirmed";
+import { applySplitTakes, splitFeatures, type BuildingSplits } from "../src/domain/buildingSplits";
+import { insidePoint } from "../src/domain/insidePoint";
 import { plannedFeatureCollection, plannedHintEntries, type PlannedBuilding } from "../src/domain/planned";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -72,7 +74,9 @@ const features = candidates.map((c, i) => {
     bbox: undefined,
   };
 });
-write("public/data/candidates.geojson", { type: "FeatureCollection", features });
+// 地図で1つの形になっている別々の建物を分ける（data/curated/building-splits.json。2026-12-23）
+const splits = read<BuildingSplits>("data/curated/building-splits.json", { checked: "", parts: [] });
+write("public/data/candidates.geojson", { type: "FeatureCollection", features: splitFeatures(features, splits) });
 
 function bundle(mode: BundleMode, dir: string): PublicBundle {
   const input = {
@@ -592,6 +596,8 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
 }
 
 // 同じ建物の別ポリゴン（名前が同じで辺を共有。scripts/groups/build-groups.ts が data/curated/building-groups.json に作る）に、
+// 形を分けた棟へ、元の建物に付いていた会社を移す
+applySplitTakes(hints as never, splits);
 // 情報のある部分の会社を出す。情報のない部分だけに入れる（既にあるものは変えない）。元データは変えない
 {
   const g = read<{ groups: BuildingGroup[] }>("data/curated/building-groups.json", { groups: [] });
@@ -603,6 +609,8 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
 // 14,378棟が30m以上ずれて、Googleマップのリンクや目印が違う建物を指していた（2026-12-22 利用者の指摘）
 {
   const places = read<Record<string, [number, number]>>("data/curated/building-places.json", {});
+  // 形を分けた棟は、分けたあとの形の中の点にする
+  for (const s of splits.parts) places[s.cid] = insidePoint([s.geometry]) as [number, number];
   let placed = 0;
   for (const [cid, h] of Object.entries(hints)) if (places[cid]) ([h.lng, h.lat] = places[cid]), placed++;
   console.log({ placed_inside_building: placed, without_position: Object.values(hints).filter((h) => h.lng == null).length });

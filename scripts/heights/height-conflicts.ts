@@ -67,6 +67,8 @@ console.log({ tiles: scanned, kept: rows.size });
 // 2) PLATEAU 実測と合わせて判定
 const PL = join(ROOT, "public/data/plateau");
 const fix: string[] = [];
+/** 航空写真で、実測の値が隣の塔のものと分かった建物（2026-12-23。way/1254491574＝豊洲ザ・ツインの間の庭と低い建物に 172.1m が入っていた） */
+const HAND_FIX = ["way/1254491574"];
 const manual: unknown[] = [];
 const kinds: Record<string, number> = {};
 const bump = (k: string) => (kinds[k] = (kinds[k] ?? 0) + 1);
@@ -106,7 +108,7 @@ for (const cid of new Set([...rows.keys(), ...Object.keys(text)])) if (!seen.has
 
 const stat = { generated_at: new Date().toISOString(), plateauChecked, autoFixed: fix.length, manual: manual.length, kinds };
 console.log(stat);
-writeFileSync(join(ROOT, "public/data/heights/fix.json"), JSON.stringify({ note: "階数と矛盾する PLATEAU 実測を使わない建物（scripts/heights/height-conflicts.ts）。指摘で直した高さ・階数が常に優先", created_at: new Date().toISOString().slice(0, 10), cids: fix.sort() }) + "\n");
+writeFileSync(join(ROOT, "public/data/heights/fix.json"), JSON.stringify({ note: "階数と矛盾する PLATEAU 実測を使わない建物（scripts/heights/height-conflicts.ts）。指摘で直した高さ・階数が常に優先", created_at: new Date().toISOString().slice(0, 10), cids: [...new Set([...fix, ...HAND_FIX])].sort() }) + "\n");
 (manual as { ratio: number }[]).sort((a, b) => a.ratio - b.ratio);
 { const o = JSON.stringify({ ...stat, items: manual }) + "\n"; writeFileSync(join(ROOT, "data/curated/height-conflicts.json"), o); writeFileSync(join(ROOT, "public/data/heights/conflicts.json"), o); }
 await fh.close();

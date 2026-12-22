@@ -1,3 +1,4 @@
+import { isAreaPending } from "../data/hintShards";
 import { groupByRole } from "../domain/logic";
 import { ROLE_LABELS, type Role } from "../domain/types";
 import type { CandidateFeature } from "../data/load";
@@ -58,6 +59,8 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
   const hintCount = useHints(hintsOn && !b?.is_fictional ? f.properties.candidate_id : undefined)?.items.length ?? 0;
   const tenure = useTenure(hintsOn && !b?.is_fictional ? f.properties.candidate_id : undefined);
   const tn = tenure ? tenureInfo(tenure) : null;
+  // 会社データが届く前に「未確認」と言い切らない（全国の建物のカードと同じ。2026-12-23）
+  const pending = !b && hintsOn && hintCount === 0 && !!center && isAreaPending(center[0], center[1]);
   const locked = useLocked(b?.building_id ?? f.properties.candidate_id ?? String(fid), rels.length > 0 || hintCount > 0);
 
   return (
@@ -89,7 +92,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
                 {tn.estimated ? "（推定）" : ""}
               </span>
             )}
-            <span className={`badge badge--status badge--${status.tone}`}>{status.text}</span>
+            {pending ? <span className="badge badge--status">会社の情報を読み込み中…</span> : <span className={`badge badge--status badge--${status.tone}`}>{status.text}</span>}
           </div>
           <dl className="kv">
             {op && !locked && (

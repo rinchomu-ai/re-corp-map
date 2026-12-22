@@ -1,3 +1,4 @@
+import { isOwnShape } from "../domain/buildingSplits";
 import type { ReactNode } from "react";
 import { companyFilterBuildings, generalContractorBuildings, groupByRole, isActive } from "../domain/logic";
 import { ROLES, ROLE_LABELS, ROLE_LONG_LABELS, isLastingRole, type Relationship } from "../domain/types";
@@ -205,16 +206,18 @@ export function CandidateDetailPage({ vm, fid, today, isDemo }: { vm: ViewModel;
         <dd>{p.levels !== null ? `${p.levels}階（OSMのタグ）` : UNKNOWN}</dd>
         <dt>ソース</dt>
         <dd>
-          OpenStreetMap {p.candidate_id.replace("osm:", "")}（データ版 {p.src_ver}）
+          {isOwnShape(p.candidate_id) ? "OpenStreetMap の形を航空写真で棟ごとに分けたもの" : `OpenStreetMap ${p.candidate_id.replace("osm:", "")}`}（データ版 {p.src_ver}）
         </dd>
         <dt>同定の注意</dt>
         <dd>{p.dup ? `重複・分割の可能性あり（要確認: ${p.dup}）` : "OSMの1地物が1棟に対応するとは限りません"}</dd>
       </dl>
       <p className="muted small">
         © OpenStreetMap contributors（ODbL）。形状・名称・高さの精度は保証されません。{" "}
-        <a href={`https://www.openstreetmap.org/${p.candidate_id.replace("osm:", "")}`} target="_blank" rel="noreferrer noopener">
-          OSMで見る
-        </a>
+        {!isOwnShape(p.candidate_id) && (
+          <a href={`https://www.openstreetmap.org/${p.candidate_id.replace("osm:", "")}`} target="_blank" rel="noreferrer noopener">
+            OSMで見る
+          </a>
+        )}
       </p>
     </Shell>
   );

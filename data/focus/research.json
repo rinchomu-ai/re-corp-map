@@ -317537,9 +317537,9 @@
    ]
   },
   "way/517135526": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-23",
    "unknown": [],
-   "name": "タワーシティ長崎",
+   "name": "タワーシティ長崎 イーストコート",
    "relations": [
     {
      "role": "general_contractor",
@@ -317552,6 +317552,18 @@
      "company": "宅島・大石",
      "source_url": "https://www.obayashi.co.jp/works/detail/work_274.html",
      "note": "未確認・施設名の地点の位置の建物／建築主（発注者）／タワーシティ長崎／竣工2004／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:長崎総合計画研究所、アール・アイ・エー／Yahoo!の地域検索で「ウィズン タワーシティ長崎店」（長崎県長崎市旭町４－１）と一致し、その位置の建物"
+    },
+    {
+     "role": "property_manager",
+     "company": "設備保守センター",
+     "source_url": "https://t23m-navi.jp/indexes/d/417598",
+     "note": "マンションナビの「タワーシティ長崎イーストコート」（旭町4-1・13階・50戸）・未確認"
+    },
+    {
+     "role": "developer",
+     "company": "長崎市旭町地区市街地再開発組合",
+     "source_url": "https://t23m-navi.jp/indexes/d/996718",
+     "note": "再開発の施行者。利用者の指摘による・未確認"
     }
    ]
   },
@@ -353971,18 +353983,6 @@
      "company": "九州建設",
      "source_url": "https://www.q-shu.co.jp/works/834/",
      "note": "済生会福岡総合病院／竣工１９９９年／新築（ページに工事種別の明記なし）"
-    },
-    {
-     "role": "general_contractor",
-     "company": "大成建設",
-     "source_url": "https://tatemono-office.com/property/779/",
-     "note": "未確認・所在地の近くの建物（名前は不一致）／天神１２１ビル／竣工2000年7月／新築工事／設計:日建設計／規模:地上13階"
-    },
-    {
-     "role": "developer",
-     "company": "東京建物",
-     "source_url": "https://tatemono-office.com/property/779/",
-     "note": "未確認・所在地の近くの建物（名前は不一致）／建築主（発注者）／天神１２１ビル／竣工2000年7月／新築工事／設計:日建設計／規模:地上13階"
     }
    ]
   },
@@ -968371,6 +968371,130 @@
    ],
    "lng": 129.86502,
    "lat": 32.7503
+  },
+  "way/900000000001": {
+   "checked_at": "2026-12-23",
+   "unknown": [],
+   "name": "天神121ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://tatemono-office.com/property/779/",
+     "note": "未確認・天神１２１ビル／竣工2000年7月／新築工事／設計:日建設計／規模:地上13階"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://tatemono-office.com/property/779/",
+     "note": "未確認・建築主（発注者）／天神１２１ビル／竣工2000年7月／新築工事／設計:日建設計／規模:地上13階"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://tatemono-office.com/property/779/",
+     "note": "未確認・天神１２１ビル／竣工2000年7月／設計:日建設計"
+    }
+   ]
+  },
+  "way/103614209": {
+   "checked_at": "2026-12-23",
+   "unknown": [],
+   "name": "アーバンドックパークシティ豊洲Ｂ棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.mec-h.com/selection/detail/B02908",
+     "note": "施工会社「三井住友建設・鹿島建設共同企業体」（A棟53階・B棟・C棟の全体）／同じ物件（A・B・C棟）の資料"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.mec-h.com/selection/detail/B02908",
+     "note": "同共同企業体の構成会社／同じ物件（A・B・C棟）の資料"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.mec-h.com/selection/detail/B02908",
+     "note": "分譲会社（三井不動産レジデンシャル・石川島播磨重工業）／同じ物件（A・B・C棟）の資料"
+    },
+    {
+     "role": "developer",
+     "company": "IHI",
+     "source_url": "https://www.mec-h.com/selection/detail/B02908",
+     "note": "分譲会社「石川島播磨重工業」（現・IHI）／同じ物件（A・B・C棟）の資料"
+    },
+    {
+     "role": "owner",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.livable.co.jp/mansion/library/0000090423/",
+     "note": "未確認（分譲会社。現在の所有は住戸ごと）／同じ物件（A・B・C棟）の資料"
+    },
+    {
+     "role": "owner",
+     "company": "IHI",
+     "source_url": "https://www.livable.co.jp/mansion/library/0000090423/",
+     "note": "未確認（分譲当時は石川島播磨重工業）／同じ物件（A・B・C棟）の資料"
+    }
+   ]
+  },
+  "way/187753921": {
+   "checked_at": "2026-12-23",
+   "unknown": [],
+   "name": "シティタワーズ豊洲ザ・ツインN棟",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0010036/",
+     "note": "「シティタワーズ豊洲ザ・ツイン」2009年3月築・48階／ツイン全体の資料"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0010036/",
+     "note": "分譲時会社／ツイン全体の資料"
+    },
+    {
+     "role": "developer",
+     "company": "阪急不動産",
+     "source_url": "https://www.nomu.com/mansion/library/id/P0010036/",
+     "note": "分譲時会社／ツイン全体の資料"
+    },
+    {
+     "role": "owner",
+     "company": "住友不動産",
+     "source_url": "https://www.livable.co.jp/mansion/library/000000071574/overview/",
+     "note": "未確認（分譲会社。阪急不動産と共同。現在の所有は住戸ごと）／ツイン全体の資料"
+    }
+   ]
+  },
+  "way/523562612": {
+   "checked_at": "2026-12-23",
+   "unknown": [],
+   "name": "タワーシティ長崎 ウエストコート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://t23m-navi.jp/indexes/d/392673",
+     "note": "マンションナビの「タワーシティ長崎ウエストコート」（旭町5-1・8階・23戸）・未確認"
+    },
+    {
+     "role": "property_manager",
+     "company": "設備保守センター",
+     "source_url": "https://t23m-navi.jp/indexes/d/392673",
+     "note": "マンションナビの「タワーシティ長崎ウエストコート」・未確認"
+    },
+    {
+     "role": "developer",
+     "company": "長崎市旭町地区市街地再開発組合",
+     "source_url": "https://t23m-navi.jp/indexes/d/996718",
+     "note": "再開発の施行者。利用者の指摘による・未確認"
+    }
+   ]
   }
  }
 }
