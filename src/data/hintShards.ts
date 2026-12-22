@@ -20,6 +20,47 @@ function regionCenter(key: string): [number, number] | null {
   return m ? [(+m[2] + 0.5) / 4, (+m[1] + 0.5) / 4] : null; // [lng, lat]
 }
 
+/** 真ん中までの遠さ（度）。位置不明（x）は最後 */
+function distTo(p: [number, number] | null, c: [number, number]): number {
+  return p ? Math.max(Math.abs(p[0] - c[0]), Math.abs(p[1] - c[1])) : 1e9;
+}
+
+/**
+ * まだ読んでいない地域を、近い順に1つずつ出す。並べ直すのは、見ている場所が変わったときだけ。
+ * 前は1つ選ぶたびに約1,350地域を並べ直し、6本が同時に繰り返したので、裏で読む間に画面が数秒固まった（2026-12-23）
+ * taken は「読み始めた・読み終わった」。一度 true になったら戻らないこと（先頭から飛ばしていくため）
+ */
+export function nearestFirst(keys: string[], here: () => [number, number], taken: (k: string) => boolean) {
+  const centers = new Map(keys.map((k) => [k, regionCenter(k)]));
+  let order: { k: string; d: number }[] = [];
+  let from: [number, number] | null = null;
+  let i = 0;
+  const refresh = () => {
+    const h = here();
+    if (from && from[0] === h[0] && from[1] === h[1]) return;
+    from = [h[0], h[1]];
+    order = keys.map((k) => ({ k, d: distTo(centers.get(k) ?? null, h) })).sort((a, b) => a.d - b.d);
+    i = 0;
+  };
+  return {
+    /** 次に読む地域。無ければ undefined */
+    peek(): string | undefined {
+      refresh();
+      while (i < order.length && taken(order[i].k)) i++;
+      return order[i]?.k;
+    },
+    /** この範囲に、まだ終わっていない地域があるか */
+    pendingWithin(deg: number, done: (k: string) => boolean): boolean {
+      refresh();
+      for (const o of order) {
+        if (o.d > deg) return false;
+        if (!done(o.k)) return true;
+      }
+      return false;
+    },
+  };
+}
+
 /** 会社データを読んでいる途中か、と、画面に反映し終わった地域（null は、まだ地域の一覧も届いていない） */
 let loading = false;
 let shown: Set<string> | null = null;
@@ -71,10 +112,7 @@ export async function loadHintShards(base: string, center: () => [number, number
   const buildings: Record<string, HintIndexBuilding> = {};
   const done = new Set<string>();
   const inflight = new Set<string>();
-  const dist = (k: string, c: [number, number]) => {
-    const p = regionCenter(k);
-    return p ? Math.max(Math.abs(p[0] - c[0]), Math.abs(p[1] - c[1])) : 1e9; // 位置不明（x）は最後
-  };
+  const dist = (k: string, c: [number, number]) => distTo(regionCenter(k), c);
   known = new Set(keys);
   const here = (): [number, number] => moved ?? center();
   let flushedAt = 0; // 最後に反映したときの読み込み済み数
@@ -100,7 +138,8 @@ export async function loadHintShards(base: string, center: () => [number, number
       }
     }
   };
-  const nearPending = () => keys.some((k) => !done.has(k) && dist(k, here()) <= NEAR_DEG);
+  const next = nearestFirst(keys, here, (k) => done.has(k) || inflight.has(k));
+  const nearPending = () => next.pendingWithin(NEAR_DEG, (k) => done.has(k));
   const load = async (k: string) => {
     inflight.add(k);
     try {
@@ -125,13 +164,11 @@ export async function loadHintShards(base: string, center: () => [number, number
     // 動かして新しい場所の周りが読み終わったときも、1回だけ反映する
     let nextBulk = 2; // 途中の大きな反映はしない（反映のたびに全件の索引を作り直すため、約2秒止まる）。今いる場所の周りと、最後だけ
     let nearFlushed = false;
-    const queue = () => keys.filter((k) => !done.has(k) && !inflight.has(k)).sort((a, b) => dist(a, here()) - dist(b, here()));
     let lastNearKey = "";
     const step = async (): Promise<void> => {
       for (;;) {
-        const q = queue();
-        if (!q.length) return;
-        const k = q[0];
+        const k = next.peek();
+        if (!k) return;
         // 遠い地域は、iOS では上限まで読んだらそれ以上読まない（近い地域は上限に関係なく読む）
         if (isIOS && dist(k, here()) > NEAR_DEG && loadedBuildings >= IOS_BUILDING_CAP) {
           // 反映してから、地図が動くのを待つ（新しい場所の近くの地域は読む）
@@ -144,7 +181,7 @@ export async function loadHintShards(base: string, center: () => [number, number
           let calm = false;
           await Promise.race([whenMapIdle().then(whenCalm).then(() => void (calm = true)), nextView]);
           // 待っている間に地図が動いたら、新しい場所の近くから選び直す。ここから load までの間で待たない（待つと6本が同じ地域を読む）
-          if (!calm || queue()[0] !== k) continue;
+          if (!calm || next.peek() !== k) continue;
         }
         await load(k);
         const nearKey = `${Math.round(here()[0] * 4)}_${Math.round(here()[1] * 4)}`;
@@ -172,16 +209,18 @@ export async function loadHintShards(base: string, center: () => [number, number
     const tenantKeys = Object.keys(d.tenantRegions ?? {});
     if (tenantKeys.length) {
       const tdone = new Set<string>();
+      const tdoneAll = new Set<string>();
+      const tnext = nearestFirst(tenantKeys, here, (x) => tdone.has(x));
       let tNearFlushed = false;
       const tstep = async (): Promise<void> => {
         for (;;) {
-          const k = tenantKeys.filter((x) => !tdone.has(x)).sort((x, y) => dist(x, here()) - dist(y, here()))[0];
+          const k = tnext.peek();
           if (!k) return;
           tdone.add(k);
           if (isIOS && dist(k, here()) > NEAR_DEG) continue;
           try {
             const r = await fetch(versioned(`${base}data/hints/ix/t_${k}.json`), { priority: "low" } as RequestInit);
-            if (!r.ok) continue;
+            if (!r.ok) throw new Error(String(r.status));
             const j = (await r.json()) as HintShard;
             for (const [n, c] of Object.entries(j.companies ?? {})) d.companies[+n] = c;
             for (const [cid, b] of Object.entries(j.buildings)) {
@@ -192,7 +231,8 @@ export async function loadHintShards(base: string, center: () => [number, number
           } catch {
             // 入居が読めなくても、ほかの情報はそのまま使える
           }
-          if (!tNearFlushed && !tenantKeys.some((x) => !tdone.has(x) && dist(x, here()) <= NEAR_DEG)) {
+          tdoneAll.add(k);
+          if (!tNearFlushed && !tnext.pendingWithin(NEAR_DEG, (x) => tdoneAll.has(x))) {
             tNearFlushed = true;
             await whenCalm();
             flush();

@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { isAreaPending, loadHintShards } from "../src/data/hintShards";
+import { isAreaPending, loadHintShards, nearestFirst } from "../src/data/hintShards";
 
 const TOKYO: [number, number] = [139.7671, 35.6812];
 const NAGASAKI = { lng: 129.865, lat: 32.7503 };
@@ -48,5 +48,34 @@ describe("会社データを読む順番", () => {
     expect(seen[0][0]).toBe(false);
     expect(seen.at(-1)).toEqual([false, false]);
     expect(isAreaPending(...TOKYO)).toBe(false);
+  });
+});
+
+describe("近い順に1つずつ選ぶ", () => {
+  it("動いたら新しい場所から選び直し、読んだ地域は出さない", () => {
+    const taken = new Set<string>();
+    let at = TOKYO;
+    const n = nearestFirst(["131_519", "142_559", "142_560", "x"], () => at, (k) => taken.has(k));
+    expect(n.peek()).toBe("142_559");
+    taken.add("142_559");
+    expect(n.peek()).toBe("142_560");
+    at = [NAGASAKI.lng, NAGASAKI.lat];
+    expect(n.peek()).toBe("131_519");
+    expect(n.pendingWithin(0.3, (k) => taken.has(k))).toBe(true);
+    taken.add("131_519");
+    expect(n.pendingWithin(0.3, (k) => taken.has(k))).toBe(false);
+    taken.add("142_560");
+    expect(n.peek()).toBe("x"); // 位置不明は最後
+    taken.add("x");
+    expect(n.peek()).toBeUndefined();
+  });
+  it("場所が同じなら並べ直さない（1,350地域を全部選んでも一瞬）", () => {
+    const keys = Array.from({ length: 1350 }, (_, i) => `${100 + (i % 45)}_${500 + Math.floor(i / 45)}`);
+    const taken = new Set<string>();
+    let checks = 0;
+    const n = nearestFirst(keys, () => TOKYO, (k) => (checks++, taken.has(k)));
+    for (let k = n.peek(); k; k = n.peek()) taken.add(k);
+    expect(taken.size).toBe(1350);
+    expect(checks).toBeLessThan(1350 * 3);
   });
 });
