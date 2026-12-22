@@ -731,11 +731,8 @@ console.log(buildTrivia(ROOT));
   // 本店の住所に書かれたビル名（国税庁 法人番号公表データ。号の位置から一番近い建物。scripts/ingest/houjin-names.ts。2026-12-21）
   // 地図に名前のある建物の一致は約7割なので、ほかの資料の名前がない建物にだけ、いちばん後ろの順で付ける
   {
-    // houjin-names.json は東京都、houjin-names-other1〜3.json はそれ以外の道府県（地域で3本に分けて流したもの）
-    const hn = Object.assign(
-      {},
-      ...["data/ingest/osm/houjin-names-other1.json", "data/ingest/osm/houjin-names-other2.json", "data/ingest/osm/houjin-names-other3.json", "data/ingest/osm/houjin-names.json"].map((f) => read<{ buildings: Record<string, { lng: number; lat: number; names: [string, string][] }> }>(f, { buildings: {} }).buildings),
-    ) as Record<string, { lng: number; lat: number; names: [string, string][] }>;
+    // 2026-12-22：近い建物が2つある住所も、広さ・階数・隣の住所などで見分ける版（scripts/ingest/houjin-match.ts）に差し替え
+    const hn = read<{ buildings: Record<string, { lng: number; lat: number; names: [string, string][] }> }>("data/ingest/osm/houjin-names2.json", { buildings: {} }).buildings;
     let added = 0;
     for (const [cid, b] of Object.entries(hn)) {
       const key = `${Math.floor(b.lat * 4)}_${Math.floor(b.lng * 4)}`;

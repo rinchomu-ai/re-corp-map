@@ -97,6 +97,11 @@ if (COUNT) {
   console.log(JSON.stringify(Object.entries(by).sort((a, b) => b[1] - a[1])));
   process.exit(0);
 }
+// PICKED=出力先 なら、住所とビル名の組だけを書いて終わる（scripts/ingest/houjin-match.ts が読む）
+if (process.env.PICKED) {
+  writeFileSync(process.env.PICKED, JSON.stringify(picked));
+  process.exit(0);
+}
 // PREFS=東京都 なら、その都道府県の住所だけ（複数はカンマ区切り）。SKIP=東京都 なら、その都道府県を除く
 const PREFS = process.env.PREFS?.split(","), SKIP = process.env.SKIP?.split(",");
 if (PREFS || SKIP) {
