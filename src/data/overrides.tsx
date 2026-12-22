@@ -3,6 +3,7 @@
  * - 建物名・竣工年・役割ごとの会社（変更・追加・削除）
  * - ページを開いたときに1回だけ全部読む（1,000行ずつ）。読めないときは上書きなし
  */
+import { versioned } from "./dataVersion";
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { useFacility } from "./facilities";
 import { supabase } from "../auth/auth";
@@ -177,7 +178,7 @@ export function OverridesProvider({ children }: { children: React.ReactNode }) {
   const [fixedRows, setFixedRows] = useState<OverrideRow[]>([]);
   useEffect(() => {
     let alive = true;
-    fetch("/data/name-overrides.json")
+    fetch(versioned("/data/name-overrides.json"))
       .then((r) => (r.ok ? r.json() : null))
       .then((j: { names?: Record<string, string> } | null) => {
         if (!alive || !j?.names) return;

@@ -8,7 +8,7 @@ import { PLACE_BUCKETS, placeBucket, type PlaceRow } from "../../src/data/buildi
 const src = "public/data/hd";
 const out = "dist/data/places";
 const buckets: Record<string, PlaceRow>[] = Array.from({ length: PLACE_BUCKETS }, () => ({}));
-// 元の詳細に位置がない建物は、地図の形から取った位置（scripts/hints/fill-places.ts）を使う
+// 地図の形から取った「建物の中の点」（scripts/hints/fill-places.ts）を先に使う。元の位置は住所や百科事典の座標で、隣の建物にずれていることがある
 const extra = JSON.parse(readFileSync("data/curated/building-places.json", "utf8")) as Record<string, [number, number]>;
 let n = 0;
 let missing = 0;
@@ -16,7 +16,7 @@ for (const f of readdirSync(src)) {
   if (!f.endsWith(".json")) continue;
   const m = JSON.parse(readFileSync(`${src}/${f}`, "utf8")) as Record<string, { building_label?: string | null; lng?: number | null; lat?: number | null }>;
   for (const [cid, b] of Object.entries(m)) {
-    const at = typeof b.lng === "number" && typeof b.lat === "number" ? [b.lng, b.lat] : extra[cid];
+    const at = extra[cid] ?? (typeof b.lng === "number" && typeof b.lat === "number" ? [b.lng, b.lat] : undefined);
     if (!at) {
       missing++;
       continue;

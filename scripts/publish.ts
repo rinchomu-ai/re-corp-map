@@ -599,6 +599,15 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
   console.log({ building_groups: g.groups.length, group_filled_buildings: r.filled, group_conflicts: r.conflicts });
 }
 
+// 位置を「建物の中の点」にそろえる（scripts/hints/fill-places.ts が地図の形から取ったもの）。元は住所・百科事典の座標のことがあり、
+// 14,378棟が30m以上ずれて、Googleマップのリンクや目印が違う建物を指していた（2026-12-22 利用者の指摘）
+{
+  const places = read<Record<string, [number, number]>>("data/curated/building-places.json", {});
+  let placed = 0;
+  for (const [cid, h] of Object.entries(hints)) if (places[cid]) ([h.lng, h.lat] = places[cid]), placed++;
+  console.log({ placed_inside_building: placed, without_position: Object.values(hints).filter((h) => h.lng == null).length });
+}
+
 // 会社の売上高（並び順専用の概算。jawiki-revenue.ts で取得）
 const size = read<{ companies: Record<string, { revenue_jpy: number }> }>("data/ingest/company-size.json", { companies: {} }).companies;
 const company_revenue = Object.fromEntries(Object.entries(size).map(([q, v]) => [q, Math.round(v.revenue_jpy / 1e6)])); // 百万円単位

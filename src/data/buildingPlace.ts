@@ -3,6 +3,7 @@
  * data/places/<番号>.json は、公開のときに scripts/hints/build-places.ts が作る。開発サーバーには無いので、そのときは null（会社データが届いてから動く）
  */
 import { useEffect, useState } from "react";
+import { versioned } from "./dataVersion";
 import { hintBucket } from "../domain/hintBucket";
 
 export const PLACE_BUCKETS = 256;
@@ -21,7 +22,7 @@ export async function loadBuildingPlace(cid: string): Promise<BuildingPlace | nu
   const n = placeBucket(key);
   let p = cache.get(n);
   if (!p) {
-    p = fetch(`${import.meta.env.BASE_URL}data/places/${n}.json`).then((r) => {
+    p = fetch(versioned(`${import.meta.env.BASE_URL}data/places/${n}.json`)).then((r) => {
       if (!r.ok) throw new Error(String(r.status));
       return r.json() as Promise<Record<string, PlaceRow>>;
     });

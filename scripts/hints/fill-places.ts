@@ -1,8 +1,9 @@
 /**
- * 会社の情報はあるのに位置（lng・lat）が入っていない建物の位置を、手元の全国タイルの形から取る（2026-12-22）
+ * 会社の情報がある建物の位置（建物の中の点）を、手元の全国タイルの形から取る（2026-12-22）
+ * 元の位置は住所・百科事典の座標のことがあり、14,378棟が30m以上ずれていて、Googleマップのリンクが違う建物に着いていた。位置のない建物も24,151棟あった
  * 建物ID（OSM の way・relation 番号）が一致したものだけ。名前や住所からの推測はしない。位置は建物の中の点（insidePoint）
  * 使い方: 4本並列 `npx tsx scripts/hints/fill-places.ts 0/4` … `3/4` のあと `npx tsx scripts/hints/fill-places.ts merge`
- * 出力: data/curated/building-places.json（{ "way/1": [経度, 緯度] }）。公開のとき build-places.ts が使う
+ * 出力: data/curated/building-places.json（{ "way/1": [経度, 緯度] }）。publish.ts（会社データの位置）と build-places.ts が使う
  */
 import { openSync, readdirSync, readFileSync, readSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -32,7 +33,7 @@ if (arg === "merge") {
   const [i, n] = arg.split("/").map(Number);
   const need = new Set<string>();
   for (const f of readdirSync("public/data/hd"))
-    for (const [cid, b] of Object.entries(JSON.parse(readFileSync(`public/data/hd/${f}`, "utf8")) as Record<string, { lng?: number | null }>)) if (typeof b.lng !== "number") need.add(cid);
+    for (const [cid] of Object.entries(JSON.parse(readFileSync(`public/data/hd/${f}`, "utf8")) as Record<string, unknown>)) need.add(cid);
   const fd = openSync(FILE, "r");
   const read = (o: number, l: number) => {
     const b = Buffer.alloc(l);

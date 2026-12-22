@@ -5,6 +5,7 @@
  * - 「参考情報（未検証）も表示」がオンのときだけ、企業フィルター・ゼネコン絞り込み・会社名ピン・カードの欄に使う
  *   （確認済みの赤とは別のオレンジで表示。運営会社の色分けには使わない）
  */
+import { versioned } from "../data/dataVersion";
 import { createContext, startTransition, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { applyOverrides, mergeOverridesIntoHints, useBuildingOverride, useOverrideMap } from "../data/overrides";
 import { canonicalCompany, companyKey } from "../domain/companyName";
@@ -28,7 +29,7 @@ const Ctx = createContext<HintsFile | null>(null);
 const DetailCtx = createContext<{ details: Map<string, HintBuilding | null>; load: (cid: string) => void }>({ details: new Map(), load: () => {} });
 
 /** 参考情報の索引（起動時に読む軽いファイル）の URL */
-export const HINTS_INDEX_URL = `${import.meta.env.BASE_URL}data/hints/index.json`;
+export const HINTS_INDEX_URL = versioned(`${import.meta.env.BASE_URL}data/hints/index.json`);
 const IndexCtx = createContext<HintIndex>({ byCid: new Map(), companies: new Map() });
 /** 同じ名前の別の棟から会社を分け合うための索引と、参考情報のない建物の名前・位置（カードを開いたときに登録） */
 interface SiblingState {

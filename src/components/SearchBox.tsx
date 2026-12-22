@@ -1,3 +1,4 @@
+import { versioned } from "../data/dataVersion";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { normalizeText, search, type CandidateLite, type Place } from "../domain/search";
 import { plannedSearchPlaces } from "../domain/planned";
@@ -113,7 +114,7 @@ export function SearchBox(p: Props) {
   const [plannedFc, setPlannedFc] = useState<Parameters<typeof plannedSearchPlaces>[0] | null>(null);
   useEffect(() => {
     if (!open || plannedFc) return;
-    fetch(`${import.meta.env.BASE_URL}data/planned.json`)
+    fetch(versioned(`${import.meta.env.BASE_URL}data/planned.json`))
       .then((x) => (x.ok ? x.json() : null))
       .then((j) => j && setPlannedFc(j))
       .catch(() => {});

@@ -3,6 +3,7 @@
  * 地域（0.25度格子）ごとに分けた hints/ix/ を、見ている場所の周りから先に読み、残りは裏で読む。
  * 地図を動かしたら（rcm:view）、新しい場所に近い順に読み直す。
  */
+import { versioned } from "./dataVersion";
 import { expandHintBuilding, type HintIndexBuilding, type HintShard, type HintsDictFile, type HintsIndexFile } from "../domain/hints";
 import { companyKey, roleAliasCompany } from "../domain/companyName";
 import { baseBuildingName } from "../domain/siblings";
@@ -23,7 +24,7 @@ function regionCenter(key: string): [number, number] | null {
 export async function loadHintShards(base: string, center: () => [number, number], onData: (ix: HintsIndexFile) => void): Promise<boolean> {
   let dict: HintsDictFile | null = null;
   try {
-    const r = await fetch(`${base}data/hints/ix/dict.json`, { priority: "low" } as RequestInit);
+    const r = await fetch(versioned(`${base}data/hints/ix/dict.json`), { priority: "low" } as RequestInit);
     dict = r.ok ? ((await r.json()) as HintsDictFile | null) : null;
   } catch {
     return false;
@@ -66,7 +67,7 @@ export async function loadHintShards(base: string, center: () => [number, number
   const load = async (k: string) => {
     inflight.add(k);
     try {
-      const r = await fetch(`${base}data/hints/ix/${k}.json`, { priority: "low" } as RequestInit);
+      const r = await fetch(versioned(`${base}data/hints/ix/${k}.json`), { priority: "low" } as RequestInit);
       if (!r.ok) throw new Error(String(r.status));
       const j = (await r.json()) as HintShard;
       // 会社の表は地域ごとに持つ（辞書は空）。届いた分を会社番号の位置に入れる
@@ -147,7 +148,7 @@ export async function loadHintShards(base: string, center: () => [number, number
           tdone.add(k);
           if (isIOS && dist(k, cur) > NEAR_DEG) continue;
           try {
-            const r = await fetch(`${base}data/hints/ix/t_${k}.json`, { priority: "low" } as RequestInit);
+            const r = await fetch(versioned(`${base}data/hints/ix/t_${k}.json`), { priority: "low" } as RequestInit);
             if (!r.ok) continue;
             const j = (await r.json()) as HintShard;
             for (const [n, c] of Object.entries(j.companies ?? {})) d.companies[+n] = c;

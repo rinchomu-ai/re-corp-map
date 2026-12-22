@@ -5,6 +5,7 @@
  *       promoteId=fid で feature-state を使い、建物ごとに色・選択状態を切り替える。
  *       （= 地図SDK標準の3D建物IDに依存しないため、ID安定性・独自形状・着色の要件を満たす）
  */
+import { versioned } from "../data/dataVersion";
 import { useEffect, useRef, useState } from "react";
 import * as maplibregl from "maplibre-gl";
 import type { Map as MLMap, GeoJSONSource } from "maplibre-gl";
@@ -475,7 +476,7 @@ export function MapView(p: Props) {
       // 計画中・工事中の建物（形を手で入れたもの）。既存の建物と見分けがつくよう半透明＋点線
       map.addSource(SRC_PLANNED, { type: "geojson", data: EMPTY_FC as never });
       map.addLayer({ id: L_PLANNED, type: "fill-extrusion", source: SRC_PLANNED, paint: { "fill-extrusion-color": ["coalesce", ["get", "color"], latest.current.defaultColor] as never, "fill-extrusion-height": ["get", "h"], "fill-extrusion-base": 0, "fill-extrusion-opacity": BUILDING_OPACITY } }, firstSymbol);
-      fetch(`${import.meta.env.BASE_URL}data/planned.json`)
+      fetch(versioned(`${import.meta.env.BASE_URL}data/planned.json`))
         .then((r) => (r.ok ? r.json() : EMPTY_FC))
         .then((fc) => { if (mapRef.current !== map) return; plannedFc.current = fc; applyPlanned(map, fc, latest.current.companyColorByCid); })
         .catch(() => {});

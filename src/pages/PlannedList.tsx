@@ -1,4 +1,5 @@
 /** 計画中・工事中の建物の一覧（public/data/planned.json）。名前は「（予定）」付き、竣工・高さ・階数も予定 */
+import { versioned } from "../data/dataVersion";
 import { useEffect, useState } from "react";
 import { href } from "../router";
 
@@ -19,7 +20,7 @@ type Props = {
 export function PlannedListPage() {
   const [rows, setRows] = useState<Props[] | null>(null);
   useEffect(() => {
-    fetch(`${import.meta.env.BASE_URL}data/planned.json`)
+    fetch(versioned(`${import.meta.env.BASE_URL}data/planned.json`))
       .then((r) => (r.ok ? r.json() : { features: [] }))
       .catch(() => ({ features: [] }))
       .then((j: { features: { properties: Props }[] }) => setRows(j.features.map((f) => f.properties)));
