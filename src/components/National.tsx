@@ -143,7 +143,7 @@ export function NationalDetailPage({ cid, building, isDemo, hintsOn = false }: {
         <a className="page__back" href={href.back(cid, b?.lng, b?.lat)} aria-label="地図でこの建物の場所に戻る">
           ← 地図
         </a>
-        <h1 className="page__title">{fac ? facilityDisplayName(fac, b?.name ?? hintName ?? poi?.label) : (b?.name ?? hintName ?? poi?.label ?? "建物候補")}</h1>
+        <h1 className="page__title">{ov?.name ?? (fac ? facilityDisplayName(fac, b?.name ?? hintName ?? poi?.label) : null) ?? (b?.name ?? hintName ?? poi?.label ?? "建物候補")}</h1>
       </header>
       {isDemo && <div className="page__demo">デモモード中ですが、この建物候補は実際のOSMデータです（企業情報はありません）</div>}
       <div className="page__body">
@@ -158,7 +158,7 @@ export function NationalDetailPage({ cid, building, isDemo, hintsOn = false }: {
           <dl className="kv kv--wide">
             <dt>名称</dt>
             <dd>
-              {b.name ?? hintName ?? (poi ? <>{poi.label} <PoiNote label={poi} cid={b.cid} /></> : UNKNOWN)}
+              {ov?.name ?? b.name ?? hintName ?? (poi ? <>{poi.label} <PoiNote label={poi} cid={b.cid} /></> : UNKNOWN)}
             </dd>
             <dt>所在地</dt>
             <dd>

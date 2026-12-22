@@ -59,6 +59,9 @@ export const MAJOR_COMPANIES: MajorCompany[] = [
 /** 色を決めた会社以外の会社が関わる建物（情報なしの薄いグレーと見分けやすいピンク。2026-11-15 ユーザー決定） */
 export const OTHER_COMPANY_COLOR = "#e98bb0";
 
+/** 今はもう無い役所（民営化・再編の前の名前） */
+const OLD_MINISTRY = /^(逓信省|郵政省|電気通信省|鉄道省|運輸通信省|大蔵省|内務省)$/;
+
 const ROLE_ORDER = ["owner", "developer", "operator"] as const;
 
 const norm = (s: string) => s.normalize("NFKC").replace(/^株式会社|株式会社$|\s/g, "");
@@ -154,6 +157,9 @@ export function companyMajorColor(name: string, reitGroup?: (name: string) => st
  */
 export function buildingCompanyColor(b: HintBuilding, reitGroup?: (name: string) => string | null | undefined): { color: string; company: string; major: MajorCompany | null } | null {
   // 公共施設の「設置者」（role=other）は所有者の次に見る（所有者とは別の関係として持つ）
+  // 持ち主が分かっている建物は、もう無い役所が昔の建築主でも国の色にしない（例：JPタワー。持ち主は日本郵便で、
+  // 「逓信省」は1931年の旧局舎の建築主。2026-12-22 利用者の指摘「国マークをつけなくてもピンク」）
+  const owner = b.items.find((i) => i.role === "owner");
   for (const role of ["owner", "establisher", "developer", "operator"] as const) {
     const items = b.items.filter((i) => (role === "establisher" ? i.role === "other" && i.role_label === "設置者" : i.role === role));
     // 運営者が多い建物（商業ビルのテナントなど）では、自治体・財団・社団はテナントとして入っているだけのことが多いので色の判定に使わない
@@ -162,6 +168,7 @@ export function buildingCompanyColor(b: HintBuilding, reitGroup?: (name: string)
     const major = items
       .map((i) => majorOf(i.company) ?? (reitGroup && isReit(i.company) ? sponsorMajor(reitGroup(i.company)) : null))
       .find((m) => m && !(tenantLike && PUBLIC_KEYS.has(m.key)));
+    if (major?.key === "gov" && role === "developer" && owner && items.some((i) => OLD_MINISTRY.test(norm(i.company)))) return { color: OTHER_COMPANY_COLOR, company: owner.company, major: null };
     if (major) return { color: major.color, company: major.name, major };
   }
   const any = b.items.find((i) => (ROLE_ORDER as readonly string[]).includes(i.role) || (i.role === "other" && i.role_label === "設置者"));

@@ -965432,19 +965432,6 @@
     }
    ]
   },
-  "way/220014160": {
-   "checked_at": "2026-12-17",
-   "unknown": [],
-   "name": "プレミストタワー総曲輪",
-   "relations": [
-    {
-     "role": "developer",
-     "company": "大和ハウス工業",
-     "source_url": "https://t23m-navi.jp/indexes/d/4208195",
-     "note": "マンションナビの「プレミストタワー総曲輪」（富山県富山市総曲輪３丁目４ー１）。ブランド「プレミスト」から推定。地図の建物とは住所の位置で対応・未確認"
-    }
-   ]
-  },
   "way/198625844": {
    "checked_at": "2026-12-17",
    "unknown": [],
@@ -966331,19 +966318,6 @@
      "company": "あなぶき興産",
      "source_url": "https://t23m-navi.jp/indexes/d/4215806",
      "note": "マンションナビの「アルファステイツ問屋町Ⅱ」（岡山県岡山市北区問屋町１２－１０２）。ブランド「アルファステイツ」から推定。地図の建物とは住所の位置で対応・未確認"
-    }
-   ]
-  },
-  "way/494198934": {
-   "checked_at": "2026-12-17",
-   "unknown": [],
-   "name": "ポレスター岡山幸町",
-   "relations": [
-    {
-     "role": "developer",
-     "company": "マリモ",
-     "source_url": "https://t23m-navi.jp/indexes/d/4214777",
-     "note": "マンションナビの「ポレスター岡山幸町」（岡山県岡山市北区幸町９－１）。ブランド「ポレスター」から推定。地図の建物とは住所の位置で対応・未確認"
     }
    ]
   },
@@ -967305,6 +967279,1098 @@
      "note": "マンションナビの「ライオンズマンションハーバービュー」（沖縄県那覇市泉崎２丁目４－２１）。ブランド「ライオンズ」から推定。地図の建物とは住所の位置で対応・未確認"
     }
    ]
+  },
+  "way/144481584": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72707,
+   "lat": 35.6939
+  },
+  "way/144481586": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省市ヶ谷庁舎 通信鉄塔（B棟）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72672,
+   "lat": 35.69296
+  },
+  "way/144481588": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72944,
+   "lat": 35.69429
+  },
+  "way/144481589": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72734,
+   "lat": 35.69327
+  },
+  "way/144481590": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.7328,
+   "lat": 35.69389
+  },
+  "way/144481591": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.73263,
+   "lat": 35.69285
+  },
+  "way/144481592": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72604,
+   "lat": 35.6945
+  },
+  "way/144481594": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72886,
+   "lat": 35.69315
+  },
+  "way/144481595": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72703,
+   "lat": 35.69439
+  },
+  "way/144481597": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72993,
+   "lat": 35.69401
+  },
+  "way/144481598": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72876,
+   "lat": 35.69284
+  },
+  "way/144481604": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72968,
+   "lat": 35.69396
+  },
+  "way/144481617": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72721,
+   "lat": 35.69431
+  },
+  "way/144481622": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72896,
+   "lat": 35.69392
+  },
+  "way/144481626": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.7268,
+   "lat": 35.69334
+  },
+  "way/144481628": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.73005,
+   "lat": 35.69291
+  },
+  "way/144481629": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.73164,
+   "lat": 35.69409
+  },
+  "way/144481630": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.73144,
+   "lat": 35.69282
+  },
+  "way/144481634": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.73089,
+   "lat": 35.6941
+  },
+  "way/144481635": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.7309,
+   "lat": 35.69285
+  },
+  "way/144481637": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72572,
+   "lat": 35.6946
+  },
+  "way/144481638": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72789,
+   "lat": 35.6932
+  },
+  "way/144481641": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.73138,
+   "lat": 35.69409
+  },
+  "way/144481642": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.73251,
+   "lat": 35.69274
+  },
+  "way/144481643": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72791,
+   "lat": 35.69423
+  },
+  "way/144481644": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72594,
+   "lat": 35.69329
+  },
+  "way/162361114": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72944,
+   "lat": 35.69459
+  },
+  "way/162361147": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72832,
+   "lat": 35.69465
+  },
+  "way/162361218": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72867,
+   "lat": 35.6947
+  },
+  "way/162361256": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72934,
+   "lat": 35.69501
+  },
+  "way/1008796922": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.73189,
+   "lat": 35.69407
+  },
+  "way/1008797054": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72993,
+   "lat": 35.69389
+  },
+  "way/1008797056": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72987,
+   "lat": 35.69467
+  },
+  "way/1008801850": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72893,
+   "lat": 35.69519
+  },
+  "way/1008801853": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72887,
+   "lat": 35.69437
+  },
+  "way/1008801854": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72888,
+   "lat": 35.69445
+  },
+  "way/1008801855": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72892,
+   "lat": 35.6947
+  },
+  "way/1008801856": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72891,
+   "lat": 35.69459
+  },
+  "way/1008801857": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.73231,
+   "lat": 35.69312
+  },
+  "way/144481610": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.73123,
+   "lat": 35.69239
+  },
+  "way/144481615": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72886,
+   "lat": 35.6914
+  },
+  "way/144481620": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.73051,
+   "lat": 35.69135
+  },
+  "way/144481625": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.73191,
+   "lat": 35.69194
+  },
+  "way/144481632": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.73279,
+   "lat": 35.69213
+  },
+  "way/144481633": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72692,
+   "lat": 35.69229
+  },
+  "way/144481636": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.73242,
+   "lat": 35.69256
+  },
+  "way/144481640": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72741,
+   "lat": 35.69193
+  },
+  "way/1073412867": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "防衛省 市ヶ谷地区の建物",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）。所有は利用者の指摘（一帯は防衛省の管理なので国）による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "防衛省",
+     "source_url": "https://www.mod.go.jp/j/profile/access.html",
+     "note": "防衛省市ヶ谷地区（東京都新宿区市谷本村町5-1）の敷地の中にある建物（敷地の範囲は OpenStreetMap の土地利用）・未確認"
+    }
+   ],
+   "lng": 139.72639,
+   "lat": 35.69258
+  },
+  "way/172599544": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "日本橋三越本店 新館",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三越伊勢丹",
+     "source_url": "https://www.mistore.jp/store/nihombashi/access.html",
+     "note": "日本橋三越本店の新館。利用者の指摘（確定）による"
+    }
+   ],
+   "lng": 139.7741,
+   "lat": 35.68506
+  },
+  "way/1058355141": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "日本橋三越本店 パーキングビル駐車場",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "三越伊勢丹",
+     "source_url": "https://www.mistore.jp/store/nihombashi/access.html",
+     "note": "日本橋三越本店の「パーキングビル駐車場」（公式サイトの駐車場の案内）。利用者の指摘（確定）による"
+    }
+   ],
+   "lng": 139.77364,
+   "lat": 35.68505
+  },
+  "way/144967659": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "住友不動産半蔵門駅前ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/hanzoumon_ekimae",
+     "note": "住友不動産半蔵門駅前ビルと壁を接する幅約5mの部分。利用者の指摘でビルの一角とした・未確認"
+    }
+   ],
+   "lng": 139.74168,
+   "lat": 35.68439
+  },
+  "way/523562609": {
+   "checked_at": "2026-12-22",
+   "unknown": [],
+   "name": "タワーシティ長崎 タワーコート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://t23m-navi.jp/indexes/d/996718",
+     "note": "マンションナビの「タワーシティ長崎タワーコート」・未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大石建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/996718",
+     "note": "マンションナビの「タワーシティ長崎タワーコート」・未確認"
+    },
+    {
+     "role": "property_manager",
+     "company": "総合システム管理",
+     "source_url": "https://t23m-navi.jp/indexes/d/996718",
+     "note": "マンションナビの「タワーシティ長崎タワーコート」・未確認"
+    },
+    {
+     "role": "developer",
+     "company": "長崎市旭町地区市街地再開発組合",
+     "source_url": "https://t23m-navi.jp/indexes/d/996718",
+     "note": "再開発の施行者。利用者の指摘による・未確認"
+    },
+    {
+     "role": "developer",
+     "company": "ランドトラスト",
+     "source_url": "https://t23m-navi.jp/indexes/d/996718",
+     "note": "分譲時の売主。利用者の指摘による・未確認"
+    }
+   ],
+   "lng": 129.86502,
+   "lat": 32.7503
   }
  }
 }

@@ -124,3 +124,14 @@ describe("公共施設の設置者", () => {
     expect(buildingCompanyColor(b(item("other", "福岡市")))).toBeNull();
   });
 });
+
+describe("持ち主が民間の建物は、昔の建築主が国でも国の色にしない（JPタワー）", () => {
+  it("持ち主が日本郵便・建築主が逓信省ならピンク", () => {
+    const c = buildingCompanyColor(b(item("operator", "三菱地所"), item("owner", "日本郵便"), item("developer", "郵便局"), item("developer", "逓信省")));
+    expect(c).toEqual({ color: OTHER_COMPANY_COLOR, company: "日本郵便", major: null });
+  });
+  it("持ち主が国、または持ち主が分からず建築主が省なら、これまでどおり国の色", () => {
+    expect(buildingCompanyColor(b(item("operator", "防衛省"), item("owner", "国")))?.color).toBe(color("gov"));
+    expect(buildingCompanyColor(b(item("developer", "逓信省")))?.color).toBe(color("gov"));
+  });
+});
