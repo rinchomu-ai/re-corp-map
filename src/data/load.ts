@@ -1,5 +1,6 @@
 import { applyPublishGate } from "../domain/publish";
 import type { PublicBundle } from "../domain/types";
+import { insidePoint } from "../domain/insidePoint";
 
 export type DataMode = "demo" | "real";
 
@@ -50,14 +51,7 @@ export async function loadBundle(mode: DataMode): Promise<PublicBundle> {
   return { ...b, buildings: g.buildings, companies: g.companies, relationships: g.relationships, evidence: g.evidence };
 }
 
+/** 建物の代表点（形の中の点）。頂点の平均だと、細かい曲線のある側へ寄ったり建物の外に出たりするため（2026-12-22） */
 export function centroidOfFeature(f: CandidateFeature): [number, number] {
-  const ring = f.geometry.type === "Polygon" ? f.geometry.coordinates[0] : f.geometry.coordinates[0][0];
-  let x = 0;
-  let y = 0;
-  const n = Math.max(1, ring.length - 1);
-  for (let i = 0; i < n; i++) {
-    x += ring[i][0];
-    y += ring[i][1];
-  }
-  return [x / n, y / n];
+  return insidePoint([f.geometry]) ?? (f.geometry.type === "Polygon" ? f.geometry.coordinates[0][0] : f.geometry.coordinates[0][0][0]) as [number, number];
 }

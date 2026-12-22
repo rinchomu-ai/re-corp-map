@@ -179,7 +179,7 @@ export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }
             <dd>{b.building ?? UNKNOWN}</dd>
             <dt>位置</dt>
             <dd>
-              {b.lat.toFixed(5)}, {b.lng.toFixed(5)}（タップ地点）
+              {b.lat.toFixed(5)}, {b.lng.toFixed(5)}（建物の位置）
             </dd>
           </dl>
         ) : (

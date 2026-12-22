@@ -3,7 +3,10 @@
  * 地域（0.25度格子）ごとに分けた hints/ix/ を、見ている場所の周りから先に読み、残りは裏で読む。
  * 地図を動かしたら（rcm:view）、新しい場所に近い順に読み直す。
  */
-import type { HintIndexBuilding, HintShard, HintsDictFile, HintsIndexFile } from "../domain/hints";
+import { expandHintBuilding, type HintIndexBuilding, type HintShard, type HintsDictFile, type HintsIndexFile } from "../domain/hints";
+import { companyKey, roleAliasCompany } from "../domain/companyName";
+import { baseBuildingName } from "../domain/siblings";
+import { pause, whenCalm, whenMapIdle } from "../map/calm";
 
 const NEAR_DEG = 0.3; // この範囲（約30km四方。0.25度の地域で3×3ほど）を最初にまとめて読んで反映する。広いと東京のような大きい地域ばかりで反映が遅れる
 
@@ -46,6 +49,19 @@ export async function loadHintShards(base: string, center: () => [number, number
     void _r;
     onData({ ...rest, buildings }); // 全件のコピーは作らない（約21万件のコピーで一時的にメモリが跳ねる）。受け側は読むだけ
   };
+  /** 届いた分の重い計算（会社名・建物名をそろえる）を、画面を止めないよう約8ミリ秒ずつに分けて先に済ませる。反映のときは覚えた結果を使う（2026-12-22） */
+  const warm = async (cids: string[]) => {
+    let t = performance.now();
+    for (const cid of cids) {
+      const b = expandHintBuilding(d, buildings[cid]);
+      baseBuildingName(b.building_label);
+      for (const i of b.items) companyKey(roleAliasCompany(i.company, i.role));
+      if (performance.now() - t > 8) {
+        await pause();
+        t = performance.now();
+      }
+    }
+  };
   const nearPending = () => keys.some((k) => !done.has(k) && dist(k, cur) <= NEAR_DEG);
   const load = async (k: string) => {
     inflight.add(k);
@@ -53,10 +69,12 @@ export async function loadHintShards(base: string, center: () => [number, number
       const r = await fetch(`${base}data/hints/ix/${k}.json`, { priority: "low" } as RequestInit);
       if (!r.ok) throw new Error(String(r.status));
       const j = (await r.json()) as HintShard;
-      Object.assign(buildings, j.buildings);
-      loadedBuildings += Object.keys(j.buildings).length;
       // 会社の表は地域ごとに持つ（辞書は空）。届いた分を会社番号の位置に入れる
       for (const [n, c] of Object.entries(j.companies ?? {})) d.companies[+n] = c;
+      Object.assign(buildings, j.buildings);
+      const cids = Object.keys(j.buildings);
+      loadedBuildings += cids.length;
+      await warm(cids);
       done.add(k);
     } catch {
       failed++;
@@ -89,6 +107,12 @@ export async function loadHintShards(base: string, center: () => [number, number
           await new Promise<void>((r) => window.addEventListener("rcm:view", () => r(), { once: true }));
           continue;
         }
+        // 遠い地域は、最初の地図が出そろってから・地図を動かしていないときに読む（地図の表示と動きを優先。2026-12-22）
+        if (dist(k, cur) > NEAR_DEG) {
+          await whenMapIdle();
+          await whenCalm();
+          if (done.has(k) || inflight.has(k)) continue;
+        }
         await load(k);
         const nearKey = `${Math.round(cur[0] * 4)}_${Math.round(cur[1] * 4)}`;
         if (nearKey !== lastNearKey) {
@@ -97,6 +121,7 @@ export async function loadHintShards(base: string, center: () => [number, number
         }
         if (!nearFlushed && !nearPending() && done.size > flushedAt) {
           nearFlushed = true;
+          await whenCalm();
           flush();
         } else if (done.size / total >= nextBulk && done.size > flushedAt) {
           nextBulk = nextBulk < 0.8 ? 0.8 : 2;
@@ -105,7 +130,10 @@ export async function loadHintShards(base: string, center: () => [number, number
       }
     };
     await Promise.all(Array.from({ length: 6 }, () => step()));
-    if (done.size > flushedAt) flush();
+    if (done.size > flushedAt) {
+      await whenCalm();
+      flush();
+    }
     // 入居（本店・支店・店舗）だけの地域ファイル（t_<地域>）は、入居以外を読み終えてから読む。今いる場所の周りを先に読んで1回反映し、最後にもう1回（2026-12-17）
     // iOS はメモリが小さいので、今いる場所の周りだけ
     const tenantKeys = Object.keys(d.tenantRegions ?? {});
@@ -122,21 +150,24 @@ export async function loadHintShards(base: string, center: () => [number, number
             const r = await fetch(`${base}data/hints/ix/t_${k}.json`, { priority: "low" } as RequestInit);
             if (!r.ok) continue;
             const j = (await r.json()) as HintShard;
+            for (const [n, c] of Object.entries(j.companies ?? {})) d.companies[+n] = c;
             for (const [cid, b] of Object.entries(j.buildings)) {
               const m = buildings[cid];
               buildings[cid] = m ? [m[0], m[1], m[2], m[3], [...m[4], ...b[4]]] : b;
             }
-            for (const [n, c] of Object.entries(j.companies ?? {})) d.companies[+n] = c;
+            await warm(Object.keys(j.buildings));
           } catch {
             // 入居が読めなくても、ほかの情報はそのまま使える
           }
           if (!tNearFlushed && !tenantKeys.some((x) => !tdone.has(x) && dist(x, cur) <= NEAR_DEG)) {
             tNearFlushed = true;
+            await whenCalm();
             flush();
           }
         }
       };
       await Promise.all(Array.from({ length: 6 }, () => tstep()));
+      await whenCalm();
       flush();
     }
     if (failed === total) return false;

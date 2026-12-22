@@ -97,7 +97,7 @@ export function loadExtraBuildingsIn(view: [number, number, number, number]): Pr
       todo.forEach((a) => extraRequested.add(a.key));
       await Promise.all(
         todo.map((a) =>
-          fetch(`${import.meta.env.BASE_URL}data/plateau/${a.key}-extra.geojson`)
+          fetch(`${import.meta.env.BASE_URL}data/plateau/${a.key}-extra.geojson`, { priority: "low" } as RequestInit)
             .then((r) => (r.ok ? r.json() : { features: [] }))
             .catch(() => ({ features: [] }))
             .then((f: Partial<ExtraBuildings>) => {

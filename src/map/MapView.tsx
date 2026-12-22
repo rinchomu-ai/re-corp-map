@@ -13,7 +13,10 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
 
 maplibregl.setWorkerUrl(workerUrl);
-import { Protocol } from "pmtiles";
+import { FAST_SCHEME, fastTileLoader } from "./fastTiles";
+import { setMapIdle, setMapMoving } from "./calm";
+import { insidePoint } from "../domain/insidePoint";
+import { speedUpTileState } from "./tileStateSpeedup";
 let pmtilesRegistered = false;
 import type { CandidateCollection } from "../data/load";
 import { INITIAL_VIEW } from "../domain/area";
@@ -181,7 +184,7 @@ interface Props {
   pinCompanyCids?: string[] | null;
   onHintPinClick?: (cid: string, lng: number, lat: number) => void;
   /** 地図の移動が止まったとき（中心の位置。建物一覧を近い順に並べるため） */
-  onMoveEnd?: (center: { lng: number; lat: number }) => void;
+  onMoveEnd?: (center: { lng: number; lat: number }, bounds: [number, number, number, number]) => void;
 }
 
 /** 全国タイル上の建物（ソースのタグ値のみ） */
@@ -197,6 +200,8 @@ export interface NationalBuilding {
 
 const SRC = "bldg";
 const L_3D = "bldg-3d";
+/** 建物は不透明にする。少しでも半透明だと、描画プログラムが全部の建物を2回ずつ描くため重い（以前は0.92。2026-12-22） */
+const BUILDING_OPACITY = 1;
 const L_OUTLINE = "bldg-outline";
 const L_NATIONAL = "bldg-national";
 /** 駐車場・工場のマーク（全国の建物タイルの上に出す記号） */
@@ -305,8 +310,7 @@ export function MapView(p: Props) {
   useEffect(() => {
     if (!ref.current) return;
     if (p.nationalTilesUrl && !pmtilesRegistered) {
-      const protocol = new Protocol();
-      maplibregl.addProtocol("pmtiles", protocol.tile);
+      maplibregl.addProtocol(FAST_SCHEME, fastTileLoader(new URL(p.nationalTilesUrl, location.href).href));
       pmtilesRegistered = true;
     }
     // 更新したときは、さっきまで見ていた場所をそのまま出す（このタブの中だけ覚える。2026-12-06）
@@ -323,6 +327,8 @@ export function MapView(p: Props) {
       pitch: start.pitch,
       bearing: start.bearing,
       maxPitch: 70,
+      // 画面の細かさが3倍のスマホでは描く点が多すぎて動きが重くなるので、2倍までにする（見た目はほぼ同じ。2026-12-22）
+      pixelRatio: Math.min(window.devicePixelRatio || 1, 2),
       attributionControl: { compact: true, customAttribution: p.extraAttribution },
       // 標準ボタンの説明文を日本語に
       locale: {
@@ -334,6 +340,12 @@ export function MapView(p: Props) {
       },
     });
     mapRef.current = map;
+    // 指やマウスを離したあと、すっと滑ってゆっくり止まるように（標準は2500で、すぐ止まる。2026-12-22）
+    map.dragPan.enable({ linearity: 0.3, easing: (t: number) => 1 - (1 - t) ** 3, deceleration: 1700, maxSpeed: 1900 });
+    // 動いている最中は、裏の重い処理（会社データの反映）を待たせる
+    map.on("movestart", () => setMapMoving(true));
+    map.on("moveend", () => setMapMoving(false));
+    map.once("idle", setMapIdle);
     // 位置は、地図が描ける前から（動かすたびに間引いて）覚える。落ちて開き直されても元の場所に戻る
     let lastStore = 0;
     const keepView = () => {
@@ -378,10 +390,13 @@ export function MapView(p: Props) {
         // 自前生成の全国建物タイル：1棟＝1フィーチャー、cid で識別
         map.addSource(SRC_NATIONAL, {
           type: "vector",
-          url: `pmtiles://${new URL(nat, location.href).href}`,
+          tiles: [`${FAST_SCHEME}://b/{z}/{x}/{y}`],
+          minzoom: 13,
+          maxzoom: 14,
           promoteId: { building: "cid" },
           attribution: "建物形状: © OpenStreetMap contributors (ODbL)",
         });
+        speedUpTileState(map, SRC_NATIONAL);
         const exclude = latest.current.excludeCids ?? [];
         map.addLayer(
           {
@@ -396,7 +411,7 @@ export function MapView(p: Props) {
               "fill-extrusion-color": nationalColor(latest.current.defaultColor, latest.current.nonTargetColor) as never,
               "fill-extrusion-height": NATIONAL_HEIGHT as never,
               "fill-extrusion-base": NATIONAL_BASE as never,
-              "fill-extrusion-opacity": 0.92,
+              "fill-extrusion-opacity": BUILDING_OPACITY,
             },
           },
           firstSymbol,
@@ -414,7 +429,7 @@ export function MapView(p: Props) {
               "fill-extrusion-color": latest.current.defaultColor,
               "fill-extrusion-height": ["*", ["coalesce", ["get", "render_height"], 6], 0.96],
               "fill-extrusion-base": 0,
-              "fill-extrusion-opacity": 0.92,
+              "fill-extrusion-opacity": BUILDING_OPACITY,
             },
           },
           firstSymbol,
@@ -430,7 +445,7 @@ export function MapView(p: Props) {
             "fill-extrusion-color": localColor(latest.current.defaultColor, latest.current.nonTargetColor) as never,
             "fill-extrusion-height": LOCAL_HEIGHT as never,
             "fill-extrusion-base": LOCAL_BASE as never,
-            "fill-extrusion-opacity": 0.92,
+            "fill-extrusion-opacity": BUILDING_OPACITY,
             "fill-extrusion-vertical-gradient": true,
           },
         },
@@ -448,14 +463,14 @@ export function MapView(p: Props) {
             "fill-extrusion-color": extraColor(latest.current.defaultColor, latest.current.nonTargetColor) as never,
             "fill-extrusion-height": ["get", "h"],
             "fill-extrusion-base": 0,
-            "fill-extrusion-opacity": 0.92,
+            "fill-extrusion-opacity": BUILDING_OPACITY,
           },
         },
         firstSymbol,
       );
       // 計画中・工事中の建物（形を手で入れたもの）。既存の建物と見分けがつくよう半透明＋点線
       map.addSource(SRC_PLANNED, { type: "geojson", data: EMPTY_FC as never });
-      map.addLayer({ id: L_PLANNED, type: "fill-extrusion", source: SRC_PLANNED, paint: { "fill-extrusion-color": ["coalesce", ["get", "color"], latest.current.defaultColor] as never, "fill-extrusion-height": ["get", "h"], "fill-extrusion-base": 0, "fill-extrusion-opacity": 0.92 } }, firstSymbol);
+      map.addLayer({ id: L_PLANNED, type: "fill-extrusion", source: SRC_PLANNED, paint: { "fill-extrusion-color": ["coalesce", ["get", "color"], latest.current.defaultColor] as never, "fill-extrusion-height": ["get", "h"], "fill-extrusion-base": 0, "fill-extrusion-opacity": BUILDING_OPACITY } }, firstSymbol);
       fetch(`${import.meta.env.BASE_URL}data/planned.json`)
         .then((r) => (r.ok ? r.json() : EMPTY_FC))
         .then((fc) => { if (mapRef.current !== map) return; plannedFc.current = fc; applyPlanned(map, fc, latest.current.companyColorByCid); })
@@ -707,6 +722,12 @@ export function MapView(p: Props) {
       if (id !== null) setFS(map, { source: SRC_EXTRA, id }, { selected: true });
     };
     type QF = { id?: string | number; properties: Record<string, unknown> };
+    /** 押した建物の中の点。タイルの境目で切れた建物は、読み込み済みの切れ端のうちいちばん大きいものの中 */
+    const pointInBuilding = (kind: string, f: { properties: Record<string, unknown>; geometry: { type: string; coordinates?: unknown } }, tapped: { lng: number; lat: number }) => {
+      const pieces = kind === "national" && f.properties.cid ? map.querySourceFeatures(SRC_NATIONAL, { sourceLayer: "building", filter: ["==", ["get", "cid"], String(f.properties.cid)] as never }).map((x) => x.geometry as { type: string }) : [];
+      const c = insidePoint([f.geometry, ...pieces]);
+      return c ? { lng: c[0], lat: c[1] } : tapped;
+    };
     /** 独自データの建物を選ぶ（対象外なら案内）。near: 近くの建物（候補の一覧用） */
     const selectLocal = (topF: QF, at: { lng: number; lat: number }, near: QF[]) => {
       const ok = (f: QF) =>
@@ -781,12 +802,12 @@ export function MapView(p: Props) {
         if (ph) {
           const pr = ph.properties as Record<string, unknown>;
           const lv = Number(pr.levels);
-          return latest.current.onNationalSelect?.({ cid: plannedCid(pr.id), name: String(pr.name), height: Number(pr.h) || null, levels: lv > 0 ? lv : null, building: "yes", lng: e.lngLat.lng, lat: e.lngLat.lat });
+          return latest.current.onNationalSelect?.({ cid: plannedCid(pr.id), name: String(pr.name), height: Number(pr.h) || null, levels: lv > 0 ? lv : null, building: "yes", ...pointInBuilding("planned", ph as never, { lng: e.lngLat.lng, lat: e.lngLat.lat }) });
         }
       }
       setExtraSelected(null);
       const pt = e.point;
-      const at = { lng: e.lngLat.lng, lat: e.lngLat.lat };
+      const tapped = { lng: e.lngLat.lng, lat: e.lngLat.lat };
       const q = (layer: string) => (map.getLayer(layer) ? map.queryRenderedFeatures(pt, { layers: [layer] }).slice(0, 3) : []);
       const hits = q(L_3D);
       const extraHits = q(L_EXTRA);
@@ -797,6 +818,8 @@ export function MapView(p: Props) {
         ...extraHits.map((f) => ({ kind: "extra" as const, f })),
         ...natHits.map((f) => ({ kind: "national" as const, f })),
       ]);
+      // 所在地・Googleマップのリンクには、押した点の地面の位置ではなく、選んだ建物の中の点を使う（斜めから見ているので、高い建物ほど奥の別の建物にずれる。2026-12-22）
+      const at = front ? pointInBuilding(front.kind, front.f, tapped) : tapped;
       if (front?.kind === "local") {
         const near = map.queryRenderedFeatures(
           [
@@ -821,12 +844,24 @@ export function MapView(p: Props) {
     });
     map.on("moveend", () => {
       const c = map.getCenter();
-      latest.current.onMoveEnd?.({ lng: c.lng, lat: c.lat });
+      const b = map.getBounds();
+      latest.current.onMoveEnd?.({ lng: c.lng, lat: c.lat }, [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]);
     });
-    map.on("mouseenter", L_3D, () => (map.getCanvas().style.cursor = "pointer"));
-    map.on("mouseenter", L_NATIONAL, () => (map.getCanvas().style.cursor = "help"));
-    map.on("mouseleave", L_NATIONAL, () => (map.getCanvas().style.cursor = ""));
-    map.on("mouseleave", L_3D, () => (map.getCanvas().style.cursor = ""));
+    // カーソルの形。前は建物の層ごとに、マウスが1画素動くたびに下の建物を調べていて重かった。
+    // 動かしている最中は調べず、止まっているときも0.1秒に1回だけにする（2026-12-22）
+    let hoverAt: maplibregl.Point | null = null;
+    let hoverTimer = 0;
+    map.on("mousemove", (e) => {
+      hoverAt = e.point;
+      if (hoverTimer) return;
+      hoverTimer = window.setTimeout(() => {
+        hoverTimer = 0;
+        if (mapRef.current !== map || !hoverAt || map.isMoving()) return;
+        const layers = [L_3D, L_NATIONAL].filter((l) => map.getLayer(l));
+        const top = layers.length ? map.queryRenderedFeatures(hoverAt, { layers }) : [];
+        map.getCanvas().style.cursor = !top.length ? "" : top.some((f) => f.layer.id === L_3D) ? "pointer" : "help";
+      }, 100);
+    });
 
     return () => {
       readyRef.current = false;

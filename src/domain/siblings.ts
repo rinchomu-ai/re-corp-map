@@ -19,6 +19,13 @@ const WING =
 /** 棟の違いを外した名前（比べるため。空白・記号・全角半角もそろえる） */
 export function baseBuildingName(name: string | null | undefined): string {
   if (!name) return "";
+  let v = baseNameMemo.get(name);
+  if (v === undefined) baseNameMemo.set(name, (v = baseBuildingNameOf(name)));
+  return v;
+}
+/** 全国の索引を作り直すたびに計算し直さないよう覚えておく（2026-12-22） */
+const baseNameMemo = new Map<string, string>();
+function baseBuildingNameOf(name: string): string {
   let s = name.normalize("NFKC").trim();
   for (let k = 0; k < 2; k++) {
     const t = s.replace(WING, "").trim();
@@ -44,8 +51,19 @@ export interface SiblingSource {
 
 /** 名前ごとの索引（棟の違いを外した名前 → 建物） */
 export function siblingIndex(buildings: Record<string, HintBuilding>): Map<string, SiblingSource[]> {
+  const g = siblingIndexSteps(buildings);
+  for (;;) {
+    const r = g.next();
+    if (r.done) return r.value;
+  }
+}
+/** 途中で区切れるようにしたもの（hints.ts の hintIndexSteps と同じ理由） */
+export function* siblingIndexSteps(buildings: Record<string, HintBuilding>): Generator<void, Map<string, SiblingSource[]>> {
   const m = new Map<string, SiblingSource[]>();
-  for (const [cid, b] of Object.entries(buildings)) {
+  let n = 0;
+  for (const cid in buildings) {
+    const b = buildings[cid];
+    if (++n % 1000 === 0) yield;
     const k = baseBuildingName(b.building_label);
     if (k.length < 3) continue;
     const list = m.get(k);

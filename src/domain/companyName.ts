@@ -73,6 +73,15 @@ export function nameKey(canonical: string): string {
 
 /** 画面に出す名前（法人の種類・支店などを外し、略称を正式名に寄せ、同じ会社・グループは本体の名前に） */
 export function canonicalCompany(name: string): string {
+  let v = canonicalMemo.get(name);
+  if (v === undefined) canonicalMemo.set(name, (v = canonicalOf(name)));
+  return v;
+}
+/** 正規化は正規表現が何本も走って重く、会社データが届くたびに全国分をやり直して画面が約2秒止まっていた。同じ書き方は1回だけ計算する（2026-12-22） */
+const canonicalMemo = new Map<string, string>();
+const baseMemo = new Map<string, string>();
+const keyMemo = new Map<string, string>();
+function canonicalOf(name: string): string {
   const s = baseCanonical(name);
   const k = nameKey(s);
   return MERGE_MAP[k] ?? VARIANT_MAP[k] ?? s;
@@ -80,6 +89,11 @@ export function canonicalCompany(name: string): string {
 
 /** まとめる表を使う前の名前（法人の種類・支店などを外し、略称を正式名に寄せる） */
 export function baseCanonical(name: string): string {
+  let v = baseMemo.get(name);
+  if (v === undefined) baseMemo.set(name, (v = baseCanonicalOf(name)));
+  return v;
+}
+function baseCanonicalOf(name: string): string {
   let s = name
     .normalize("NFKC")
     // ウィキペディア由来の混入：HTMLコメント（<!-- … -->）、画像名（Kagoshima.svg 鹿児島市 → 鹿児島市）
@@ -111,5 +125,7 @@ export function baseCanonical(name: string): string {
 
 /** 同じ会社かどうかを比べるための鍵（書き方違いを同じにする） */
 export function companyKey(name: string): string {
-  return nameKey(canonicalCompany(name));
+  let v = keyMemo.get(name);
+  if (v === undefined) keyMemo.set(name, (v = nameKey(canonicalCompany(name))));
+  return v;
 }

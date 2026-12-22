@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { memo, useMemo, useState } from "react";
 import { isReitName, type MapMode } from "../domain/logic";
 import { type Company } from "../domain/types";
 import { useCompanyLabel, useCompanyNoteIndex } from "./CompanyNotes";
@@ -49,7 +49,7 @@ interface Props {
  *  - ゼネコンを選ぶ   → ゼネコン絞り込み（施工した建物だけ）
  *  - REIT のタブ     → REIT（投資法人）が所有する建物だけを強調。REIT 名を選ぶとその REIT の建物だけ
  */
-export function FilterBar({
+export const FilterBar = memo(function FilterBar({
   companies,
   companyCounts,
   gcCompanies,
@@ -67,7 +67,7 @@ export function FilterBar({
   // 丸印の色：地図と同じ会社の色（REIT はスポンサーの色。2026-12-03）
   const noteIdx = useCompanyNoteIndex();
   const reitGroup = (name: string) => noteIdx?.get(normalizeCompany(name))?.group;
-  const reitIds = new Set(companies.filter((c) => isReitName(c.name)).map((c) => c.company_id));
+  const reitIds = useMemo(() => new Set(companies.filter((c) => isReitName(c.name)).map((c) => c.company_id)), [companies]);
   const tab: Tab =
     mode.kind === "gc"
       ? "gc"
@@ -81,6 +81,9 @@ export function FilterBar({
               : "estate"
           : tabState;
 
+  // 会社は全国で約7万社。画面が変わるたび（建物を押す・地図を動かす）に数え直すと止まるので、会社のデータが変わったときだけ計算する（2026-12-22）
+  const { estate, allCompanies, reits, gcs } = useMemo(() => {
+  const companyIds = new Set(companies.map((c) => c.company_id));
   const isGc = (c: ChipCompany) => gcCompanyIds?.has(c.company_id) ?? false;
   // 大きい会社（売上高の大きい順）から左に。売上高が不明な会社は後ろに回し、その中では建物数順
   // 不動産会社タブでは、不動産業の会社を先に並べる（確認済みの企業は常に先頭）
@@ -115,7 +118,7 @@ export function FilterBar({
     .filter((c) => !isGc(c) && !reitIds.has(c.company_id) && !PUBLIC_BODY.test(c.name) && estateOk(c))
     .sort(sortBy(companyCounts, true));
   // すべて：不動産会社・REIT・ゼネコンに分けず、関係建物のある会社を全部（自治体などの公共の機関も含む）
-  const allCompanies = [...companies, ...gcCompanies.filter((g) => !companies.some((c) => c.company_id === g.company_id))]
+  const allCompanies = [...companies, ...gcCompanies.filter((g) => !companyIds.has(g.company_id))]
     .filter((c) => enough(c, companyCounts))
     .sort(sortBy(companyCounts));
   // REIT は所有している棟数の多い順
@@ -123,6 +126,8 @@ export function FilterBar({
     .filter((c) => reitIds.has(c.company_id) && (companyCounts.get(c.company_id) ?? 0) >= 1)
     .sort((a, b) => (companyCounts.get(b.company_id) ?? 0) - (companyCounts.get(a.company_id) ?? 0));
   const gcs = gcCompanies.filter((c) => enough(c, gcCounts)).sort(sortBy(gcCounts));
+  return { estate, allCompanies, reits, gcs };
+  }, [companies, companyCounts, gcCompanies, gcCounts, gcCompanyIds, companyRoleBuildings, reitIds]);
   const list = (tab === "all" ? allCompanies : tab === "estate" ? estate : tab === "reit" ? reits : gcs).slice(0, tab === "reit" ? 80 : MAX_CHIPS);
   const counts = tab === "gc" ? gcCounts : companyCounts;
 
@@ -306,4 +311,4 @@ export function FilterBar({
       )}
     </div>
   );
-}
+});

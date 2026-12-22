@@ -5,19 +5,19 @@
  * - 「参考情報（未検証）も表示」がオンのときだけ、企業フィルター・ゼネコン絞り込み・会社名ピン・カードの欄に使う
  *   （確認済みの赤とは別のオレンジで表示。運営会社の色分けには使わない）
  */
-import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
+import { createContext, startTransition, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { applyOverrides, mergeOverridesIntoHints, useBuildingOverride, useOverrideMap } from "../data/overrides";
 import { canonicalCompany, companyKey } from "../domain/companyName";
 import { isSuspectName } from "../domain/companyClean";
 import { formatPeriod, isEnded } from "../domain/period";
-import { facilityItems, isSiblingItem, siblingIndex, siblingItems, type SiblingSource } from "../domain/siblings";
+import { facilityItems, isSiblingItem, siblingIndexSteps, siblingItems, type SiblingSource } from "../domain/siblings";
 import { facilityDisplayName, useFacility } from "../data/facilities";
-import { buildHintIndex, expandHintsIndex, isEstimatedItem, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile } from "../domain/hints";
+import { expandHintsIndex, hintIndexSteps, isEstimatedItem, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile } from "../domain/hints";
 import { supabase } from "../auth/auth";
 
 import { loadHintShards } from "../data/hintShards";
 import { setParentCompanies } from "../domain/companyColors";
-import { readSavedView } from "../map/viewControls";
+import { readSavedView } from "../map/savedView";
 import { useCompanyLabel } from "./CompanyNotes";
 import { ReitProfileSection } from "./ReitProfile";
 import { findSponsor, isPublishableSponsor, leadShareholders, reitNames, sortedShareholders, totalPct, type ReitSponsor, type ReitSponsorsFile } from "../domain/reitSponsors";
@@ -29,7 +29,7 @@ const DetailCtx = createContext<{ details: Map<string, HintBuilding | null>; loa
 
 /** 参考情報の索引（起動時に読む軽いファイル）の URL */
 export const HINTS_INDEX_URL = `${import.meta.env.BASE_URL}data/hints/index.json`;
-const IndexCtx = createContext<HintIndex>(buildHintIndex(null));
+const IndexCtx = createContext<HintIndex>({ byCid: new Map(), companies: new Map() });
 /** 同じ名前の別の棟から会社を分け合うための索引と、参考情報のない建物の名前・位置（カードを開いたときに登録） */
 interface SiblingState {
   index: Map<string, SiblingSource[]>;
@@ -40,6 +40,30 @@ const SiblingCtx = createContext<SiblingState>({ index: new Map(), named: new Ma
 
 export function useHintIndex() {
   return useContext(IndexCtx);
+}
+
+const EMPTY_INDEX: HintIndex = { byCid: new Map(), companies: new Map() };
+const EMPTY_SIBLINGS = new Map<string, SiblingSource[]>();
+/** 重い計算を約8ミリ秒ずつに分けて行い、できたら差し替える（それまでは前の結果を出す）。テストでは一度に計算する */
+function useSliced<T>(start: () => Generator<void, T>, deps: unknown[], initial: T): T {
+  const [value, setValue] = useState(initial);
+  useEffect(() => {
+    const g = start();
+    let live = true;
+    const run = () => {
+      const t = performance.now();
+      while (live) {
+        const r = g.next();
+        if (r.done) return startTransition(() => setValue(() => r.value));
+        if (import.meta.env.MODE !== "test" && performance.now() - t > 8) return void setTimeout(run, 0);
+      }
+    };
+    run();
+    return () => {
+      live = false;
+    };
+  }, deps); // eslint-disable-line react-hooks/exhaustive-deps
+  return value;
 }
 
 export function HintsProvider({ children }: { children: React.ReactNode }) {
@@ -107,9 +131,10 @@ export function HintsProvider({ children }: { children: React.ReactNode }) {
   }, []);
   // 会社の一覧・絞り込み・検索には、反映した修正の会社も重ねる（指摘で入れた新しい会社も会社数に入る。2026-12-03）
   const overrideMap = useOverrideMap();
-  const index = useMemo(() => buildHintIndex(mergeOverridesIntoHints(data, overrideMap)), [data, overrideMap]);
+  const merged = useMemo(() => mergeOverridesIntoHints(data, overrideMap), [data, overrideMap]);
+  const index = useSliced(() => hintIndexSteps(merged), [merged], EMPTY_INDEX);
   const detailValue = useMemo(() => ({ details, load }), [details, load]);
-  const sibIndex = useMemo(() => (data ? siblingIndex(data.buildings) : new Map<string, SiblingSource[]>()), [data]);
+  const sibIndex = useSliced(() => siblingIndexSteps(data?.buildings ?? {}), [data], EMPTY_SIBLINGS);
   const [named, setNamed] = useState<SiblingState["named"]>(new Map());
   const register = useCallback(
     (cid: string, name: string, lng: number, lat: number) =>

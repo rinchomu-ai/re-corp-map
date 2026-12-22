@@ -62,6 +62,14 @@ export interface HintIndex {
 }
 
 export function buildHintIndex(file: HintsFile | null): HintIndex {
+  const g = hintIndexSteps(file);
+  for (;;) {
+    const r = g.next();
+    if (r.done) return r.value;
+  }
+}
+/** 索引を作る処理を途中で区切れるようにしたもの（全国で約21万棟あり、一度に作ると1秒ほど画面が止まるため。2026-12-22） */
+export function* hintIndexSteps(file: HintsFile | null): Generator<void, HintIndex> {
   const byCid = new Map<string, HintBuilding>();
   const companies = new Map<string, HintCompany>();
   if (!file) return { byCid, companies };
@@ -70,7 +78,10 @@ export function buildHintIndex(file: HintsFile | null): HintIndex {
   const repByKey = new Map<string, { wd: string; name: string }>();
   // 会社名の正規化は重い（正規表現が何本も走る）ので、同じ書き方は1回だけ計算する。約35万件の関係で約82,000通り（2026-12-08）
   const keyOf = new Map<string, string>();
-  for (const [cid, b] of Object.entries(file.buildings)) {
+  let n = 0;
+  for (const cid in file.buildings) {
+    const b = file.buildings[cid];
+    if (++n % 500 === 0) yield;
     byCid.set(cid, b);
     for (const i of b.items) {
       i.company = roleAliasCompany(i.company, i.role); // 施工の「鹿島」→ 鹿島建設 など（役割を見て寄せる）
@@ -293,25 +304,34 @@ export function shardHintsIndex(ix: HintsIndexFile): { dict: HintsDictFile; shar
 const NO_STR: string[] = Object.freeze([]) as unknown as string[];
 export function expandHintsIndex(ix: HintsIndexFile): HintsFile {
   const buildings: Record<string, HintBuilding> = {};
-  for (const [cid, [label, wd, lng, lat, items]] of Object.entries(ix.buildings))
-    buildings[cid] = {
-      building_label: label,
-      wikidata_item: wd,
-      lng,
-      lat,
-      items: items.map(([c, r, to, s, est], n) => ({
-        key: `${r}|${c}|${n}`, // 画面の並びの識別にしか使わない。長い文字列（約35万件分）を作るとメモリが増えるため、番号だけにする
-        role: ix.roles[r][0],
-        role_label: ix.roles[r][1],
-        company: ix.companies[c][1],
-        company_wikidata: ix.companies[c][0],
-        valid_from: null,
-        valid_to: to || null,
-        reference_urls: NO_STR,
-        flags: NO_STR,
-        source: ix.sources[s] as HintItem["source"],
-        estimated: est === 1,
-      })),
-    };
+  for (const cid in ix.buildings) buildings[cid] = expandHintBuilding(ix, ix.buildings[cid]);
   return { generated_at: ix.generated_at, company_revenue_million_jpy: ix.company_revenue_million_jpy, company_real_estate: ix.company_real_estate, buildings };
+}
+/** 1棟分を広げる。同じ元データなら前に広げたものを返す（データが届くたびに全国分を作り直すと画面が止まるため。2026-12-22） */
+const expanded = new WeakMap<HintIndexBuilding, HintBuilding>();
+export function expandHintBuilding(ix: Omit<HintsIndexFile, "buildings">, t: HintIndexBuilding): HintBuilding {
+  const done = expanded.get(t);
+  if (done) return done;
+  const [label, wd, lng, lat, items] = t;
+  const b: HintBuilding = {
+    building_label: label,
+    wikidata_item: wd,
+    lng,
+    lat,
+    items: items.map(([c, r, to, s, est], n) => ({
+      key: `${r}|${c}|${n}`, // 画面の並びの識別にしか使わない。長い文字列（約35万件分）を作るとメモリが増えるため、番号だけにする
+      role: ix.roles[r][0],
+      role_label: ix.roles[r][1],
+      company: ix.companies[c][1],
+      company_wikidata: ix.companies[c][0],
+      valid_from: null,
+      valid_to: to || null,
+      reference_urls: NO_STR,
+      flags: NO_STR,
+      source: ix.sources[s] as HintItem["source"],
+      estimated: est === 1,
+    })),
+  };
+  expanded.set(t, b);
+  return b;
 }

@@ -10,6 +10,9 @@ import type { CandidateLite } from "./domain/search";
 import { isTappableCandidate } from "./domain/candidateRules";
 import { isLastingRole, type PublicBundle } from "./domain/types";
 import { INITIAL_VIEW } from "./domain/area";
+import { covers, growBox, inBox, limitView, type Box } from "./map/nearBox";
+import { readSavedView } from "./map/savedView";
+import { whenMapIdle } from "./map/calm";
 import type { FlyRequest, NationalBuilding } from "./map/MapView";
 import { NationalCard, NationalDetailPage } from "./components/National";
 import { HINTS_INDEX_URL, useHintIndex } from "./components/Hints";
@@ -80,6 +83,22 @@ export default function App() {
   const [national, setNational] = useState<NationalBuilding | null>(null);
   /** 地図の中心（建物一覧を近い順に並べるため。移動が止まったときだけ更新） */
   const [mapCenter, setMapCenter] = useState<{ lng: number; lat: number }>({ lng: INITIAL_VIEW.center[0], lat: INITIAL_VIEW.center[1] });
+  const centerRef = useRef(mapCenter);
+  /** 会社の色・会社名を地図に付ける範囲（見えている所の周り）。全国の約21万棟に付けると、タイルが届くたびに全部を調べ直して動きがカクつくため（2026-12-22） */
+  const [nearBox, setNearBox] = useState<Box>(() => {
+    const [lng, lat] = readSavedView()?.center ?? INITIAL_VIEW.center;
+    return growBox([lng - 0.03, lat - 0.03, lng + 0.03, lat + 0.03]);
+  });
+  const listModeRef = useRef(false);
+  listModeRef.current = isListMode(mapMode);
+  const onMoveEnd = useCallback((c: { lng: number; lat: number }, view: Box) => {
+    centerRef.current = c;
+    if (listModeRef.current) setMapCenter(c); // 建物一覧を近い順に並べるときだけ、画面全体を作り直す
+    const v = limitView(view, c);
+    setNearBox((b) => (covers(b, v) ? b : growBox(v)));
+  }, []);
+  // 一覧を出す絞り込みに変えたら、いまの中心に合わせる
+  useEffect(() => setMapCenter(centerRef.current), [mapMode]);
   // 未検証の参考情報も地図・フィルターに常に使う（切替の帯は 2026-11-20 に廃止。ユーザー決定）
   const showHints = true;
   const hintIndex = useHintIndex();
@@ -184,7 +203,10 @@ export default function App() {
     for (const [id, n] of gcCounts) if (isGeneralContractorCompany(n, other.get(id)?.size ?? 0)) ids.add(id);
     return ids;
   }, [vm, hintsActive, hintIndex, gcCounts]);
-  const tenureMap = useTenureMap(hintsActive);
+  // 区分の表（約3MB）は、最初の地図が出そろってから読む（区分で絞り込んだときはすぐ。2026-12-22）
+  const [settled, setSettled] = useState(false);
+  useEffect(() => void whenMapIdle().then(() => setSettled(true)), []);
+  const tenureMap = useTenureMap(hintsActive && (settled || mapMode.kind === "tenure"));
   const hintMatched = useMemo(() => (hintsActive ? hintMatches(hintIndex, mapMode, today, tenureMap) : null), [hintsActive, hintIndex, mapMode, today, tenureMap]);
   const listRowsBase = useMemo(() => {
     if (!vm || !isListMode(mapMode)) return null;
@@ -206,7 +228,7 @@ export default function App() {
   const seenSet = useMemo(() => new Set(quota.seenKeys), [quota.seenKeys]);
   const seenCid = useCallback((cid: string) => seenSet.has(`osm:${cid}`) || seenSet.has(cid), [seenSet]);
   // 選ぶ10件は、絞り込んだときに見ていた場所から近い順（地図を動かしても入れ替わらないよう、その時点の中心で固定）
-  const filterCenter = useMemo(() => mapCenter, [mapMode]); // eslint-disable-line react-hooks/exhaustive-deps
+  const filterCenter = useMemo(() => centerRef.current, [mapMode]); // eslint-disable-line react-hooks/exhaustive-deps
   const hintMatchedShown = useMemo(() => {
     if (!hintMatched || quota.unlimited || hintMatched.size <= FREE_FILTER_LIMIT) return hintMatched;
     const near = listRowsBase ? sortRows(listRowsBase, filterCenter).map((r) => r.cid).filter((c): c is string => !!c && hintMatched.has(c)) : [];
@@ -247,18 +269,24 @@ export default function App() {
     }
     if (mapMode.kind !== "normal") return m;
     for (const [cid, b] of hintIndex.byCid) {
+      if (!inBox(nearBox, b)) continue;
       const c = colorByGc ? buildingGcColor(b) : buildingCompanyColor(b, reitGroup);
       if (c) m.set(cid, c.color);
     }
     return m;
-  }, [hintsActive, hintIndex, mapMode, colorByGc, reitGroup, hintMatchedShown, chipCompanies, gcCompanies]);
+  }, [hintsActive, hintIndex, mapMode, colorByGc, reitGroup, hintMatchedShown, chipCompanies, gcCompanies, nearBox]);
   // 企業情報（参考情報）がある建物。通常表示のときだけ「情報あり」の色で塗る
-  const infoCids = useMemo(() => (hintsActive && mapMode.kind === "normal" ? new Set(hintIndex.byCid.keys()) : null), [hintsActive, hintIndex, mapMode.kind]);
+  const infoCids = useMemo(() => {
+    if (!hintsActive || mapMode.kind !== "normal") return null;
+    const s = new Set<string>();
+    for (const [cid, b] of hintIndex.byCid) if (inBox(nearBox, b)) s.add(cid);
+    return s;
+  }, [hintsActive, hintIndex, mapMode.kind, nearBox]);
   const hintPins = useMemo(() => {
     const features: unknown[] = [];
     if (hintsActive)
       for (const [cid, b] of hintIndex.byCid) {
-        if (b.lng === null || b.lat === null) continue;
+        if (b.lng === null || b.lat === null || !inBox(nearBox, b)) continue;
         if (hintMatchedShown && !hintMatchedShown.has(cid)) continue;
         const l = pinLabel(b);
         if (!l) continue;
@@ -271,7 +299,7 @@ export default function App() {
         });
       }
     return { type: "FeatureCollection" as const, features };
-  }, [hintsActive, hintIndex, hintMatched, hintMatchedShown]);
+  }, [hintsActive, hintIndex, hintMatched, hintMatchedShown, nearBox]);
   // 地図上で会社名を出す建物（有料は全部 = null。無料は今月もう開いた建物だけ。ほかは建物名）
   const pinCompanyCids = useMemo(
     () => (quota.unlimited ? null : quota.seenKeys.map((k) => k.replace(/^osm:/, ""))),
@@ -501,7 +529,7 @@ export default function App() {
           hintPins={hintPins}
           pinCompanyCids={pinCompanyCids}
           onHintPinClick={openHintBuilding}
-          onMoveEnd={setMapCenter}
+          onMoveEnd={onMoveEnd}
           onNationalSelect={(b) => {
             setSelected(null);
             setNotice(null);
