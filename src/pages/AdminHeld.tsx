@@ -83,7 +83,7 @@ function HeldCard({ h, onDone }: { h: HeldRow; onDone: (c: Check) => void }) {
     <article className="admin__report">
       <p>
         <strong>{h.name || h.cid}</strong>{" "}
-        <a href={href.national(h.cid)} target="_blank" rel="noreferrer">
+        <a href={href.sel(h.cid, h.lng, h.lat)} target="_blank" rel="noreferrer">
           地図で見る
         </a>{" "}
         <span className="muted small">{h.kinds.join("・")}</span>

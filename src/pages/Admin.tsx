@@ -5,6 +5,7 @@
 import { Fragment, useEffect, useRef, useState } from "react";
 import { supabase, useAuth } from "../auth/auth";
 import { href } from "../router";
+import { BuildingKeyLink } from "../components/BuildingKeyLink";
 import { monthKey } from "../plan/quota";
 import { countNewReports, ReportsPanel } from "./AdminReports";
 import { PoiOnlyPanel, usePoiOnlyCount } from "./AdminPoiOnly";
@@ -106,7 +107,7 @@ const date = (s: string | null | undefined) => (s ? new Date(s).toLocaleDateStri
 /** 建物の記録のキーから地図のページへのリンク（OSM の建物だけ） */
 const buildingHref = (key: string) => {
   const m = key.replace(/^osm:/, "").match(/^(way|relation)\/(\d+)$/);
-  return m ? href.national(`${m[1]}/${m[2]}`) : null;
+  return m ? href.sel(`${m[1]}/${m[2]}`) : null;
 };
 
 function StatCells({ r }: { r: Row }) {
@@ -363,7 +364,9 @@ function MemberPanel({ id, onClose, onChanged }: { id: string; onClose: () => vo
                     return (
                       <tr key={`${v.month}-${v.building_key}`}>
                         <td>{new Date(v.viewed_at).toLocaleString("ja-JP")}</td>
-                        <td>{link ? <a href={link}>{v.building_key}</a> : v.building_key}</td>
+                        <td>
+                          <BuildingKeyLink buildingKey={v.building_key} link={link} />
+                        </td>
                       </tr>
                     );
                   })}

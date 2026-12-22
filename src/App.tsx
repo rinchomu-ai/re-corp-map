@@ -41,6 +41,7 @@ import { NotTargetInfo } from "./components/NotTargetInfo";
 import { LegalPage } from "./pages/Legal";
 import { AboutPage, BuildingDetailPage, CandidateDetailPage, CompanyDetailPage } from "./pages/Pages";
 import { href, useRoute } from "./router";
+import { useBuildingPlace } from "./data/buildingPlace";
 import { useViewModel } from "./viewModel";
 import { AddressText } from "./components/Address";
 import { ColorKey } from "./components/ColorKey";
@@ -84,6 +85,8 @@ export default function App() {
   /** 地図の中心（建物一覧を近い順に並べるため。移動が止まったときだけ更新） */
   const [mapCenter, setMapCenter] = useState<{ lng: number; lat: number }>({ lng: INITIAL_VIEW.center[0], lat: INITIAL_VIEW.center[1] });
   const centerRef = useRef(mapCenter);
+  /** リンクや「← 地図」で開いた建物を指す目印（その建物を選んでいる間だけ出す。2026-12-22） */
+  const [spot, setSpot] = useState<{ cid: string; lng: number; lat: number } | null>(null);
   /** 会社の色・会社名を地図に付ける範囲（見えている所の周り）。全国の約21万棟に付けると、タイルが届くたびに全部を調べ直して動きがカクつくため（2026-12-22） */
   const [nearBox, setNearBox] = useState<Box>(() => {
     const [lng, lat] = readSavedView()?.center ?? INITIAL_VIEW.center;
@@ -339,16 +342,17 @@ export default function App() {
   }, [candidateLites, hintsActive, hintIndex]);
 
   const openHintBuilding = useCallback(
-    (cid: string, lng: number, lat: number) => {
+    (cid: string, lng: number, lat: number, link?: { name: string | null }) => {
       const fid = vm?.candidates.features.find((f) => f.properties.candidate_id === `osm:${cid}`)?.properties.fid;
-      setFly({ lng, lat, zoom: 17, key: Date.now() });
+      setFly({ lng, lat, zoom: link ? 16 : 17, key: Date.now(), link: !!link });
+      if (link) setSpot({ cid, lng, lat });
       setNotice(null);
       if (fid !== undefined) {
         setNational(null);
         setSelected({ fid, nearby: [] });
       } else {
         setSelected(null);
-        setNational({ cid, name: hintIndex.byCid.get(cid)?.building_label ?? null, height: null, levels: null, building: null, lng, lat });
+        setNational({ cid, name: hintIndex.byCid.get(cid)?.building_label ?? link?.name ?? null, height: null, levels: null, building: null, lng, lat });
       }
     },
     [vm, hintIndex],
@@ -393,7 +397,10 @@ export default function App() {
   // 地図で建物を選んだら、アドレスバーを #/sel/<建物ID> にする（#/osm/ は詳細ページ用なので別にする。開き直したら地図でその建物を選ぶ）（そのまま共有できる）。画面は切り替えず、履歴も増やさない
   const selectedCidForUrl = selected ? vm?.featureByFid.get(selected.fid)?.properties.candidate_id.replace(/^osm:/, "") ?? null : national?.cid ?? (notice !== null ? noticeSize?.cid?.replace(/^osm:/, "") ?? null : null);
   const initialSel = route.page === "map" ? (route.sel ?? null) : null;
+  const initialAt = route.page === "map" ? route.at : undefined;
   const selDone = useRef<string | null>(null);
+  const selTried = useRef(false);
+  const selPlace = useBuildingPlace(initialSel);
   useEffect(() => {
     if (route.page !== "map") return;
     const want = selectedCidForUrl && /^(way|relation)\/\d+$/.test(selectedCidForUrl) ? `#/sel/${selectedCidForUrl}` : null;
@@ -405,29 +412,64 @@ export default function App() {
   }, [route.page, selectedCidForUrl, initialSel]);
   // #/sel/<建物ID> を開いたとき（共有リンク・読み込み直し）、地図でその建物を選んだ状態にする。位置が分からない建物は選べない
   useEffect(() => {
-    if (!initialSel || selDone.current === initialSel || !vm) return;
+    if (!initialSel) {
+      selDone.current = null; // 詳細ページなどから同じ建物に戻ったときも、もう一度場所を示す
+      return;
+    }
+    if (selDone.current === initialSel || !vm) return;
+    // もう選んである建物（地図 → 詳細 → 「← 地図」）は、目印を立てる。見えていれば地図は動かさない
+    const now = selected ? vm.featureByFid.get(selected.fid) : undefined;
+    const nowAt: [number, number] | null =
+      now?.properties.candidate_id === `osm:${initialSel}` ? centroidOfFeature(now) : national?.cid === initialSel ? [national.lng, national.lat] : null;
+    if (nowAt) {
+      selDone.current = initialSel;
+      const [lng, lat] = nowAt;
+      setSpot({ cid: initialSel, lng, lat });
+      setFly({ lng, lat, zoom: 16, key: Date.now(), link: true });
+      return;
+    }
     const f = vm.candidates.features.find((x) => x.properties.candidate_id === `osm:${initialSel}`);
     const h = hintIndex.byCid.get(initialSel);
     let at: [number, number] | null = null;
     if (f) at = centroidOfFeature(f);
     else if (h && h.lng !== null && h.lat !== null) at = [h.lng, h.lat];
-    if (!at) return;
+    else if (initialAt) at = initialAt;
+    else if (selPlace) at = [selPlace.lng, selPlace.lat];
+    if (!at) {
+      // 位置がどこにも無い建物。黙って別の場所を出さず、示せないと伝える（あとで会社データに出てきたら、そのとき示す）
+      if (selPlace === null) {
+        setSelected(null);
+        setNational(null);
+        setNoticeAt(null);
+        setNoticeSize(null);
+        setNotice("この建物は場所のデータがまだないため、地図で示せません。");
+      }
+      return;
+    }
     selDone.current = initialSel;
     // 前回これを開いてページが落ちた（Safari の「問題が繰り返し起きました」）なら、同じ建物をまた選ばない。落ちて開き直すたびに繰り返さないため
     try {
       const k = "rcm-sel-try";
-      if (sessionStorage.getItem(k) === initialSel) {
+      const first = !selTried.current; // 開き直した直後の1回だけ確かめる（同じページの中で「← 地図」から戻ったときは止めない）
+      selTried.current = true;
+      if (first && sessionStorage.getItem(k) === initialSel) {
         sessionStorage.removeItem(k);
         history.replaceState(null, "", location.pathname + location.search);
         return;
       }
       sessionStorage.setItem(k, initialSel);
       window.setTimeout(() => sessionStorage.removeItem(k), 20000);
+      window.addEventListener("pagehide", () => sessionStorage.removeItem(k), { once: true }); // 普通の再読み込みなら印を消す（落ちたときは、この合図が来ないので残る）
     } catch {
       /* 使えないブラウザは気にしない */
     }
-    openHintBuilding(initialSel, at[0], at[1]);
-  }, [initialSel, vm, hintIndex, openHintBuilding]);
+    openHintBuilding(initialSel, at[0], at[1], { name: selPlace?.name ?? null });
+  }, [initialSel, initialAt, selPlace, vm, hintIndex, openHintBuilding, selected, national]);
+  // 名前があとから分かったら、開いているカードに入れる（会社データが届く前は「名称未登録」と出ていた）
+  useEffect(() => {
+    const name = selPlace?.name;
+    if (name) setNational((n) => (n && n.cid === initialSel && !n.name ? { ...n, name } : n));
+  }, [selPlace, initialSel, national]);
   const pickListRow = useCallback(
     (r: MatchRow) => {
       setNotice(null);
@@ -516,6 +558,7 @@ export default function App() {
           pins={vm.pins}
           hidePoiLabels={isDemo}
           fly={fly}
+          spot={spot && spot.cid === selectedCidForUrl ? spot : null}
           locateReq={locateReq}
           extraAttribution={`建物形状: © OpenStreetMap contributors (ODbL) | ${PLATEAU_ATTRIBUTION}`}
           onSelect={selectFid}

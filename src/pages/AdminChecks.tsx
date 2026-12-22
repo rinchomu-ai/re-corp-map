@@ -133,7 +133,7 @@ function CandidateCard({ c, onDone }: { c: Candidate; onDone: (ch: Check) => voi
   return (
     <article className="admin__report">
       <div className="admin__member-head">
-        <h3 style={{ margin: 0 }}>{m ? <a href={href.national(`${m[1]}/${m[2]}`)}>{c.building || c.cid}</a> : c.building || c.cid}</h3>
+        <h3 style={{ margin: 0 }}>{m ? <a href={href.sel(`${m[1]}/${m[2]}`)}>{c.building || c.cid}</a> : c.building || c.cid}</h3>
         <span className="badge badge--status">
           {SOURCE_LABEL[c.source ?? ""] ?? c.source ?? "不明"}
           {c.estimated ? "・推定" : ""}

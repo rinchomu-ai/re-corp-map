@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { supabase } from "../auth/auth";
 import { peekVisitorId } from "../plan/quota";
 import { href } from "../router";
+import { BuildingKeyLink } from "../components/BuildingKeyLink";
 
 interface RecentView {
   viewed_at: string;
@@ -136,7 +137,9 @@ export function GuestVisitorsPanel() {
                   return (
                     <tr key={`${v.viewed_at}-${v.building_key}-${i}`}>
                       <td>{jstDateTime(v.viewed_at)}</td>
-                      <td>{link ? <a href={link}>{v.building_key}</a> : v.building_key}</td>
+                      <td>
+                        <BuildingKeyLink buildingKey={v.building_key} link={link} />
+                      </td>
                       <td>
                         <code>{v.device}…</code>
                       </td>

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 export type Route =
-  | { page: "map"; sel?: string }
+  | { page: "map"; sel?: string; at?: [number, number] }
   | { page: "building"; id: string }
   | { page: "candidate"; fid: number }
   | { page: "company"; id: string }
@@ -17,10 +17,14 @@ export type Route =
 
 export function parseHash(hash: string): Route {
   const h = hash.replace(/^#\/?/, "");
-  const [kind, raw, rest] = h.split("/");
+  const [kind, raw, rest, pos] = h.split("/");
   if (kind === "osm" && (raw === "way" || raw === "relation") && rest && /^\d+$/.test(rest))
     return { page: "national", cid: `${raw}/${rest}` };
-  if (kind === "sel" && (raw === "way" || raw === "relation") && rest && /^\d+$/.test(rest)) return { page: "map", sel: `${raw}/${rest}` };
+  if (kind === "sel" && (raw === "way" || raw === "relation") && rest && /^\d+$/.test(rest)) {
+    const at = /^(\d+(?:\.\d+)?),(\d+(?:\.\d+)?)$/.exec(pos ?? "");
+    const ok = at && +at[1] >= 120 && +at[1] <= 155 && +at[2] >= 20 && +at[2] <= 46; // 日本の範囲だけ
+    return { page: "map", sel: `${raw}/${rest}`, ...(ok ? { at: [+at[1], +at[2]] as [number, number] } : {}) };
+  }
   const id = raw ? decodeURIComponent(raw) : "";
   if (kind === "building" && id) return { page: "building", id };
   if (kind === "candidate" && id && Number.isFinite(Number(id))) return { page: "candidate", fid: Number(id) };
@@ -38,8 +42,12 @@ export function parseHash(hash: string): Route {
 
 export const href = {
   map: () => "#/",
-  /** 地図でその建物を選んだ状態（共有用。cid は "way/123" など） */
-  sel: (cid: string) => `#/sel/${cid}`,
+  /** 地図でその建物を選んだ状態（共有用。cid は "way/123" など）。位置が分かるときは付けると、会社の情報がない建物でも場所を示せる */
+  sel: (cid: string, lng?: number | null, lat?: number | null) =>
+    `#/sel/${cid.replace(/^osm:/, "")}${lng != null && lat != null ? `/${lng.toFixed(6)},${lat.toFixed(6)}` : ""}`,
+  /** 詳細ページの「← 地図」。その建物を選んだ地図に戻す（OSM の建物でなければ、ただの地図） */
+  back: (cid: string | null | undefined, lng?: number | null, lat?: number | null) =>
+    cid && /^(osm:)?(way|relation)\/\d+$/.test(cid) ? href.sel(cid, lng, lat) : href.map(),
   building: (id: string) => `#/building/${encodeURIComponent(id)}`,
   candidate: (fid: number) => `#/candidate/${fid}`,
   company: (id: string) => `#/company/${encodeURIComponent(id)}`,

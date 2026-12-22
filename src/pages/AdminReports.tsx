@@ -59,7 +59,7 @@ async function api(path: string, init: RequestInit = {}) {
 
 const buildingLink = (id: string) => {
   const m = id.replace(/^osm:/, "").match(/^(way|relation)\/(\d+)$/);
-  return m ? href.national(`${m[1]}/${m[2]}`) : null;
+  return m ? href.sel(`${m[1]}/${m[2]}`) : null;
 };
 
 function ReportCard({ r, onDone }: { r: Report; onDone: () => void }) {

@@ -1,0 +1,36 @@
+/**
+ * 公開する dist に、建物ID → 名前・位置 の小さなファイル（dist/data/places/<番号>.json）を作る（2026-12-22）
+ * 元は public/data/hd（会社の情報がある建物の詳細）。名前と位置は、もともと公開している索引（data/hints/ix）と同じ内容だけを入れる
+ */
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { PLACE_BUCKETS, placeBucket, type PlaceRow } from "../../src/data/buildingPlace";
+
+const src = "public/data/hd";
+const out = "dist/data/places";
+const buckets: Record<string, PlaceRow>[] = Array.from({ length: PLACE_BUCKETS }, () => ({}));
+// 元の詳細に位置がない建物は、地図の形から取った位置（scripts/hints/fill-places.ts）を使う
+const extra = JSON.parse(readFileSync("data/curated/building-places.json", "utf8")) as Record<string, [number, number]>;
+let n = 0;
+let missing = 0;
+for (const f of readdirSync(src)) {
+  if (!f.endsWith(".json")) continue;
+  const m = JSON.parse(readFileSync(`${src}/${f}`, "utf8")) as Record<string, { building_label?: string | null; lng?: number | null; lat?: number | null }>;
+  for (const [cid, b] of Object.entries(m)) {
+    const at = typeof b.lng === "number" && typeof b.lat === "number" ? [b.lng, b.lat] : extra[cid];
+    if (!at) {
+      missing++;
+      continue;
+    }
+    buckets[placeBucket(cid)][cid] = [b.building_label || null, at[0], at[1]];
+    n++;
+  }
+}
+if (n < 1000) throw new Error(`建物の位置が ${n} 件しかありません（${src} を確かめてください）`);
+mkdirSync(out, { recursive: true });
+let bytes = 0;
+buckets.forEach((b, i) => {
+  const s = JSON.stringify(b);
+  bytes += s.length;
+  writeFileSync(`${out}/${i}.json`, s);
+});
+console.log(`建物の名前と位置: ${n.toLocaleString()}棟を ${PLACE_BUCKETS}個に分けました（平均 ${Math.round(bytes / PLACE_BUCKETS / 1024)}KB）。位置が分からない建物 ${missing.toLocaleString()}棟`);

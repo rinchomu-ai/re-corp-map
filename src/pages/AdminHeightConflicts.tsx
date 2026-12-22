@@ -67,7 +67,7 @@ function Card({ u, onDone }: { u: HeightConflictItem; onDone: (c: Check) => void
     <article className="admin__report">
       <p>
         <strong>{u.name ?? u.cid}</strong>{" "}
-        <a href={href.national(u.cid)} target="_blank" rel="noreferrer">
+        <a href={href.sel(u.cid, u.lng, u.lat)} target="_blank" rel="noreferrer">
           地図で見る
         </a>
         {u.lat != null && u.lng != null && <MapLink lng={u.lng} lat={u.lat} />}

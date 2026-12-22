@@ -10,11 +10,11 @@ import { LegalLinks } from "./Legal";
 import { useLocked } from "../plan/quota";
 import { QuotaLock } from "../plan/QuotaUI";
 
-function Shell({ title, children, isDemo }: { title: string; children: ReactNode; isDemo: boolean }) {
+function Shell({ title, children, isDemo, cid }: { title: string; children: ReactNode; isDemo: boolean; /** この建物の場所に戻す */ cid?: string }) {
   return (
     <div className="page" role="dialog" aria-modal="true" aria-label={title}>
       <header className="page__head">
-        <a className="page__back" href={href.map()} aria-label="地図に戻る">
+        <a className="page__back" href={href.back(cid)} aria-label="地図に戻る">
           ← 地図
         </a>
         <h1 className="page__title">{title}</h1>
@@ -48,7 +48,7 @@ export function BuildingDetailPage({ vm, id, today, isDemo }: { vm: ViewModel; i
   const capital = current.filter((r) => r.role === "investor" || r.role === "owner");
 
   return (
-    <Shell title={b.name} isDemo={isDemo}>
+    <Shell title={b.name} isDemo={isDemo} cid={cid0}>
       <div className="detail__hero">
         <BuildingGlyph />
         <span>外観画像なし（権利・ライセンス確認済みの画像のみ掲載します）</span>
@@ -187,7 +187,7 @@ export function CandidateDetailPage({ vm, fid, today, isDemo }: { vm: ViewModel;
   if (b) return <BuildingDetailPage vm={vm} id={b.building_id} today={today} isDemo={isDemo} />;
   const p = f.properties;
   return (
-    <Shell title={p.name ?? "名称未登録の建物"} isDemo={isDemo}>
+    <Shell title={p.name ?? "名称未登録の建物"} isDemo={isDemo} cid={p.candidate_id}>
       <p className="badge badge--status badge--warn">企業関係未確認（建物候補）</p>
       <p>
         この建物は公開データから自動取得した<strong>建物候補</strong>です。関係企業の調査・レビューが済んでいないため、確認済みの企業情報はまだありません。

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parseHash } from "../src/router";
+import { href, parseHash } from "../src/router";
 
 describe("地図で選んだ建物のURL（#/sel/）", () => {
   it("#/sel/way/数字 は地図のまま、その建物を選ぶ", () => {
@@ -11,5 +11,21 @@ describe("地図で選んだ建物のURL（#/sel/）", () => {
   });
   it("数字でないIDは地図（選択なし）", () => {
     expect(parseHash("#/sel/way/abc")).toEqual({ page: "map" });
+  });
+});
+
+describe("建物の場所を示すリンク", () => {
+  it("位置を付けたリンクは、その位置も読み取る", () => {
+    expect(href.sel("osm:way/12", 129.7171, 33.1801)).toBe("#/sel/way/12/129.717100,33.180100");
+    expect(parseHash("#/sel/way/12/129.717100,33.180100")).toEqual({ page: "map", sel: "way/12", at: [129.7171, 33.1801] });
+  });
+  it("おかしな位置・日本の外の位置は使わない", () => {
+    expect(parseHash("#/sel/way/12/abc")).toEqual({ page: "map", sel: "way/12" });
+    expect(parseHash("#/sel/way/12/0,0")).toEqual({ page: "map", sel: "way/12" });
+  });
+  it("詳細ページの「← 地図」は、その建物を選んだ地図へ。OSM の建物でなければただの地図へ", () => {
+    expect(href.back("way/12")).toBe("#/sel/way/12");
+    expect(href.back("planned/planned-tokyo-torch-tower")).toBe("#/");
+    expect(href.back(undefined)).toBe("#/");
   });
 });

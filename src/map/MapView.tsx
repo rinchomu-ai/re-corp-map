@@ -141,6 +141,8 @@ export interface FlyRequest {
   lng: number;
   lat: number;
   zoom?: number;
+  /** リンクや「← 地図」で開いたとき：途中を見せずにすぐその場所を出す。もう見えていれば動かさない */
+  link?: boolean;
   key: number;
 }
 
@@ -157,6 +159,8 @@ interface Props {
   pins: Pin[];
   hidePoiLabels: boolean;
   fly: FlyRequest | null;
+  /** リンクや「← 地図」で開いた建物を指す目印 */
+  spot?: { lng: number; lat: number } | null;
   /** 画面上の「現在地」ボタンが押された（押した時刻）。地図の現在地ボタンと同じ動き（断られていれば許可を聞き、いいえなら東京駅） */
   locateReq?: number;
   extraAttribution: string;
@@ -1081,7 +1085,7 @@ export function MapView(p: Props) {
     for (const id of appliedNatSel.current) setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id }, { selected: false });
     for (const id of next) setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id }, { selected: true });
     appliedNatSel.current = next;
-  }, [p.selectedNationalCid, selFac]);
+  }, [p.selectedNationalCid, selFac, ready]);
   useEffect(applyPins, [p.pins, p.selectedFid]);
 
   useEffect(() => {
@@ -1094,8 +1098,26 @@ export function MapView(p: Props) {
 
   useEffect(() => {
     if (!p.fly || !mapRef.current) return;
-    mapRef.current.flyTo({ center: [p.fly.lng, p.fly.lat], zoom: p.fly.zoom ?? 17, essential: true }); // 傾き（3D/2D）は今のまま
+    const to = { center: [p.fly.lng, p.fly.lat] as [number, number], zoom: p.fly.zoom ?? 17 }; // 傾き（3D/2D）は今のまま
+    const map = mapRef.current;
+    if (!p.fly.link) return void map.flyTo({ ...to, essential: true });
+    // スマホでは下のカード（画面の58%まで）と上のボタンの間に目印が来るように、少し上に出す
+    const { clientWidth: w, clientHeight: h } = map.getContainer();
+    const narrow = w < 900;
+    const at = map.project(to.center);
+    const seen = map.getZoom() >= 15 && at.x > (narrow ? 30 : 480) && at.x < w - 40 && at.y > h * (narrow ? 0.3 : 0.1) && at.y < h * (narrow ? 0.41 : 0.9);
+    if (!seen) map.easeTo({ ...to, offset: narrow ? [0, -0.13 * h] : [0, 0], duration: 0 });
   }, [p.fly]);
+  const spotLng = p.spot?.lng;
+  const spotLat = p.spot?.lat;
+  useEffect(() => {
+    if (!mapRef.current || spotLng === undefined || spotLat === undefined) return;
+    const el = document.createElement("div");
+    el.className = "spot";
+    el.innerHTML = SPOT_SVG;
+    const m = new maplibregl.Marker({ element: el, anchor: "bottom" }).setLngLat([spotLng, spotLat]).addTo(mapRef.current);
+    return () => void m.remove();
+  }, [spotLng, spotLat]);
   useEffect(() => {
     if (p.locateReq) locateRef.current?.locate();
   }, [p.locateReq]);
@@ -1105,6 +1127,8 @@ export function MapView(p: Props) {
 
 const BUILDING_SVG =
   '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M5 21V4a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v5h3a1 1 0 0 1 1 1v11h-6v-4h-2v4H5Zm3-14v2h2V7H8Zm4 0v2h2V7h-2Zm-4 4v2h2v-2H8Zm4 0v2h2v-2h-2Zm4 1v2h2v-2h-2Zm0 4v2h2v-2h-2Z"/></svg>';
+const SPOT_SVG =
+  '<svg viewBox="0 0 36 48" width="40" height="53" role="img" aria-label="選んだ建物の場所"><path fill="#e11d48" stroke="#fff" stroke-width="2.5" d="M18 2a15 15 0 0 0-15 15c0 11 15 28.5 15 28.5S33 28 33 17A15 15 0 0 0 18 2Z"/><circle cx="18" cy="17" r="6" fill="#fff"/></svg>';
 const CHECK_SVG =
   '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
 

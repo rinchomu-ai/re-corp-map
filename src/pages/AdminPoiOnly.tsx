@@ -104,7 +104,7 @@ export function PoiOnlyPanel() {
                     <td>{r[1]}</td>
                     <td>{r[2]}件</td>
                     <td>
-                      <a href={href.national(r[0])}>開く</a>
+                      <a href={href.sel(r[0], r[3], r[4])}>開く</a>
                       <NameInline cid={r[0]} currentLabel={r[1]} />
                       {r[3] != null && r[4] != null && (
                         <>

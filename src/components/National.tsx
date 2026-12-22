@@ -4,6 +4,7 @@
  */
 import type { NationalBuilding } from "../map/MapView";
 import { href } from "../router";
+import { useBuildingPlace } from "../data/buildingPlace";
 import { BuildingGlyph } from "./BuildingCard";
 import { floorNumber, floorsText, heightText, UNKNOWN } from "./info";
 import { plateauAttrsOf, useMeasuredHeight } from "../domain/plateau";
@@ -116,7 +117,10 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
   );
 }
 
-export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }: { cid: string; building: NationalBuilding | null; isDemo: boolean; hintsOn?: boolean }) {
+export function NationalDetailPage({ cid, building, isDemo, hintsOn = false }: { cid: string; building: NationalBuilding | null; isDemo: boolean; hintsOn?: boolean }) {
+  // リンクで直接開いたとき（地図で選んでいないとき）も、名前と所在地を出す（2026-12-22）
+  const place = useBuildingPlace(building ? null : cid);
+  const b: NationalBuilding | null = building ?? (place ? { cid, name: place.name, height: null, levels: null, building: null, lng: place.lng, lat: place.lat } : null);
   const hintName = useHintName(cid, b?.lng, b?.lat, !!b && !b.name);
   const poiFound = usePoiLabel(cid, b?.lng, b?.lat, !!b && !b.name && !hintName);
   // 管理ページで「違う」とした推定の名前は出さない（2026-12-06）
@@ -136,7 +140,7 @@ export function NationalDetailPage({ cid, building: b, isDemo, hintsOn = false }
   return (
     <div className="page" role="dialog" aria-modal="true" aria-label="建物候補の詳細">
       <header className="page__head">
-        <a className="page__back" href={href.map()} aria-label="地図に戻る">
+        <a className="page__back" href={href.back(cid, b?.lng, b?.lat)} aria-label="地図でこの建物の場所に戻る">
           ← 地図
         </a>
         <h1 className="page__title">{fac ? facilityDisplayName(fac, b?.name ?? hintName ?? poi?.label) : (b?.name ?? hintName ?? poi?.label ?? "建物候補")}</h1>

@@ -65,7 +65,7 @@ function NameCard({ u, onDone }: { u: UnconfirmedName; onDone: (c: Check) => voi
     <article className="admin__report">
       <p>
         <strong>{u.name}</strong>{" "}
-        <a href={href.national(u.cid)} target="_blank" rel="noreferrer">
+        <a href={href.sel(u.cid, u.lng, u.lat)} target="_blank" rel="noreferrer">
           地図で見る
         </a>
       </p>
@@ -139,7 +139,7 @@ function DoneRow({ c, onUndone }: { c: Check; onUndone: () => void }) {
   };
   return (
     <li>
-      <a href={href.national(c.building_key)} target="_blank" rel="noreferrer">
+      <a href={href.sel(c.building_key)} target="_blank" rel="noreferrer">
         {c.company}
       </a>{" "}
       <span className="muted small">
