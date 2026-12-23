@@ -451730,7 +451730,7 @@
    ]
   },
   "way/384503319": {
-   "checked_at": "2026-11-26",
+   "checked_at": "2026-12-23",
    "unknown": [],
    "name": "晴海トリトンスクエア",
    "relations": [
@@ -451745,6 +451745,12 @@
      "company": "晴海一丁目地区市街地再開発組合",
      "source_url": "https://www.kajima.co.jp/project/detail/harumi-triton-square.html",
      "note": "未確認・所在地の近くの建物（名前は不一致）／建築主（発注者）／晴海トリトンスクエア／竣工2001年3月／新築（ページに工事種別の明記なし）／設計:日建設計"
+    },
+    {
+     "role": "operator",
+     "company": "住商アーバン開発",
+     "source_url": "https://digitalpr.jp/r/4674",
+     "note": "複合商業施設「晴海トリトン」の運営。2013年の同社の発表と利用者の指摘による・現在の体制は未確認"
     }
    ]
   },
@@ -968494,6 +968500,78 @@
      "source_url": "https://t23m-navi.jp/indexes/d/996718",
      "note": "再開発の施行者。利用者の指摘による・未確認"
     }
+   ]
+  },
+  "way/381147502": {
+   "checked_at": "2026-12-23",
+   "unknown": [],
+   "name": "晴海ビュータワー1号棟（晴海アイランド トリトンスクエア ビュータワー）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/727903/",
+     "note": "goo住宅・不動産の「晴海アイランドトリトンスクエアビュータワー１号棟」（晴海1丁目6番1号・地上50階・1998年2月築）の施工会社。現在の三井住友建設"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/727903/",
+     "note": "goo住宅・不動産の「晴海アイランドトリトンスクエアビュータワー１号棟」（晴海1丁目6番1号・地上50階・1998年2月築）の施工会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "松村組",
+     "source_url": "https://www.livable.co.jp/mansion/C13266S54/",
+     "note": "東急リバブルの「晴海ビュータワー」（地上50階・1998年2月築）の物件概要・号棟の記載なし・未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "新井組",
+     "source_url": "https://www.livable.co.jp/mansion/C13266S54/",
+     "note": "東急リバブルの「晴海ビュータワー」（地上50階・1998年2月築）の物件概要・号棟の記載なし・未確認"
+    },
+    {
+     "role": "developer",
+     "company": "住宅・都市整備公団",
+     "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/727903/",
+     "note": "goo住宅・不動産の「晴海アイランドトリトンスクエアビュータワー１号棟」（晴海1丁目6番1号・地上50階・1998年2月築）の分譲会社。現在のUR都市機構"
+    },
+    {
+     "role": "developer",
+     "company": "石川島播磨重工業",
+     "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/727903/",
+     "note": "goo住宅・不動産の「晴海アイランドトリトンスクエアビュータワー１号棟」（晴海1丁目6番1号・地上50階・1998年2月築）の分譲会社。現在のIHI"
+    },
+    {
+     "role": "developer",
+     "company": "石川島興業",
+     "source_url": "https://www.livable.co.jp/mansion/C13266S54/",
+     "note": "旧分譲主。東急リバブルの「晴海ビュータワー」（地上50階・1998年2月築）の物件概要・号棟の記載なし・未確認"
+    },
+    {
+     "role": "designer",
+     "company": "住宅・都市整備公団",
+     "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/727903/",
+     "note": "goo住宅・不動産の「晴海アイランドトリトンスクエアビュータワー１号棟」（晴海1丁目6番1号・地上50階・1998年2月築）の設計会社"
+    },
+    {
+     "role": "designer",
+     "company": "三井建設",
+     "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/727903/",
+     "note": "goo住宅・不動産の「晴海アイランドトリトンスクエアビュータワー１号棟」（晴海1丁目6番1号・地上50階・1998年2月築）の設計会社"
+    },
+    {
+     "role": "property_manager",
+     "company": "住商建物",
+     "source_url": "https://house.goo.ne.jp/chiiki/mansion-library/detail/727903/",
+     "note": "goo住宅・不動産の「晴海アイランドトリトンスクエアビュータワー１号棟」（晴海1丁目6番1号・地上50階・1998年2月築）の管理会社。利用者の指摘とも一致"
+    }
+   ],
+   "memo": [
+    "利用者の指摘（2026-12-23）：過去の別資料に管理会社「都市再開発株式会社」の記載もあるとのこと（出典なし・入れていない）",
+    "利用者の指摘：スター・マイカ・ホールディングス／スター・マイカ・レジデンスは住戸ごとの買取再販・仲介で、建物全体の関係ではないため入れていない",
+    "利用者の指摘：複合施設（晴海トリトン）の運営は住商アーバン開発。1号棟ではなく way/384503319 に入れた"
    ]
   }
  }
