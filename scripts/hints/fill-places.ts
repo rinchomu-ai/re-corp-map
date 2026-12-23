@@ -3,6 +3,8 @@
  * 元の位置は住所・百科事典の座標のことがあり、14,378棟が30m以上ずれていて、Googleマップのリンクが違う建物に着いていた。位置のない建物も24,151棟あった
  * 建物ID（OSM の way・relation 番号）が一致したものだけ。名前や住所からの推測はしない。位置は建物の中の点（insidePoint）
  * 使い方: 4本並列 `npx tsx scripts/hints/fill-places.ts 0/4` … `3/4` のあと `npx tsx scripts/hints/fill-places.ts merge`
+ *   `merge` は既にある位置を変えず、まだ無い建物だけ足す（棟ごとに分けた建物など、手で直した位置を消さないため。2026-12-23）。全部取り直すときは `merge all`
+ *   いっしょに、地図の形に付いている高さ・階数・種別（OSM のタグ）を data/curated/building-tags.json に書く（{ "way/1": [高さ, 階数, 種別] }。値が何もない建物は入れない）
  * 出力: data/curated/building-places.json（{ "way/1": [経度, 緯度] }）。publish.ts（会社データの位置）と build-places.ts が使う
  */
 import { openSync, readdirSync, readFileSync, readSync, rmSync, writeFileSync } from "node:fs";
@@ -16,9 +18,12 @@ import { insidePoint } from "../../src/domain/insidePoint";
 
 const FILE = process.env.TILES ?? "../re-corp-map-work/out/japan-buildings.pmtiles";
 const OUT = "data/curated/building-places.json";
+const TAGS = "data/curated/building-tags.json";
+const num = (v: unknown) => (typeof v === "number" && v > 0 ? v : null);
 const part = (i: number | string) => join(tmpdir(), `rcm-places-${i}.json`);
 const arg = process.argv[2] ?? "";
-type Hit = [number, number, number]; // 経度・緯度・タイル内の形の大きさ
+type Tags = [number | null, number | null, string | null]; // 高さ・階数・種別
+type Hit = [number, number, number, Tags]; // 経度・緯度・タイル内の形の大きさ・タグ
 
 if (arg === "merge") {
   const best = new Map<string, Hit>();
@@ -26,9 +31,14 @@ if (arg === "merge") {
     for (const [cid, h] of Object.entries(JSON.parse(readFileSync(part(i), "utf8")) as Record<string, Hit>)) if ((best.get(cid)?.[2] ?? -1) < h[2]) best.set(cid, h);
     rmSync(part(i));
   }
-  const rows = [...best].sort((a, b) => (a[0] < b[0] ? -1 : 1)).map(([cid, h]) => `${JSON.stringify(cid)}:[${h[0].toFixed(6)},${h[1].toFixed(6)}]`);
-  writeFileSync(OUT, `{\n${rows.join(",\n")}\n}\n`);
-  console.log(`位置を取れた建物: ${rows.length.toLocaleString()}棟`);
+  const byCid = (a: [string, unknown], b: [string, unknown]) => (a[0] < b[0] ? -1 : 1);
+  const lines = (rows: [string, unknown][]) => `{\n${rows.sort(byCid).map(([cid, v]) => `${JSON.stringify(cid)}:${JSON.stringify(v)}`).join(",\n")}\n}\n`;
+  const old = (process.argv[3] === "all" ? {} : JSON.parse(readFileSync(OUT, "utf8"))) as Record<string, [number, number]>;
+  const added = [...best].filter(([cid]) => !old[cid]).map(([cid, h]): [string, unknown] => [cid, [+h[0].toFixed(6), +h[1].toFixed(6)]]);
+  if (added.length) writeFileSync(OUT, lines([...Object.entries(old), ...added]));
+  const tags = [...best].filter(([, h]) => h[3].some((v) => v !== null)).map(([cid, h]): [string, unknown] => [cid, h[3]]);
+  writeFileSync(TAGS, lines(tags));
+  console.log(`位置を取れた建物: ${best.size.toLocaleString()}棟（新しく足した ${added.length.toLocaleString()}棟）。高さ・階数・種別のある建物: ${tags.length.toLocaleString()}棟`);
 } else {
   const [i, n] = arg.split("/").map(Number);
   const need = new Set<string>();
@@ -72,7 +82,8 @@ if (arg === "merge") {
       const size = (x1 - x0) * (y1 - y0);
       if ((out[cid]?.[2] ?? -1) >= size) continue; // タイルの境目で分かれた建物は、大きいほうの形を使う
       const at = insidePoint([f.toGeoJSON(x, y, z).geometry as never]);
-      if (at) out[cid] = [at[0], at[1], size];
+      const kind = f.properties.building;
+      if (at) out[cid] = [at[0], at[1], size, [num(f.properties.height), num(f.properties.levels), typeof kind === "string" && kind !== "yes" ? kind : null]];
     }
   }
   writeFileSync(part(i), JSON.stringify(out));

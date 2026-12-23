@@ -8,12 +8,15 @@ import { hintBucket } from "../domain/hintBucket";
 
 export const PLACE_BUCKETS = 256;
 export const placeBucket = (cid: string) => hintBucket(cid) % PLACE_BUCKETS;
-/** [名前, 経度, 緯度] */
-export type PlaceRow = [string | null, number, number];
+/** [名前, 経度, 緯度, 高さ, 階数, 種別]。高さから後ろは地図の形（OSM）に付いているタグで、無いことがある（2026-12-23） */
+export type PlaceRow = [string | null, number, number, (number | null)?, (number | null)?, (string | null)?];
 export interface BuildingPlace {
   name: string | null;
   lng: number;
   lat: number;
+  height: number | null;
+  levels: number | null;
+  building: string | null;
 }
 
 const cache = new Map<number, Promise<Record<string, PlaceRow>>>();
@@ -30,7 +33,7 @@ export async function loadBuildingPlace(cid: string): Promise<BuildingPlace | nu
     cache.set(n, p);
   }
   const row = await p.then((m) => m[key], () => undefined);
-  return row ? { name: row[0], lng: row[1], lat: row[2] } : null;
+  return row ? { name: row[0], lng: row[1], lat: row[2], height: row[3] ?? null, levels: row[4] ?? null, building: row[5] ?? null } : null;
 }
 
 /** 読み込み中は undefined、データに無ければ null */

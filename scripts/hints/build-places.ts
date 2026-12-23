@@ -4,12 +4,16 @@
  */
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { PLACE_BUCKETS, placeBucket, type PlaceRow } from "../../src/data/buildingPlace";
+import type { BuildingSplits } from "../../src/domain/buildingSplits";
 
 const src = "public/data/hd";
 const out = "dist/data/places";
 const buckets: Record<string, PlaceRow>[] = Array.from({ length: PLACE_BUCKETS }, () => ({}));
 // 地図の形から取った「建物の中の点」（scripts/hints/fill-places.ts）を先に使う。元の位置は住所や百科事典の座標で、隣の建物にずれていることがある
 const extra = JSON.parse(readFileSync("data/curated/building-places.json", "utf8")) as Record<string, [number, number]>;
+// 地図の形に付いている高さ・階数・種別（scripts/hints/fill-places.ts）。棟ごとに分けた建物は、元の輪郭の値ではなく棟の階数を使う
+const tags = JSON.parse(readFileSync("data/curated/building-tags.json", "utf8")) as Record<string, [number | null, number | null, string | null]>;
+for (const s of (JSON.parse(readFileSync("data/curated/building-splits.json", "utf8")) as BuildingSplits).parts) tags[s.cid] = [null, s.levels, null];
 let n = 0;
 let missing = 0;
 for (const f of readdirSync(src)) {
@@ -21,7 +25,7 @@ for (const f of readdirSync(src)) {
       missing++;
       continue;
     }
-    buckets[placeBucket(cid)][cid] = [b.building_label || null, at[0], at[1]];
+    buckets[placeBucket(cid)][cid] = [b.building_label || null, at[0], at[1], ...(tags[cid]?.some((v) => v !== null) ? tags[cid] : [])] as PlaceRow;
     n++;
   }
 }

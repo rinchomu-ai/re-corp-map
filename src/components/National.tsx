@@ -23,7 +23,20 @@ import { TriviaSection } from "./Trivia";
 
 const osmUrl = (cid: string) => `https://www.openstreetmap.org/${cid}`;
 
-export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuilding; onClose: () => void; hintsOn?: boolean }) {
+/**
+ * リンク・検索・ピンから開いた建物は、地図の形に付いている高さ・階数・種別を持っていない（地図で押したときだけ付く）。
+ * 建物リンク用のデータから足す（高さが「不明」と出ていた。2026-12-23）
+ */
+function useTagged<T extends NationalBuilding | null>(cid: string, b: T): T | NationalBuilding {
+  const bare = !b || (b.height === null && b.levels === null && b.building === null);
+  const place = useBuildingPlace(bare && /^(way|relation)\/\d+$/.test(cid) ? cid : null);
+  if (!bare || !place) return b;
+  const { height, levels, building } = place;
+  return b ? { ...b, height, levels, building } : { cid, name: place.name, height, levels, building, lng: place.lng, lat: place.lat };
+}
+
+export function NationalCard({ b: picked, onClose, hintsOn = false }: { b: NationalBuilding; onClose: () => void; hintsOn?: boolean }) {
+  const b = useTagged(picked.cid, picked);
   const hintName = useHintName(b.cid, b.lng, b.lat, !b.name);
   const ov = useBuildingOverride(b.cid);
   // 管理ページで「違う」とした推定の名前は出さない（2026-12-06）
@@ -125,14 +138,13 @@ export function NationalCard({ b, onClose, hintsOn = false }: { b: NationalBuild
 
 export function NationalDetailPage({ cid, building, isDemo, hintsOn = false }: { cid: string; building: NationalBuilding | null; isDemo: boolean; hintsOn?: boolean }) {
   // リンクで直接開いたとき（地図で選んでいないとき）も、名前と所在地を出す（2026-12-22）
-  const place = useBuildingPlace(building ? null : cid);
-  const b: NationalBuilding | null = building ?? (place ? { cid, name: place.name, height: null, levels: null, building: null, lng: place.lng, lat: place.lat } : null);
+  const b = useTagged(cid, building);
   const hintName = useHintName(cid, b?.lng, b?.lat, !!b && !b.name);
   const poiFound = usePoiLabel(cid, b?.lng, b?.lat, !!b && !b.name && !hintName);
   // 管理ページで「違う」とした推定の名前は出さない（2026-12-06）
   const ov = useBuildingOverride(cid);
   const poi = ov?.nameRemoved ? null : poiFound;
-  const measured = useMeasuredHeight(cid);
+  const measured = useMeasuredHeight(cid, b);
   const pa = plateauAttrsOf(cid);
   const textH = useTextHeight(cid);
   const ovLevels = floorNumber(ov?.levels);

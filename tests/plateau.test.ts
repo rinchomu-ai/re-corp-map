@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { loadMeasuredHeightsIn, measuredHeightOf } from "../src/domain/plateau";
+import { loadMeasuredHeightAt, loadMeasuredHeightsIn, measuredHeightOf } from "../src/domain/plateau";
 
 describe("PLATEAU の実測の高さ", () => {
   afterEach(() => vi.unstubAllGlobals());
@@ -25,6 +25,17 @@ describe("PLATEAU の実測の高さ", () => {
     // 2回目は読まない
     const n = fetchMock.mock.calls.length;
     await loadMeasuredHeightsIn([139.73, 35.61, 139.74, 35.615])[0];
+    expect(fetchMock.mock.calls.length).toBe(n);
+  });
+
+  it("詳細ページが1点だけ先に読んでも、あとで地図がその場所を映したときに高さが地図へ渡る（読み直しはしない）", async () => {
+    const fetchMock = vi.fn(async (_url: string) => ({ ok: true, json: async () => ({ heights: { "way/77": 164.6 } }) }));
+    vi.stubGlobal("fetch", fetchMock);
+    // 上のテストで読んだ一覧のうち、まだ読んでいないマス（t23-5-4）
+    await loadMeasuredHeightAt(139.783, 35.67);
+    expect(measuredHeightOf("way/77")).toBe(164.6);
+    const n = fetchMock.mock.calls.length;
+    expect((await loadMeasuredHeightsIn([139.78, 35.665, 139.79, 35.675])[0]).get("way/77")).toBe(164.6);
     expect(fetchMock.mock.calls.length).toBe(n);
   });
 });

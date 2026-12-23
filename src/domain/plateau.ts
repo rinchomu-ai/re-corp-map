@@ -47,31 +47,60 @@ const years = new Map<string, number>();
 const requested = new Set<string>();
 const listeners = new Set<() => void>();
 
+/** 1つの地域のファイルを読み、高さ・階数・建築年を覚える。使える高さ（cid → 高さ）を返す */
+async function readArea(key: string): Promise<Map<string, number>> {
+  const out = new Map<string, number>();
+  const [skip, f] = await Promise.all([
+    fixesReady(),
+    fetch(`${import.meta.env.BASE_URL}data/plateau/${key}.json`)
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null) as Promise<{ heights?: Record<string, number>; floors?: Record<string, [number, number]>; years?: Record<string, number> } | null>,
+  ]);
+  // 階数・地下階・建築年（PLATEAU の属性。scripts/tiles/plateau-attrs-merge.ts。2026-12-17）
+  for (const [cid, v] of Object.entries(f?.floors ?? {})) floors.set(cid, v);
+  for (const [cid, y] of Object.entries(f?.years ?? {})) years.set(cid, y);
+  for (const [cid, h] of Object.entries(f?.heights ?? {})) {
+    if (!(h > 0 && h < 700)) continue; // 壊れた値（1e+298 など）は使わない（2026-12-03）
+    if (skip.has(cid)) continue; // 階数と矛盾する実測は使わない（2026-12-09）
+    heights.set(cid, h);
+    out.set(cid, h);
+  }
+  return out;
+}
+
+/** 詳細ページが先に読んだ地域。地図がその地域を映したときに、読み直さずに渡す（渡したら捨てる） */
+const readAhead = new Map<string, Promise<Map<string, number>>>();
+
+/**
+ * 1点を含む地域の実測の高さを読む（詳細ページをリンクで直接開いたとき用。2026-12-23）。
+ * 地図の「読んだ」印（requested）は付けない。付けると、あとで地図がその場所を映しても立体に高さが入らなくなるため
+ */
+export async function loadMeasuredHeightAt(lng: number, lat: number): Promise<void> {
+  const todo = (await areasReady()).filter((a) => overlaps(a, [lng, lat, lng, lat]) && !requested.has(a.key) && !readAhead.has(a.key));
+  if (!todo.length) return;
+  await Promise.all(
+    todo.map((a) => {
+      const p = readArea(a.key);
+      readAhead.set(a.key, p);
+      return p;
+    }),
+  );
+  listeners.forEach((l) => l());
+}
+
 /** 範囲 [西, 南, 東, 北] に重なる地域のうち、まだ読んでいないものを読み込む。読み込めた分（cid → 高さ）を返す */
 export function loadMeasuredHeightsIn(view: [number, number, number, number]): Promise<Map<string, number>>[] {
   return [
     areasReady().then(async (areas) => {
       const todo = areas.filter((a) => overlaps(a, view) && !requested.has(a.key));
       todo.forEach((a) => requested.add(a.key));
-      const skip = await fixesReady();
       const out = new Map<string, number>();
       await Promise.all(
-        todo.map((a) =>
-          fetch(`${import.meta.env.BASE_URL}data/plateau/${a.key}.json`)
-            .then((r) => (r.ok ? r.json() : { heights: {} }))
-            .catch(() => ({ heights: {} }))
-            .then((f: { heights?: Record<string, number>; floors?: Record<string, [number, number]>; years?: Record<string, number> }) => {
-              // 階数・地下階・建築年（PLATEAU の属性。scripts/tiles/plateau-attrs-merge.ts。2026-12-17）
-              for (const [cid, v] of Object.entries(f.floors ?? {})) floors.set(cid, v);
-              for (const [cid, y] of Object.entries(f.years ?? {})) years.set(cid, y);
-              for (const [cid, h] of Object.entries(f.heights ?? {})) {
-                if (!(h > 0 && h < 700)) continue; // 壊れた値（1e+298 など）は使わない（2026-12-03）
-                if (skip.has(cid)) continue; // 階数と矛盾する実測は使わない（2026-12-09）
-                heights.set(cid, h);
-                out.set(cid, h);
-              }
-            }),
-        ),
+        todo.map(async (a) => {
+          const got = await (readAhead.get(a.key) ?? readArea(a.key));
+          readAhead.delete(a.key);
+          for (const [cid, h] of got) out.set(cid, h);
+        }),
       );
       if (todo.length) listeners.forEach((l) => l());
       return out;
@@ -132,8 +161,8 @@ export function plateauAttrsOf(cid: string | null | undefined): { above: number 
   return { above: f?.[0] || null, below: f?.[1] || null, year: y ?? null };
 }
 
-/** 建物（cid）の実測の高さ。地域の読み込みが終わったら再描画する */
-export function useMeasuredHeight(cid: string | null | undefined): number | null {
+/** 建物（cid）の実測の高さ。地域の読み込みが終わったら再描画する。at を渡すと、地図に映っていない場所でもその地域を読む（詳細ページ用） */
+export function useMeasuredHeight(cid: string | null | undefined, at?: { lng: number; lat: number } | null): number | null {
   const [, bump] = useState(0);
   useEffect(() => {
     const l = () => bump((n) => n + 1);
@@ -142,5 +171,9 @@ export function useMeasuredHeight(cid: string | null | undefined): number | null
       listeners.delete(l);
     };
   }, []);
+  const lng = at?.lng, lat = at?.lat;
+  useEffect(() => {
+    if (lng !== undefined && lat !== undefined) void loadMeasuredHeightAt(lng, lat);
+  }, [lng, lat]);
   return measuredHeightOf(cid);
 }

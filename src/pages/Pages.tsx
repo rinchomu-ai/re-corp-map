@@ -5,7 +5,9 @@ import { ROLES, ROLE_LABELS, ROLE_LONG_LABELS, isLastingRole, type Relationship 
 import { href } from "../router";
 import type { ViewModel } from "../viewModel";
 import { BuildingGlyph } from "../components/BuildingCard";
-import { latestCheckedDate, operatorSummary, RelationshipMeta, relationshipStatusLabel, UNKNOWN } from "../components/info";
+import { centroidOfFeature } from "../data/load";
+import { useMeasuredHeight } from "../domain/plateau";
+import { heightText, latestCheckedDate, operatorSummary, RelationshipMeta, relationshipStatusLabel, UNKNOWN } from "../components/info";
 import { HintsSection, useHints } from "../components/Hints";
 import { LegalLinks } from "./Legal";
 import { useLocked } from "../plan/quota";
@@ -183,6 +185,9 @@ function RelItem({ rel, vm, showRole }: { rel: Relationship; vm: ViewModel; show
 
 export function CandidateDetailPage({ vm, fid, today, isDemo }: { vm: ViewModel; fid: number; today: string; isDemo: boolean }) {
   const f = vm.featureByFid.get(fid);
+  const c = f ? centroidOfFeature(f) : null;
+  // 地図・カードと同じく実測の高さも使う（以前は OSM の高さタグだけだった。2026-12-23）
+  const measured = useMeasuredHeight(f?.properties.candidate_id, c && { lng: c[0], lat: c[1] });
   if (!f) return <Shell title="建物候補が見つかりません" isDemo={isDemo}>指定の建物候補は存在しません。</Shell>;
   const b = vm.buildingByFid.get(fid);
   if (b) return <BuildingDetailPage vm={vm} id={b.building_id} today={today} isDemo={isDemo} />;
@@ -201,7 +206,7 @@ export function CandidateDetailPage({ vm, fid, today, isDemo }: { vm: ViewModel;
         <dt>所在地</dt>
         <dd>{v(p.address)}</dd>
         <dt>高さ</dt>
-        <dd>{p.height_m !== null ? `${p.height_m} m（OSMの高さタグ）` : UNKNOWN}</dd>
+        <dd>{heightText(p.height_m, p.levels, measured)}</dd>
         <dt>階数</dt>
         <dd>{p.levels !== null ? `${p.levels}階（OSMのタグ）` : UNKNOWN}</dd>
         <dt>ソース</dt>
