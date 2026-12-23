@@ -8,6 +8,9 @@ import { QuotaProvider } from "./plan/quota";
 import { OverridesProvider } from "./data/overrides";
 import { FacilitiesProvider } from "./data/facilities";
 import "./styles.css";
+import { isTestVisit } from "./plan/testVisit";
+
+isTestVisit(); // ?nocount=1 の印を、建物を開く前に付ける
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

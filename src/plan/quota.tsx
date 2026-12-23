@@ -10,6 +10,7 @@
  * - 月の切り替えは日本時間の1日
  * 注意：画面の上での制限。データファイルを直接開けば見られる（本格的に守るにはサーバー経由の配信が要る）
  */
+import { isTestVisit } from "./testVisit";
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { supabase, useAuth } from "../auth/auth";
 
@@ -214,7 +215,7 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
         else {
           writeGuest(month, next);
           const vid = visitorId();
-          if (vid) void sb?.from("guest_views").insert({ visitor_id: vid, month, building_key: key }).then(() => {});
+          if (vid && !isTestVisit()) void sb?.from("guest_views").insert({ visitor_id: vid, month, building_key: key }).then(() => {});
           // 接続元ごとの上限もサーバーで確かめ、超えていたらこの建物も隠す
           void fetch("/api/guest-view", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ key }) })
             .then((r) => (r.ok ? r.json() : { allowed: true }))
