@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { expect, test } from "vitest";
-import { applySplitTakes, isOwnShape, splitFeatures, type BuildingSplits } from "../src/domain/buildingSplits";
+import { applySplitTakes, isOwnShape, splitFeatures, withoutCleared, type BuildingSplits } from "../src/domain/buildingSplits";
 import { insidePoint } from "../src/domain/insidePoint";
 
 const splits = JSON.parse(readFileSync("data/curated/building-splits.json", "utf8")) as BuildingSplits;
@@ -40,4 +40,10 @@ test("資料の高さがある棟は、階数からの推定ではなくその�
   const p = (cid: string) => out.find((f) => f.properties.candidate_id === `osm:${cid}`)!.properties;
   expect(p("way/1592281404")).toMatchObject({ height_m: 199.45, render_height: 199.45, render_height_basis: "source_height" });
   expect(p("way/900000000001")).toMatchObject({ height_m: null, render_height: 42.9, render_height_basis: "levels_estimate" });
+});
+
+test("建て替えの敷地の中の古い建物だけを除く", () => {
+  const at = (x: number, y: number) => ({ geometry: { coordinates: [[[x, y], [x + 0.00001, y], [x, y + 0.00001], [x, y]]] } });
+  const inside = at(139.7795, 35.6631), outside = at(139.7811, 35.6631);
+  expect(withoutCleared([inside, outside], splits)).toEqual([outside]);
 });

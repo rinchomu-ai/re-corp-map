@@ -11,12 +11,36 @@ export interface SplitPart {
   height?: number;
   basis: string;
   geometry: Geometry;
+  /** 建て替えの敷地（輪郭）。この中の、国の3D都市モデルから補った古い建物は出さない */
+  clears?: number[][];
   /** 元の建物に付いていた会社のうち、こちらの棟のもの */
   take?: { from: string; company: string; flag: string }[];
 }
 export interface BuildingSplits {
   checked: string;
   parts: SplitPart[];
+}
+
+/** 輪郭の中に点があるか */
+function inRing([x, y]: number[], ring: number[][]): boolean {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [ax, ay] = ring[i], [bx, by] = ring[j];
+    if (ay > y !== by > y && x < ((bx - ax) * (y - ay)) / (by - ay) + ax) inside = !inside;
+  }
+  return inside;
+}
+/** 3D都市モデルから補った建物のうち、建て替えの敷地（clears）の中にあるもの（調査が建て替え前のもの）を除く */
+export function withoutCleared<T extends { geometry: { coordinates: unknown } }>(features: T[], splits: BuildingSplits): T[] {
+  const rings = splits.parts.flatMap((s) => (s.clears ? [s.clears] : []));
+  if (!rings.length) return features;
+  return features.filter((f) => {
+    let r = f.geometry.coordinates as unknown[];
+    while (Array.isArray((r[0] as unknown[])[0])) r = r[0] as unknown[];
+    const pts = r as number[][];
+    const c = [0, 1].map((k) => pts.reduce((n, p) => n + p[k], 0) / pts.length);
+    return !rings.some((ring) => inRing(c, ring));
+  });
 }
 
 /** OSM に番号がない棟に付けた独自の番号か（OSM へのリンクを出さない） */

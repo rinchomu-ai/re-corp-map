@@ -57,7 +57,7 @@ function preloadMap(styleUrl: string, v: string): Plugin {
         return [
           ...[chunk.fileName, ...chunk.imports].map((f) => link({ rel: "modulepreload", crossorigin: true, href: `/${f}` })),
           link({ rel: "preload", as: "fetch", crossorigin: "anonymous", href: styleUrl }),
-          ...["/data/candidates.geojson", "/data/real/bundle.json", "/data/bt.json", `/data/hints/ix/dict.json${v ? `?v=${v}` : ""}`].map((href) => link({ rel: "preload", as: "fetch", crossorigin: "anonymous", href })),
+          ...[`/data/candidates.geojson${v ? `?v=${v}` : ""}`, "/data/real/bundle.json", "/data/bt.json", `/data/hints/ix/dict.json${v ? `?v=${v}` : ""}`].map((href) => link({ rel: "preload", as: "fetch", crossorigin: "anonymous", href })),
         ];
       },
     },
@@ -67,7 +67,7 @@ function preloadMap(styleUrl: string, v: string): Plugin {
 /** 公開データの中身から作る番号（src/data/dataVersion.ts が URL に付ける） */
 function dataVersion(): string {
   const h = createHash("sha1");
-  for (const f of ["public/data/hints/index.json", "public/data/name-overrides.json", "public/data/planned.json", "data/curated/building-places.json"]) if (existsSync(f)) h.update(readFileSync(f));
+  for (const f of ["public/data/hints/index.json", "public/data/name-overrides.json", "public/data/planned.json", "data/curated/building-places.json", "public/data/candidates.geojson", "public/data/trivia.json"]) if (existsSync(f)) h.update(readFileSync(f));
   return h.digest("hex").slice(0, 10);
 }
 

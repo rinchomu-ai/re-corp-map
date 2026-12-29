@@ -2,6 +2,7 @@
  * 豆知識（動画内の発言・未確認）。建物カードの欄と、一覧画面
  * データは public/data/trivia.json を1回だけ読む
  */
+import { versioned } from "../data/dataVersion";
 import { useBuildingOverride } from "../data/overrides";
 import { useEffect, useMemo, useState } from "react";
 import { buildTriviaIndex, normCid, videoAt, type TriviaFile, type TriviaItem } from "../domain/trivia";
@@ -10,7 +11,7 @@ import { useReitProfiles } from "./ReitProfile";
 
 let filePromise: Promise<TriviaFile | null> | null = null;
 function loadTrivia() {
-  filePromise ??= fetch(`${import.meta.env.BASE_URL}data/trivia.json`)
+  filePromise ??= fetch(versioned(`${import.meta.env.BASE_URL}data/trivia.json`))
     .then((r) => (r.ok ? (r.json() as Promise<TriviaFile>) : null))
     .catch(() => null);
   return filePromise;

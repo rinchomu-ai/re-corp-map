@@ -1,4 +1,5 @@
 import { applyPublishGate } from "../domain/publish";
+import { versioned } from "./dataVersion";
 import type { PublicBundle } from "../domain/types";
 import { insidePoint } from "../domain/insidePoint";
 
@@ -33,7 +34,7 @@ export interface CandidateCollection {
 const base = import.meta.env.BASE_URL;
 
 export async function loadCandidates(): Promise<CandidateCollection> {
-  const res = await fetch(`${base}data/candidates.geojson`);
+  const res = await fetch(versioned(`${base}data/candidates.geojson`));
   if (!res.ok) throw new Error(`建物候補データを読み込めません (${res.status})`);
   return res.json();
 }

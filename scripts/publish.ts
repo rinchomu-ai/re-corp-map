@@ -22,7 +22,7 @@ import { isWithheldUrl } from "../src/domain/withheld";
 import { buildTrivia } from "./trivia/build";
 import type { Building, BuildingImage, Company, Evidence, Facility, PublicBundle, Relationship } from "../src/domain/types";
 import { writeUnconfirmed } from "./tall/unconfirmed";
-import { applySplitTakes, splitFeatures, type BuildingSplits } from "../src/domain/buildingSplits";
+import { applySplitTakes, splitFeatures, withoutCleared, type BuildingSplits } from "../src/domain/buildingSplits";
 import { insidePoint } from "../src/domain/insidePoint";
 import { plannedFeatureCollection, plannedHintEntries, type PlannedBuilding } from "../src/domain/planned";
 
@@ -77,6 +77,21 @@ const features = candidates.map((c, i) => {
 // 地図で1つの形になっている別々の建物を分ける（data/curated/building-splits.json。2026-12-23）
 const splits = read<BuildingSplits>("data/curated/building-splits.json", { checked: "", parts: [] });
 write("public/data/candidates.geojson", { type: "FeatureCollection", features: splitFeatures(features, splits) });
+// 建て替えの敷地に残っている、3D都市モデルの古い建物を外す（モデルの調査が建て替え前。2026-12-29）
+for (const s of splits.parts.filter((p) => p.clears)) {
+  const [w, e] = [0, 1].map((i) => Math[i ? "max" : "min"](...s.clears!.map((p) => p[0])));
+  const [so, n] = [0, 1].map((i) => Math[i ? "max" : "min"](...s.clears!.map((p) => p[1])));
+  for (const a of read<{ areas: { key: string; bbox: number[] }[] }>("public/data/plateau/index.json", { areas: [] }).areas) {
+    if (a.bbox[0] > e || a.bbox[2] < w || a.bbox[1] > n || a.bbox[3] < so) continue;
+    const f = `public/data/plateau/${a.key}-extra.geojson`;
+    const fc = read<{ features: { geometry: { coordinates: unknown } }[] } | null>(f, null);
+    const keep = fc && withoutCleared(fc.features, splits);
+    if (fc && keep && keep.length < fc.features.length) {
+      console.log({ cleared: s.name, file: a.key, removed: fc.features.length - keep.length });
+      write(f, { ...fc, features: keep });
+    }
+  }
+}
 
 function bundle(mode: BundleMode, dir: string): PublicBundle {
   const input = {
