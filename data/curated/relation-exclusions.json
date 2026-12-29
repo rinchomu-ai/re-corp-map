@@ -1,0 +1,23 @@
+{
+ "note": "自動で取り込んだ会社のうち、別の建物のもの・文字の切り出しの失敗など、誤りと確かめたものを出さない一覧。publish.ts が読む（src/domain/relationExclusions.ts）。元データ（Wikidata・ウィキペディア・計画書など）を取り直しても戻らない。正しい会社は data/focus/research.json に入れる。role は必須。company・source・url（出典URLの一部）は書いたものだけで絞る（company か url のどちらかは必須）。late は、会社名を「・」で分ける処理の後で外す印（先に外すと、分け方の手がかりが変わって、ほかの建物の会社名も変わるため）",
+ "exclusions": [
+  {"cid": "way/20028328", "role": "owner", "company": "コーポレーション", "source": "wikidata", "reason": "Wikidata の所有者が会社名ではなく「株式会社という種類」の項目（Q167037）になっている。正しくは株式会社東京ドーム", "checked_at": "2026-12-30"},
+  {"cid": "way/20028328", "role": "general_contractor", "company": "エイムクリエイツ", "reason": "別の建物（東京ドームシティ ミーツポート）の飲食店の内装工事", "checked_at": "2026-12-30"},
+  {"cid": "way/176303041", "role": "operator", "company": "大阪城ホール", "source": "wikidata", "reason": "Wikidata の開始日が「値不明」のURLで、「http://www〜2011年3月」と出る。同じ名前の今の会社が、2011年3月までの旧財団法人に隠れていた", "checked_at": "2026-12-30"},
+  {"cid": "relation/10071391", "role": "designer", "company": "ザハ・ハディド・アーキテクト", "source": "wikidata", "reason": "2015年に白紙になった旧計画の設計者。建っている競技場の設計は大成建設・梓設計・隈研吾建築都市設計事務所の共同企業体", "checked_at": "2026-12-30"},
+  {"cid": "way/819117399", "role": "operator", "url": "01520keikakusyo.pdf", "reason": "虎ノ門ヒルズ 森タワー（虎ノ門一丁目23番）の計画書。ビジネスタワー（17番1号）は別の計画書（02435）", "checked_at": "2026-12-30"},
+  {"cid": "way/819117399", "role": "developer", "url": "journal_201407_01.pdf", "reason": "2014年の森タワーの記事。ビジネスタワーは2020年竣工で、建築主は虎ノ門一丁目地区市街地再開発組合", "checked_at": "2026-12-30"},
+  {"cid": "way/819117399", "role": "designer", "url": "journal_201407_01.pdf", "reason": "2014年の森タワーの記事。ビジネスタワーの設計は森ビル", "checked_at": "2026-12-30"},
+  {"cid": "way/1328708301", "role": "operator", "url": "01520keikakusyo.pdf", "reason": "虎ノ門ヒルズ 森タワー（虎ノ門一丁目23番）の計画書。グラスロックは22番1号の別の建物", "checked_at": "2026-12-30"},
+  {"cid": "way/1328708301", "role": "developer", "url": "journal_201407_01.pdf", "reason": "2014年の森タワーの記事", "checked_at": "2026-12-30"},
+  {"cid": "way/1328708301", "role": "general_contractor", "url": "journal_201407_01.pdf", "reason": "2014年の森タワーの記事。グラスロックの施工は鹿島建設", "checked_at": "2026-12-30"},
+  {"cid": "way/1328708301", "role": "designer", "url": "journal_201407_01.pdf", "reason": "2014年の森タワーの記事", "checked_at": "2026-12-30"},
+  {"cid": "way/390949465", "role": "developer", "company": "施行者:東京都", "reason": "資料の見出し「施行者:」が付いたまま。東京都は別の行にある", "checked_at": "2026-12-30"},
+  {"cid": "way/390949465", "role": "developer", "company": "特定建築者:森ビル", "reason": "資料の見出し「特定建築者:」が付いたまま。森ビルは別の行にある", "checked_at": "2026-12-30"},
+  {"cid": "way/89877471", "role": "owner", "company": "地主プライベートリート投資法人", "reason": "物件一覧の中の「東京都」へのリンクの座標（都庁）で照合した取り違え", "checked_at": "2026-12-30"},
+  {"cid": "way/89877471", "role": "developer", "url": "KSE00103", "reason": "ほかの場所の4つの建物（八重洲・日本橋・北綾瀬・あきる野市）の建築主。所在地の座標が都庁になった取り違え", "checked_at": "2026-12-30"},
+  {"cid": "way/287770734", "role": "developer", "company": "フジ", "source": "jawiki", "late": true, "reason": "「フジ・メディア・ホールディングス」を「・」で3つに切った失敗。会社は所有者の行にある", "checked_at": "2026-12-30"},
+  {"cid": "way/287770734", "role": "developer", "company": "メディア", "source": "jawiki", "late": true, "reason": "同上", "checked_at": "2026-12-30"},
+  {"cid": "way/287770734", "role": "developer", "company": "ホールディングス", "source": "jawiki", "late": true, "reason": "同上", "checked_at": "2026-12-30"}
+ ]
+}

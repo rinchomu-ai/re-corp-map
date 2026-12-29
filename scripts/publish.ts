@@ -24,6 +24,7 @@ import type { Building, BuildingImage, Company, Evidence, Facility, PublicBundle
 import { writeUnconfirmed } from "./tall/unconfirmed";
 import { applySplitTakes, splitFeatures, withoutCleared, type BuildingSplits } from "../src/domain/buildingSplits";
 import { insidePoint } from "../src/domain/insidePoint";
+import { applyRelationExclusions, isExcludedRelation, type RelationExclusion } from "../src/domain/relationExclusions";
 import { plannedFeatureCollection, plannedHintEntries, type PlannedBuilding } from "../src/domain/planned";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -410,6 +411,13 @@ for (const c of pfAll) {
   } as never);
   hintCount++;
 }
+// 誤りと確かめた会社を外す（data/curated/relation-exclusions.json）。個別調査の正しい会社が、同じ名前の誤った行にまとめられないよう、調査を足す前に外す
+const exclusions = read<{ exclusions: RelationExclusion[] }>("data/curated/relation-exclusions.json", { exclusions: [] }).exclusions;
+{
+  const n = applyRelationExclusions(hints, exclusions.filter((x) => !x.late));
+  hintCount -= n;
+  console.log({ excluded_relations: n });
+}
 // ---- 重点エリアの個別調査（data/focus/research.json。Web の公開資料を1棟ずつ調べた結果・未検証）----
 // 出典URLのない関係は載せない。「調べたが不明」は unknown として調査ファイルに残し、地図には出さない
 type Research = {
@@ -435,6 +443,7 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
   const items = h.items as { key: string; role: string; company: string; flags: string[]; reference_urls: string[]; source: string }[];
   for (const rel0 of r.relations) {
     if (!rel0.source_url || !RESEARCH_LABEL[rel0.role]) continue;
+    if (isExcludedRelation(cid, { role: rel0.role, company: rel0.company, source: "research", reference_urls: [rel0.source_url] }, exclusions)) continue;
     // 法人番号の本店所在地から付けた「入居（本店）」、OSM の店舗・支店の点から付けた「入居（支店・店舗）」は運営ではなく入居。
     // 役割を tenant にして色分け（所有・開発・運営）に使わない（2026-12-06）
     const hq = rel0.role === "operator" && /^入居（[^）]+）/.test(rel0.note ?? "");
@@ -571,6 +580,12 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
     h.items = out as never;
   }
   console.log({ company_name_clean: stat });
+}
+
+{
+  const n = applyRelationExclusions(hints, exclusions.filter((x) => x.late));
+  hintCount -= n;
+  console.log({ excluded_relations_late: n });
 }
 
 // 吸収合併で消えた会社は、合併先の会社として「旧：○○」と書く（2026-12-08 利用者指示：TAKリアルティは竹中工務店に。説明は詳細欄に）
