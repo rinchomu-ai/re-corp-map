@@ -1210,6 +1210,30 @@ a.iconbtn {
   color: var(--primary);
   white-space: nowrap;
 }
+.matchlist__sort {
+  display: flex;
+  gap: 4px;
+  margin: 0 10px 6px;
+  padding: 3px;
+  border-radius: 10px;
+  background: var(--primary-soft);
+}
+.matchlist__sort button {
+  flex: 1;
+  min-height: 32px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.matchlist__sort button[aria-pressed="true"] {
+  background: var(--primary);
+  color: #fff;
+  font-weight: 700;
+}
 .matchlist__note {
   font-size: 12px;
   color: var(--muted);
@@ -1662,6 +1686,7 @@ a.iconbtn {
 }
 .admin__tabs {
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 12px;
 }

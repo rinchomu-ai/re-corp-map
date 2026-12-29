@@ -1,3 +1,4 @@
+import { FLOOR_HEIGHT_M } from "../domain/listHeight";
 import { formatStake, isActive, primaryOperatorId } from "../domain/logic";
 import { ROLE_LONG_LABELS, SCOPE_LABELS, type Building, type Company, type Evidence, type Relationship } from "../domain/types";
 
@@ -73,7 +74,6 @@ export { ROLE_LONG_LABELS };
 
 /** 地図で建物を描くときの仮の高さ（高さ・階数のタグがない建物） */
 export const DEFAULT_RENDER_HEIGHT_M = 9;
-const FLOOR_HEIGHT_M = 3.3;
 
 /** 「28」「28階」「２８階」などから階数の数（なければ null） */
 export function floorNumber(s: string | number | null | undefined): number | null {

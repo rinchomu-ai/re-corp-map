@@ -73,6 +73,9 @@ export function isAreaPending(lng: number, lat: number): boolean {
   return known.has(k) && !shown.has(k);
 }
 
+/** 会社データをまだ読んでいる途中か（近い地域から順に増える） */
+export const isHintsLoading = () => loading;
+
 /** 分割された索引を読む。使えない（古い配信・失敗）ときは false を返し、呼び出し側が index.json に切り替える */
 export async function loadHintShards(base: string, center: () => [number, number], onData: (ix: HintsIndexFile) => void): Promise<boolean> {
   let dict: HintsDictFile | null = null;

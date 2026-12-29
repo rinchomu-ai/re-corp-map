@@ -11,6 +11,7 @@ import * as maplibregl from "maplibre-gl";
 import type { Map as MLMap } from "maplibre-gl";
 import { arrowRotation, headingFromCoords, headingFromOrientation, offsetLngLat, pickHeading, screenAngle } from "./heading";
 
+import { reportHere } from "../data/geoAllowed";
 export { markBooted, markBooting, readSavedView, storeSavedView, type SavedView } from "./savedView";
 
 export const PITCH_3D = 55;
@@ -225,6 +226,7 @@ export class LocateControl implements maplibregl.IControl {
     const h = headingFromCoords(pos.coords);
     if (h != null) this.gpsHeading = { deg: h, at: Date.now() };
     this.last = { lng: pos.coords.longitude, lat: pos.coords.latitude, at: Date.now() };
+    reportHere(pos.coords.longitude, pos.coords.latitude);
     this.showDot(pos.coords.longitude, pos.coords.latitude);
   }
 

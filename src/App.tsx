@@ -49,7 +49,9 @@ import { ColorKey } from "./components/ColorKey";
 import { heightText } from "./components/info";
 import { measuredHeightOf, PLATEAU_ATTRIBUTION } from "./domain/plateau";
 import { MatchList } from "./components/MatchList";
-import { isListMode, matchRows, sortRows, type MatchRow } from "./domain/matchList";
+import { useHere } from "./data/geoAllowed";
+import { isHintsLoading } from "./data/hintShards";
+import { distanceKm, isListMode, matchRows, sortRows, type MatchRow } from "./domain/matchList";
 
 const STYLE_URL = import.meta.env.VITE_BASEMAP_STYLE_URL || "https://tiles.openfreemap.org/styles/positron";
 const DEFAULT_MODE = (import.meta.env.VITE_DEFAULT_MODE || "auto") as "auto" | DataMode;
@@ -381,7 +383,11 @@ export default function App() {
   );
 
   // 特定の1社・1つの REIT を選んだときの建物一覧（地図の強調と同じ判定）。並び替えは中心が動いたときだけ
-  const listRows = useMemo(() => (listRowsBase ? sortRows(listRowsBase, mapCenter) : null), [listRowsBase, mapCenter]);
+  // 現在地を許可していないときは高さ順から出す。許可済みで地図がまだ最初の東京駅のままなら、東京駅ではなく現在地から近い順にする（2026-12-29）
+  const geo = useHere(isListMode(mapMode));
+  const atStart = distanceKm(mapCenter, { lng: INITIAL_VIEW.center[0], lat: INITIAL_VIEW.center[1] }) < 0.05;
+  const listFrom = atStart && geo.here ? geo.here : mapCenter;
+  const listRows = useMemo(() => (listRowsBase ? sortRows(listRowsBase, listFrom) : null), [listRowsBase, listFrom]);
   // 無料プランでは、一覧も地図に出している建物だけにする
   const listRowsShown = useMemo(() => {
     if (!listRows || quota.filterLimit === Infinity) return listRows;
@@ -671,6 +677,10 @@ export default function App() {
             rows={listRowsShown ?? listRows}
             resetKey={`${mapMode.kind}|${mapMode.companyId}|${mapMode.kind === "company" ? (mapMode.roles?.join(",") ?? "") : ""}|${hintsActive}`}
             byDistance
+            defaultSort={geo.allowed ? "near" : "height"}
+            nearFrom={listFrom === geo.here ? "現在地" : "地図の中心"}
+            loading={hintsActive && isHintsLoading()}
+            cidOf={(r) => r.cid ?? (r.fid !== undefined ? vm?.featureByFid.get(r.fid)?.properties.candidate_id.replace(/^osm:/, "") : undefined)}
             selectedKey={selectedListKey}
             onPick={pickListRow}
             footer={
