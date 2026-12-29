@@ -14,10 +14,14 @@ describe("無料で見られる件数", () => {
     expect(canView(new Set(["a"]), "z", 0, true)).toBe(true);
   });
   it("上限の値：正しい数はそのまま、おかしい値は既定値に戻す", () => {
-    expect(parseLimits({ guest: 5, member: 50, report_bonus: 10 })).toEqual({ guest: 5, member: 50, reportBonus: 10 });
+    expect(parseLimits({ guest: 5, member: 50, report_bonus: 10 })).toEqual({ guest: 5, member: 50, reportBonus: 10, filter: Infinity });
     expect(parseLimits({ guest: "x", member: -1 })).toEqual(DEFAULT_LIMITS);
     expect(parseLimits(null)).toEqual(DEFAULT_LIMITS);
-    expect(DEFAULT_LIMITS).toEqual({ guest: 20, member: 100, reportBonus: 20 });
+    expect(DEFAULT_LIMITS).toEqual({ guest: 20, member: 100, reportBonus: 20, filter: Infinity });
+  });
+  it("絞り込みの件数：空なら制限なし、数を入れるとその件数", () => {
+    expect(parseLimits({ filter: null }).filter).toBe(Infinity);
+    expect(parseLimits({ filter: 10 }).filter).toBe(10);
   });
   it("会員は採用された指摘1件ごとに上限が増える", () => {
     expect(memberLimitFor(DEFAULT_LIMITS, 0)).toBe(100);

@@ -14,6 +14,7 @@ import { TallNamesPanel } from "./AdminTallNames";
 import { HeightConflictsPanel } from "./AdminHeightConflicts";
 import { HeldPanel } from "./AdminHeld";
 import { GuestVisitorsPanel } from "./AdminGuests";
+import { LimitsPanel } from "./AdminLimits";
 
 type Stat = { people: number; views: number };
 type Row = { guest: Stat; free: Stat; paid: Stat };
@@ -390,7 +391,7 @@ export function AdminPage() {
   const [memberId, setMemberId] = useState<string | null>(null);
   const [reload, setReload] = useState(0);
   const [openDay, setOpenDay] = useState<string | null>(null);
-  const [tab, setTab] = useState<"stats" | "reports" | "sure" | "checks" | "names" | "heights" | "held" | "poi">("stats");
+  const [tab, setTab] = useState<"stats" | "reports" | "sure" | "checks" | "names" | "heights" | "held" | "limits" | "poi">("stats");
   // 名前のない建物（「〇〇が入る建物」）の件数
   const poiCount = usePoiOnlyCount();
   // 新着の指摘の件数（タブの頭に出す。反映・保留・破棄したら数え直す）
@@ -466,6 +467,9 @@ export function AdminPage() {
               <button role="tab" aria-selected={tab === "held"} className={tab === "held" ? "btn btn--primary" : "btn"} onClick={() => setTab("held")}>
                 保留
               </button>
+              <button role="tab" aria-selected={tab === "limits"} className={tab === "limits" ? "btn btn--primary" : "btn"} onClick={() => setTab("limits")}>
+                無料の制限
+              </button>
               <button role="tab" aria-selected={tab === "poi"} className={tab === "poi" ? "btn btn--primary" : "btn"} onClick={() => setTab("poi")}>
                 名前のない建物{poiCount !== null && <span className="admin__badge">{poiCount.toLocaleString()}件</span>}
               </button>
@@ -478,6 +482,8 @@ export function AdminPage() {
               <ReportsPanel key="sure" initial="sure" onChanged={() => setReportsTick((n) => n + 1)} />
             ) : tab === "held" ? (
               <HeldPanel />
+            ) : tab === "limits" ? (
+              <LimitsPanel />
             ) : tab === "heights" ? (
               <HeightConflictsPanel />
             ) : tab === "names" ? (

@@ -7,9 +7,6 @@ import { useQuota } from "./quota";
 /** 有料プランの月額（表示用。Stripe の価格を変えたらここも変える） */
 export const PLAN_PRICE_TEXT = "月980円";
 
-/** 無料で会社の絞り込みをしたとき、地図に出す建物の上限 */
-export const FREE_FILTER_LIMIT = 10;
-
 /** 会社の絞り込みを上限で切ったときの案内（ほかに何件あるか＋有料プランへ） */
 export function FilterLimitNote({ shown, total, onClose, inline = false }: { shown: number; total: number; onClose?: () => void; inline?: boolean }) {
   const auth = useAuth();

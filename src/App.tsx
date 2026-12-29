@@ -32,7 +32,7 @@ import { AccountPage } from "./pages/Account";
 import { PaidWelcome } from "./components/PaidWelcome";
 import { MovedNotice } from "./components/MovedNotice";
 import { useAuth } from "./auth/auth";
-import { FilterLimitNote, FREE_FILTER_LIMIT, QuotaBadge } from "./plan/QuotaUI";
+import { FilterLimitNote, QuotaBadge } from "./plan/QuotaUI";
 import { useQuota } from "./plan/quota";
 import { AdminPage } from "./pages/Admin";
 import { ReitListPage } from "./pages/ReitList";
@@ -227,21 +227,21 @@ export default function App() {
       today,
     });
   }, [vm, mapMode, hintsActive, hintIndex, today]);
-  // 無料プランでは、会社の絞り込みで地図に出す建物を FREE_FILTER_LIMIT 件までにする（今月もう開いた建物を優先）
+  // 無料プランでは、会社の絞り込みで地図に出す建物を、設定した件数（管理ページの「無料の制限」。空なら制限なし）までにする（今月もう開いた建物を優先）
   // 今月開いた建物の一覧が変わったときだけ作り直す（件数の状態のほかの変化では作り直さない）
   const seenSet = useMemo(() => new Set(quota.seenKeys), [quota.seenKeys]);
   const seenCid = useCallback((cid: string) => seenSet.has(`osm:${cid}`) || seenSet.has(cid), [seenSet]);
-  // 選ぶ10件は、絞り込んだときに見ていた場所から近い順（地図を動かしても入れ替わらないよう、その時点の中心で固定）
+  // 選ぶ建物は、絞り込んだときに見ていた場所から近い順（地図を動かしても入れ替わらないよう、その時点の中心で固定）
   const filterCenter = useMemo(() => centerRef.current, [mapMode]); // eslint-disable-line react-hooks/exhaustive-deps
   const hintMatchedShown = useMemo(() => {
-    if (!hintMatched || quota.unlimited || hintMatched.size <= FREE_FILTER_LIMIT) return hintMatched;
+    if (!hintMatched || hintMatched.size <= quota.filterLimit) return hintMatched;
     const near = listRowsBase ? sortRows(listRowsBase, filterCenter).map((r) => r.cid).filter((c): c is string => !!c && hintMatched.has(c)) : [];
     const nearSet = new Set(near);
     const ordered = [...near, ...[...hintMatched].filter((c) => !nearSet.has(c))];
     // 今月もう開いた建物を先に（並べ替えは安定なので、それ以外は近い順のまま）
     ordered.sort((a, b) => Number(seenCid(b)) - Number(seenCid(a)));
-    return new Set(ordered.slice(0, FREE_FILTER_LIMIT));
-  }, [hintMatched, quota.unlimited, seenCid, listRowsBase, filterCenter]);
+    return new Set(ordered.slice(0, quota.filterLimit));
+  }, [hintMatched, quota.filterLimit, seenCid, listRowsBase, filterCenter]);
   // 建物全体を会社の色で塗る（通常表示のときだけ。フィルター中は該当の強調を優先）
   // REIT の「何系か」（会社名の補足）。REIT の建物をスポンサーの会社の色で塗るのに使う（2026-12-02 ユーザー指示）
   const noteIdx = useCompanyNoteIndex();
@@ -382,12 +382,12 @@ export default function App() {
 
   // 特定の1社・1つの REIT を選んだときの建物一覧（地図の強調と同じ判定）。並び替えは中心が動いたときだけ
   const listRows = useMemo(() => (listRowsBase ? sortRows(listRowsBase, mapCenter) : null), [listRowsBase, mapCenter]);
-  // 無料プランでは、一覧も地図に出している建物（FREE_FILTER_LIMIT 件）だけにする
+  // 無料プランでは、一覧も地図に出している建物だけにする
   const listRowsShown = useMemo(() => {
-    if (!listRows || quota.unlimited) return listRows;
+    if (!listRows || quota.filterLimit === Infinity) return listRows;
     const keep = listRows.filter((r) => (r.cid !== undefined && hintMatchedShown ? hintMatchedShown.has(r.cid) : true));
-    return keep.slice(0, FREE_FILTER_LIMIT);
-  }, [listRows, quota.unlimited, hintMatchedShown]);
+    return keep.slice(0, quota.filterLimit);
+  }, [listRows, quota.filterLimit, hintMatchedShown]);
   const selectedListKey = useMemo(() => {
     if (!listRows || !vm) return null;
     const selCid = selected ? vm.featureByFid.get(selected.fid)?.properties.candidate_id.replace(/^osm:/, "") : national?.cid;

@@ -5,7 +5,7 @@
  * - 上限：ログインなし（ゲスト）と無料会員で別。有料プラン（active・trialing）は無制限で、数えない
  * - 上限の値は Supabase の app_settings 表（key = 'free_limits'、value = {"guest":20,"member":100,"report_bonus":20}）から読む。
  *   会員は、その月に採用された指摘1件ごとに上限が report_bonus 件増える
- *   管理画面で書き換えれば、公開し直さずに変えられる。読めないときは DEFAULT_LIMITS
+ *   管理ページの「無料の制限」で書き換えれば、公開し直さずに変えられる。読めないときは DEFAULT_LIMITS
  * - 数えた記録：ゲストはこの端末（localStorage）、会員は Supabase の building_views 表（本人の行だけ読み書きできる）
  * - 月の切り替えは日本時間の1日
  * 注意：画面の上での制限。データファイルを直接開けば見られる（本格的に守るにはサーバー経由の配信が要る）
@@ -19,8 +19,10 @@ export interface FreeLimits {
   member: number;
   /** 会員：その月に採用された指摘1件ごとに増える件数 */
   reportBonus: number;
+  /** 会社で絞り込んだとき、地図と一覧に出す建物の数。設定がなければ制限なし（2026-12-29 ユーザー指示） */
+  filter: number;
 }
-export const DEFAULT_LIMITS: FreeLimits = { guest: 20, member: 100, reportBonus: 20 };
+export const DEFAULT_LIMITS: FreeLimits = { guest: 20, member: 100, reportBonus: 20, filter: Infinity };
 
 /** 日本時間の年月（例: 2026-11） */
 export function monthKey(now = Date.now()): string {
@@ -31,7 +33,7 @@ export function monthKey(now = Date.now()): string {
 export function parseLimits(v: unknown): FreeLimits {
   const o = (v ?? {}) as Record<string, unknown>;
   const n = (x: unknown, d: number) => (typeof x === "number" && Number.isFinite(x) && x >= 0 ? Math.floor(x) : d);
-  return { guest: n(o.guest, DEFAULT_LIMITS.guest), member: n(o.member, DEFAULT_LIMITS.member), reportBonus: n(o.report_bonus, DEFAULT_LIMITS.reportBonus) };
+  return { guest: n(o.guest, DEFAULT_LIMITS.guest), member: n(o.member, DEFAULT_LIMITS.member), reportBonus: n(o.report_bonus, DEFAULT_LIMITS.reportBonus), filter: n(o.filter, 0) || DEFAULT_LIMITS.filter };
 }
 
 /** 会員のその月の上限（基本＋採用された指摘の件数×追加分） */
@@ -99,6 +101,8 @@ export interface QuotaState {
   memberLimit: number;
   /** 採用された指摘1件ごとに増える件数 */
   reportBonus: number;
+  /** 会社で絞り込んだとき、地図と一覧に出す建物の数（制限なしは Infinity） */
+  filterLimit: number;
   /** 今月採用された指摘の数（会員） */
   adopted: number;
   used: number;
@@ -114,7 +118,7 @@ export interface QuotaState {
   record: (key: string) => void;
 }
 
-const UNLIMITED: QuotaState = { unlimited: true, member: false, limit: Infinity, memberLimit: Infinity, used: 0, remaining: Infinity, ready: true, canView: () => true, hasSeen: () => true, seenKeys: [], record: () => {}, reportBonus: 0, adopted: 0 };
+const UNLIMITED: QuotaState = { unlimited: true, member: false, limit: Infinity, memberLimit: Infinity, used: 0, remaining: Infinity, ready: true, canView: () => true, hasSeen: () => true, seenKeys: [], record: () => {}, reportBonus: 0, filterLimit: Infinity, adopted: 0 };
 const Ctx = createContext<QuotaState>(UNLIMITED);
 export const useQuota = () => useContext(Ctx);
 
@@ -127,7 +131,24 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
   // 未会員：同じ接続元（IPアドレス）からの上限に届いたか（サーバーが判定。別のブラウザで回避されないように）
   const [ipBlocked, setIpBlocked] = useState(false);
   const member = !!auth.userId;
-  const unlimited = !auth.configured || auth.paid;
+  // 管理者は有料プランがなくても無制限（サーバーが判定する。2026-12-29 ユーザー指示）
+  const [admin, setAdmin] = useState(false);
+  useEffect(() => {
+    setAdmin(false);
+    if (!auth.userId) return;
+    let alive = true;
+    void (async () => {
+      const token = (await supabase()?.auth.getSession())?.data.session?.access_token;
+      if (!token) return;
+      const r = await fetch("/api/reporter", { headers: { authorization: `Bearer ${token}` } });
+      const d = r.ok ? ((await r.json()) as { admin?: boolean }) : null;
+      if (alive) setAdmin(d?.admin === true);
+    })().catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, [auth.userId]);
+  const unlimited = !auth.configured || auth.paid || admin;
 
   // 上限の値（Supabase の app_settings）
   useEffect(() => {
@@ -208,7 +229,7 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
       if (!auth.configured || !ready) return;
       setSeen((prev) => {
         if (prev.has(key)) return prev;
-        if (!auth.paid && prev.size >= limit) return prev;
+        if (!auth.paid && !admin && prev.size >= limit) return prev;
         const next = new Set(prev).add(key);
         const sb = supabase();
         if (auth.userId) void sb?.from("building_views").insert({ user_id: auth.userId, month, building_key: key }).then(() => {});
@@ -234,7 +255,7 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
         return next;
       });
     },
-    [auth.configured, auth.paid, ready, limit, auth.userId, month],
+    [auth.configured, auth.paid, admin, ready, limit, auth.userId, month],
   );
 
   const value = useMemo<QuotaState>(() => {
@@ -246,6 +267,7 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
       limit,
       memberLimit: limits.member,
       reportBonus: limits.reportBonus,
+      filterLimit: limits.filter,
       adopted,
       used: Math.min(seen.size, limit),
       remaining: ipBlocked && !auth.userId ? 0 : Math.max(0, limit - seen.size),
@@ -255,7 +277,7 @@ export function QuotaProvider({ children }: { children: React.ReactNode }) {
       seenKeys: seenList,
       record,
     };
-  }, [unlimited, auth.configured, auth.userId, ipBlocked, member, limit, limits.member, limits.reportBonus, adopted, seen, seenList, ready, record]);
+  }, [unlimited, auth.configured, auth.userId, ipBlocked, member, limit, limits.member, limits.reportBonus, limits.filter, adopted, seen, seenList, ready, record]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
 

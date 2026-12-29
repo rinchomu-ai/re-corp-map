@@ -239,9 +239,9 @@ export function AccountPage() {
                 </>
               )}
             </dl>
-            {planLoaded && !auth.paid && (
+            {planLoaded && !quota.unlimited && (
               <p className="muted small">
-                無料の会員は、建物の会社の情報（運営・所有・設計・施工など）を月{quota.unlimited ? "" : quota.memberLimit}件まで見られます（同じ建物は何度開いても1件）。指摘が採用されると、1件ごとにその月の上限が{quota.reportBonus}件増えます。有料プラン（{PLAN_PRICE_TEXT}）なら無制限です。
+                無料の会員は、建物の会社の情報（運営・所有・設計・施工など）を月{quota.memberLimit}件まで見られます（同じ建物は何度開いても1件）。指摘が採用されると、1件ごとにその月の上限が{quota.reportBonus}件増えます。有料プラン（{PLAN_PRICE_TEXT}）なら無制限です。
               </p>
             )}
             <div className="account__billing">

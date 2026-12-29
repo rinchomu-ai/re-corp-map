@@ -19,7 +19,7 @@
  */
 import { spawn, spawnSync } from "node:child_process";
 import { appendFileSync, copyFileSync, existsSync, mkdirSync, openSync, closeSync, readdirSync, readFileSync, renameSync, statSync, unlinkSync, writeFileSync } from "node:fs";
-import { basename, join } from "node:path";
+import { basename, join, resolve } from "node:path";
 
 const ROOT = join(import.meta.dirname, "..");
 const OPS = join(ROOT, "ops");
@@ -248,7 +248,7 @@ function fetchSource(src, opts = {}) {
         return false;
       }
     }
-    const result = join(ROOT, sub(cfg.output));
+    const result = resolve(ROOT, sub(cfg.output)); // {OUT} は絶対パスになるので join ではつながらない
     if (!existsSync(result) || statSync(result).mtimeMs < t0) {
       log(`${src}：出力 ${cfg.output} が更新されなかった`);
       setLast(src, { lastFail: new Date().toISOString() });
