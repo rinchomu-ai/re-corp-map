@@ -10,7 +10,7 @@ const read = (f: string) => JSON.parse(readFileSync(f, "utf8"));
 const fix = new Set<string>(read("public/data/heights/fix.json").cids);
 const text = read("public/data/heights/text.json").heights as Record<string, (number | null)[]>;
 const tags = read("data/curated/building-tags.json") as Record<string, [number | null, number | null, string | null]>;
-for (const s of (read("data/curated/building-splits.json") as BuildingSplits).parts) tags[s.cid] = [null, s.levels, null];
+for (const s of (read("data/curated/building-splits.json") as BuildingSplits).parts) tags[s.cid] = [s.height ?? null, s.levels, null];
 const cids = new Set<string>();
 for (const f of readdirSync("public/data/hd")) if (f.endsWith(".json")) for (const cid of Object.keys(read(`public/data/hd/${f}`))) cids.add(cid);
 // 独自の建物候補（確認済みの建物はこちらにある）

@@ -7,6 +7,8 @@ export interface TriviaVideo {
   url: string;
   added_at: string;
   note?: string;
+  /** "report"＝動画ではなく、利用者の指摘を公開資料と照らしたもの（時刻なし・url は照らした資料） */
+  kind?: "report";
 }
 
 export interface TriviaItem {
@@ -17,7 +19,7 @@ export interface TriviaItem {
   text: string;
   /** videos のキー（YouTube の動画ID） */
   video: string;
-  /** 動画内の時刻 "mm:ss" または "h:mm:ss" */
+  /** 動画内の時刻 "mm:ss" または "h:mm:ss"（利用者の指摘は空） */
   t: string;
   place_note?: string;
 }
@@ -63,7 +65,7 @@ export function validateTrivia(f: TriviaFile): string[] {
     if (!it.id || ids.has(it.id)) errs.push(`${at}: id が空か重複`);
     ids.add(it.id);
     if (!f.videos[it.video]) errs.push(`${at}: videos に ${it.video} がない`);
-    if (toSeconds(it.t) === null) errs.push(`${at}: 時刻 ${it.t} の形式が違う`);
+    if (f.videos[it.video]?.kind !== "report" && toSeconds(it.t) === null) errs.push(`${at}: 時刻 ${it.t} の形式が違う`);
     if (!it.text?.trim() || !it.name?.trim()) errs.push(`${at}: name / text が空`);
     for (const c of it.cids ?? []) if (!/^(way|relation)\/\d+$/.test(normCid(c))) errs.push(`${at}: 建物ID ${c} の形式が違う`);
   }

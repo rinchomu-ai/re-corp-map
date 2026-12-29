@@ -401,7 +401,7 @@ type Research = {
   name: string;
   checked_at: string;
   /** share_pct は出典に書かれた建物の所有割合（区分所有・共有持分）。出資比率ではない。補完・調整はしない */
-  relations: { role: string; company: string; source_url: string; note?: string; share_pct?: number; ownership?: string }[];
+  relations: { role: string; company: string; source_url: string; note?: string; share_pct?: number; ownership?: string; /** 関わっていた期間（出典にある時だけ。"2026-04" の形） */ valid_from?: string; valid_to?: string }[];
 };
 const RESEARCH_LABEL: Record<string, string> = { developer: "開発・建築主", owner: "所有者", operator: "運営", property_manager: "管理会社", general_contractor: "施工", designer: "設計" };
 // 位置は重点エリアの一覧（data/focus/<area>.json）から
@@ -436,8 +436,8 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
       role_label: hq ? /^入居（[^）]+）/.exec(rel0.note!)![0] : RESEARCH_LABEL[rel.role],
       company: rel.company,
       company_wikidata: `research:${rel.company}`,
-      valid_from: null,
-      valid_to: null,
+      valid_from: rel.valid_from ?? null,
+      valid_to: rel.valid_to ?? null,
       reference_urls: [rel.source_url],
       // 入居は件数が多いので、前置きを省いて短くする（地域ファイルの大きさのため）
       flags: [hq ? rel.note! : `個別調査（${r.checked_at}、公開資料から。人の確認前）${rel.note ? `：${rel.note}` : ""}`],

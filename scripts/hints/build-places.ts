@@ -13,7 +13,7 @@ const buckets: Record<string, PlaceRow>[] = Array.from({ length: PLACE_BUCKETS }
 const extra = JSON.parse(readFileSync("data/curated/building-places.json", "utf8")) as Record<string, [number, number]>;
 // 地図の形に付いている高さ・階数・種別（scripts/hints/fill-places.ts）。棟ごとに分けた建物は、元の輪郭の値ではなく棟の階数を使う
 const tags = JSON.parse(readFileSync("data/curated/building-tags.json", "utf8")) as Record<string, [number | null, number | null, string | null]>;
-for (const s of (JSON.parse(readFileSync("data/curated/building-splits.json", "utf8")) as BuildingSplits).parts) tags[s.cid] = [null, s.levels, null];
+for (const s of (JSON.parse(readFileSync("data/curated/building-splits.json", "utf8")) as BuildingSplits).parts) tags[s.cid] = [s.height ?? null, s.levels, null];
 let n = 0;
 let missing = 0;
 for (const f of readdirSync(src)) {

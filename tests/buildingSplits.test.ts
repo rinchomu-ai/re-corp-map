@@ -34,3 +34,10 @@ test("独自の番号だけ OSM リンクを出さない", () => {
   expect(isOwnShape("osm:way/900000000001")).toBe(true);
   expect(isOwnShape("way/1567079472")).toBe(false);
 });
+
+test("資料の高さがある棟は、階数からの推定ではなくその高さで描く", () => {
+  const out = splitFeatures([], splits) as { properties: { candidate_id: string; height_m: number | null; render_height: number; render_height_basis: string } }[];
+  const p = (cid: string) => out.find((f) => f.properties.candidate_id === `osm:${cid}`)!.properties;
+  expect(p("way/1592281404")).toMatchObject({ height_m: 199.45, render_height: 199.45, render_height_basis: "source_height" });
+  expect(p("way/900000000001")).toMatchObject({ height_m: null, render_height: 42.9, render_height_basis: "levels_estimate" });
+});

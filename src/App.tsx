@@ -51,7 +51,7 @@ import { measuredHeightOf, PLATEAU_ATTRIBUTION } from "./domain/plateau";
 import { MatchList } from "./components/MatchList";
 import { useHere } from "./data/geoAllowed";
 import { isHintsLoading } from "./data/hintShards";
-import { distanceKm, isListMode, matchRows, sortRows, type MatchRow } from "./domain/matchList";
+import { isListMode, matchRows, sortRows, type MatchRow } from "./domain/matchList";
 
 const STYLE_URL = import.meta.env.VITE_BASEMAP_STYLE_URL || "https://tiles.openfreemap.org/styles/positron";
 const DEFAULT_MODE = (import.meta.env.VITE_DEFAULT_MODE || "auto") as "auto" | DataMode;
@@ -85,9 +85,8 @@ export default function App() {
   /** 案内を出した建物の高さ・階数（対象外の建物をタップしたとき） */
   const [noticeSize, setNoticeSize] = useState<{ height: number | null; levels: number | null; cid?: string } | null>(null);
   const [national, setNational] = useState<NationalBuilding | null>(null);
-  /** 地図の中心（建物一覧を近い順に並べるため。移動が止まったときだけ更新） */
-  const [mapCenter, setMapCenter] = useState<{ lng: number; lat: number }>({ lng: INITIAL_VIEW.center[0], lat: INITIAL_VIEW.center[1] });
-  const centerRef = useRef(mapCenter);
+  /** 地図の中心 */
+  const centerRef = useRef<{ lng: number; lat: number }>({ lng: INITIAL_VIEW.center[0], lat: INITIAL_VIEW.center[1] });
   /** リンクや「← 地図」で開いた建物を指す目印（その建物を選んでいる間だけ出す。2026-12-22） */
   const [spot, setSpot] = useState<{ cid: string; lng: number; lat: number } | null>(null);
   /** 会社の色・会社名を地図に付ける範囲（見えている所の周り）。全国の約21万棟に付けると、タイルが届くたびに全部を調べ直して動きがカクつくため（2026-12-22） */
@@ -95,16 +94,11 @@ export default function App() {
     const [lng, lat] = readSavedView()?.center ?? INITIAL_VIEW.center;
     return growBox([lng - 0.03, lat - 0.03, lng + 0.03, lat + 0.03]);
   });
-  const listModeRef = useRef(false);
-  listModeRef.current = isListMode(mapMode);
   const onMoveEnd = useCallback((c: { lng: number; lat: number }, view: Box) => {
     centerRef.current = c;
-    if (listModeRef.current) setMapCenter(c); // 建物一覧を近い順に並べるときだけ、画面全体を作り直す
     const v = limitView(view, c);
     setNearBox((b) => (covers(b, v) ? b : growBox(v)));
   }, []);
-  // 一覧を出す絞り込みに変えたら、いまの中心に合わせる
-  useEffect(() => setMapCenter(centerRef.current), [mapMode]);
   // 未検証の参考情報も地図・フィルターに常に使う（切替の帯は 2026-11-20 に廃止。ユーザー決定）
   const showHints = true;
   const hintIndex = useHintIndex();
@@ -382,12 +376,10 @@ export default function App() {
     [vm],
   );
 
-  // 特定の1社・1つの REIT を選んだときの建物一覧（地図の強調と同じ判定）。並び替えは中心が動いたときだけ
-  // 現在地を許可していないときは高さ順から出す。許可済みで地図がまだ最初の東京駅のままなら、東京駅ではなく現在地から近い順にする（2026-12-29）
+  // 特定の1社・1つの REIT を選んだときの建物一覧（地図の強調と同じ判定）
+  // 近い順は、いつも現在地から（地図の中心ではない）。現在地が分からない間は高さ順で出す（2026-12-29 ユーザー指示）
   const geo = useHere(isListMode(mapMode));
-  const atStart = distanceKm(mapCenter, { lng: INITIAL_VIEW.center[0], lat: INITIAL_VIEW.center[1] }) < 0.05;
-  const listFrom = atStart && geo.here ? geo.here : mapCenter;
-  const listRows = useMemo(() => (listRowsBase ? sortRows(listRowsBase, listFrom) : null), [listRowsBase, listFrom]);
+  const listRows = useMemo(() => (listRowsBase ? sortRows(listRowsBase, geo.here) : null), [listRowsBase, geo.here]);
   // 無料プランでは、一覧も地図に出している建物だけにする
   const listRowsShown = useMemo(() => {
     if (!listRows || quota.filterLimit === Infinity) return listRows;
@@ -676,9 +668,8 @@ export default function App() {
           <MatchList
             rows={listRowsShown ?? listRows}
             resetKey={`${mapMode.kind}|${mapMode.companyId}|${mapMode.kind === "company" ? (mapMode.roles?.join(",") ?? "") : ""}|${hintsActive}`}
-            byDistance
-            defaultSort={geo.allowed ? "near" : "height"}
-            nearFrom={listFrom === geo.here ? "現在地" : "地図の中心"}
+            byDistance={!!geo.here}
+            onAskHere={geo.ask}
             loading={hintsActive && isHintsLoading()}
             cidOf={(r) => r.cid ?? (r.fid !== undefined ? vm?.featureByFid.get(r.fid)?.properties.candidate_id.replace(/^osm:/, "") : undefined)}
             selectedKey={selectedListKey}

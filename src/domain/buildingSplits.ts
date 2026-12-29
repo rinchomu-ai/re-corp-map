@@ -7,6 +7,8 @@ export interface SplitPart {
   cid: string;
   name: string;
   levels: number | null;
+  /** 資料で分かっている高さ（m）。なければ階数から推定 */
+  height?: number;
   basis: string;
   geometry: Geometry;
   /** 元の建物に付いていた会社のうち、こちらの棟のもの */
@@ -34,14 +36,14 @@ export function splitFeatures<T extends { id: number; properties: { fid: number;
         candidate_id: `osm:${s.cid}`,
         name: s.name,
         address: null,
-        height_m: null,
+        height_m: s.height ?? null,
         levels: s.levels,
         building: null,
         coverage_status: "building_candidate",
         dup: null,
-        render_height: s.levels ? Math.round(s.levels * 33) / 10 : 9,
+        render_height: s.height ?? (s.levels ? Math.round(s.levels * 33) / 10 : 9),
         render_min_height: 0,
-        render_height_basis: s.levels ? "levels_estimate" : "default",
+        render_height_basis: s.height ? "source_height" : s.levels ? "levels_estimate" : "default",
         src_ver: splits.checked,
       },
       geometry: s.geometry,

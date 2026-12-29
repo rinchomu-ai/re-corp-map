@@ -14,4 +14,10 @@ describe("豆知識", () => {
     expect(validateTrivia(f)).toEqual([]);
     expect(buildTriviaIndex(f).get("way/929171294")?.length).toBeGreaterThan(0);
   });
+  it("利用者の指摘から入れた豆知識は、時刻がなくてもよい（動画は時刻が要る）", () => {
+    const item = { id: "a", cids: ["way/1"], name: "ビル", text: "話", video: "v", t: "" };
+    const file = (kind?: "report"): TriviaFile => ({ videos: { v: { title: "資料", url: "https://example.com/", added_at: "2026-12-29", kind } }, items: [item] });
+    expect(validateTrivia(file("report"))).toEqual([]);
+    expect(validateTrivia(file())).toHaveLength(1);
+  });
 });

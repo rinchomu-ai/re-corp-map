@@ -11,16 +11,14 @@ interface Props {
   rows: MatchRow[];
   /** 会社が変わったら畳み具合・表示件数を戻すためのキー */
   resetKey: string;
-  /** 地図の中心から近い順か（中心が分からないときは false） */
+  /** 現在地が分かっていて、行が近い順に並んでいるか */
   byDistance: boolean;
+  /** 「近い順」を押したとき、現在地がまだなら取りに行く（ブラウザが許可を聞く）。取れたら true */
+  onAskHere?: () => Promise<boolean>;
   selectedKey?: string | null;
   onPick: (row: MatchRow) => void;
   /** 畳んだ一覧を開いたとき（スマホ幅で概要カードと重ならないよう閉じるため）。narrow = スマホ幅か */
   onExpand?: (narrow: boolean) => void;
-  /** 最初の並べ方。利用者が選んだら、そちらを使う */
-  defaultSort?: "near" | "height";
-  /** 近い順の基準（案内に出す言葉） */
-  nearFrom?: string;
   /** 地図上の建物ID（"way/123"）。高さを引くため */
   cidOf?: (row: MatchRow) => string | undefined;
   /** 会社データを読んでいる途中か（件数がまだ増える） */
@@ -38,12 +36,15 @@ function isNarrow(): boolean {
 }
 
 /** 絞り込み中に強調されている建物の一覧。行をタップすると地図がその建物へ移動して選択する */
-export function MatchList({ rows, resetKey, byDistance, selectedKey, onPick, onExpand, defaultSort = "near", nearFrom = "地図の中心", cidOf = (r) => r.cid, loading = false, footer }: Props) {
+export function MatchList({ rows, resetKey, byDistance, selectedKey, onPick, onExpand, onAskHere, cidOf = (r) => r.cid, loading = false, footer }: Props) {
   const [open, setOpen] = useState(true);
   const [shown, setShown] = useState(LIST_PAGE);
   /** 利用者が選んだ並べ方（まだなら null）。会社を変えてもそのまま */
   const [chosen, setChosen] = useState<"near" | "height" | null>(null);
-  const byHeight = (chosen ?? defaultSort) === "height";
+  /** 現在地を聞いている途中・使えなかった */
+  const [asking, setAsking] = useState<"wait" | "failed" | null>(null);
+  // 現在地が分からない間は、近い順を選んでいても高さ順で出す
+  const byHeight = chosen === "height" || !byDistance;
   const heights = useListHeights(byHeight);
   useEffect(() => {
     setShown(LIST_PAGE);
@@ -67,8 +68,11 @@ export function MatchList({ rows, resetKey, byDistance, selectedKey, onPick, onE
   const sortBy = (h: boolean) => {
     setChosen(h ? "height" : "near");
     setShown(LIST_PAGE);
+    setAsking(null);
+    if (h || byDistance) return;
+    setAsking("wait");
+    void (onAskHere?.() ?? Promise.resolve(false)).then((ok) => setAsking(ok ? null : "failed"));
   };
-  const near = byDistance ? "近い順" : "名前順";
 
   return (
     <section className={`matchlist ${open ? "matchlist--open" : ""}`} aria-label="強調されている建物の一覧">
@@ -87,18 +91,21 @@ export function MatchList({ rows, resetKey, byDistance, selectedKey, onPick, onE
             <>
               <div className="matchlist__sort" role="group" aria-label="並べ方">
                 <button aria-pressed={!byHeight} onClick={() => sortBy(false)}>
-                  {near}
+                  現在地から近い順
                 </button>
                 <button aria-pressed={byHeight} onClick={() => sortBy(true)}>
                   高さ順
                 </button>
               </div>
               <div className="matchlist__note" role="status">
-                {byHeight && heights === "loading"
-                  ? "高さを読み込み中…"
-                  : byHeight && heights === "error"
-                    ? `高さを読めませんでした。${near}で出しています`
-                    : `${byHeight ? "高い順（高さ不明は最後）" : byDistance ? `${nearFrom}から近い順` : "名前順"}・タップでその建物へ移動`}
+                {asking === "wait" && "現在地を確認しています…"}
+                {asking === "failed" && "現在地が使えないため、高さ順で出しています。使うには、ブラウザの設定でこのサイトの位置情報を許可してください"}
+                {!asking &&
+                  (byHeight && heights === "loading"
+                    ? "高さを読み込み中…"
+                    : byHeight && heights === "error"
+                      ? "高さを読めませんでした。もう一度開き直してください"
+                      : `${byHeight ? "高い順（高さ不明は最後）" : "現在地から近い順"}・タップでその建物へ移動`)}
               </div>
             </>
           )}

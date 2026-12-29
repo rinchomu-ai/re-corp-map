@@ -35,6 +35,15 @@ export function useTriviaFile(): TriviaFile | null {
 function TriviaSource({ file, it }: { file: TriviaFile; it: TriviaItem }) {
   const v = file.videos[it.video];
   if (!v) return null;
+  if (v.kind === "report")
+    return (
+      <span className="trivia__src">
+        利用者の指摘から・照らした資料：
+        <a href={v.url} target="_blank" rel="noopener noreferrer">
+          {v.title}
+        </a>
+      </span>
+    );
   return (
     <span className="trivia__src">
       出典：
@@ -59,7 +68,7 @@ export function TriviaSection({ cid }: { cid: string | null | undefined }) {
     <div className="trivia" aria-label="豆知識">
       <div className="trivia__head">
         <span>豆知識</span>
-        <span className="trivia__tag">動画内の発言・未確認</span>
+        <span className="trivia__tag">{items.some((it) => file.videos[it.video]?.kind === "report") ? "動画内の発言・利用者の指摘／未確認" : "動画内の発言・未確認"}</span>
       </div>
       <ul className="trivia__list">
         {items.map((it) => (
@@ -118,7 +127,7 @@ export function TriviaListPage() {
       </header>
       <div className="page__body">
         <p className="trivia__lead">
-          動画で語られた建物の話を、動画ごとにまとめています（{total}件）。どれも<strong>動画内の発言で、内容は確認していません</strong>。出典の時刻から動画で確かめられます。
+          動画で語られた建物の話と利用者の指摘を、出どころごとにまとめています（{total}件）。どれも<strong>動画内の発言か利用者の指摘で、内容は確認していません</strong>。出典の時刻から動画で確かめられます。
         </p>
         <input className="trivia__search" type="search" placeholder="建物名・言葉で絞り込み" value={q} onChange={(e) => setQ(e.target.value)} aria-label="豆知識を絞り込む" />
         {!file && <p>読み込み中…</p>}

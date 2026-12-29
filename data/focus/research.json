@@ -44746,7 +44746,7 @@
    ]
   },
   "way/151481757": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-29",
    "unknown": [],
    "name": "汐留シティセンター",
    "relations": [
@@ -44784,7 +44784,8 @@
      "role": "property_manager",
      "company": "三井不動産",
      "source_url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/toplevel-certification-files-r2_shiodomecitycenter",
-     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）"
+     "note": "管理会社（東京都環境局 トップレベル事業所認定資料 令和2年度 の建物諸元）",
+     "valid_to": "2026-03"
     },
     {
      "role": "operator",
@@ -44859,22 +44860,18 @@
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「汐留シティセンター」（東京都港区東新橋一丁目5番2号）・主たる用途 事務所・区分：特定テナント等事業者（事業所＝テナント区画）・資料上の名称「森永乳業株式会社」"
     },
     {
-     "role": "developer",
-     "company": "Alderney Investments Pte Ltd",
-     "source_url": "https://bb-building.net/tokyo/deta/122.html",
-     "note": "建築主 三井不動産・Alderney Investments Pte Ltd。汐留シティセンター（2003年・43階）bb-building。照合:名前一致・48m"
+     "role": "property_manager",
+     "company": "東急コミュニティー",
+     "valid_from": "2026-04",
+     "source_url": "https://kjrm-sto.com/fund_001/assets/pdf/report_20260630.pdf",
+     "note": "オフィス・施設全体の管理（PM・BM）。管理会社が変わったことは運用報告書に記載があるが会社名はなく、会社名と時期は利用者の指摘による・未確認"
     },
     {
-     "role": "designer",
-     "company": "ケビンローシュ・ジョンディンカルー・アンド・アソシエイツ日本設計",
-     "source_url": "https://bb-building.net/tokyo/deta/122.html",
-     "note": "設計 ケビンローシュ・ジョンディンカルー・アンド・アソシエイツ　日本設計。汐留シティセンター（2003年・43階）bb-building。照合:名前一致・49m"
-    },
-    {
-     "role": "developer",
-     "company": "AlderneyInvestmentsPteLtd",
-     "source_url": "https://bb-building.net/tokyo/deta/122.html",
-     "note": "建築主 三井不動産・Alderney Investments Pte Ltd。汐留シティセンター（2003年・43階）bb-building。照合:名前一致・49m"
+     "role": "property_manager",
+     "company": "JLLリテールマネジメント",
+     "valid_from": "2026-04",
+     "source_url": "https://jll-rm.co.jp/records/shiodome_city_center/",
+     "note": "商業区画（約60店舗）だけの運営管理。受託開始 2026年4月（同社の実績ページ）"
     }
    ],
    "completed_year": 2003
@@ -116807,6 +116804,12 @@
      "company": "UR都市機構",
      "source_url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7140.html",
      "note": "UR賃貸住宅の団地「勝どきビュータワー」（東京都）の座標付近。UR都市機構の賃貸住宅ページ"
+    },
+    {
+     "role": "developer",
+     "company": "ゴールドクレスト",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/02/048.html",
+     "note": "分譲の売主（全712戸のうち328戸）"
     }
    ]
   },
@@ -119790,12 +119793,6 @@
      "company": "三菱地所",
      "source_url": "https://www.kajima.co.jp/project/detail/202506tsp.html",
      "note": "未確認・名前の一部一致／建築主（発注者）／豊洲セイルパークビル／竣工2025年6月／新築（ページに工事種別の明記なし）／設計:鹿島"
-    },
-    {
-     "role": "developer",
-     "company": "執行役",
-     "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
-     "note": "東京都 建築物環境計画書の建築主（建物番号220087・「豊洲セイルパークビル」・完了・竣工2025.6・延べ89018.5㎡）"
     }
    ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 鹿島建設の実績「豊洲セイルパークビル」（https://www.kajima.co.jp/project/detail/202506tsp.html）。施工:鹿島建設 発注:IHI・三菱地所。"
@@ -127994,12 +127991,6 @@
      "company": "KCJ GROUP",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01157keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「アーバンドックららぽーと豊洲」（東京都江東区豊洲二丁目4番9号）・主たる用途 商業・区分：特定テナント等事業者（事業所＝テナント区画）・資料上の名称「KCJ GROUP株式会社」"
-    },
-    {
-     "role": "developer",
-     "company": "三菱地所執行役",
-     "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
-     "note": "未確認（位置だけで対応・名前の確認なし）。東京都 建築物環境計画書の建築主（建物番号220065・「(仮称)豊洲4-2街区開発計画 A棟」・変更・竣工2025.6・延べ46452.11㎡）"
     }
    ]
   },
@@ -822763,19 +822754,6 @@
     }
    ]
   },
-  "way/462773828": {
-   "checked_at": "2026-12-09",
-   "unknown": [],
-   "name": "グランドシティタワー月島",
-   "relations": [
-    {
-     "role": "developer",
-     "company": "住友不動産",
-     "source_url": "https://tokyorent.jp/search/vacancy/213595/",
-     "note": "TOKYO RENT のブランド特集（シティタワー）に「グランドシティタワー月島」として掲載。地図の建物（名前なし）とは位置の近さだけで対応・未確認"
-    }
-   ]
-  },
   "way/187753919": {
    "checked_at": "2026-12-09",
    "unknown": [],
@@ -969135,6 +969113,77 @@
     }
    ],
    "completed_year": 1992
+  },
+  "way/1592281404": {
+   "checked_at": "2026-12-29",
+   "unknown": [],
+   "name": "グランドシティタワー月島",
+   "completed_year": 2026,
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/20221107_release_tsukishima3kita-_construction_starts.pdf",
+     "note": "月島三丁目北地区第一種市街地再開発事業（A街区・地上58階・高さ約199m・1,285戸）の参加組合員"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/20221107_release_tsukishima3kita-_construction_starts.pdf",
+     "note": "月島三丁目北地区第一種市街地再開発事業（A街区・地上58階・高さ約199m・1,285戸）の参加組合員"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/20221107_release_tsukishima3kita-_construction_starts.pdf",
+     "note": "月島三丁目北地区第一種市街地再開発事業（A街区・地上58階・高さ約199m・1,285戸）の参加組合員"
+    },
+    {
+     "role": "developer",
+     "company": "首都圏不燃建築公社",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/20221107_release_tsukishima3kita-_construction_starts.pdf",
+     "note": "月島三丁目北地区第一種市街地再開発事業（A街区・地上58階・高さ約199m・1,285戸）の参加組合員"
+    },
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/20221107_release_tsukishima3kita-_construction_starts.pdf",
+     "note": "月島三丁目北地区第一種市街地再開発事業（A街区・地上58階・高さ約199m・1,285戸）の設計・施工者"
+    },
+    {
+     "role": "designer",
+     "company": "五洋建設",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/20221107_release_tsukishima3kita-_construction_starts.pdf",
+     "note": "月島三丁目北地区第一種市街地再開発事業（A街区・地上58階・高さ約199m・1,285戸）の設計・施工者"
+    },
+    {
+     "role": "designer",
+     "company": "大建設計",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/20221107_release_tsukishima3kita-_construction_starts.pdf",
+     "note": "月島三丁目北地区第一種市街地再開発事業（A街区・地上58階・高さ約199m・1,285戸）の設計・施工者として五洋建設と並んで記載"
+    }
+   ]
+  },
+  "way/22823728": {
+   "checked_at": "2026-12-29",
+   "unknown": [
+    "general_contractor"
+   ],
+   "name": "アーバンドック ららぽーと豊洲 ANNEX",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://digitalpr.jp/pdf.php?r=38275",
+     "note": "三井ショッピングパーク アーバンドック ららぽーと豊洲（2006年10月開業）は三井不動産の商業施設。この別棟（ANNEX）が三井不動産であることは利用者の指摘による・未確認"
+    },
+    {
+     "role": "operator",
+     "company": "三井不動産",
+     "source_url": "https://digitalpr.jp/pdf.php?r=38275",
+     "note": "三井ショッピングパーク アーバンドック ららぽーと豊洲（2006年10月開業）は三井不動産の商業施設。この別棟（ANNEX）が三井不動産であることは利用者の指摘による・未確認"
+    }
+   ]
   }
  }
 }
