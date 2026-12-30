@@ -9,6 +9,7 @@ import type { BuildingSplits } from "../../src/domain/buildingSplits";
 const read = (f: string) => JSON.parse(readFileSync(f, "utf8"));
 const fix = new Set<string>(read("public/data/heights/fix.json").cids);
 const text = read("public/data/heights/text.json").heights as Record<string, (number | null)[]>;
+const type = read("public/data/heights/type.json").heights as Record<string, number>;
 const tags = read("data/curated/building-tags.json") as Record<string, [number | null, number | null, string | null]>;
 for (const s of (read("data/curated/building-splits.json") as BuildingSplits).parts) tags[s.cid] = [s.height ?? null, s.levels, null];
 const cids = new Set<string>();
@@ -30,7 +31,7 @@ for (const f of readdirSync("public/data/plateau")) {
 const out: Record<string, number> = {};
 for (const cid of cids) {
   const t = text[cid];
-  const h = listHeight(measured.get(cid) ?? null, tags[cid]?.[0] ?? null, tags[cid]?.[1] ?? floors.get(cid) ?? null, t ? { height: t[0] ?? null, levels: t[1] ?? null } : null);
+  const h = listHeight(measured.get(cid) ?? null, tags[cid]?.[0] ?? null, tags[cid]?.[1] ?? floors.get(cid) ?? null, { height: t?.[0] ?? null, levels: t?.[1] ?? null, guess: type[cid] ?? null });
   if (h !== null) out[cid] = h;
 }
 const n = Object.keys(out).length;

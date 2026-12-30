@@ -93,7 +93,7 @@ export function floorsText(above: number | null, below: number | null): string |
 }
 
 /** 高さの表示文言。実測（PLATEAU）> 高さタグ > 階数からの目安 > 不明（地図では仮の高さで描画）の順 */
-export function heightText(height: number | null, levels: number | null, measured: number | null = null, text: { height: number | null; levels: number | null } | null = null, survey: string | null = null): string {
+export function heightText(height: number | null, levels: number | null, measured: number | null = null, text: { height: number | null; levels: number | null; guess?: number | null } | null = null, survey: string | null = null): string {
   // 県の航空測量（建物込みの高さ−地面の高さ）から計算したもの（2026-12-30）
   if (measured !== null && measured > 0 && survey) return `約${Math.round(measured)} m（${survey}から計算）`;
   if (measured !== null && measured > 0) return `${Math.round(measured * 10) / 10} m（実測・PLATEAU）`;
@@ -102,5 +102,7 @@ export function heightText(height: number | null, levels: number | null, measure
   if (text?.height) return `${text.height} m（資料から・未確認）`;
   if (levels !== null && levels > 0) return `約${Math.round(levels * FLOOR_HEIGHT_M)} m（${levels}階からの目安）`;
   if (text?.levels) return `約${Math.round(text.levels * FLOOR_HEIGHT_M)} m（資料の地上${text.levels}階からの目安・未確認）`;
+  // 似た建物（同じ種類・広さ・まわりの様子）の実測の真ん中の値（2026-12-30）
+  if (text?.guess) return `約${Math.round(text.guess)} m（似た建物からの目安）`;
   return `不明（地図では仮に${DEFAULT_RENDER_HEIGHT_M} mで表示）`;
 }

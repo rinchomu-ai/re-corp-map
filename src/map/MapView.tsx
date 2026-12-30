@@ -625,7 +625,7 @@ export function MapView(p: Props) {
         void loadTextHeights().then((hs) => {
           if (mapRef.current !== map) return;
           for (const [cid, t] of hs)
-            setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { th: t.height ?? 0, tl: t.levels ? Math.round(t.levels * 3.3 * 10) / 10 : 0 });
+            setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { th: t.height ?? 0, tl: t.levels ? Math.round(t.levels * 3.3 * 10) / 10 : (t.guess ?? 0) });
         });
       };
       map.on("moveend", loadHeights);

@@ -16,5 +16,8 @@ describe("高さの表示", () => {
   });
   it("どちらもなければ不明と出し、地図の仮の高さを添える", () => {
     expect(heightText(null, null)).toBe("不明（地図では仮に9 mで表示）");
+    // 似た建物からの目安は、ほかに何もないときだけ
+    expect(heightText(null, null, null, { height: null, levels: null, guess: 4.9 })).toBe("約5 m（似た建物からの目安）");
+    expect(heightText(null, 3, null, { height: null, levels: null, guess: 4.9 })).toBe("約10 m（3階からの目安）");
   });
 });

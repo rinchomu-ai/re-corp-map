@@ -6,6 +6,7 @@
  * 地域（マス）ごとのファイルは、地図にそのマスが映ったときだけ読み込む（2026-12-03 から23区全体）
  */
 import { useEffect, useState } from "react";
+import { versioned } from "../data/dataVersion";
 
 /**
  * 地域（ファイル名）と範囲 [西, 南, 東, 北]。
@@ -21,7 +22,8 @@ export const PLATEAU_ATTRIBUTION = "高さ: PLATEAU（国交省, CC BY 4.0）・
 type AreaRef = { key: string; bbox: [number, number, number, number]; by?: string };
 let areaList: Promise<AreaRef[]> | null = null;
 function areasReady(): Promise<AreaRef[]> {
-  areaList ??= fetch(`${import.meta.env.BASE_URL}data/plateau/index.json`)
+  areaList ??= fetch(versioned(`${import.meta.env.BASE_URL}data/plateau/index.json`)) // 公開の直後も古い一覧を使わない（2026-12-30）
+   
     .then((r) => (r.ok ? r.json() : null))
     .catch(() => null)
     .then((f: { areas?: AreaRef[] } | null) => (Array.isArray(f?.areas) && f!.areas.length ? f!.areas : PLATEAU_AREAS));
