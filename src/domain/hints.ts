@@ -3,6 +3,7 @@
  * 確認済み関係（Relationship）とは別系統で扱い、結果も別集合として返す。
  */
 import { tenureMatches } from "./tenure";
+import { abbrOf } from "./companyNotes";
 import { isReitName, type MapMode } from "./logic";
 import { canonicalCompany, companyKey, roleAliasCompany } from "./companyName";
 import { isLastingRole, type Company, type Role } from "./types";
@@ -138,7 +139,7 @@ export function hintCompaniesAsCompanies(index: HintIndex): (Company & { is_unve
   return [...index.companies.values()].map((c) => ({
     company_id: c.id,
     name: c.name,
-    aliases: [],
+    aliases: abbrOf(c.name) ? [abbrOf(c.name)!] : [], // 略称（JRE など）でも検索できるように
     official_website: null,
     display_color: null,
     company_category: c.byRole.has("general_contractor") ? ["general_contractor"] : [],

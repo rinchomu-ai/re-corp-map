@@ -12,7 +12,7 @@ import { href } from "../router";
 import { useHintIndex } from "../components/Hints";
 import { useCompanyNoteIndex } from "../components/CompanyNotes";
 import { PortfolioLine } from "../components/ReitProfile";
-import { formatNote, normalizeCompany } from "../domain/companyNotes";
+import { abbrOf, formatNote, normalizeCompany } from "../domain/companyNotes";
 import { isReitName } from "../domain/logic";
 import type { ReitSponsorsFile } from "../domain/reitSponsors";
 
@@ -114,7 +114,7 @@ export function ReitListPage() {
     return reitRows(profiles, sponsors, noteGroup, counts);
   }, [hints, notes, profiles, sponsors]);
   const s = q.trim().normalize("NFKC");
-  const shown = s ? rows.filter((r) => r.name.includes(s) || r.group.includes(s) || r.code.includes(s) || (r.profile?.aliases ?? []).some((a) => a.includes(s))) : rows;
+  const shown = s ? rows.filter((r) => r.name.includes(s) || (abbrOf(r.name) ?? "").includes(s.toUpperCase()) || r.group.includes(s) || r.code.includes(s) || (r.profile?.aliases ?? []).some((a) => a.includes(s))) : rows;
   const withGroup = rows.filter((r) => r.group).length;
   const listed = rows.filter((r) => r.code).length;
   const opened = open ? rows.find((r) => r.name === open) ?? null : null;
@@ -135,7 +135,7 @@ export function ReitListPage() {
         <p className="trivia__lead">
           REIT（投資法人）{rows.length}件。上場している{listed}件は証券コード、{withGroup}件はスポンサー（何系か）が分かっています。名前を押すと、資産運用会社・スポンサー・経緯・所有の傾向を表の上に開きます。「地図の物件」は地図で所有者として出ている建物の数です。
         </p>
-        <input className="trivia__search" type="search" placeholder="REIT名・スポンサー・証券コードで絞り込み" value={q} onChange={(e) => setQ(e.target.value)} aria-label="REITを絞り込む" />
+        <input className="trivia__search" type="search" placeholder="REIT名・略称・スポンサー・証券コードで絞り込み" value={q} onChange={(e) => setQ(e.target.value)} aria-label="REITを絞り込む" />
         {opened && (
           <section className="reit-list__open" aria-label={`${opened.name} の詳細`}>
             <div className="reit-list__open-head">
@@ -158,6 +158,7 @@ export function ReitListPage() {
               <div key={r.name} className="reit-grid__cell" role="cell">
                 <button type="button" className={`reit-list__name ${open === r.name ? "is-open" : ""}`} aria-expanded={open === r.name} onClick={() => toggle(r.name)}>
                   {r.name}
+                  {abbrOf(r.name) && `（${abbrOf(r.name)}）`}
                 </button>
               </div>
             ))}

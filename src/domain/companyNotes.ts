@@ -5,6 +5,7 @@
  * - 出典のあるもの（data/curated/company-notes.json）と、REIT の運用会社の最大株主から作るものだけ
  * - 社名にもうグループ名が入っている場合（例：野村不動産マスターファンド投資法人）は付けない
  */
+import abbrFile from "../../data/curated/company-abbr.json";
 import type { ReitSponsorsFile } from "./reitSponsors";
 
 export interface CompanyNote {
@@ -33,6 +34,15 @@ export function shortCompany(name: string): string {
     .replace(/株式会社|相互会社/g, "")
     .replace(/ホールディングス$/, "")
     .trim();
+}
+
+/** 会社の略称（例：ジャパンリアルエステイト投資法人 → JRE）。表は data/curated/company-abbr.json。社名にもう入っているもの（例：KDX）は出さない */
+let abbrIdx: Map<string, string> | null = null;
+export function abbrOf(name: string): string | null {
+  abbrIdx ??= new Map(Object.entries(abbrFile.companies).map(([n, a]) => [normalizeCompany(n), a.abbr]));
+  const key = normalizeCompany(name);
+  const abbr = abbrIdx.get(key);
+  return abbr && !key.includes(normalizeCompany(abbr)) ? abbr : null;
 }
 
 /** 表示用の補足文字列（括弧つき）。付けるものがなければ空文字 */
@@ -70,7 +80,10 @@ export function buildNoteIndex(curated: CompanyNotesFile | null, sponsors: ReitS
   return idx;
 }
 
-/** 会社名＋補足（例：「大京（オリックス系）」）。補足がなければ社名のまま */
+/** 会社名＋略称・補足（例：「ジャパンリアルエステイト投資法人（JRE・三菱地所系）」）。どちらもなければ社名のまま */
 export function withNote(idx: Map<string, CompanyNote>, name: string): string {
-  return name + formatNote(idx.get(normalizeCompany(name)), name);
+  const abbr = abbrOf(name);
+  const note = formatNote(idx.get(normalizeCompany(name)), name);
+  if (!abbr) return name + note;
+  return `${name}（${[abbr, note.slice(1, -1)].filter(Boolean).join("・")}）`;
 }

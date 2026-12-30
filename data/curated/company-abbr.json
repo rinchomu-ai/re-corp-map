@@ -1,0 +1,353 @@
+{
+ "note": "会社の略称。会社名の後ろに（JRE）のように出し、検索でも使う。足すときはここに1行（abbr と出典URL）。REIT は J-REIT の一覧の「略称」、ほかは各社の公式の呼び名（2026-12-30）",
+ "companies": {
+  "日本ビルファンド投資法人": {
+   "abbr": "NBF",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "ジャパンリアルエステイト投資法人": {
+   "abbr": "JRE",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "日本都市ファンド投資法人": {
+   "abbr": "JMF",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "オリックス不動産投資法人": {
+   "abbr": "OJR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "日本プライムリアルティ投資法人": {
+   "abbr": "JPR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "NTT都市開発リート投資法人": {
+   "abbr": "NUD",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "東急リアル・エステート投資法人": {
+   "abbr": "TRE",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "グローバル・ワン不動産投資法人": {
+   "abbr": "GOR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "野村不動産オフィスファンド投資法人": {
+   "abbr": "NOF",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "ユナイテッド・アーバン投資法人": {
+   "abbr": "UUR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "森トラストリート投資法人": {
+   "abbr": "MTR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "日本レジデンシャル投資法人": {
+   "abbr": "NRI",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "インヴィンシブル投資法人": {
+   "abbr": "INV",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "フロンティア不動産投資法人": {
+   "abbr": "FRI",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "ニューシティ・レジデンス投資法人": {
+   "abbr": "NCR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "平和不動産リート投資法人": {
+   "abbr": "HFR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "日本ロジスティクスファンド投資法人": {
+   "abbr": "JLF",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "福岡リート投資法人": {
+   "abbr": "FRC",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "プロスペクト・レジデンシャル投資法人": {
+   "abbr": "PRI",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "ジャパン・シングルレジデンス投資法人": {
+   "abbr": "JSR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "KDX不動産投資法人": {
+   "abbr": "KDX",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "積水ハウス・レジデンシャル投資法人": {
+   "abbr": "SHI",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "ラサール ジャパン投資法人": {
+   "abbr": "LJR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "いちごオフィスリート投資法人": {
+   "abbr": "IOR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "大和証券オフィス投資法人": {
+   "abbr": "DOI",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "阪急阪神リート投資法人": {
+   "abbr": "HHR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "アドバンス・レジデンス投資法人": {
+   "abbr": "ADR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "スターツプロシード投資法人": {
+   "abbr": "SPI",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "エルシーピー投資法人": {
+   "abbr": "LCP",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "ジャパン・ホテル・アンド・リゾート投資法人": {
+   "abbr": "JHR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "トップリート投資法人": {
+   "abbr": "TOP",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "いちご不動産投資法人": {
+   "abbr": "IRI",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "大和ハウスリート投資法人": {
+   "abbr": "DHI",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "ジャパン・ホテル・リート投資法人": {
+   "abbr": "JHR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "大和証券リビング投資法人": {
+   "abbr": "DLI",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "ジャパンエクセレント投資法人": {
+   "abbr": "JEI",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "三井不動産アコモデーションファンド投資法人": {
+   "abbr": "MAF",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "MCUBS MidCity投資法人": {
+   "abbr": "MMI",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "日本コマーシャル投資法人": {
+   "abbr": "NCI",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "森ヒルズリート投資法人": {
+   "abbr": "MHR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "野村不動産レジデンシャル投資法人": {
+   "abbr": "NRF",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "産業ファンド投資法人": {
+   "abbr": "IIF",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "ケネディクス・レジデンシャル・ネクスト投資法人": {
+   "abbr": "KDR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "アクティビア・プロパティーズ投資法人": {
+   "abbr": "API",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "GLP投資法人": {
+   "abbr": "GLP",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "コンフォリア・レジデンシャル投資法人": {
+   "abbr": "CRR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "日本プロロジスリート投資法人": {
+   "abbr": "NPR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "野村不動産マスターファンド投資法人": {
+   "abbr": "NMF",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "星野リゾート・リート投資法人": {
+   "abbr": "HRR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "Oneリート投資法人": {
+   "abbr": "ORI",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "イオンリート投資法人": {
+   "abbr": "ARI",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "ヒューリックリート投資法人": {
+   "abbr": "HLR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "日本リート投資法人": {
+   "abbr": "NRT",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "インベスコ・オフィス・ジェイリート投資法人": {
+   "abbr": "IOJ",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "日本ヘルスケア投資法人": {
+   "abbr": "NHI",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "トーセイ・リート投資法人": {
+   "abbr": "TSR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "積水ハウス・リート投資法人": {
+   "abbr": "SHR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "ケネディクス商業リート投資法人": {
+   "abbr": "KRR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "ヘルスケア&メディカル投資法人": {
+   "abbr": "HCM",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "サムティ・レジデンシャル投資法人": {
+   "abbr": "SRR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "ジャパン・シニアリビング投資法人": {
+   "abbr": "JSL",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "いちごホテルリート投資法人": {
+   "abbr": "IHR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "ラサールロジポート投資法人": {
+   "abbr": "LLR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "スターアジア不動産投資法人": {
+   "abbr": "SAR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "マリモ地方創生リート投資法人": {
+   "abbr": "MRR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "三井不動産ロジスティクスパーク投資法人": {
+   "abbr": "MFL",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "日本ホテル&レジデンシャル投資法人": {
+   "abbr": "NHR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "さくら総合リート投資法人": {
+   "abbr": "SSR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "投資法人みらい": {
+   "abbr": "MIR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "森トラスト・ホテルリート投資法人": {
+   "abbr": "MTH",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "三菱地所物流リート投資法人": {
+   "abbr": "MEL",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "CREロジスティクスファンド投資法人": {
+   "abbr": "CRE",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "セントラル・リート投資法人": {
+   "abbr": "XYR",
+   "source_url": "https://ja.wikipedia.org/wiki/J-REIT"
+  },
+  "東日本旅客鉄道": {
+   "abbr": "JR東日本",
+   "source_url": "https://www.jreast.co.jp/"
+  },
+  "東海旅客鉄道": {
+   "abbr": "JR東海",
+   "source_url": "https://jr-central.co.jp/"
+  },
+  "西日本旅客鉄道": {
+   "abbr": "JR西日本",
+   "source_url": "https://www.westjr.co.jp/"
+  },
+  "九州旅客鉄道": {
+   "abbr": "JR九州",
+   "source_url": "https://www.jrkyushu.co.jp/"
+  },
+  "北海道旅客鉄道": {
+   "abbr": "JR北海道",
+   "source_url": "https://www.jrhokkaido.co.jp/"
+  },
+  "四国旅客鉄道": {
+   "abbr": "JR四国",
+   "source_url": "https://www.jr-shikoku.co.jp/"
+  },
+  "日本貨物鉄道": {
+   "abbr": "JR貨物",
+   "source_url": "https://www.jrfreight.co.jp/"
+  },
+  "東京地下鉄": {
+   "abbr": "東京メトロ",
+   "source_url": "https://www.tokyometro.jp/"
+  },
+  "都市再生機構": {
+   "abbr": "UR",
+   "source_url": "https://www.ur-net.go.jp/"
+  },
+  "日本放送協会": {
+   "abbr": "NHK",
+   "source_url": "https://www.nhk.or.jp/"
+  },
+  "日本国有鉄道": {
+   "abbr": "国鉄",
+   "source_url": "https://ja.wikipedia.org/wiki/日本国有鉄道"
+  },
+  "鉄道建設・運輸施設整備支援機構": {
+   "abbr": "JRTT",
+   "source_url": "https://www.jrtt.go.jp/"
+  },
+  "国際電信電話": {
+   "abbr": "KDD",
+   "source_url": "https://ja.wikipedia.org/wiki/国際電信電話"
+  },
+  "日本政策投資銀行": {
+   "abbr": "DBJ",
+   "source_url": "https://www.dbj.jp/"
+  }
+ }
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildNoteIndex, formatNote, normalizeCompany, withNote } from "../src/domain/companyNotes";
+import { abbrOf, buildNoteIndex, formatNote, normalizeCompany, withNote } from "../src/domain/companyNotes";
 
 const curated = {
   companies: {
@@ -27,14 +27,14 @@ describe("会社名の補足（国名・系列）", () => {
     expect(withNote(idx, "株式会社大京")).toBe("株式会社大京（オリックス系）");
   });
   it("REIT と運用会社は、運用会社の最大株主から系列を付ける", () => {
-    expect(withNote(idx, "日本ビルファンド投資法人")).toBe("日本ビルファンド投資法人（三井不動産系）");
+    expect(withNote(idx, "日本ビルファンド投資法人")).toBe("日本ビルファンド投資法人（NBF・三井不動産系）");
     expect(withNote(idx, "日本ビルファンドマネジメント株式会社")).toBe("日本ビルファンドマネジメント株式会社（三井不動産系）");
   });
   it("最大株主が海外の持株会社なら、その先（国名・グループ）を使う", () => {
-    expect(withNote(idx, "日本都市ファンド投資法人")).toBe("日本都市ファンド投資法人（米国・KKR系）");
+    expect(withNote(idx, "日本都市ファンド投資法人")).toBe("日本都市ファンド投資法人（JMF・米国・KKR系）");
   });
   it("社名にグループ名がもう入っていれば付けない／最大株主が3分の1未満なら付けない", () => {
-    expect(withNote(idx, "野村不動産マスターファンド投資法人")).toBe("野村不動産マスターファンド投資法人");
+    expect(withNote(idx, "野村不動産マスターファンド投資法人")).toBe("野村不動産マスターファンド投資法人（NMF）");
     expect(withNote(idx, "分散投資法人")).toBe("分散投資法人");
     expect(withNote(idx, "三井不動産")).toBe("三井不動産");
     expect(formatNote({ group: "大和ハウス工業系", sources: [] }, "大和ハウスリート投資法人")).toBe("");
@@ -43,5 +43,10 @@ describe("会社名の補足（国名・系列）", () => {
   it("正規化は全角・法人格・空白の違いを吸収する", () => {
     expect(normalizeCompany("株式会社ＫＪＲＭホールディングス")).toBe(normalizeCompany("KJRMホールディングス"));
     expect(formatNote(undefined)).toBe("");
+  });
+  it("略称は社名の後ろに付け、社名に入っているものは重ねない", () => {
+    expect(abbrOf("ジャパンリアルエステイト投資法人")).toBe("JRE");
+    expect(abbrOf("KDX不動産投資法人")).toBeNull();
+    expect(withNote(new Map(), "東京地下鉄")).toBe("東京地下鉄（東京メトロ）");
   });
 });
