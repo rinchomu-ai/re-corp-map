@@ -93,7 +93,9 @@ export function floorsText(above: number | null, below: number | null): string |
 }
 
 /** 高さの表示文言。実測（PLATEAU）> 高さタグ > 階数からの目安 > 不明（地図では仮の高さで描画）の順 */
-export function heightText(height: number | null, levels: number | null, measured: number | null = null, text: { height: number | null; levels: number | null } | null = null): string {
+export function heightText(height: number | null, levels: number | null, measured: number | null = null, text: { height: number | null; levels: number | null } | null = null, survey: string | null = null): string {
+  // 県の航空測量（建物込みの高さ−地面の高さ）から計算したもの（2026-12-30）
+  if (measured !== null && measured > 0 && survey) return `約${Math.round(measured)} m（${survey}から計算）`;
   if (measured !== null && measured > 0) return `${Math.round(measured * 10) / 10} m（実測・PLATEAU）`;
   if (height !== null && height > 0) return `${Math.round(height * 10) / 10} m`;
   // 調査データの文章の「高さ◯m」「地上◯階」（2026-12-03。未確認）

@@ -5,6 +5,8 @@ describe("高さの表示", () => {
   it("実測（PLATEAU）があれば最優先で出し、出典を添える", () => {
     expect(heightText(31.5, 8, 28.44)).toBe("28.4 m（実測・PLATEAU）");
     expect(heightText(null, null, 12)).toBe("12 m（実測・PLATEAU）");
+    // PLATEAU にない市は、県の航空測量から計算した高さ。実測・PLATEAU とは書かない
+    expect(heightText(null, null, 31.4, null, "兵庫県の航空測量")).toBe("約31 m（兵庫県の航空測量から計算）");
   });
   it("高さタグがあればそのまま出す", () => {
     expect(heightText(31.5, 8)).toBe("31.5 m");

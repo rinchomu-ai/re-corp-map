@@ -15,9 +15,10 @@ import { useEffect, useState } from "react";
 export const PLATEAU_AREAS: { key: string; bbox: [number, number, number, number] }[] = [
   { key: "shinagawa", bbox: [139.692, 35.582, 139.785, 35.641] },
 ];
-export const PLATEAU_ATTRIBUTION = "高さ: PLATEAU（国交省, CC BY 4.0）";
+export const PLATEAU_ATTRIBUTION = "高さ: PLATEAU（国交省, CC BY 4.0）・兵庫県と産総研の標高データを加工";
 
-type AreaRef = { key: string; bbox: [number, number, number, number] };
+/** by：PLATEAU 以外の測量（県の航空レーザー測量から計算した高さ）の地域に付く出どころの短い名前（scripts/tiles/dsm-publish.ts。2026-12-30） */
+type AreaRef = { key: string; bbox: [number, number, number, number]; by?: string };
 let areaList: Promise<AreaRef[]> | null = null;
 function areasReady(): Promise<AreaRef[]> {
   areaList ??= fetch(`${import.meta.env.BASE_URL}data/plateau/index.json`)
@@ -42,13 +43,15 @@ function fixesReady(): Promise<Set<string>> {
 }
 
 const heights = new Map<string, number>();
+/** PLATEAU 以外の測量から計算した高さの出どころ（cid → 短い名前） */
+const surveyBy = new Map<string, string>();
 const floors = new Map<string, [number, number]>();
 const years = new Map<string, number>();
 const requested = new Set<string>();
 const listeners = new Set<() => void>();
 
 /** 1つの地域のファイルを読み、高さ・階数・建築年を覚える。使える高さ（cid → 高さ）を返す */
-async function readArea(key: string): Promise<Map<string, number>> {
+async function readArea(key: string, by?: string): Promise<Map<string, number>> {
   const out = new Map<string, number>();
   const [skip, f] = await Promise.all([
     fixesReady(),
@@ -62,6 +65,9 @@ async function readArea(key: string): Promise<Map<string, number>> {
   for (const [cid, h] of Object.entries(f?.heights ?? {})) {
     if (!(h > 0 && h < 700)) continue; // 壊れた値（1e+298 など）は使わない（2026-12-03）
     if (skip.has(cid)) continue; // 階数と矛盾する実測は使わない（2026-12-09）
+    if (by && heights.has(cid) && !surveyBy.has(cid)) continue; // PLATEAU の実測を優先する
+    if (by) surveyBy.set(cid, by);
+    else surveyBy.delete(cid);
     heights.set(cid, h);
     out.set(cid, h);
   }
@@ -80,7 +86,7 @@ export async function loadMeasuredHeightAt(lng: number, lat: number): Promise<vo
   if (!todo.length) return;
   await Promise.all(
     todo.map((a) => {
-      const p = readArea(a.key);
+      const p = readArea(a.key, a.by);
       readAhead.set(a.key, p);
       return p;
     }),
@@ -97,7 +103,7 @@ export function loadMeasuredHeightsIn(view: [number, number, number, number]): P
       const out = new Map<string, number>();
       await Promise.all(
         todo.map(async (a) => {
-          const got = await (readAhead.get(a.key) ?? readArea(a.key));
+          const got = await (readAhead.get(a.key) ?? readArea(a.key, a.by));
           readAhead.delete(a.key);
           for (const [cid, h] of got) out.set(cid, h);
         }),
@@ -122,7 +128,7 @@ const EXTRA_AREA_CAP = typeof navigator !== "undefined" && (/iPhone|iPad|iPod/.t
 export function loadExtraBuildingsIn(view: [number, number, number, number]): Promise<ExtraBuildings | null>[] {
   return [
     areasReady().then(async (areas) => {
-      const todo = areas.filter((a) => overlaps(a, view) && !extraRequested.has(a.key));
+      const todo = areas.filter((a) => !a.by && overlaps(a, view) && !extraRequested.has(a.key));
       todo.forEach((a) => extraRequested.add(a.key));
       await Promise.all(
         todo.map((a) =>
@@ -150,6 +156,11 @@ export function loadExtraBuildingsIn(view: [number, number, number, number]): Pr
 /** cid は "way/123" でも "osm:way/123"（独自データの建物候補）でもよい（2026-12-06：候補の書き方だと引けていなかった） */
 export function measuredHeightOf(cid: string | null | undefined): number | null {
   return (cid && heights.get(cid.replace(/^osm:/, ""))) || null;
+}
+
+/** 高さが PLATEAU 以外の測量から計算したものなら、その出どころ（例：兵庫県の航空測量）。PLATEAU・高さなしは null */
+export function heightSurveyOf(cid: string | null | undefined): string | null {
+  return (cid && surveyBy.get(cid.replace(/^osm:/, ""))) || null;
 }
 
 /** PLATEAU の地上階・地下階・建築年（ないものは null）。useMeasuredHeight と同じく、地域の読み込みで再描画される */

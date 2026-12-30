@@ -47,7 +47,7 @@ import { useViewModel } from "./viewModel";
 import { AddressText } from "./components/Address";
 import { ColorKey } from "./components/ColorKey";
 import { heightText } from "./components/info";
-import { measuredHeightOf, PLATEAU_ATTRIBUTION } from "./domain/plateau";
+import { heightSurveyOf, measuredHeightOf, PLATEAU_ATTRIBUTION } from "./domain/plateau";
 import { MatchList } from "./components/MatchList";
 import { useHere } from "./data/geoAllowed";
 import { isHintsLoading } from "./data/hintShards";
@@ -716,7 +716,7 @@ export default function App() {
             )}
             {noticeSize && (
               <span className="notice__addr">
-                高さ：{heightText(noticeSize.height, noticeSize.levels, measuredHeightOf(noticeSize.cid))}
+                高さ：{heightText(noticeSize.height, noticeSize.levels, measuredHeightOf(noticeSize.cid), null, heightSurveyOf(noticeSize.cid))}
                 {noticeSize.levels !== null && (noticeSize.height !== null || measuredHeightOf(noticeSize.cid) !== null) && <>（{noticeSize.levels}階）</>}
               </span>
             )}

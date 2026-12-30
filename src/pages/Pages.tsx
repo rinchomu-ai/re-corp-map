@@ -6,7 +6,7 @@ import { href } from "../router";
 import type { ViewModel } from "../viewModel";
 import { BuildingGlyph } from "../components/BuildingCard";
 import { centroidOfFeature } from "../data/load";
-import { useMeasuredHeight } from "../domain/plateau";
+import { heightSurveyOf, useMeasuredHeight } from "../domain/plateau";
 import { heightText, latestCheckedDate, operatorSummary, RelationshipMeta, relationshipStatusLabel, UNKNOWN } from "../components/info";
 import { HintsSection, useHints } from "../components/Hints";
 import { LegalLinks } from "./Legal";
@@ -206,7 +206,7 @@ export function CandidateDetailPage({ vm, fid, today, isDemo }: { vm: ViewModel;
         <dt>所在地</dt>
         <dd>{v(p.address)}</dd>
         <dt>高さ</dt>
-        <dd>{heightText(p.height_m, p.levels, measured)}</dd>
+        <dd>{heightText(p.height_m, p.levels, measured, null, heightSurveyOf(p.candidate_id))}</dd>
         <dt>階数</dt>
         <dd>{p.levels !== null ? `${p.levels}階（OSMのタグ）` : UNKNOWN}</dd>
         <dt>ソース</dt>

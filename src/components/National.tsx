@@ -8,7 +8,7 @@ import { useBuildingPlace } from "../data/buildingPlace";
 import { isAreaPending } from "../data/hintShards";
 import { BuildingGlyph } from "./BuildingCard";
 import { floorNumber, floorsText, heightText, UNKNOWN } from "./info";
-import { plateauAttrsOf, useMeasuredHeight } from "../domain/plateau";
+import { heightSurveyOf, plateauAttrsOf, useMeasuredHeight } from "../domain/plateau";
 import { tallInfoText, useTallInfo } from "../domain/tallInfo";
 import { HintFields, HintsSection, useHints, useRegisterBuildingName } from "./Hints";
 import { useLocked } from "../plan/quota";
@@ -97,7 +97,7 @@ export function NationalCard({ b: picked, onClose, hintsOn = false }: { b: Natio
             <dd>
               {/* 地図の立体と同じ順：直した高さ > 実測 > 高さのタグ > 直した階数 > 階数（2026-12-02） */}
               {/* 直した階数があるときは資料の高さより先（地図の ol > th と同じ。2026-12-06） */}
-              {ov?.height ? `${ov.height} m` : heightText(b.height, ov?.levels ? floorNumber(ov.levels) : (b.levels ?? pa?.above ?? null), measured, ov?.levels ? null : textH)}
+              {ov?.height ? `${ov.height} m` : heightText(b.height, ov?.levels ? floorNumber(ov.levels) : (b.levels ?? pa?.above ?? null), measured, ov?.levels ? null : textH, heightSurveyOf(b.cid))}
               {(() => {
                 // 地上の階数は、高さの文言にまだ出ていないときだけ。地下の階数（直した値 > 資料）はいつも（2026-12-06）
                 const lv = b.levels ?? pa?.above ?? null;
@@ -184,7 +184,7 @@ export function NationalDetailPage({ cid, building, isDemo, hintsOn = false }: {
             </dd>
             <dt>高さ</dt>
             {/* 地図の立体と同じ高さ（以前は OSM の高さタグだけで、実測の高さがあっても「不明」と出ていた。2026-12-06） */}
-            <dd>{ov?.height ? `${ov.height} m` : heightText(b.height, ovLevels ?? b.levels ?? pa?.above ?? null, measured, ovLevels ? null : textH)}</dd>
+            <dd>{ov?.height ? `${ov.height} m` : heightText(b.height, ovLevels ?? b.levels ?? pa?.above ?? null, measured, ovLevels ? null : textH, heightSurveyOf(cid))}</dd>
             <dt>階数</dt>
             <dd>
               {ovLevels ? `${ovLevels}階` : b.levels !== null ? `${b.levels}階（OSMのタグ）` : pa?.above ? `${pa.above}階（PLATEAU）` : UNKNOWN}

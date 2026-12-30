@@ -12,7 +12,7 @@ import { AddressText, MapLink } from "./Address";
 import { ringCenter } from "../domain/address";
 import { PoiNote, usePoiLabel } from "./PoiName";
 import { ReportIssue } from "./ReportIssue";
-import { useMeasuredHeight } from "../domain/plateau";
+import { heightSurveyOf, useMeasuredHeight } from "../domain/plateau";
 import { TriviaSection } from "./Trivia";
 import { useLocked } from "../plan/quota";
 import { formatCompletion, useBuildingOverride } from "../data/overrides";
@@ -117,7 +117,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
               {ov?.height || ov?.levels ? (
                 <>
                   {/* 直した階数は地図の立体（ol）と同じく、高さタグ・実測がないときの目安に使う（2026-12-06） */}
-                  {ov?.height ? `${ov.height} m` : heightText(f.properties.height_m, floorNumber(ov?.levels), measured)}
+                  {ov?.height ? `${ov.height} m` : heightText(f.properties.height_m, floorNumber(ov?.levels), measured, null, heightSurveyOf(f.properties.candidate_id))}
                   {(() => {
                     const t = floorsText(floorNumber(ov?.levels) ?? f.properties.levels, below);
                     return t ? `（${t}）` : null;
@@ -125,7 +125,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
                 </>
               ) : (
                 <>
-                  {heightText(f.properties.height_m, f.properties.levels, measured)}
+                  {heightText(f.properties.height_m, f.properties.levels, measured, null, heightSurveyOf(f.properties.candidate_id))}
                   {(() => {
                     const t = floorsText((f.properties.height_m !== null || measured !== null) ? f.properties.levels : null, below);
                     return t ? `（${t}）` : null;
