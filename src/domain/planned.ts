@@ -1,3 +1,5 @@
+import { isSingleDotName } from "./jv";
+
 /** 計画中・工事中の建物（形がまだ地図にないもの）。data/curated/planned-buildings.json → public/data/planned.json */
 export type PlannedBuilding = {
   id: string;
@@ -100,7 +102,7 @@ export function plannedHintEntries(list: PlannedBuilding[]) {
     const ring = b.geometry.coordinates[0];
     const items: Record<string, unknown>[] = [];
     for (const [field, role, label] of roles) {
-      const names = String(src[field] ?? "").split(/[・、／]/).map((s) => s.trim()).filter(Boolean);
+      const names = String(src[field] ?? "").split(/[、／]/).flatMap((s) => (isSingleDotName(s) ? [s] : s.split("・"))).map((s) => s.trim()).filter(Boolean);
       for (const company of [...new Set(names)]) {
         const wd = `research:${company}`;
         items.push({

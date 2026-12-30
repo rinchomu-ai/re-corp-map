@@ -24,6 +24,10 @@ describe("ウィキペディアの建築物情報欄の読み取り", () => {
   it("リンクのない会社名も区切って取り、『ほか』を外す", () => {
     expect(companiesFromField(f.get("デベロッパー")!).map((x) => x.name)).toEqual(["東急", "鈴基恒産", "山善商事"]);
   });
+  it("「・」の入った1社の名前は切らない", () => {
+    expect(companiesFromField("[[カルチュア・コンビニエンス・クラブ]]（[[指定管理者]]）").map((x) => x.name)[0]).toBe("カルチュア・コンビニエンス・クラブ");
+    expect(companiesFromField("公益財団法人いたみ文化・スポーツ財団").map((x) => x.name)).toEqual(["公益財団法人いたみ文化・スポーツ財団"]);
+  });
   it("脚注を除く", () => {
     expect(companiesFromField(f.get("管理運営")!).map((x) => x.name)).toEqual(["東急不動産"]);
   });

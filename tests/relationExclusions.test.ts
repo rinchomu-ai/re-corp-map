@@ -7,7 +7,7 @@ const item = (role: string, company: string, source: string, ...reference_urls: 
 
 test("一覧: 会社名か出典のどちらかと、理由がある", () => {
   for (const x of list) {
-    expect(x.cid).toMatch(/^(way|relation|node)\/\d+$/);
+    expect(x.cid).toMatch(/^(?:(way|relation|node)\/\d+|pt:-?[\d.]+,-?[\d.]+)$/);
     expect(Boolean(x.company || x.url) && Boolean(x.reason)).toBe(true);
   }
 });

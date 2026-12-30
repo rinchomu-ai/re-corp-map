@@ -183,3 +183,21 @@ export function setSolidForAudit(s: Set<string>) {
 export function classifyCompanyName(name: string): CleanResult {
   return cleanCompany(name, _known ?? new Set(), _solid);
 }
+
+/** 会社名の前に付いて残る、資料の見出し */
+const LABEL =
+  "(?:原発注者|元発注者|発注者|建築主|事業主体|事業主|事業者|施行者|特定建築者|設置者|幹事社|代表企業|管理受託者|指定管理|管理|基本設計|実施設計|構造設計|設計|監理|監修|意匠|構造|設備|衛生|家具|棟梁|改修時|運動施設等|公園施設|広場|公民館|アートライブラリー|アートスペース|[A-Z]館(?:と[^\\s:]{2,8}棟)?)";
+const LABEL_HEAD = new RegExp(`^${LABEL}:`);
+const LABEL_ANY = new RegExp(`(?:原|元)?${LABEL}:`);
+
+/**
+ * 「発注者:◯◯」などの見出しを外した会社名（2026-12-30）。「原発注者:小学館発注者:小学館不動産」は2社に分ける。
+ * 見出しだけ・URL・画像名・営業時間で会社名がないものは []。直すところがなければ null
+ */
+export function stripLabels(name: string): string[] | null {
+  const s = name.normalize("NFKC").trim();
+  if (/^https?:|^(?:File|ファイル):|^(?:[A-Z][a-z]-?)*\s*\d{1,2}:\d{2}-/.test(s) || new RegExp(`^(?:所有権|${LABEL}):$`).test(s)) return [];
+  if (/^:\S/.test(s)) return [s.slice(1).trim()];
+  if (!LABEL_HEAD.test(s) || /\n/.test(s)) return null;
+  return [...new Set(s.split(LABEL_ANY).map((p) => p.trim()).filter(Boolean))];
+}

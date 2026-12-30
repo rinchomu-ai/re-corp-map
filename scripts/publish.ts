@@ -11,7 +11,7 @@ import { join } from "node:path";
 import type { BuildingCandidate } from "./lib/candidate";
 import { nameSimilarity } from "./lib/locate";
 import { isJvName, splitJv, splitMulti } from "../src/domain/jv";
-import { buildKnown, cleanCompany } from "../src/domain/companyClean";
+import { buildKnown, cleanCompany, stripLabels } from "../src/domain/companyClean";
 import { buildTenure } from "./lib/tenure";
 import { shardHintsIndex, splitHints, type HintsFile } from "../src/domain/hints";
 import { hintBucket } from "../src/domain/hintBucket";
@@ -24,6 +24,7 @@ import type { Building, BuildingImage, Company, Evidence, Facility, PublicBundle
 import { writeUnconfirmed } from "./tall/unconfirmed";
 import { applySplitTakes, splitFeatures, withoutCleared, type BuildingSplits } from "../src/domain/buildingSplits";
 import { insidePoint } from "../src/domain/insidePoint";
+import { indexJoins, joinSplitNames, type NameJoin } from "../src/domain/nameJoins";
 import { applyRelationExclusions, isExcludedRelation, type RelationExclusion } from "../src/domain/relationExclusions";
 import { plannedFeatureCollection, plannedHintEntries, type PlannedBuilding } from "../src/domain/planned";
 
@@ -516,6 +517,40 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
     }) as never;
   }
   console.log({ shitei_fixed: fixed, shitei_dropped: dropped });
+}
+
+// 取り込みのときに「・」で切れた会社名をつなぎ直す（2026-12-30。data/curated/company-name-joins.json）
+{
+  const index = indexJoins(read<{ joins: NameJoin[] }>("data/curated/company-name-joins.json", { joins: [] }).joins);
+  let n = 0;
+  for (const h of Object.values(hints)) {
+    const r = joinSplitNames(h.items as { key: string; role: string; company: string; company_wikidata: string; flags: string[]; reference_urls: string[] }[], index);
+    h.items = r.items as never;
+    n += r.joined;
+  }
+  console.log({ names_joined: n });
+}
+
+// 「発注者:◯◯」などの見出しを会社名から外す（2026-12-30。src/domain/companyClean.ts の stripLabels）。原文は注記に残す
+{
+  let fixed = 0, dropped = 0;
+  for (const h of Object.values(hints)) {
+    const items = h.items as { key: string; role: string; company: string; company_wikidata: string; flags: string[]; reference_urls: string[] }[];
+    if (!items.some((i) => /[:：]/.test(i.company))) continue;
+    const out: typeof items = [];
+    for (const it of items) {
+      const names = it.flags.includes("利用者の指摘で修正") ? null : stripLabels(it.company);
+      if (!names) { out.push(it); continue; }
+      if (names.length) fixed++;
+      else dropped++;
+      for (const c of names) {
+        if (items.some((x) => x !== it && x.role === it.role && x.company === c)) continue;
+        out.push({ ...it, key: `${it.role}|research:${c}`, company: c, company_wikidata: `research:${c}`, flags: [`原文：${it.company}`, ...it.flags] });
+      }
+    }
+    h.items = out as never;
+  }
+  console.log({ label_fixed: fixed, label_dropped: dropped });
 }
 
 // 共同企業体（JV）は構成会社ごとに1行にし、JV であることを注記する（2026-12-08 利用者指示）。構成会社が読み取れないものはそのまま

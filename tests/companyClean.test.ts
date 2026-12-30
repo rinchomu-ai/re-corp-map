@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildKnown, cleanCompany, fixBrackets, isSuspectName } from "../src/domain/companyClean";
+import { buildKnown, cleanCompany, fixBrackets, isSuspectName, stripLabels } from "../src/domain/companyClean";
 
 const known = buildKnown(["清水建設", "飛島建設", "日建設計", "鹿島建設", "三菱地所", "三菱地所設計", "東京ガス"]);
 const solid = new Set(["三菱地所設計"]);
@@ -35,5 +35,17 @@ describe("企業名の掃除", () => {
   it("怪しい名前の判定", () => {
     for (const n of ["清水建設設計共同体", "清水建設など", "清水建設)", "清水建設東京支店", "清水建設日建設計設計"]) expect(isSuspectName(n)).toBe(true);
     for (const n of ["清水建設", "三菱地所設計", "竹中工務店", "名駅2丁目開発特定目的会社"]) expect(isSuspectName(n)).toBe(false);
+  });
+});
+
+describe("資料の見出しを外す", () => {
+  it("見出しを外し、2つ続くものは分ける", () => {
+    expect(stripLabels("発注者:MM42開発")).toEqual(["MM42開発"]);
+    expect(stripLabels("原発注者:小学館発注者:小学館不動産")).toEqual(["小学館", "小学館不動産"]);
+    expect(stripLabels(":鹿島建設")).toEqual(["鹿島建設"]);
+  });
+  it("会社名がないものは空、直すところがなければ null", () => {
+    for (const n of ["管理：", "http://www.wikidata.org/.well-known/genid/aa", "File:Flag of Maebashi", "10:00-19:00"]) expect(stripLabels(n)).toEqual([]);
+    for (const n of ["鹿島建設", "弁天町駅前開発土地信託事業(代表受託者:大和銀行)"]) expect(stripLabels(n)).toBeNull();
   });
 });

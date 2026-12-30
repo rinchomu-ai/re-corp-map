@@ -2,6 +2,8 @@
  * 日本語版ウィキペディアの「建築物」情報欄から、企業関係の欄を読み取る
  */
 
+import { isSingleDotName } from "../../src/domain/jv";
+
 /** 情報欄の欄名 → アプリの役割 */
 export const FIELD_ROLE: { re: RegExp; role: string; label: string }[] = [
   { re: /^施工(者|会社)?$/, role: "general_contractor", label: "施工" },
@@ -81,8 +83,12 @@ export function companiesFromField(raw: string): CompanyMention[] {
   s = s.replace(/\[\[([^\]|]*)(?:\|[^\]]*)?\]\]/g, (_m, target: string) => `⟦${target.trim()}⟧`);
   // テンプレートの残り（{{仮リンク|名前|…}} 等は最初の引数を名前として使う）
   s = s.replace(/\{\{\s*仮リンク\s*\|([^|}]*)[^}]*\}\}/g, (_m, n: string) => `⟦${n.trim()}⟧`).replace(/\{\{[^}]*\}\}/g, "");
+  // リンクの中の「・」（⟦カルチュア・コンビニエンス・クラブ⟧）と、1社の名前と分かる「・」では切らない
   const tokens = s
-    .split(/[、,，・／/]|\s及び\s|及び/)
+    .replace(/⟦[^⟧]*⟧/g, (l) => l.replace(/・/g, "\u0001"))
+    .split(/[、,，／/]|\s及び\s|及び/)
+    .flatMap((t) => (isSingleDotName(t.replace(/[（(].*$/, "")) ? [t] : t.split("・")))
+    .map((t) => t.replace(/\u0001/g, "・"))
     .map((t) => t.replace(/[（(][^）)]*[）)]?/g, (p) => (/⟦/.test(p) ? p.replace(/[（()）]/g, "") : "")).trim())
     .flatMap((t) => (t.match(/⟦[^⟧]+⟧/g) ?? [t]).map((x) => x.replace(/[⟦⟧]/g, "").trim()));
   for (const t of tokens) {
