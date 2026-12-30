@@ -16,7 +16,7 @@ import { versioned } from "../data/dataVersion";
 export const PLATEAU_AREAS: { key: string; bbox: [number, number, number, number] }[] = [
   { key: "shinagawa", bbox: [139.692, 35.582, 139.785, 35.641] },
 ];
-export const PLATEAU_ATTRIBUTION = "高さ: PLATEAU（国交省, CC BY 4.0）・兵庫県と産総研の標高データを加工";
+export const PLATEAU_ATTRIBUTION = "高さ: PLATEAU（国交省, CC BY 4.0）・兵庫県と産総研の標高データ・長崎県の点群（CC BY 4.0）を加工";
 
 /** by：PLATEAU 以外の測量（県の航空レーザー測量から計算した高さ）の地域に付く出どころの短い名前（scripts/tiles/dsm-publish.ts。2026-12-30） */
 type AreaRef = { key: string; bbox: [number, number, number, number]; by?: string };

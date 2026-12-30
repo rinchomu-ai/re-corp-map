@@ -5724,7 +5724,7 @@
    "completed_year": 2008
   },
   "way/172281405": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "キヤノンSタワー",
    "relations": [
@@ -5781,6 +5781,12 @@
      "company": "キヤノン販売品川本社ビル建設工事",
      "source_url": "http://www.tatemonokiroku.com/2016/10/canon-s-tower.html",
      "note": "施工者 キヤノン販売品川本社ビル建設工事共同企業体（大林組他）。CANON S TOWER、キヤノンSタワー、キヤノンマーケティングジャパン本社（東京都港区港南2-16-6、竣工2003年03月）建物記録。照合:名前部分一致・住所から114m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/05-09.html",
+     "note": "公式の施工実績「キヤノンマーケティングジャパン 品川本社ビル」2003年3月・地上29階地下4階"
     }
    ],
    "completed_year": 2003
@@ -11680,7 +11686,7 @@
    ]
   },
   "way/155012544": {
-   "checked_at": "2026-12-02",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "シティタワー品川",
    "relations": [
@@ -11695,11 +11701,41 @@
      "company": "東京都",
      "source_url": "https://allabout.co.jp/gm/gc/29986",
      "note": "土地所有者（東京都の70年定期借地、満了2080年10月）。建物は区分所有"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/080731.pdf",
+     "note": "売主の発表資料に記載。港南四丁目・地上43階・828戸・2008年4月完成が一致。設計・監理"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/080731.pdf",
+     "note": "売主の発表資料に記載。港南四丁目・地上43階・828戸・2008年4月完成が一致。施工"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産株式会社",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/080731.pdf",
+     "note": "売主の発表資料に記載。港南四丁目・地上43階・828戸・2008年4月完成が一致。売主"
+    },
+    {
+     "role": "developer",
+     "company": "港南四丁目開発株式会社",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/080731.pdf",
+     "note": "売主の発表資料に記載。港南四丁目・地上43階・828戸・2008年4月完成が一致。事業主体"
+    },
+    {
+     "role": "property_manager",
+     "company": "住友不動産建物サービス株式会社",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/080731.pdf",
+     "note": "売主の発表資料に記載。港南四丁目・地上43階・828戸・2008年4月完成が一致。管理会社"
     }
    ]
   },
   "way/382838698": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "パークシティ大崎 ザ タワー",
    "relations": [
@@ -11714,8 +11750,15 @@
      "company": "三井不動産レジデンシャル",
      "source_url": "https://www.livable.co.jp/mansion/library/000000073774/",
      "note": "未確認（分譲会社の中心。他に日本土地建物販売など）"
+    },
+    {
+     "role": "designer",
+     "company": "日本設計",
+     "source_url": "https://www.mec-h.com/selection/detail/B04857",
+     "note": "「日本設計が設計、西松建設が施工」と記載。北品川5丁目一致／地上40階一致／2015年築／734戸"
     }
-   ]
+   ],
+   "completed_year": 2015
   },
   "way/157084832": {
    "checked_at": "2026-12-09",
@@ -12082,7 +12125,7 @@
    "completed_year": 2019
   },
   "way/376008911": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "品川タワーレジデンス",
    "relations": [
@@ -12103,6 +12146,30 @@
      "company": "京阪電気鉄道",
      "source_url": "https://t23m-navi.jp/indexes/d/2708371",
      "note": "旧分譲主"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。港区・25階・125戸・2015年竣工が一致"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。港区・25階・125戸・2015年竣工が一致"
+    },
+    {
+     "role": "developer",
+     "company": "京阪電気鉄道株式会社",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。港区・25階・125戸・2015年竣工が一致。建築主"
+    },
+    {
+     "role": "developer",
+     "company": "京阪電鉄不動産株式会社",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。港区・25階・125戸・2015年竣工が一致。建築主"
     }
    ]
   },
@@ -14246,7 +14313,7 @@
    "completed_year": 1974
   },
   "way/1031626385": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "プライムメゾン新橋タワー",
    "relations": [
@@ -14261,6 +14328,12 @@
      "company": "竹中工務店",
      "source_url": "https://www.takenaka.co.jp/majorworks/21900732021.html",
      "note": "設計施工／プライムメゾン 新橋タワー／竣工2021／新築（ページに工事種別の明記なし）／規模:鉄筋コンクリート造 一部 鉄骨造/／ 地上27階,塔屋1階／階数一致（27階）"
+    },
+    {
+     "role": "developer",
+     "company": "積水ハウス",
+     "source_url": "https://www.e-mansion.co.jp/bbs/thread/644519/",
+     "note": "建築主に記載（掲示板の物件概要・確度は中）。プライムメゾン新橋タワー（仮称 港区新橋6丁目計画）／新橋6丁目11／施工 竹中工務店も既存の情報と一致"
     }
    ]
   },
@@ -19072,10 +19145,8 @@
    "memo": "施工は「長崎警察署 新庁舎 大黒町 施工」で検索したが確認できず"
   },
   "way/255540494": {
-   "checked_at": "2026-11-09",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-12-30",
+   "unknown": [],
    "name": "長崎県美術館",
    "relations": [
     {
@@ -19083,9 +19154,28 @@
      "company": "長崎県",
      "source_url": "https://www.museum.or.jp/museum/7204",
      "note": "県立美術館（出島町2-1）。設計は日本設計・隈研吾"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://kkaa.co.jp/en/project/nagasaki-prefectural-art-museum",
+     "note": "隈研吾建築都市設計事務所の作品ページのConstruction欄"
+    },
+    {
+     "role": "designer",
+     "company": "隈研吾建築都市設計事務所",
+     "source_url": "https://kkaa.co.jp/en/project/nagasaki-prefectural-art-museum",
+     "note": "同事務所の作品ページ"
+    },
+    {
+     "role": "designer",
+     "company": "日本設計",
+     "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E7%9C%8C%E7%BE%8E%E8%A1%93%E9%A4%A8",
+     "note": "「設計は日本設計と建築家の隈研吾」。作品ページにも構造・設備が日本設計とある"
     }
    ],
-   "memo": "施工は「長崎県美術館 施工会社」で検索したが確認できず"
+   "memo": "施工は「長崎県美術館 施工会社」で検索したが確認できず",
+   "completed_year": 2005
   },
   "way/528429078": {
    "checked_at": "2026-11-27",
@@ -20617,7 +20707,7 @@
    ]
   },
   "way/187653365": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "大崎ウエストシティタワーズW棟",
    "relations": [
@@ -20656,11 +20746,23 @@
      "company": "NIPPO",
      "source_url": "https://www.nomu.com/mansion/library/id/P0010451/",
      "note": "分譲時会社の1社"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社UG都市建築",
+     "source_url": "https://www.shimz.co.jp/works/jp_city_200909_osaki_westcitytower.html",
+     "note": "清水建設の施工実績ページに記載。W棟 地上39階（地図は37階）・2009年9月竣工・建物名が一致。設計・監理"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設株式会社",
+     "source_url": "https://www.shimz.co.jp/works/jp_city_200909_osaki_westcitytower.html",
+     "note": "清水建設の施工実績ページに記載。W棟 地上39階（地図は37階）・2009年9月竣工・建物名が一致。同社の施工実績として掲載"
     }
    ]
   },
   "way/187653414": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "大崎ウエストシティタワーズE棟",
    "relations": [
@@ -20699,6 +20801,18 @@
      "company": "NIPPO",
      "source_url": "https://www.nomu.com/mansion/library/id/P0010451/",
      "note": "分譲時会社の1社"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社UG都市建築",
+     "source_url": "https://www.shimz.co.jp/works/jp_city_200909_osaki_westcitytower.html",
+     "note": "清水建設の施工実績ページに記載。E棟 地上38階（地図は37階）・2009年9月竣工・建物名が一致。設計・監理"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設株式会社",
+     "source_url": "https://www.shimz.co.jp/works/jp_city_200909_osaki_westcitytower.html",
+     "note": "清水建設の施工実績ページに記載。E棟 地上38階（地図は37階）・2009年9月竣工・建物名が一致。同社の施工実績として掲載"
     }
    ]
   },
@@ -21296,7 +21410,7 @@
    ]
   },
   "relation/19217419": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "プライムパークス品川シーサイド ザ・タワー",
    "relations": [
@@ -21335,6 +21449,48 @@
      "company": "京急不動産",
      "source_url": "https://www.nomu.com/mansion/library/id/P0032902/",
      "note": "分譲時会社5社の1社"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。品川区・29階・817戸・2019年竣工が一致"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。品川区・29階・817戸・2019年竣工が一致"
+    },
+    {
+     "role": "developer",
+     "company": "京浜急行電鉄株式会社",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。品川区・29階・817戸・2019年竣工が一致。建築主"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業株式会社",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。品川区・29階・817戸・2019年竣工が一致。建築主"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス株式会社",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。品川区・29階・817戸・2019年竣工が一致。建築主（一覧では三菱地所Rと略記）"
+    },
+    {
+     "role": "developer",
+     "company": "総合地所株式会社",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。品川区・29階・817戸・2019年竣工が一致。建築主"
+    },
+    {
+     "role": "developer",
+     "company": "京急不動産株式会社",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。品川区・29階・817戸・2019年竣工が一致。建築主"
     }
    ]
   },
@@ -21395,7 +21551,7 @@
    ]
   },
   "way/1044655289": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "アトラスタワー五反田",
    "relations": [
@@ -21410,6 +21566,24 @@
      "company": "旭化成不動産レジデンス",
      "source_url": "https://www.nomu.com/mansion/library/id/P0041864/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "designer",
+     "company": "NEXT ARCHITECT＆ASSOCIATES",
+     "source_url": "https://www.rbayakyu.jp/rbay-kodawari/item/6655-2-700",
+     "note": "業界紙の記事に記載。西五反田二丁目・30階・213戸・2024年竣工予定が一致。意匠・監理"
+    },
+    {
+     "role": "designer",
+     "company": "西松建設株式会社",
+     "source_url": "https://www.rbayakyu.jp/rbay-kodawari/item/6655-2-700",
+     "note": "業界紙の記事に記載。西五反田二丁目・30階・213戸・2024年竣工予定が一致。構造・電気・設備"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設株式会社",
+     "source_url": "https://www.rbayakyu.jp/rbay-kodawari/item/6655-2-700",
+     "note": "業界紙の記事に記載。西五反田二丁目・30階・213戸・2024年竣工予定が一致。施工"
     }
    ]
   },
@@ -22149,7 +22323,7 @@
    ]
   },
   "way/158015650": {
-   "checked_at": "2026-12-17",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "クレヴィアタワー池田山",
    "relations": [
@@ -22170,6 +22344,24 @@
      "company": "JR東日本伊藤忠不動産開発（旧 伊藤忠都市開発）",
      "source_url": "https://t23m-navi.jp/indexes/d/4190108",
      "note": "マンションナビの「クレヴィアタワー池田山」（東京都品川区東五反田５丁目１０ー１５）。ブランド「クレヴィア」から推定。地図の建物とは住所の位置で対応・未確認"
+    },
+    {
+     "role": "designer",
+     "company": "浅井謙建築研究所株式会社",
+     "source_url": "https://prtimes.com/main/html/rd/p/000000001.000010690.html",
+     "note": "売主の発表資料に記載。東五反田五丁目・地上23階・2016年竣工予定が一致。設計"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大末建設株式会社",
+     "source_url": "https://prtimes.com/main/html/rd/p/000000001.000010690.html",
+     "note": "売主の発表資料に記載。東五反田五丁目・地上23階・2016年竣工予定が一致。施工"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠都市開発株式会社",
+     "source_url": "https://prtimes.com/main/html/rd/p/000000001.000010690.html",
+     "note": "売主の発表資料に記載。東五反田五丁目・地上23階・2016年竣工予定が一致。売主"
     }
    ]
   },
@@ -22482,7 +22674,7 @@
    "memo": "施工は「ソフィアタワー勝どき 施工会社」で検索。野村の物件ライブラリーは長谷工コーポレーション、検索結果の他サイトは淺沼組東京本店としており食い違うため未登録。施工会社は出典で食い違い（t23m-navi.jp・三井のリハウス：淺沼組／ノムコム：長谷工コーポレーション）のため未登録"
   },
   "way/151480094": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-30",
    "unknown": [
     "property_manager"
    ],
@@ -22499,6 +22691,18 @@
      "company": "大成建設",
      "source_url": "https://www.nomu.com/mansion/library/id/P0001442/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社市浦ハウジング＆プランニング",
+     "source_url": "https://www.ichiura.co.jp/projects/1034/",
+     "note": "設計事務所の実績ページに共同設計と記載。港区・地上22階・2005年竣工が一致。旧社名は市浦都市開発建築コンサルタンツ"
+    },
+    {
+     "role": "designer",
+     "company": "大成建設株式会社",
+     "source_url": "https://www.ichiura.co.jp/projects/1034/",
+     "note": "設計事務所の実績ページに共同設計と記載。港区・地上22階・2005年竣工が一致。一級建築士事務所として共同設計"
     }
    ]
   },
@@ -24669,7 +24873,7 @@
    "completed_year": 1997
   },
   "way/591371371": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "ブリリアタワーズ目黒ノースレジデンス",
    "relations": [
@@ -24708,11 +24912,35 @@
      "company": "東京建物",
      "source_url": "https://www.livable.co.jp/mansion/library/000000074418/",
      "note": "未確認（施主。首都圏不燃建築公社と共同）"
+    },
+    {
+     "role": "designer",
+     "company": "大成建設株式会社",
+     "source_url": "https://izmc.co.jp/works/works-1789/",
+     "note": "関わったコンサル会社の実績ページに記載。上大崎・ノースレジデンス棟 地上40階・2017年竣工が一致。実施設計・監理の共同企業体"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://izmc.co.jp/works/works-1789/",
+     "note": "関わったコンサル会社の実績ページに記載。上大崎・ノースレジデンス棟 地上40階・2017年竣工が一致。実施設計・監理の共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設株式会社",
+     "source_url": "https://izmc.co.jp/works/works-1789/",
+     "note": "関わったコンサル会社の実績ページに記載。上大崎・ノースレジデンス棟 地上40階・2017年竣工が一致。施工の共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://izmc.co.jp/works/works-1789/",
+     "note": "関わったコンサル会社の実績ページに記載。上大崎・ノースレジデンス棟 地上40階・2017年竣工が一致。施工の共同企業体"
     }
    ]
   },
   "way/591371373": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "ブリリアタワーズ目黒サウスレジデンス",
    "relations": [
@@ -24745,6 +24973,30 @@
      "company": "大成・竹中建設共同企業体",
      "source_url": "https://t23m-navi.jp/indexes/d/4189624",
      "note": "2017年12月築・38階（マンションナビ「ブリリアタワーズ目黒サウスレジデンス」）。出典はこの1件のみ"
+    },
+    {
+     "role": "designer",
+     "company": "大成建設株式会社",
+     "source_url": "https://izmc.co.jp/works/works-1789/",
+     "note": "関わったコンサル会社の実績ページに記載。上大崎・サウスレジデンス棟 地上38階・2017年竣工が一致。実施設計・監理の共同企業体"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://izmc.co.jp/works/works-1789/",
+     "note": "関わったコンサル会社の実績ページに記載。上大崎・サウスレジデンス棟 地上38階・2017年竣工が一致。実施設計・監理の共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設株式会社",
+     "source_url": "https://izmc.co.jp/works/works-1789/",
+     "note": "関わったコンサル会社の実績ページに記載。上大崎・サウスレジデンス棟 地上38階・2017年竣工が一致。施工の共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://izmc.co.jp/works/works-1789/",
+     "note": "関わったコンサル会社の実績ページに記載。上大崎・サウスレジデンス棟 地上38階・2017年竣工が一致。施工の共同企業体"
     }
    ]
   },
@@ -24908,7 +25160,7 @@
    "completed_year": 2007
   },
   "way/754309187": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "パークシティ武蔵小山 ザ タワー",
    "relations": [
@@ -24947,12 +25199,42 @@
      "company": "旭化成不動産レジデンス",
      "source_url": "https://www.livable.co.jp/mansion/library/000000807784/",
      "note": "未確認（分譲会社）"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社日本設計",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2017/1120/download/sumai/20171120.pdf",
+     "note": "売主の発表資料の全体概要に記載。小山3丁目・地上41階が一致。設計・監理"
+    },
+    {
+     "role": "designer",
+     "company": "鹿島建設株式会社",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2017/1120/download/sumai/20171120.pdf",
+     "note": "売主の発表資料の全体概要に記載。小山3丁目・地上41階が一致。構造設計協力（高層棟）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設株式会社",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2017/1120/download/sumai/20171120.pdf",
+     "note": "売主の発表資料の全体概要に記載。小山3丁目・地上41階が一致。施工"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル株式会社",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2017/1120/download/sumai/20171120.pdf",
+     "note": "売主の発表資料の全体概要に記載。小山3丁目・地上41階が一致。共同で分譲"
+    },
+    {
+     "role": "developer",
+     "company": "旭化成不動産レジデンス株式会社",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2017/1120/download/sumai/20171120.pdf",
+     "note": "売主の発表資料の全体概要に記載。小山3丁目・地上41階が一致。共同で分譲"
     }
    ],
    "memo": "[ゼネコン実績・名前の一部一致で未確定] 鹿島建設の実績「パークシティ武蔵小山」（https://www.kajima.co.jp/project/detail/202001pcmk.html）。施工:鹿島建設 発注:武蔵小山パルム駅前地区市街地再開発組合。"
   },
   "way/979980274": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "シティタワー武蔵小山・タワー棟",
    "relations": [
@@ -24973,6 +25255,18 @@
      "company": "住友不動産",
      "source_url": "https://www.nomu.com/mansion/id/FB4C7007/",
      "note": "未確認（分譲会社）"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社アール・アイ・エー",
+     "source_url": "https://www.ria.co.jp/design-story/%E3%82%B7%E3%83%86%E3%82%A3%E3%82%BF%E3%83%AF%E3%83%BC%E6%AD%A6%E8%94%B5%E5%B0%8F%E5%B1%B1%EF%BC%88%E6%AD%A6%E8%94%B5%E5%B0%8F%E5%B1%B1%E9%A7%85%E5%89%8D%E9%80%9A%E3%82%8A%E5%9C%B0%E5%8C%BA%E5%86%8D/",
+     "note": "設計事務所のページに「事業コンサルタント・設計者として参画」と記載。同社の作品欄で品川区・2021年竣工が一致"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産株式会社",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/20210713_release_citytower%E3%83%BCmusashikoyama_shunkou.pdf",
+     "note": "竣工の発表資料に記載。小山三丁目14番2号・地上41階・506戸・2021年6月竣工が一致。再開発の参加組合員"
     }
    ]
   },
@@ -25575,7 +25869,7 @@
    "completed_year": 2008
   },
   "way/1246725350": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "プラウドタワー目黒MARC",
    "relations": [
@@ -25596,6 +25890,30 @@
      "company": "ジェイアール東日本都市開発",
      "source_url": "https://smtrc.jp/detail/printPage?propertyId=935055",
      "note": "分譲会社"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://www.rbayakyu.jp/rbay-kodawari/item/7318-43-jr-meguro-marc",
+     "note": "業界紙の記事に記載。西五反田3丁目・32階・301戸・2023年完成が一致。設計・施工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://www.rbayakyu.jp/rbay-kodawari/item/7318-43-jr-meguro-marc",
+     "note": "業界紙の記事に記載。西五反田3丁目・32階・301戸・2023年完成が一致。設計・施工"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産株式会社",
+     "source_url": "https://www.rbayakyu.jp/rbay-kodawari/item/7318-43-jr-meguro-marc",
+     "note": "業界紙の記事に記載。西五反田3丁目・32階・301戸・2023年完成が一致。事業主"
+    },
+    {
+     "role": "developer",
+     "company": "株式会社ジェイアール東日本都市開発",
+     "source_url": "https://www.rbayakyu.jp/rbay-kodawari/item/7318-43-jr-meguro-marc",
+     "note": "業界紙の記事に記載。西五反田3丁目・32階・301戸・2023年完成が一致。事業主"
     }
    ]
   },
@@ -26572,7 +26890,7 @@
    "completed_year": 2012
   },
   "way/207543028": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "オーベルグランディオ品川勝島",
    "relations": [
@@ -26593,11 +26911,23 @@
      "company": "長谷工コーポレーション",
      "source_url": "https://www.nomu.com/mansion/library/id/P0028706/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://www.haseko.co.jp/hc/company/pdf/digest_33.pdf",
+     "note": "長谷工の資料の物件概要に「設計・施工」と記載。勝島1丁目・地上20階・452戸が一致"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://www.haseko.co.jp/hc/company/pdf/digest_33.pdf",
+     "note": "長谷工の資料の物件概要に「設計・施工」と記載。勝島1丁目・地上20階・452戸が一致"
     }
    ]
   },
   "way/1385290697": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "オーベルグランディオ品川勝島",
    "relations": [
@@ -26618,6 +26948,18 @@
      "company": "長谷工コーポレーション",
      "source_url": "https://www.nomu.com/mansion/library/id/P0028706/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://www.haseko.co.jp/hc/company/pdf/digest_33.pdf",
+     "note": "長谷工の資料の物件概要に「設計・施工」と記載。勝島1丁目・地上20階・452戸が一致"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://www.haseko.co.jp/hc/company/pdf/digest_33.pdf",
+     "note": "長谷工の資料の物件概要に「設計・施工」と記載。勝島1丁目・地上20階・452戸が一致"
     }
    ]
   },
@@ -26753,7 +27095,7 @@
    ]
   },
   "way/155510017": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "ワールドシティタワーズアクアタワー",
    "relations": [
@@ -26774,6 +27116,42 @@
      "company": "住友不動産",
      "source_url": "https://www.livable.co.jp/mansion/library/000000090440/",
      "note": "未確認（施主・分譲。現在の所有は住戸ごと）"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社日建設計",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/070316.pdf",
+     "note": "事業主の完成発表に記載。港南四丁目・アクアタワー 地上40階（地図は41階）・1038戸・2006年3月竣工。設計監修"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設株式会社",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/070316.pdf",
+     "note": "事業主の完成発表に記載。港南四丁目・アクアタワー 地上40階（地図は41階）・1038戸・2006年3月竣工。設計"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設株式会社",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/070316.pdf",
+     "note": "事業主の完成発表に記載。港南四丁目・アクアタワー 地上40階（地図は41階）・1038戸・2006年3月竣工。施工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社ピーエス三菱",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/070316.pdf",
+     "note": "事業主の完成発表に記載。港南四丁目・アクアタワー 地上40階（地図は41階）・1038戸・2006年3月竣工。施工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西武建設株式会社",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/070316.pdf",
+     "note": "事業主の完成発表に記載。港南四丁目・アクアタワー 地上40階（地図は41階）・1038戸・2006年3月竣工。施工"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産株式会社",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/070316.pdf",
+     "note": "事業主の完成発表に記載。港南四丁目・アクアタワー 地上40階（地図は41階）・1038戸・2006年3月竣工。事業主"
     }
    ]
   },
@@ -26913,7 +27291,7 @@
    "completed_year": 1995
   },
   "way/155510028": {
-   "checked_at": "2026-12-17",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "品川イーストシティタワー",
    "relations": [
@@ -26928,6 +27306,24 @@
      "company": "住友不動産",
      "source_url": "https://t23m-navi.jp/indexes/d/4204391",
      "note": "旧分譲主"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。品川区・26階・363戸・2018年竣工が一致"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。品川区・26階・363戸・2018年竣工が一致"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産株式会社",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。品川区・26階・363戸・2018年竣工が一致。建築主"
     }
    ]
   },
@@ -27048,7 +27444,7 @@
    ]
   },
   "way/155509991": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "ワールドシティタワーズブリーズタワー",
    "relations": [
@@ -27069,6 +27465,42 @@
      "company": "住友不動産",
      "source_url": "https://www.livable.co.jp/mansion/library/000000090441/",
      "note": "未確認（施主・分譲。現在の所有は住戸ごと）"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社日建設計",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/070316.pdf",
+     "note": "事業主の完成発表に記載。港南四丁目・ブリーズタワー 地上42階（地図は41階）・459戸・2007年2月竣工。設計監修"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設株式会社",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/070316.pdf",
+     "note": "事業主の完成発表に記載。港南四丁目・ブリーズタワー 地上42階（地図は41階）・459戸・2007年2月竣工。設計"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設株式会社",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/070316.pdf",
+     "note": "事業主の完成発表に記載。港南四丁目・ブリーズタワー 地上42階（地図は41階）・459戸・2007年2月竣工。施工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社ピーエス三菱",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/070316.pdf",
+     "note": "事業主の完成発表に記載。港南四丁目・ブリーズタワー 地上42階（地図は41階）・459戸・2007年2月竣工。施工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西武建設株式会社",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/070316.pdf",
+     "note": "事業主の完成発表に記載。港南四丁目・ブリーズタワー 地上42階（地図は41階）・459戸・2007年2月竣工。施工"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産株式会社",
+     "source_url": "https://www.sumitomo-rd.co.jp/uploads/070316.pdf",
+     "note": "事業主の完成発表に記載。港南四丁目・ブリーズタワー 地上42階（地図は41階）・459戸・2007年2月竣工。事業主"
     }
    ]
   },
@@ -27234,7 +27666,7 @@
    "completed_year": 2006
   },
   "way/119745269": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "プラウドタワー芝浦",
    "relations": [
@@ -27249,11 +27681,23 @@
      "company": "野村不動産",
      "source_url": "https://www.nomu.com/mansion/library/id/P0041163/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://shintoshi-ken.com/works/pts/",
+     "note": "新都市生活研究所の実績ページに記載。芝浦4丁目・地上33階・2023年1月竣工が一致。施工会社"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産株式会社",
+     "source_url": "https://shintoshi-ken.com/works/pts/",
+     "note": "新都市生活研究所の実績ページに記載。芝浦4丁目・地上33階・2023年1月竣工が一致。売主"
     }
    ]
   },
   "way/208525510": {
-   "checked_at": "2026-12-17",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "ブランズタワー芝浦",
    "relations": [
@@ -27292,11 +27736,41 @@
      "company": "相模不動産",
      "source_url": "https://www.nomu.com/mansion/library/id/P0037261/",
      "note": "分譲時会社"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。港区・地上32階・482戸が一致"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。港区・地上32階・482戸が一致"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産株式会社",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。港区・地上32階・482戸が一致。建築主"
+    },
+    {
+     "role": "developer",
+     "company": "近鉄不動産株式会社",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。港区・地上32階・482戸が一致。建築主"
+    },
+    {
+     "role": "developer",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://www.haseko.co.jp/tower/lineup/",
+     "note": "長谷工のタワー実績一覧に記載。港区・地上32階・482戸が一致。建築主"
     }
    ]
   },
   "way/887447547": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-30",
    "unknown": [
     "designer"
    ],
@@ -27325,12 +27799,18 @@
      "company": "三井不動産レジデンシャルサービス",
      "source_url": "https://www.livable.co.jp/mansion/library/000000805125/",
      "note": "管理 三井不動産レジデンシャルサービス（全部委託）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設株式会社",
+     "source_url": "https://www.ohkakgy.co.jp/construction/350/",
+     "note": "工事に加わった会社の実績ページに施工と記載。浜松町1丁目3-2・地上37階が一致"
     }
    ],
    "completed_year": 2019
   },
   "way/1159029781": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "ブリリアタワー浜離宮",
    "relations": [
@@ -27351,6 +27831,36 @@
      "company": "東京建物アメニティサポート",
      "source_url": "https://www.livable.co.jp/grantact/detail/C13268825",
      "note": "管理 東京建物アメニティサポート（全部委託）"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社松田平田設計",
+     "source_url": "https://pdf.irpocket.com/C8804/wUtl/N8Q0/TCnr.pdf",
+     "note": "売主の発表資料に記載。海岸一丁目・地上32階・420戸が一致。基本設計・監理と実施設計"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://pdf.irpocket.com/C8804/wUtl/N8Q0/TCnr.pdf",
+     "note": "売主の発表資料に記載。海岸一丁目・地上32階・420戸が一致。実施設計"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://pdf.irpocket.com/C8804/wUtl/N8Q0/TCnr.pdf",
+     "note": "売主の発表資料に記載。海岸一丁目・地上32階・420戸が一致。施工"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物株式会社",
+     "source_url": "https://pdf.irpocket.com/C8804/wUtl/N8Q0/TCnr.pdf",
+     "note": "売主の発表資料に記載。海岸一丁目・地上32階・420戸が一致。売主"
+    },
+    {
+     "role": "property_manager",
+     "company": "株式会社東京建物アメニティサポート",
+     "source_url": "https://pdf.irpocket.com/C8804/wUtl/N8Q0/TCnr.pdf",
+     "note": "売主の発表資料に記載。海岸一丁目・地上32階・420戸が一致。管理会社"
     }
    ],
    "completed_year": 2023
@@ -32505,7 +33015,7 @@
    "completed_year": 2007
   },
   "way/187652980": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "ウエストレジデンス大崎",
    "relations": [
@@ -32544,6 +33054,48 @@
      "company": "三洋ホームズ",
      "source_url": "http://www.tatemonokiroku.com/2013/08/blog-post_12.html",
      "note": "建築主 長谷工コーポレーション、三井物産、新日鉄都市開発、総合地所、三洋ホームズ。ウエストレジデンス大崎（東京都品川区大崎2-1-2、竣工2008年2月（平成20年））建物記録。照合:名前一致"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://www.haseko.co.jp/hc/information/press/20060630.html",
+     "note": "長谷工の発表資料に記載。大崎2丁目・地上20階・2008年竣工予定が一致。設計"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://www.haseko.co.jp/hc/information/press/20060630.html",
+     "note": "長谷工の発表資料に記載。大崎2丁目・地上20階・2008年竣工予定が一致。施工"
+    },
+    {
+     "role": "developer",
+     "company": "三井物産株式会社",
+     "source_url": "https://www.haseko.co.jp/hc/information/press/20060630.html",
+     "note": "長谷工の発表資料に記載。大崎2丁目・地上20階・2008年竣工予定が一致。事業主"
+    },
+    {
+     "role": "developer",
+     "company": "株式会社新日鉄都市開発",
+     "source_url": "https://www.haseko.co.jp/hc/information/press/20060630.html",
+     "note": "長谷工の発表資料に記載。大崎2丁目・地上20階・2008年竣工予定が一致。事業主"
+    },
+    {
+     "role": "developer",
+     "company": "総合地所株式会社",
+     "source_url": "https://www.haseko.co.jp/hc/information/press/20060630.html",
+     "note": "長谷工の発表資料に記載。大崎2丁目・地上20階・2008年竣工予定が一致。事業主"
+    },
+    {
+     "role": "developer",
+     "company": "三洋ホームズ株式会社",
+     "source_url": "https://www.haseko.co.jp/hc/information/press/20060630.html",
+     "note": "長谷工の発表資料に記載。大崎2丁目・地上20階・2008年竣工予定が一致。事業主"
+    },
+    {
+     "role": "developer",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://www.haseko.co.jp/hc/information/press/20060630.html",
+     "note": "長谷工の発表資料に記載。大崎2丁目・地上20階・2008年竣工予定が一致。事業主"
     }
    ],
    "completed_year": 2008
@@ -33593,7 +34145,7 @@
    ]
   },
   "way/207541075": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "ブランズシティ品川勝島",
    "relations": [
@@ -33608,6 +34160,18 @@
      "company": "東急不動産",
      "source_url": "https://t23m-navi.jp/indexes/d/4190580",
      "note": "旧分譲主"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社日建ハウジングシステム",
+     "source_url": "https://www.rbayakyu.jp/component/k2/item/1159-co2",
+     "note": "業界紙の記事に記載。勝島一丁目・18階・356戸が一致。設計"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大豊建設株式会社",
+     "source_url": "https://www.rbayakyu.jp/component/k2/item/1159-co2",
+     "note": "業界紙の記事に記載。勝島一丁目・18階・356戸が一致。施工"
     }
    ]
   },
@@ -33977,7 +34541,7 @@
    "relations": []
   },
   "way/146605086": {
-   "checked_at": "2026-12-06",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "パークコート青山ザタワー",
    "relations": [
@@ -33986,12 +34550,42 @@
      "company": "三井不動産レジデンシャル",
      "source_url": "https://tokyorent.jp/search/vacancy/186278/",
      "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「パークコート青山ザ・タワー」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社大林組",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2016/1018/download/sumai/20161018.pdf",
+     "note": "売主の発表資料に記載。南青山二丁目・地上26階・163戸・2018年3月竣工予定が一致。設計"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社大林組",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2016/1018/download/sumai/20161018.pdf",
+     "note": "売主の発表資料に記載。南青山二丁目・地上26階・163戸・2018年3月竣工予定が一致。施工"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル株式会社",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2016/1018/download/sumai/20161018.pdf",
+     "note": "売主の発表資料に記載。南青山二丁目・地上26階・163戸・2018年3月竣工予定が一致。売主"
+    },
+    {
+     "role": "developer",
+     "company": "Iconique特定目的会社",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2016/1018/download/sumai/20161018.pdf",
+     "note": "売主の発表資料に記載。南青山二丁目・地上26階・163戸・2018年3月竣工予定が一致。売主"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産レジデンシャルサービス株式会社",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2016/1018/download/sumai/20161018.pdf",
+     "note": "売主の発表資料に記載。南青山二丁目・地上26階・163戸・2018年3月竣工予定が一致。管理会社"
     }
    ],
    "memo": "位置と階数が近い物件「パークコート青山ザタワー」（東京都港区南青山２丁目３、26階、旧分譲主 三井不動産レジデンシャル・施工 大林組、https://t23m-navi.jp/indexes/d/4198643）と対応する可能性（推定・距離40m）。名前で確認できないため未登録"
   },
   "way/140349268": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "青山ザ・タワー",
    "relations": [
@@ -34018,6 +34612,48 @@
      "company": "積水ハウスGMパートナーズ",
      "source_url": "http://www.tatemonokiroku.com/2021/11/blog-post_30.html",
      "note": "管理 積水ハウスGMパートナーズ。青山ザ・タワー（〒107-0062 東京都港区南青山2-29-6、竣工2004年7月）建物記録。照合:名前一致"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社坂倉建築研究所",
+     "source_url": "https://www.sekisuihouse.co.jp/company/topics/topics_archive/21101/",
+     "note": "売主の発表に記載。南青山2丁目・地上23階・2004年竣工予定が一致。基本設計・設計監修"
+    },
+    {
+     "role": "designer",
+     "company": "積水ハウス株式会社",
+     "source_url": "https://www.sekisuihouse.co.jp/company/topics/topics_archive/21101/",
+     "note": "売主の発表に記載。南青山2丁目・地上23階・2004年竣工予定が一致。設計・監理"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://www.sekisuihouse.co.jp/company/topics/topics_archive/21101/",
+     "note": "売主の発表に記載。南青山2丁目・地上23階・2004年竣工予定が一致。設計・監理"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://www.sekisuihouse.co.jp/company/topics/topics_archive/21101/",
+     "note": "売主の発表に記載。南青山2丁目・地上23階・2004年竣工予定が一致。施工の共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社間組",
+     "source_url": "https://www.sekisuihouse.co.jp/company/topics/topics_archive/21101/",
+     "note": "売主の発表に記載。南青山2丁目・地上23階・2004年竣工予定が一致。施工の共同企業体"
+    },
+    {
+     "role": "developer",
+     "company": "積水ハウス株式会社",
+     "source_url": "https://www.sekisuihouse.co.jp/company/topics/topics_archive/21101/",
+     "note": "売主の発表に記載。南青山2丁目・地上23階・2004年竣工予定が一致。売主"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産株式会社",
+     "source_url": "https://www.sekisuihouse.co.jp/company/topics/topics_archive/21101/",
+     "note": "売主の発表に記載。南青山2丁目・地上23階・2004年竣工予定が一致。売主"
     }
    ],
    "completed_year": 2004
@@ -34037,7 +34673,7 @@
    "memo": "位置と階数が近い物件「南青山第1マンションズ」（東京都港区南青山５丁目１－１０、12階、旧分譲主 第一生命住宅・施工 竹中工務店、https://t23m-navi.jp/indexes/d/42636）と対応する可能性（推定・距離53m）。名前で確認できないため未登録"
   },
   "way/162040902": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "グランドヒルズ南青山",
    "relations": [
@@ -34052,6 +34688,30 @@
      "company": "住友不動産",
      "source_url": "https://t23m-navi.jp/indexes/d/4211094",
      "note": "旧分譲主"
+    },
+    {
+     "role": "designer",
+     "company": "五洋建設株式会社",
+     "source_url": "https://www.sumitomo-rd-mansion.jp/shuto/minamiaoyama/detail.cgi",
+     "note": "売主の公式物件概要に記載。南青山七丁目・地上18階・2022年1月完成が一致。設計"
+    },
+    {
+     "role": "general_contractor",
+     "company": "五洋建設株式会社",
+     "source_url": "https://www.sumitomo-rd-mansion.jp/shuto/minamiaoyama/detail.cgi",
+     "note": "売主の公式物件概要に記載。南青山七丁目・地上18階・2022年1月完成が一致。施工"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産株式会社",
+     "source_url": "https://www.sumitomo-rd-mansion.jp/shuto/minamiaoyama/detail.cgi",
+     "note": "売主の公式物件概要に記載。南青山七丁目・地上18階・2022年1月完成が一致。売主"
+    },
+    {
+     "role": "property_manager",
+     "company": "住友不動産建物サービス株式会社",
+     "source_url": "https://www.sumitomo-rd-mansion.jp/shuto/minamiaoyama/detail.cgi",
+     "note": "売主の公式物件概要に記載。南青山七丁目・地上18階・2022年1月完成が一致。管理会社"
     }
    ]
   },
@@ -35227,7 +35887,7 @@
    ]
   },
   "way/1031406361": {
-   "checked_at": "2026-11-11",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "プレミストタワー白金高輪",
    "relations": [
@@ -35242,6 +35902,30 @@
      "company": "大和ハウス工業",
      "source_url": "https://t23m-navi.jp/indexes/d/4210950",
      "note": "旧分譲主"
+    },
+    {
+     "role": "designer",
+     "company": "西松建設株式会社",
+     "source_url": "https://prtimes.com/main/html/rd/p/000001805.000002296.html",
+     "note": "竣工の発表資料に記載。高輪一丁目・地上35階・2022年11月竣工が一致。設計・監理"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社東急設計コンサルタント",
+     "source_url": "https://prtimes.com/main/html/rd/p/000001805.000002296.html",
+     "note": "竣工の発表資料に記載。高輪一丁目・地上35階・2022年11月竣工が一致。設計・監理"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設株式会社",
+     "source_url": "https://prtimes.com/main/html/rd/p/000001805.000002296.html",
+     "note": "竣工の発表資料に記載。高輪一丁目・地上35階・2022年11月竣工が一致。施工"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業株式会社",
+     "source_url": "https://prtimes.com/main/html/rd/p/000001805.000002296.html",
+     "note": "竣工の発表資料に記載。高輪一丁目・地上35階・2022年11月竣工が一致。参加組合員"
     }
    ]
   },
@@ -49015,6 +49699,18 @@
      "company": "丹下健三・都市・建築設計研究所",
      "source_url": "https://www.tangeweb.com/works/works_no-88/",
      "note": "設計。TANGE建築都市設計（丹下健三が創業した会社の現在の名前）の作品ページ「東京都庁舎」（1991年・第一本庁舎48階・243.40m）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_off_199103_shintocho.html",
+     "note": "公式の施工実績「新都庁第一本庁舎」1991年3月・地上48階・195,567㎡"
+    },
+    {
+     "role": "general_contractor",
+     "company": "RN建設",
+     "source_url": "https://www.rncc.co.jp/portfolio/detail/?id=b8d1c4bb-32a4-4456-822c-d3d788567330",
+     "note": "公式の施工実績「東京都第一本庁舎」1991年・48階。旧りんかい日産建設（日産建設とりんかい建設が統合）"
     }
    ],
    "memo": "対応する可能性：森ヒルズリート投資法人の「オフィスビル」（東京都心5区及びその周辺地区、住所の位置から49m。名前で確認できず関係は入れていない）出典 https://www.mori-hills-reit.co.jp/file/ir_library_term-8b83072d27d5b74597035e4d472ae94931f8aeef.pdf"
@@ -123986,7 +124682,7 @@
    ]
   },
   "way/140109086": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "中央合同庁舎第6号館C棟",
    "relations": [
@@ -124001,6 +124697,18 @@
      "company": "奥村組",
      "source_url": "https://www.okumuragumi.co.jp/works/detail_chuogodochosha_6c.html",
      "note": "中央合同庁舎第6号館C棟／新築（ページに工事種別の明記なし）／規模:S造 一部SRC造 38,828m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/01-45.html",
+     "note": "公式の施工実績。1994年6月・地上20階・38,545㎡"
+    },
+    {
+     "role": "developer",
+     "company": "建設省",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/01-45.html",
+     "note": "同ページの発注者"
     }
    ]
   },
@@ -130756,7 +131464,7 @@
    ]
   },
   "way/1194869646": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "アパホテル",
    "relations": [
@@ -130765,6 +131473,30 @@
      "company": "松尾建設",
      "source_url": "http://www.matsuo.gr.jp/main/93.html#%E3%82%A2%E3%83%91%E3%83%9B%E3%83%86%E3%83%AB%E5%B9%B3%E6%B2%B3%E7%94%BA",
      "note": "未確認・名前の一部一致／アパホテル平河町／新築（ページに工事種別の明記なし）／一覧ページのみ（物件名・所在）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.kumagaigumi.co.jp/works/002400.html",
+     "note": "公式の施工実績。2020年・地上31階・1,111室・墨田区"
+    },
+    {
+     "role": "developer",
+     "company": "アパホーム",
+     "source_url": "https://www.kumagaigumi.co.jp/works/002400.html",
+     "note": "同ページの発注者（アパと連名）"
+    },
+    {
+     "role": "designer",
+     "company": "新居千秋都市建築設計",
+     "source_url": "https://www.kumagaigumi.co.jp/works/002400.html",
+     "note": "同ページの設計者"
+    },
+    {
+     "role": "designer",
+     "company": "辻本デザイン事務所",
+     "source_url": "https://www.kumagaigumi.co.jp/works/002400.html",
+     "note": "同ページの設計者"
     }
    ],
    "memo": "東京都 地球温暖化対策計画書（2025年度）の事業所「アパホテル&リゾート〈両国駅タワー〉」（東京都墨田区横網1丁目11-10）の所在地のすぐ近く。提出事業者：アパ。名前で同じ建物と確かめられないため関係には入れていない。出典 https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/02582keikakusyo.pdf"
@@ -202083,10 +202815,8 @@
    "completed_year": 2005
   },
   "way/155510052": {
-   "checked_at": "2026-11-25",
-   "unknown": [
-    "developer"
-   ],
+   "checked_at": "2026-12-30",
+   "unknown": [],
    "name": "Grove Tower",
    "relations": [
     {
@@ -202094,15 +202824,67 @@
      "company": "鹿島建設",
      "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%9D%E6%B5%A6%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89",
      "note": "2007年3月竣工・芝浦アイランド"
+    },
+    {
+     "role": "designer",
+     "company": "鹿島建設株式会社",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2005/1003/",
+     "note": "事業主の発表資料に記載。芝浦4-31-1・地上49階・2007年3月竣工予定が一致。設計施工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設株式会社",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2005/1003/",
+     "note": "事業主の発表資料に記載。芝浦4-31-1・地上49階・2007年3月竣工予定が一致。設計施工"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産株式会社",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2005/1003/",
+     "note": "事業主の発表資料に記載。芝浦4-31-1・地上49階・2007年3月竣工予定が一致。事業主"
+    },
+    {
+     "role": "developer",
+     "company": "三菱商事株式会社",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2005/1003/",
+     "note": "事業主の発表資料に記載。芝浦4-31-1・地上49階・2007年3月竣工予定が一致。事業主"
+    },
+    {
+     "role": "developer",
+     "company": "オリックス・リアルエステート株式会社",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2005/1003/",
+     "note": "事業主の発表資料に記載。芝浦4-31-1・地上49階・2007年3月竣工予定が一致。事業主"
+    },
+    {
+     "role": "developer",
+     "company": "住友商事株式会社",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2005/1003/",
+     "note": "事業主の発表資料に記載。芝浦4-31-1・地上49階・2007年3月竣工予定が一致。事業主"
+    },
+    {
+     "role": "developer",
+     "company": "株式会社新日鉄都市開発",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2005/1003/",
+     "note": "事業主の発表資料に記載。芝浦4-31-1・地上49階・2007年3月竣工予定が一致。事業主"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠都市開発株式会社",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2005/1003/",
+     "note": "事業主の発表資料に記載。芝浦4-31-1・地上49階・2007年3月竣工予定が一致。事業主"
+    },
+    {
+     "role": "developer",
+     "company": "アイランド開発特定目的会社",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2005/1003/",
+     "note": "事業主の発表資料に記載。芝浦4-31-1・地上49階・2007年3月竣工予定が一致。事業主"
     }
    ],
    "completed_year": 2007
   },
   "way/155509993": {
-   "checked_at": "2026-11-25",
-   "unknown": [
-    "developer"
-   ],
+   "checked_at": "2026-12-30",
+   "unknown": [],
    "name": "Cape Tower",
    "relations": [
     {
@@ -202110,6 +202892,54 @@
      "company": "鹿島建設",
      "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%9D%E6%B5%A6%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89",
      "note": "2007年1月竣工（鹿島の資料は工期2004年5月〜2006年12月）・芝浦アイランド"
+    },
+    {
+     "role": "designer",
+     "company": "鹿島建設株式会社",
+     "source_url": "https://www.kajima.co.jp/news/digest/feb_2008/tokushu/toku04.html",
+     "note": "鹿島の社内報の事例に記載。港区・地上48階・1,095戸・2006年12月完成が一致。同社建築設計本部"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設株式会社",
+     "source_url": "https://www.kajima.co.jp/news/digest/feb_2008/tokushu/toku04.html",
+     "note": "鹿島の社内報の事例に記載。港区・地上48階・1,095戸・2006年12月完成が一致。東京建築支店が施工"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル株式会社",
+     "source_url": "https://www.kajima.co.jp/news/digest/feb_2008/tokushu/toku04.html",
+     "note": "鹿島の社内報の事例に記載。港区・地上48階・1,095戸・2006年12月完成が一致。発注者"
+    },
+    {
+     "role": "developer",
+     "company": "三菱商事株式会社",
+     "source_url": "https://www.kajima.co.jp/news/digest/feb_2008/tokushu/toku04.html",
+     "note": "鹿島の社内報の事例に記載。港区・地上48階・1,095戸・2006年12月完成が一致。発注者"
+    },
+    {
+     "role": "developer",
+     "company": "オリックス不動産株式会社",
+     "source_url": "https://www.kajima.co.jp/news/digest/feb_2008/tokushu/toku04.html",
+     "note": "鹿島の社内報の事例に記載。港区・地上48階・1,095戸・2006年12月完成が一致。発注者"
+    },
+    {
+     "role": "developer",
+     "company": "住友商事株式会社",
+     "source_url": "https://www.kajima.co.jp/news/digest/feb_2008/tokushu/toku04.html",
+     "note": "鹿島の社内報の事例に記載。港区・地上48階・1,095戸・2006年12月完成が一致。発注者"
+    },
+    {
+     "role": "developer",
+     "company": "株式会社新日鉄都市開発",
+     "source_url": "https://www.kajima.co.jp/news/digest/feb_2008/tokushu/toku04.html",
+     "note": "鹿島の社内報の事例に記載。港区・地上48階・1,095戸・2006年12月完成が一致。発注者"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠都市開発株式会社",
+     "source_url": "https://www.kajima.co.jp/news/digest/feb_2008/tokushu/toku04.html",
+     "note": "鹿島の社内報の事例に記載。港区・地上48階・1,095戸・2006年12月完成が一致。発注者"
     }
    ],
    "completed_year": 2007
@@ -312254,7 +313084,7 @@
    "memo": "[ゼネコン実績・改修工事] 大林組が改修工事を担当（神戸ポートタワー 改修工事、https://www.obayashi.co.jp/works/detail/work_2842.html）。新築の施工会社ではない。発注:神戸市。"
   },
   "way/140128689": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "赤坂グリーンクロス",
    "relations": [
@@ -312281,6 +313111,18 @@
      "company": "岩田地崎建設",
      "source_url": "https://www.iwatachizaki.jp/result/detail/1450.html",
      "note": "未確認・施設名の地点の位置の建物／赤坂グリーンクロス／竣工2024年／新築（ページに工事種別の明記なし）／Yahoo!の地域検索で「ファミリーマート　赤坂グリーンクロス店」（東京都港区赤坂二丁目4番6号 地下1階）と一致し、その位置の建物／一覧ページのみ（物件名・所在）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://komaihaltec.co.jp/tec/pdf/2025/vol14_2-2.pdf",
+     "note": "施工者「大林・錢高・岩田地崎建設共同企業体」と明記"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://komaihaltec.co.jp/tec/pdf/2025/vol14_2-2.pdf",
+     "note": "同資料の設計者・監理者"
     }
    ]
   },
@@ -333787,7 +334629,7 @@
    ]
   },
   "way/806271228": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "今治国際ホテル",
    "relations": [
@@ -333808,6 +334650,18 @@
      "company": "今治産業",
      "source_url": "https://www.rncc.co.jp/portfolio/detail/?id=0bc1f8a8-1c79-4cca-9c6f-9fc4c2861336",
      "note": "建築主（発注者）／今治国際ホテル／竣工1996年／新築（ページに工事種別の明記なし）／設計:(株)観光企画設計社／規模:S造／地下1階、地上22階、塔屋2階／一覧ページのみ（物件名・所在）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_com_199610_shinimabari.html",
+     "note": "公式の施工実績「新今治国際ホテル」1996年10月・地上22階塔屋2階"
+    },
+    {
+     "role": "designer",
+     "company": "浪速設計",
+     "source_url": "https://www.shimz.co.jp/works/jp_com_199610_shinimabari.html",
+     "note": "同ページの設計・監理（観光企画設計社と連名）"
     }
    ]
   },
@@ -456296,6 +457150,18 @@
      "company": "アルソシア建設",
      "source_url": "https://www.arsocia.co.jp/works/2020/11111823/",
      "note": "sequence | KYOTO GOJO／竣工2020年／階数一致（実績9階・PLATEAU 9階）と区・名前が合う。今の髙松建設は「所在地の近くの建物（名前は不一致）」で付いた未確認"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://www.arsocia.co.jp/works/2020/11111823/",
+     "note": "アルソシア建設の公式実績の発注者。2020年8月・地上9階"
+    },
+    {
+     "role": "designer",
+     "company": "アルソシア建設",
+     "source_url": "https://www.arsocia.co.jp/works/2020/11111823/",
+     "note": "同ページ「設計：当社、監理：日建設計」"
     }
    ]
   },
@@ -479140,10 +480006,8 @@
    "completed_year": 1971
   },
   "way/255538625": {
-   "checked_at": "2026-11-27",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-12-30",
+   "unknown": [],
    "name": "ゆめタウン夢彩都",
    "relations": [
     {
@@ -479157,9 +480021,28 @@
      "company": "鹿島建設",
      "source_url": "https://www.pref.nagasaki.jp/shared/uploads/2024/10/1729848699.pdf",
      "note": "長崎県の資料に設計者として記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%86%E3%82%81%E3%82%BF%E3%82%A6%E3%83%B3%E5%A4%A2%E5%BD%A9%E9%83%BD",
+     "note": "施工。BE建築設備2000年11月号を出典とする記載。元船町10-1・2000年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "長崎ベイサイドモール",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%86%E3%82%81%E3%82%BF%E3%82%A6%E3%83%B3%E5%A4%A2%E5%BD%A9%E9%83%BD",
+     "note": "施設所有者（2000年の開業時点。現在は未確認）。BE建築設備2000年11月号を出典とする記載。元船町10-1・2000年竣工"
+    },
+    {
+     "role": "owner",
+     "company": "長崎卸センターサービス",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%86%E3%82%81%E3%82%BF%E3%82%A6%E3%83%B3%E5%A4%A2%E5%BD%A9%E9%83%BD",
+     "note": "施設所有者（2000年の開業時点。現在は未確認）。BE建築設備2000年11月号を出典とする記載。元船町10-1・2000年竣工"
     }
    ],
-   "memo": "検索語：「ゆめタウン夢彩都 施工会社」／再検索：「夢彩都 長崎 2000年 開業 建設 施工」でも施工は確認できず"
+   "memo": "検索語：「ゆめタウン夢彩都 施工会社」／再検索：「夢彩都 長崎 2000年 開業 建設 施工」でも施工は確認できず",
+   "completed_year": 2000
   },
   "way/469892771": {
    "checked_at": "2026-11-27",
@@ -479909,10 +480792,9 @@
    "memo": "検索語：「長崎県 浦上警察署 庁舎 新築 施工」"
   },
   "way/248199328": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-30",
    "unknown": [
-    "owner",
-    "general_contractor"
+    "owner"
    ],
    "name": "長崎奉行所（長崎歴史文化博物館）",
    "relations": [
@@ -479927,9 +480809,28 @@
      "company": "乃村工藝社",
      "source_url": "https://www.pref.nagasaki.jp/shared/uploads/2021/09/1631149434.pdf",
      "note": "2021年の指定管理者選定で応募1者・候補者に選定"
+    },
+    {
+     "role": "designer",
+     "company": "黒川紀章建築都市設計事務所",
+     "source_url": "https://www.nmhc.jp/about/overview",
+     "note": "博物館公式の建築概要「建築設計」。長崎歴史文化博物館"
+    },
+    {
+     "role": "designer",
+     "company": "乃村工藝社",
+     "source_url": "https://www.nmhc.jp/about/overview",
+     "note": "博物館公式の建築概要「展示設計」（建築の設計ではない）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.nmhc.jp/about/overview",
+     "note": "公式の建築概要「竹中・親和・古賀特定建設工事共同企業体（建築本体工事）」。親和・古賀は正式社名が確認できず未登録"
     }
    ],
-   "memo": "検索語：「長崎歴史文化博物館 指定管理者」"
+   "memo": "検索語：「長崎歴史文化博物館 指定管理者」",
+   "completed_year": 2005
   },
   "way/523562822": {
    "checked_at": "2026-11-27",
@@ -668650,6 +669551,12 @@
      "company": "共立建設",
      "source_url": "https://www.kyoritsu-con.co.jp/projects/5240/",
      "note": "ヴィスタシア港北の丘／竣工2008年／共立建設の公式実績は都筑区・6階・2008年で合う。今の「飛鳥建設」は出典1件のみの未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "飛島建設",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0038590/",
+     "note": "施工会社 飛島建設（分譲時パンフレットの情報と明記）。2008年8月・6階・262戸"
     }
    ]
   },
@@ -693193,7 +694100,7 @@
    ]
   },
   "way/158631086": {
-   "checked_at": "2026-12-06",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "パークタワー芝浦ベイワードオーシャンウィング",
    "relations": [
@@ -693202,6 +694109,12 @@
      "company": "三井不動産レジデンシャル",
      "source_url": "https://tokyorent.jp/search/vacancy/139469/",
      "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「パークタワー芝浦ベイワードオーシャンウィング」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    },
+    {
+     "role": "owner",
+     "company": "アドバンス・レジデンス投資法人",
+     "source_url": "https://www.adr-reit.com/",
+     "note": "未確認：アドバンス・レジデンス投資法人の物件「パークタワー芝浦ベイワード アーバンウイング」。以前は隣の棟（way/387485431）に付いていた"
     }
    ]
   },
@@ -894448,13 +895361,31 @@
    "memo": "北館の施工会社は公開資料に出ず（うめきた2期共同企業体は公園部分）"
   },
   "way/1071278816": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-30",
    "unknown": [
-    "general_contractor",
     "designer"
    ],
    "name": "帝国ホテル大阪",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/11-18.html",
+     "note": "公式の施工実績。OAPタワー・帝国ホテル大阪・アネックスの3棟と明記、1996年1月完成"
+    },
+    {
+     "role": "developer",
+     "company": "三菱マテリアル",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/11-18.html",
+     "note": "同ページの発注者"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/11-18.html",
+     "note": "同ページの発注者"
+    }
+   ],
    "memo": "「施工会社 設計」で検索・出ず（京都の情報のみ）"
   },
   "way/194059963": {
@@ -973041,6 +973972,12 @@
      "company": "大阪市",
      "source_url": "https://www.kajima.co.jp/project/detail/maisima-arena.html",
      "note": "建築主（発注者）／舞洲アリーナ／竣工1995年9月／新築（ページに工事種別の明記なし）／発注者一致／名前をそろえて照合"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東洋建設",
+     "source_url": "https://www.toyo-const.co.jp/construction/const-result/",
+     "note": "公式の施工実績「舞洲アリーナ」大阪府・1995年。鹿島建設の公式実績（1995年9月）と同じ年。分担の記載はない"
     }
    ]
   },
@@ -978229,6 +979166,212 @@
     }
    ],
    "completed_year": 2013
+  },
+  "way/43979655": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "大阪府咲洲庁舎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/91374/shiryou1tatemonogaiyousyo.pdf",
+     "note": "大阪府の建物概要書の施工者「大林・鹿島・三井・鴻池・錢高・東急・奥村・西松・五洋・日本国土・ターナー共同企業体」の構成会社（資料は略称）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/91374/shiryou1tatemonogaiyousyo.pdf",
+     "note": "大阪府の建物概要書の施工者「大林・鹿島・三井・鴻池・錢高・東急・奥村・西松・五洋・日本国土・ターナー共同企業体」の構成会社（資料は略称）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/91374/shiryou1tatemonogaiyousyo.pdf",
+     "note": "大阪府の建物概要書の施工者「大林・鹿島・三井・鴻池・錢高・東急・奥村・西松・五洋・日本国土・ターナー共同企業体」の構成会社（資料は略称）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/91374/shiryou1tatemonogaiyousyo.pdf",
+     "note": "大阪府の建物概要書の施工者「大林・鹿島・三井・鴻池・錢高・東急・奥村・西松・五洋・日本国土・ターナー共同企業体」の構成会社（資料は略称）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/91374/shiryou1tatemonogaiyousyo.pdf",
+     "note": "大阪府の建物概要書の施工者「大林・鹿島・三井・鴻池・錢高・東急・奥村・西松・五洋・日本国土・ターナー共同企業体」の構成会社（資料は略称）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/91374/shiryou1tatemonogaiyousyo.pdf",
+     "note": "大阪府の建物概要書の施工者「大林・鹿島・三井・鴻池・錢高・東急・奥村・西松・五洋・日本国土・ターナー共同企業体」の構成会社（資料は略称）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/91374/shiryou1tatemonogaiyousyo.pdf",
+     "note": "大阪府の建物概要書の施工者「大林・鹿島・三井・鴻池・錢高・東急・奥村・西松・五洋・日本国土・ターナー共同企業体」の構成会社（資料は略称）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "日本国土開発",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/91374/shiryou1tatemonogaiyousyo.pdf",
+     "note": "大阪府の建物概要書の施工者「大林・鹿島・三井・鴻池・錢高・東急・奥村・西松・五洋・日本国土・ターナー共同企業体」の構成会社（資料は略称）"
+    },
+    {
+     "role": "developer",
+     "company": "大阪ワールドトレードセンタービルディング",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/05-71.html",
+     "note": "錢高組の公式実績の発注者（1995年3月完成・地上55階）"
+    }
+   ]
+  },
+  "way/387485431": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "インプレストタワー芝浦エアレジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0030328/",
+     "note": "施工会社 淺沼組、地上25階・114戸・2014年。建物名の直しとセットで足す"
+    }
+   ]
+  },
+  "way/1545081900": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "イーストコア曳舟II番館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://www.okumuragumi.co.jp/works/design/detail_eastcore_hikifune2.html",
+     "note": "公式の作品集「設計施工」。2010年・地上41階地下1階・墨田区"
+    },
+    {
+     "role": "designer",
+     "company": "奥村組",
+     "source_url": "https://www.okumuragumi.co.jp/works/design/detail_eastcore_hikifune2.html",
+     "note": "同ページの設計・監理者"
+    }
+   ]
+  },
+  "way/149144450": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "商工中金 本店",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "商工組合中央金庫",
+     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBW3.pdf",
+     "note": "有価証券報告書（2026年3月期）46ページ「主要な設備の状況」。本店ほか中央区の店舗の土地1,724.46㎡・建物を自社の設備として計上し、借地の記載なし"
+    }
+   ]
+  },
+  "way/723797615": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "FAV LUX 長崎",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "シービーアールイー",
+     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WC40.pdf",
+     "note": "霞ヶ関ホテルリート投資法人の有価証券届出書でPM会社。松が枝町3番10号・9階建・2023年11月建築"
+    },
+    {
+     "role": "operator",
+     "company": "fav hospitality group",
+     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WC40.pdf",
+     "note": "同届出書で主要テナント・賃借人（ホテルの一括賃借）。松が枝町3番10号・9階建"
+    }
+   ],
+   "completed_year": 2023
+  },
+  "way/1101868132": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "ブランシエラ幸町リバーサイド",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西海建設",
+     "source_url": "https://t23m-navi.jp/indexes/d/4209423",
+     "note": "物件ページの施工会社欄。幸町4-5・44戸"
+    }
+   ],
+   "completed_year": 2020
+  },
+  "way/1022288716": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "ライオンズ諫早ステーションスクエア",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "穴吹工務店",
+     "source_url": "https://www.e-mansion.co.jp/bbs/thread/645285/",
+     "note": "施工会社欄「穴吹工務店・吉次工業共同企業体」。永昌東町・16階・105戸"
+    },
+    {
+     "role": "general_contractor",
+     "company": "吉次工業",
+     "source_url": "https://www.e-mansion.co.jp/bbs/thread/645285/",
+     "note": "施工会社欄「穴吹工務店・吉次工業共同企業体」。永昌東町・16階・105戸"
+    },
+    {
+     "role": "property_manager",
+     "company": "穴吹コミュニティ",
+     "source_url": "https://www.e-mansion.co.jp/bbs/thread/645285/",
+     "note": "管理会社欄。永昌東町・16階・105戸"
+    }
+   ],
+   "completed_year": 2021
+  },
+  "way/727436409": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "長崎市科学館",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "環境デザイン研究所",
+     "source_url": "https://www.ms-edi.co.jp/?p=883",
+     "note": "同社の設計実績ページ。建築主は長崎市・1996年竣工・RC造一部S造"
+    }
+   ],
+   "completed_year": 1996
+  },
+  "way/992112461": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "佐世保市立図書館",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "佐藤総合計画",
+     "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B8%96%E4%BF%9D%E5%B8%82%E7%AB%8B%E5%9B%B3%E6%9B%B8%E9%A4%A8",
+     "note": "建物設計の欄。宮地町3-4（百科事典のみ。出典の注なし）"
+    }
+   ]
+  },
+  "way/718120974": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "長崎原爆資料館",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "久米設計",
+     "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E5%8E%9F%E7%88%86%E8%B3%87%E6%96%99%E9%A4%A8",
+     "note": "「設計は久米設計が行なった」。地上2階・地下2階（百科事典のみ）"
+    }
+   ]
   }
  }
 }

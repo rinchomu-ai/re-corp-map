@@ -1,0 +1,464 @@
+{
+ "way/382838698": {
+  "name": "パークシティ大崎ザタワー",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "日本設計",
+    "source_url": "https://www.mec-h.com/selection/detail/B04857",
+    "note": "「日本設計が設計、西松建設が施工」と記載。北品川5丁目一致／地上40階一致／2015年築／734戸"
+   }
+  ],
+  "completed_year": 2015
+ },
+ "way/1031626385": {
+  "name": "プライムメゾン新橋タワー",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "積水ハウス",
+    "source_url": "https://www.e-mansion.co.jp/bbs/thread/644519/",
+    "note": "建築主に記載（掲示板の物件概要・確度は中）。プライムメゾン新橋タワー（仮称 港区新橋6丁目計画）／新橋6丁目11／施工 竹中工務店も既存の情報と一致"
+   }
+  ]
+ },
+ "way/1071278816": {
+  "name": "帝国ホテル大阪",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "錢高組",
+    "source_url": "https://www.zenitaka.co.jp/works/achievements/11-18.html",
+    "note": "公式の施工実績。OAPタワー・帝国ホテル大阪・アネックスの3棟と明記、1996年1月完成"
+   },
+   {
+    "role": "developer",
+    "company": "三菱マテリアル",
+    "source_url": "https://www.zenitaka.co.jp/works/achievements/11-18.html",
+    "note": "同ページの発注者"
+   },
+   {
+    "role": "developer",
+    "company": "三菱地所",
+    "source_url": "https://www.zenitaka.co.jp/works/achievements/11-18.html",
+    "note": "同ページの発注者"
+   }
+  ]
+ },
+ "way/43979655": {
+  "name": "大阪府咲洲庁舎",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "錢高組",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/91374/shiryou1tatemonogaiyousyo.pdf",
+    "note": "大阪府の建物概要書の施工者「大林・鹿島・三井・鴻池・錢高・東急・奥村・西松・五洋・日本国土・ターナー共同企業体」の構成会社（資料は略称）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/91374/shiryou1tatemonogaiyousyo.pdf",
+    "note": "大阪府の建物概要書の施工者「大林・鹿島・三井・鴻池・錢高・東急・奥村・西松・五洋・日本国土・ターナー共同企業体」の構成会社（資料は略称）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "鴻池組",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/91374/shiryou1tatemonogaiyousyo.pdf",
+    "note": "大阪府の建物概要書の施工者「大林・鹿島・三井・鴻池・錢高・東急・奥村・西松・五洋・日本国土・ターナー共同企業体」の構成会社（資料は略称）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "東急建設",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/91374/shiryou1tatemonogaiyousyo.pdf",
+    "note": "大阪府の建物概要書の施工者「大林・鹿島・三井・鴻池・錢高・東急・奥村・西松・五洋・日本国土・ターナー共同企業体」の構成会社（資料は略称）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "奥村組",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/91374/shiryou1tatemonogaiyousyo.pdf",
+    "note": "大阪府の建物概要書の施工者「大林・鹿島・三井・鴻池・錢高・東急・奥村・西松・五洋・日本国土・ターナー共同企業体」の構成会社（資料は略称）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "西松建設",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/91374/shiryou1tatemonogaiyousyo.pdf",
+    "note": "大阪府の建物概要書の施工者「大林・鹿島・三井・鴻池・錢高・東急・奥村・西松・五洋・日本国土・ターナー共同企業体」の構成会社（資料は略称）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "五洋建設",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/91374/shiryou1tatemonogaiyousyo.pdf",
+    "note": "大阪府の建物概要書の施工者「大林・鹿島・三井・鴻池・錢高・東急・奥村・西松・五洋・日本国土・ターナー共同企業体」の構成会社（資料は略称）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "日本国土開発",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/91374/shiryou1tatemonogaiyousyo.pdf",
+    "note": "大阪府の建物概要書の施工者「大林・鹿島・三井・鴻池・錢高・東急・奥村・西松・五洋・日本国土・ターナー共同企業体」の構成会社（資料は略称）"
+   },
+   {
+    "role": "developer",
+    "company": "大阪ワールドトレードセンタービルディング",
+    "source_url": "https://www.zenitaka.co.jp/works/achievements/05-71.html",
+    "note": "錢高組の公式実績の発注者（1995年3月完成・地上55階）"
+   }
+  ]
+ },
+ "way/89877471": {
+  "name": "東京都庁舎",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.shimz.co.jp/works/jp_off_199103_shintocho.html",
+    "note": "公式の施工実績「新都庁第一本庁舎」1991年3月・地上48階・195,567㎡"
+   },
+   {
+    "role": "general_contractor",
+    "company": "RN建設",
+    "source_url": "https://www.rncc.co.jp/portfolio/detail/?id=b8d1c4bb-32a4-4456-822c-d3d788567330",
+    "note": "公式の施工実績「東京都第一本庁舎」1991年・48階。旧りんかい日産建設（日産建設とりんかい建設が統合）"
+   }
+  ]
+ },
+ "way/172281405": {
+  "name": "キヤノンSタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "錢高組",
+    "source_url": "https://www.zenitaka.co.jp/works/achievements/05-09.html",
+    "note": "公式の施工実績「キヤノンマーケティングジャパン 品川本社ビル」2003年3月・地上29階地下4階"
+   }
+  ]
+ },
+ "way/140128689": {
+  "name": "赤坂グリーンクロス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "錢高組",
+    "source_url": "https://komaihaltec.co.jp/tec/pdf/2025/vol14_2-2.pdf",
+    "note": "施工者「大林・錢高・岩田地崎建設共同企業体」と明記"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://komaihaltec.co.jp/tec/pdf/2025/vol14_2-2.pdf",
+    "note": "同資料の設計者・監理者"
+   }
+  ]
+ },
+ "way/140109086": {
+  "name": "中央合同庁舎第6号館C棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "錢高組",
+    "source_url": "https://www.zenitaka.co.jp/works/achievements/01-45.html",
+    "note": "公式の施工実績。1994年6月・地上20階・38,545㎡"
+   },
+   {
+    "role": "developer",
+    "company": "建設省",
+    "source_url": "https://www.zenitaka.co.jp/works/achievements/01-45.html",
+    "note": "同ページの発注者"
+   }
+  ]
+ },
+ "way/806271228": {
+  "name": "今治国際ホテル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.shimz.co.jp/works/jp_com_199610_shinimabari.html",
+    "note": "公式の施工実績「新今治国際ホテル」1996年10月・地上22階塔屋2階"
+   },
+   {
+    "role": "designer",
+    "company": "浪速設計",
+    "source_url": "https://www.shimz.co.jp/works/jp_com_199610_shinimabari.html",
+    "note": "同ページの設計・監理（観光企画設計社と連名）"
+   }
+  ]
+ },
+ "way/1194869646": {
+  "name": "アパホテル&リゾート〈両国駅タワー〉",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://www.kumagaigumi.co.jp/works/002400.html",
+    "note": "公式の施工実績。2020年・地上31階・1,111室・墨田区"
+   },
+   {
+    "role": "developer",
+    "company": "アパホーム",
+    "source_url": "https://www.kumagaigumi.co.jp/works/002400.html",
+    "note": "同ページの発注者（アパと連名）"
+   },
+   {
+    "role": "designer",
+    "company": "新居千秋都市建築設計",
+    "source_url": "https://www.kumagaigumi.co.jp/works/002400.html",
+    "note": "同ページの設計者"
+   },
+   {
+    "role": "designer",
+    "company": "辻本デザイン事務所",
+    "source_url": "https://www.kumagaigumi.co.jp/works/002400.html",
+    "note": "同ページの設計者"
+   }
+  ]
+ },
+ "relation/12520100": {
+  "name": "舞洲アリーナ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "東洋建設",
+    "source_url": "https://www.toyo-const.co.jp/construction/const-result/",
+    "note": "公式の施工実績「舞洲アリーナ」大阪府・1995年。鹿島建設の公式実績（1995年9月）と同じ年。分担の記載はない"
+   }
+  ]
+ },
+ "way/205732464": {
+  "name": "sequence KYOTO GOJO",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "三井不動産",
+    "source_url": "https://www.arsocia.co.jp/works/2020/11111823/",
+    "note": "アルソシア建設の公式実績の発注者。2020年8月・地上9階"
+   },
+   {
+    "role": "designer",
+    "company": "アルソシア建設",
+    "source_url": "https://www.arsocia.co.jp/works/2020/11111823/",
+    "note": "同ページ「設計：当社、監理：日建設計」"
+   }
+  ]
+ },
+ "way/387485431": {
+  "name": "インプレストタワー芝浦エアレジデンス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "淺沼組",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0030328/",
+    "note": "施工会社 淺沼組、地上25階・114戸・2014年。建物名の直しとセットで足す"
+   }
+  ]
+ },
+ "way/1545081900": {
+  "name": "イーストコア曳舟II番館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "奥村組",
+    "source_url": "https://www.okumuragumi.co.jp/works/design/detail_eastcore_hikifune2.html",
+    "note": "公式の作品集「設計施工」。2010年・地上41階地下1階・墨田区"
+   },
+   {
+    "role": "designer",
+    "company": "奥村組",
+    "source_url": "https://www.okumuragumi.co.jp/works/design/detail_eastcore_hikifune2.html",
+    "note": "同ページの設計・監理者"
+   }
+  ]
+ },
+ "way/149144450": {
+  "name": "商工中金 本店",
+  "relations": [
+   {
+    "role": "owner",
+    "company": "商工組合中央金庫",
+    "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBW3.pdf",
+    "note": "有価証券報告書（2026年3月期）46ページ「主要な設備の状況」。本店ほか中央区の店舗の土地1,724.46㎡・建物を自社の設備として計上し、借地の記載なし"
+   }
+  ]
+ },
+ "way/558534601": {
+  "name": "ヴィスタシア港北の丘",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "飛島建設",
+    "source_url": "https://www.rehouse.co.jp/mansionlibrary/ABM0038590/",
+    "note": "施工会社 飛島建設（分譲時パンフレットの情報と明記）。2008年8月・6階・262戸"
+   }
+  ]
+ },
+ "way/723797615": {
+  "name": "FAV LUX 長崎",
+  "relations": [
+   {
+    "role": "property_manager",
+    "company": "シービーアールイー",
+    "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WC40.pdf",
+    "note": "霞ヶ関ホテルリート投資法人の有価証券届出書でPM会社。松が枝町3番10号・9階建・2023年11月建築"
+   },
+   {
+    "role": "operator",
+    "company": "fav hospitality group",
+    "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WC40.pdf",
+    "note": "同届出書で主要テナント・賃借人（ホテルの一括賃借）。松が枝町3番10号・9階建"
+   }
+  ],
+  "completed_year": 2023
+ },
+ "way/1101868132": {
+  "name": "ブランシエラ幸町リバーサイド",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "西海建設",
+    "source_url": "https://t23m-navi.jp/indexes/d/4209423",
+    "note": "物件ページの施工会社欄。幸町4-5・44戸"
+   }
+  ],
+  "completed_year": 2020
+ },
+ "way/1022288716": {
+  "name": "ライオンズ諫早ステーションスクエア",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "穴吹工務店",
+    "source_url": "https://www.e-mansion.co.jp/bbs/thread/645285/",
+    "note": "施工会社欄「穴吹工務店・吉次工業共同企業体」。永昌東町・16階・105戸"
+   },
+   {
+    "role": "general_contractor",
+    "company": "吉次工業",
+    "source_url": "https://www.e-mansion.co.jp/bbs/thread/645285/",
+    "note": "施工会社欄「穴吹工務店・吉次工業共同企業体」。永昌東町・16階・105戸"
+   },
+   {
+    "role": "property_manager",
+    "company": "穴吹コミュニティ",
+    "source_url": "https://www.e-mansion.co.jp/bbs/thread/645285/",
+    "note": "管理会社欄。永昌東町・16階・105戸"
+   }
+  ],
+  "completed_year": 2021
+ },
+ "way/255540494": {
+  "name": "長崎県美術館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://kkaa.co.jp/en/project/nagasaki-prefectural-art-museum",
+    "note": "隈研吾建築都市設計事務所の作品ページのConstruction欄"
+   },
+   {
+    "role": "designer",
+    "company": "隈研吾建築都市設計事務所",
+    "source_url": "https://kkaa.co.jp/en/project/nagasaki-prefectural-art-museum",
+    "note": "同事務所の作品ページ"
+   },
+   {
+    "role": "designer",
+    "company": "日本設計",
+    "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E7%9C%8C%E7%BE%8E%E8%A1%93%E9%A4%A8",
+    "note": "「設計は日本設計と建築家の隈研吾」。作品ページにも構造・設備が日本設計とある"
+   }
+  ],
+  "completed_year": 2005
+ },
+ "way/248199328": {
+  "name": "長崎奉行所（長崎歴史文化博物館）",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "黒川紀章建築都市設計事務所",
+    "source_url": "https://www.nmhc.jp/about/overview",
+    "note": "博物館公式の建築概要「建築設計」。長崎歴史文化博物館"
+   },
+   {
+    "role": "designer",
+    "company": "乃村工藝社",
+    "source_url": "https://www.nmhc.jp/about/overview",
+    "note": "博物館公式の建築概要「展示設計」（建築の設計ではない）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://www.nmhc.jp/about/overview",
+    "note": "公式の建築概要「竹中・親和・古賀特定建設工事共同企業体（建築本体工事）」。親和・古賀は正式社名が確認できず未登録"
+   }
+  ],
+  "completed_year": 2005
+ },
+ "way/255538625": {
+  "name": "ゆめタウン夢彩都",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%86%E3%82%81%E3%82%BF%E3%82%A6%E3%83%B3%E5%A4%A2%E5%BD%A9%E9%83%BD",
+    "note": "施工。BE建築設備2000年11月号を出典とする記載。元船町10-1・2000年竣工"
+   },
+   {
+    "role": "owner",
+    "company": "長崎ベイサイドモール",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%86%E3%82%81%E3%82%BF%E3%82%A6%E3%83%B3%E5%A4%A2%E5%BD%A9%E9%83%BD",
+    "note": "施設所有者（2000年の開業時点。現在は未確認）。BE建築設備2000年11月号を出典とする記載。元船町10-1・2000年竣工"
+   },
+   {
+    "role": "owner",
+    "company": "長崎卸センターサービス",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%86%E3%82%81%E3%82%BF%E3%82%A6%E3%83%B3%E5%A4%A2%E5%BD%A9%E9%83%BD",
+    "note": "施設所有者（2000年の開業時点。現在は未確認）。BE建築設備2000年11月号を出典とする記載。元船町10-1・2000年竣工"
+   }
+  ],
+  "completed_year": 2000
+ },
+ "way/727436409": {
+  "name": "長崎市科学館",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "環境デザイン研究所",
+    "source_url": "https://www.ms-edi.co.jp/?p=883",
+    "note": "同社の設計実績ページ。建築主は長崎市・1996年竣工・RC造一部S造"
+   }
+  ],
+  "completed_year": 1996
+ },
+ "way/992112461": {
+  "name": "佐世保市立図書館",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "佐藤総合計画",
+    "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B8%96%E4%BF%9D%E5%B8%82%E7%AB%8B%E5%9B%B3%E6%9B%B8%E9%A4%A8",
+    "note": "建物設計の欄。宮地町3-4（百科事典のみ。出典の注なし）"
+   }
+  ]
+ },
+ "way/718120974": {
+  "name": "長崎原爆資料館",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "久米設計",
+    "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E5%8E%9F%E7%88%86%E8%B3%87%E6%96%99%E9%A4%A8",
+    "note": "「設計は久米設計が行なった」。地上2階・地下2階（百科事典のみ）"
+   }
+  ]
+ },
+ "way/158631086": {
+  "name": "パークタワー芝浦ベイワード アーバンウイング",
+  "relations": [
+   {
+    "role": "owner",
+    "company": "アドバンス・レジデンス投資法人",
+    "source_url": "https://www.adr-reit.com/",
+    "note": "未確認：アドバンス・レジデンス投資法人の物件「パークタワー芝浦ベイワード アーバンウイング」。以前は隣の棟（way/387485431）に付いていた"
+   }
+  ]
+ }
+}
