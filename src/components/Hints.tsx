@@ -225,7 +225,7 @@ export function useRegisterBuildingName(cid: string | null | undefined, name: st
 
 /**
  * 東京都の地球温暖化対策計画書で「特定テナント等事業者（事業所＝テナント区画）」とされた会社は、ビルの運営ではなく入居しているテナント。
- * 「運営」から外して「入居（テナント）」に分ける（全建物にあてはめる。2026-11-29 の指摘の傾向から）。建物カードには出さず、詳細ページで見られる
+ * 「運営」から外して「入居（テナント）」に分け、建物カードでは「テナント」の行に出す（全建物にあてはめる。2026-11-29・2026-12-30）
  */
 export function tenantsApart(b: HintBuilding): HintBuilding {
   if (!b.items.some((i) => isTenantItem(i))) return b;
@@ -380,6 +380,7 @@ const FIELD_ROLES: { role: string; label: string }[] = [
   { role: "designer", label: "設計" },
   { role: "owner", label: "所有者" },
   { role: "developer", label: "開発・分譲・建築主" },
+  { role: "tenant", label: "テナント" }, // 入居している会社・店舗。分かっている建物だけに行が出る（2026-12-30）
 ];
 
 /**

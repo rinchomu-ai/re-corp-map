@@ -133,6 +133,33 @@ describe("未検証の参考情報", () => {
     expect(screen.getByText(/運用会社の筆頭株主・46%/)).toBeTruthy();
   });
 
+  it("入居している会社があれば「テナント」の行を出し、運営には混ぜない。なければ行を出さない", async () => {
+    const it0 = file.buildings["way/1"].items[0];
+    const mk = (items: object[]) => ({ generated_at: "x", buildings: { "way/5": { ...file.buildings["way/1"], items } } }) as unknown as HintsFile;
+    const show = async (items: object[]) => {
+      const { index, regions } = splitHints(mk(items));
+      const [[, detail]] = [...regions];
+      vi.stubGlobal("fetch", vi.fn(async (url: string) => ({ ok: true, json: async () => (url.endsWith("hints/index.json") ? index : url.startsWith("/api/detail?cid=") ? { b: Object.values(detail.buildings)[0] } : null) })));
+      return render(
+        <HintsProvider>
+          <HintFields cid="way/5" />
+        </HintsProvider>,
+      );
+    };
+    const a = await show([
+      { ...it0, role: "owner", company: "持ち主社" },
+      { ...it0, role: "tenant", company: "お店社" },
+      { ...it0, role: "operator", company: "区画社", flags: ["特定テナント等事業者"] },
+    ]);
+    await waitFor(() => expect(screen.getByText("テナント")).toBeTruthy());
+    await waitFor(() => expect(screen.queryByText("運営会社")).toBeNull());
+    expect(screen.getByText("ほか1社")).toBeTruthy();
+    a.unmount();
+    await show([{ ...it0, role: "owner", company: "持ち主社" }]);
+    await waitFor(() => expect(screen.getByText("持ち主社")).toBeTruthy());
+    expect(screen.queryByText("テナント")).toBeNull();
+  });
+
   it("情報がない建物・読み込み失敗時は何も出さない", async () => {
     vi.stubGlobal("fetch", vi.fn(async () => ({ ok: false })));
     const { container } = render(

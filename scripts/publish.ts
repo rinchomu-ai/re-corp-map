@@ -32,7 +32,16 @@ const ROOT = join(import.meta.dirname, "..");
 const read = <T>(p: string, fb: T): T => (existsSync(join(ROOT, p)) ? (JSON.parse(readFileSync(join(ROOT, p), "utf8")) as T) : fb);
 const write = (p: string, v: unknown) => {
   mkdirSync(join(ROOT, p, ".."), { recursive: true });
-  writeFileSync(join(ROOT, p), JSON.stringify(v) + "\n");
+  const s = JSON.stringify(v) + "\n";
+  // PC が混んでいると、ほかのソフトが一瞬つかんでいて書けないことがある（UNKNOWN・EBUSY・EPERM）。少し待って書き直す（2026-12-30）
+  for (let i = 0; ; i++) {
+    try {
+      return writeFileSync(join(ROOT, p), s);
+    } catch (e) {
+      if (i >= 8 || !["UNKNOWN", "EBUSY", "EPERM"].includes((e as NodeJS.ErrnoException).code ?? "")) throw e;
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 400 * (i + 1));
+    }
+  }
 };
 
 const sources = read<Record<string, { name: string; attribution_text: string; license: string; license_url: string }>>(

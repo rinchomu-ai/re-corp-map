@@ -125,14 +125,15 @@ async function applySureToLatest(env: Env, userId: string, body: { building_id?:
     const since = new Date(Date.now() - 10 * 60_000).toISOString();
     const list = (await sb(
       env,
-      `/rest/v1/building_reports?select=id,changes,status,created_at&user_id=eq.${encodeURIComponent(userId)}&building_id=eq.${encodeURIComponent(buildingId)}&status=eq.new&created_at=gte.${encodeURIComponent(since)}&order=created_at.desc&limit=5`,
-    )) as { id: number; changes: Change[] | null }[];
+      `/rest/v1/building_reports?select=id,changes,message,status,created_at&user_id=eq.${encodeURIComponent(userId)}&building_id=eq.${encodeURIComponent(buildingId)}&status=eq.new&created_at=gte.${encodeURIComponent(since)}&order=created_at.desc&limit=5`,
+    )) as { id: number; changes: Change[] | null; message?: string | null }[];
     const want = sig(changes);
     const report = list.find((r) => Array.isArray(r.changes) && sig(r.changes) === want && !r.changes.some((c) => c.sure_applied));
     if (!report) return json({ error: "保存した指摘が見つかりませんでした（指摘は保存されています。管理ページで反映してください）" }, 404);
-    const { rows, marked, allDone } = splitSure(buildingId, report.id, report.changes!);
+    const { rows, marked, allDone: allSure } = splitSure(buildingId, report.id, report.changes!);
+    const allDone = allSure && !report.message?.trim();
     if (rows.length) await sb(env, `/rest/v1/building_overrides`, { method: "POST", body: JSON.stringify(rows) });
-    // 全部の項目が確実なら、詳細が書いてあっても見なくてよいものとして反映済みにする。更新するのはこの指摘だけ
+    // 全部の項目が確実なら反映済みにする。ただし詳細欄に文章があれば「新着」に残す（テナントなど、項目で送れない内容が埋もれていたため。2026-12-30）。更新するのはこの指摘だけ
     await sb(env, `/rest/v1/building_reports?id=eq.${report.id}&status=eq.new`, {
       method: "PATCH",
       body: JSON.stringify({

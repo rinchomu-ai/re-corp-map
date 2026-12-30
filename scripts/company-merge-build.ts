@@ -17,6 +17,8 @@ const map: Record<string, string> = {};
 let n = 0;
 // 本体にする名前の直し（正式名のほうを本体に。伊東豊雄建築設計事務所が正式名）
 const REP_FIX: Record<string, string> = { 伊東豊雄建築事務所: "伊東豊雄建築設計事務所" };
+// まとめない会社：分譲の三井不動産レジデンシャルは、管理の三井不動産レジデンシャルサービスとは別の会社（2026-12-30。売主が管理会社の名前で出ていた）
+const KEEP_APART = new Set(["三井不動産レジデンシャル"]);
 for (const g0 of groups) {
   if (g0.length < 2) continue;
   const g = REP_FIX[g0[0]] ? [REP_FIX[g0[0]], ...g0.filter((n) => n !== REP_FIX[g0[0]])] : g0;
@@ -24,7 +26,7 @@ for (const g0 of groups) {
   const repKey = nameKey(rep);
   for (const name of g.slice(1)) {
     const k = nameKey(baseCanonical(name));
-    if (!k || k === repKey) continue;
+    if (!k || k === repKey || KEEP_APART.has(k)) continue;
     // REIT（投資法人）はスポンサーの会社に寄せない（REITの絞り込み・スポンサー表示から消えないように）
     if (/投資法人/.test(name) && !/投資法人/.test(rep)) continue;
     // 自治体そのもの（◯◯県・◯◯市など）は、自治体でない本体にまとめない

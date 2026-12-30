@@ -47,6 +47,7 @@ export const ROLE_OPTIONS: [string, string][] = [
   ["designer", "設計者"],
   ["general_contractor", "施工"],
   ["property_manager", "管理会社"],
+  ["tenant", "テナント"],
   ["other", "設置者"],
 ];
 const roleLabel = (role: string | null) => ROLE_OPTIONS.find(([r]) => r === role)?.[1] ?? role ?? "";

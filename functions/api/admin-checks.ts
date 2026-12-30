@@ -9,7 +9,7 @@
  */
 import { json, requireAdmin, sbHeaders, type Ctx, type Env } from "./_lib";
 
-const ROLES = ["operator", "owner", "developer", "designer", "general_contractor", "property_manager", "other"];
+const ROLES = ["operator", "owner", "developer", "designer", "general_contractor", "property_manager", "tenant", "other"];
 const clip = (s: unknown, n = 200) => (s === null || s === undefined ? null : String(s).trim().slice(0, n) || null);
 
 async function sb(env: Env, path: string, init: RequestInit = {}) {
