@@ -20926,11 +20926,8 @@
    "memo": "「板橋ビュータワー 施工会社」で検索。近くの「リビオタワー板橋」（23階）の情報は出たが、階数（地図では32階）が合わないため同じ建物とはしていない"
   },
   "way/155532667": {
-   "checked_at": "2026-12-09",
-   "unknown": [
-    "general_contractor",
-    "developer"
-   ],
+   "checked_at": "2026-12-31",
+   "unknown": [],
    "name": "ヴァンガードタワー",
    "relations": [
     {
@@ -20944,6 +20941,36 @@
      "company": "UR都市機構",
      "source_url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7020.html",
      "note": "UR賃貸住宅の団地「ヴァンガードタワー」（東京都）の座標付近。UR都市機構の賃貸住宅ページ"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=5104",
+     "note": "豊島区東池袋3-21-21・地上38階・2007年5月竣工。施工は出典の「大成・安藤・松村建設工事共同企業体」（松村は正式名を確かめられず入れず）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "安藤建設",
+     "source_url": "https://skyscraperclub.com/?p=5104",
+     "note": "豊島区東池袋3-21-21・地上38階・2007年5月竣工。施工は出典の「大成・安藤・松村建設工事共同企業体」（松村は正式名を確かめられず入れず）"
+    },
+    {
+     "role": "designer",
+     "company": "都市再生機構",
+     "source_url": "https://skyscraperclub.com/?p=5104",
+     "note": "豊島区東池袋3-21-21・地上38階・2007年5月竣工。施工は出典の「大成・安藤・松村建設工事共同企業体」（松村は正式名を確かめられず入れず）"
+    },
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=5104",
+     "note": "豊島区東池袋3-21-21・地上38階・2007年5月竣工。施工は出典の「大成・安藤・松村建設工事共同企業体」（松村は正式名を確かめられず入れず）"
+    },
+    {
+     "role": "developer",
+     "company": "都市再生機構",
+     "source_url": "https://skyscraperclub.com/?p=5104",
+     "note": "豊島区東池袋3-21-21・地上38階・2007年5月竣工。施工は出典の「大成・安藤・松村建設工事共同企業体」（松村は正式名を確かめられず入れず）"
     }
    ],
    "memo": "「ヴァンガードタワー 東池袋 施工会社」で検索したが確認できず"
@@ -24686,9 +24713,8 @@
    ]
   },
   "way/109684612": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor",
     "developer"
    ],
    "name": "新青山ビルウェストマンション",
@@ -24710,6 +24736,18 @@
      "company": "公益社団法人東京都獣医師会",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00846keikakusyo.pdf",
      "note": "未確認（名前の一部一致・指摘で直します）。東京都 地球温暖化対策計画書（2025年度）・事業所「新青山ビル」（東京都港区南青山一丁目1番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・未確認（地図との対応は、所在地から70m以内で名前の一部「新青山ビル」が一致したことによる）・事業所は複数棟にまたがる（地図では2棟に対応）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "間組",
+     "source_url": "https://www.belca.or.jp/l61.htm",
+     "note": "BELCA賞の公式ページ。港区南青山1-1-1・1978年10月竣工（東西2棟の新青山ビル）"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所設計",
+     "source_url": "https://www.belca.or.jp/l61.htm",
+     "note": "BELCA賞の公式ページ。港区南青山1-1-1・1978年10月竣工（東西2棟の新青山ビル）"
     }
    ]
   },
@@ -29697,10 +29735,8 @@
    ]
   },
   "way/89218720": {
-   "checked_at": "2026-11-25",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-12-31",
+   "unknown": [],
    "name": "住友不動産秋葉原ファーストビル",
    "relations": [
     {
@@ -29708,6 +29744,18 @@
      "company": "住友不動産",
      "source_url": "https://office.sumitomo-rd.co.jp/building/detail/chiyoda/akihabara_manseibashi",
      "note": "未確認・名前の一部一致／建築主（発注者）／住友不動産秋葉原ファーストビル／竣工2019/10／新築（ページに工事種別の明記なし）／規模:地上23階、地下1階／階数一致（23階）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://skyscraperclub.com/?p=4868",
+     "note": "千代田区外神田1-5-1・地上23階・125.04m・2019年竣工"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://skyscraperclub.com/?p=4868",
+     "note": "千代田区外神田1-5-1・地上23階・125.04m・2019年竣工"
     }
    ]
   },
@@ -48034,10 +48082,8 @@
    ]
   },
   "way/109684614": {
-   "checked_at": "2026-11-25",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-12-31",
+   "unknown": [],
    "name": "新青山ビルイストマンション",
    "relations": [
     {
@@ -48057,6 +48103,18 @@
      "company": "公益社団法人東京都獣医師会",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00846keikakusyo.pdf",
      "note": "未確認（名前の一部一致・指摘で直します）。東京都 地球温暖化対策計画書（2025年度）・事業所「新青山ビル」（東京都港区南青山一丁目1番1号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・未確認（地図との対応は、所在地から70m以内で名前の一部「新青山ビル」が一致したことによる）・事業所は複数棟にまたがる（地図では2棟に対応）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "間組",
+     "source_url": "https://www.belca.or.jp/l61.htm",
+     "note": "BELCA賞の公式ページ。港区南青山1-1-1・1978年10月竣工（東西2棟の新青山ビル）"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所設計",
+     "source_url": "https://www.belca.or.jp/l61.htm",
+     "note": "BELCA賞の公式ページ。港区南青山1-1-1・1978年10月竣工（東西2棟の新青山ビル）"
     }
    ],
    "memo": "東京都 地球温暖化対策計画書（2025年度）の事業所「新青山ビル」（東京都港区南青山一丁目1番1号）の所在地のすぐ近く。提出事業者：三菱地所・公益社団法人日本獣医師会・公益社団法人東京都獣医師会。名前で同じ建物と確かめられないため関係には入れていない。出典 https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00846keikakusyo.pdf"
@@ -125351,7 +125409,7 @@
    ]
   },
   "way/137189958": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "新宿マインズタワー",
    "relations": [
@@ -125414,6 +125472,42 @@
      "company": "株式会社ザイマックス",
      "source_url": "https://www.daiwa-office.co.jp/file/news-09d0584afe9e31119455f820ac21fe4d330ca5de.pdf",
      "note": "物件名「新宿マインズタワー」。大和証券オフィス投資法人の開示「国内資産の取得に関するお知らせ（合同会社新宿マインズタワー匿名組合出資持分）」（2025-07-18）のPM会社欄。取得時点のPM会社。取得日 2025-07-30。地図との対応付け：名前一致・住所（東京都渋谷区代々木二丁目1番1号）の位置から36m。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=1365",
+     "note": "渋谷区代々木2-1-1・地上34階・1995年9月竣工。施工は出典の「大成・竹中・鉄建・熊谷・安藤」を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyscraperclub.com/?p=1365",
+     "note": "渋谷区代々木2-1-1・地上34階・1995年9月竣工。施工は出典の「大成・竹中・鉄建・熊谷・安藤」を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://skyscraperclub.com/?p=1365",
+     "note": "渋谷区代々木2-1-1・地上34階・1995年9月竣工。施工は出典の「大成・竹中・鉄建・熊谷・安藤」を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://skyscraperclub.com/?p=1365",
+     "note": "渋谷区代々木2-1-1・地上34階・1995年9月竣工。施工は出典の「大成・竹中・鉄建・熊谷・安藤」を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "安藤建設",
+     "source_url": "https://skyscraperclub.com/?p=1365",
+     "note": "渋谷区代々木2-1-1・地上34階・1995年9月竣工。施工は出典の「大成・竹中・鉄建・熊谷・安藤」を正式名に直した"
+    },
+    {
+     "role": "developer",
+     "company": "レールシティ東開発",
+     "source_url": "https://skyscraperclub.com/?p=1365",
+     "note": "渋谷区代々木2-1-1・地上34階・1995年9月竣工。施工は出典の「大成・竹中・鉄建・熊谷・安藤」を正式名に直した"
     }
    ],
    "memo": "大和証券オフィス投資法人が匿名組合出資等を通じて関与（建物の所有ではない。開示 https://www.daiwa-office.co.jp/file/news-09d0584afe9e31119455f820ac21fe4d330ca5de.pdf）。"
@@ -127431,7 +127525,7 @@
    "completed_year": 1987
   },
   "relation/3816148": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "三菱UFJ信託銀行本店ビル",
    "relations": [
@@ -127470,6 +127564,30 @@
      "company": "三菱UFJ銀行",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00786keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「日本工業倶楽部・三菱UFJ信託銀行本店ビル」（東京都千代田区丸の内一丁目4番5、6号）・主たる用途 事務所・区分：特定テナント等事業者（事業所＝テナント区画）・資料上の名称「株式会社三菱UFJ銀行」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=3152",
+     "note": "千代田区丸の内1-4-5・地上30階・2003年3月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所設計",
+     "source_url": "https://skyscraperclub.com/?p=3152",
+     "note": "千代田区丸の内1-4-5・地上30階・2003年3月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "日本工業倶楽部",
+     "source_url": "https://skyscraperclub.com/?p=3152",
+     "note": "千代田区丸の内1-4-5・地上30階・2003年3月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://skyscraperclub.com/?p=3152",
+     "note": "千代田区丸の内1-4-5・地上30階・2003年3月竣工"
     }
    ]
   },
@@ -127635,7 +127753,7 @@
    "memo": "対応する可能性：大和証券オフィス投資法人の「リバーゲート」（東京都中央区日本橋箱崎町36番2他11筆、住所の位置から31m。名前で確認できず関係は入れていない）出典 https://www.daiwa-office.co.jp/file/news-tmp-vHxM3.pdf"
   },
   "way/119996958": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "ファーストビル",
    "relations": [
@@ -127656,6 +127774,24 @@
      "company": "リコージャパン",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00819keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「芝公園ファーストビル」（東京都港区芝三丁目8番2号）・主たる用途 事務所・区分：特定テナント等事業者（事業所＝テナント区画）・資料上の名称「リコージャパン株式会社」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/minato/shibakouen_first",
+     "note": "住友不動産公式。港区芝3-8-2・地上35階・2000年7月竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "日本国土開発",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/minato/shibakouen_first",
+     "note": "住友不動産公式。港区芝3-8-2・地上35階・2000年7月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/minato/shibakouen_first",
+     "note": "住友不動産公式。港区芝3-8-2・地上35階・2000年7月竣工"
     }
    ]
   },
@@ -128537,7 +128673,7 @@
    ]
   },
   "way/145247038": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "紀尾井町ビル",
    "relations": [
@@ -128576,6 +128712,42 @@
      "company": "森トラストリート投資法人",
      "source_url": "https://www.mt-reit.jp/file/tmp-fKFn2.pdf",
      "note": "物件名「紀尾井町ビル」。森トラストリート投資法人の開示「資産の取得（契約締結）及び貸借に関するお知らせ(紀尾井町ビル)」（2014-09-26）の所有者欄。信託受益権として取得（建物の登記上の所有者は信託受託者「三菱UFJ信託銀行株式会社」で、投資法人は受益者）。取得日 2014-10-01。地図との対応付け：名前一致・住所（東京都千代田区紀尾井町3番12号他）の位置から52m。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=770",
+     "note": "千代田区紀尾井町3-12・地上26階・1989年11月竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=770",
+     "note": "千代田区紀尾井町3-12・地上26階・1989年11月竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyscraperclub.com/?p=770",
+     "note": "千代田区紀尾井町3-12・地上26階・1989年11月竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "間組",
+     "source_url": "https://skyscraperclub.com/?p=770",
+     "note": "千代田区紀尾井町3-12・地上26階・1989年11月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所",
+     "source_url": "https://skyscraperclub.com/?p=770",
+     "note": "千代田区紀尾井町3-12・地上26階・1989年11月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://skyscraperclub.com/?p=770",
+     "note": "千代田区紀尾井町3-12・地上26階・1989年11月竣工"
     }
    ]
   },
@@ -129068,7 +129240,7 @@
    ]
   },
   "way/191041470": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "住友不動産東京三田サウスタワー",
    "relations": [
@@ -129089,6 +129261,24 @@
      "company": "アボットジャパン",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01212keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「住友不動産東京三田サウスタワー」（東京都港区三田三丁目5番27号）・主たる用途 事務所・区分：特定テナント等事業者（事業所＝テナント区画）・資料上の名称「アボットジャパン合同会社」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/minato/mita_nishi",
+     "note": "住友不動産公式。港区三田3-5-27・地上43階・2006年9月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/minato/mita_nishi",
+     "note": "住友不動産公式。港区三田3-5-27・地上43階・2006年9月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "陣設計",
+     "source_url": "https://office.sumitomo-rd.co.jp/building/detail/minato/mita_nishi",
+     "note": "住友不動産公式。港区三田3-5-27・地上43階・2006年9月竣工"
     }
    ]
   },
@@ -131938,7 +132128,7 @@
    "memo": "川崎市 事業活動脱炭素化取組計画書（2025年度）の事業所「株式会社 ゼネラル」（神奈川県川崎市高津区末長3丁目3番17号）の所在地のすぐ近く。提出事業者：ゼネラル。名前で同じ建物と確かめられないため関係には入れていない。出典 https://www.city.kawasaki.jp/300/cmsfiles/contents/0000185/185889/2025k6012.pdf"
   },
   "way/267664006": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "武蔵小杉タワープレイス",
    "relations": [
@@ -131947,6 +132137,12 @@
      "company": "ジャパンエクセレント投資法人",
      "source_url": "https://www.city.kawasaki.jp/300/cmsfiles/contents/0000185/185577/2025k4003.pdf",
      "note": "川崎市 事業活動脱炭素化取組計画書（2025年度）・事業所「武蔵小杉タワープレイス」（神奈川県川崎市中原区小杉町1丁目403番地）・区分：計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E8%94%B5%E5%B0%8F%E6%9D%89%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B9",
+     "note": "武蔵小杉駅北側・地上23階・高さ100m・1995年7月開業。出典の略称を正式名に直した"
     }
    ]
   },
@@ -149364,7 +149560,7 @@
    "memo": "[ゼネコン実績・リニューアル工事] 鹿島建設がリニューアル工事を担当（住友生命岡山ビル（リニューアル）、https://www.kajima.co.jp/project/detail/202503slobr.html）。新築の施工会社ではない。発注:住友生命保険。"
   },
   "way/119590451": {
-   "checked_at": "2026-11-19",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "三田NNビル(リニューアル)",
    "relations": [
@@ -149385,6 +149581,48 @@
      "company": "東京都交通局",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00833keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「三田NNビル」（東京都港区芝四丁目1番23号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1634.html",
+     "note": "港区芝4-1-23・地上24階・107.7m・1995年竣工（新築時）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/tokyo/deta/1634.html",
+     "note": "港区芝4-1-23・地上24階・107.7m・1995年竣工（新築時）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://bb-building.net/tokyo/deta/1634.html",
+     "note": "港区芝4-1-23・地上24階・107.7m・1995年竣工（新築時）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1634.html",
+     "note": "港区芝4-1-23・地上24階・107.7m・1995年竣工（新築時）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1634.html",
+     "note": "港区芝4-1-23・地上24階・107.7m・1995年竣工（新築時）"
+    },
+    {
+     "role": "designer",
+     "company": "日本設計",
+     "source_url": "https://bb-building.net/tokyo/deta/1634.html",
+     "note": "港区芝4-1-23・地上24階・107.7m・1995年竣工（新築時）"
+    },
+    {
+     "role": "developer",
+     "company": "日本生命保険",
+     "source_url": "https://bb-building.net/tokyo/deta/1634.html",
+     "note": "港区芝4-1-23・地上24階・107.7m・1995年竣工（新築時）"
     }
    ],
    "memo": "[ゼネコン実績・リニューアル工事] 鹿島建設がリニューアル工事を担当（三田NNビル（リニューアル）、https://www.kajima.co.jp/project/detail/202410mnbr.html）。新築の施工会社ではない。発注:日本生命保険・三井住友信託銀行・東京都交通局。"
@@ -156940,7 +157178,7 @@
    ]
   },
   "way/200245348": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "名古屋広小路ビルヂング",
    "relations": [
@@ -156949,6 +157187,36 @@
      "company": "ジャパンリアルエステイト投資法人",
      "source_url": "https://www.j-re.co.jp/file/20071221_101018PL0Y.pdf",
      "note": "物件名「名古屋広小路ビルヂング」。ジャパンリアルエステイト投資法人の開示「資産の取得に関するお知らせ(名古屋広小路ビルヂング他4物件)」（2001-09-10）の所有者欄。取得時点（2001-09-10）の所有者。取得日 2001-09-10。地図との対応付け：名前が一致・住所（愛知県名古屋市中区栄二丁目3番1号）の位置から32m。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%BA%83%E5%B0%8F%E8%B7%AF%E3%83%93%E3%83%AB%E3%83%82%E3%83%B3%E3%82%B0",
+     "note": "栄2丁目3-1・地上17階・1987年5月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%BA%83%E5%B0%8F%E8%B7%AF%E3%83%93%E3%83%AB%E3%83%82%E3%83%B3%E3%82%B0",
+     "note": "栄2丁目3-1・地上17階・1987年5月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社大林組",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%BA%83%E5%B0%8F%E8%B7%AF%E3%83%93%E3%83%AB%E3%83%82%E3%83%B3%E3%82%B0",
+     "note": "栄2丁目3-1・地上17階・1987年5月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%BA%83%E5%B0%8F%E8%B7%AF%E3%83%93%E3%83%AB%E3%83%82%E3%83%B3%E3%82%B0",
+     "note": "栄2丁目3-1・地上17階・1987年5月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三菱建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%BA%83%E5%B0%8F%E8%B7%AF%E3%83%93%E3%83%AB%E3%83%82%E3%83%B3%E3%82%B0",
+     "note": "栄2丁目3-1・地上17階・1987年5月竣工。建築当時の社名"
     }
    ]
   },
@@ -160835,7 +161103,7 @@
    ]
   },
   "way/157573628": {
-   "checked_at": "2026-11-19",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "Wビル",
    "relations": [
@@ -160844,6 +161112,42 @@
      "company": "W不動産",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00805keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「Wビル」（東京都港区港南一丁目8番15号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「株式会社W不動産」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1719.html",
+     "note": "港区港南1-8-15・地上21階・1997年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1719.html",
+     "note": "港区港南1-8-15・地上21階・1997年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大木建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1719.html",
+     "note": "港区港南1-8-15・地上21階・1997年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "昭石エンジニアリング",
+     "source_url": "https://bb-building.net/tokyo/deta/1719.html",
+     "note": "港区港南1-8-15・地上21階・1997年竣工"
+    },
+    {
+     "role": "designer",
+     "company": "松田平田設計",
+     "source_url": "https://bb-building.net/tokyo/deta/1719.html",
+     "note": "港区港南1-8-15・地上21階・1997年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "渡邊倉庫",
+     "source_url": "https://bb-building.net/tokyo/deta/1719.html",
+     "note": "港区港南1-8-15・地上21階・1997年竣工。現・W不動産"
     }
    ]
   },
@@ -160892,7 +161196,7 @@
    ]
   },
   "way/1042503544": {
-   "checked_at": "2026-11-19",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "リバーサイド隅田",
    "relations": [
@@ -160901,6 +161205,24 @@
      "company": "特定目的会社 Suarez",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00822keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「リバーサイド隅田」（東京都墨田区堤通一丁目19番）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・事業所は複数棟にまたがる（地図では4棟に対応）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/chronicle/works/12400.html",
+     "note": "大林組公式。墨田区・地上33階・1994年8月竣工。「設計 当社、施工 当社」"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/chronicle/works/12400.html",
+     "note": "大林組公式。墨田区・地上33階・1994年8月竣工。「設計 当社、施工 当社」"
+    },
+    {
+     "role": "developer",
+     "company": "大林不動産",
+     "source_url": "https://www.obayashi.co.jp/chronicle/works/12400.html",
+     "note": "大林組公式。墨田区・地上33階・1994年8月竣工。「設計 当社、施工 当社」"
     }
    ]
   },
@@ -161200,7 +161522,7 @@
    ]
   },
   "way/188074636": {
-   "checked_at": "2026-11-19",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "有明セントラルタワー",
    "relations": [
@@ -161209,6 +161531,30 @@
      "company": "東京オフィス2",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/01465keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「有明セントラルタワー」（東京都江東区有明三丁目7番18号）・主たる用途 事務所・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）・資料上の名称「東京オフィス2合同会社」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://skyscraperclub.com/?p=6773",
+     "note": "江東区有明3-7-18・101.23m・2011年1月完成"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://skyscraperclub.com/?p=6773",
+     "note": "江東区有明3-7-18・101.23m・2011年1月完成"
+    },
+    {
+     "role": "designer",
+     "company": "戸田建設",
+     "source_url": "https://skyscraperclub.com/?p=6773",
+     "note": "江東区有明3-7-18・101.23m・2011年1月完成"
+    },
+    {
+     "role": "developer",
+     "company": "有明南A特定目的会社",
+     "source_url": "https://skyscraperclub.com/?p=6773",
+     "note": "江東区有明3-7-18・101.23m・2011年1月完成"
     }
    ]
   },
@@ -161542,7 +161888,7 @@
    ]
   },
   "way/129619927": {
-   "checked_at": "2026-11-19",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "ソリッドスクエア",
    "relations": [
@@ -161551,6 +161897,30 @@
      "company": "ソリッドスクエア管理組合",
      "source_url": "https://www.city.kawasaki.jp/300/cmsfiles/contents/0000185/185583/2025k4006.pdf",
      "note": "川崎市 事業活動脱炭素化取組計画書（2025年度）・事業所「ソリッドスクエア」（神奈川県川崎市幸区堀川町580番地）・計画の提出事業者（事業所単位。所有かテナントかの区分は資料に記載なし）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%AA%E3%83%83%E3%83%89%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+     "note": "堀川町580番地・地上24階・1995年4月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社日建設計",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%AA%E3%83%83%E3%83%89%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+     "note": "堀川町580番地・地上24階・1995年4月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "developer",
+     "company": "第一生命保険株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%AA%E3%83%83%E3%83%89%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+     "note": "堀川町580番地・地上24階・1995年4月竣工。出典は第一生命"
+    },
+    {
+     "role": "developer",
+     "company": "明治製菓株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%AA%E3%83%83%E3%83%89%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+     "note": "堀川町580番地・地上24階・1995年4月竣工。建築当時の社名"
     }
    ]
   },
@@ -162806,7 +163176,7 @@
    ]
   },
   "way/51061021": {
-   "checked_at": "2026-11-19",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "名鉄バスターミナルビル",
    "relations": [
@@ -162815,6 +163185,36 @@
      "company": "名古屋鉄道",
      "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/099/9.1-4-050r4kei.pdf",
      "note": "名古屋市 地球温暖化対策計画書（2022年度）・事業所「名鉄バスターミナルビル」（愛知県名古屋市中村区名駅一丁目2番4号）・建築物の主たる用途 物販店・建築物の所有形態「賃貸しビル等(賃貸ししている建築物)」（届出者が賃貸ししている建築物。所有か転貸かは記載なし）・事業所は複数棟にまたがる（地図では2棟に対応）・資料上の名称「名古屋鉄道株式会社」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E9%89%84%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+     "note": "名駅1丁目2-4・地上18階・1967年竣工（名鉄バスターミナルビル）。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E9%89%84%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+     "note": "名駅1丁目2-4・地上18階・1967年竣工（名鉄バスターミナルビル）。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E9%89%84%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+     "note": "名駅1丁目2-4・地上18階・1967年竣工（名鉄バスターミナルビル）。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E9%89%84%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+     "note": "名駅1丁目2-4・地上18階・1967年竣工（名鉄バスターミナルビル）。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社間組",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E9%89%84%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+     "note": "名駅1丁目2-4・地上18階・1967年竣工（名鉄バスターミナルビル）。共同で施工した1社。建築当時の社名"
     }
    ]
   },
@@ -218973,10 +219373,41 @@
    ]
   },
   "way/240275520": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "アップルタワー大阪谷町",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "アパ建設株式会社",
+     "source_url": "https://bb-building.net/tatemono/100/tanimati.html",
+     "note": "農人橋1丁目1-1・地上32階・2006年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社大林組",
+     "source_url": "https://bb-building.net/tatemono/100/tanimati.html",
+     "note": "農人橋1丁目1-1・地上32階・2006年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社IAO竹田設計",
+     "source_url": "https://bb-building.net/tatemono/100/tanimati.html",
+     "note": "農人橋1丁目1-1・地上32階・2006年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社大林組",
+     "source_url": "https://bb-building.net/tatemono/100/tanimati.html",
+     "note": "農人橋1丁目1-1・地上32階・2006年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "developer",
+     "company": "アパホーム株式会社",
+     "source_url": "https://bb-building.net/tatemono/100/tanimati.html",
+     "note": "農人橋1丁目1-1・地上32階・2006年竣工。出典の略称を正式名に直した"
+    }
+   ],
    "memo": "位置と階数が近い物件「アップルタワー大阪谷町」（大阪府大阪市中央区農人橋１丁目１－２９、32階、管理会社 アパコミュニティ・旧分譲主 アパホーム・施工 アパ建設、https://t23m-navi.jp/indexes/d/327227）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
   },
   "way/241186438": {
@@ -234316,10 +234747,23 @@
    ]
   },
   "way/173239807": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "GAタワー",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "株式会社長谷工コーポレーション",
+     "source_url": "https://ja.wikipedia.org/wiki/GA%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "伊勢山1丁目504番地・地上24階・2003年2月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社日建ハウジングシステム",
+     "source_url": "https://ja.wikipedia.org/wiki/GA%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "伊勢山1丁目504番地・地上24階・2003年2月竣工。出典の略称を正式名に直した"
+    }
+   ],
    "memo": "位置と階数が近い物件「GAタワー」（愛知県名古屋市中区伊勢山１丁目５－３０、24階、管理会社 住友不動産建物サービス・旧分譲主 大京・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/321237）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
   },
   "way/188731626": {
@@ -363848,7 +364292,7 @@
    ]
   },
   "way/196464867": {
-   "checked_at": "2026-12-06",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "青葉台タワー",
    "relations": [
@@ -363863,6 +364307,24 @@
      "company": "住友不動産",
      "source_url": "https://tokyorent.jp/search/vacancy/162070/",
      "note": "TOKYO RENT のブランド特集「ラ・トゥール」に「ラ・トゥール青葉台」として掲載。地図の建物（青葉台タワー）とは掲載ページの地図の位置で対応・未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=5872",
+     "note": "目黒区青葉台3-6-28・地上33階・144.50m・2009年8月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://skyscraperclub.com/?p=5872",
+     "note": "目黒区青葉台3-6-28・地上33階・144.50m・2009年8月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "エスエフ目黒開発特定目的会社",
+     "source_url": "https://skyscraperclub.com/?p=5872",
+     "note": "目黒区青葉台3-6-28・地上33階・144.50m・2009年8月竣工"
     }
    ]
   },
@@ -457137,7 +457599,7 @@
   "way/205732464": {
    "checked_at": "2026-12-30",
    "unknown": [],
-   "name": "相鉄フレッサイン 京都清水五条",
+   "name": "sequence KYOTO GOJO",
    "relations": [
     {
      "role": "general_contractor",
@@ -474782,7 +475244,7 @@
    "completed_year": 2021
   },
   "way/887447549": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "浜松町一丁目地区 中層棟（事務所棟）",
    "relations": [
@@ -474791,6 +475253,18 @@
      "company": "浜松町一丁目地区市街地再開発組合",
      "source_url": "https://www.city.minato.tokyo.jp/saikaihatsu/kankyo-machi/toshikekaku/shigaichi/saikaihatsu/hamamatsucho.html",
      "note": "未確認：パークコート浜離宮ザ・タワーと同じ再開発の中層棟（約54m）と位置から判断"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/construction/201733.html",
+     "note": "同じ再開発の事務所棟（約54m）。出典は事業全体の設計・施工として記載"
+    },
+    {
+     "role": "designer",
+     "company": "アール・アイ・エー",
+     "source_url": "https://skyskysky.net/construction/201733.html",
+     "note": "同じ再開発の事務所棟（約54m）。出典は事業全体の設計・施工として記載"
     }
    ],
    "completed_year": 2019
@@ -512345,7 +512819,7 @@
    ]
   },
   "way/155948812": {
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "中野区新庁舎",
    "relations": [
@@ -512354,6 +512828,42 @@
      "company": "中野区",
      "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
      "note": "未確認（位置だけで対応・名前の確認なし）。東京都 建築物環境計画書の建築主（建物番号200465・「中野区新庁舎」・完了・竣工2024.2・延べ47272.29㎡）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://archiclue.com/archives/659",
+     "note": "中野区中野4-11-19・2024年竣工。施工は出典の「竹中・協永・明成・武蔵野・INA特定建設共同企業体」。設計が本業のINA新建築研究所は設計だけに入れた"
+    },
+    {
+     "role": "general_contractor",
+     "company": "協永建設",
+     "source_url": "https://archiclue.com/archives/659",
+     "note": "中野区中野4-11-19・2024年竣工。施工は出典の「竹中・協永・明成・武蔵野・INA特定建設共同企業体」。設計が本業のINA新建築研究所は設計だけに入れた"
+    },
+    {
+     "role": "general_contractor",
+     "company": "明成建設工業",
+     "source_url": "https://archiclue.com/archives/659",
+     "note": "中野区中野4-11-19・2024年竣工。施工は出典の「竹中・協永・明成・武蔵野・INA特定建設共同企業体」。設計が本業のINA新建築研究所は設計だけに入れた。出典は明成建設"
+    },
+    {
+     "role": "general_contractor",
+     "company": "武蔵野建設産業",
+     "source_url": "https://archiclue.com/archives/659",
+     "note": "中野区中野4-11-19・2024年竣工。施工は出典の「竹中・協永・明成・武蔵野・INA特定建設共同企業体」。設計が本業のINA新建築研究所は設計だけに入れた。出典は武蔵野建設"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://archiclue.com/archives/659",
+     "note": "中野区中野4-11-19・2024年竣工。施工は出典の「竹中・協永・明成・武蔵野・INA特定建設共同企業体」。設計が本業のINA新建築研究所は設計だけに入れた"
+    },
+    {
+     "role": "designer",
+     "company": "INA新建築研究所",
+     "source_url": "https://archiclue.com/archives/659",
+     "note": "中野区中野4-11-19・2024年竣工。施工は出典の「竹中・協永・明成・武蔵野・INA特定建設共同企業体」。設計が本業のINA新建築研究所は設計だけに入れた"
     }
    ]
   },
@@ -517619,7 +518129,7 @@
    ]
   },
   "way/660754752": {
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "ジオ板橋浮間舟渡",
    "relations": [
@@ -517628,6 +518138,30 @@
      "company": "阪急阪神不動産",
      "source_url": "https://green-building-pgm.metro.tokyo.lg.jp/KSE00103",
      "note": "未確認（位置だけで対応・名前の確認なし）。東京都 建築物環境計画書の建築主（建物番号230489・「ジオ板橋浮間舟渡」・完了・竣工2026.1・延べ47886.05㎡）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.rbayakyu.jp/rbay-kodawari/item/7838-598",
+     "note": "住宅業界紙。板橋区の浮間舟渡・7階建て598戸・2026年1月竣工予定"
+    },
+    {
+     "role": "designer",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.rbayakyu.jp/rbay-kodawari/item/7838-598",
+     "note": "住宅業界紙。板橋区の浮間舟渡・7階建て598戸・2026年1月竣工予定"
+    },
+    {
+     "role": "developer",
+     "company": "西日本鉄道",
+     "source_url": "https://www.rbayakyu.jp/rbay-kodawari/item/7838-598",
+     "note": "住宅業界紙。板橋区の浮間舟渡・7階建て598戸・2026年1月竣工予定"
+    },
+    {
+     "role": "developer",
+     "company": "総合地所",
+     "source_url": "https://www.rbayakyu.jp/rbay-kodawari/item/7838-598",
+     "note": "住宅業界紙。板橋区の浮間舟渡・7階建て598戸・2026年1月竣工予定"
     }
    ]
   },
@@ -519950,7 +520484,7 @@
    ]
   },
   "way/568802789": {
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "西新宿三井ビルディング(追加取得)",
    "relations": [
@@ -519959,6 +520493,30 @@
      "company": "日本ビルファンド投資法人",
      "source_url": "https://www.nbf-m.com/file/news-dbb3e54ee42920e0ffe2e6e7266a622b2de999f0.pdf",
      "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「西新宿三井ビルディング(追加取得)」。日本ビルファンド投資法人の開示（取得日 2026-04-28）。所有者欄。持分：共有持分に属しており、その持分割合は約5.32%（出典のまま）。取得時点の情報。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/1999/0427/",
+     "note": "三井不動産の発表。建物名一致・地上27階・1999年4月竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井不動産建設",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/1999/0427/",
+     "note": "三井不動産の発表。建物名一致・地上27階・1999年4月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/1999/0427/",
+     "note": "三井不動産の発表。建物名一致・地上27階・1999年4月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "西新宿六丁目西第1地区市街地再開発組合",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/1999/0427/",
+     "note": "三井不動産の発表。建物名一致・地上27階・1999年4月竣工"
     }
    ]
   },
@@ -520833,7 +521391,7 @@
    ]
   },
   "way/146193807": {
-   "checked_at": "2026-12-17",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "赤坂ビジネスプレイス",
    "relations": [
@@ -520848,6 +521406,12 @@
      "company": "大京",
      "source_url": "https://t23m-navi.jp/indexes/d/475547",
      "note": "マンションナビの「ライオンズマンション赤坂志津林」（東京都港区赤坂２丁目１４－９）。ブランド「ライオンズ」から推定。地図の建物とは住所の位置で対応・未確認"
+    },
+    {
+     "role": "designer",
+     "company": "鈴木エドワード建築設計事務所",
+     "source_url": "http://www.tatemonokiroku.com/2020/02/daiwa.html",
+     "note": "港区赤坂2-14-5・地上7階・1990年9月竣工。新築時の設計（2011年改修の設計は別会社のため入れず）"
     }
    ]
   },
@@ -520886,7 +521450,7 @@
   "way/139089204": {
    "checked_at": "2026-11-28",
    "unknown": [],
-   "name": "JEI浜松 町ビル(物件番号:I-3)",
+   "name": "JEI浜松町ビル",
    "relations": [
     {
      "role": "owner",
@@ -521507,7 +522071,7 @@
   "way/879768755": {
    "checked_at": "2026-11-28",
    "unknown": [],
-   "name": "(物件番号) カンデオホテルズ京都烏丸六角(H-2)",
+   "name": "カンデオホテルズ京都烏丸六角",
    "relations": [
     {
      "role": "owner",
@@ -521531,7 +522095,7 @@
    ]
   },
   "way/170598633": {
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "文京シビックホール",
    "relations": [
@@ -521540,13 +522104,55 @@
      "company": "One リート投資法人",
      "source_url": "https://one-reit.com/file/news-c2c95f8d44ef3889f592a5f3f84729ab94495550.pdf",
      "note": "未確認（位置だけで対応・物件名と地図の建物名が合わない）。物件名「(物件番号)」。One リート投資法人の開示（取得日 2021-03-26）。所有者欄。取得時点の情報。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/05/294-1.html",
+     "note": "文京区春日1-16-21・II期（ホール棟）の施工。I期の庁舎棟はこの5社と浅沼組"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/05/294-1.html",
+     "note": "文京区春日1-16-21・II期（ホール棟）の施工。I期の庁舎棟はこの5社と浅沼組"
+    },
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/05/294-1.html",
+     "note": "文京区春日1-16-21・II期（ホール棟）の施工。I期の庁舎棟はこの5社と浅沼組"
+    },
+    {
+     "role": "general_contractor",
+     "company": "岩田建設",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/05/294-1.html",
+     "note": "文京区春日1-16-21・II期（ホール棟）の施工。I期の庁舎棟はこの5社と浅沼組"
+    },
+    {
+     "role": "general_contractor",
+     "company": "日本建設",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/05/294-1.html",
+     "note": "文京区春日1-16-21・II期（ホール棟）の施工。I期の庁舎棟はこの5社と浅沼組"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/05/294-1.html",
+     "note": "文京区春日1-16-21・II期（ホール棟）の施工。I期の庁舎棟はこの5社と浅沼組"
+    },
+    {
+     "role": "developer",
+     "company": "文京区",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/05/294-1.html",
+     "note": "文京区春日1-16-21・II期（ホール棟）の施工。I期の庁舎棟はこの5社と浅沼組"
     }
    ]
   },
   "way/174323684": {
    "checked_at": "2026-11-28",
    "unknown": [],
-   "name": "(物件番号) 西五反田 102 ビル(OT-20)",
+   "name": "西五反田102ビル",
    "relations": [
     {
      "role": "owner",
@@ -690394,7 +691000,7 @@
    ]
   },
   "way/176908789": {
-   "checked_at": "2026-12-06",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "六本木ヒルズゲートタワーレジデンス",
    "relations": [
@@ -690403,6 +691009,30 @@
      "company": "森ビル",
      "source_url": "https://tokyorent.jp/search/vacancy/124570/",
      "note": "TOKYO RENT のブランド特集「HILLS/RoP（森ビル）」に「六本木ヒルズゲートタワーレジデンス」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyscraperclub.com/?p=14890",
+     "note": "港区六本木6-11-1、2（レジデンス）・地上15階・2001年7月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "森ビル",
+     "source_url": "https://skyscraperclub.com/?p=14890",
+     "note": "港区六本木6-11-1、2（レジデンス）・地上15階・2001年7月竣工。設計は森ビル一級建築士事務所"
+    },
+    {
+     "role": "designer",
+     "company": "入江三宅設計事務所",
+     "source_url": "https://skyscraperclub.com/?p=14890",
+     "note": "港区六本木6-11-1、2（レジデンス）・地上15階・2001年7月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://skyscraperclub.com/?p=14890",
+     "note": "港区六本木6-11-1、2（レジデンス）・地上15階・2001年7月竣工。設計は森ビル一級建築士事務所"
     }
    ]
   },
@@ -690459,7 +691089,7 @@
    ]
   },
   "way/199584143": {
-   "checked_at": "2026-12-06",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "セントラルパークタワー・ラ・トゥール新宿",
    "relations": [
@@ -690468,6 +691098,30 @@
      "company": "住友不動産",
      "source_url": "https://tokyorent.jp/search/vacancy/163507/",
      "note": "TOKYO RENT のブランド特集「ラ・トゥール」に「セントラルパークタワー ラ・トゥール新宿」として掲載。地図の建物（セントラルパークタワー・ラ・トゥール新宿）とは掲載ページの地図の位置で対応・未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=5862",
+     "note": "新宿区西新宿6-15-1・167.43m・2010年2月竣工。出典は「鹿島・大成建設共同企業体」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=5862",
+     "note": "新宿区西新宿6-15-1・167.43m・2010年2月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "日本設計",
+     "source_url": "https://skyscraperclub.com/?p=5862",
+     "note": "新宿区西新宿6-15-1・167.43m・2010年2月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "西新宿六丁目西第6地区市街地再開発組合",
+     "source_url": "https://skyscraperclub.com/?p=5862",
+     "note": "新宿区西新宿6-15-1・167.43m・2010年2月竣工"
     }
    ]
   },
@@ -694100,7 +694754,7 @@
    ]
   },
   "way/158631086": {
-   "checked_at": "2026-12-30",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "パークタワー芝浦ベイワードオーシャンウィング",
    "relations": [
@@ -694115,6 +694769,24 @@
      "company": "アドバンス・レジデンス投資法人",
      "source_url": "https://www.adr-reit.com/",
      "note": "未確認：アドバンス・レジデンス投資法人の物件「パークタワー芝浦ベイワード アーバンウイング」。以前は隣の棟（way/387485431）に付いていた"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://bb-building.net/tokyo/deta/940.html",
+     "note": "港区芝浦2-6-11・29階・2005年竣工"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://bb-building.net/tokyo/deta/940.html",
+     "note": "港区芝浦2-6-11・29階・2005年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://bb-building.net/tokyo/deta/940.html",
+     "note": "港区芝浦2-6-11・29階・2005年竣工"
     }
    ]
   },
@@ -694483,7 +695155,7 @@
    ]
   },
   "way/206474954": {
-   "checked_at": "2026-12-06",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "パークコート麻布十番 三田ガーデン棟",
    "relations": [
@@ -694492,6 +695164,30 @@
      "company": "三井不動産レジデンシャル",
      "source_url": "https://tokyorent.jp/search/vacancy/164577/",
      "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「パークコート麻布十番 三田ガーデン棟」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=6522",
+     "note": "港区三田1-7-1・三田ガーデン棟（地上9階）を含めて記載・2010年5月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "アール・アイ・エー",
+     "source_url": "https://skyscraperclub.com/?p=6522",
+     "note": "港区三田1-7-1・三田ガーデン棟（地上9階）を含めて記載・2010年5月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "久米設計",
+     "source_url": "https://skyscraperclub.com/?p=6522",
+     "note": "港区三田1-7-1・三田ガーデン棟（地上9階）を含めて記載・2010年5月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "三田小山町地区市街地再開発組合",
+     "source_url": "https://skyscraperclub.com/?p=6522",
+     "note": "港区三田1-7-1・三田ガーデン棟（地上9階）を含めて記載・2010年5月竣工"
     }
    ]
   },
@@ -694665,7 +695361,7 @@
    ]
   },
   "way/94093737": {
-   "checked_at": "2026-12-06",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "西早稲田パークタワー",
    "relations": [
@@ -694674,6 +695370,48 @@
      "company": "三井不動産レジデンシャル",
      "source_url": "https://tokyorent.jp/search/vacancy/116295/",
      "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「西早稲田パークタワー」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://bb-building.net/tokyo/deta/1859.html",
+     "note": "新宿区西早稲田1-22-3・地上31階・110m・1993年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1859.html",
+     "note": "新宿区西早稲田1-22-3・地上31階・110m・1993年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1859.html",
+     "note": "新宿区西早稲田1-22-3・地上31階・110m・1993年竣工"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://bb-building.net/tokyo/deta/1859.html",
+     "note": "新宿区西早稲田1-22-3・地上31階・110m・1993年竣工"
+    },
+    {
+     "role": "designer",
+     "company": "アイテック計画",
+     "source_url": "https://bb-building.net/tokyo/deta/1859.html",
+     "note": "新宿区西早稲田1-22-3・地上31階・110m・1993年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://bb-building.net/tokyo/deta/1859.html",
+     "note": "新宿区西早稲田1-22-3・地上31階・110m・1993年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "新日本製鐵",
+     "source_url": "https://bb-building.net/tokyo/deta/1859.html",
+     "note": "新宿区西早稲田1-22-3・地上31階・110m・1993年竣工"
     }
    ]
   },
@@ -698256,7 +698994,7 @@
    ]
   },
   "way/569248554": {
-   "checked_at": "2026-12-06",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "ザ・パークハウス西新宿タワー60",
    "relations": [
@@ -698265,6 +699003,24 @@
      "company": "三菱地所レジデンス",
      "source_url": "https://tokyorent.jp/search/vacancy/185576/",
      "note": "TOKYO RENT のブランド特集「ザ・パークハウス」に「ザ・パークハウス西新宿タワー60」として掲載。地図の建物とは掲載ページの地図の位置で対応・未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://nikkenren.com/kenchiku/sb/pdf/511/21-016.pdf",
+     "note": "日建連の資料。建物名一致・新宿区・60階・2017年竣工。設計はフジタ一級建築士事務所"
+    },
+    {
+     "role": "designer",
+     "company": "フジタ",
+     "source_url": "https://nikkenren.com/kenchiku/sb/pdf/511/21-016.pdf",
+     "note": "日建連の資料。建物名一致・新宿区・60階・2017年竣工。設計はフジタ一級建築士事務所"
+    },
+    {
+     "role": "developer",
+     "company": "西新宿五丁目中央北地区市街地再開発組合",
+     "source_url": "https://nikkenren.com/kenchiku/sb/pdf/511/21-016.pdf",
+     "note": "日建連の資料。建物名一致・新宿区・60階・2017年竣工"
     }
    ]
   },
@@ -823607,7 +824363,7 @@
    ]
   },
   "way/155289113": {
-   "checked_at": "2026-12-06",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "ウェストパークタワー池袋",
    "relations": [
@@ -823616,6 +824372,30 @@
      "company": "三井不動産レジデンシャル",
      "source_url": "https://t23m-navi.jp/indexes/d/4217553",
      "note": "TOKYO RENT のブランド特集「パークコート/パークタワー」に「ウエストパークタワー池袋」として掲載。地図の建物（ウェストパークタワー池袋）とはマンションナビの住所（東京都豊島区西池袋３丁目２１－１３）の位置で対応・未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.westparktower-ikebukuro.com/outline.html",
+     "note": "物件公式サイト。豊島区西池袋3-21-13・2006年12月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "アール・アイ・エー",
+     "source_url": "https://skyscraperclub.com/?p=4293",
+     "note": "豊島区西池袋3-21-13・地上32階・116.15m・2006年12月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "藤和不動産",
+     "source_url": "https://skyscraperclub.com/?p=4293",
+     "note": "豊島区西池袋3-21-13・地上32階・116.15m・2006年12月竣工。現・三菱地所レジデンス"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://skyscraperclub.com/?p=4293",
+     "note": "豊島区西池袋3-21-13・地上32階・116.15m・2006年12月竣工"
     }
    ]
   },
@@ -824196,13 +824976,41 @@
    "memo": "「ヌマズスルガビル 所有」で検索したが確認できず（2026-11-09、沼津5階以上の全件検索）"
   },
   "way/371854839": {
-   "checked_at": "2026-11-25",
-   "unknown": [
-    "general_contractor",
-    "developer"
-   ],
+   "checked_at": "2026-12-31",
+   "unknown": [],
    "name": "楽天クリムゾンハウス",
-   "relations": []
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1533.html",
+     "note": "世田谷区玉川1-14-1・30階・2015年竣工"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://bb-building.net/tokyo/deta/1533.html",
+     "note": "世田谷区玉川1-14-1・30階・2015年竣工"
+    },
+    {
+     "role": "designer",
+     "company": "アール・アイ・エー",
+     "source_url": "https://bb-building.net/tokyo/deta/1533.html",
+     "note": "世田谷区玉川1-14-1・30階・2015年竣工"
+    },
+    {
+     "role": "designer",
+     "company": "東急設計コンサルタント",
+     "source_url": "https://bb-building.net/tokyo/deta/1533.html",
+     "note": "世田谷区玉川1-14-1・30階・2015年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "二子玉川東第二地区市街地再開発組合",
+     "source_url": "https://bb-building.net/tokyo/deta/1533.html",
+     "note": "世田谷区玉川1-14-1・30階・2015年竣工"
+    }
+   ]
   },
   "way/144384762": {
    "checked_at": "2026-11-11",
@@ -824293,13 +825101,29 @@
    ]
   },
   "way/160079349": {
-   "checked_at": "2026-11-25",
-   "unknown": [
-    "general_contractor",
-    "developer"
-   ],
+   "checked_at": "2026-12-31",
+   "unknown": [],
    "name": "アルコタワー",
-   "relations": []
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1507.html",
+     "note": "目黒区下目黒1-8-1・地上19階・102.67m・1991年竣工。出典は「鹿島」"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://bb-building.net/tokyo/deta/1507.html",
+     "note": "目黒区下目黒1-8-1・地上19階・102.67m・1991年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "合資会社雅叙園",
+     "source_url": "https://bb-building.net/tokyo/deta/1507.html",
+     "note": "目黒区下目黒1-8-1・地上19階・102.67m・1991年竣工"
+    }
+   ]
   },
   "way/60794837": {
    "checked_at": "2026-12-09",
@@ -824794,10 +825618,29 @@
    "memo": "対応する可能性：東急リアル・エステート投資法人の「東急すすき野ビル 内 容 根 拠 等」（東京都渋谷区南平台町5番6号、住所の位置から44m。名前で確認できず関係は入れていない）出典 https://www.tokyu-reit.co.jp/ir/detail?id=1228&file=pdf"
   },
   "way/303769007": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "世田谷ビジネススクエア",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://skyscraperclub.com/?p=1183",
+     "note": "世田谷区用賀4-10-1・120m・1993年竣工"
+    },
+    {
+     "role": "designer",
+     "company": "東急設計コンサルタント",
+     "source_url": "https://skyscraperclub.com/?p=1183",
+     "note": "世田谷区用賀4-10-1・120m・1993年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "東京急行電鉄",
+     "source_url": "https://skyscraperclub.com/?p=1183",
+     "note": "世田谷区用賀4-10-1・120m・1993年竣工。当時の社名"
+    }
+   ],
    "memo": "東急リアル・エステート投資法人が保有していたが 2021-11-22 に譲渡（開示 https://www.tokyu-reit.co.jp/ir/detail?id=1100&file=pdf）。譲渡先は開示に記載なし（非開示）のため所有者は出していない。"
   },
   "way/88444055": {
@@ -825758,7 +826601,7 @@
    "lat": 35.68427
   },
   "way/147830833": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "赤坂溜池タワーレジデンス",
    "relations": [
@@ -825767,6 +826610,36 @@
      "company": "森ビル",
      "source_url": "https://tokyorent.jp/search/vacancy/122895/",
      "note": "TOKYO RENT のブランド特集（moriliving）に「赤坂溜池タワーレジデンス」として掲載。地図の建物（名前なし）とは位置の近さだけで対応・未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=2433",
+     "note": "港区赤坂2-17-1、7・地上25階・2000年9月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=2433",
+     "note": "港区赤坂2-17-1、7・地上25階・2000年9月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "森ビル",
+     "source_url": "https://skyscraperclub.com/?p=2433",
+     "note": "港区赤坂2-17-1、7・地上25階・2000年9月竣工。設計では基本設計・監修"
+    },
+    {
+     "role": "developer",
+     "company": "朝日新聞社",
+     "source_url": "https://skyscraperclub.com/?p=2433",
+     "note": "港区赤坂2-17-1、7・地上25階・2000年9月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://skyscraperclub.com/?p=2433",
+     "note": "港区赤坂2-17-1、7・地上25階・2000年9月竣工。設計では基本設計・監修"
     }
    ]
   },
@@ -827671,7 +828544,7 @@
    "completed_year": 2012
   },
   "way/85646024": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "クイーンズタワーA棟",
    "relations": [
@@ -827686,6 +828559,48 @@
      "company": "三菱地所",
      "source_url": "https://bb-building.net/city/info/3007.html",
      "note": "建築主 三菱地所。クイーンズタワーA（1997年・36階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%BA%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E6%A8%AA%E6%B5%9C",
+     "note": "みなとみらい2-3・1997年6月竣工。施設全体の施工・建築主。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%BA%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E6%A8%AA%E6%B5%9C",
+     "note": "みなとみらい2-3・1997年6月竣工。施設全体の施工・建築主。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%BA%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E6%A8%AA%E6%B5%9C",
+     "note": "みなとみらい2-3・1997年6月竣工。施設全体の施工・建築主。出典の略称を正式名に直した"
+    },
+    {
+     "role": "developer",
+     "company": "東急株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%BA%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E6%A8%AA%E6%B5%9C",
+     "note": "みなとみらい2-3・1997年6月竣工。施設全体の施工・建築主。出典は旧社名の東京急行電鉄。T・R・Y90事業者組合の1社"
+    },
+    {
+     "role": "developer",
+     "company": "住友商事株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%BA%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E6%A8%AA%E6%B5%9C",
+     "note": "みなとみらい2-3・1997年6月竣工。施設全体の施工・建築主。T・R・Y90事業者組合の1社"
+    },
+    {
+     "role": "developer",
+     "company": "独立行政法人都市再生機構",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%BA%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E6%A8%AA%E6%B5%9C",
+     "note": "みなとみらい2-3・1997年6月竣工。施設全体の施工・建築主"
+    },
+    {
+     "role": "developer",
+     "company": "日揮ホールディングス株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%BA%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E6%A8%AA%E6%B5%9C",
+     "note": "みなとみらい2-3・1997年6月竣工。施設全体の施工・建築主。出典は旧社名の日揮"
     }
    ],
    "completed_year": 1997
@@ -891747,11 +892662,8 @@
    ]
   },
   "way/135624700": {
-   "checked_at": "2026-12-09",
-   "unknown": [
-    "general_contractor",
-    "designer"
-   ],
+   "checked_at": "2026-12-31",
+   "unknown": [],
    "name": "大阪駅前第4ビル",
    "relations": [
     {
@@ -891759,6 +892671,36 @@
      "company": "東京建物",
      "source_url": "https://tatemono-office.com/property/127/",
      "note": "未確認・所在地の近くの建物（名前は不一致）／建築主（発注者）／東京建物梅田ビル／竣工1989年4月（平成1年4月）／新築工事／竹中・新井・三井共同企業体／設計:入江三宅設計事務所／規模:地下4階・地上14階・塔屋1階"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E9%A7%85%E5%89%8D%E3%83%93%E3%83%AB",
+     "note": "梅田1丁目11番4号・地上25階・1981年7月竣工。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社フジタ",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E9%A7%85%E5%89%8D%E3%83%93%E3%83%AB",
+     "note": "梅田1丁目11番4号・地上25階・1981年7月竣工。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社淺沼組",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E9%A7%85%E5%89%8D%E3%83%93%E3%83%AB",
+     "note": "梅田1丁目11番4号・地上25階・1981年7月竣工。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社東畑建築事務所",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E9%A7%85%E5%89%8D%E3%83%93%E3%83%AB",
+     "note": "梅田1丁目11番4号・地上25階・1981年7月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "developer",
+     "company": "大阪市",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E9%A7%85%E5%89%8D%E3%83%93%E3%83%AB",
+     "note": "梅田1丁目11番4号・地上25階・1981年7月竣工"
     }
    ],
    "memo": "「施工会社 設計」で検索・出ず"
@@ -892478,11 +893420,9 @@
    "completed_year": 2016
   },
   "relation/17996937": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor",
-    "developer",
-    "designer"
+    "developer"
    ],
    "name": "アクシオス千種",
    "relations": [
@@ -892497,6 +893437,30 @@
      "company": "UR都市機構",
      "source_url": "https://www.ur-net.go.jp/chintai/tokai/aichi/70_1720.html",
      "note": "UR賃貸住宅の団地「アクシオス千種」（愛知県）の座標付近。UR都市機構の賃貸住宅ページ"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AF%E3%82%B7%E3%82%AA%E3%82%B9%E5%8D%83%E7%A8%AE",
+     "note": "新栄3-20-27・賃貸住宅棟 地上31階・2004年10月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AF%E3%82%B7%E3%82%AA%E3%82%B9%E5%8D%83%E7%A8%AE",
+     "note": "新栄3-20-27・賃貸住宅棟 地上31階・2004年10月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "矢作建設工業株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AF%E3%82%B7%E3%82%AA%E3%82%B9%E5%8D%83%E7%A8%AE",
+     "note": "新栄3-20-27・賃貸住宅棟 地上31階・2004年10月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社アール・アイ・エー",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AF%E3%82%B7%E3%82%AA%E3%82%B9%E5%8D%83%E7%A8%AE",
+     "note": "新栄3-20-27・賃貸住宅棟 地上31階・2004年10月竣工。出典の略称を正式名に直した"
     }
    ],
    "memo": "検索1回で施工・分譲とも出ず（名古屋市の大規模小売店舗届出資料あり）"
@@ -892607,13 +893571,49 @@
    "completed_year": 2016
   },
   "way/602645368": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor",
     "developer"
    ],
    "name": "栄タワーヒルズ",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%92%E3%83%AB%E3%82%BA",
+     "note": "栄3丁目35番34号・地上28階・2019年2月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社東建コーポレーション",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%92%E3%83%AB%E3%82%BA",
+     "note": "栄3丁目35番34号・地上28階・2019年2月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社日本設計",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%92%E3%83%AB%E3%82%BA",
+     "note": "栄3丁目35番34号・地上28階・2019年2月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%92%E3%83%AB%E3%82%BA",
+     "note": "栄3丁目35番34号・地上28階・2019年2月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社東建コーポレーション",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%92%E3%83%AB%E3%82%BA",
+     "note": "栄3丁目35番34号・地上28階・2019年2月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "operator",
+     "company": "株式会社東建コーポレーション",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%92%E3%83%AB%E3%82%BA",
+     "note": "栄3丁目35番34号・地上28階・2019年2月竣工。出典の略称を正式名に直した"
+    }
+   ],
    "memo": "検索1回で施工会社出ず（栄タワーヒルズは錦三丁目25番街区の分譲か要確認）"
   },
   "way/1240034194": {
@@ -892897,10 +893897,8 @@
    ]
   },
   "way/1270372195": {
-   "checked_at": "2026-12-09",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-12-31",
+   "unknown": [],
    "name": "大阪堂島浜タワー",
    "relations": [
     {
@@ -892926,6 +893924,24 @@
      "company": "三菱HCキャピタル",
      "source_url": "https://www.watch.impress.co.jp/docs/news/1586219.html",
      "note": "開発4社の1社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%A0%82%E5%B3%B6%E6%B5%9C%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "堂島浜1-1-27・地上32階・2024年4月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社三菱地所設計",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%A0%82%E5%B3%B6%E6%B5%9C%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "堂島浜1-1-27・地上32階・2024年4月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%A0%82%E5%B3%B6%E6%B5%9C%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "堂島浜1-1-27・地上32階・2024年4月竣工。出典の略称を正式名に直した"
     }
    ]
   },
@@ -892957,13 +893973,29 @@
    "completed_year": 1990
   },
   "way/224656053": {
-   "checked_at": "2026-12-09",
-   "unknown": [
-    "general_contractor",
-    "developer"
-   ],
+   "checked_at": "2026-12-31",
+   "unknown": [],
    "name": "アルグラッドザ・タワー心斎橋",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東海興業株式会社",
+     "source_url": "https://www.algrad.com/the-tower/outline.html",
+     "note": "公式の物件概要。東心斎橋1丁目8-11・地上37階・2008年12月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "株式会社阪神住建",
+     "source_url": "https://www.algrad.com/the-tower/outline.html",
+     "note": "公式の物件概要。東心斎橋1丁目8-11・地上37階・2008年12月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社日企設計",
+     "source_url": "https://www.algrad.com/the-tower/outline.html",
+     "note": "公式の物件概要。東心斎橋1丁目8-11・地上37階・2008年12月竣工"
+    }
+   ],
    "memo": "「施工会社 売主」で検索・賃貸サイトのみで出ず"
   },
   "way/233086725": {
@@ -894063,12 +895095,19 @@
    "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
   },
   "way/327551363": {
-   "checked_at": "2026-12-10",
+   "checked_at": "2026-12-31",
    "unknown": [
     "general_contractor"
    ],
    "name": "ホテルエミシア札幌",
-   "relations": [],
+   "relations": [
+    {
+     "role": "designer",
+     "company": "株式会社石本建築事務所",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%86%E3%83%AB%E3%82%A8%E3%83%9F%E3%82%B7%E3%82%A2%E6%9C%AD%E5%B9%8C",
+     "note": "厚別中央2条5丁目5-25・地上32階・1996年開業。出典は「石本・中原設計JV」。もう1社は正式名が不明のため入れない"
+    }
+   ],
    "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
   },
   "way/864078049": {
@@ -894180,12 +895219,35 @@
    "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
   },
   "way/189780742": {
-   "checked_at": "2026-12-10",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-12-31",
+   "unknown": [],
    "name": "北農ビル",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "株式会社大林組",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E8%BE%B2%E3%83%93%E3%83%AB",
+     "note": "北4条西1丁目・地上20階・2001年9月竣工。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "伊藤組土建株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E8%BE%B2%E3%83%93%E3%83%AB",
+     "note": "北4条西1丁目・地上20階・2001年9月竣工。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社日建設計",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E8%BE%B2%E3%83%93%E3%83%AB",
+     "note": "北4条西1丁目・地上20階・2001年9月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社北海道日建設計",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E8%BE%B2%E3%83%93%E3%83%AB",
+     "note": "北4条西1丁目・地上20階・2001年9月竣工。出典の略称を正式名に直した"
+    }
+   ],
    "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
   },
   "way/109828473": {
@@ -894255,12 +895317,23 @@
    "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
   },
   "way/271909002": {
-   "checked_at": "2026-12-10",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-12-31",
+   "unknown": [],
    "name": "メルキュールホテル札幌",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C",
+     "note": "南4条西2丁目2-4。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社北海道日建設計",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C",
+     "note": "南4条西2丁目2-4。出典の略称を正式名に直した"
+    }
+   ],
    "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
   },
   "way/108453353": {
@@ -895198,13 +896271,19 @@
    "memo": "静岡駅前南町10地区再開発（2016年1月完了）。施工・分譲は市ページに出ず"
   },
   "way/1221472224": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor",
     "developer"
    ],
    "name": "マザックアートプラザ",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B6%E3%83%83%E3%82%AF%E3%82%A2%E3%83%BC%E3%83%88%E3%83%97%E3%83%A9%E3%82%B6",
+     "note": "葵1-19-30・地上22階・2010年2月竣工。出典の略称を正式名に直した"
+    }
+   ],
    "memo": "施工・設計は検索で出ず"
   },
   "way/1083026589": {
@@ -895321,7 +896400,7 @@
    "memo": "標準検索1回で出ず（建替計画の別名と混同注意）"
   },
   "way/1147393980": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-31",
    "unknown": [
     "general_contractor"
    ],
@@ -895356,6 +896435,42 @@
      "company": "三菱地所",
      "source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000160/160077/gaiyou2025.pdf",
      "note": "事業者JV代表（ほか大阪ガス都市開発・オリックス不動産・関電不動産開発・積水ハウス・竹中工務店・阪急電鉄・三菱地所レジデンス・うめきた開発特定目的会社）"
+    },
+    {
+     "role": "developer",
+     "company": "大阪ガス都市開発株式会社",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/120455/07_grangreen.pdf",
+     "note": "大阪府の受賞資料。大深町・北館 地上26階。建築主は北館・南館・VS.の連名"
+    },
+    {
+     "role": "developer",
+     "company": "オリックス不動産株式会社",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/120455/07_grangreen.pdf",
+     "note": "大阪府の受賞資料。大深町・北館 地上26階。建築主は北館・南館・VS.の連名"
+    },
+    {
+     "role": "developer",
+     "company": "関電不動産開発株式会社",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/120455/07_grangreen.pdf",
+     "note": "大阪府の受賞資料。大深町・北館 地上26階。建築主は北館・南館・VS.の連名"
+    },
+    {
+     "role": "developer",
+     "company": "積水ハウス株式会社",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/120455/07_grangreen.pdf",
+     "note": "大阪府の受賞資料。大深町・北館 地上26階。建築主は北館・南館・VS.の連名"
+    },
+    {
+     "role": "developer",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/120455/07_grangreen.pdf",
+     "note": "大阪府の受賞資料。大深町・北館 地上26階。建築主は北館・南館・VS.の連名"
+    },
+    {
+     "role": "developer",
+     "company": "阪急電鉄株式会社",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/120455/07_grangreen.pdf",
+     "note": "大阪府の受賞資料。大深町・北館 地上26階。建築主は北館・南館・VS.の連名"
     }
    ],
    "memo": "北館の施工会社は公開資料に出ず（うめきた2期共同企業体は公園部分）"
@@ -895490,13 +896605,35 @@
    "memo": "「施工会社 設計」で検索・出ず"
   },
   "way/109949444": {
-   "checked_at": "2026-12-09",
-   "unknown": [
-    "general_contractor",
-    "designer"
-   ],
+   "checked_at": "2026-12-31",
+   "unknown": [],
    "name": "ホテル日航大阪",
-   "relations": [],
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://bb-building.net/tatemono/100/nikkou.html",
+     "note": "西心斎橋1丁目3-3・地上32階・1982年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://bb-building.net/tatemono/100/nikkou.html",
+     "note": "西心斎橋1丁目3-3・地上32階・1982年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "developer",
+     "company": "第一生命保険株式会社",
+     "source_url": "https://bb-building.net/tatemono/100/nikkou.html",
+     "note": "西心斎橋1丁目3-3・地上32階・1982年竣工。出典は第一生命保険"
+    },
+    {
+     "role": "developer",
+     "company": "朝日不動産株式会社",
+     "source_url": "https://bb-building.net/tatemono/100/nikkou.html",
+     "note": "西心斎橋1丁目3-3・地上32階・1982年竣工。出典は朝日不動産"
+    }
+   ],
    "memo": "「施工会社 設計」で検索・建物本体は出ず"
   },
   "way/721237107": {
@@ -938351,7 +939488,7 @@
    ]
   },
   "way/197731529": {
-   "checked_at": "2026-12-17",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "ブランズタワー南千住アクレスティ南千住",
    "relations": [
@@ -938360,6 +939497,24 @@
      "company": "東急不動産",
      "source_url": "https://t23m-navi.jp/indexes/d/40447",
      "note": "マンションナビの「ブランズタワー南千住アクレスティ南千住」（東京都荒川区南千住７丁目１－１）。ブランド「ブランズ」から推定。地図の建物とは住所の位置で対応・未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=6360",
+     "note": "荒川区南千住7-1-1・106.705m・2010年1月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "大建設計",
+     "source_url": "https://skyscraperclub.com/?p=6360",
+     "note": "荒川区南千住7-1-1・106.705m・2010年1月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "南千住西口駅前地区市街地再開発組合",
+     "source_url": "https://skyscraperclub.com/?p=6360",
+     "note": "荒川区南千住7-1-1・106.705m・2010年1月竣工"
     }
    ]
   },
@@ -979370,6 +980525,821 @@
      "company": "久米設計",
      "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E5%8E%9F%E7%88%86%E8%B3%87%E6%96%99%E9%A4%A8",
      "note": "「設計は久米設計が行なった」。地上2階・地下2階（百科事典のみ）"
+    }
+   ]
+  },
+  "way/1173393257": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "トーブ イコート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東武谷内田建設",
+     "source_url": "https://www.tobu-yachida.co.jp/works/construction/works55/",
+     "note": "TOBU icourt/トーブ イコート／竣工2023年／新築（ページに工事種別の明記なし）"
+    },
+    {
+     "role": "developer",
+     "company": "東武鉄道",
+     "source_url": "https://www.tobu-yachida.co.jp/works/construction/works55/",
+     "note": "建築主（発注者）／TOBU icourt/トーブ イコート／竣工2023年／新築（ページに工事種別の明記なし）"
+    }
+   ]
+  },
+  "way/388621190": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "HIT TENJIN BLD.",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "川口建設",
+     "source_url": "https://www.kawa-ken.co.jp/works/hit-tenjin-bld/",
+     "note": "HIT TENJIN BLD.／竣工2014年／新築（ページに工事種別の明記なし）／所在地の70m以内・名前の一部一致"
+    }
+   ]
+  },
+  "way/162158152": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "ハービスENT",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://bb-building.net/tatemono/100/ent.html",
+     "note": "梅田2丁目2-22・地上28階・2004年竣工。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社大林組",
+     "source_url": "https://bb-building.net/tatemono/100/ent.html",
+     "note": "梅田2丁目2-22・地上28階・2004年竣工。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設株式会社",
+     "source_url": "https://bb-building.net/tatemono/100/ent.html",
+     "note": "梅田2丁目2-22・地上28階・2004年竣工。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "五洋建設株式会社",
+     "source_url": "https://bb-building.net/tatemono/100/ent.html",
+     "note": "梅田2丁目2-22・地上28階・2004年竣工。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社ハンシン建設",
+     "source_url": "https://bb-building.net/tatemono/100/ent.html",
+     "note": "梅田2丁目2-22・地上28階・2004年竣工。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "望月建設",
+     "source_url": "https://bb-building.net/tatemono/100/ent.html",
+     "note": "梅田2丁目2-22・地上28階・2004年竣工。共同企業体の1社。会社の形（株式会社の前後）は出典にない"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://bb-building.net/tatemono/100/ent.html",
+     "note": "梅田2丁目2-22・地上28階・2004年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "developer",
+     "company": "阪神電気鉄道株式会社",
+     "source_url": "https://bb-building.net/tatemono/100/ent.html",
+     "note": "梅田2丁目2-22・地上28階・2004年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "developer",
+     "company": "望月建設",
+     "source_url": "https://bb-building.net/tatemono/100/ent.html",
+     "note": "梅田2丁目2-22・地上28階・2004年竣工。会社の形は出典にない"
+    }
+   ]
+  },
+  "way/182530152": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "神戸市役所",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E5%B8%82%E5%BD%B9%E6%89%80",
+     "note": "加納町6丁目5番1号・1号館 地上30階・1989年8月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社日建設計",
+     "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E5%B8%82%E5%BD%B9%E6%89%80",
+     "note": "加納町6丁目5番1号・1号館 地上30階・1989年8月竣工。出典の略称を正式名に直した"
+    }
+   ]
+  },
+  "way/162157502": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "NU茶屋町プラス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "株式会社奥村組",
+     "source_url": "https://bb-building.net/tatemono/100/geo-grande.html",
+     "note": "同じ街区の高層棟（ジオグランデ梅田 茶屋町レジデンス）茶屋町8-21・31階・2011年竣工。NU茶屋町プラスのページも同じ記載。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社日本設計",
+     "source_url": "https://bb-building.net/tatemono/100/geo-grande.html",
+     "note": "同じ街区の高層棟（ジオグランデ梅田 茶屋町レジデンス）茶屋町8-21・31階・2011年竣工。NU茶屋町プラスのページも同じ記載。出典の略称を正式名に直した"
+    },
+    {
+     "role": "developer",
+     "company": "茶屋町東地区市街地再開発組合",
+     "source_url": "https://bb-building.net/tatemono/100/geo-grande.html",
+     "note": "同じ街区の高層棟（ジオグランデ梅田 茶屋町レジデンス）茶屋町8-21・31階・2011年竣工。NU茶屋町プラスのページも同じ記載"
+    }
+   ]
+  },
+  "way/239692558": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "中央大通fnビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "株式会社藤木工務店",
+     "source_url": "https://bb-building.net/tatemono/100/fn.html",
+     "note": "常盤町1丁目3-8・地上24階・1997年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株式会社大林組",
+     "source_url": "https://bb-building.net/tatemono/100/fn.html",
+     "note": "常盤町1丁目3-8・地上24階・1997年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社日建設計",
+     "source_url": "https://bb-building.net/tatemono/100/fn.html",
+     "note": "常盤町1丁目3-8・地上24階・1997年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社藤木工務店",
+     "source_url": "https://bb-building.net/tatemono/100/fn.html",
+     "note": "常盤町1丁目3-8・地上24階・1997年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "developer",
+     "company": "株式会社藤木工務店",
+     "source_url": "https://bb-building.net/tatemono/100/fn.html",
+     "note": "常盤町1丁目3-8・地上24階・1997年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "developer",
+     "company": "日本生命保険相互会社",
+     "source_url": "https://bb-building.net/tatemono/100/fn.html",
+     "note": "常盤町1丁目3-8・地上24階・1997年竣工。出典は日本生命保険"
+    }
+   ]
+  },
+  "way/879806955": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "川崎市役所",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設株式会社",
+     "source_url": "https://www.city.kawasaki.jp/980/cmsfiles/contents/0000151/151626/gian_106.pdf",
+     "note": "市の議案。新本庁舎超高層棟新築工事の契約の相手方。宮本町1番地"
+    }
+   ]
+  },
+  "way/200117529": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "ヒルトン名古屋",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://bb-building.net/city/info/2713.html",
+     "note": "栄1丁目3-3・地上28階・1989年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://bb-building.net/city/info/2713.html",
+     "note": "栄1丁目3-3・地上28階・1989年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "developer",
+     "company": "株式会社朝日新聞社",
+     "source_url": "https://bb-building.net/city/info/2713.html",
+     "note": "栄1丁目3-3・地上28階・1989年竣工。AMMNAT企業共同体の1社"
+    },
+    {
+     "role": "developer",
+     "company": "明治安田生命保険相互会社",
+     "source_url": "https://bb-building.net/city/info/2713.html",
+     "note": "栄1丁目3-3・地上28階・1989年竣工。AMMNAT企業共同体の1社。出典は明治安田生命"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所株式会社",
+     "source_url": "https://bb-building.net/city/info/2713.html",
+     "note": "栄1丁目3-3・地上28階・1989年竣工。AMMNAT企業共同体の1社"
+    },
+    {
+     "role": "developer",
+     "company": "損害保険ジャパン株式会社",
+     "source_url": "https://bb-building.net/city/info/2713.html",
+     "note": "栄1丁目3-3・地上28階・1989年竣工。AMMNAT企業共同体の1社。出典は旧社名の日本興亜損保"
+    },
+    {
+     "role": "developer",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://bb-building.net/city/info/2713.html",
+     "note": "栄1丁目3-3・地上28階・1989年竣工。AMMNAT企業共同体の1社"
+    }
+   ]
+  },
+  "way/246617741": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "アパホテル大阪肥後橋駅前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "アパ建設株式会社",
+     "source_url": "https://bb-building.net/tatemono/100/apa.html",
+     "note": "土佐堀1丁目2-1・地上30階・2007年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設株式会社",
+     "source_url": "https://bb-building.net/tatemono/100/apa.html",
+     "note": "土佐堀1丁目2-1・地上30階・2007年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社日企設計",
+     "source_url": "https://bb-building.net/tatemono/100/apa.html",
+     "note": "土佐堀1丁目2-1・地上30階・2007年竣工。出典の略称を正式名に直した"
+    }
+   ]
+  },
+  "way/237938483": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "松屋タワ",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "株式会社松屋ビル",
+     "source_url": "https://bb-building.net/tatemono/100/matsuya.html",
+     "note": "松屋町3-23・地上29階・2009年竣工"
+    }
+   ]
+  },
+  "way/238044605": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "CREVIA TOWER OSAKA HONMACHI",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "株式会社鴻池組",
+     "source_url": "https://www-1.kkr.mlit.go.jp/plan/fukusan/hyoushou/ol9a8v000004bc7z-att/05_kounoike.pdf",
+     "note": "近畿建設リサイクル表彰。クレヴィアタワー大阪本町新築工事・大阪市中央区・30階"
+    }
+   ]
+  },
+  "way/179071319": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "中之島インテス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%B9%8B%E5%B3%B6%E3%82%A4%E3%83%B3%E3%83%86%E3%82%B9",
+     "note": "中之島6-2-40・地上22階・1992年10月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%B9%8B%E5%B3%B6%E3%82%A4%E3%83%B3%E3%83%86%E3%82%B9",
+     "note": "中之島6-2-40・地上22階・1992年10月竣工"
+    }
+   ]
+  },
+  "way/178958627": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "アクア堂島西館NBFタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://bb-building.net/tatemono/osaka/862.html",
+     "note": "堂島浜1丁目4-16・地上19階・1995年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社竹中工務店",
+     "source_url": "https://bb-building.net/tatemono/osaka/862.html",
+     "note": "堂島浜1丁目4-16・地上19階・1995年竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "developer",
+     "company": "住友大阪セメント株式会社",
+     "source_url": "https://bb-building.net/tatemono/osaka/862.html",
+     "note": "堂島浜1丁目4-16・地上19階・1995年竣工"
+    }
+   ]
+  },
+  "way/614277428": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "北洋大通センター",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "株式会社大林組",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%A4%A7%E9%80%9A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+     "note": "未確認・位置での判断／大通西3丁目7番地。地図の位置が大通西3丁目北側で一致。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "伊藤組土建株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%A4%A7%E9%80%9A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+     "note": "未確認・位置での判断／大通西3丁目7番地。地図の位置が大通西3丁目北側で一致。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "岩田地崎建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%A4%A7%E9%80%9A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+     "note": "未確認・位置での判断／大通西3丁目7番地。地図の位置が大通西3丁目北側で一致。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "general_contractor",
+     "company": "丸彦渡辺建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%A4%A7%E9%80%9A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+     "note": "未確認・位置での判断／大通西3丁目7番地。地図の位置が大通西3丁目北側で一致。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社日建設計",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%A4%A7%E9%80%9A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+     "note": "未確認・位置での判断／大通西3丁目7番地。地図の位置が大通西3丁目北側で一致。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社北海道日建設計",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%A4%A7%E9%80%9A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+     "note": "未確認・位置での判断／大通西3丁目7番地。地図の位置が大通西3丁目北側で一致。共同企業体の1社。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社ドーコン",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%A4%A7%E9%80%9A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+     "note": "未確認・位置での判断／大通西3丁目7番地。地図の位置が大通西3丁目北側で一致。共同企業体の1社。出典の略称を正式名に直した"
+    }
+   ]
+  },
+  "way/199919465": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "名古屋クロスコートタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%82%AF%E3%83%AD%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%88%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "名駅4-4-10・地上17階・2012年7月竣工。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社伊藤建築設計事務所",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%82%AF%E3%83%AD%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%88%E3%82%BF%E3%83%AF%E3%83%BC",
+     "note": "名駅4-4-10・地上17階・2012年7月竣工。出典の略称を正式名に直した"
+    }
+   ]
+  },
+  "way/561971458": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "大森ベルポートアトリウム",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E3%83%99%E3%83%AB%E3%83%9D%E3%83%BC%E3%83%88",
+     "note": "南大井6-26-1。アトリウム工区は清水建設ほかの共同企業体。出典の略称を正式名に直した"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社山下設計",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E3%83%99%E3%83%AB%E3%83%9D%E3%83%BC%E3%83%88",
+     "note": "南大井6-26-1。アトリウム工区は清水建設ほかの共同企業体。出典の略称を正式名に直した"
+    }
+   ]
+  },
+  "way/32079211": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "福岡三越",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設株式会社",
+     "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E4%B8%89%E8%B6%8A",
+     "note": "天神2丁目1番1号・建物名はソラリアターミナルビル"
+    },
+    {
+     "role": "designer",
+     "company": "株式会社日建設計",
+     "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E4%B8%89%E8%B6%8A",
+     "note": "天神2丁目1番1号・建物名はソラリアターミナルビル"
+    }
+   ]
+  },
+  "way/119563864": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "聖路加レジデンス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=1228",
+     "note": "中央区明石町8-2・地上38階・1994年5月竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=1228",
+     "note": "中央区明石町8-2・地上38階・1994年5月竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyscraperclub.com/?p=1228",
+     "note": "中央区明石町8-2・地上38階・1994年5月竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=1228",
+     "note": "中央区明石町8-2・地上38階・1994年5月竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://skyscraperclub.com/?p=1228",
+     "note": "中央区明石町8-2・地上38階・1994年5月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://skyscraperclub.com/?p=1228",
+     "note": "中央区明石町8-2・地上38階・1994年5月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "日本生命保険",
+     "source_url": "https://skyscraperclub.com/?p=1228",
+     "note": "中央区明石町8-2・地上38階・1994年5月竣工。出典は日本生命保険相互会社"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://skyscraperclub.com/?p=1228",
+     "note": "中央区明石町8-2・地上38階・1994年5月竣工"
+    }
+   ]
+  },
+  "way/232718661": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "ワテラスアネックス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=6114",
+     "note": "千代田区神田淡路町2-105・地上15階・2013年2月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "佐藤総合計画",
+     "source_url": "https://skyscraperclub.com/?p=6114",
+     "note": "千代田区神田淡路町2-105・地上15階・2013年2月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "淡路町二丁目西部地区市街地再開発組合",
+     "source_url": "https://skyscraperclub.com/?p=6114",
+     "note": "千代田区神田淡路町2-105・地上15階・2013年2月竣工"
+    }
+   ]
+  },
+  "way/394842673": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "中目黒アトラスタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/tokyo/deta/990.html",
+     "note": "目黒区上目黒1-26-1・45階・2009年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://bb-building.net/tokyo/deta/990.html",
+     "note": "目黒区上目黒1-26-1・45階・2009年竣工"
+    },
+    {
+     "role": "designer",
+     "company": "日本設計",
+     "source_url": "https://bb-building.net/tokyo/deta/990.html",
+     "note": "目黒区上目黒1-26-1・45階・2009年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "上目黒一丁目地区市街地再開発組合",
+     "source_url": "https://bb-building.net/tokyo/deta/990.html",
+     "note": "目黒区上目黒1-26-1・45階・2009年竣工"
+    }
+   ]
+  },
+  "way/147837547": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "Akasaka Intercity",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/tokyo/deta/651.html",
+     "note": "港区赤坂1-11-44・29階・2005年竣工"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/tokyo/deta/651.html",
+     "note": "港区赤坂1-11-44・29階・2005年竣工"
+    },
+    {
+     "role": "designer",
+     "company": "日本設計",
+     "source_url": "https://bb-building.net/tokyo/deta/651.html",
+     "note": "港区赤坂1-11-44・29階・2005年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "興和不動産",
+     "source_url": "https://bb-building.net/tokyo/deta/651.html",
+     "note": "港区赤坂1-11-44・29階・2005年竣工。当時の社名（現・日鉄興和不動産）"
+    }
+   ]
+  },
+  "way/159135060": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "The Tower Grandia",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "青木建設",
+     "source_url": "https://skyscraperclub.com/?p=3524",
+     "note": "豊島区西池袋5-5-21・地上38階・2004年竣工。施工は出典の「青木・三平建設共同企業体」。現・青木あすなろ建設"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三平建設",
+     "source_url": "https://skyscraperclub.com/?p=3524",
+     "note": "豊島区西池袋5-5-21・地上38階・2004年竣工。施工は出典の「青木・三平建設共同企業体」"
+    },
+    {
+     "role": "designer",
+     "company": "日建ハウジングシステム",
+     "source_url": "https://skyscraperclub.com/?p=3524",
+     "note": "豊島区西池袋5-5-21・地上38階・2004年竣工。施工は出典の「青木・三平建設共同企業体」"
+    },
+    {
+     "role": "developer",
+     "company": "ダイア建設",
+     "source_url": "https://skyscraperclub.com/?p=3524",
+     "note": "豊島区西池袋5-5-21・地上38階・2004年竣工。施工は出典の「青木・三平建設共同企業体」"
+    },
+    {
+     "role": "developer",
+     "company": "キクエイビル",
+     "source_url": "https://skyscraperclub.com/?p=3524",
+     "note": "豊島区西池袋5-5-21・地上38階・2004年竣工。施工は出典の「青木・三平建設共同企業体」"
+    }
+   ]
+  },
+  "relation/12075647": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "浜離宮ザタワ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/construction/201733.html",
+     "note": "浜松町一丁目地区再開発の住宅棟。港区浜松町1丁目・地上37階・最高139.90m・2019年2月竣工。正式名はパークコート浜離宮 ザ タワー"
+    },
+    {
+     "role": "designer",
+     "company": "アール・アイ・エー",
+     "source_url": "https://skyskysky.net/construction/201733.html",
+     "note": "浜松町一丁目地区再開発の住宅棟。港区浜松町1丁目・地上37階・最高139.90m・2019年2月竣工。正式名はパークコート浜離宮 ザ タワー"
+    },
+    {
+     "role": "developer",
+     "company": "浜松町一丁目地区市街地再開発組合",
+     "source_url": "https://skyskysky.net/construction/201733.html",
+     "note": "浜松町一丁目地区再開発の住宅棟。港区浜松町1丁目・地上37階・最高139.90m・2019年2月竣工。正式名はパークコート浜離宮 ザ タワー"
+    }
+   ]
+  },
+  "way/1427091484": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "キャナルワーフタワーズ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://skyscraperclub.com/?p=2467",
+     "note": "江東区豊洲1-3-5・地上36階・2000年11月竣工（イーストタワーのページ）"
+    },
+    {
+     "role": "designer",
+     "company": "戸田建設",
+     "source_url": "https://skyscraperclub.com/?p=2467",
+     "note": "江東区豊洲1-3-5・地上36階・2000年11月竣工（イーストタワーのページ）"
+    },
+    {
+     "role": "designer",
+     "company": "東急設計コンサルタント",
+     "source_url": "https://skyscraperclub.com/?p=2467",
+     "note": "江東区豊洲1-3-5・地上36階・2000年11月竣工（イーストタワーのページ）。基本設計・監修"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://skyscraperclub.com/?p=2467",
+     "note": "江東区豊洲1-3-5・地上36階・2000年11月竣工（イーストタワーのページ）"
+    },
+    {
+     "role": "developer",
+     "company": "新日本製鐵",
+     "source_url": "https://skyscraperclub.com/?p=2467",
+     "note": "江東区豊洲1-3-5・地上36階・2000年11月竣工（イーストタワーのページ）。出典は新日本製鐵 都市開発事業部"
+    }
+   ]
+  },
+  "way/462773959": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "サンシティ銀座east",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=4427",
+     "note": "中央区月島3-27-15・119.00m・2006年8月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "日建ハウジングシステム",
+     "source_url": "https://skyscraperclub.com/?p=4427",
+     "note": "中央区月島3-27-15・119.00m・2006年8月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "石井鐵工所",
+     "source_url": "https://skyscraperclub.com/?p=4427",
+     "note": "中央区月島3-27-15・119.00m・2006年8月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "ハーフ・センチュリー・モア",
+     "source_url": "https://skyscraperclub.com/?p=4427",
+     "note": "中央区月島3-27-15・119.00m・2006年8月竣工"
+    }
+   ]
+  },
+  "way/183582480": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "パークタワー池袋イーストプレイス",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://skyscraperclub.com/?p=5657",
+     "note": "豊島区東池袋3-23-22・地上31階・107.54m・2008年竣工"
+    },
+    {
+     "role": "designer",
+     "company": "東急建設",
+     "source_url": "https://skyscraperclub.com/?p=5657",
+     "note": "豊島区東池袋3-23-22・地上31階・107.54m・2008年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://skyscraperclub.com/?p=5657",
+     "note": "豊島区東池袋3-23-22・地上31階・107.54m・2008年竣工"
+    }
+   ]
+  },
+  "way/655412884": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "ザ・パークハウス三軒茶屋タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=16435",
+     "note": "世田谷区上馬1-15-18・地上30階・2012年3月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所設計",
+     "source_url": "https://skyscraperclub.com/?p=16435",
+     "note": "世田谷区上馬1-15-18・地上30階・2012年3月竣工"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=16435",
+     "note": "世田谷区上馬1-15-18・地上30階・2012年3月竣工"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://skyscraperclub.com/?p=16435",
+     "note": "世田谷区上馬1-15-18・地上30階・2012年3月竣工"
+    }
+   ]
+  },
+  "relation/2162005": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "ライオンズタワー大島",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://www.daikyo-anabuki.co.jp/bunjyo/lt-ojima/outline/",
+     "note": "売主側グループの物件概要。江東区大島8-28-5・地上30階"
+    },
+    {
+     "role": "designer",
+     "company": "西松建設",
+     "source_url": "https://www.daikyo-anabuki.co.jp/bunjyo/lt-ojima/outline/",
+     "note": "売主側グループの物件概要。江東区大島8-28-5・地上30階"
+    }
+   ]
+  },
+  "way/450425441": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "日本IBM箱崎事業所",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://bb-building.net/tokyo/deta/115.html",
+     "note": "三井倉庫箱崎ビル（日本IBM本社）。中央区日本橋箱崎町19-21・地上25階・1989年竣工"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://bb-building.net/tokyo/deta/115.html",
+     "note": "三井倉庫箱崎ビル（日本IBM本社）。中央区日本橋箱崎町19-21・地上25階・1989年竣工"
+    },
+    {
+     "role": "developer",
+     "company": "三井倉庫オフィスビルディング",
+     "source_url": "https://bb-building.net/tokyo/deta/115.html",
+     "note": "三井倉庫箱崎ビル（日本IBM本社）。中央区日本橋箱崎町19-21・地上25階・1989年竣工"
     }
    ]
   }

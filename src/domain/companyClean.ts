@@ -37,7 +37,7 @@ export interface CleanResult {
 
 const COMPANY_TAIL = /(?:建設|工務店|組|不動産|地所|電鉄|鉄道|銀行|商事|電機|重工|製作所|設計|事務所|土木|工業|開発|住宅|ホーム|ハウス)$/;
 const GENERIC_TAIL = /^(?:設計|施工|設計施工|建築|建築設計|土木|工事|建設工事|共同体|設計共同体|など|ほか|他|等)$/;
-const DEPT_TAIL = /^[\s　]*(?:[^\s　]{0,8}?)(?:第?[一二三四五六七八九十0-9０-９]+)?(?:事業部|事業本部|事業所|営業本部|営業部|営業所|本部|支店|支社|本社|出張所|設計部|技術部|工事部|建築部|開発部|統括部|統括|担当|部門|課)$/;
+const DEPT_TAIL = /^[\s　]*(?:[^\s　]{0,8}?)(?:第?[一二三四五六七八九十0-9０-９]+)?(?:事業部|事業本部|事業所|営業本部|営業部|営業所|本部|支店|支社|本社|(?:東京|大阪|名古屋|九州|関西|東北|北海道|横浜|広島)本店|出張所|設計部|技術部|工事部|建築部|開発部|統括部|統括|担当|部門|課)$/;
 
 const strip = (s: string) => s.normalize("NFKC").replace(/株式会社|有限会社|\(株\)|\(有\)/g, "").replace(/\s+/g, "").trim();
 
@@ -47,7 +47,7 @@ export function buildKnown(names: Iterable<string>): Set<string> {
   for (const n of names) {
     const s = strip(n);
     if (s.length < 3 || isJvName(n)) continue;
-    if (/[・、／/（）()]|など$|ほか$|等$|部$|課$|支店$|営業所$/.test(s) && !/^[^（）()]+（[^（）()]+）$/.test(s)) continue;
+    if (/[・、／/（）()]|など$|ほか$|等$|部$|課$|支店$|営業所$|(?:東京|大阪|名古屋|九州|関西|東北|北海道|横浜|広島)本店$/.test(s) && !/^[^（）()]+（[^（）()]+）$/.test(s)) continue;
     if (/\d{1,}[-−ー]\d|丁目|番地|〒/.test(s)) continue;
     known.add(s);
   }
@@ -135,7 +135,7 @@ export function cleanCompany(name: string, known: ReadonlySet<string>, solid?: R
     const p = s.slice(0, j);
     if (!known.has(p)) continue;
     const r = s.slice(j);
-    if (!COMPANY_TAIL.test(p)) continue;
+    if (!COMPANY_TAIL.test(p) && !(p === "フジタ" && DEPT_TAIL.test(s.slice(j)))) continue;
     if (GENERIC_TAIL.test(r) && (/^(?:設計|施工|設計施工|建築|建築設計|土木|工事|建設工事)$/.test(r) ? /(?:建設|組|工務店)$/.test(p) : true)) return { kind: "generic", names: [p] };
     if (DEPT_TAIL.test(r)) return { kind: "dept", names: [p] };
     if (r.length >= 4 && known.has(r) && /[一-龥]/.test(r) && COMPANY_TAIL.test(r)) return { kind: "concat", names: [p, r] };
@@ -198,6 +198,9 @@ export function stripLabels(name: string): string[] | null {
   const s = name.normalize("NFKC").trim();
   if (/^https?:|^(?:File|ファイル):|^(?:[A-Z][a-z]-?)*\s*\d{1,2}:\d{2}-/.test(s) || new RegExp(`^(?:所有権|${LABEL}):$`).test(s)) return [];
   if (/^:\S/.test(s)) return [s.slice(1).trim()];
+  // 投資法人の開示の表で、となりの欄がくっついたもの（「竹中工務店九州支店稼働率100.0%」「○○敷金・保証金-」）
+  const cut = s.replace(/(?:稼働率\s*[\d.]+\s*%|敷金・保証金.*|<!--.*)$/, "").trim();
+  if (cut && cut !== s) return [cut];
   if (!LABEL_HEAD.test(s) || /\n/.test(s)) return null;
   return [...new Set(s.split(LABEL_ANY).map((p) => p.trim()).filter(Boolean))];
 }

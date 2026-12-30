@@ -48,4 +48,12 @@ describe("資料の見出しを外す", () => {
     for (const n of ["管理：", "http://www.wikidata.org/.well-known/genid/aa", "File:Flag of Maebashi", "10:00-19:00"]) expect(stripLabels(n)).toEqual([]);
     for (const n of ["鹿島建設", "弁天町駅前開発土地信託事業(代表受託者:大和銀行)"]) expect(stripLabels(n)).toBeNull();
   });
+  it("となりの欄がくっついた社名と、支店・東京本店つきの社名を直す", () => {
+    expect(stripLabels("竹中工務店九州支店稼働率100.0%")).toEqual(["竹中工務店九州支店"]);
+    expect(stripLabels("野村不動産コマース敷金・保証金-")).toEqual(["野村不動産コマース"]);
+    const known = buildKnown(["鴻池組", "フジタ", "橋本店"]);
+    expect(cleanCompany("鴻池組大阪本店", known).names).toEqual(["鴻池組"]);
+    expect(cleanCompany("フジタ広島支店", known).names).toEqual(["フジタ"]);
+    expect(cleanCompany("橋本店", known).names).toEqual(["橋本店"]);
+  });
 });

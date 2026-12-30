@@ -545,7 +545,7 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
   let fixed = 0, dropped = 0;
   for (const h of Object.values(hints)) {
     const items = h.items as { key: string; role: string; company: string; company_wikidata: string; flags: string[]; reference_urls: string[] }[];
-    if (!items.some((i) => /[:：]/.test(i.company))) continue;
+    if (!items.some((i) => /[:：]|稼働率|敷金|<!--/.test(i.company))) continue;
     const out: typeof items = [];
     for (const it of items) {
       const names = it.flags.includes("利用者の指摘で修正") ? null : stripLabels(it.company);
