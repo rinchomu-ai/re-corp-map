@@ -1,0 +1,20 @@
+{
+ "note": "会社の食い違い31件の確認で、誤りと確かめた今の関係。形は data/curated/relation-exclusions.json と同じ（未反映）",
+ "exclusions": [
+  {"cid":"way/1410850113","role":"general_contractor","company":"飛鳥建設","url":"t23m-navi.jp","reason":"「飛島建設」の誤字。施工者は飛島建設。https://www.tobishima.co.jp/result/detail/20200408000056.html","checked_at":"2026-12-30"},
+  {"cid":"way/666881926","role":"general_contractor","company":"矢作建設","url":"t23m-navi.jp","reason":"正しい社名は「矢作建設工業」（同じ会社）。https://www.yahagi.co.jp/works/architecture/mansion/post_2.html","checked_at":"2026-12-30"},
+  {"cid":"way/1062473090","role":"general_contractor","company":"西松","url":"bb-building.net","reason":"「西松・佐藤・村越建設工事共同企業体」を区切ったときの切れ端。正しい社名は西松建設。https://www.nishimatsu.co.jp/ourworks/facility/office/post_472.html","checked_at":"2026-12-30"},
+  {"cid":"way/610066039","role":"general_contractor","company":"大末建設","url":"daisue.co.jp","reason":"別の会社の工場（王将フードサービス東松山工場）の実績。この建物は日世の工場で、設計施工は竹中工務店。https://www.takenaka.co.jp/majorworks/25401932015.html","checked_at":"2026-12-30"},
+  {"cid":"way/610066039","role":"developer","company":"王将フードサービス","url":"daisue.co.jp","reason":"別の工場（王将フードサービス東松山工場）の発注者。この建物は日世の工場。https://www.takenaka.co.jp/majorworks/25401932015.html","checked_at":"2026-12-30"},
+  {"cid":"way/1051853404","role":"general_contractor","company":"大林組","url":"obayashi.co.jp/works/detail/1585","reason":"大林組の久御山物流センターは久世郡久御山町佐古外屋敷・地上4階で、この建物（京都市伏見区羽束師菱川町・3階）とは別。https://www.pref.kyoto.jp/tikyu/building/documents/1317605332499.pdf","checked_at":"2026-12-30"},
+  {"cid":"way/1051853404","role":"developer","company":"大林組","url":"obayashi.co.jp/works/detail/1585","reason":"大林組の久御山物流センターは久世郡久御山町佐古外屋敷・地上4階で、この建物（京都市伏見区羽束師菱川町・3階）とは別。https://www.pref.kyoto.jp/tikyu/building/documents/1317605332499.pdf","checked_at":"2026-12-30"},
+  {"cid":"way/161450829","role":"general_contractor","company":"大鉄工業","url":"daitetsu.co.jp","reason":"別の施設（JR大阪駅のうめきた地下駅・2023年・地上1階地下2階）の実績。このビルは1983年竣工の大阪ターミナルビル。https://www.daitetsu.co.jp/produce/ed838f99e2999813c03e009b8322404e12a67896/ と https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=340","checked_at":"2026-12-30"},
+  {"cid":"way/173266876","role":"general_contractor","company":"鉄建建設","url":"tekken.co.jp","reason":"別の建物（大阪・関西万博の会場内のスイスパビリオン・2025年）の実績。https://www.tekken.co.jp/works/001241.html と https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=388","checked_at":"2026-12-30"},
+  {"cid":"way/173266876","role":"developer","company":"NussliSwitzerlandLtd.Japan","url":"tekken.co.jp","reason":"別の建物（大阪・関西万博の会場内のスイスパビリオン・2025年）の実績。https://www.tekken.co.jp/works/001241.html と https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=388","checked_at":"2026-12-30"},
+  {"cid":"way/958343155","role":"general_contractor","company":"GOOD PLACE","url":"goodplace.co.jp","reason":"入居会社（コスモスイニシア西日本支社・約136坪）のオフィス内装。建物の施工は竹中工務店。https://www.goodplace.co.jp/works/works190/ と https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=405","checked_at":"2026-12-30"},
+  {"cid":"way/127094824","role":"developer","company":"大和ハウス工業","source":"brand","reason":"愛称「大和ハウス プレミストドーム」は2024年8月からの命名権。建築主は札幌市。https://kyodonewsprwire.jp/release/202407193849 と https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=684","checked_at":"2026-12-30"},
+  {"cid":"way/241552421","role":"general_contractor","company":"大林組","url":"bb-building.net/tatemono/osaka/1378","reason":"旧・阪和ビル（伏見町4丁目3-9・1968年）の情報。この建物は高麗橋四丁目にあり、阪和ビルの住所は今のHK淀屋橋ガーデンアベニュー。https://bb-building.net/tatemono/osaka/1378.html と https://hrmos.co/pages/hanwa/jobs/10000105","checked_at":"2026-12-30"},
+  {"cid":"way/241552421","role":"designer","company":"日建設計","url":"bb-building.net/tatemono/osaka/1378","reason":"旧・阪和ビル（伏見町4丁目3-9・1968年）の情報。この建物は高麗橋四丁目にあり、阪和ビルの住所は今のHK淀屋橋ガーデンアベニュー。https://bb-building.net/tatemono/osaka/1378.html と https://hrmos.co/pages/hanwa/jobs/10000105","checked_at":"2026-12-30"},
+  {"cid":"way/241552421","role":"developer","company":"阪和興業","url":"bb-building.net/tatemono/osaka/1378","reason":"旧・阪和ビル（伏見町4丁目3-9・1968年）の情報。この建物は高麗橋四丁目にあり、阪和ビルの住所は今のHK淀屋橋ガーデンアベニュー。https://bb-building.net/tatemono/osaka/1378.html と https://hrmos.co/pages/hanwa/jobs/10000105","checked_at":"2026-12-30"}
+ ]
+}

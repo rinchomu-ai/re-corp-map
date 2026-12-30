@@ -146721,7 +146721,7 @@
    ]
   },
   "way/228788641": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "JAあいちビル",
    "relations": [
@@ -146736,6 +146736,12 @@
      "company": "JAあいち経済連設計事務所",
      "source_url": "https://www.shimz.co.jp/works/jp_off_201110_jaaichi.html",
      "note": "設計／JAあいちビル／竣工2011年／新築（ページに工事種別の明記なし）／設計:JAあいち経済連設計事務所／規模:RC造（一部S造） B1-14F-PH2"
+    },
+    {
+     "role": "designer",
+     "company": "山下設計",
+     "source_url": "https://www.yamashitasekkei.co.jp/project/ja%e3%81%82%e3%81%84%e3%81%a1%e3%83%93%e3%83%ab/",
+     "note": "公式の実績（2011年10月・14階地下1階・19,918㎡）。清水建設のページの延床面積とも一致。清水建設は設計をJAあいち経済連設計事務所と記載"
     }
    ]
   },
@@ -154979,6 +154985,18 @@
      "company": "大丸松坂屋百貨店",
      "source_url": "https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=988",
      "note": "建築主 株式会社 大丸松坂屋百貨店。BCS賞（2021年）の作品ページに「大丸心斎橋店本館」として掲載（大阪府大阪市中央区心斎橋筋1-7-1、地上11階、地下3階、塔屋1階 、竣工2019年9月20日）。照合:名前・資料の位置が一致"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=988",
+     "note": "BCS賞（2021年）の大丸心斎橋店本館（2019年・地上11階地下3階）の設計者。ヴォーリズは建替え前の旧本館の設計者"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=988",
+     "note": "BCS賞（2021年）の大丸心斎橋店本館（2019年・地上11階地下3階）の設計者。ヴォーリズは建替え前の旧本館の設計者"
     }
    ],
    "completed_year": 1911
@@ -161029,7 +161047,7 @@
    ]
   },
   "way/610066039": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "日世株式会社 東松山工場",
    "relations": [
@@ -161050,6 +161068,12 @@
      "company": "王将フードサービス",
      "source_url": "https://www.daisue.co.jp/works/factory/%e7%8e%8b%e5%b0%86%e3%83%95%e3%83%bc%e3%83%89%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e6%9d%b1%e6%9d%be%e5%b1%b1%e5%b7%a5%e5%a0%b4.html",
      "note": "未確認・名前の一部一致／建築主（発注者）／王将フードサービス東松山工場／竣工2016年1月／新築（ページに工事種別の明記なし）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/25401932015.html",
+     "note": "設計施工（日世東松山工場・2015年・S造3階・24,859㎡）"
     }
    ]
   },
@@ -270986,6 +271010,12 @@
      "company": "大阪市都市整備局",
      "source_url": "https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=388",
      "note": "設計 大阪市都市整備局 株式会社日建設計。BCS賞（1987年）の作品ページに「大阪市庁舎」として掲載（大阪府大阪市北区中之島1-3-20、地下4階 地上8階 塔屋3階、竣工1985年12月）。照合:名前・資料の位置が一致"
+    },
+    {
+     "role": "developer",
+     "company": "大阪市",
+     "source_url": "https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=388",
+     "note": "BCS賞（1987年）の大阪市庁舎。中之島1-3-20・地上8階地下4階"
     }
    ],
    "memo": "[ゼネコン実績・竣工年が合わず未確定] 錢高組の実績「大阪市庁舎」（https://www.zenitaka.co.jp/works/achievements/01-44.html）は1985年竣工だが、この建物の竣工は2025年。改修などの可能性。 [ゼネコン実績・竣工年が合わず未確定] 錢高組の実績「(旧)大阪市庁舎」（https://www.zenitaka.co.jp/works/achievements/01-43.html）は1921年竣工だが、この建物の竣工は2025年。改修などの可能性。",
@@ -304959,7 +304989,7 @@
    ]
   },
   "way/257902037": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "新潟市民芸術文化会館",
    "relations": [
@@ -304980,6 +305010,12 @@
      "company": "本間組",
      "source_url": "https://www.honmagumi.co.jp/works/624/",
      "note": "りゅーとぴあ 新潟市民芸術文化会館／竣工1998年 9月／新築（ページに工事種別の明記なし）／規模:鉄骨鉄筋コンクリート造 地下1階 地上6階 ＰＨ1階"
+    },
+    {
+     "role": "general_contractor",
+     "company": "加賀田組",
+     "source_url": "https://www.kagata.co.jp/works/detail/id/73",
+     "note": "公式の実績（1998年5月・SRC造6階地下1階・25,100㎡・発注者 新潟市）。鹿島建設・本間組も公式に掲載"
     }
    ]
   },
@@ -309670,6 +309706,12 @@
      "company": "日建設計",
      "source_url": "https://www.nikken.jp/ja/projects/healthcare/osaka_heavy_ion_therapy_center.html",
      "note": "日建設計の公式の作品ページに「大阪重粒子線センター」として掲載（日本、大阪府、最高高さ22m、竣工2017年）。照合:名前・市区が一致、地図の高さ22.6mと合う"
+    },
+    {
+     "role": "developer",
+     "company": "グリーンホスピタルサプライ",
+     "source_url": "https://www.nikken.jp/ja/projects/healthcare/osaka_heavy_ion_therapy_center.html",
+     "note": "日建設計の公式ページの建築主は同社と大阪重粒子線施設管理の2社"
     }
    ],
    "completed_year": 2017
@@ -311626,7 +311668,7 @@
    ]
   },
   "relation/18047883": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "大屋根リング",
    "relations": [
@@ -311659,6 +311701,36 @@
      "company": "安井建築設計事務所",
      "source_url": "https://www.obayashi.co.jp/works/detail/work_2917.html",
      "note": "設計／大屋根リング／竣工2025／新築（ページに工事種別の明記なし）／JV（構成社はページに記載なし）／設計:会場デザインプロデューサー：藤本壮介、設計監理：大林組、大鉄工業、TSUCHIYA、安井建築設計事務所（※大屋根リング北東工区の実施設計・工事監理：大林組）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_edu_202502_grandring.html",
+     "note": "南東工区（全周の約3分の1）。工期2023年4月〜2025年2月"
+    },
+    {
+     "role": "general_contractor",
+     "company": "村本建設",
+     "source_url": "https://www.muramoto.co.jp/works/2025-12-05-2",
+     "note": "南東工区。「他社との共同施工」と記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/41300262025.html",
+     "note": "西工区。施工は竹中工務店・南海辰村建設・竹中土木共同企業体と記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "南海辰村建設",
+     "source_url": "https://www.takenaka.co.jp/majorworks/41300262025.html",
+     "note": "西工区。施工は竹中工務店・南海辰村建設・竹中土木共同企業体と記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中土木",
+     "source_url": "https://www.takenaka.co.jp/majorworks/41300262025.html",
+     "note": "西工区。施工は竹中工務店・南海辰村建設・竹中土木共同企業体と記載"
     }
    ]
   },
@@ -325356,7 +325428,7 @@
    ]
   },
   "way/1416451322": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "ザ・プレミア新潟駅万代",
    "relations": [
@@ -325371,6 +325443,12 @@
      "company": "アパホーム",
      "source_url": "https://www.uekigumi.co.jp/works/4125/",
      "note": "建築主（発注者）／ザ・プレミア新潟駅万代／新築（ページに工事種別の明記なし）／規模:施設用途"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.kumagaigumi.co.jp/works/002467.html",
+     "note": "公式の施工実績（2022年・RC造19階地下1階・208戸・発注者アパホーム）。植木組も公式に掲載。分担はどちらのページにも書かれていない"
     }
    ]
   },
@@ -339312,6 +339390,36 @@
      "company": "日本国有鉄道",
      "source_url": "https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=340",
      "note": "建築主 大阪ターミナルビル株式会社 日本国有鉄道。BCS賞（1984年）の作品ページに「大阪ターミナルビル」として掲載（大阪府大阪市北区梅田3-1-1、地下4階 地上27階 塔屋3階、竣工1983年3月）。照合:大阪ターミナルビル＝現・サウスゲートビルディング"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=340",
+     "note": "BCS賞（1984年）の大阪ターミナルビル＝現サウスゲートビルディング。梅田3-1-1・地上27階地下4階。施工は5社連名"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=340",
+     "note": "BCS賞（1984年）の大阪ターミナルビル＝現サウスゲートビルディング。梅田3-1-1・地上27階地下4階。施工は5社連名"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=340",
+     "note": "BCS賞（1984年）の大阪ターミナルビル＝現サウスゲートビルディング。梅田3-1-1・地上27階地下4階。施工は5社連名"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=340",
+     "note": "BCS賞（1984年）の大阪ターミナルビル＝現サウスゲートビルディング。梅田3-1-1・地上27階地下4階。施工は5社連名"
+    },
+    {
+     "role": "general_contractor",
+     "company": "間組",
+     "source_url": "https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=340",
+     "note": "BCS賞（1984年）の大阪ターミナルビル＝現サウスゲートビルディング。梅田3-1-1・地上27階地下4階。施工は5社連名"
     }
    ],
    "completed_year": 1983
@@ -345138,7 +345246,7 @@
    ]
   },
   "way/624392431": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "立川綜合病院",
    "relations": [
@@ -345153,6 +345261,12 @@
      "company": "医療法人立川メディカルセンター",
      "source_url": "https://www.fkd.co.jp/works/14568/",
      "note": "未確認・施設名の地点の位置の建物／建築主（発注者）／立川綜合病院／竣工2016年／新築（ページに工事種別の明記なし）／設計:竹中工務店／Yahoo!の地域検索で「立川メディカルセンター立川綜合病院」（新潟県長岡市旭岡1丁目24）と一致し、その位置の建物"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/25402742016.html",
+     "note": "施工は竹中・福田・中越・渡長建設共同企業体（2016年・S造6階・37,796㎡）。福田組はその構成会社"
     }
    ]
   },
@@ -346876,6 +346990,12 @@
      "company": "竹中不動産",
      "source_url": "https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=405",
      "note": "建築主 株式会社竹中不動産。BCS賞（1988年）の作品ページに「梅田センタービル」として掲載（大阪府大阪市北区中崎西2-4-12、地下2階 地上32階 塔屋1階、竣工1987年3月）。照合:名前・資料の位置が一致"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=405",
+     "note": "BCS賞（1988年）の梅田センタービル。中崎西2-4-12・地上32階地下2階"
     }
    ],
    "completed_year": 1987
@@ -356363,7 +356483,7 @@
    "memo": "[ゼネコン実績・耐震工事] 阿部建設（北海道）が耐震工事を担当（花園小学校校舎耐震補強ほか改修工事、https://abeken.jp/works/%e8%8a%b1%e5%9c%92%e5%b0%8f%e5%ad%a6%e6%a0%a1%e6%a0%a1%e8%88%8e%e8%80%90%e9%9c%87%e8%a3%9c%e5%bc%b7%e3%81%bb%e3%81%8b%e6%94%b9%e4%bf%ae%e5%b7%a5%e4%ba%8b/）。新築の施工会社ではない。 [ゼネコン実績・耐震工事] 阿部建設（北海道）が耐震工事を担当（花園小学校校舎耐震補強ほか改修工事（改修後）、https://abeken.jp/works/%e8%8a%b1%e5%9c%92%e5%b0%8f%e5%ad%a6%e6%a0%a1%e6%a0%a1%e8%88%8e%e8%80%90%e9%9c%87%e8%a3%9c%e5%bc%b7%e3%81%bb%e3%81%8b%e6%94%b9%e4%bf%ae%e5%b7%a5%e4%ba%8b%ef%bc%88%e6%94%b9%e4%bf%ae%e5%be%8c%ef%bc%89/）。新築の施工会社ではない。 [ゼネコン実績・耐震工事] 阿部建設（北海道）が耐震工事を担当（花園小学校校舎耐震補強ほか改修工事（改修前）、https://abeken.jp/works/%e8%8a%b1%e5%9c%92%e5%b0%8f%e5%ad%a6%e6%a0%a1%e6%a0%a1%e8%88%8e%e8%80%90%e9%9c%87%e8%a3%9c%e5%bc%b7%e3%81%bb%e3%81%8b%e6%94%b9%e4%bf%ae%e5%b7%a5%e4%ba%8b%ef%bc%88%e6%94%b9%e4%bf%ae%e5%89%8d%ef%bc%89/）。新築の施工会社ではない。 [ゼネコン実績・増築工事] 阿部建設（北海道）が増築工事を担当（花園小学校屋内運動場増築及び耐震補強ほか改修工事、https://abeken.jp/works/%e8%8a%b1%e5%9c%92%e5%b0%8f%e5%ad%a6%e6%a0%a1%e5%b1%8b%e5%86%85%e9%81%8b%e5%8b%95%e5%a0%b4%e5%a2%97%e7%af%89%e5%8f%8a%e3%81%b3%e8%80%90%e9%9c%87%e8%a3%9c%e5%bc%b7%e3%81%bb%e3%81%8b%e6%94%b9%e4%bf%ae/）。新築の施工会社ではない。 [ゼネコン実績・増築工事] 阿部建設（北海道）が増築工事を担当（花園小学校屋内運動場増築及び耐震補強ほか改修工事(改修後）、https://abeken.jp/works/%e8%8a%b1%e5%9c%92%e5%b0%8f%e5%ad%a6%e6%a0%a1%e5%b1%8b%e5%86%85%e9%81%8b%e5%8b%95%e5%a0%b4%e5%a2%97%e7%af%89%e5%8f%8a%e3%81%b3%e8%80%90%e9%9c%87%e8%a3%9c%e5%bc%b7%e3%81%bb%e3%81%8b%e6%94%b9%e4%bf%ae-2/）。新築の施工会社ではない。 [ゼネコン実績・増築工事] 阿部建設（北海道）が増築工事を担当（花園小学校屋内運動場増築及び耐震補強ほか改修工事（改修前）、https://abeken.jp/works/%e8%8a%b1%e5%9c%92%e5%b0%8f%e5%ad%a6%e6%a0%a1%e5%b1%8b%e5%86%85%e9%81%8b%e5%8b%95%e5%a0%b4%e5%a2%97%e7%af%89%e5%8f%8a%e3%81%b3%e8%80%90%e9%9c%87%e8%a3%9c%e5%bc%b7%e3%81%bb%e3%81%8b%e6%94%b9%e4%bf%ae-3/）。新築の施工会社ではない。"
   },
   "way/561981235": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "AMS海宝楼",
    "relations": [
@@ -356372,6 +356492,12 @@
      "company": "阿部建設（北海道）",
      "source_url": "https://abeken.jp/works/ams%e6%b5%b7%e5%ae%9d%e6%a5%bc%e6%96%b0%e7%af%89%e5%b7%a5%e4%ba%8b/",
      "note": "未確認・所在地の近くの建物（名前は不一致）／AMS海宝楼新築工事／竣工2013年01月25日／新築工事／JV（構成社はページに記載なし）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://www.satokogyo.co.jp/works/detail.php?id=365",
+     "note": "公式の実績（2013年1月・RC造8階地下1階・発注者アムス）。阿部建設のページは「共同企業体」・2013年1月25日・小樽市東雲町60番地1で、時期が合う"
     }
    ]
   },
@@ -368824,7 +368950,7 @@
    ]
   },
   "way/1416451320": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "アパホテル&リゾート新潟駅前大通",
    "relations": [
@@ -368839,6 +368965,12 @@
      "company": "アパホーム",
      "source_url": "https://www.uekigumi.co.jp/works/3528/",
      "note": "未確認・施設名の地点の位置の建物／建築主（発注者）／アパホテル＆リゾート〈新潟駅前大通〉／新築（ページに工事種別の明記なし）／規模:施設用途／Yahoo!の地域検索で「アパホテル&リゾート〈新潟駅前大通〉」（新潟県新潟市中央区万代5丁目1-1）と一致し、その位置の建物"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.kumagaigumi.co.jp/works/002455.html",
+     "note": "公式の施工実績（2022年・S造19階・1,001室・発注者アパホーム）。植木組も公式に掲載。分担はどちらのページにも書かれていない"
     }
    ]
   },
@@ -370834,7 +370966,7 @@
    ]
   },
   "way/347312425": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "アクアドームくまもと",
    "relations": [
@@ -370849,6 +370981,12 @@
      "company": "熊本市",
      "source_url": "https://www.rncc.co.jp/portfolio/detail/?id=8041ffc1-bb0f-4b6e-a0f4-f60397357654",
      "note": "未確認・施設名の地点の位置の建物／建築主（発注者）／熊本市総合屋内プール／竣工1998年／新築（ページに工事種別の明記なし）／設計:(株)山下設計／規模:SRC造／地下1階、地上3階／Yahoo!の地域検索で「熊本市総合屋内プール」（熊本県熊本市南区）と一致し、その位置の建物／一覧ページのみ（物件名・所在）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_166.html",
+     "note": "公式の実績（1998年3月・設計 山下設計・発注 熊本市）。「他社と共同施工」と記載。RN建設の公式データもJV"
     }
    ]
   },
@@ -561036,7 +561174,7 @@
    ]
   },
   "way/661701074": {
-   "checked_at": "2026-11-29",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "マリナージュ芦屋",
    "relations": [
@@ -561057,6 +561195,12 @@
      "company": "日本管財住宅管理",
      "source_url": "https://t23m-navi.jp/indexes/d/340906",
      "note": "未確認（位置だけで対応：住所の点を含む建物・地図の階数なし）。1999年1月築・12階（マンションナビ「マリナージュ芦屋」兵庫県芦屋市陽光町７－１）。管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "RN建設",
+     "source_url": "https://www.rncc.co.jp/portfolio/detail/?id=407ca5c8-891c-40a0-a867-7e8ea68fd6fe",
+     "note": "公式データ（1999年・SRC造12階・発注 兵庫県住宅供給公社）にJVと記載。三井のリハウスの施工会社欄は「大林組 他」"
     }
    ]
   },
@@ -597698,7 +597842,7 @@
    ]
   },
   "way/194060787": {
-   "checked_at": "2026-11-29",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "スワンズシティ中之島クロス",
    "relations": [
@@ -597713,6 +597857,12 @@
      "company": "グローバルコミュニティ",
      "source_url": "https://t23m-navi.jp/indexes/d/4215775",
      "note": "未確認（位置だけで対応：住所の点を含む建物・地図の階数なし）。2018年4月築・12階（マンションナビ「スワンズシティ中之島クロス」大阪府大阪市西区川口２丁目６－２１）。管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "多田建設",
+     "source_url": "https://www.tada-con.co.jp/results/%e3%82%b9%e3%83%af%e3%83%b3%e3%82%ba%e3%82%b7%e3%83%86%e3%82%a3%e4%b8%ad%e4%b9%8b%e5%b3%b6%e3%82%af%e3%83%ad%e3%82%b9/",
+     "note": "公式の実績（大阪市西区・2018年・RC造12階・88戸）。今の「新成トラスト」は不動産の分譲会社"
     }
    ]
   },
@@ -622315,7 +622465,7 @@
    ]
   },
   "way/666881926": {
-   "checked_at": "2026-11-29",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "マストスクエア千種神田町",
    "relations": [
@@ -622336,6 +622486,12 @@
      "company": "積水ハウスGMパートナーズ",
      "source_url": "https://t23m-navi.jp/indexes/d/4219855",
      "note": "未確認（位置だけで対応：住所の点を含む建物・地図の階数なし）。2025年12月築・13階（マンションナビ「マストスクエア千種神田町」愛知県名古屋市千種区神田町１７）。管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "矢作建設工業",
+     "source_url": "https://www.yahagi.co.jp/works/architecture/mansion/post_2.html",
+     "note": "公式の実績（千種区・13階・50戸・発注者 積水ハウス不動産・工期2024年2月〜2026年1月）。今の「矢作建設」は社名の書き落とし"
     }
    ]
   },
@@ -663103,7 +663259,7 @@
    ]
   },
   "way/1410850113": {
-   "checked_at": "2026-12-17",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "レーベン横浜汐見台ソラノテ",
    "relations": [
@@ -663130,6 +663286,12 @@
      "company": "MIRARTH HD（旧 タカラレーベン）",
      "source_url": "https://t23m-navi.jp/indexes/d/2979541",
      "note": "マンションナビの「レーベン横浜汐見台ソラノテ」（神奈川県横浜市磯子区汐見台２丁目２－２）。ブランド「レーベン」から推定。地図の建物とは住所の位置で対応・未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "飛島建設",
+     "source_url": "https://www.tobishima.co.jp/result/detail/20200408000056.html",
+     "note": "施工者。公式ページの工事場所（磯子区汐見台二丁目2-2）・地上6階・2014年・192戸・発注者タカラレーベンが合う"
     }
    ]
   },
@@ -834533,7 +834695,7 @@
    "completed_year": 1931
   },
   "way/512713298": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "ピースおおさか 大阪国際平和センター",
    "relations": [
@@ -834566,6 +834728,12 @@
      "company": "大阪市",
      "source_url": "https://bb-building.net/tatemono/osaka/1649.html",
      "note": "建築主 大阪府・大阪市。ピースおおさか（大阪国際平和センター）（1991年・地上3階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "大阪国際平和センター",
+     "source_url": "https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=501",
+     "note": "BCS賞（1993年）の建築主（当時は財団法人）。大阪府の公式ページも、府・市が設立した同法人が設置・運営と記載"
     }
    ],
    "completed_year": 1991
@@ -860906,6 +861074,12 @@
      "company": "竹中工務店",
      "source_url": "https://www.nikken.jp/ja/projects/commercial_retail/kyoto_zero_gate.html",
      "note": "日建設計の公式の作品ページに「京都ゼロゲート (京都四条高倉セントラルビル）」として掲載（京都市下京区、最高高さ約35m、竣工2017年）。照合:名前・市区が一致、地図の7階・高さ35.6m・建築年2016と合う"
+    },
+    {
+     "role": "developer",
+     "company": "パルコ",
+     "source_url": "https://www.nikken.jp/ja/projects/commercial_retail/kyoto_zero_gate.html",
+     "note": "日建設計の公式ページの建築主は「ヒューリック株式会社、株式会社パルコ」"
     }
    ],
    "completed_year": 2017
@@ -878247,7 +878421,7 @@
    "completed_year": 1968
   },
   "way/1062473090": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "三井住友海上郡山ビル",
    "relations": [
@@ -878280,6 +878454,12 @@
      "company": "三井住友海上火災保険",
      "source_url": "https://bb-building.net/city/info/3553.html",
      "note": "未確認（位置だけ（階数不明））。建築主 三井住友海上火災保険。三井住友海上郡山ビル（2009年・地上5階）bb-building.net。照合:位置だけ（階数不明）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/office/post_472.html",
+     "note": "公式の実績（2009年・RC造5階・発注者 三井住友海上火災保険・設計 NTTファシリティーズ）。bb-building.net では西松・佐藤・村越の共同企業体。公式の所在地は清水台2丁目13-23で、地図の建物（堤下町）と町名が違う点は未解決"
     }
    ],
    "completed_year": 2009
@@ -973214,6 +973394,12 @@
      "company": "アトリエブンク",
      "source_url": "https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=684",
      "note": "設計 原広司＋アトリエ・ファイ建築研究所 株式会社アトリエブンク。BCS賞（2003年）の作品ページに「札幌ドーム」として掲載（北海道札幌市豊平区羊ケ丘1、地上4階 地下2階 塔屋2階、竣工2001-5-26）。照合:名前・資料の位置が一致"
+    },
+    {
+     "role": "developer",
+     "company": "札幌市",
+     "source_url": "https://www.nikkenren.com/kenchiku/bcs/detail.html?ci=684",
+     "note": "BCS賞（2003年）の建築主。羊ケ丘1・2001年"
     }
    ],
    "completed_year": 2001
@@ -973697,6 +973883,32 @@
     }
    ],
    "completed_year": 2012
+  },
+  "way/425582911": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "アサヒビール神奈川工場",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "アルソシア建設",
+     "source_url": "https://www.arsocia.co.jp/works/2013/03254035/",
+     "note": "公式の施工実績（2001年6月・S造4階・69,377㎡・設計 日建設計）。大林組のページ（2002年3月）は「他社と共同施工」。担当範囲は書かれていない"
+    }
+   ]
+  },
+  "way/241552422": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "三交イン大阪淀屋橋",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "東畑建築事務所",
+     "source_url": "https://www.tohata.co.jp/works/index.php?mode=show&seq=3001",
+     "note": "公式の実績（2018年・S造14階地下1階・2,440㎡・発注者 HOWAホールディングス）。OpenStreetMapで「三交イン 大阪淀屋橋」のホテルとされる建物で、住所（高麗橋4-4-14）の位置とも合う。今ホテルの情報が付いている way/241552421 は隣の別の建物（OSM名「北ビル」）"
+    }
+   ]
   }
  }
 }
