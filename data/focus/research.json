@@ -95457,11 +95457,19 @@
    "memo": "位置と階数が近い物件「レクセルマンション亀有」（東京都葛飾区亀有５丁目４２－１、14階、管理会社 大京アステージ・旧分譲主 扶桑レクセル・施工 不動建設、https://t23m-navi.jp/indexes/d/5361）と対応する可能性（推定・距離27m）。名前で確認できないため未登録"
   },
   "way/726109493": {
-   "checked_at": "2026-11-15",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "コスモシティガーデンズ東京イースト",
-   "relations": [],
-   "memo": "位置と階数が近い物件「コスモシティガーデンズ東京イースト」（東京都葛飾区亀有３丁目３７－１１、15階、管理会社 大和ライフネクスト・旧分譲主 リクルートコスモス（現：コスモスイニシア）・施工 三浦工務店、https://t23m-navi.jp/indexes/d/4740）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "三浦工務店",
+     "source_url": "https://www.miura-k.co.jp/works/representative/w059/",
+     "note": "コスモシティガーデンズ東京EAST／竣工2006年／新築／地上15階／階数一致（15階・地図14階）／高さも合う（44m・15階）／所在地一致（東京都葛飾区亀有三丁目）／名前一致"
+    }
+   ],
+   "memo": "位置と階数が近い物件「コスモシティガーデンズ東京イースト」（東京都葛飾区亀有３丁目３７－１１、15階、管理会社 大和ライフネクスト・旧分譲主 リクルートコスモス（現：コスモスイニシア）・施工 三浦工務店、https://t23m-navi.jp/indexes/d/4740）と対応する可能性（推定・距離15m）。名前で確認できないため未登録",
+   "completed_year": 2006
   },
   "way/723858300": {
    "checked_at": "2026-11-25",
@@ -125353,7 +125361,7 @@
    ]
   },
   "way/148788610": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "六本木ファーストビル",
    "relations": [
@@ -125404,9 +125412,28 @@
      "company": "原子力規制委員会原子力規制庁",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00462keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「六本木ファーストビル」（東京都港区六本木一丁目9番9号）・主たる用途 事務所・区分：特定テナント等事業者（事業所＝テナント区画）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_city_199310_roppongi_eastarea.html",
+     "note": "六本木一丁目東地区開発計画(六本木ファーストビル、六本木ビュータワー)／竣工1993年／新築／地上20階／階数一致（20階・地図20階）／高さも合う（98m・20階）／所在地一致（東京都港区六本木一丁目）／事務所棟（六本木ファーストビル）"
+    },
+    {
+     "role": "designer",
+     "company": "森ビル設計研究所",
+     "source_url": "https://www.shimz.co.jp/works/jp_city_199310_roppongi_eastarea.html",
+     "note": "設計／六本木一丁目東地区開発計画(六本木ファーストビル、六本木ビュータワー)／竣工1993年／新築／地上20階／階数一致（20階・地図20階）／高さも合う（98m・20階）／所在地一致（東京都港区六本木一丁目）／事務所棟（六本木ファーストビル）"
+    },
+    {
+     "role": "designer",
+     "company": "入江三宅設計事務所",
+     "source_url": "https://www.shimz.co.jp/works/jp_city_199310_roppongi_eastarea.html",
+     "note": "設計／六本木一丁目東地区開発計画(六本木ファーストビル、六本木ビュータワー)／竣工1993年／新築／地上20階／階数一致（20階・地図20階）／高さも合う（98m・20階）／所在地一致（東京都港区六本木一丁目）／事務所棟（六本木ファーストビル）"
     }
    ],
-   "memo": "森ヒルズリート投資法人が保有していたが 2012-03-15 に譲渡（開示 https://www.mori-hills-reit.co.jp/file/20120315_2.pdf）。譲渡後の所有者は出していない。"
+   "memo": "森ヒルズリート投資法人が保有していたが 2012-03-15 に譲渡（開示 https://www.mori-hills-reit.co.jp/file/20120315_2.pdf）。譲渡後の所有者は出していない。",
+   "completed_year": 1993
   },
   "way/510666075": {
    "checked_at": "2026-11-25",
@@ -125436,7 +125463,7 @@
    "memo": "東京都 地球温暖化対策計画書（2025年度）の事業所「NTTDATA大森山王ビル」（東京都大田区山王一丁目3番5号）の所在地のすぐ近く。提出事業者：NTTデータグループ。名前で同じ建物と確かめられないため関係には入れていない。出典 https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00476keikakusyo.pdf"
   },
   "relation/5807214": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "グランドニッコー東京 台場",
    "relations": [
@@ -125451,8 +125478,21 @@
      "company": "お台場インベストメンツ特定目的会社",
      "source_url": "https://www10.kankyo.metro.tokyo.lg.jp/koukai/download/00487keikakusyo.pdf",
      "note": "東京都 地球温暖化対策計画書（2025年度）・事業所「グランドニッコー東京 台場」（東京都港区台場二丁目6番1号）・主たる用途 宿泊・区分：指定地球温暖化対策事業者（建物＝事業所全体。所有者か管理権原者かは計画書に記載なし）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.taisei.co.jp/works/01062.html",
+     "note": "ホテルグランパシフィックメリディアン／竣工1998年／新築／地上29階／高さも合う（116m・29階）／所在地一致（東京都港区台場二丁目）／現 グランドニッコー東京台場"
+    },
+    {
+     "role": "developer",
+     "company": "日本生命保険相互会社",
+     "source_url": "https://www.taisei.co.jp/works/01062.html",
+     "note": "建築主（発注者）／ホテルグランパシフィックメリディアン／竣工1998年／新築／地上29階／高さも合う（116m・29階）／所在地一致（東京都港区台場二丁目）／現 グランドニッコー東京台場"
     }
-   ]
+   ],
+   "completed_year": 1998
   },
   "way/206266663": {
    "checked_at": "2026-11-27",
@@ -158186,7 +158226,7 @@
    "memo": "日本ビルファンド投資法人が保有していたが 2016-06-01 に譲渡（開示 https://www.nbf-m.com/file/news-be44b6d5c84592d3c997f3e115f365d200161bb5.pdf）。譲渡先は開示に記載なし（非開示）のため所有者は出していない。"
   },
   "way/467699840": {
-   "checked_at": "2026-11-17",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "イーストタワー２",
    "relations": [
@@ -158195,8 +158235,21 @@
      "company": "KDX不動産投資法人",
      "source_url": "https://www.kdx-reit.com/file/term-f824723909ecd066aafcd18e5124c413e38e1ecb.pdf",
      "note": "物件名「リバーシティ21イーストタワーズII」。KDX不動産投資法人の開示「有価証券報告書（2025-10-31時点）」（2025-10-31）の所有者欄。有価証券報告書（2025-10-31時点）の保有物件一覧に記載（2025-10-31時点の所有者）。不動産か信託受益権かはこの一覧では確認していない。地図との対応付け：名前が一致・住所（東京都中央区）の位置から1275m。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.taisei.co.jp/works/01154.html",
+     "note": "リバーシティ21 北BーN棟／竣工2000年／新築／地上43階／階数一致（43階・地図43階）／高さも合う（142m・43階）／所在地一致（東京都中央区佃二丁目）／棟名は計画時の北B-N棟（イーストタワーズII）"
+    },
+    {
+     "role": "developer",
+     "company": "都市基盤整備公団",
+     "source_url": "https://www.taisei.co.jp/works/01154.html",
+     "note": "建築主（発注者）／リバーシティ21 北BーN棟／竣工2000年／新築／地上43階／階数一致（43階・地図43階）／高さも合う（142m・43階）／所在地一致（東京都中央区佃二丁目）／棟名は計画時の北B-N棟（イーストタワーズII）"
     }
-   ]
+   ],
+   "completed_year": 2000
   },
   "way/163566473": {
    "checked_at": "2026-11-17",
@@ -214215,11 +214268,19 @@
    "memo": "位置と階数が近い物件「ドムール平野」（大阪府大阪市平野区背戸口３丁目９－２４、9階、管理会社 日本住宅管理・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/449256）と対応する可能性（推定・距離20m）。名前で確認できないため未登録"
   },
   "way/1126697035": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "ネバーランド平野本町テラスタワー",
-   "relations": [],
-   "memo": "位置と階数が近い物件「ネバーランド平野本町テラスタワー」（大阪府大阪市平野区平野本町１丁目１５－３０、15階、管理会社 カシワバラ・デイズ・旧分譲主 日本エスコン・施工 不明、https://t23m-navi.jp/indexes/d/1773363）と対応する可能性（推定・距離32m）。名前で確認できないため未登録"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "多田建設",
+     "source_url": "https://www.tada-con.co.jp/results/%e3%83%8d%e3%83%90%e3%83%bc%e3%83%a9%e3%83%b3%e3%83%89%e5%b9%b3%e9%87%8e%e6%9c%ac%e7%94%ba/",
+     "note": "ネバーランド平野本町／竣工2009年／新築／地上15階／階数一致（15階・地図15階）／高さも合う（48m・15階）／所在地一致（大阪府大阪市平野区平野本町一丁目）／テラスタワー"
+    }
+   ],
+   "memo": "位置と階数が近い物件「ネバーランド平野本町テラスタワー」（大阪府大阪市平野区平野本町１丁目１５－３０、15階、管理会社 カシワバラ・デイズ・旧分譲主 日本エスコン・施工 不明、https://t23m-navi.jp/indexes/d/1773363）と対応する可能性（推定・距離32m）。名前で確認できないため未登録",
+   "completed_year": 2009
   },
   "way/1268282493": {
    "checked_at": "2026-11-21",
@@ -248645,11 +248706,31 @@
    ]
   },
   "way/1073463787": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "ゼルクタワー西尾",
-   "relations": [],
-   "memo": "位置と階数が近い物件「ゼルクタワー西尾」（愛知県西尾市桜木町３丁目３３、20階、管理会社 野村不動産パートナーズ・旧分譲主 野村不動産・施工 淺沼組、https://t23m-navi.jp/indexes/d/348420）と対応する可能性（推定・距離39m）。名前で確認できないため未登録"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://www.asanuma.co.jp/seko/12.html",
+     "note": "西尾市桜木町三丁目計画／竣工2009年／新築／地上20階／階数一致（20階・地図20階）／所在地一致（愛知県西尾市桜木町三丁目）／資料の建物名はゼルクタワー西尾"
+    },
+    {
+     "role": "developer",
+     "company": "トヨタホーム",
+     "source_url": "https://www.asanuma.co.jp/seko/12.html",
+     "note": "建築主（発注者）／西尾市桜木町三丁目計画／竣工2009年／新築／地上20階／階数一致（20階・地図20階）／所在地一致（愛知県西尾市桜木町三丁目）／資料の建物名はゼルクタワー西尾"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.asanuma.co.jp/seko/12.html",
+     "note": "建築主（発注者）／西尾市桜木町三丁目計画／竣工2009年／新築／地上20階／階数一致（20階・地図20階）／所在地一致（愛知県西尾市桜木町三丁目）／資料の建物名はゼルクタワー西尾"
+    }
+   ],
+   "memo": "位置と階数が近い物件「ゼルクタワー西尾」（愛知県西尾市桜木町３丁目３３、20階、管理会社 野村不動産パートナーズ・旧分譲主 野村不動産・施工 淺沼組、https://t23m-navi.jp/indexes/d/348420）と対応する可能性（推定・距離39m）。名前で確認できないため未登録",
+   "completed_year": 2009
   },
   "way/506730618": {
    "checked_at": "2026-11-21",
@@ -387328,11 +387409,25 @@
    "memo": "位置と階数が近い物件「ベリスタ岐阜香蘭」（岐阜県岐阜市香蘭２丁目９０、14階、管理会社 三菱地所コミュニティ・旧分譲主 藤和不動産・施工 大日本土木、https://t23m-navi.jp/indexes/d/442210）と対応する可能性（推定・距離9m）。名前で確認できないため未登録"
   },
   "way/1493331161": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "ライオンズ岐阜プレミストタワー35",
-   "relations": [],
-   "memo": "位置と階数が近い物件「ライオンズ岐阜プレミストタワー35」（岐阜県岐阜市徹明通２丁目１８、35階、管理会社 大京アステージ・旧分譲主 大京・施工 戸田建設、https://t23m-navi.jp/indexes/d/4212283）と対応する可能性（推定・距離16m）。名前で確認できないため未登録"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://www.toda.co.jp/works/yanagase-glassle35.html",
+     "note": "柳ケ瀬グラッスル35／竣工2023年／新築／地上35階／階数一致（35階・地図35階）／高さも合う（133m・35階）／所在地一致（岐阜県岐阜市徹明通二丁目）／住宅名はライオンズ岐阜プレミストタワー35"
+    },
+    {
+     "role": "developer",
+     "company": "高島屋南市街地再開発組合",
+     "source_url": "https://www.toda.co.jp/works/yanagase-glassle35.html",
+     "note": "建築主（発注者）／柳ケ瀬グラッスル35／竣工2023年／新築／地上35階／階数一致（35階・地図35階）／高さも合う（133m・35階）／所在地一致（岐阜県岐阜市徹明通二丁目）／住宅名はライオンズ岐阜プレミストタワー35"
+    }
+   ],
+   "memo": "位置と階数が近い物件「ライオンズ岐阜プレミストタワー35」（岐阜県岐阜市徹明通２丁目１８、35階、管理会社 大京アステージ・旧分譲主 大京・施工 戸田建設、https://t23m-navi.jp/indexes/d/4212283）と対応する可能性（推定・距離16m）。名前で確認できないため未登録",
+   "completed_year": 2023
   },
   "way/1050543036": {
    "checked_at": "2026-11-25",
@@ -435532,10 +435627,8 @@
    "memo": "位置と階数が近い物件「アルファステイツ表町」（岡山県岡山市北区表町３丁目１６－３８、15階、管理会社 穴吹ハウジングサービス・旧分譲主 穴吹興産・施工 大末建設、https://t23m-navi.jp/indexes/d/4213076）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
   },
   "way/1239032012": {
-   "checked_at": "2026-11-25",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-12-30",
+   "unknown": [],
    "name": "ライオンズタワー岡山千日前",
    "relations": [
     {
@@ -435543,8 +435636,15 @@
      "company": "大京アステージ",
      "source_url": "https://t23m-navi.jp/indexes/d/4219446",
      "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/52900022023.html",
+     "note": "ハレミライ千日前／竣工2023年／新築／地上20階／階数一致（20階・地図20階）／高さも合う（84m・20階）／所在地一致（岡山県岡山市北区表町三丁目）／住宅名はライオンズタワー岡山千日前（2023年2月・20階・竹中工務店ほか）"
     }
-   ]
+   ],
+   "completed_year": 2023
   },
   "way/1317045139": {
    "checked_at": "2026-11-25",
@@ -500111,7 +500211,7 @@
    ]
   },
   "way/681774189": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "宇都宮PEAKS",
    "relations": [
@@ -500132,8 +500232,21 @@
      "company": "フージャースウェルビーイングパートナーズ",
      "source_url": "https://t23m-navi.jp/indexes/d/4204256",
      "note": "管理会社（マンションナビ物件概要）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "渡辺建設",
+     "source_url": "https://www.watanabekensetsu.jp/works/99",
+     "note": "共同企業体の構成会社／施工実績／竣工2019年／新築／地上31階／階数一致（31階・地図31階）／高さも合う（109m・31階）／所在地一致（栃木県宇都宮市馬場通り三丁目）／宇都宮PEAKS。栃木県の資料で東武・渡辺・中村・増渕の共同企業体と確認"
+    },
+    {
+     "role": "developer",
+     "company": "宇都宮大手地区再開発組合",
+     "source_url": "https://www.watanabekensetsu.jp/works/99",
+     "note": "建築主（発注者）／施工実績／竣工2019年／新築／地上31階／階数一致（31階・地図31階）／高さも合う（109m・31階）／所在地一致（栃木県宇都宮市馬場通り三丁目）／宇都宮PEAKS。栃木県の資料で東武・渡辺・中村・増渕の共同企業体と確認"
     }
-   ]
+   ],
+   "completed_year": 2019
   },
   "way/964656613": {
    "checked_at": "2026-11-27",
@@ -824123,13 +824236,26 @@
    "relations": []
   },
   "way/1120633662": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-30",
    "unknown": [
-    "general_contractor",
     "property_manager"
    ],
    "name": "ONE札幌ステーションタワー",
-   "relations": []
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.taisei.co.jp/works/33418.html",
+     "note": "さつきた8・1／竣工2023年／新築／地上48階／階数一致（48階・地図48階）／高さも合う（175m・48階）／所在地一致（北海道札幌市北区北八条西一丁目）／計画名と完成後の名（ONE札幌ステーションタワー）"
+    },
+    {
+     "role": "developer",
+     "company": "札幌駅北口8・1地区市街地再開発準備組合",
+     "source_url": "https://www.taisei.co.jp/works/33418.html",
+     "note": "建築主（発注者）／さつきた8・1／竣工2023年／新築／地上48階／階数一致（48階・地図48階）／高さも合う（175m・48階）／所在地一致（北海道札幌市北区北八条西一丁目）／計画名と完成後の名（ONE札幌ステーションタワー）"
+    }
+   ],
+   "completed_year": 2023
   },
   "way/1017607656": {
    "checked_at": "2026-11-25",
@@ -891613,10 +891739,8 @@
    ]
   },
   "way/179071315": {
-   "checked_at": "2026-12-09",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-12-30",
+   "unknown": [],
    "name": "関電ビルディング",
    "relations": [
     {
@@ -891624,8 +891748,21 @@
      "company": "日建設計",
      "source_url": "https://www.nikkenren.com/kenchiku/sb/pdf/836/03-088.pdf",
      "note": "空調学会十年賞の計画・設計者から推定・未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/05-16.html",
+     "note": "新関西電力ビル／竣工2004年／新築／地上41階／階数一致（41階・地図41階）／高さも合う（197m・41階）／所在地一致（大阪府大阪市北区中之島三丁目）／完成後の名は関電ビルディング"
+    },
+    {
+     "role": "developer",
+     "company": "関西電力",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/05-16.html",
+     "note": "建築主（発注者）／新関西電力ビル／竣工2004年／新築／地上41階／階数一致（41階・地図41階）／高さも合う（197m・41階）／所在地一致（大阪府大阪市北区中之島三丁目）／完成後の名は関電ビルディング"
     }
-   ]
+   ],
+   "completed_year": 2004
   },
   "way/1147394015": {
    "checked_at": "2026-12-09",
@@ -892659,14 +892796,21 @@
    "memo": "「施工会社」で検索・公開資料に出ず（e-mansion掲示板にも名前なし）"
   },
   "way/415418133": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-30",
    "unknown": [
-    "general_contractor",
     "developer"
    ],
    "name": "MEGA CITY TOWERS THE EAST",
-   "relations": [],
-   "memo": "「施工会社 売主」で検索・出ず（M.M.TOWERSは別物件）"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_resi_201301_megacity.html",
+     "note": "メガシティタワーズ／竣工2013年／新築／地上41階／階数一致（41階・地図41階）／所在地一致（大阪府八尾市龍華町一丁目）／東棟"
+    }
+   ],
+   "memo": "「施工会社 売主」で検索・出ず（M.M.TOWERSは別物件）",
+   "completed_year": 2013
   },
   "way/465797934": {
    "checked_at": "2026-12-09",
@@ -893132,13 +893276,25 @@
    "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
   },
   "way/109828473": {
-   "checked_at": "2026-12-10",
-   "unknown": [
-    "general_contractor"
-   ],
+   "checked_at": "2026-12-30",
+   "unknown": [],
    "name": "大樹生命仙台本町ビル",
-   "relations": [],
-   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/05-47.html",
+     "note": "三井生命 仙台本町ビル(現 大樹生命 アジュール仙台)／竣工1995年／新築／地上20階／階数一致（20階・地図20階）／高さも合う（86m・20階）／所在地一致（宮城県仙台市青葉区本町一丁目）／現 大樹生命仙台本町ビル"
+    },
+    {
+     "role": "developer",
+     "company": "三井生命保険相互会社",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/05-47.html",
+     "note": "建築主（発注者）／三井生命 仙台本町ビル(現 大樹生命 アジュール仙台)／竣工1995年／新築／地上20階／階数一致（20階・地図20階）／高さも合う（86m・20階）／所在地一致（宮城県仙台市青葉区本町一丁目）／現 大樹生命仙台本町ビル"
+    }
+   ],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）",
+   "completed_year": 1995
   },
   "way/109847453": {
    "checked_at": "2026-12-10",
@@ -895366,14 +895522,27 @@
    ]
   },
   "way/178996366": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-30",
    "unknown": [
-    "general_contractor",
     "designer"
    ],
    "name": "あいおいニッセイ同和損保ザ・フェニックスタワー",
-   "relations": [],
-   "memo": "「施工会社 設計」で検索・出ず"
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/05-48.html",
+     "note": "同和火災 フェニックスタワー (現 あいおいニッセイ同和損保 フェニックスタワー)／竣工1995年／新築／地上29階／階数一致（29階・地図29階）／高さも合う（153m・29階）／所在地一致（大阪府大阪市北区西天満四丁目）"
+    },
+    {
+     "role": "developer",
+     "company": "同和火災海上保険",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/05-48.html",
+     "note": "建築主（発注者）／同和火災 フェニックスタワー (現 あいおいニッセイ同和損保 フェニックスタワー)／竣工1995年／新築／地上29階／階数一致（29階・地図29階）／高さも合う（153m・29階）／所在地一致（大阪府大阪市北区西天満四丁目）"
+    }
+   ],
+   "memo": "「施工会社 設計」で検索・出ず",
+   "completed_year": 1995
   },
   "way/986029994": {
    "checked_at": "2026-12-09",
@@ -959187,7 +959356,7 @@
    ]
   },
   "way/600093637": {
-   "checked_at": "2026-12-17",
+   "checked_at": "2026-12-30",
    "unknown": [],
    "name": "ジオ千里桃山台3番館",
    "relations": [
@@ -959196,8 +959365,15 @@
      "company": "阪急阪神不動産",
      "source_url": "https://t23m-navi.jp/indexes/d/415629",
      "note": "マンションナビの「ジオ千里桃山台3番館」（大阪府豊中市新千里南町３丁目３－３）。ブランド「ジオ」から推定。地図の建物とは住所の位置で対応・未確認"
+    },
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://www.okumuragumi.co.jp/works/design/detail_jio_senrimomoyamadai.html",
+     "note": "ジオ千里桃山台／竣工2008年／新築／地上15階／高さも合う（48m・15階）／所在地一致（大阪府豊中市新千里南町三丁目）／3番館"
     }
-   ]
+   ],
+   "completed_year": 2008
   },
   "way/1192618210": {
    "checked_at": "2026-12-17",
@@ -976908,6 +977084,1151 @@
      "note": "紺屋ビルを含む銀座の14棟を管理運営。地上2階・地下1階"
     }
    ]
+  },
+  "way/1375153693": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "東新橋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京高速道路",
+     "source_url": "https://www.tokyo-kousoku.jp/realestate/",
+     "note": "東新橋ビルを含む銀座の14棟を管理運営"
+    }
+   ]
+  },
+  "way/1375153694": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "西新橋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京高速道路",
+     "source_url": "https://www.tokyo-kousoku.jp/realestate/",
+     "note": "西新橋ビルを含む銀座の14棟を管理運営"
+    }
+   ]
+  },
+  "way/1375153695": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "東土橋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京高速道路",
+     "source_url": "https://www.tokyo-kousoku.jp/realestate/",
+     "note": "東土橋ビルを含む銀座の14棟を管理運営"
+    }
+   ]
+  },
+  "way/1375153696": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "西土橋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京高速道路",
+     "source_url": "https://www.tokyo-kousoku.jp/realestate/",
+     "note": "西土橋ビルを含む銀座の14棟を管理運営"
+    }
+   ]
+  },
+  "way/1375153697": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "山下ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京高速道路",
+     "source_url": "https://www.tokyo-kousoku.jp/realestate/",
+     "note": "山下ビルを含む銀座の14棟を管理運営"
+    }
+   ]
+  },
+  "way/1375153698": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "南数寄屋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京高速道路",
+     "source_url": "https://www.tokyo-kousoku.jp/realestate/",
+     "note": "南数寄屋ビルを含む銀座の14棟を管理運営"
+    }
+   ]
+  },
+  "way/1375153699": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "新京橋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京高速道路",
+     "source_url": "https://www.tokyo-kousoku.jp/realestate/",
+     "note": "新京橋ビルを含む銀座の14棟を管理運営"
+    }
+   ]
+  },
+  "way/1375153700": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "東京橋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京高速道路",
+     "source_url": "https://www.tokyo-kousoku.jp/realestate/",
+     "note": "東京橋ビルを含む銀座の14棟を管理運営"
+    }
+   ]
+  },
+  "way/1375153701": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "西京橋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京高速道路",
+     "source_url": "https://www.tokyo-kousoku.jp/realestate/",
+     "note": "西京橋ビルを含む銀座の14棟を管理運営"
+    }
+   ]
+  },
+  "way/1375153703": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "北有楽ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京高速道路",
+     "source_url": "https://www.tokyo-kousoku.jp/realestate/",
+     "note": "北有楽ビルを含む銀座の14棟を管理運営"
+    }
+   ]
+  },
+  "way/1375153704": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "中有楽ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京高速道路",
+     "source_url": "https://www.tokyo-kousoku.jp/realestate/",
+     "note": "中有楽ビルを含む銀座の14棟を管理運営"
+    }
+   ]
+  },
+  "way/1375153705": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "南有楽ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京高速道路",
+     "source_url": "https://www.tokyo-kousoku.jp/realestate/",
+     "note": "南有楽ビルを含む銀座の14棟を管理運営"
+    }
+   ]
+  },
+  "way/669790923": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "北数寄屋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京高速道路",
+     "source_url": "https://www.tokyo-kousoku.jp/realestate/",
+     "note": "北数寄屋ビルを含む銀座の14棟を管理運営"
+    }
+   ]
+  },
+  "way/220482076": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "アパホテル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.kumagaigumi.co.jp/works/004225.html",
+     "note": "アパホテル&リゾート／竣工2024年／新築／地上40階／階数一致（40階・地図40階）／高さも合う（132m・40階）／所在地一致（大阪府大阪市浪速区湊町一丁目）"
+    },
+    {
+     "role": "developer",
+     "company": "アパグループ",
+     "source_url": "https://www.kumagaigumi.co.jp/works/004225.html",
+     "note": "建築主（発注者）／アパホテル&リゾート／竣工2024年／新築／地上40階／階数一致（40階・地図40階）／高さも合う（132m・40階）／所在地一致（大阪府大阪市浪速区湊町一丁目）"
+    },
+    {
+     "role": "designer",
+     "company": "日企設計",
+     "source_url": "https://www.kumagaigumi.co.jp/works/004225.html",
+     "note": "設計／アパホテル&リゾート／竣工2024年／新築／地上40階／階数一致（40階・地図40階）／高さも合う（132m・40階）／所在地一致（大阪府大阪市浪速区湊町一丁目）"
+    }
+   ],
+   "completed_year": 2024
+  },
+  "relation/9467145": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "都市再生機構 西島リバーサイドヒルなぎさ街",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/13-02.html",
+     "note": "都市再生機構 西島リバーサイドヒルなぎさ街／竣工1999年／新築／地上40階／高さも合う（134m・40階）／所在地一致（大阪府大阪市此花区酉島四丁目）／建築面積も近い"
+    },
+    {
+     "role": "developer",
+     "company": "住宅・都市整備公団",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/13-02.html",
+     "note": "建築主（発注者）／都市再生機構 西島リバーサイドヒルなぎさ街／竣工1999年／新築／地上40階／高さも合う（134m・40階）／所在地一致（大阪府大阪市此花区酉島四丁目）／建築面積も近い"
+    }
+   ],
+   "completed_year": 1999
+  },
+  "way/375518284": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "ザ・サッポロタワー琴似",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://www.okumuragumi.co.jp/works/design/detail_sapporo_tower_kotoni.html",
+     "note": "ザ・サッポロタワー琴似／竣工2005年／新築／地上40階／高さも合う（136m・40階）／所在地一致（北海道札幌市西区八軒一条西一丁目）"
+    }
+   ],
+   "completed_year": 2005
+  },
+  "way/415418134": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "メガシティタワーズ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_resi_201301_megacity.html",
+     "note": "メガシティタワーズ／竣工2013年／新築／地上40階／階数一致（40階・地図40階）／所在地一致（大阪府八尾市龍華町一丁目）／西棟"
+    }
+   ],
+   "completed_year": 2013
+  },
+  "way/176161820": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "OAPプラザ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/11-18.html",
+     "note": "三菱マテリアル・三菱地所 大阪アメニティパーク OAPタワー・帝国ホテル大阪／竣工1996年／新築／地上39階／階数一致（39階・地図39階）／高さも合う（196m・39階）／所在地一致（大阪府大阪市北区天満橋一丁目）／オフィス棟（OAPタワー）"
+    },
+    {
+     "role": "developer",
+     "company": "三菱マテリアル",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/11-18.html",
+     "note": "建築主（発注者）／三菱マテリアル・三菱地所 大阪アメニティパーク OAPタワー・帝国ホテル大阪／竣工1996年／新築／地上39階／階数一致（39階・地図39階）／高さも合う（196m・39階）／所在地一致（大阪府大阪市北区天満橋一丁目）／オフィス棟（OAPタワー）"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/11-18.html",
+     "note": "建築主（発注者）／三菱マテリアル・三菱地所 大阪アメニティパーク OAPタワー・帝国ホテル大阪／竣工1996年／新築／地上39階／階数一致（39階・地図39階）／高さも合う（196m・39階）／所在地一致（大阪府大阪市北区天満橋一丁目）／オフィス棟（OAPタワー）"
+    }
+   ],
+   "completed_year": 1996
+  },
+  "way/361549208": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "六本木東京プラザ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.taisei.co.jp/works/01761.html",
+     "note": "THE ROPPONGI TOKYO／竣工2011年／新築／地上39階／高さも合う（150m・39階）／所在地一致（東京都港区六本木三丁目）"
+    },
+    {
+     "role": "developer",
+     "company": "六本木三丁目地区市街地再開発組合",
+     "source_url": "https://www.taisei.co.jp/works/01761.html",
+     "note": "建築主（発注者）／THE ROPPONGI TOKYO／竣工2011年／新築／地上39階／高さも合う（150m・39階）／所在地一致（東京都港区六本木三丁目）"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://www.taisei.co.jp/works/01761.html",
+     "note": "設計／THE ROPPONGI TOKYO／竣工2011年／新築／地上39階／高さも合う（150m・39階）／所在地一致（東京都港区六本木三丁目）"
+    }
+   ],
+   "completed_year": 2011
+  },
+  "way/463203574": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "ムーンアイランドタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_resi_200206_moon.html",
+     "note": "ムーンアイランドタワー／竣工2002年／新築／地上38階／高さも合う（130m・38階）／所在地一致（東京都中央区月島二丁目）"
+    },
+    {
+     "role": "designer",
+     "company": "日本設計",
+     "source_url": "https://www.shimz.co.jp/works/jp_resi_200206_moon.html",
+     "note": "設計／ムーンアイランドタワー／竣工2002年／新築／地上38階／高さも合う（130m・38階）／所在地一致（東京都中央区月島二丁目）"
+    }
+   ],
+   "completed_year": 2002
+  },
+  "way/244507251": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "プラネ・ルネ スプリングタワー大阪",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://www.okumuragumi.co.jp/works/design/detail_plane_rene_spring_tower_osaka.html",
+     "note": "プラネ・ルネ スプリングタワー大阪／竣工2006年／新築／地上35階／高さも合う（130m・35階）／所在地一致（大阪府大阪市中央区玉造一丁目）"
+    }
+   ],
+   "completed_year": 2006
+  },
+  "way/179071318": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "ヴィークタワーOSAKA",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_resi_200607_viequosaka.html",
+     "note": "ヴィークタワーOSAKA／竣工2006年／新築／地上35階／高さも合う（127m・35階）／所在地一致（大阪府大阪市北区西天満一丁目）"
+    }
+   ],
+   "completed_year": 2006
+  },
+  "way/231449132": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "N4.TOWER",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/41708222009.html",
+     "note": "N4.TOWER／竣工2009年／新築／地上34階／階数一致（34階・地図34階）／高さも合う（126m・34階）／所在地一致（大阪府大阪市北区中之島四丁目）"
+    }
+   ],
+   "completed_year": 2009
+  },
+  "relation/2278015": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "Brillia有明SkyTower",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "アルソシア建設",
+     "source_url": "https://www.arsocia.co.jp/works/2013/06215983/",
+     "note": "Brillia有明SkyTower／竣工2011年／新築／地上33階／階数一致（33階・地図34階）／高さも合う（118m・33階）／所在地一致（東京都江東区有明一丁目）"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://www.arsocia.co.jp/works/2013/06215983/",
+     "note": "建築主（発注者）／Brillia有明SkyTower／竣工2011年／新築／地上33階／階数一致（33階・地図34階）／高さも合う（118m・33階）／所在地一致（東京都江東区有明一丁目）"
+    },
+    {
+     "role": "developer",
+     "company": "東武鉄道",
+     "source_url": "https://www.arsocia.co.jp/works/2013/06215983/",
+     "note": "建築主（発注者）／Brillia有明SkyTower／竣工2011年／新築／地上33階／階数一致（33階・地図34階）／高さも合う（118m・33階）／所在地一致（東京都江東区有明一丁目）"
+    }
+   ],
+   "completed_year": 2011
+  },
+  "way/425680987": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "ペアナード･オダサガ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "中島建設",
+     "source_url": "https://www.nakajimax.co.jp/projects/detail/post-4549/",
+     "note": "ペアナード・オダサガ 小田急相模原駅北口B地区第一種市街地開発事業／竣工2013年／新築／地上29階／階数一致（29階・地図29階）／高さも合う（108m・29階）／所在地一致（神奈川県相模原市南区南台五丁目）"
+    }
+   ],
+   "completed_year": 2013
+  },
+  "way/171848579": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "緑井駅周辺地区第一種市街地再開発事業(緑井スカイステージ)",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://www.fujita.co.jp/works/1473/",
+     "note": "緑井駅周辺地区第一種市街地再開発事業(緑井スカイステージ)／竣工2003年／新築／地上28階／高さも合う（96m・28階）／所在地一致（広島県広島市安佐南区緑井一丁目）／住宅棟"
+    },
+    {
+     "role": "developer",
+     "company": "緑井駅周辺地区市街地再開発組合",
+     "source_url": "https://www.fujita.co.jp/works/1473/",
+     "note": "建築主（発注者）／緑井駅周辺地区第一種市街地再開発事業(緑井スカイステージ)／竣工2003年／新築／地上28階／高さも合う（96m・28階）／所在地一致（広島県広島市安佐南区緑井一丁目）／住宅棟"
+    }
+   ],
+   "completed_year": 2003
+  },
+  "way/220340918": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "Park Court Roppongi Hill Top",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_resi_201208_parkcourt.html",
+     "note": "パークコート六本木ヒルトップ／竣工2012年／新築／地上27階／高さも合う（108m・27階）／所在地一致（東京都港区六本木一丁目）"
+    }
+   ],
+   "completed_year": 2012
+  },
+  "way/172029204": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "りそなグループ大阪本社ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.taisei.co.jp/works/00781.html",
+     "note": "大和銀行本店ビル(現りそな大阪本社ビル)／竣工1991年／新築／地上25階／階数一致（25階・地図25階）／高さも合う（120m・25階）／所在地一致（大阪府大阪市中央区備後町二丁目）／旧大和銀行本店ビル"
+    },
+    {
+     "role": "developer",
+     "company": "大和銀行",
+     "source_url": "https://www.taisei.co.jp/works/00781.html",
+     "note": "建築主（発注者）／大和銀行本店ビル(現りそな大阪本社ビル)／竣工1991年／新築／地上25階／階数一致（25階・地図25階）／高さも合う（120m・25階）／所在地一致（大阪府大阪市中央区備後町二丁目）／旧大和銀行本店ビル"
+    },
+    {
+     "role": "designer",
+     "company": "安井建築設計事務所",
+     "source_url": "https://www.taisei.co.jp/works/00781.html",
+     "note": "設計／大和銀行本店ビル(現りそな大阪本社ビル)／竣工1991年／新築／地上25階／階数一致（25階・地図25階）／高さも合う（120m・25階）／所在地一致（大阪府大阪市中央区備後町二丁目）／旧大和銀行本店ビル"
+    },
+    {
+     "role": "designer",
+     "company": "東畑建築事務所",
+     "source_url": "https://www.taisei.co.jp/works/00781.html",
+     "note": "設計／大和銀行本店ビル(現りそな大阪本社ビル)／竣工1991年／新築／地上25階／階数一致（25階・地図25階）／高さも合う（120m・25階）／所在地一致（大阪府大阪市中央区備後町二丁目）／旧大和銀行本店ビル"
+    }
+   ],
+   "completed_year": 1991
+  },
+  "way/190373682": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "コスモスイニシア・明豊エンタープライズ イニシア千住曙町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/13-28.html",
+     "note": "コスモスイニシア・明豊エンタープライズ イニシア千住曙町／竣工2009年／新築／地上24階／階数一致（24階・地図25階）／高さも合う（77m・24階）／所在地一致（東京都足立区千住曙町）／3棟のうち最も高い棟"
+    },
+    {
+     "role": "developer",
+     "company": "コスモスイニシア",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/13-28.html",
+     "note": "建築主（発注者）／コスモスイニシア・明豊エンタープライズ イニシア千住曙町／竣工2009年／新築／地上24階／階数一致（24階・地図25階）／高さも合う（77m・24階）／所在地一致（東京都足立区千住曙町）／3棟のうち最も高い棟"
+    },
+    {
+     "role": "developer",
+     "company": "明豊エンタープライズ",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/13-28.html",
+     "note": "建築主（発注者）／コスモスイニシア・明豊エンタープライズ イニシア千住曙町／竣工2009年／新築／地上24階／階数一致（24階・地図25階）／高さも合う（77m・24階）／所在地一致（東京都足立区千住曙町）／3棟のうち最も高い棟"
+    }
+   ],
+   "completed_year": 2009
+  },
+  "way/802465216": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "西部ガス興商 介護付有料老人ホーム アンペレーナ百道",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/10-14.html",
+     "note": "西部ガス興商 介護付有料老人ホーム アンペレーナ百道／竣工2008年／新築／地上24階／高さも合う（94m・24階）／所在地一致（福岡県福岡市早良区百道浜三丁目）"
+    },
+    {
+     "role": "developer",
+     "company": "西部ガス興商",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/10-14.html",
+     "note": "建築主（発注者）／西部ガス興商 介護付有料老人ホーム アンペレーナ百道／竣工2008年／新築／地上24階／高さも合う（94m・24階）／所在地一致（福岡県福岡市早良区百道浜三丁目）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/61601582008.html",
+     "note": "アンペレ-ナ百道／竣工2008年／新築／地上24階／高さも合う（94m・24階）／所在地一致（福岡県福岡市早良区百道浜三丁目）"
+    }
+   ],
+   "completed_year": 2008
+  },
+  "way/1553769980": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "東京グランファースト",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/13-23.html",
+     "note": "コスモスイニシア 東京グランファースト／竣工2007年／新築／地上24階／階数一致（24階・地図24階）／高さも合う（83m・24階）／所在地一致（東京都江戸川区西小岩一丁目）"
+    },
+    {
+     "role": "developer",
+     "company": "コスモスイニシア",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/13-23.html",
+     "note": "建築主（発注者）／コスモスイニシア 東京グランファースト／竣工2007年／新築／地上24階／階数一致（24階・地図24階）／高さも合う（83m・24階）／所在地一致（東京都江戸川区西小岩一丁目）"
+    }
+   ],
+   "completed_year": 2007
+  },
+  "way/209510193": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "東大阪市役所",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/01-11.html",
+     "note": "東大阪市総合庁舎／竣工2003年／新築／地上24階／高さも合う（116m・24階）／所在地一致（大阪府東大阪市荒本北一丁目）"
+    },
+    {
+     "role": "developer",
+     "company": "東大阪市",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/01-11.html",
+     "note": "建築主（発注者）／東大阪市総合庁舎／竣工2003年／新築／地上24階／高さも合う（116m・24階）／所在地一致（大阪府東大阪市荒本北一丁目）"
+    }
+   ],
+   "completed_year": 2003
+  },
+  "way/247610518": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "西日本電信電話 神戸中央ビル",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/04-01.html",
+     "note": "西日本電信電話 神戸中央ビル／竣工2000年／新築／地上24階／階数一致（24階・地図24階）／高さも合う（118m・24階）／所在地一致（兵庫県神戸市中央区海岸通）"
+    },
+    {
+     "role": "developer",
+     "company": "西日本電信電話",
+     "source_url": "https://www.zenitaka.co.jp/works/achievements/04-01.html",
+     "note": "建築主（発注者）／西日本電信電話 神戸中央ビル／竣工2000年／新築／地上24階／階数一致（24階・地図24階）／高さも合う（118m・24階）／所在地一致（兵庫県神戸市中央区海岸通）"
+    }
+   ],
+   "completed_year": 2000
+  },
+  "way/103379233": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "スカイシティ豊洲ベイサイドタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_resi_199703_skycity_toyosu.html",
+     "note": "スカイシティ豊洲ベイサイドタワー／竣工1997年／新築／地上24階／高さも合う（81m・24階）／所在地一致（東京都江東区豊洲一丁目）"
+    }
+   ],
+   "completed_year": 1997
+  },
+  "way/480645104": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "グランスイートブルー ベイフロントタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "ピーエス・コンストラクション",
+     "source_url": "https://www.psc.co.jp/works/00005.html",
+     "note": "グランスイートブルー／竣工2012年／新築／地上22階／高さも合う（69m・22階）／所在地一致（千葉県千葉市中央区中央港一丁目）／ベイフロントタワー（高層棟）"
+    },
+    {
+     "role": "developer",
+     "company": "丸紅",
+     "source_url": "https://www.psc.co.jp/works/00005.html",
+     "note": "建築主（発注者）／グランスイートブルー／竣工2012年／新築／地上22階／高さも合う（69m・22階）／所在地一致（千葉県千葉市中央区中央港一丁目）／ベイフロントタワー（高層棟）"
+    }
+   ],
+   "completed_year": 2012
+  },
+  "way/150868746": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "セントラルレジデンス城東シティタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "アルソシア建設",
+     "source_url": "https://www.arsocia.co.jp/works/2013/03223110/",
+     "note": "セントラルレジデンス城東シティタワー／竣工2003年／新築／地上21階／高さも合う（77m・21階）／所在地一致（大阪府大阪市城東区新喜多東二丁目）"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.arsocia.co.jp/works/2013/03223110/",
+     "note": "建築主（発注者）／セントラルレジデンス城東シティタワー／竣工2003年／新築／地上21階／高さも合う（77m・21階）／所在地一致（大阪府大阪市城東区新喜多東二丁目）"
+    },
+    {
+     "role": "designer",
+     "company": "IAO竹田設計",
+     "source_url": "https://www.arsocia.co.jp/works/2013/03223110/",
+     "note": "設計／セントラルレジデンス城東シティタワー／竣工2003年／新築／地上21階／高さも合う（77m・21階）／所在地一致（大阪府大阪市城東区新喜多東二丁目）"
+    }
+   ],
+   "completed_year": 2003
+  },
+  "way/1342698713": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "フロンテージ広島",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_267.html",
+     "note": "フロンテージ広島／竣工2014年／新築／地上21階／階数一致（21階・地図21階）／高さも合う（76m・21階）／所在地一致（広島県広島市南区京橋町）／住宅名はシティトリエ京橋"
+    },
+    {
+     "role": "developer",
+     "company": "広島京橋開発企業体",
+     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_267.html",
+     "note": "建築主（発注者）／フロンテージ広島／竣工2014年／新築／地上21階／階数一致（21階・地図21階）／高さも合う（76m・21階）／所在地一致（広島県広島市南区京橋町）／住宅名はシティトリエ京橋"
+    }
+   ],
+   "completed_year": 2014
+  },
+  "way/1490008818": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "岐阜県庁舎 行政棟建築工事",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "岐建",
+     "source_url": "https://www.giken-kk.co.jp/works/#fix766",
+     "note": "岐阜県庁舎 行政棟建築工事／竣工2022年／新築／地上21階／高さも合う（120m・21階）／所在地一致（岐阜県岐阜市薮田南二丁目）"
+    },
+    {
+     "role": "developer",
+     "company": "岐阜県",
+     "source_url": "https://www.giken-kk.co.jp/works/#fix766",
+     "note": "建築主（発注者）／岐阜県庁舎 行政棟建築工事／竣工2022年／新築／地上21階／高さも合う（120m・21階）／所在地一致（岐阜県岐阜市薮田南二丁目）"
+    },
+    {
+     "role": "developer",
+     "company": "日本郵便",
+     "source_url": "https://www.giken-kk.co.jp/works/#fix766",
+     "note": "建築主（発注者）／岐阜県庁舎 行政棟建築工事／竣工2022年／新築／地上21階／高さも合う（120m・21階）／所在地一致（岐阜県岐阜市薮田南二丁目）"
+    }
+   ],
+   "completed_year": 2022
+  },
+  "way/379381837": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "アイビーハイム札幌ツインタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://www.okumuragumi.co.jp/works/design/detail_ivy_heim_sapporo.html",
+     "note": "アイビーハイム札幌ツインタワー／竣工2002年／新築／地上20階／高さも合う（68m・20階）／所在地一致（北海道札幌市東区北九条東三丁目）"
+    }
+   ],
+   "completed_year": 2002
+  },
+  "way/346108466": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "アイビーハイム札幌ツインタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://www.okumuragumi.co.jp/works/design/detail_ivy_heim_sapporo.html",
+     "note": "アイビーハイム札幌ツインタワー／竣工2002年／新築／地上20階／高さも合う（68m・20階）／所在地一致（北海道札幌市東区北九条東三丁目）"
+    }
+   ],
+   "completed_year": 2002
+  },
+  "way/386746477": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "静岡銀行新本部タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_off_201501_shizuokabank.html",
+     "note": "静岡銀行新本部タワー／竣工2015年／新築／地上20階／高さも合う（104m・20階）／所在地一致（静岡県静岡市清水区草薙北）"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://www.shimz.co.jp/works/jp_off_201501_shizuokabank.html",
+     "note": "設計／静岡銀行新本部タワー／竣工2015年／新築／地上20階／高さも合う（104m・20階）／所在地一致（静岡県静岡市清水区草薙北）"
+    }
+   ],
+   "completed_year": 2015
+  },
+  "way/210335489": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "東京工業大学すずかけ台J3棟整備等事業",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_edu_201203_tokyotechuni.html",
+     "note": "東京工業大学すずかけ台J3棟整備等事業／竣工2012年／新築／地上20階／階数一致（20階・地図21階）／高さも合う（85m・20階）／所在地一致（神奈川県横浜市緑区長津田町）"
+    }
+   ],
+   "completed_year": 2012
+  },
+  "way/239270488": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "リーデンスタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "アルソシア建設",
+     "source_url": "https://www.arsocia.co.jp/works/2013/03253980/",
+     "note": "リーデンスタワー／竣工2001年／新築／地上28階／高さも合う（97m・28階）／所在地一致（東京都荒川区東日暮里五丁目）／東日暮里5-16-1。名前のある隣の図形ではなく高さの合う塔の図形"
+    },
+    {
+     "role": "developer",
+     "company": "東日暮里5丁目地区再開発組合",
+     "source_url": "https://www.arsocia.co.jp/works/2013/03253980/",
+     "note": "建築主（発注者）／リーデンスタワー／竣工2001年／新築／地上28階／高さも合う（97m・28階）／所在地一致（東京都荒川区東日暮里五丁目）／東日暮里5-16-1。名前のある隣の図形ではなく高さの合う塔の図形"
+    }
+   ],
+   "completed_year": 2001
+  },
+  "way/602250270": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "ジオタワー高槻ミューズガーデン",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://www.konoike.co.jp/archi_design/work/detail/66",
+     "note": "ジオタワー高槻ミューズガーデン／竣工2014年／新築／地上42階／高さも合う（145m・42階）／所在地一致（大阪府高槻市白梅町）／ミューズフロント（41階・大林組）とは別の塔"
+    },
+    {
+     "role": "developer",
+     "company": "阪急阪神不動産",
+     "source_url": "https://www.konoike.co.jp/archi_design/work/detail/66",
+     "note": "建築主（発注者）／ジオタワー高槻ミューズガーデン／竣工2014年／新築／地上42階／高さも合う（145m・42階）／所在地一致（大阪府高槻市白梅町）／ミューズフロント（41階・大林組）とは別の塔"
+    },
+    {
+     "role": "developer",
+     "company": "関電不動産",
+     "source_url": "https://www.konoike.co.jp/archi_design/work/detail/66",
+     "note": "建築主（発注者）／ジオタワー高槻ミューズガーデン／竣工2014年／新築／地上42階／高さも合う（145m・42階）／所在地一致（大阪府高槻市白梅町）／ミューズフロント（41階・大林組）とは別の塔"
+    }
+   ],
+   "completed_year": 2014
+  },
+  "way/548727393": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "アイムふじみ野、シティヴェールふじみ野",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_resi_200508_fujimino.html",
+     "note": "アイムふじみ野、シティヴェールふじみ野／竣工2005年／新築／地上32階／高さも合う（107m・32階）／所在地一致（埼玉県富士見市大字勝瀬）／タワー西館"
+    }
+   ],
+   "completed_year": 2005
+  },
+  "way/446029896": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "ヴィークタワー名古屋東別院",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_resi_201303_viquetower.html",
+     "note": "ヴィークタワー名古屋東別院／竣工2013年／新築／地上29階／高さも合う（108m・29階）／所在地一致（愛知県名古屋市中区大井町）／町内で高さの合う唯一の棟"
+    }
+   ],
+   "completed_year": 2013
+  },
+  "way/257619425": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "セントラルレジデンス天王寺シティタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://www.okumuragumi.co.jp/works/design/detail_central_residence_tennoji.html",
+     "note": "セントラルレジデンス天王寺シティタワー／竣工2003年／新築／地上29階／高さも合う（111m・29階）／所在地一致（大阪府大阪市天王寺区北河堀町）／町内で高さの合う唯一の棟"
+    }
+   ],
+   "completed_year": 2003
+  },
+  "way/1054659451": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "テラッセ納屋橋",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_city_201706_nayabashi.html",
+     "note": "納屋橋東第一種市街地再開発事業／竣工2017年／新築／地上29階／高さも合う（105m・29階）／所在地一致（愛知県名古屋市中区栄一丁目）／テラッセ納屋橋"
+    },
+    {
+     "role": "developer",
+     "company": "納屋橋東地区市街地再開発組合",
+     "source_url": "https://www.shimz.co.jp/works/jp_city_201706_nayabashi.html",
+     "note": "建築主（発注者）／納屋橋東第一種市街地再開発事業／竣工2017年／新築／地上29階／高さも合う（105m・29階）／所在地一致（愛知県名古屋市中区栄一丁目）／テラッセ納屋橋"
+    }
+   ],
+   "completed_year": 2017
+  },
+  "way/244507227": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "京セラミタR&Dセンター",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_fac_200803_kyoseramita.html",
+     "note": "京セラミタR&Dセンター／竣工2008年／新築／地上21階／高さも合う（102m・21階）／所在地一致（大阪府大阪市中央区玉造一丁目）"
+    },
+    {
+     "role": "designer",
+     "company": "三信建築設計事務所",
+     "source_url": "https://www.shimz.co.jp/works/jp_fac_200803_kyoseramita.html",
+     "note": "設計／京セラミタR&Dセンター／竣工2008年／新築／地上21階／高さも合う（102m・21階）／所在地一致（大阪府大阪市中央区玉造一丁目）"
+    }
+   ],
+   "completed_year": 2008
+  },
+  "way/503962648": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "グランアルト天神タワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "アルソシア建設",
+     "source_url": "https://www.arsocia.co.jp/works/2013/03223116/",
+     "note": "グランアルト天神タワー／竣工2004年／新築／地上22階／高さも合う（74m・22階）／所在地一致（福岡県福岡市中央区今泉二丁目）／今泉2-5-19"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.arsocia.co.jp/works/2013/03223116/",
+     "note": "建築主（発注者）／グランアルト天神タワー／竣工2004年／新築／地上22階／高さも合う（74m・22階）／所在地一致（福岡県福岡市中央区今泉二丁目）／今泉2-5-19"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://www.arsocia.co.jp/works/2013/03223116/",
+     "note": "建築主（発注者）／グランアルト天神タワー／竣工2004年／新築／地上22階／高さも合う（74m・22階）／所在地一致（福岡県福岡市中央区今泉二丁目）／今泉2-5-19"
+    }
+   ],
+   "completed_year": 2004
+  },
+  "way/209972594": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "ジェントルエア神宮前",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kajima.co.jp/project/detail/kd100.html",
+     "note": "ジェントルエア神宮前／竣工2007年／新築／地上22階／高さも合う（74m・22階）／所在地一致（東京都渋谷区神宮前二丁目）／神宮前2-29-1"
+    }
+   ],
+   "completed_year": 2007
+  },
+  "way/555191133": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "フチュール和泉 和泉府中レジデンスタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_415.html",
+     "note": "フチュール和泉 和泉府中レジデンスタワー／竣工2011年／新築／地上20階／高さも合う（60m・20階）／所在地一致（大阪府和泉市府中町一丁目）／府中町1-20付近で高さの合う唯一の棟"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_415.html",
+     "note": "建築主（発注者）／フチュール和泉 和泉府中レジデンスタワー／竣工2011年／新築／地上20階／高さも合う（60m・20階）／所在地一致（大阪府和泉市府中町一丁目）／府中町1-20付近で高さの合う唯一の棟"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_415.html",
+     "note": "建築主（発注者）／フチュール和泉 和泉府中レジデンスタワー／竣工2011年／新築／地上20階／高さも合う（60m・20階）／所在地一致（大阪府和泉市府中町一丁目）／府中町1-20付近で高さの合う唯一の棟"
+    }
+   ],
+   "completed_year": 2011
+  },
+  "way/1408707069": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "ザ・パークハウス桜坂 サンリヤン",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "アルソシア建設",
+     "source_url": "https://www.arsocia.co.jp/works/2018/12171629/",
+     "note": "ザ・パークハウス桜坂 サンリヤン／竣工2018年／新築／地上23階／階数一致（23階・地図23階）／高さも合う（62m・23階）／所在地一致（福岡県福岡市中央区桜坂三丁目）／法規上は地上18階・地下5階、販売資料は地上23階"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所レジデンス",
+     "source_url": "https://www.arsocia.co.jp/works/2018/12171629/",
+     "note": "建築主（発注者）／ザ・パークハウス桜坂 サンリヤン／竣工2018年／新築／地上23階／階数一致（23階・地図23階）／高さも合う（62m・23階）／所在地一致（福岡県福岡市中央区桜坂三丁目）／法規上は地上18階・地下5階、販売資料は地上23階"
+    },
+    {
+     "role": "developer",
+     "company": "西日本鉄道",
+     "source_url": "https://www.arsocia.co.jp/works/2018/12171629/",
+     "note": "建築主（発注者）／ザ・パークハウス桜坂 サンリヤン／竣工2018年／新築／地上23階／階数一致（23階・地図23階）／高さも合う（62m・23階）／所在地一致（福岡県福岡市中央区桜坂三丁目）／法規上は地上18階・地下5階、販売資料は地上23階"
+    }
+   ],
+   "completed_year": 2018
+  },
+  "way/1159021311": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "(仮称)悲田院計画新築工事",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.maeda.co.jp/works/2015/03/04/3777.html",
+     "note": "(仮称)悲田院計画新築工事／竣工2015年／新築／地上19階／高さも合う（73m・19階）／所在地一致（大阪府大阪市天王寺区悲田院町）／ザ・天王寺レジデンス"
+    }
+   ],
+   "completed_year": 2015
+  },
+  "way/1159021312": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "(仮称)悲田院計画新築工事",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.maeda.co.jp/works/2015/03/04/3777.html",
+     "note": "(仮称)悲田院計画新築工事／竣工2015年／新築／地上19階／高さも合う（73m・19階）／所在地一致（大阪府大阪市天王寺区悲田院町）／ザ・天王寺レジデンス"
+    }
+   ],
+   "completed_year": 2015
+  },
+  "way/283896685": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "さいたま新都心郵政庁舎",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.taisei.co.jp/works/01145.html",
+     "note": "さいたま新都心郵政庁舎／竣工2000年／新築／地上28階／高さも合う（131m・28階）／所在地一致（埼玉県さいたま市中央区新都心）／新都心3番、さいたま新都心郵便局の隣"
+    },
+    {
+     "role": "developer",
+     "company": "郵政省大臣官房",
+     "source_url": "https://www.taisei.co.jp/works/01145.html",
+     "note": "建築主（発注者）／さいたま新都心郵政庁舎／竣工2000年／新築／地上28階／高さも合う（131m・28階）／所在地一致（埼玉県さいたま市中央区新都心）／新都心3番、さいたま新都心郵便局の隣"
+    }
+   ],
+   "completed_year": 2000
+  },
+  "way/361308793": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "東桜町地区第一種市街地再開発事業(アイネスフクヤマ)",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://www.fujita.co.jp/works/1353/",
+     "note": "東桜町地区第一種市街地再開発事業(アイネスフクヤマ)／竣工2011年／新築／地上28階／高さも合う（101m・28階）／所在地一致（広島県福山市東桜町）／塔の部分"
+    },
+    {
+     "role": "developer",
+     "company": "福山駅前開発",
+     "source_url": "https://www.fujita.co.jp/works/1353/",
+     "note": "建築主（発注者）／東桜町地区第一種市街地再開発事業(アイネスフクヤマ)／竣工2011年／新築／地上28階／高さも合う（101m・28階）／所在地一致（広島県福山市東桜町）／塔の部分"
+    }
+   ],
+   "completed_year": 2011
+  },
+  "way/749982220": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "1955 東京ベイ by 星野リゾート",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.takenaka.co.jp/majorworks/24600412018.html",
+     "note": "東京ベイ東急ホテル／竣工2018年／新築／地上18階／階数一致（18階・地図18階）／高さも合う（60m・18階）／所在地一致（千葉県浦安市日の出七丁目）／現 1955東京ベイ by 星野リゾート"
+    }
+   ],
+   "completed_year": 2018
+  },
+  "way/144844393": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "プレミスト六番町",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "アルソシア建設",
+     "source_url": "https://www.arsocia.co.jp/works/2018/10291921/",
+     "note": "プレミスト六番町／竣工2017年／新築／地上16階／高さも合う（59m・16階）／所在地一致（東京都千代田区六番町）／名前一致"
+    },
+    {
+     "role": "developer",
+     "company": "明建",
+     "source_url": "https://www.arsocia.co.jp/works/2018/10291921/",
+     "note": "建築主（発注者）／プレミスト六番町／竣工2017年／新築／地上16階／高さも合う（59m・16階）／所在地一致（東京都千代田区六番町）／名前一致"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://www.arsocia.co.jp/works/2018/10291921/",
+     "note": "建築主（発注者）／プレミスト六番町／竣工2017年／新築／地上16階／高さも合う（59m・16階）／所在地一致（東京都千代田区六番町）／名前一致"
+    }
+   ],
+   "completed_year": 2017
+  },
+  "way/174643588": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "北野プロジェクト(サクラファミリア、ハートンホテル北梅田)",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_com_201102_kitano.html",
+     "note": "北野プロジェクト(サクラファミリア、ハートンホテル北梅田)／竣工2011年／新築／地上18階／階数一致（18階・地図18階）／高さも合う（71m・18階）／所在地一致（大阪府大阪市北区豊崎三丁目）／ホテル棟（ハートンホテル北梅田）"
+    },
+    {
+     "role": "designer",
+     "company": "日本設計",
+     "source_url": "https://www.shimz.co.jp/works/jp_com_201102_kitano.html",
+     "note": "設計／北野プロジェクト(サクラファミリア、ハートンホテル北梅田)／竣工2011年／新築／地上18階／階数一致（18階・地図18階）／高さも合う（71m・18階）／所在地一致（大阪府大阪市北区豊崎三丁目）／ホテル棟（ハートンホテル北梅田）"
+    }
+   ],
+   "completed_year": 2011
+  },
+  "way/143027621": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "日本大学 タワー・スコラ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_edu_201806_laschola.html",
+     "note": "日本大学 タワー・スコラ／竣工2018年／新築／地上18階／階数一致（18階・地図18階）／高さも合う（83m・18階）／所在地一致（東京都千代田区神田駿河台三丁目）／名前一致"
+    },
+    {
+     "role": "developer",
+     "company": "日本大学",
+     "source_url": "https://www.shimz.co.jp/works/jp_edu_201806_laschola.html",
+     "note": "建築主（発注者）／日本大学 タワー・スコラ／竣工2018年／新築／地上18階／階数一致（18階・地図18階）／高さも合う（83m・18階）／所在地一致（東京都千代田区神田駿河台三丁目）／名前一致"
+    },
+    {
+     "role": "designer",
+     "company": "梓設計",
+     "source_url": "https://www.shimz.co.jp/works/jp_edu_201806_laschola.html",
+     "note": "設計／日本大学 タワー・スコラ／竣工2018年／新築／地上18階／階数一致（18階・地図18階）／高さも合う（83m・18階）／所在地一致（東京都千代田区神田駿河台三丁目）／名前一致"
+    }
+   ],
+   "completed_year": 2018
+  },
+  "way/145344162": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "上野学園中学校・高等学校",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_edu_200704_uenogakuen.html",
+     "note": "上野学園上野キャンパス／竣工2007年／新築／地上15階／高さも合う（72m・15階）／所在地一致（東京都台東区東上野四丁目）"
+    }
+   ],
+   "completed_year": 2007
+  },
+  "way/259016062": {
+   "checked_at": "2026-12-30",
+   "unknown": [],
+   "name": "早稲田大学 戸山キャンパス 33号館",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kajima.co.jp/project/detail/kd233.html",
+     "note": "早稲田大学 戸山キャンパス 33号館／竣工2013年／新築／地上16階／高さも合う（60m・16階）／所在地一致（東京都新宿区戸山一丁目）／構内で高さの合う唯一の棟"
+    }
+   ],
+   "completed_year": 2013
   }
  }
 }
