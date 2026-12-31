@@ -9,6 +9,7 @@ import { useFacility } from "./facilities";
 import { supabase } from "../auth/auth";
 import type { HintBuilding, HintItem, HintsFile } from "../domain/hints";
 import { companyKey } from "../domain/companyName";
+import { REASON_PREFIX } from "../domain/unknownReasons";
 
 export interface OverrideRow {
   id: number;
@@ -35,6 +36,8 @@ export interface BuildingOverride {
   /** 地下の階数（2026-12-06） */
   basement?: string;
   companies: OverrideRow[];
+  /** 会社などが分からない理由（指摘の「わからない理由」。2026-12-31） */
+  reasons?: string[];
   /** 細かい詳細・豆知識（古い順） */
   notes?: string[];
 }
@@ -71,6 +74,7 @@ export function groupOverrides(rows: OverrideRow[]): Map<string, BuildingOverrid
     else if (r.field === "levels" && r.after) o.levels = r.after;
     else if (r.field === "basement" && r.after) o.basement = r.after;
     else if (r.field === "company") o.companies.push(r);
+    else if (r.field === "note" && r.after?.startsWith(REASON_PREFIX)) (o.reasons ??= []).push(r.after.slice(REASON_PREFIX.length));
     else if (r.field === "note" && r.after) (o.notes ??= []).push(r.after);
   }
   return m;

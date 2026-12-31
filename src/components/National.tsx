@@ -2,6 +2,7 @@
  * 全国の建物候補（自動生成タイル由来）の概要カード・詳細ページ。
  * 企業関係は未調査のため表示しない。値はソース（OSM）のタグのみで、推測しない。
  */
+import { UnknownReason } from "./UnknownReason";
 import type { NationalBuilding } from "../map/MapView";
 import { href } from "../router";
 import { useBuildingPlace } from "../data/buildingPlace";
@@ -125,6 +126,7 @@ export function NationalCard({ b: picked, onClose, hintsOn = false }: { b: Natio
         </div>
       </div>
       {locked ? <QuotaLock /> : hintsOn && <HintFields cid={b.cid} />}
+      {hintsOn && !locked && !isAreaPending(b.lng, b.lat) && <UnknownReason cid={b.cid} hasName={name !== "名称未登録の建物"} />}
       <TriviaSection cid={b.cid} />
       <div className="card__actions">
         <a className="btn btn--primary" href={href.national(b.cid)}>
@@ -171,6 +173,7 @@ export function NationalDetailPage({ cid, building, isDemo, hintsOn = false }: {
           企業関係が「ない」という意味ではありません。
         </p>
         {locked ? <QuotaLock /> : hintsOn && <HintsSection cid={cid} />}
+        {hintsOn && !locked && b && !isAreaPending(b.lng, b.lat) && <UnknownReason cid={cid} hasName={!!(ov?.name ?? b.name ?? hintName ?? poi?.label)} />}
         <TriviaSection cid={cid} />
         {b ? (
           <dl className="kv kv--wide">

@@ -12,6 +12,7 @@
  * - 管理者には項目ごとに「確実（確認なしですぐ反映）」のチェックを出す（2026-12-02 ユーザー指示）。チェックした項目がある指摘は
  *   /api/admin-reports（action: "submit"）で送り、確実の項目は送信と同時にサイトの表示に反映する。残りの項目は今までどおり管理ページで見る
  */
+import { REASON_EXAMPLES, REASON_PREFIX } from "../domain/unknownReasons";
 import { useEffect, useMemo, useState } from "react";
 import { AUTH_CONFIGURED, useAuth } from "../auth/auth";
 import { fetchTrust, submitReport } from "./reportSubmit";
@@ -23,7 +24,7 @@ import { companyKey, rankCompanyEntries, useHintIndex, useHints } from "./Hints"
 /** この数だけ採用されたら翌月無料（functions/api/admin-reports.ts の REWARD_COUNT と同じ） */
 export const REWARD_COUNT = 5;
 
-type Field = "name" | "completion_year" | "height" | "levels" | "basement" | "company";
+type Field = "name" | "completion_year" | "height" | "levels" | "basement" | "company" | "note";
 export interface ReportChange {
   field: Field;
   role?: string | null;
@@ -340,7 +341,7 @@ export function ReportIssue({
           ...(a.from || a.to ? { valid_from: a.from || null, valid_to: a.to || null } : {}),
           ...(a.sure ? (isAdmin ? { sure: true } : { confident: true }) : {}),
         });
-      } else out.push({ field: a.kind as Field, action: "add", before: null, after: a.value.trim(), ...(a.sure ? (isAdmin ? { sure: true } : { confident: true }) : {}) });
+      } else out.push({ field: a.kind as Field, action: "add", before: null, after: (a.kind === "note" ? REASON_PREFIX : "") + a.value.trim(), ...(a.sure ? (isAdmin ? { sure: true } : { confident: true }) : {}) });
     }
     return out;
   };
@@ -398,6 +399,7 @@ export function ReportIssue({
     ...(!height ? ([["height", "高さ（m）"]] as [string, string][]) : []),
     ...(!levels ? ([["levels", "階数"]] as [string, string][]) : []),
     ...ROLE_OPTIONS.map(([r, l]) => [`company:${r}`, `${l}（会社）`] as [string, string]),
+    ["note", "わからない理由"],
   ];
 
   return (
@@ -508,6 +510,15 @@ export function ReportIssue({
                           <YearMonthInput value={a.value} label="竣工年" onChange={(v) => setAdd({ value: v })} />
                         ) : numeric ? (
                           <NumberInput value={a.value} field={a.kind as Field} label="追加する内容" onChange={(v) => setAdd({ value: v })} />
+                        ) : a.kind === "note" ? (
+                          <>
+                            <input type="text" list="reason-examples" value={a.value} maxLength={180} placeholder="例：施工会社は公開資料に載っていない" aria-label="わからない理由" onChange={(e) => setAdd({ value: e.target.value })} />
+                            <datalist id="reason-examples">
+                              {REASON_EXAMPLES.map((t) => (
+                                <option key={t} value={t} />
+                              ))}
+                            </datalist>
+                          </>
                         ) : (
                           <>
                             <CompanyInput value={a.value} label="追加する会社" onChange={(v) => setAdd({ value: v })} />

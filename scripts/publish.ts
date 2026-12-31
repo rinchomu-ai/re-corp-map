@@ -6,6 +6,7 @@
  *   public/data/demo/bundle.json    デモ：架空データ
  *   data/reports/withheld-*.json    公開差し止めの理由（非公開）
  */
+import { searchedOf } from "../src/domain/unknownReasons";
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -371,6 +372,36 @@ for (const t of read<{ buildings: HoujinHit[] }>("data/ingest/houjin/relations.j
   hintCount++;
 }
 
+// ---- 国・都道府県・市区町村の建物の設置者（2026-12-31。scripts/ingest/public-facilities.ts。国土数値情報 CC BY 4.0・建物名）----
+type PubFac = { cid: string; name: string; body: string; note: string; url: string; lng: number; lat: number; by: string };
+{
+  let added = 0, replaced = 0, otherName = 0;
+  for (const t of read<{ buildings: PubFac[] }>("data/ingest/public-facilities/relations.json", { buildings: [] }).buildings) {
+    const lc = localCentroid.get(t.cid);
+    // 位置だけで合わせたもので、その建物がすでに別の名前で登録されていれば付けない（民間ビルに入っている役所の窓口など）
+    const old = hints[t.cid]?.building_label;
+    if (old && t.by.endsWith("位置") && nameSimilarity(old, t.name) < 0.5) { otherName++; if (otherName <= 25) console.log("別の名前", old, "/", t.name); continue; }
+    const h = (hints[t.cid] ??= { building_label: t.name, wikidata_item: "", lng: lc?.[0] ?? t.lng, lat: lc?.[1] ?? t.lat, items: [] });
+    const items = h.items as { role: string; role_label: string; company: string; flags: string[]; reference_urls: string[] }[];
+    // 途中で切れた「国立大学法人」「○○大学教育学部」や、「県立」なのに市になっている設置者は、こちらに置き換える
+    const univ = t.body.startsWith("国立大学法人") ? t.body.slice(6) : null;
+    const pref = t.by === "建物名" && /[都道府県]$/.test(t.body) && /[都道府県][立営]/.test(t.name);
+    const kept = items.filter((x) => !(x.role === "other" && x.role_label === "設置者" && x.company !== t.body && ((univ && (x.company === "国立大学法人" || x.company.startsWith(univ))) || (pref && /[市区町村]$/.test(x.company)))));
+    replaced += items.length - kept.length;
+    hintCount -= items.length - kept.length;
+    h.items = kept as never;
+    if (kept.some((x) => x.company === t.body && ["other", "owner", "operator"].includes(x.role) && (x.role !== "other" || x.role_label === "設置者"))) continue;
+    if (t.by === "建物名" && kept.some((x) => x.role === "other" && x.role_label === "設置者")) continue; // すでに設置者があれば、名前からの判定は足さない
+    (h.items as unknown[]).push({
+      key: `other|jw:${t.body}`, role: "other", role_label: "設置者", company: t.body, company_wikidata: `jw:${t.body}`,
+      valid_from: null, valid_to: null, reference_urls: [t.url], flags: [t.note], source: t.by === "建物名" ? "osm" : "official_site",
+    });
+    hintCount++;
+    added++;
+  }
+  console.log({ public_facilities_added: added, establisher_replaced: replaced, other_name_skipped: otherName });
+}
+
 // ---- 公式サイトの物件一覧（crawl-portfolios.ts で自動取得・未検証）----
 // 地図の建物と照合できたものだけ。REIT は「所有」、それ以外の会社は「公式物件一覧に掲載」として載せる。
 // 同じ建物・同じ会社が Wikidata にもあれば「Wikidataと一致」を付ける（相互確認の目安）。
@@ -548,7 +579,7 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
   let fixed = 0, dropped = 0;
   for (const h of Object.values(hints)) {
     const items = h.items as { key: string; role: string; company: string; company_wikidata: string; flags: string[]; reference_urls: string[] }[];
-    if (!items.some((i) => /[:：]|稼働率|敷金|<!--/.test(i.company))) continue;
+    if (!items.some((i) => /[:：]|稼働率|敷金|<!--|-->/.test(i.company))) continue;
     const out: typeof items = [];
     for (const it of items) {
       const names = it.flags.includes("利用者の指摘で修正") ? null : stripLabels(it.company);
@@ -710,6 +741,13 @@ rmSync(join(ROOT, "public/data/hints"), { recursive: true, force: true });
 rmSync(join(ROOT, "public/data/hints.json"), { force: true });
 const split = splitHints(hintsFile as HintsFile);
 write("public/data/hints/index.json", split.index);
+// 会社が分からない理由：調べて見つからなかった記録だけ（まだ調べていないものは入れない。src/domain/unknownReasons.ts。2026-12-31）
+{
+  const src = read<{ buildings: Record<string, Parameters<typeof searchedOf>[0]> }>("data/focus/research.json", { buildings: {} }).buildings;
+  const rows = Object.entries(src).flatMap(([cid, r]) => ((v) => (v ? [[cid, v]] : []))(searchedOf(r)));
+  write("public/data/unknown-reasons.json", { buildings: Object.fromEntries(rows) });
+  console.log({ unknown_reasons: rows.length });
+}
 for (const [key, reg] of split.regions) write(`public/data/hints/r/${key}.json`, reg);
 // 詳細（出典URL・注意書き）のサーバー用の置き場所。直接は開けず、/api/detail が件数を確かめてから1棟分だけ返す（src/domain/hintBucket.ts。2026-12-17）
 {

@@ -21,7 +21,7 @@ export const REWARD_COUNT = 5;
 export const MONTH_PRICE_JPY = 980;
 
 export interface Change {
-  field: "name" | "completion_year" | "company" | "height" | "levels" | "basement";
+  field: "name" | "completion_year" | "company" | "height" | "levels" | "basement" | "note";
   role?: string | null;
   role_label?: string | null;
   action: "change" | "add" | "remove";
@@ -51,7 +51,7 @@ const clip = (s: unknown, n = 200) => (s === null || s === undefined ? null : St
 export function overrideRows(buildingKey: string, reportId: number, changes: Change[]) {
   return changes
     .filter((c) => c.include !== false && !c.sure_applied)
-    .filter((c) => ["name", "completion_year", "company", "height", "levels", "basement"].includes(c.field) && ["change", "add", "remove"].includes(c.action))
+    .filter((c) => ["name", "completion_year", "company", "height", "levels", "basement", "note"].includes(c.field) && ["change", "add", "remove"].includes(c.action))
     // 竣工年・高さ・階数は数字だけ
     .filter((c) => {
       if (c.action === "remove") return true;
@@ -59,6 +59,8 @@ export function overrideRows(buildingKey: string, reportId: number, changes: Cha
       if (c.field === "completion_year") return /^\d{4}(-\d{1,2})?$/.test(v);
       return !["height", "levels", "basement"].includes(c.field) || /^\d+$/.test(v);
     })
+    // note は「わからない理由」だけ受け取る（src/domain/unknownReasons.ts。2026-12-31）
+    .filter((c) => c.field !== "note" || (c.action === "add" && /^わからない理由：./.test(String(c.after ?? "").trim())))
     .filter((c) => c.action === "remove" || clip(c.after))
     .map((c) => ({
       building_key: buildingKey.replace(/^osm:/, "").slice(0, 200),
@@ -66,7 +68,7 @@ export function overrideRows(buildingKey: string, reportId: number, changes: Cha
       role: c.field === "company" ? clip(c.role, 40) : null,
       action: c.action,
       before: clip(c.before),
-      after: c.action === "remove" ? null : clip(String(c.after ?? "").normalize("NFKC")),
+      after: c.action === "remove" ? null : clip(c.field === "note" ? c.after : String(c.after ?? "").normalize("NFKC")),
       floors: c.field === "company" && c.action !== "remove" ? clip(c.floors, 60) : null,
       valid_from: c.field === "company" && c.action !== "remove" ? normalizePeriod(c.valid_from) : null,
       valid_to: c.field === "company" && c.action !== "remove" ? normalizePeriod(c.valid_to) : null,

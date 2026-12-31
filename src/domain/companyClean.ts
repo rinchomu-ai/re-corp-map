@@ -197,6 +197,8 @@ const LABEL_ANY = new RegExp(`(?:原|元)?${LABEL}:`);
 export function stripLabels(name: string): string[] | null {
   const s = name.normalize("NFKC").trim();
   if (/^https?:|^(?:File|ファイル):|^(?:[A-Z][a-z]-?)*\s*\d{1,2}:\d{2}-/.test(s) || new RegExp(`^(?:所有権|${LABEL}):$`).test(s)) return [];
+  // ウィキペディアの記入例のコメントの切れ端（「私立の場合は学校法人名 -->」）。後ろに名前があればそれだけ残す（2026-12-31）
+  if (/-->/.test(s)) return [s.replace(/^.*-->\s*/, "").trim()].filter(Boolean);
   if (/^:\S/.test(s)) return [s.slice(1).trim()];
   // 投資法人の開示の表で、となりの欄がくっついたもの（「竹中工務店九州支店稼働率100.0%」「○○敷金・保証金-」）
   const cut = s.replace(/(?:稼働率\s*[\d.]+\s*%|敷金・保証金.*|<!--.*)$/, "").trim();
