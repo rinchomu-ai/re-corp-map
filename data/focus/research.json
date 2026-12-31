@@ -1009635,6 +1009635,113 @@
      "note": "同じ敷地のB棟の資料にある会社。高さと広さがB棟と同じ棟（どの棟かは未確認）"
     }
    ]
+  },
+  "way/172016059": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "ライオンズタワー府中",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "安宅設計",
+     "source_url": "https://skyscraperclub.com/?p=13287",
+     "note": "所在地（宮町一丁目）と最高高さ97.5m（地図98.1m）で地図の建物に対応"
+    },
+    {
+     "role": "designer",
+     "company": "フジタ",
+     "source_url": "https://skyscraperclub.com/?p=13287",
+     "note": "所在地（宮町一丁目）と最高高さ97.5m（地図98.1m）で地図の建物に対応"
+    },
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://skyscraperclub.com/?p=13287",
+     "note": "所在地（宮町一丁目）と最高高さ97.5m（地図98.1m）で地図の建物に対応"
+    },
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://skyscraperclub.com/?p=13287",
+     "note": "所在地（宮町一丁目）と最高高さ97.5m（地図98.1m）で地図の建物に対応"
+    },
+    {
+     "role": "developer",
+     "company": "フジタ",
+     "source_url": "https://skyscraperclub.com/?p=13287",
+     "note": "所在地（宮町一丁目）と最高高さ97.5m（地図98.1m）で地図の建物に対応"
+    }
+   ],
+   "completed_year": 2000
+  },
+  "relation/1775182": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "A.CITYタワーズ ウエスト",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/building-japan/34hiroshima/01/008.html",
+     "note": "所在地（大塚西3丁目）と高さ約100mの2棟の並びで地図の建物に対応"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/building-japan/34hiroshima/01/008.html",
+     "note": "所在地（大塚西3丁目）と高さ約100mの2棟の並びで地図の建物に対応"
+    },
+    {
+     "role": "general_contractor",
+     "company": "テクノナイン",
+     "source_url": "https://skyskysky.net/building-japan/34hiroshima/01/008.html",
+     "note": "所在地（大塚西3丁目）と高さ約100mの2棟の並びで地図の建物に対応"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://skyskysky.net/building-japan/34hiroshima/01/008.html",
+     "note": "建築主として記載"
+    }
+   ]
+  },
+  "relation/1775183": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "A.CITYタワーズ イースト",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/building-japan/34hiroshima/01/009.html",
+     "note": "所在地（大塚西3丁目）と高さ約100mの2棟の並びで地図の建物に対応"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/building-japan/34hiroshima/01/009.html",
+     "note": "所在地（大塚西3丁目）と高さ約100mの2棟の並びで地図の建物に対応"
+    },
+    {
+     "role": "general_contractor",
+     "company": "テクノナイン",
+     "source_url": "https://skyskysky.net/building-japan/34hiroshima/01/009.html",
+     "note": "所在地（大塚西3丁目）と高さ約100mの2棟の並びで地図の建物に対応"
+    }
+   ]
+  },
+  "way/196992610": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "堺市役所 高層館",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "堺市",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%A0%BA%E5%B8%82%E5%BD%B9%E6%89%80",
+     "note": "市の庁舎。高層館は地上21階・高さ94.6mと記載（地図94.5m）"
+    }
+   ]
   }
  }
 }

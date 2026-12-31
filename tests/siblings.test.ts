@@ -6,6 +6,10 @@ const item = (role: string, company: string, flags: string[] = []): HintItem => 
 const bld = (name: string, lng: number, lat: number, items: HintItem[]): HintBuilding => ({ building_label: name, wikidata_item: "", lng, lat, items });
 
 describe("同じ名前の別の棟", () => {
+  it("合同庁舎の号館どうしは別の建物。同じ号館の本館・別館は同じ", () => {
+    expect(baseBuildingName("大阪合同庁舎1号館")).not.toBe(baseBuildingName("大阪合同庁舎3号館"));
+    expect(baseBuildingName("大阪合同庁舎2号館本館")).toBe(baseBuildingName("大阪合同庁舎2号館別館"));
+  });
   it("棟の違い（L棟・N棟・タワー棟・本館・イースト）を外して比べる。ふつうの名前はそのまま", () => {
     expect(baseBuildingName("M.M.タワーズ フォレシス L棟")).toBe(baseBuildingName("M.M.タワーズ フォレシス R棟"));
     expect(baseBuildingName("ルネッサンスシティN棟")).toBe("ルネッサンスシティ");

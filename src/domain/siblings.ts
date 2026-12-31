@@ -28,6 +28,8 @@ const baseNameMemo = new Map<string, string>();
 function baseBuildingNameOf(name: string): string {
   let s = name.normalize("NFKC").trim();
   for (let k = 0; k < 2; k++) {
+    // 合同庁舎の「1号館・4号館」は別々に建った建物なので、番号は外さない（2026-12-31。2号館の本館・別館は分け合う）
+    if (/合同庁舎.*\d号館$/.test(s)) break;
     const t = s.replace(WING, "").trim();
     if (t === s || t.length < 3) break;
     s = t;
