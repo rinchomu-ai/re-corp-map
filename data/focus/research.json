@@ -1009979,6 +1009979,32 @@
    ],
    "memo": "設計事務所の実績に駿河区曲金、26階、2010年竣工と記載。法人所在地の公開情報に曲金6丁目4番20号・建物名が載り、地図上の地点から約14m。隣のマークス・ザ・タワー東静岡とは別棟。",
    "completed_year": 2010
+  },
+  "way/887684425": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "横川五丁目第2アパート 4号棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京都",
+     "source_url": "https://skyscraperclub.com/?p=9029",
+     "note": "建築主として掲載"
+    },
+    {
+     "role": "designer",
+     "company": "東京都住宅局",
+     "source_url": "https://skyscraperclub.com/?p=9029",
+     "note": "設計者として掲載"
+    },
+    {
+     "role": "designer",
+     "company": "佐藤総合計画",
+     "source_url": "https://skyscraperclub.com/?p=9029",
+     "note": "設計者として掲載"
+    }
+   ],
+   "memo": "地図上の候補は墨田区横川5-9-4。資料の所在地・棟名と一致し、地上29階・最高部95.3m（実測94.2m）。JKK東京の棟別案内でも4号棟を確認。"
   }
  }
 }
