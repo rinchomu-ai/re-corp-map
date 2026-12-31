@@ -23,6 +23,7 @@ const BUREAU: [RegExp, string][] = [
   [/北海道/, "https://kouseikyoku.mhlw.go.jp/hokkaido/gyomu/gyomu/hoken_kikan/code_ichiran.html"],
   [/青森|岩手|宮城|秋田|山形|福島/, "https://kouseikyoku.mhlw.go.jp/tohoku/gyomu/gyomu/hoken_kikan/itiran.html"],
   [/茨城|栃木|群馬|埼玉|千葉|東京|神奈川|新潟|山梨|長野/, "https://kouseikyoku.mhlw.go.jp/kantoshinetsu/chousa/shitei.html"],
+  [/富山|石川|岐阜|静岡|愛知|三重/, "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/newpage_00287.html"],
   [/福井|滋賀|京都|大阪|兵庫|奈良|和歌山/, "https://kouseikyoku.mhlw.go.jp/kinki/tyousa/shinkishitei.html"],
   [/鳥取|島根|岡山|広島|山口/, "https://kouseikyoku.mhlw.go.jp/chugokushikoku/chousaka/iryoukikanshitei.html"],
   [/徳島|香川|愛媛|高知/, "https://kouseikyoku.mhlw.go.jp/shikoku/gyomu/gyomu/hoken_kikan/shitei/index.html"],
@@ -136,6 +137,9 @@ if (process.env.PART) { const [i, n] = process.env.PART.split("/").map(Number); 
 const cnt: Record<string, number> = {};
 const inc = (k: string) => (cnt[k] = (cnt[k] ?? 0) + 1);
 const A: any[] = [], B: any[] = [];
+/** 点が建物の外のとき：一番近い建物・2番目までの距離（m） */
+const M = 0.49; // z14 のタイル座標1つは、日本の真ん中あたりで約0.49m
+const out1 = (near: { cid: string; d: number; m2: number; name: string | null; building: string | null }[]) => ({ ncid: near[0].cid, nd: Math.round(near[0].d * M), nm2: Math.round(near[0].m2), nname: near[0].name, nb: near[0].building, nd2: Math.round((near[1]?.d ?? 999) * M), nbig: Math.round(Math.max(...near.filter((b) => b.d < 100).map((b) => b.m2))) });
 for (const x of items) {
   const g = geo[key(x)];
   let p: [number, number] | null = null, lv = "none";
@@ -148,12 +152,12 @@ for (const x of items) {
   if (hit.length) {
     // 同じ施設の棟が複数あるときは、施設名そのものの建物を選ぶ。なければ一番近いもの
     const best = hit.find((b) => normName(b.name!) === tail(x.name) || core(b.name!) === core(x.name)) ?? hit[0];
-    inc(x.t + ":名前で一致"); A.push({ ...x, cid: best.cid, bname: best.name, d: Math.round(best.d * 0.5), hits: hit.map((h) => h.cid), lv, p, m2: Math.round(best.m2), in: near[0]?.d === 0 ? near[0].cid : null, inm2: near[0]?.d === 0 ? Math.round(near[0].m2) : 0, big: Math.round(Math.max(...near.filter((b) => b.d < 100).map((b) => b.m2), 0)) });
+    inc(x.t + ":名前で一致"); A.push({ ...x, cid: best.cid, bname: best.name, d: Math.round(best.d * 0.5), hits: hit.map((h) => h.cid), lv, p, m2: Math.round(best.m2), ...(near[0].d > 0 ? out1(near) : {}), in: near[0]?.d === 0 ? near[0].cid : null, inm2: near[0]?.d === 0 ? Math.round(near[0].m2) : 0, big: Math.round(Math.max(...near.filter((b) => b.d < 100).map((b) => b.m2), 0)) });
     continue;
   }
   const inside = near[0]?.d === 0 ? near[0] : null;
   if (lv !== "full") { inc(x.t + ":番地まで・名前合わず"); continue; }
-  if (!inside) { inc(x.t + ":建物の外"); continue; }
+  if (!inside) { inc(x.t + ":建物の外"); if (near.length && !near[0].name) B.push({ ...x, cid: near[0].cid, bname: null, how: "外", ...out1(near), p }); continue; }
   if (inside.name) { inc(x.t + ":別の名前の建物"); B.push({ ...x, cid: inside.cid, bname: inside.name, how: "別名", p }); continue; }
   inc(x.t + ":番地だけで一致"); B.push({ ...x, cid: inside.cid, bname: null, how: "番地", m2: Math.round(inside.m2), big: Math.round(Math.max(...near.filter((b) => b.d < 100).map((b) => b.m2), 0)), building: inside.building, levels: inside.levels, height: inside.height, p });
 }

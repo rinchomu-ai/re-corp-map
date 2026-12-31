@@ -1,0 +1,6 @@
+import {readFileSync as R,writeFileSync as W} from "node:fs";import {unzip} from "./xlsx.mjs";
+function parseCsv(t){const o=[];let r=[],c="",q=false;for(let i=0;i<t.length;i++){const h=t[i];if(q){if(h==='"'){if(t[i+1]==='"'){c+='"';i++}else q=false}else c+=h}else if(h==='"')q=true;else if(h===","){r.push(c);c=""}else if(h==="\n"){r.push(c);o.push(r);r=[];c=""}else c+=h}return o}
+const out=[];let once=0;for(const e of unzip(R("koko.zip"))){if(!/認可_/.test(e.name)||/認可外/.test(e.name))continue;const rows=parseCsv(new TextDecoder("shift_jis").decode(e.data()));const H=rows[0];const i=re=>H.findIndex(h=>re.test(h));if(!once++){console.log(H.map((h,k)=>k+h).filter(h=>/施設|事業所/.test(h)&&!/本園・分園|備考|設備/.test(h)).slice(0,40).join(" "));console.log("緯度",i(/緯度/))}
+ const I={k:0,o:2,t:i(/^施設・事業所の種類|^施設等の種類|種類$/),n:-1};const base=H.findIndex((h,k)=>k>100&&/都道府県/.test(h));for(const r of rows.slice(1)){if(r.length<130)continue;out.push([r[0],r[2],r.slice(base-6,base+9).join("¦")])}}
+console.log(out.length);for(const x of out.filter((_,i)=>i%6000==0))console.log(x.join(" | "));const c={};for(const x of out)c[x[0]]=(c[x[0]]??0)+1;console.log(c);
+W("koko.json",JSON.stringify(out.map(x=>{const f=x[2].split("¦");return{kind:x[0],corp:x[1],type:f[1],name:f[3],pref:f[6],city:f[7],addr:f[8],bld:f[9],koritsu:f[12]}})));

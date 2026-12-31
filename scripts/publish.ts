@@ -127,7 +127,7 @@ function bundle(mode: BundleMode, dir: string): PublicBundle {
     evidence: g.evidence,
     facilities,
     images,
-    attributions: ["osm", "openfreemap", "plateau", "houjin", "kaigo", "wamnet", "kouseikyoku", "opendata"].map((k) => ({
+    attributions: ["osm", "openfreemap", "plateau", "houjin", "kaigo", "wamnet", "kokode", "kouseikyoku", "opendata"].map((k) => ({
       source: sources[k]?.name ?? k,
       text: sources[k]?.attribution_text ?? "",
       license: sources[k]?.license ?? "",

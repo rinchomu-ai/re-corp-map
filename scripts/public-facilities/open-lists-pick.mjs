@@ -25,6 +25,9 @@ for (const [cid, L] of by) {
   const { x, s, named } = U[0]; inc(`採用：${x.t}・${named ? "名前" : "位置"}`);
   out.push({ cid, name: named ? x.bname : x.name, body: x.org, note: `${s.title}（自治体のオープンデータ）の「${x.name}」${named ? "と、名前と位置が合う建物" : "の位置の建物（未確認）"}。設置者は一覧の自治体と名前から`, url: x.url, lng: +x.p[0].toFixed(6), lat: +x.p[1].toFixed(6), by: named ? "自治体一覧 名前一致" : "自治体一覧 位置" });
 }
+// ここdeサーチ（保育園・幼稚園）で、設置者が市区町村のもの（scripts/focus/public-lists/koko-*.mjs）
+const have = new Set(out.map((x) => x.cid));
+for (const x of JSON.parse(readFileSync("../re-corp-map-work/opendata/koko-pub.json", "utf8"))) if (!have.has(x.cid)) out.push(x);
 out.sort((a, b) => (a.cid < b.cid ? -1 : 1));
 writeFileSync("data/ingest/public-facilities/open-lists.json", `{"license":"各自治体のオープンデータ（CC BY など、出典を書けば使えるもの）","buildings":[\n${out.map((x) => JSON.stringify(x)).join(",\n")}\n]}\n`);
 console.table(cnt); console.log("棟", out.length);
