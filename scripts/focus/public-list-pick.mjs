@@ -24,7 +24,10 @@ for (const f of files) {
   for (const x of m.A) if (NG_NAME.test(x.bname) && !NG_NAME.test(x.name)) inc("附属の建物"); else if (x.d > 60 && !x.hits.includes(x.in)) inc("名前は合うが遠い"); else (by.get(x.cid) ?? by.set(x.cid, []).get(x.cid)).push({ ...x, how: "名前" });
   for (const x of m.B) {
     // 点が建物のすぐ外（5m以内）で、隣がまわりで一番大きい400㎡以上の建物：57棟中55棟が正しかった。6m以上は8割台なので使わない
-    if (x.how === "外" && x.nd <= 5 && x.nm2 >= 400) Object.assign(x, { how: "番地", m2: x.nm2, big: x.nbig, building: x.nb });
+    if (x.how === "外" && !/旅館|特建/.test(x.t) && x.nd <= 5 && x.nm2 >= 400) Object.assign(x, { how: "番地", m2: x.nm2, big: x.nbig, building: x.nb });
+    // 住居番号の点は玄関前の道路側に落ちる。旅館・特定建築物は「5m以内・一番大きい200㎡以上・2番目と4m以上の差」なら20棟中19棟が正しかった
+    if (x.how === "外" && /旅館|特建/.test(x.t) && x.nd <= 5 && x.nm2 >= 200 && x.nd2 - x.nd >= 4 && x.nm2 >= 0.95 * x.nbig && !NG_TAG.test(x.nb ?? "") && !(x.bld && !/^\d/.test(x.bld) && n(x.bld) !== n(x.name))) x.how = "正面";
+    if (x.how === "正面") { (by.get(x.cid) ?? by.set(x.cid, []).get(x.cid)).push(x); continue; }
     if (x.how !== "番地") continue;
     if (x.m2 < 400 || x.m2 < 0.95 * x.big) { inc("番地だけ：小さい・脇の建物"); continue; }
     if (x.t === "グループホーム" && x.m2 > 1200) { inc("番地だけ：グループホームに大きすぎ"); continue; }

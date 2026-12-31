@@ -1,0 +1,3 @@
+// アドレス・ベース・レジストリの住居マスターと位置参照（都道府県別）を2本ずつ取る
+import {existsSync as X,writeFileSync as W} from "node:fs";const UA={"User-Agent":"re-corp-map-ingest/0.1"};const q=[];for(let i=1;i<=47;i++)for(const k of ["mt_rsdtdsp_rsdt","mt_rsdtdsp_rsdt_pos"]){const p=String(i).padStart(2,"0");if(!X(`abr/${k}-${p}.zip`))q.push([k,p])}
+let ng=0;await Promise.all([0,1].map(async()=>{let j;while((j=q.shift())){const[k,p]=j;try{const r=await fetch(`https://data.address-br.digital.go.jp/${k}/pref/${k}_pref${p}.csv.zip`,{headers:UA,signal:AbortSignal.timeout(180000)});if(!r.ok)throw new Error(r.status);W(`abr/${k}-${p}.zip`,Buffer.from(await r.arrayBuffer()))}catch(e){ng++;console.log(k,p,String(e))}}}));console.log("取得終わり 失敗",ng);

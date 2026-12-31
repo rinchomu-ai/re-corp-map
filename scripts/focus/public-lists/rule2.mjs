@@ -1,0 +1,11 @@
+import {readFileSync as R} from "node:fs";const J=f=>JSON.parse(R(f,"utf8"));const D=[1,2,3].flatMap(i=>J(`dk${i}.json`).B);
+const truth=new Map();for(const[cid,v]of J("koko-hit.json"))for(const z of v){const k=z.x.pref+z.x.name;(truth.get(k)??truth.set(k,new Set()).get(k)).add(cid)}
+const T=D.filter(x=>truth.has(x.pref+x.name)).map(x=>({...x,ok:truth.get(x.pref+x.name)}));console.log("全",D.length,"正解つき",T.length,"正解が近く8棟に入る",T.filter(x=>x.near.some(b=>x.ok.has(b[0]))).length);
+const rank=T.map(x=>x.near.findIndex(b=>x.ok.has(b[0])));const c={};for(const r of rank)c[r]=(c[r]??0)+1;console.log("順位",c);
+const dist=T.map((x,i)=>rank[i]>=0?x.near[rank[i]][1]:null).filter(x=>x!=null).sort((a,b)=>a-b);console.log("正解までの距離 10/50/90%",dist[dist.length*.1|0],dist[dist.length*.5|0],dist[dist.length*.9|0]);
+const m2=T.map((x,i)=>rank[i]>=0?x.near[rank[i]][2]:null).filter(x=>x).sort((a,b)=>a-b);console.log("正解の広さ 10/50/90%",m2[m2.length*.1|0],m2[m2.length*.5|0],m2[m2.length*.9|0]);
+const NG=/^(house|detached|terrace|apartments|residential|office|government|shrine|temple|church|train_station|transportation|greenhouse|parking|garages?|roof|industrial|warehouse|retail|supermarket|commercial|service|farm_auxiliary|barn|shed|hospital|hotel|dormitory)$/;const nm=s=>(s??"").normalize("NFKC").replace(/[\s・]/g,"");
+const pick=(x,dm,mn,gap,r2)=>{const n=x.near;const a=n[0];if(!a||a[1]>dm||a[2]<mn||a[2]>4000)return null;if(a[3]&&!x.ok?.has(a[0]))return null;if(NG.test(a[4]??"")||(a[6]??0)>20||(a[5]??0)>5)return null;if(n[1]&&n[1][1]-a[1]<gap)return null;const o=Math.max(0,...n.slice(1).filter(b=>b[1]<40).map(b=>b[2]));return a[2]<o*r2?null:a};
+const out=[];for(const dm of [6,8,10,12,15])for(const mn of [200,300,400])for(const gap of [0,4,6,8])for(const r2 of [1.2,2]){let g=0,b=0;for(const x of T){const a=pick(x,dm,mn,gap,r2);if(a)x.ok.has(a[0])?g++:b++}out.push([g/(g+b),g,b,D.filter(x=>!truth.has(x.pref+x.name)&&pick(x,dm,mn,gap,r2)).length,`${dm}m ${mn}㎡ 差${gap} ×${r2}`])}
+for(const o of out.filter(o=>o[0]>=.88).sort((a,b)=>b[3]-a[3]).slice(0,14))console.log((100*o[0]).toFixed(1)+"%",o[1],o[2],"全体",o[3],o[4]);
+for(const x of T){const a=pick(x,10,300,4,1.2);if(a&&!x.ok.has(a[0]))console.log("誤",x.pref,x.name,JSON.stringify(a),"正",[...x.ok][0],JSON.stringify(x.near.find(b=>x.ok.has(b[0]))??"遠い"))}

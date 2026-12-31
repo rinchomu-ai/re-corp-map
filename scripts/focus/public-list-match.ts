@@ -18,7 +18,7 @@ const W = join(import.meta.dirname, "..", "..", "..", "re-corp-map-work");
 const D = join(W, "opendata");
 const J = (p: string) => JSON.parse(readFileSync(p, "utf8"));
 type Item = { t: string; name: string; org: string; pref: string; addr: string; url: string; bld: string; lng?: number | null; lat?: number | null; size?: number | null };
-const OPEN = ["kaigo", "wam", "extra"]; // 緯度経度と法人名が最初から入っている一覧
+const OPEN = ["kaigo", "wam", "extra", "kokom", "tkom"]; // 緯度経度と法人名が最初から入っている一覧
 const BUREAU: [RegExp, string][] = [
   [/北海道/, "https://kouseikyoku.mhlw.go.jp/hokkaido/gyomu/gyomu/hoken_kikan/code_ichiran.html"],
   [/青森|岩手|宮城|秋田|山形|福島/, "https://kouseikyoku.mhlw.go.jp/tohoku/gyomu/gyomu/hoken_kikan/itiran.html"],
@@ -80,8 +80,10 @@ function nameHit(x: Item, b: string | null) {
 // ---- 建物の形：1タイルを1回だけ読む（items をタイル順に並べて回す） ----
 const fh = await open(join(W, "out/japan-buildings.pmtiles"), "r");
 const pm = new PMTiles({ getKey: () => "japan", getBytes: async (o: number, l: number) => { const b = Buffer.alloc(l); await fh.read(b, 0, l, o); return { data: b.buffer.slice(b.byteOffset, b.byteOffset + l) as ArrayBuffer }; } });
-type Shape = { cid: string; name: string | null; building: string | null; levels: number | null; height: number | null; rings: { x: number; y: number }[][]; box: [number, number, number, number]; m2: number };
+type Shape = { cid: string; name: string | null; building: string | null; levels: number | null; height: number | null; cx: number; cy: number; rings: { x: number; y: number }[][]; box: [number, number, number, number]; m2: number };
 const N = 2 ** 14;
+/** 建物の真ん中の経度・緯度 */
+const mid = (x: number, y: number, b: number[], E: number) => ({ cx: ((x + (b[0] + b[2]) / 2 / E) / N) * 360 - 180, cy: (Math.atan(Math.sinh(Math.PI * (1 - (2 * (y + (b[1] + b[3]) / 2 / E)) / N))) * 180) / Math.PI });
 const cache = new Map<string, Promise<Shape[]>>();
 const load = async (x: number, y: number): Promise<Shape[]> => {
   const r = await pm.getZxy(14, x, y);
@@ -97,7 +99,7 @@ const load = async (x: number, y: number): Promise<Shape[]> => {
       a += g[j].x * g[k].y - g[k].x * g[j].y;
       box[0] = Math.min(box[0], g[k].x); box[1] = Math.min(box[1], g[k].y); box[2] = Math.max(box[2], g[k].x); box[3] = Math.max(box[3], g[k].y);
     }
-    out.push({ cid: String(q.cid), name: (q.name as string) ?? null, building: typeof q.building === "string" ? q.building : null, levels: typeof q.levels === "number" ? q.levels : null, height: typeof q.height === "number" ? q.height : null, rings, box, m2: (Math.abs(a) / 2) * u * u });
+    out.push({ cid: String(q.cid), name: (q.name as string) ?? null, building: typeof q.building === "string" ? q.building : null, levels: typeof q.levels === "number" ? q.levels : null, height: typeof q.height === "number" ? q.height : null, ...mid(x, y, box, L.extent), rings, box, m2: (Math.abs(a) / 2) * u * u });
   }
   return out;
 };
@@ -148,6 +150,7 @@ for (const x of items) {
   else if (!g) { inc(x.t + ":座標まだ"); continue; }
   if (!p || lv === "none") { inc(x.t + ":番地まで出ない"); continue; }
   const near = await tiles.near(p[0], p[1], 250);
+  if (process.env.DUMP) { B.push({ ...x, lv, p, near: near.slice(0, Math.max(8, Number(process.env.DUMP))).map((b) => [b.cid, +(b.d * M).toFixed(1), Math.round(b.m2), b.name, b.building, b.levels, b.height, +b.cx.toFixed(6), +b.cy.toFixed(6)]) }); continue; }
   const hit = near.filter((b) => nameHit(x, b.name));
   if (hit.length) {
     // 同じ施設の棟が複数あるときは、施設名そのものの建物を選ぶ。なければ一番近いもの
