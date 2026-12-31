@@ -103,6 +103,8 @@ for (const f of readdirSync(PL).filter((f) => f.endsWith(".json") && f !== "inde
     if (rows.has(cid) || text[cid]) judge(cid, h);
   }
 }
+// 国のデータに混ざっていた仮の値（熱海の 112.8m など。data/curated/height-placeholders.json。2026-12-31）
+for (const g of JSON.parse(readFileSync(join(ROOT, "data/curated/height-placeholders.json"), "utf8")).groups as { cids: string[] }[]) fix.push(...g.cids);
 // PLATEAU 実測がない建物（OSM の高さ×OSM の階数など）
 for (const cid of new Set([...rows.keys(), ...Object.keys(text)])) if (!seen.has(cid)) judge(cid, null);
 

@@ -126,6 +126,10 @@ const extraRequested = new Set<string>();
 const extraByArea = new Map<string, { area: { key: string }; features: ExtraBuildings["features"] }>();
 const EXTRA_AREA_CAP = typeof navigator !== "undefined" && (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) ? 5 : Infinity;
 
+/** 高さが測れていない形（岐阜市の 9999 m）は、天まで届く柱になるので描かない（2026-12-31） */
+export const usableExtras = <T extends { properties?: unknown }>(fs: T[]): T[] =>
+  fs.filter((f) => ((h) => h > 0 && h < 700)(Number((f.properties as { h?: unknown } | null)?.h)));
+
 /** 範囲に重なる地域のうち、まだ読んでいないものの「地図にない建物」を読む。読めたら、これまでの分と合わせた全体を返す */
 export function loadExtraBuildingsIn(view: [number, number, number, number]): Promise<ExtraBuildings | null>[] {
   return [
@@ -138,7 +142,7 @@ export function loadExtraBuildingsIn(view: [number, number, number, number]): Pr
             .then((r) => (r.ok ? r.json() : { features: [] }))
             .catch(() => ({ features: [] }))
             .then((f: Partial<ExtraBuildings>) => {
-              extraByArea.set(a.key, { area: a, features: f.features ?? [] });
+              extraByArea.set(a.key, { area: a, features: usableExtras(f.features ?? []) });
             }),
         ),
       );
