@@ -1010532,6 +1010532,111 @@
     }
    ],
    "memo": "IDと棟の対応は未確認。ホテル公式住所は徳島市寺島本町西1丁目61番地。大林組の記録では同駅前複合ビルに18階建てホテル棟がある。候補高さ74.1m・面積2028㎡がホテル棟の輪郭に合う可能性が高い。"
+  },
+  "way/196992607": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "堺市役所 本館",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "堺市",
+     "source_url": "https://www.city.sakai.lg.jp/shisei/gaiyo/annai/hontyousyakensetugaiyou.html",
+     "note": "市の本庁舎。本館は地上12階・最高部59.8m（地図62.1m）。高層館の隣"
+    }
+   ],
+   "completed_year": 2003
+  },
+  "way/116479875": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "国立成育医療研究センター",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "国立成育医療研究センター",
+     "source_url": "https://www.ms-edi.co.jp/works/460",
+     "note": "地下2階・地上12階の病院。所在地（大蔵2丁目10-1）で地図の建物に対応"
+    }
+   ]
+  },
+  "way/339708486": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "日本赤十字社愛知医療センター名古屋第一病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "日本赤十字社",
+     "source_url": "https://www.nagoya-1st.jrc.or.jp/",
+     "note": "所在地（道下町3丁目35）で地図の建物に対応。どの病棟かは未確認"
+    }
+   ]
+  },
+  "way/658738967": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "東京都健康長寿医療センター",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京都健康長寿医療センター",
+     "source_url": "https://www.tmghig.jp/",
+     "note": "所在地（栄町35-2）で地図の建物に対応"
+    }
+   ],
+   "completed_year": 2013
+  },
+  "relation/2463964": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "東京拘置所",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.moj.go.jp/content/001439531.pdf",
+     "note": "法務省の施設（小菅1-35-1）。敷地内でいちばん大きい庁舎"
+    }
+   ]
+  },
+  "way/181579893": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "住友不動産飯田橋ファーストビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://skyscraperclub.com/?p=9976",
+     "note": "所在地（後楽2-5-1）と最高高さ63.2m（地図66.3m）で地図の建物に対応"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://skyscraperclub.com/?p=9976",
+     "note": "資料の表記は「鴻池・東亜・浅沼・五洋建設の共同企業体」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東亜建設工業",
+     "source_url": "https://skyscraperclub.com/?p=9976",
+     "note": "資料の表記は「鴻池・東亜・浅沼・五洋建設の共同企業体」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "浅沼組",
+     "source_url": "https://skyscraperclub.com/?p=9976",
+     "note": "資料の表記は「鴻池・東亜・浅沼・五洋建設の共同企業体」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://skyscraperclub.com/?p=9976",
+     "note": "資料の表記は「鴻池・東亜・浅沼・五洋建設の共同企業体」"
+    }
+   ],
+   "completed_year": 2000
   }
  }
 }
