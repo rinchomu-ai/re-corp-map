@@ -84,8 +84,14 @@
     "license": "文部科学省ウェブサイト利用規約（出典を書けば利用可）",
     "license_url": "https://www.mext.go.jp/b_menu/1351168.htm"
   },
+  "kanchomeibo": {
+    "name": "登録支援機関登録簿（出入国在留管理庁）・免許等を受けている事業者一覧（金融庁）",
+    "attribution_text": "出入国在留管理庁「登録支援機関登録簿」、金融庁「免許・許可・登録等を受けている事業者一覧」を加工して作成",
+    "license": "各省庁のウェブサイト利用規約（出典を書けば利用可）",
+    "license_url": "https://www.fsa.go.jp/menkyo/menkyo.html"
+  },
   "opendata": {
-    "name": "自治体のオープンデータ（公共施設・公営住宅・旅館業・特定建築物の一覧）",
+    "name": "自治体のオープンデータ（公共施設・公営住宅・旅館業・特定建築物・食品営業許可・美容所などの一覧）",
     "attribution_text": "各自治体のオープンデータを加工して作成。自治体名と元のページは、建物ごとの出典に書いています",
     "license": "CC BY など",
     "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
