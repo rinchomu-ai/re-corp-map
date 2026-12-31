@@ -5819,6 +5819,126 @@
    ],
    "memo": "地図上の名称・天神橋二丁目の位置が公式案内と一致。地図データの高さ53.9mは未確認"
   },
+  "way/173873454": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "アトラスタワー小石川",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "旭化成ホームズ",
+     "source_url": "https://koishikawa.afr-mansion.com/outline/",
+     "note": "公式物件概要の分譲会社欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://koishikawa.afr-mansion.com/outline/",
+     "note": "公式物件概要の施工会社欄に記載"
+    },
+    {
+     "role": "property_manager",
+     "company": "野村不動産パートナーズ",
+     "source_url": "https://koishikawa.afr-mansion.com/outline/",
+     "note": "公式物件概要の管理会社欄に記載"
+    }
+   ],
+   "memo": "公式物件概要の住所は小石川1丁目9番14号、地上28階、建築面積1,372.87㎡。地図位置と町丁目が合い、対象形状1,393㎡と近い"
+  },
+  "way/1458163785": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "グレーシアタワーズ所沢",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "所沢寿町西地区共同ビル建設組合",
+     "source_url": "https://www.city.tokorozawa.saitama.jp/kurashi/jutaku/shigaichijigyo/yuryoukenchiku/yuryou_kotobukinishi.html",
+     "note": "所沢市資料の所沢寿町西地区事業の施行者欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://www.penta-ocean.co.jp/business/project/work/facility/house/019.html",
+     "note": "公式施工実績にグレーシアタワーズ所沢を掲載"
+    },
+    {
+     "role": "designer",
+     "company": "GA建築設計社",
+     "source_url": "https://gaken.co.jp/project/",
+     "note": "公式プロジェクト一覧に2006年竣工、所沢市、B1/31階、共同住宅として掲載"
+    }
+   ],
+   "memo": "候補形状は高さ96m・面積2,492㎡。所沢市の資料で事業名と寿町536番4外を確認。公開建物諸元のタワー棟は高さ96.08m・面積2,502.16㎡で数値が近い"
+  },
+  "way/271810680": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": null,
+   "relations": [
+    {
+     "role": "owner",
+     "company": "サムティ",
+     "source_url": "https://bb-building.net/tatemono/osaka/985.html",
+     "note": "建物資料に2009年の取得先として記載。取得時点の所有関係"
+    }
+   ],
+   "memo": "所在地は大阪市淀川区西中島5丁目14-10、11階。地図形状との位置差は約7m。資料名はサムティ新大阪フロントビル、現地図名は新大阪トヨタビルのため改称経緯は未確認"
+  },
+  "way/226318135": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "大阪デザイナー専門学校",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "安達学園",
+     "source_url": "https://bb-building.net/tatemono/osaka/1068.html",
+     "note": "建築主欄に学校法人安達学園と記載"
+    }
+   ],
+   "memo": "大阪市北区堂島2丁目3-20、8階。地図形状との位置差は約3m"
+  },
+  "way/180240840": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": null,
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日食",
+     "source_url": "https://bb-building.net/tatemono/osaka/1121.html",
+     "note": "日食ビルの建築主として記載"
+    }
+   ],
+   "memo": "資料は大阪市北区野崎町9-10、10階・実測43.5m。地図形状との位置差は約4m。現地図名「sowasビル」と資料名が異なるため、改称は未確認"
+  },
+  "way/239020769": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": null,
+   "relations": [
+    {
+     "role": "developer",
+     "company": "加賀ハイテック",
+     "source_url": "https://bb-building.net/tatemono/osaka/877.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://bb-building.net/tatemono/osaka/877.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "KR建築研究所",
+     "source_url": "https://bb-building.net/tatemono/osaka/877.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "資料は大阪市中央区南船場2丁目2-6、10階・実測40.8m。地図形状との位置差は約4m。地図表示名「フェニックス南船場」と資料名が異なり、改称かは未確認"
+  },
   "way/157084824": {
    "checked_at": "2026-11-08",
    "unknown": [],
