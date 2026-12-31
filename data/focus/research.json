@@ -988778,13 +988778,25 @@
    "checked_at": "2026-12-31",
    "unknown": [
     "developer",
-    "owner",
     "general_contractor",
     "designer"
    ],
    "name": "NTT大通4丁目ビル",
-   "relations": [],
-   "memo": "OpenStreetMapの名前と国土地理院の空中写真（屋上に赤白の通信鉄塔）で確認。130.4mは鉄塔込みの高さとみられ、建物は7階建て。会社を書いた資料は見つからなかった（NTTグループのどの会社の所有か書いた資料なし）"
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東日本電信電話",
+     "source_url": "https://www.city.sapporo.jp/shobo/shokai/keiyaku/documents/kousyokansisenkoutyousyo2023.pdf",
+     "note": "札幌市の2023年見積調書に所有者として記載"
+    },
+    {
+     "role": "property_manager",
+     "company": "東日本電信電話",
+     "source_url": "https://www.city.sapporo.jp/shobo/shokai/keiyaku/documents/kousyokansisenkoutyousyo2023.pdf",
+     "note": "札幌市の2023年見積調書に管理者として記載"
+    }
+   ],
+   "memo": "NTTファシリティーズ公式資料では1957年竣工・1966年増築・地上7階。札幌市の2023年書類に東日本電信電話の所有・管理と記載。PLATEAUの130.4mは建物本体ではなく屋上の通信設備を含むと判断。"
   },
   "way/380322312": {
    "checked_at": "2026-12-31",
