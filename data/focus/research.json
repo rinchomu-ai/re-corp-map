@@ -1010061,6 +1010061,39 @@
    ],
    "memo": "資料の住所は荒川区荒川1-39-11、地上31階・最高部90.9m。資料の地図位置は地図上の建物から約14mで、高さ93.9mとも近い。",
    "completed_year": 2002
+  },
+  "way/248624190": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "エルザ世田谷",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://www.daikyo-anabuki.co.jp/bunjyo/elsa-setagaya/outline/",
+     "note": "分譲会社として掲載"
+    },
+    {
+     "role": "designer",
+     "company": "三井住友建設",
+     "source_url": "https://www.daikyo-anabuki.co.jp/bunjyo/elsa-setagaya/outline/",
+     "note": "設計共同企業体の構成会社として掲載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://www.daikyo-anabuki.co.jp/bunjyo/elsa-setagaya/outline/",
+     "note": "施工会社として掲載"
+    },
+    {
+     "role": "property_manager",
+     "company": "大京アステージ",
+     "source_url": "https://www.daikyo-anabuki.co.jp/bunjyo/elsa-setagaya/outline/",
+     "note": "管理会社として掲載"
+    }
+   ],
+   "memo": "公式概要の住所は北烏山6-11-3、29階、2005年竣工。公開地図の地点は候補建物から約21mで、最高部高さ96.2mも実測95.8mと一致。",
+   "completed_year": 2005
   }
  }
 }
