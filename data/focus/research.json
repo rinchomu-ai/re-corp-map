@@ -1009742,6 +1009742,89 @@
      "note": "市の庁舎。高層館は地上21階・高さ94.6mと記載（地図94.5m）"
     }
    ]
+  },
+  "way/388599058": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "マークス・アネシスタワー東静岡",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "静岡鉄道",
+     "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/009.html",
+     "note": "所在地（東静岡1丁目）と高さ98m（地図97.5m）で地図の建物に対応"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/009.html",
+     "note": "所在地（東静岡1丁目）と高さ98m（地図97.5m）で地図の建物に対応"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/009.html",
+     "note": "所在地（東静岡1丁目）と高さ98m（地図97.5m）で地図の建物に対応"
+    }
+   ],
+   "completed_year": 2014
+  },
+  "way/309531955": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "興和住生築地ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "新興ビルディング",
+     "source_url": "https://skyscraperclub.com/?p=10518",
+     "note": "所在地（築地7丁目）と最高高さ約94m（地図95.3m）で地図の建物に対応。建築主は資料により興和不動産とも記載"
+    },
+    {
+     "role": "designer",
+     "company": "日本設計",
+     "source_url": "https://skyscraperclub.com/?p=10518",
+     "note": "所在地（築地7丁目）と最高高さ約94m（地図95.3m）で地図の建物に対応。建築主は資料により興和不動産とも記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyscraperclub.com/?p=10518",
+     "note": "所在地（築地7丁目）と最高高さ約94m（地図95.3m）で地図の建物に対応。建築主は資料により興和不動産とも記載"
+    }
+   ],
+   "completed_year": 1985
+  },
+  "way/1056161160": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "シテヌーブ北千住30 A棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "西洋環境開発",
+     "source_url": "https://skyscraperclub.com/?p=8298",
+     "note": "所在地（千住曙町41番）の位置と最高高さ93.6m（地図93.8m）で地図の建物に対応"
+    },
+    {
+     "role": "designer",
+     "company": "日建ハウジングシステム",
+     "source_url": "https://skyscraperclub.com/?p=8298",
+     "note": "所在地（千住曙町41番）の位置と最高高さ93.6m（地図93.8m）で地図の建物に対応"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyscraperclub.com/?p=8298",
+     "note": "所在地（千住曙町41番）の位置と最高高さ93.6m（地図93.8m）で地図の建物に対応。資料の表記は「竹中・青木JV」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "青木建設",
+     "source_url": "https://skyscraperclub.com/?p=8298",
+     "note": "所在地（千住曙町41番）の位置と最高高さ93.6m（地図93.8m）で地図の建物に対応。資料の表記は「竹中・青木JV」"
+    }
+   ]
   }
  }
 }
