@@ -1010361,6 +1010361,57 @@
      "note": "竣工時の施工者として記載。"
     }
    ]
+  },
+  "way/1301970890": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "ブリリアタワー所沢ロジュマン",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://bt-tokorozawa.com/outline/",
+     "note": "公式物件概要に分譲会社として記載。"
+    },
+    {
+     "role": "developer",
+     "company": "MID都市開発",
+     "source_url": "https://bt-tokorozawa.com/outline/",
+     "note": "公式物件概要に分譲会社として記載。"
+    },
+    {
+     "role": "designer",
+     "company": "GA建築設計社",
+     "source_url": "https://bt-tokorozawa.com/outline/",
+     "note": "公式物件概要に設計会社として記載。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西武建設",
+     "source_url": "https://bt-tokorozawa.com/outline/",
+     "note": "公式物件概要に施工会社として記載。"
+    },
+    {
+     "role": "property_manager",
+     "company": "東京建物アメニティサポート",
+     "source_url": "https://bt-tokorozawa.com/outline/",
+     "note": "公式物件概要に管理会社として記載。"
+    }
+   ],
+   "memo": "IDと棟の対応は未確認。候補の位置は所沢市資料の寿町521番1外・J街区と合い、候補高さ80.2mは別資料の約81m、候補面積1486㎡は公式建築面積1591.39㎡に近い。所沢市資料は名称と25階を確認。"
+  },
+  "way/171730029": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "Sタワー・内田洋行新川第2オフィス",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "久米設計",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_1538.html",
+     "note": "大林組公式実績に設計者として記載。中央区の公式資料にある建物名・新川二丁目3番・高さ81.25mが候補の位置・高さ81.3mと一致。"
+    }
+   ]
   }
  }
 }
