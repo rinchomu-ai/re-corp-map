@@ -27,17 +27,20 @@ const same = (o: { c: string; d: number }[], f: (c: string) => string | null) =>
 const DROP = /旧|跡|元(?=.{0,3}(?:小|中|役))|閉|廃|予定|計画|仮設|仮庁舎|バス停|前店|前$|入口|ATM|駐車|駐輪|公衆便所|トイレ|便所|倉庫$|物置|車庫$/;
 const PUB = /(?:公民館|図書館|体育館|庁舎|市民会館|市民センター|文化会館|文化センター|資料館|博物館|美術館|コミュニティ(?:センター|ーセンター)|保健センター|福祉センター|総合センター|交流センター|交流館|児童館|児童センター|学習センター|生涯学習館|スポーツセンター|武道館|温水プール|給食センター|学校給食|消防団.{0,12}|消防署.{0,12}|防災センター|支所|出張所|連絡所|市民館|公会堂|勤労青少年ホーム|老人福祉センター|隣保館|斎場|火葬場|水道局.{0,8}|浄水場.{0,6}|こども館|子育て支援センター)$/;
 const NOTPUB = /農業協同|農協|JA|漁協|漁業|組合|商工会|社会福祉協議会|社協|医師会|歯科|法人|会社|シルバー人材|観光協会|森林|自治会|町内会|区民館|労働|銀行|信用|郵便|大学|私立|民間|ビル|マンション|駅|店$|病院|寺|神社/;
+/** 自治体名そのもので始まるときだけ使う、広めの施設の名前（2027-01-01・12回目） */
+const PUB2 = /(?:保育園|保育所|幼稚園|こども園|小学校|中学校|弓道場|テニスコート|プール|体育場|運動場|球場|野球場|記念館|清掃工場|清掃センター|クリーンセンター|処理場|処理センター|ポンプ場|備蓄倉庫|防災倉庫|収納庫|水防倉庫|車庫|ステーション|公営住宅|職員住宅|教職員住宅|教員住宅|診療所|役場.{0,8}|市役所.{0,10}|区役所.{0,10}|卸売市場|民会館|公会堂|集会所|憩の家|いこいの家|調理場|教育委員会|消防本部|消防署.{0,8}|分団.{0,8}|埋蔵文化財.{0,8}|(?:ふれあい|福祉|保健|老人|高齢者|介護|子育て|女性|青少年|市民|町民|区民|村民|農村|改善|研修|環境|下水道|水道|浄化|産業|観光|文化|体育|総合|地域|生活|情報|防災|消防|教育|児童|障害者).{0,10}センター.{0,6}|総合福祉会館|福祉会館|避難タワー)$/;
+const NOTPUB2 = /包括支援|介護支援|動物|ガス|JR|イオン|第三セクター|医師|薬剤師|振興会|協会|協議会|福祉会(?!館)|指定管理|仮設|駅前|マーケット|サービスステーション|給油|ENEOS/;
 /** 設置者 */
 function establisher(raw: string, lng: number, lat: number): { body: string; why: string; kind: string } | null {
   const s = N(raw); if (DROP.test(s)) return null;
   if (/(?:交番|駐在所|警察署|警察署(?:本館|別館|庁舎)|幹部交番|警察署.{1,10}(?:交番|駐在所|警察官派出所|分庁舎))$/.test(s) && !/防犯|ふれあい|自主|民間|皇宮|店/.test(s)) { const p = same(near(lng, lat), prefOf); return p ? { body: p, why: "警察の施設なので、所在地の都道府県", kind: "警察" } : null; }
   // 国の庁舎。貸しビルに入ることの多いハローワーク・年金事務所は入れない
   if (/^(?:[^店駅前]{0,14})(?:税務署|国税局|(?:地方|家庭|簡易|高等)裁判所|(?:地方|区)検察庁|法務局|労働基準監督署|刑務所|拘置所|少年院|少年鑑別所|海上保安(?:部|署|本部)|自衛隊[^ ]{0,10}|駐屯地|気象台|(?:河川|国道|河川国道|砂防|港湾)事務所)(?:庁舎|本館|別館|.{1,6}(?:支部|支局|出張所))?$/.test(s) && !/県|都道|府|市営|協力|税理/.test(s.replace(/都|京都/, ""))) return { body: "国", why: "国の機関の庁舎の名前", kind: "国の庁舎" };
-  if (/消防団/.test(s) && !/本部町|協議会|記念|会館/.test(s) || /分団.{0,6}(?:詰所|屯所|器具庫|機械器具置場|消防小屋)$/.test(s)) { const o = near(lng, lat); const w = s.match(/^(.{1,6}?[市町村])消防団/)?.[1], b = (w && o.filter((x) => x.d < 6).map((x) => cityOf(x.c)).find((c) => c && N(c) === w)) || same(o, cityOf); return b && prefOf(o[0].c) !== "東京都" ? { body: b, why: "消防団の施設は市町村のもの", kind: "消防団" } : null; }
+  if (/消防団/.test(s) && !/私設|本部町|協議会|記念|会館/.test(s) || /分団.{0,6}(?:詰所|屯所|器具庫|機械器具置場|消防小屋)$/.test(s)) { const o = near(lng, lat); const w = s.match(/^(.{1,6}?[市町村])消防団/)?.[1], b = (w && o.filter((x) => x.d < 6).map((x) => cityOf(x.c)).find((c) => c && N(c) === w)) || same(o, cityOf); return b && (prefOf(o[0].c) !== "東京都" || (w && N(b) === w && /[市町村]$/.test(b))) ? { body: b, why: "消防団の施設は市町村のもの", kind: "消防団" } : null; }
   if (/^UR都市機構/.test(s)) return { body: "UR都市機構", why: "名前がUR都市機構", kind: "UR" };
   if (/^NHK.{0,10}(?:放送局|放送会館|放送センター|支局|送信所|放送所|中継局|会館)/.test(s)) return { body: "日本放送協会", why: "NHKの施設の名前", kind: "NHK" };
   if (/^NTT(?:西日本|東日本)/.test(s) || /^NTT.{1,12}(?:電話交換(?:センター?|センタ|所|局)|交換局|交換所|電話局)$/.test(s)) { const pr = same(near(lng, lat), prefOf); if (!pr) return null; const east = PREFS.indexOf(pr) <= 14 || /山梨県|長野県/.test(pr); const b = east ? "NTT東日本" : "NTT西日本"; return (/^NTT[西東]日本/.test(s) && !s.startsWith(b)) ? null : { body: b, why: "NTTの電話局の名前と所在地（東日本・西日本の営業地域）", kind: "NTT" }; }
-  if (!/[都道府県市区町村][立営]/.test(s) && !(PUB.test(s) && !NOTPUB.test(s) && /[市区町村]/.test(s))) return null;
+  if (!/[都道府県市区町村][立営]/.test(s) && !((PUB.test(s) || PUB2.test(s)) && !NOTPUB.test(s) && /[市区町村]/.test(s))) return null;
   const o = near(lng, lat); if (!o.length || o[0].d > 8) return null;
   const pref = prefOf(o[0].c), cities = [...new Set(o.filter((x) => x.d < 6).slice(0, 80).map((x) => x.c))];
   const hit = (w: string) => { if (w === N(pref)) return pref; for (const c of cities) { const m = cityOf(c); if (m && (w === N(m) || w === N(prefOf(c) + m) || (w.endsWith(N(m)) && /郡/.test(w)))) return m; } return null; };
@@ -49,6 +52,7 @@ function establisher(raw: string, lng: number, lat: number): { body: string; why
   m = s.match(/^(.{0,8}?)([都道府県市区町村])営(?!農|業|繕|林|利)/);
   if (m && !/国鉄|私|市場|地下鉄|バス/.test(s) && !(m[1] && /[経運自直]$/.test(m[1] + m[2]))) { const b = "都道府県".includes(m[2]) ? same(o, prefOf) : m[1].length >= 2 && hit(m[1] + m[2]) ? hit(m[1] + m[2]) : same(o, cityOf); return b?.endsWith(m[2]) && (!m[1] || m[1].length < 2 || N(b) === m[1] + m[2] || !/[市町村]/.test(m[2]) || N(b).startsWith(m[1])) ? { body: b, why: "名前の種類と所在地の自治体", kind: "市営・県営" } : null; }
   if (PUB.test(s) && !NOTPUB.test(s)) for (const c of cities) { const t = cityOf(c); if (t && N(t).length >= 2 && s.startsWith(N(t))) return { body: t, why: "名前の市区町村が所在地と一致", kind: "○○市の施設" }; }
+  if (PUB2.test(s) && !NOTPUB.test(s) && !NOTPUB2.test(s)) for (const c of cities) { const t = cityOf(c); if (t && N(t).length >= 2 && s.startsWith(N(t)) && s.length > N(t).length + 2) return { body: t, why: "名前の市区町村が所在地と一致", kind: "○○市の施設（広め）" }; }
   return null;
 }
 
