@@ -1009958,6 +1009958,27 @@
    ],
    "memo": "地図上の地点は東京都港区海岸一丁目。資料の所在地は海岸1-11-2、地上23階・最高部99.8mで、高さ99.1mの建物に対応。",
    "completed_year": 1991
+  },
+  "way/389341035": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "タワー・ザ・ファースト静岡",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "セキスイハイム東海",
+     "source_url": "https://www.tohata.co.jp/works/?mode=show&seq=451",
+     "note": "設計事務所の実績に発注者として掲載"
+    },
+    {
+     "role": "designer",
+     "company": "東畑建築事務所",
+     "source_url": "https://www.tohata.co.jp/works/?mode=show&seq=451",
+     "note": "設計事務所の実績として掲載"
+    }
+   ],
+   "memo": "設計事務所の実績に駿河区曲金、26階、2010年竣工と記載。法人所在地の公開情報に曲金6丁目4番20号・建物名が載り、地図上の地点から約14m。隣のマークス・ザ・タワー東静岡とは別棟。",
+   "completed_year": 2010
   }
  }
 }
