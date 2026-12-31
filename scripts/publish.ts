@@ -377,7 +377,7 @@ type PubFac = { cid: string; name: string; body: string; note: string; url: stri
 {
   let added = 0, replaced = 0, otherName = 0;
   // open-lists.json は自治体オープンデータの公共施設・公営住宅の一覧（2027-01-01。scripts/public-facilities/open-lists-pick.mjs）
-  const pubLists = ["relations", "open-lists"].flatMap((f) => read<{ buildings: PubFac[] }>(`data/ingest/public-facilities/${f}.json`, { buildings: [] }).buildings);
+  const pubLists = ["relations", "open-lists", "names2"].flatMap((f) => read<{ buildings: PubFac[] }>(`data/ingest/public-facilities/${f}.json`, { buildings: [] }).buildings);
   for (const t of pubLists) {
     const lc = localCentroid.get(t.cid);
     // 位置だけで合わせたもので、その建物がすでに別の名前で登録されていれば付けない（民間ビルに入っている役所の窓口など）
