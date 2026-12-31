@@ -1010034,6 +1010034,33 @@
     }
    ],
    "memo": "UR公式ページは練馬区光が丘3-9-1ほかの住所と高層タワーを案内。地図の候補は同じ地区内。1号棟か3号棟かは未確認のため棟番号を付けていない。"
+  },
+  "way/239270065": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "東京アルバタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ダイア建設",
+     "source_url": "https://skyscraperclub.com/?p=8449",
+     "note": "建築主として掲載"
+    },
+    {
+     "role": "designer",
+     "company": "企画設計事務所オルト",
+     "source_url": "https://skyscraperclub.com/?p=8449",
+     "note": "設計者として掲載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://skyscraperclub.com/?p=8449",
+     "note": "施工会社として掲載"
+    }
+   ],
+   "memo": "資料の住所は荒川区荒川1-39-11、地上31階・最高部90.9m。資料の地図位置は地図上の建物から約14mで、高さ93.9mとも近い。",
+   "completed_year": 2002
   }
  }
 }
