@@ -1100,6 +1100,56 @@ a.iconbtn {
 .colorkey__body {
   padding: 0 10px 8px;
 }
+/* 会社ごとの色／売上ランクの切り替え（閉じていても押せる） */
+.colorkey__switch {
+  display: flex;
+  gap: 2px;
+  margin: 0 8px 8px;
+  padding: 2px;
+  border-radius: 9px;
+  background: #e9edf2;
+}
+.colorkey__switch button {
+  flex: 1;
+  min-height: 32px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  font: inherit;
+  font-weight: 700;
+  color: var(--muted);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.colorkey__switch button[aria-pressed="true"] {
+  background: #fff;
+  color: var(--text);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+}
+.colorkey__ranks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+.colorkey__ranks li {
+  align-items: flex-start;
+  white-space: normal;
+}
+.colorkey__ranks .swatch {
+  margin-top: 2px;
+}
+.colorkey__ranks b {
+  flex: none;
+  width: 26px;
+}
+.colorkey__ranks small {
+  display: block;
+  font-size: 10px;
+  color: var(--muted);
+}
 .colorkey__body section + section {
   margin-top: 10px;
 }

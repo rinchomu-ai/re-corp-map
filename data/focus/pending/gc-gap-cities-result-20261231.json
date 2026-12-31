@@ -1,0 +1,986 @@
+{
+ "way/481384875": {
+  "name": "大丸",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B8%B8%E6%9C%AD%E5%B9%8C%E5%BA%97",
+    "note": "札幌市中央区北5条西4丁目7番地が一致。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "株式会社大林組",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B8%B8%E6%9C%AD%E5%B9%8C%E5%BA%97",
+    "note": "札幌市中央区北5条西4丁目7番地が一致。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "株式会社熊谷組",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B8%B8%E6%9C%AD%E5%B9%8C%E5%BA%97",
+    "note": "札幌市中央区北5条西4丁目7番地が一致。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "伊藤組土建株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B8%B8%E6%9C%AD%E5%B9%8C%E5%BA%97",
+    "note": "札幌市中央区北5条西4丁目7番地が一致。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B8%B8%E6%9C%AD%E5%B9%8C%E5%BA%97",
+    "note": "札幌市中央区北5条西4丁目7番地が一致。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "清水建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B8%B8%E6%9C%AD%E5%B9%8C%E5%BA%97",
+    "note": "札幌市中央区北5条西4丁目7番地が一致。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "戸田建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B8%B8%E6%9C%AD%E5%B9%8C%E5%BA%97",
+    "note": "札幌市中央区北5条西4丁目7番地が一致。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "札建工業株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B8%B8%E6%9C%AD%E5%B9%8C%E5%BA%97",
+    "note": "札幌市中央区北5条西4丁目7番地が一致。共同企業体の1社。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/85646024": {
+  "name": "クイーンズスクエア横浜",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%BA%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E6%A8%AA%E6%B5%9C",
+    "note": "みなとみらい2-3・1997年6月竣工。施設全体の施工・建築主。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%BA%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E6%A8%AA%E6%B5%9C",
+    "note": "みなとみらい2-3・1997年6月竣工。施設全体の施工・建築主。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "東急建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%BA%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E6%A8%AA%E6%B5%9C",
+    "note": "みなとみらい2-3・1997年6月竣工。施設全体の施工・建築主。出典の略称を正式名に直した"
+   },
+   {
+    "role": "developer",
+    "company": "東急株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%BA%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E6%A8%AA%E6%B5%9C",
+    "note": "みなとみらい2-3・1997年6月竣工。施設全体の施工・建築主。出典は旧社名の東京急行電鉄。T・R・Y90事業者組合の1社"
+   },
+   {
+    "role": "developer",
+    "company": "住友商事株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%BA%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E6%A8%AA%E6%B5%9C",
+    "note": "みなとみらい2-3・1997年6月竣工。施設全体の施工・建築主。T・R・Y90事業者組合の1社"
+   },
+   {
+    "role": "developer",
+    "company": "独立行政法人都市再生機構",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%BA%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E6%A8%AA%E6%B5%9C",
+    "note": "みなとみらい2-3・1997年6月竣工。施設全体の施工・建築主"
+   },
+   {
+    "role": "developer",
+    "company": "日揮ホールディングス株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%BA%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E6%A8%AA%E6%B5%9C",
+    "note": "みなとみらい2-3・1997年6月竣工。施設全体の施工・建築主。出典は旧社名の日揮"
+   }
+  ]
+ },
+ "way/162158152": {
+  "name": "ハービスENT",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://bb-building.net/tatemono/100/ent.html",
+    "note": "梅田2丁目2-22・地上28階・2004年竣工。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "株式会社大林組",
+    "source_url": "https://bb-building.net/tatemono/100/ent.html",
+    "note": "梅田2丁目2-22・地上28階・2004年竣工。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設株式会社",
+    "source_url": "https://bb-building.net/tatemono/100/ent.html",
+    "note": "梅田2丁目2-22・地上28階・2004年竣工。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "五洋建設株式会社",
+    "source_url": "https://bb-building.net/tatemono/100/ent.html",
+    "note": "梅田2丁目2-22・地上28階・2004年竣工。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "株式会社ハンシン建設",
+    "source_url": "https://bb-building.net/tatemono/100/ent.html",
+    "note": "梅田2丁目2-22・地上28階・2004年竣工。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "望月建設",
+    "source_url": "https://bb-building.net/tatemono/100/ent.html",
+    "note": "梅田2丁目2-22・地上28階・2004年竣工。共同企業体の1社。会社の形（株式会社の前後）は出典にない"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://bb-building.net/tatemono/100/ent.html",
+    "note": "梅田2丁目2-22・地上28階・2004年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "developer",
+    "company": "阪神電気鉄道株式会社",
+    "source_url": "https://bb-building.net/tatemono/100/ent.html",
+    "note": "梅田2丁目2-22・地上28階・2004年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "developer",
+    "company": "望月建設",
+    "source_url": "https://bb-building.net/tatemono/100/ent.html",
+    "note": "梅田2丁目2-22・地上28階・2004年竣工。会社の形は出典にない"
+   }
+  ]
+ },
+ "way/1270372195": {
+  "name": "大阪堂島浜タワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%A0%82%E5%B3%B6%E6%B5%9C%E3%82%BF%E3%83%AF%E3%83%BC",
+    "note": "堂島浜1-1-27・地上32階・2024年4月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社三菱地所設計",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%A0%82%E5%B3%B6%E6%B5%9C%E3%82%BF%E3%83%AF%E3%83%BC",
+    "note": "堂島浜1-1-27・地上32階・2024年4月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%A0%82%E5%B3%B6%E6%B5%9C%E3%82%BF%E3%83%AF%E3%83%BC",
+    "note": "堂島浜1-1-27・地上32階・2024年4月竣工。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/224656053": {
+  "name": "アルグラッドザ・タワー心斎橋",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "東海興業株式会社",
+    "source_url": "https://www.algrad.com/the-tower/outline.html",
+    "note": "公式の物件概要。東心斎橋1丁目8-11・地上37階・2008年12月竣工"
+   },
+   {
+    "role": "developer",
+    "company": "株式会社阪神住建",
+    "source_url": "https://www.algrad.com/the-tower/outline.html",
+    "note": "公式の物件概要。東心斎橋1丁目8-11・地上37階・2008年12月竣工"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社日企設計",
+    "source_url": "https://www.algrad.com/the-tower/outline.html",
+    "note": "公式の物件概要。東心斎橋1丁目8-11・地上37階・2008年12月竣工"
+   }
+  ]
+ },
+ "way/494984451": {
+  "name": "ルネッサなんばタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設株式会社",
+    "source_url": "https://www.mec-h.com/mt-selection/detail/M00438",
+    "note": "売主の三菱地所グループのページ。浪速区湊町2丁目・地上38階・2006年2月。出典の略称を正式名に直した"
+   },
+   {
+    "role": "developer",
+    "company": "丸紅株式会社",
+    "source_url": "https://www.mec-h.com/mt-selection/detail/M00438",
+    "note": "売主の三菱地所グループのページ。浪速区湊町2丁目・地上38階・2006年2月。出典の略称を正式名に直した"
+   },
+   {
+    "role": "developer",
+    "company": "東京建物株式会社",
+    "source_url": "https://www.mec-h.com/mt-selection/detail/M00438",
+    "note": "売主の三菱地所グループのページ。浪速区湊町2丁目・地上38階・2006年2月。出典の略称を正式名に直した"
+   },
+   {
+    "role": "developer",
+    "company": "三菱地所株式会社",
+    "source_url": "https://www.mec-h.com/mt-selection/detail/M00438",
+    "note": "売主の三菱地所グループのページ。浪速区湊町2丁目・地上38階・2006年2月。出典の略称を正式名に直した"
+   },
+   {
+    "role": "developer",
+    "company": "京阪電鉄不動産株式会社",
+    "source_url": "https://www.mec-h.com/mt-selection/detail/M00438",
+    "note": "売主の三菱地所グループのページ。浪速区湊町2丁目・地上38階・2006年2月。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/1147393980": {
+  "name": "グラングリーン大阪 北館",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "大阪ガス都市開発株式会社",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/120455/07_grangreen.pdf",
+    "note": "大阪府の受賞資料。大深町・北館 地上26階。建築主は北館・南館・VS.の連名"
+   },
+   {
+    "role": "developer",
+    "company": "オリックス不動産株式会社",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/120455/07_grangreen.pdf",
+    "note": "大阪府の受賞資料。大深町・北館 地上26階。建築主は北館・南館・VS.の連名"
+   },
+   {
+    "role": "developer",
+    "company": "関電不動産開発株式会社",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/120455/07_grangreen.pdf",
+    "note": "大阪府の受賞資料。大深町・北館 地上26階。建築主は北館・南館・VS.の連名"
+   },
+   {
+    "role": "developer",
+    "company": "積水ハウス株式会社",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/120455/07_grangreen.pdf",
+    "note": "大阪府の受賞資料。大深町・北館 地上26階。建築主は北館・南館・VS.の連名"
+   },
+   {
+    "role": "developer",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/120455/07_grangreen.pdf",
+    "note": "大阪府の受賞資料。大深町・北館 地上26階。建築主は北館・南館・VS.の連名"
+   },
+   {
+    "role": "developer",
+    "company": "阪急電鉄株式会社",
+    "source_url": "https://www.pref.osaka.lg.jp/documents/120455/07_grangreen.pdf",
+    "note": "大阪府の受賞資料。大深町・北館 地上26階。建築主は北館・南館・VS.の連名"
+   }
+  ]
+ },
+ "way/182530152": {
+  "name": "神戸市役所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E5%B8%82%E5%BD%B9%E6%89%80",
+    "note": "加納町6丁目5番1号・1号館 地上30階・1989年8月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社日建設計",
+    "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E5%B8%82%E5%BD%B9%E6%89%80",
+    "note": "加納町6丁目5番1号・1号館 地上30階・1989年8月竣工。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/109949444": {
+  "name": "ホテル日航大阪",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://bb-building.net/tatemono/100/nikkou.html",
+    "note": "西心斎橋1丁目3-3・地上32階・1982年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://bb-building.net/tatemono/100/nikkou.html",
+    "note": "西心斎橋1丁目3-3・地上32階・1982年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "developer",
+    "company": "第一生命保険株式会社",
+    "source_url": "https://bb-building.net/tatemono/100/nikkou.html",
+    "note": "西心斎橋1丁目3-3・地上32階・1982年竣工。出典は第一生命保険"
+   },
+   {
+    "role": "developer",
+    "company": "朝日不動産株式会社",
+    "source_url": "https://bb-building.net/tatemono/100/nikkou.html",
+    "note": "西心斎橋1丁目3-3・地上32階・1982年竣工。出典は朝日不動産"
+   }
+  ]
+ },
+ "way/162157502": {
+  "name": "NU茶屋町プラス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社奥村組",
+    "source_url": "https://bb-building.net/tatemono/100/geo-grande.html",
+    "note": "同じ街区の高層棟（ジオグランデ梅田 茶屋町レジデンス）茶屋町8-21・31階・2011年竣工。NU茶屋町プラスのページも同じ記載。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社日本設計",
+    "source_url": "https://bb-building.net/tatemono/100/geo-grande.html",
+    "note": "同じ街区の高層棟（ジオグランデ梅田 茶屋町レジデンス）茶屋町8-21・31階・2011年竣工。NU茶屋町プラスのページも同じ記載。出典の略称を正式名に直した"
+   },
+   {
+    "role": "developer",
+    "company": "茶屋町東地区市街地再開発組合",
+    "source_url": "https://bb-building.net/tatemono/100/geo-grande.html",
+    "note": "同じ街区の高層棟（ジオグランデ梅田 茶屋町レジデンス）茶屋町8-21・31階・2011年竣工。NU茶屋町プラスのページも同じ記載"
+   }
+  ]
+ },
+ "way/327551363": {
+  "name": "ホテルエミシア札幌",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "株式会社石本建築事務所",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%86%E3%83%AB%E3%82%A8%E3%83%9F%E3%82%B7%E3%82%A2%E6%9C%AD%E5%B9%8C",
+    "note": "厚別中央2条5丁目5-25・地上32階・1996年開業。出典は「石本・中原設計JV」。もう1社は正式名が不明のため入れない"
+   }
+  ]
+ },
+ "way/257771920": {
+  "name": "パークタワー大阪中之島フロント",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社熊谷組",
+    "source_url": "https://www.mec-h.com/selection/detail/B06520",
+    "note": "仲介会社（三菱地所グループ）の分譲時データ。土佐堀2丁目・35階・2006年1月。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/239692558": {
+  "name": "中央大通fnビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社藤木工務店",
+    "source_url": "https://bb-building.net/tatemono/100/fn.html",
+    "note": "常盤町1丁目3-8・地上24階・1997年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "株式会社大林組",
+    "source_url": "https://bb-building.net/tatemono/100/fn.html",
+    "note": "常盤町1丁目3-8・地上24階・1997年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社日建設計",
+    "source_url": "https://bb-building.net/tatemono/100/fn.html",
+    "note": "常盤町1丁目3-8・地上24階・1997年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社藤木工務店",
+    "source_url": "https://bb-building.net/tatemono/100/fn.html",
+    "note": "常盤町1丁目3-8・地上24階・1997年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "developer",
+    "company": "株式会社藤木工務店",
+    "source_url": "https://bb-building.net/tatemono/100/fn.html",
+    "note": "常盤町1丁目3-8・地上24階・1997年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "developer",
+    "company": "日本生命保険相互会社",
+    "source_url": "https://bb-building.net/tatemono/100/fn.html",
+    "note": "常盤町1丁目3-8・地上24階・1997年竣工。出典は日本生命保険"
+   }
+  ]
+ },
+ "way/879806955": {
+  "name": "川崎市役所",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設株式会社",
+    "source_url": "https://www.city.kawasaki.jp/980/cmsfiles/contents/0000151/151626/gian_106.pdf",
+    "note": "市の議案。新本庁舎超高層棟新築工事の契約の相手方。宮本町1番地"
+   }
+  ]
+ },
+ "relation/17996937": {
+  "name": "アクシオス千種",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AF%E3%82%B7%E3%82%AA%E3%82%B9%E5%8D%83%E7%A8%AE",
+    "note": "新栄3-20-27・賃貸住宅棟 地上31階・2004年10月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "清水建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AF%E3%82%B7%E3%82%AA%E3%82%B9%E5%8D%83%E7%A8%AE",
+    "note": "新栄3-20-27・賃貸住宅棟 地上31階・2004年10月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "矢作建設工業株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AF%E3%82%B7%E3%82%AA%E3%82%B9%E5%8D%83%E7%A8%AE",
+    "note": "新栄3-20-27・賃貸住宅棟 地上31階・2004年10月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社アール・アイ・エー",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AF%E3%82%B7%E3%82%AA%E3%82%B9%E5%8D%83%E7%A8%AE",
+    "note": "新栄3-20-27・賃貸住宅棟 地上31階・2004年10月竣工。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/200117529": {
+  "name": "ヒルトン名古屋",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2713.html",
+    "note": "栄1丁目3-3・地上28階・1989年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2713.html",
+    "note": "栄1丁目3-3・地上28階・1989年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "developer",
+    "company": "株式会社朝日新聞社",
+    "source_url": "https://bb-building.net/city/info/2713.html",
+    "note": "栄1丁目3-3・地上28階・1989年竣工。AMMNAT企業共同体の1社"
+   },
+   {
+    "role": "developer",
+    "company": "明治安田生命保険相互会社",
+    "source_url": "https://bb-building.net/city/info/2713.html",
+    "note": "栄1丁目3-3・地上28階・1989年竣工。AMMNAT企業共同体の1社。出典は明治安田生命"
+   },
+   {
+    "role": "developer",
+    "company": "三菱地所株式会社",
+    "source_url": "https://bb-building.net/city/info/2713.html",
+    "note": "栄1丁目3-3・地上28階・1989年竣工。AMMNAT企業共同体の1社"
+   },
+   {
+    "role": "developer",
+    "company": "損害保険ジャパン株式会社",
+    "source_url": "https://bb-building.net/city/info/2713.html",
+    "note": "栄1丁目3-3・地上28階・1989年竣工。AMMNAT企業共同体の1社。出典は旧社名の日本興亜損保"
+   },
+   {
+    "role": "developer",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://bb-building.net/city/info/2713.html",
+    "note": "栄1丁目3-3・地上28階・1989年竣工。AMMNAT企業共同体の1社"
+   }
+  ]
+ },
+ "way/602645368": {
+  "name": "栄タワーヒルズ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%92%E3%83%AB%E3%82%BA",
+    "note": "栄3丁目35番34号・地上28階・2019年2月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "株式会社東建コーポレーション",
+    "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%92%E3%83%AB%E3%82%BA",
+    "note": "栄3丁目35番34号・地上28階・2019年2月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社日本設計",
+    "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%92%E3%83%AB%E3%82%BA",
+    "note": "栄3丁目35番34号・地上28階・2019年2月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "清水建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%92%E3%83%AB%E3%82%BA",
+    "note": "栄3丁目35番34号・地上28階・2019年2月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社東建コーポレーション",
+    "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%92%E3%83%AB%E3%82%BA",
+    "note": "栄3丁目35番34号・地上28階・2019年2月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "operator",
+    "company": "株式会社東建コーポレーション",
+    "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%92%E3%83%AB%E3%82%BA",
+    "note": "栄3丁目35番34号・地上28階・2019年2月竣工。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/135624700": {
+  "name": "大阪駅前第4ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E9%A7%85%E5%89%8D%E3%83%93%E3%83%AB",
+    "note": "梅田1丁目11番4号・地上25階・1981年7月竣工。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "株式会社フジタ",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E9%A7%85%E5%89%8D%E3%83%93%E3%83%AB",
+    "note": "梅田1丁目11番4号・地上25階・1981年7月竣工。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "株式会社淺沼組",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E9%A7%85%E5%89%8D%E3%83%93%E3%83%AB",
+    "note": "梅田1丁目11番4号・地上25階・1981年7月竣工。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社東畑建築事務所",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E9%A7%85%E5%89%8D%E3%83%93%E3%83%AB",
+    "note": "梅田1丁目11番4号・地上25階・1981年7月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "developer",
+    "company": "大阪市",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E9%A7%85%E5%89%8D%E3%83%93%E3%83%AB",
+    "note": "梅田1丁目11番4号・地上25階・1981年7月竣工"
+   }
+  ]
+ },
+ "way/240275520": {
+  "name": "アップルタワー大阪谷町",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "アパ建設株式会社",
+    "source_url": "https://bb-building.net/tatemono/100/tanimati.html",
+    "note": "農人橋1丁目1-1・地上32階・2006年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "株式会社大林組",
+    "source_url": "https://bb-building.net/tatemono/100/tanimati.html",
+    "note": "農人橋1丁目1-1・地上32階・2006年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社IAO竹田設計",
+    "source_url": "https://bb-building.net/tatemono/100/tanimati.html",
+    "note": "農人橋1丁目1-1・地上32階・2006年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社大林組",
+    "source_url": "https://bb-building.net/tatemono/100/tanimati.html",
+    "note": "農人橋1丁目1-1・地上32階・2006年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "developer",
+    "company": "アパホーム株式会社",
+    "source_url": "https://bb-building.net/tatemono/100/tanimati.html",
+    "note": "農人橋1丁目1-1・地上32階・2006年竣工。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/246617741": {
+  "name": "アパホテル大阪肥後橋駅前",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "アパ建設株式会社",
+    "source_url": "https://bb-building.net/tatemono/100/apa.html",
+    "note": "土佐堀1丁目2-1・地上30階・2007年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大成建設株式会社",
+    "source_url": "https://bb-building.net/tatemono/100/apa.html",
+    "note": "土佐堀1丁目2-1・地上30階・2007年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社日企設計",
+    "source_url": "https://bb-building.net/tatemono/100/apa.html",
+    "note": "土佐堀1丁目2-1・地上30階・2007年竣工。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/237938483": {
+  "name": "松屋タワ",
+  "relations": [
+   {
+    "role": "developer",
+    "company": "株式会社松屋ビル",
+    "source_url": "https://bb-building.net/tatemono/100/matsuya.html",
+    "note": "松屋町3-23・地上29階・2009年竣工"
+   }
+  ]
+ },
+ "way/238044605": {
+  "name": "CREVIA TOWER OSAKA HONMACHI",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社鴻池組",
+    "source_url": "https://www-1.kkr.mlit.go.jp/plan/fukusan/hyoushou/ol9a8v000004bc7z-att/05_kounoike.pdf",
+    "note": "近畿建設リサイクル表彰。クレヴィアタワー大阪本町新築工事・大阪市中央区・30階"
+   },
+   {
+    "role": "developer",
+    "company": "野村不動産株式会社",
+    "source_url": "https://www.mec-h.com/selection/detail/B06565",
+    "note": "仲介会社（三菱地所グループ）の分譲時データ。瓦町3丁目・30階・2019年1月。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/1221472224": {
+  "name": "マザックアートプラザ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B6%E3%83%83%E3%82%AF%E3%82%A2%E3%83%BC%E3%83%88%E3%83%97%E3%83%A9%E3%82%B6",
+    "note": "葵1-19-30・地上22階・2010年2月竣工。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/267664006": {
+  "name": "武蔵小杉タワープレイス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E8%94%B5%E5%B0%8F%E6%9D%89%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B9",
+    "note": "武蔵小杉駅北側・地上23階・高さ100m・1995年7月開業。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/129619927": {
+  "name": "ソリッドスクエア",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%AA%E3%83%83%E3%83%89%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+    "note": "堀川町580番地・地上24階・1995年4月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社日建設計",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%AA%E3%83%83%E3%83%89%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+    "note": "堀川町580番地・地上24階・1995年4月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "developer",
+    "company": "第一生命保険株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%AA%E3%83%83%E3%83%89%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+    "note": "堀川町580番地・地上24階・1995年4月竣工。出典は第一生命"
+   },
+   {
+    "role": "developer",
+    "company": "明治製菓株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%AA%E3%83%83%E3%83%89%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+    "note": "堀川町580番地・地上24階・1995年4月竣工。建築当時の社名"
+   }
+  ]
+ },
+ "way/179071319": {
+  "name": "中之島インテス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%B9%8B%E5%B3%B6%E3%82%A4%E3%83%B3%E3%83%86%E3%82%B9",
+    "note": "中之島6-2-40・地上22階・1992年10月竣工"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%B9%8B%E5%B3%B6%E3%82%A4%E3%83%B3%E3%83%86%E3%82%B9",
+    "note": "中之島6-2-40・地上22階・1992年10月竣工"
+   }
+  ]
+ },
+ "way/178958627": {
+  "name": "アクア堂島西館NBFタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://bb-building.net/tatemono/osaka/862.html",
+    "note": "堂島浜1丁目4-16・地上19階・1995年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://bb-building.net/tatemono/osaka/862.html",
+    "note": "堂島浜1丁目4-16・地上19階・1995年竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "developer",
+    "company": "住友大阪セメント株式会社",
+    "source_url": "https://bb-building.net/tatemono/osaka/862.html",
+    "note": "堂島浜1丁目4-16・地上19階・1995年竣工"
+   }
+  ]
+ },
+ "way/189780742": {
+  "name": "北農ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社大林組",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E8%BE%B2%E3%83%93%E3%83%AB",
+    "note": "北4条西1丁目・地上20階・2001年9月竣工。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "伊藤組土建株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E8%BE%B2%E3%83%93%E3%83%AB",
+    "note": "北4条西1丁目・地上20階・2001年9月竣工。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社日建設計",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E8%BE%B2%E3%83%93%E3%83%AB",
+    "note": "北4条西1丁目・地上20階・2001年9月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社北海道日建設計",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E8%BE%B2%E3%83%93%E3%83%AB",
+    "note": "北4条西1丁目・地上20階・2001年9月竣工。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/173239807": {
+  "name": "GAタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社長谷工コーポレーション",
+    "source_url": "https://ja.wikipedia.org/wiki/GA%E3%82%BF%E3%83%AF%E3%83%BC",
+    "note": "伊勢山1丁目504番地・地上24階・2003年2月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社日建ハウジングシステム",
+    "source_url": "https://ja.wikipedia.org/wiki/GA%E3%82%BF%E3%83%AF%E3%83%BC",
+    "note": "伊勢山1丁目504番地・地上24階・2003年2月竣工。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/614277428": {
+  "name": "北洋銀行",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社大林組",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%A4%A7%E9%80%9A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+    "note": "大通西3丁目7番地。地図の位置が大通西3丁目北側で一致。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "伊藤組土建株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%A4%A7%E9%80%9A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+    "note": "大通西3丁目7番地。地図の位置が大通西3丁目北側で一致。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "岩田地崎建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%A4%A7%E9%80%9A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+    "note": "大通西3丁目7番地。地図の位置が大通西3丁目北側で一致。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "丸彦渡辺建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%A4%A7%E9%80%9A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+    "note": "大通西3丁目7番地。地図の位置が大通西3丁目北側で一致。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社日建設計",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%A4%A7%E9%80%9A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+    "note": "大通西3丁目7番地。地図の位置が大通西3丁目北側で一致。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社北海道日建設計",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%A4%A7%E9%80%9A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+    "note": "大通西3丁目7番地。地図の位置が大通西3丁目北側で一致。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社ドーコン",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%A4%A7%E9%80%9A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+    "note": "大通西3丁目7番地。地図の位置が大通西3丁目北側で一致。共同企業体の1社。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/199919465": {
+  "name": "名古屋クロスコートタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%82%AF%E3%83%AD%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%88%E3%82%BF%E3%83%AF%E3%83%BC",
+    "note": "名駅4-4-10・地上17階・2012年7月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社伊藤建築設計事務所",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%82%AF%E3%83%AD%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%88%E3%82%BF%E3%83%AF%E3%83%BC",
+    "note": "名駅4-4-10・地上17階・2012年7月竣工。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/561971458": {
+  "name": "大森ベルポートアトリウム",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E3%83%99%E3%83%AB%E3%83%9D%E3%83%BC%E3%83%88",
+    "note": "南大井6-26-1。アトリウム工区は清水建設ほかの共同企業体。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社山下設計",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E3%83%99%E3%83%AB%E3%83%9D%E3%83%BC%E3%83%88",
+    "note": "南大井6-26-1。アトリウム工区は清水建設ほかの共同企業体。出典の略称を正式名に直した"
+   }
+  ]
+ },
+ "way/32079211": {
+  "name": "福岡三越",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E4%B8%89%E8%B6%8A",
+    "note": "天神2丁目1番1号・建物名はソラリアターミナルビル"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社日建設計",
+    "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E4%B8%89%E8%B6%8A",
+    "note": "天神2丁目1番1号・建物名はソラリアターミナルビル"
+   }
+  ]
+ },
+ "way/200245348": {
+  "name": "名古屋広小路ビルヂング",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%BA%83%E5%B0%8F%E8%B7%AF%E3%83%93%E3%83%AB%E3%83%82%E3%83%B3%E3%82%B0",
+    "note": "栄2丁目3-1・地上17階・1987年5月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%BA%83%E5%B0%8F%E8%B7%AF%E3%83%93%E3%83%AB%E3%83%82%E3%83%B3%E3%82%B0",
+    "note": "栄2丁目3-1・地上17階・1987年5月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "株式会社大林組",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%BA%83%E5%B0%8F%E8%B7%AF%E3%83%93%E3%83%AB%E3%83%82%E3%83%B3%E3%82%B0",
+    "note": "栄2丁目3-1・地上17階・1987年5月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "東急建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%BA%83%E5%B0%8F%E8%B7%AF%E3%83%93%E3%83%AB%E3%83%82%E3%83%B3%E3%82%B0",
+    "note": "栄2丁目3-1・地上17階・1987年5月竣工。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "三菱建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%BA%83%E5%B0%8F%E8%B7%AF%E3%83%93%E3%83%AB%E3%83%82%E3%83%B3%E3%82%B0",
+    "note": "栄2丁目3-1・地上17階・1987年5月竣工。建築当時の社名"
+   }
+  ]
+ },
+ "way/51061021": {
+  "name": "名鉄バスターミナルビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E9%89%84%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+    "note": "名駅1丁目2-4・地上18階・1967年竣工（名鉄バスターミナルビル）。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "清水建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E9%89%84%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+    "note": "名駅1丁目2-4・地上18階・1967年竣工（名鉄バスターミナルビル）。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大成建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E9%89%84%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+    "note": "名駅1丁目2-4・地上18階・1967年竣工（名鉄バスターミナルビル）。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "株式会社竹中工務店",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E9%89%84%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+    "note": "名駅1丁目2-4・地上18階・1967年竣工（名鉄バスターミナルビル）。共同企業体の1社。出典の略称を正式名に直した"
+   },
+   {
+    "role": "general_contractor",
+    "company": "株式会社間組",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E9%89%84%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+    "note": "名駅1丁目2-4・地上18階・1967年竣工（名鉄バスターミナルビル）。共同で施工した1社。建築当時の社名"
+   }
+  ]
+ },
+ "way/271909002": {
+  "name": "メルキュールホテル札幌",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設株式会社",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C",
+    "note": "南4条西2丁目2-4。出典の略称を正式名に直した"
+   },
+   {
+    "role": "designer",
+    "company": "株式会社北海道日建設計",
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB%E6%9C%AD%E5%B9%8C",
+    "note": "南4条西2丁目2-4。出典の略称を正式名に直した"
+   }
+  ]
+ }
+}

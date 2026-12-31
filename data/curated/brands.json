@@ -930,10 +930,50 @@
    "id": "lefond",
    "name": "ルフォン",
    "category": "分譲マンション",
-   "company": "中央日本土地建物",
+   "company": "サンケイビル",
    "role": "developer",
    "pattern": "^(?:ザ[・･ ]?|THE ?)?ルフォン",
-   "flags": "i"
+   "flags": "i",
+   "source": "https://resemom.jp/release/prtimes/20260326/176187.html"
+  },
+  {
+   "id": "jp-noie",
+   "name": "JP noie",
+   "category": "賃貸マンション",
+   "company": "日本郵便",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?JP ?noie",
+   "flags": "i",
+   "source": "https://www.post.japanpost.jp/notification/pressrelease/2019/00_honsha/1212_01_01.pdf"
+  },
+  {
+   "id": "logi-flag",
+   "name": "LOGI FLAG",
+   "category": "物流施設",
+   "company": "霞ヶ関キャピタル",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?LOGI ?FLAG",
+   "flags": "i",
+   "source": "https://www.lnews.jp/company/kasumigaseki"
+  },
+  {
+   "id": "viequ",
+   "name": "ヴィークコート",
+   "category": "分譲マンション",
+   "company": "清水総合開発",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?ヴィーク(?:コート|タワー|ステージ|スイート)",
+   "source": "https://www.athome.co.jp/mansion/shinchiku/realestate/CM10355/list/"
+  },
+  {
+   "id": "baus",
+   "name": "BAUS（バウス）",
+   "category": "分譲マンション",
+   "company": "中央日本土地建物",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:バウス(?!シアター)|BAUS(?![A-Za-z]))",
+   "flags": "i",
+   "source": "https://www.nskre.co.jp/company/news/2023/03/docs/20230331_02.pdf"
   },
   {
    "id": "openres",
@@ -3896,7 +3936,7 @@
    "category": "分譲マンション",
    "company": "コスモスイニシア",
    "role": "developer",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:コスモ)(?![ァ-ヶー])(?!.*(?:店|石油|SS|工場|工業|株式会社|（株）|商事|電材|ショップ|薬局|クリニック|病院|医院|保育|幼稚園|学校|教室|ホテル|旅館|スタジオ|ジム|クラブ|会館|センター|倉庫))",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:コスモ)(?!$)(?![ァ-ヶー])(?!.*(?:店|石油|SS|工場|工業|株式会社|（株）|商事|電材|ショップ|薬局|クリニック|病院|医院|保育|幼稚園|学校|教室|ホテル|旅館|スタジオ|ジム|クラブ|会館|センター|倉庫))",
    "flags": "i",
    "note": "ほかの AI の判定（2026-12-06）：条件付き（旧リクルートコスモス）。未確認"
   },

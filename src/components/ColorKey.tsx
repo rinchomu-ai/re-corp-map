@@ -18,6 +18,7 @@ import {
   type MapMode,
 } from "../domain/logic";
 import { MAJOR_COMPANIES, MAJOR_GCS, OTHER_COMPANY_COLOR } from "../domain/companyColors";
+import { DEVELOPER_RANKS, RANK_OTHER_COLOR } from "../domain/developerRanks";
 import { href } from "../router";
 
 const STORE_KEY = "colorkey-open-v2"; // 既定を「開く」に変えたので、前の版で覚えた開閉は使わない
@@ -37,7 +38,20 @@ function Swatch({ color, className = "" }: { color?: string; className?: string 
   return <span className={`swatch ${className}`} style={color ? { background: color } : undefined} aria-hidden="true" />;
 }
 
-export function ColorKey({ mode, colorByGc, hintsActive }: { mode: MapMode["kind"]; colorByGc: boolean; hintsActive: boolean }) {
+export function ColorKey({
+  mode,
+  colorByGc,
+  colorByRank,
+  onRank,
+  hintsActive,
+}: {
+  mode: MapMode["kind"];
+  colorByGc: boolean;
+  /** 売上ランク6色で塗っている */
+  colorByRank: boolean;
+  onRank: (v: boolean) => void;
+  hintsActive: boolean;
+}) {
   const [open, setOpen] = useState(initialOpen);
   const [more, setMore] = useState(false);
   const toggle = () =>
@@ -59,7 +73,7 @@ export function ColorKey({ mode, colorByGc, hintsActive }: { mode: MapMode["kind
         <span className="colorkey__label">色の見方</span>
         {!open && companyColoring && (
           <span className="colorkey__strip" aria-hidden="true">
-            {majors.slice(0, 6).map((m) => (
+            {(colorByRank ? DEVELOPER_RANKS : majors.slice(0, 6)).map((m) => (
               <span key={m.key} style={{ background: m.color }} />
             ))}
           </span>
@@ -68,9 +82,40 @@ export function ColorKey({ mode, colorByGc, hintsActive }: { mode: MapMode["kind
           {open ? "×" : "▴"}
         </span>
       </button>
+      {companyColoring && !colorByGc && (
+        <div className="colorkey__switch" role="group" aria-label="建物の色の分け方">
+          <button aria-pressed={!colorByRank} onClick={() => onRank(false)}>
+            会社ごと
+          </button>
+          <button aria-pressed={colorByRank} onClick={() => onRank(true)}>
+            売上ランク
+          </button>
+        </div>
+      )}
       {open && (
         <div className="colorkey__body">
-          {companyColoring && (
+          {companyColoring && colorByRank && (
+            <section>
+              <div className="colorkey__head">建物の色＝不動産会社の売上（大手40社）</div>
+              <ul className="colorkey__ranks">
+                {DEVELOPER_RANKS.map((r) => (
+                  <li key={r.key}>
+                    <Swatch color={r.color} />
+                    <b>{r.key}</b>
+                    <span>
+                      {r.label}
+                      <small>{more ? r.companies.map((x) => x.name).join("・") : `${r.companies[0].name}${r.companies.length > 1 ? ` など${r.companies.length}社` : ""}`}</small>
+                    </span>
+                  </li>
+                ))}
+                <li>
+                  <Swatch color={RANK_OTHER_COLOR} />
+                  40社以外の会社
+                </li>
+              </ul>
+            </section>
+          )}
+          {companyColoring && !colorByRank && (
             <section>
               <div className="colorkey__head">建物の色＝{colorByGc ? "施工した会社" : "持ち主・運営の会社"}</div>
               <ul className="colorkey__grid">
@@ -95,7 +140,9 @@ export function ColorKey({ mode, colorByGc, hintsActive }: { mode: MapMode["kind
           {companyColoring && more && (
             <section>
               <p className="colorkey__note">
-                {colorByGc
+                {colorByRank
+                  ? "所有 → 開発 → 運営 の順に見て、最初に見つかった40社の会社の段（グループ会社を含む。共同開発は上の段）。売上は連結・単体・親会社の不動産部門が混ざる目安です。"
+                  : colorByGc
                   ? "施工会社で色分け。共同企業体は先に載っている大手の色。"
                   : "所有 → 開発 → 運営 の順に見て、最初に分かった会社の色（グループ会社を含む）。"}
                 位置や名前から推した情報（「推定」の印）を含みます。間違いは建物を開いて指摘できます。
@@ -160,7 +207,7 @@ export function ColorKey({ mode, colorByGc, hintsActive }: { mode: MapMode["kind
             </ul>
           </section>
           )}
-          {companyColoring && more && !colorByGc && (
+          {companyColoring && more && !colorByGc && !colorByRank && (
             <section>
               <div className="colorkey__head">名前が似ている会社</div>
               <dl className="colorkey__about">

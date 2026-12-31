@@ -6,6 +6,7 @@
  *   public/data/demo/bundle.json    デモ：架空データ
  *   data/reports/withheld-*.json    公開差し止めの理由（非公開）
  */
+import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { BuildingCandidate } from "./lib/candidate";
@@ -318,6 +319,8 @@ for (const t of [
   ...read<{ buildings: BrandHit[] }>("data/ingest/brands/relations.json", { buildings: [] }).buildings,
   // 建物名がなく、中の施設名（ホテル名など）から当てたもの（brand-poi.ts）
   ...read<{ buildings: BrandHit[] }>("data/ingest/brands/relations-poi.json", { buildings: [] }).buildings,
+  // 上書き・調査で付いた名前から当てたもの（focus/brand-from-index.mjs。2026-12-31）
+  ...read<{ buildings: BrandHit[] }>("data/ingest/brands/relations-index.json", { buildings: [] }).buildings,
 ]) {
   const lc = localCentroid.get(t.cid);
   const h = (hints[t.cid] ??= { building_label: t.name, wikidata_item: "", lng: lc?.[0] ?? t.lng, lat: lc?.[1] ?? t.lat, items: [] });
@@ -927,3 +930,10 @@ const demo = bundle("demo", "data/demo");
 write("public/data/real/bundle.json", real);
 write("public/data/demo/bundle.json", demo);
 console.log({ candidates: features.length, real: real.stats, demo: demo.stats, hints: { buildings: Object.keys(hints).length, items: hintCount, regions: split.regions.size } });
+
+// 件数の推移（docs/データ件数の推移.md）を今日の分として記録する。同じ日は上書き。夜の自動更新だけに任せると、手で公開した日が抜ける（2026-12-31）
+try {
+  execFileSync(process.execPath, [join(import.meta.dirname, "stats/daily.mjs")], { stdio: "ignore" });
+} catch (e) {
+  console.warn("件数の推移を記録できませんでした", String(e).slice(0, 200));
+}

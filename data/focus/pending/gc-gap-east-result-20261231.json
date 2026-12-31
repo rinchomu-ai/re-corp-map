@@ -1,0 +1,878 @@
+{
+ "way/99171029": {
+  "name": "さいたま新都心合同庁舎2号館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://ja.wikipedia.org/wiki/さいたま新都心合同庁舎",
+    "note": "2号館、地上26階・高さ138.7m・2000年竣工で一致。設計は建設省関東地方建設局営繕部と日建・東畑ほかの共同"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://ja.wikipedia.org/wiki/さいたま新都心合同庁舎",
+    "note": "2号館、地上26階・高さ138.7m・2000年竣工で一致。設計は建設省関東地方建設局営繕部と日建・東畑ほかの共同"
+   },
+   {
+    "role": "designer",
+    "company": "東畑建築事務所",
+    "source_url": "https://ja.wikipedia.org/wiki/さいたま新都心合同庁舎",
+    "note": "2号館、地上26階・高さ138.7m・2000年竣工で一致。設計は建設省関東地方建設局営繕部と日建・東畑ほかの共同"
+   }
+  ]
+ },
+ "way/161003308": {
+  "name": "コクティー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://ja.wikipedia.org/wiki/コクティー",
+    "note": "調布市国領、地上34階・高さ118.25m・2004年9月竣工"
+   },
+   {
+    "role": "designer",
+    "company": "久米設計",
+    "source_url": "https://ja.wikipedia.org/wiki/コクティー",
+    "note": "調布市国領、地上34階・高さ118.25m・2004年9月竣工"
+   },
+   {
+    "role": "developer",
+    "company": "日本総合地所",
+    "source_url": "https://ja.wikipedia.org/wiki/コクティー",
+    "note": "調布市国領、地上34階・高さ118.25m・2004年9月竣工"
+   }
+  ]
+ },
+ "way/27223754": {
+  "name": "JACK大宮",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://ja.wikipedia.org/wiki/JACK大宮",
+    "note": "地上18階・高さ77.6m・1987年7月竣工。施工はJV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "フジタ",
+    "source_url": "https://ja.wikipedia.org/wiki/JACK大宮",
+    "note": "地上18階・高さ77.6m・1987年7月竣工。施工はJV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "鉄建建設",
+    "source_url": "https://ja.wikipedia.org/wiki/JACK大宮",
+    "note": "地上18階・高さ77.6m・1987年7月竣工。施工はJV"
+   }
+  ]
+ },
+ "way/1502732937": {
+  "name": "グランドメゾン西堀通タワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "株式会社福田組",
+    "source_url": "https://www.sekisuihouse.co.jp/company/topics/topics_archive/newsobj865/",
+    "note": "西堀通6番町地区優良建築物等整備事業。2006年8月着工・2009年竣工。事業施行者・施工は福田組、設計監理は石本建築事務所"
+   },
+   {
+    "role": "developer",
+    "company": "株式会社福田組",
+    "source_url": "https://www.sekisuihouse.co.jp/company/topics/topics_archive/newsobj865/",
+    "note": "西堀通6番町地区優良建築物等整備事業。2006年8月着工・2009年竣工。事業施行者・施工は福田組、設計監理は石本建築事務所"
+   },
+   {
+    "role": "designer",
+    "company": "石本建築事務所",
+    "source_url": "https://www.sekisuihouse.co.jp/company/topics/topics_archive/newsobj865/",
+    "note": "西堀通6番町地区優良建築物等整備事業。2006年8月着工・2009年竣工。事業施行者・施工は福田組、設計監理は石本建築事務所"
+   }
+  ]
+ },
+ "relation/15056008": {
+  "name": "ソララガーデン",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://ja.wikipedia.org/wiki/ソララプラザ",
+    "note": "ソララガーデン（街区2）、地上29階・最高99.90m・2010年3月竣工"
+   },
+   {
+    "role": "designer",
+    "company": "山下設計",
+    "source_url": "https://ja.wikipedia.org/wiki/ソララプラザ",
+    "note": "ソララガーデン（街区2）、地上29階・最高99.90m・2010年3月竣工"
+   }
+  ]
+ },
+ "way/255015320": {
+  "name": "群馬県庁舎",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://www.bunka.go.jp/kindai/kenzoubutsu/research/gunma/027/index.html",
+    "note": "前橋市大手町一丁目、地上33階・1999年竣工。施工は大成・清水・鹿島・佐田・井上・立見の特定JV（井上・立見は正式名未確認のため未記載）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://www.bunka.go.jp/kindai/kenzoubutsu/research/gunma/027/index.html",
+    "note": "前橋市大手町一丁目、地上33階・1999年竣工。施工は大成・清水・鹿島・佐田・井上・立見の特定JV（井上・立見は正式名未確認のため未記載）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "鹿島建設",
+    "source_url": "https://www.bunka.go.jp/kindai/kenzoubutsu/research/gunma/027/index.html",
+    "note": "前橋市大手町一丁目、地上33階・1999年竣工。施工は大成・清水・鹿島・佐田・井上・立見の特定JV（井上・立見は正式名未確認のため未記載）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "佐田建設",
+    "source_url": "https://www.bunka.go.jp/kindai/kenzoubutsu/research/gunma/027/index.html",
+    "note": "前橋市大手町一丁目、地上33階・1999年竣工。施工は大成・清水・鹿島・佐田・井上・立見の特定JV（井上・立見は正式名未確認のため未記載）"
+   },
+   {
+    "role": "designer",
+    "company": "佐藤総合計画",
+    "source_url": "https://www.bunka.go.jp/kindai/kenzoubutsu/research/gunma/027/index.html",
+    "note": "前橋市大手町一丁目、地上33階・1999年竣工。施工は大成・清水・鹿島・佐田・井上・立見の特定JV（井上・立見は正式名未確認のため未記載）"
+   }
+  ]
+ },
+ "way/128571701": {
+  "name": "マークス・ザ・タワー シズオカ ペガサート",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大成建設",
+    "source_url": "https://ja.wikipedia.org/wiki/ペガサート",
+    "note": "葵区御幸町、地上21階・高さ85.11m・2004年7月竣工。施工は大成・鈴与・静鉄JV"
+   },
+   {
+    "role": "designer",
+    "company": "アール・アイ・エー",
+    "source_url": "https://ja.wikipedia.org/wiki/ペガサート",
+    "note": "葵区御幸町、地上21階・高さ85.11m・2004年7月竣工。施工は大成・鈴与・静鉄JV"
+   },
+   {
+    "role": "developer",
+    "company": "静岡鉄道",
+    "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/014.html",
+    "note": "葵区御幸町3-21、地上21階・高さ85.11m・2004年7月竣工。分譲会社"
+   }
+  ]
+ },
+ "way/128635188": {
+  "name": "葵タワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/001.html",
+    "note": "葵区紺屋町17-1、地上25階・高さ125m・2010年3月竣工。施工は竹中・木内・鈴与JV"
+   },
+   {
+    "role": "designer",
+    "company": "アール・アイ・エー",
+    "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/001.html",
+    "note": "葵区紺屋町17-1、地上25階・高さ125m・2010年3月竣工。施工は竹中・木内・鈴与JV"
+   }
+  ]
+ },
+ "way/154083974": {
+  "name": "LEXN1",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://skyskysky.net/building-japan/15niigata/01/003.html",
+    "note": "中央区天神1丁目12-7、地上31階・高さ115.3m・2010年2月竣工。売主は2社"
+   },
+   {
+    "role": "designer",
+    "company": "石本建築事務所",
+    "source_url": "https://skyskysky.net/building-japan/15niigata/01/003.html",
+    "note": "中央区天神1丁目12-7、地上31階・高さ115.3m・2010年2月竣工。売主は2社"
+   },
+   {
+    "role": "developer",
+    "company": "住友不動産",
+    "source_url": "https://skyskysky.net/building-japan/15niigata/01/003.html",
+    "note": "中央区天神1丁目12-7、地上31階・高さ115.3m・2010年2月竣工。売主は2社"
+   },
+   {
+    "role": "developer",
+    "company": "日生不動産",
+    "source_url": "https://skyskysky.net/building-japan/15niigata/01/003.html",
+    "note": "中央区天神1丁目12-7、地上31階・高さ115.3m・2010年2月竣工。売主は2社"
+   }
+  ]
+ },
+ "way/165179317": {
+  "name": "オラリオンサイト2番館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://skyskysky.net/building-japan/14kanagawa/03/005.html",
+    "note": "相模原市緑区西橋本5丁目、地上32階・最高104.3m・2003年1月竣工。施工はJV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "不動建設",
+    "source_url": "https://skyskysky.net/building-japan/14kanagawa/03/005.html",
+    "note": "相模原市緑区西橋本5丁目、地上32階・最高104.3m・2003年1月竣工。施工はJV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "株木建設",
+    "source_url": "https://skyskysky.net/building-japan/14kanagawa/03/005.html",
+    "note": "相模原市緑区西橋本5丁目、地上32階・最高104.3m・2003年1月竣工。施工はJV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "藤木工務店",
+    "source_url": "https://skyskysky.net/building-japan/14kanagawa/03/005.html",
+    "note": "相模原市緑区西橋本5丁目、地上32階・最高104.3m・2003年1月竣工。施工はJV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "富山建設工業",
+    "source_url": "https://skyskysky.net/building-japan/14kanagawa/03/005.html",
+    "note": "相模原市緑区西橋本5丁目、地上32階・最高104.3m・2003年1月竣工。施工はJV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "相陽建設",
+    "source_url": "https://skyskysky.net/building-japan/14kanagawa/03/005.html",
+    "note": "相模原市緑区西橋本5丁目、地上32階・最高104.3m・2003年1月竣工。施工はJV"
+   },
+   {
+    "role": "developer",
+    "company": "神奈川県住宅供給公社",
+    "source_url": "https://skyskysky.net/building-japan/14kanagawa/03/005.html",
+    "note": "相模原市緑区西橋本5丁目、地上32階・最高104.3m・2003年1月竣工。施工はJV"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://skyskysky.net/building-japan/14kanagawa/03/005.html",
+    "note": "相模原市緑区西橋本5丁目、地上32階・最高104.3m・2003年1月竣工。施工はJV"
+   }
+  ]
+ },
+ "way/186873086": {
+  "name": "帝京大学八王子キャンパス SORATIO SQUARE",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://skyskysky.net/building-japan/13tokyo/201/201546.html",
+    "note": "八王子市大塚359、地上22階・高さ99.79m・2015年竣工（地図の高さ99.8mと一致）"
+   },
+   {
+    "role": "designer",
+    "company": "NTTファシリティーズ",
+    "source_url": "https://skyskysky.net/building-japan/13tokyo/201/201546.html",
+    "note": "八王子市大塚359、地上22階・高さ99.79m・2015年竣工（地図の高さ99.8mと一致）"
+   },
+   {
+    "role": "owner",
+    "company": "学校法人帝京大学",
+    "source_url": "https://skyskysky.net/building-japan/13tokyo/201/201546.html",
+    "note": "八王子市大塚359、地上22階・高さ99.79m・2015年竣工（地図の高さ99.8mと一致）"
+   }
+  ]
+ },
+ "way/118576623": {
+  "name": "聖蹟桜ヶ丘ビュータワー（ヴィータ聖蹟桜ヶ丘）",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://skyskysky.net/building-japan/13tokyo/224/003.html",
+    "note": "多摩市関戸4丁目72、住宅棟27階・最高91.53m・1999年竣工。施工は清水ほかJV（住宅棟）"
+   },
+   {
+    "role": "designer",
+    "company": "佐藤総合計画",
+    "source_url": "https://skyskysky.net/building-japan/13tokyo/224/003.html",
+    "note": "多摩市関戸4丁目72、住宅棟27階・最高91.53m・1999年竣工。施工は清水ほかJV（住宅棟）"
+   }
+  ]
+ },
+ "way/172387043": {
+  "name": "アドグレイス大宮",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大和ハウス工業",
+    "source_url": "https://skyskysky.net/building-japan/11saitama/01/202399-12.html",
+    "note": "大宮区桜木町1丁目、地上22階・高さ92.433m・2024年2月竣工"
+   },
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://skyskysky.net/building-japan/11saitama/01/202399-12.html",
+    "note": "大宮区桜木町1丁目、地上22階・高さ92.433m・2024年2月竣工"
+   },
+   {
+    "role": "designer",
+    "company": "大和ハウス工業",
+    "source_url": "https://skyskysky.net/building-japan/11saitama/01/202399-12.html",
+    "note": "大宮区桜木町1丁目、地上22階・高さ92.433m・2024年2月竣工"
+   },
+   {
+    "role": "designer",
+    "company": "大林組",
+    "source_url": "https://skyskysky.net/building-japan/11saitama/01/202399-12.html",
+    "note": "大宮区桜木町1丁目、地上22階・高さ92.433m・2024年2月竣工"
+   },
+   {
+    "role": "developer",
+    "company": "大和ハウスリアルティマネジメント",
+    "source_url": "https://skyskysky.net/building-japan/11saitama/01/202399-12.html",
+    "note": "大宮区桜木町1丁目、地上22階・高さ92.433m・2024年2月竣工"
+   }
+  ]
+ },
+ "way/329628145": {
+  "name": "メルキュール横須賀（ベイスクエアよこすか一番街）",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鴻池組",
+    "source_url": "https://skyskysky.net/building-japan/14kanagawa/04/003.html",
+    "note": "横須賀市本町3-27、地上20階・高さ91.75m・1993年10月竣工"
+   },
+   {
+    "role": "designer",
+    "company": "丹下都市建築設計",
+    "source_url": "https://skyskysky.net/building-japan/14kanagawa/04/003.html",
+    "note": "横須賀市本町3-27、地上20階・高さ91.75m・1993年10月竣工"
+   }
+  ]
+ },
+ "way/209342976": {
+  "name": "朝日生命多摩本社ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://skyskysky.net/building-japan/13tokyo/224/002.html",
+    "note": "多摩市鶴牧1-23、オフィス棟20階・高さ100.33m・1991年4月竣工。施工はJV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://skyskysky.net/building-japan/13tokyo/224/002.html",
+    "note": "多摩市鶴牧1-23、オフィス棟20階・高さ100.33m・1991年4月竣工。施工はJV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "羽沢建設",
+    "source_url": "https://skyskysky.net/building-japan/13tokyo/224/002.html",
+    "note": "多摩市鶴牧1-23、オフィス棟20階・高さ100.33m・1991年4月竣工。施工はJV"
+   },
+   {
+    "role": "designer",
+    "company": "清水建設",
+    "source_url": "https://skyskysky.net/building-japan/13tokyo/224/002.html",
+    "note": "多摩市鶴牧1-23、オフィス棟20階・高さ100.33m・1991年4月竣工。施工はJV"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://skyskysky.net/building-japan/13tokyo/224/002.html",
+    "note": "多摩市鶴牧1-23、オフィス棟20階・高さ100.33m・1991年4月竣工。施工はJV"
+   },
+   {
+    "role": "developer",
+    "company": "朝日生命保険相互会社",
+    "source_url": "https://skyskysky.net/building-japan/13tokyo/224/002.html",
+    "note": "多摩市鶴牧1-23、オフィス棟20階・高さ100.33m・1991年4月竣工。施工はJV"
+   }
+  ]
+ },
+ "way/539165323": {
+  "name": "プレミスト浜松中央タワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://skyskysky.net/building-japan/22shizuoka/02/006.html",
+    "note": "浜松市中央1丁目18-10、地上25階・高さ91.18m・2014年10月竣工"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://skyskysky.net/building-japan/22shizuoka/02/006.html",
+    "note": "浜松市中央1丁目18-10、地上25階・高さ91.18m・2014年10月竣工"
+   },
+   {
+    "role": "developer",
+    "company": "大和ハウス工業",
+    "source_url": "https://skyskysky.net/building-japan/22shizuoka/02/006.html",
+    "note": "浜松市中央1丁目18-10、地上25階・高さ91.18m・2014年10月竣工"
+   }
+  ]
+ },
+ "way/134237110": {
+  "name": "つくば三井ビルディング",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://skyskysky.net/building-japan/08ibaraki/05/001.html",
+    "note": "つくば市竹園1丁目6-1、地上19階・高さ88m・1990年3月竣工"
+   },
+   {
+    "role": "designer",
+    "company": "清水建設",
+    "source_url": "https://skyskysky.net/building-japan/08ibaraki/05/001.html",
+    "note": "つくば市竹園1丁目6-1、地上19階・高さ88m・1990年3月竣工"
+   },
+   {
+    "role": "developer",
+    "company": "三井不動産",
+    "source_url": "https://skyskysky.net/building-japan/08ibaraki/05/001.html",
+    "note": "つくば市竹園1丁目6-1、地上19階・高さ88m・1990年3月竣工"
+   }
+  ]
+ },
+ "way/112791924": {
+  "name": "シティタワー勾当台公園",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "前田建設工業",
+    "source_url": "https://skyskysky.net/building-japan/04miyagi/01/023.html",
+    "note": "青葉区国分町3丁目10-6、地上26階・高さ92.25m・2008年10月竣工"
+   },
+   {
+    "role": "designer",
+    "company": "前田建設工業",
+    "source_url": "https://skyskysky.net/building-japan/04miyagi/01/023.html",
+    "note": "青葉区国分町3丁目10-6、地上26階・高さ92.25m・2008年10月竣工"
+   },
+   {
+    "role": "developer",
+    "company": "住友不動産",
+    "source_url": "https://skyskysky.net/building-japan/04miyagi/01/023.html",
+    "note": "青葉区国分町3丁目10-6、地上26階・高さ92.25m・2008年10月竣工"
+   }
+  ]
+ },
+ "way/24025559": {
+  "name": "三井ガーデンホテル千葉（千葉中央ツインビル1号館）",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://skyskysky.net/building-japan/12chiba/01/030.html",
+    "note": "千葉市中央区中央1丁目、地上17階・1989年竣工のホテル棟"
+   },
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://skyskysky.net/building-japan/12chiba/01/030.html",
+    "note": "千葉市中央区中央1丁目、地上17階・1989年竣工のホテル棟"
+   },
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://skyskysky.net/building-japan/12chiba/01/030.html",
+    "note": "千葉市中央区中央1丁目、地上17階・1989年竣工のホテル棟"
+   },
+   {
+    "role": "general_contractor",
+    "company": "三井建設",
+    "source_url": "https://skyskysky.net/building-japan/12chiba/01/030.html",
+    "note": "千葉市中央区中央1丁目、地上17階・1989年竣工のホテル棟"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://skyskysky.net/building-japan/12chiba/01/030.html",
+    "note": "千葉市中央区中央1丁目、地上17階・1989年竣工のホテル棟"
+   }
+  ]
+ },
+ "relation/15056007": {
+  "name": "シティタワー仙台",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "フジタ",
+    "source_url": "https://skyskysky.net/building-japan/04miyagi/01/038.html",
+    "note": "青葉区花京院1丁目4、地上24階・高さ84.4m・1991年3月竣工。施工・設計はJV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "安藤建設",
+    "source_url": "https://skyskysky.net/building-japan/04miyagi/01/038.html",
+    "note": "青葉区花京院1丁目4、地上24階・高さ84.4m・1991年3月竣工。施工・設計はJV"
+   },
+   {
+    "role": "general_contractor",
+    "company": "村本建設",
+    "source_url": "https://skyskysky.net/building-japan/04miyagi/01/038.html",
+    "note": "青葉区花京院1丁目4、地上24階・高さ84.4m・1991年3月竣工。施工・設計はJV"
+   },
+   {
+    "role": "designer",
+    "company": "日建設計",
+    "source_url": "https://skyskysky.net/building-japan/04miyagi/01/038.html",
+    "note": "青葉区花京院1丁目4、地上24階・高さ84.4m・1991年3月竣工。施工・設計はJV"
+   },
+   {
+    "role": "designer",
+    "company": "日建ハウジングシステム",
+    "source_url": "https://skyskysky.net/building-japan/04miyagi/01/038.html",
+    "note": "青葉区花京院1丁目4、地上24階・高さ84.4m・1991年3月竣工。施工・設計はJV"
+   }
+  ]
+ },
+ "way/564323559": {
+  "name": "ライオンズタワーみどりのスタイリーナ",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://skyskysky.net/building-japan/08ibaraki/05/002.html",
+    "note": "つくば市みどりの1丁目1-2、地上25階・高さ81.8m・2009年6月竣工"
+   },
+   {
+    "role": "designer",
+    "company": "熊谷組",
+    "source_url": "https://skyskysky.net/building-japan/08ibaraki/05/002.html",
+    "note": "つくば市みどりの1丁目1-2、地上25階・高さ81.8m・2009年6月竣工"
+   },
+   {
+    "role": "developer",
+    "company": "大京",
+    "source_url": "https://skyskysky.net/building-japan/08ibaraki/05/002.html",
+    "note": "つくば市みどりの1丁目1-2、地上25階・高さ81.8m・2009年6月竣工"
+   }
+  ]
+ },
+ "way/1049330990": {
+  "name": "大同生命さいたま大宮ビル",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://skyskysky.net/building-japan/11saitama/01/024.html",
+    "note": "大宮区桜木町4-333-13、地上19階・軒高88.05m・2005年2月竣工。建築主は佐藤栄学院"
+   },
+   {
+    "role": "designer",
+    "company": "山下設計",
+    "source_url": "https://skyskysky.net/building-japan/11saitama/01/024.html",
+    "note": "大宮区桜木町4-333-13、地上19階・軒高88.05m・2005年2月竣工。建築主は佐藤栄学院"
+   },
+   {
+    "role": "developer",
+    "company": "学校法人佐藤栄学院",
+    "source_url": "https://skyskysky.net/building-japan/11saitama/01/024.html",
+    "note": "大宮区桜木町4-333-13、地上19階・軒高88.05m・2005年2月竣工。建築主は佐藤栄学院"
+   }
+  ]
+ },
+ "way/501087461": {
+  "name": "サウスフロントタワー町田",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://skyskysky.net/building-japan/13tokyo/209/001.html",
+    "note": "地図名は1階の店名。原町田4丁目9-8、最高105.25m・地上30階・1999年竣工。施工はハザマ・清水JV"
+   },
+   {
+    "role": "designer",
+    "company": "東急設計コンサルタント",
+    "source_url": "https://skyskysky.net/building-japan/13tokyo/209/001.html",
+    "note": "地図名は1階の店名。原町田4丁目9-8、最高105.25m・地上30階・1999年竣工。施工はハザマ・清水JV"
+   },
+   {
+    "role": "designer",
+    "company": "アール・アイ・エー",
+    "source_url": "https://skyskysky.net/building-japan/13tokyo/209/001.html",
+    "note": "地図名は1階の店名。原町田4丁目9-8、最高105.25m・地上30階・1999年竣工。施工はハザマ・清水JV"
+   },
+   {
+    "role": "developer",
+    "company": "東急不動産",
+    "source_url": "https://skyskysky.net/building-japan/13tokyo/209/001.html",
+    "note": "地図名は1階の店名。原町田4丁目9-8、最高105.25m・地上30階・1999年竣工。施工はハザマ・清水JV"
+   }
+  ]
+ },
+ "way/1339816143": {
+  "name": "三島本町タワー（マークス・ザ・タワー三島）",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://skyskysky.net/building-japan/22shizuoka/05/001.html",
+    "note": "地図名は中の店名。三島市本町3-29、地上21階・高さ77.8m・2005年2月竣工。施工は清水・小野JV"
+   },
+   {
+    "role": "designer",
+    "company": "ポリテック・エイディディ",
+    "source_url": "https://skyskysky.net/building-japan/22shizuoka/05/001.html",
+    "note": "地図名は中の店名。三島市本町3-29、地上21階・高さ77.8m・2005年2月竣工。施工は清水・小野JV"
+   },
+   {
+    "role": "developer",
+    "company": "静鉄不動産",
+    "source_url": "https://skyskysky.net/building-japan/22shizuoka/05/001.html",
+    "note": "地図名は中の店名。三島市本町3-29、地上21階・高さ77.8m・2005年2月竣工。施工は清水・小野JV"
+   }
+  ]
+ },
+ "way/708462242": {
+  "name": "ハーモネスタワー松原A棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://ja.wikipedia.org/wiki/コンフォール松原",
+    "note": "草加市松原、地上30階・1999年8月竣工のUR賃貸。施工は戸田・竹中・新井建設JV（新井建設工事の正式名は未確認で未記載）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://ja.wikipedia.org/wiki/コンフォール松原",
+    "note": "草加市松原、地上30階・1999年8月竣工のUR賃貸。施工は戸田・竹中・新井建設JV（新井建設工事の正式名は未確認で未記載）"
+   }
+  ]
+ },
+ "way/1075142157": {
+  "name": "SOCOLA武蔵小金井クロス",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://ja.wikipedia.org/wiki/SOCOLA武蔵小金井クロス",
+    "note": "小金井市本町6丁目、最高約99m・2020年竣工（プラウドタワー武蔵小金井クロスの複合施設）"
+   },
+   {
+    "role": "designer",
+    "company": "佐藤総合計画",
+    "source_url": "https://ja.wikipedia.org/wiki/SOCOLA武蔵小金井クロス",
+    "note": "小金井市本町6丁目、最高約99m・2020年竣工（プラウドタワー武蔵小金井クロスの複合施設）"
+   },
+   {
+    "role": "owner",
+    "company": "野村不動産",
+    "source_url": "https://ja.wikipedia.org/wiki/SOCOLA武蔵小金井クロス",
+    "note": "小金井市本町6丁目、最高約99m・2020年竣工（プラウドタワー武蔵小金井クロスの複合施設）"
+   },
+   {
+    "role": "operator",
+    "company": "野村不動産コマース",
+    "source_url": "https://ja.wikipedia.org/wiki/SOCOLA武蔵小金井クロス",
+    "note": "小金井市本町6丁目、最高約99m・2020年竣工（プラウドタワー武蔵小金井クロスの複合施設）"
+   }
+  ]
+ },
+ "way/839793362": {
+  "name": "パークハウスワンズタワー",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "東亜建設工業",
+    "source_url": "https://skyscraperclub.com/?p=16266",
+    "note": "東村山市野口町一丁目46、高さ96.36m・地上27階・2009年6月竣工"
+   },
+   {
+    "role": "designer",
+    "company": "三菱地所設計",
+    "source_url": "https://skyscraperclub.com/?p=16266",
+    "note": "東村山市野口町一丁目46、高さ96.36m・地上27階・2009年6月竣工"
+   },
+   {
+    "role": "designer",
+    "company": "セントラルコンサルタント",
+    "source_url": "https://skyscraperclub.com/?p=16266",
+    "note": "東村山市野口町一丁目46、高さ96.36m・地上27階・2009年6月竣工"
+   }
+  ]
+ },
+ "relation/8125173": {
+  "name": "アクウェル武蔵小金井（アクウェルモール）",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "戸田建設",
+    "source_url": "https://ja.wikipedia.org/wiki/アクウェル武蔵小金井",
+    "note": "小金井市本町6丁目、地上25階・高さ86.76m（最高95m）・2008年竣工"
+   },
+   {
+    "role": "designer",
+    "company": "戸田建設",
+    "source_url": "https://ja.wikipedia.org/wiki/アクウェル武蔵小金井",
+    "note": "小金井市本町6丁目、地上25階・高さ86.76m（最高95m）・2008年竣工"
+   },
+   {
+    "role": "developer",
+    "company": "野村不動産",
+    "source_url": "https://ja.wikipedia.org/wiki/アクウェル武蔵小金井",
+    "note": "小金井市本町6丁目、地上25階・高さ86.76m（最高95m）・2008年竣工"
+   }
+  ]
+ },
+ "way/203864972": {
+  "name": "与野ハウス1号棟",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "鴻池組",
+    "source_url": "https://ja.wikipedia.org/wiki/与野ハウス",
+    "note": "さいたま市中央区、北与野駅前の21階建てタワー・高さ約66m・1976年1月竣工"
+   },
+   {
+    "role": "developer",
+    "company": "住友不動産",
+    "source_url": "https://ja.wikipedia.org/wiki/与野ハウス",
+    "note": "さいたま市中央区、北与野駅前の21階建てタワー・高さ約66m・1976年1月竣工"
+   }
+  ]
+ },
+ "way/349464469": {
+  "name": "浦和パルコ（ストリームビル）",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "大林組",
+    "source_url": "https://ja.wikipedia.org/wiki/ストリームビル",
+    "note": "浦和区東高砂町11-1、地上10階・塔屋2階・2007年9月竣工"
+   }
+  ]
+ },
+ "way/100583545": {
+  "name": "トナリエ宇都宮",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "清水建設",
+    "source_url": "https://ja.wikipedia.org/wiki/トナリエ宇都宮",
+    "note": "宇都宮駅西口、旧ロビンソン百貨店・1990年竣工。施工はJV（当時の社名フジタ工業は現フジタ、中村建設は所在未確認で未記載）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "フジタ",
+    "source_url": "https://ja.wikipedia.org/wiki/トナリエ宇都宮",
+    "note": "宇都宮駅西口、旧ロビンソン百貨店・1990年竣工。施工はJV（当時の社名フジタ工業は現フジタ、中村建設は所在未確認で未記載）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "東鉄工業",
+    "source_url": "https://ja.wikipedia.org/wiki/トナリエ宇都宮",
+    "note": "宇都宮駅西口、旧ロビンソン百貨店・1990年竣工。施工はJV（当時の社名フジタ工業は現フジタ、中村建設は所在未確認で未記載）"
+   },
+   {
+    "role": "general_contractor",
+    "company": "三井建設",
+    "source_url": "https://ja.wikipedia.org/wiki/トナリエ宇都宮",
+    "note": "宇都宮駅西口、旧ロビンソン百貨店・1990年竣工。施工はJV（当時の社名フジタ工業は現フジタ、中村建設は所在未確認で未記載）"
+   }
+  ]
+ },
+ "way/93895660": {
+  "name": "シェルコムせんだい",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "三菱重工業",
+    "source_url": "https://ja.wikipedia.org/wiki/シェルコムせんだい",
+    "note": "仙台市泉区の屋内グラウンド。天井最高部約51m"
+   },
+   {
+    "role": "designer",
+    "company": "佐藤総合計画",
+    "source_url": "https://ja.wikipedia.org/wiki/シェルコムせんだい",
+    "note": "仙台市泉区の屋内グラウンド。天井最高部約51m"
+   }
+  ]
+ },
+ "way/502855983": {
+  "name": "エンブルタワー七間町",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "奥村組",
+    "source_url": "https://skyscraper-urban-development-institute.com/blog-entry-1766.html",
+    "note": "葵区七間町17-1、地上20階・高さ64.80m・2015年3月竣工（隣のザ・エンブル七間町27階とは別の建物）"
+   },
+   {
+    "role": "developer",
+    "company": "ヨシコン",
+    "source_url": "https://skyscraper-urban-development-institute.com/blog-entry-1766.html",
+    "note": "葵区七間町17-1、地上20階・高さ64.80m・2015年3月竣工（隣のザ・エンブル七間町27階とは別の建物）"
+   }
+  ]
+ },
+ "way/168706959": {
+  "name": "遠鉄百貨店新館",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "竹中工務店",
+    "source_url": "https://www.takenaka.co.jp/design/takenaka_design_works/020/book/pageindices/index26.html",
+    "note": "浜松市、建築主が遠州鉄道の百貨店・ホール・事務所、地上13階・2011年9月完成。施工は竹中ほか7社JV"
+   },
+   {
+    "role": "designer",
+    "company": "竹中工務店",
+    "source_url": "https://www.takenaka.co.jp/design/takenaka_design_works/020/book/pageindices/index26.html",
+    "note": "浜松市、建築主が遠州鉄道の百貨店・ホール・事務所、地上13階・2011年9月完成。施工は竹中ほか7社JV"
+   },
+   {
+    "role": "developer",
+    "company": "遠州鉄道",
+    "source_url": "https://www.takenaka.co.jp/design/takenaka_design_works/020/book/pageindices/index26.html",
+    "note": "浜松市、建築主が遠州鉄道の百貨店・ホール・事務所、地上13階・2011年9月完成。施工は竹中ほか7社JV"
+   }
+  ]
+ },
+ "way/923718745": {
+  "name": "パークタワー勾当台公園",
+  "relations": [
+   {
+    "role": "general_contractor",
+    "company": "熊谷組",
+    "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2010/1109/",
+    "note": "仙台市青葉区二日町、地上20階建の免震マンション。売主の発表に設計・施工として記載"
+   },
+   {
+    "role": "designer",
+    "company": "熊谷組",
+    "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2010/1109/",
+    "note": "仙台市青葉区二日町、地上20階建の免震マンション。売主の発表に設計・施工として記載"
+   },
+   {
+    "role": "developer",
+    "company": "三井不動産レジデンシャル",
+    "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2010/1109/",
+    "note": "仙台市青葉区二日町、地上20階建の免震マンション。売主の発表に設計・施工として記載"
+   }
+  ]
+ },
+ "way/122886983": {
+  "name": "静岡県コンベンションアーツセンター",
+  "relations": [
+   {
+    "role": "designer",
+    "company": "磯崎新アトリエ",
+    "source_url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/granship/index.html",
+    "note": "グランシップ、東静岡2丁目3-1、平成11年3月13日開館。県の施設概要に設計者として記載"
+   }
+  ]
+ }
+}

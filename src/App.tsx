@@ -46,6 +46,7 @@ import { useBuildingPlace } from "./data/buildingPlace";
 import { useViewModel } from "./viewModel";
 import { AddressText } from "./components/Address";
 import { ColorKey } from "./components/ColorKey";
+import { buildingRankColor } from "./domain/developerRanks";
 import { heightText } from "./components/info";
 import { heightSurveyOf, measuredHeightOf, PLATEAU_ATTRIBUTION } from "./domain/plateau";
 import { MatchList } from "./components/MatchList";
@@ -78,6 +79,23 @@ export default function App() {
   // 会社の種類のタブ（ゼネコンタブでは、建物を施工会社の色で塗る）
   const [filterTab, setFilterTab] = useState<FilterTab>("estate");
   const colorByGc = filterTab === "gc";
+  // 会社ごとの色／売上ランク6色の切り替え（2026-12-31 ユーザー指示）。選んだほうを端末に覚える。ゼネコンタブでは使わない
+  const [rankColors, setRankColors] = useState(() => {
+    try {
+      return localStorage.getItem("map-color-by") === "rank";
+    } catch {
+      return false;
+    }
+  });
+  const chooseRankColors = useCallback((v: boolean) => {
+    setRankColors(v);
+    try {
+      localStorage.setItem("map-color-by", v ? "rank" : "company");
+    } catch {
+      /* 保存できない環境では今回だけ */
+    }
+  }, []);
+  const colorByRank = rankColors && !colorByGc;
   const [mapReady, setMapReady] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   /** 案内を出した地点（対象外の建物をタップしたとき）。住所の目安を表示する */
@@ -270,11 +288,11 @@ export default function App() {
     if (mapMode.kind !== "normal") return m;
     for (const [cid, b] of hintIndex.byCid) {
       if (!inBox(nearBox, b)) continue;
-      const c = colorByGc ? buildingGcColor(b) : buildingCompanyColor(b, reitGroup);
+      const c = colorByGc ? buildingGcColor(b) : colorByRank ? buildingRankColor(b, reitGroup) : buildingCompanyColor(b, reitGroup);
       if (c) m.set(cid, c.color);
     }
     return m;
-  }, [hintsActive, hintIndex, mapMode, colorByGc, reitGroup, hintMatchedShown, chipCompanies, gcCompanies, nearBox]);
+  }, [hintsActive, hintIndex, mapMode, colorByGc, colorByRank, reitGroup, hintMatchedShown, chipCompanies, gcCompanies, nearBox]);
   // 企業情報（参考情報）がある建物。通常表示のときだけ「情報あり」の色で塗る
   const infoCids = useMemo(() => {
     if (!hintsActive || mapMode.kind !== "normal") return null;
@@ -697,7 +715,7 @@ export default function App() {
         )}
       </div>
 
-      <ColorKey mode={mapMode.kind} colorByGc={colorByGc} hintsActive={hintsActive} />
+      <ColorKey mode={mapMode.kind} colorByGc={colorByGc} colorByRank={colorByRank} onRank={chooseRankColors} hintsActive={hintsActive} />
 
       {national && !selected && !notice && route.page === "map" && (
         <NationalCard b={national} onClose={() => setNational(null)} hintsOn={hintsActive} />

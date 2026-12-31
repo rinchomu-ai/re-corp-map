@@ -1,0 +1,405 @@
+{
+ "note": "売上ランク6色（src/domain/developerRanks.ts）の根拠。tier は地図で使う段（ユーザー提供の一覧。2026-12-31）、checked_oku は調べて確かめた売上（億円）。null は未確認。京急不動産は有報の不動産事業510億円（グループ内を含む）だとBだが、外部への売上451億円でCとする",
+ "companies": [
+  {
+   "name": "三井不動産",
+   "tier": "SSS",
+   "listed_oku": 27097,
+   "checked_oku": 27097,
+   "period": "2026年3月期",
+   "basis": "連結",
+   "source_url": "https://finance.logmi.jp/articles/384746",
+   "note": ""
+  },
+  {
+   "name": "三菱地所",
+   "tier": "SS",
+   "listed_oku": 17461,
+   "checked_oku": 17461,
+   "period": "2026年3月期",
+   "basis": "連結",
+   "source_url": "https://www2.jpx.co.jp/disc/88020/081220260512526167_tse-acedjpsm-88020-20260513388020-ixbrl.htm",
+   "note": ""
+  },
+  {
+   "name": "東急不動産ホールディングス",
+   "tier": "SS",
+   "listed_oku": 12460,
+   "checked_oku": 12460,
+   "period": "2026年3月期",
+   "basis": "連結",
+   "source_url": "https://s.minkabu.jp/stock/3289/settlement",
+   "note": ""
+  },
+  {
+   "name": "住友不動産",
+   "tier": "SS",
+   "listed_oku": 10577,
+   "checked_oku": 10578,
+   "period": "2026年3月期",
+   "basis": "連結",
+   "source_url": "https://s.minkabu.jp/stock/8830/settlement",
+   "note": "1,057,765百万円。四捨五入の差のみ"
+  },
+  {
+   "name": "野村不動産ホールディングス",
+   "tier": "S",
+   "listed_oku": 9398,
+   "checked_oku": 9425,
+   "period": "2026年3月期",
+   "basis": "連結",
+   "source_url": "https://finance.logmi.jp/articles/384360",
+   "note": "942,505百万円。画像の9,398億円とは合わない（段は同じ）"
+  },
+  {
+   "name": "ヒューリック",
+   "tier": "S",
+   "listed_oku": 7274,
+   "checked_oku": 7274,
+   "period": "2025年12月期",
+   "basis": "連結",
+   "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XR5L.pdf",
+   "note": "727,447百万円（検索結果に出た有報の記載）"
+  },
+  {
+   "name": "東京建物",
+   "tier": "S",
+   "listed_oku": 4746,
+   "checked_oku": 4746,
+   "period": "2025年12月期",
+   "basis": "連結",
+   "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XSKF.pdf",
+   "note": "474,586百万円（検索結果に出た有報の記載）"
+  },
+  {
+   "name": "イオンモール",
+   "tier": "S",
+   "listed_oku": 4727,
+   "checked_oku": 4727,
+   "period": "2026年2月期",
+   "basis": "連結",
+   "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y4US.pdf",
+   "note": "472,702百万円（検索結果に出た有報の記載）。2025年にイオンの完全子会社"
+  },
+  {
+   "name": "森ビル",
+   "tier": "S",
+   "listed_oku": 4111,
+   "checked_oku": 4111,
+   "period": "2026年3月期",
+   "basis": "連結",
+   "source_url": "https://tokyonewsmedia.com/archives/22803",
+   "note": "報道で確認。4,000億円の境目に近い"
+  },
+  {
+   "name": "阪急阪神不動産",
+   "tier": "S",
+   "listed_oku": 4067,
+   "checked_oku": 4067,
+   "period": "2026年3月期",
+   "basis": "セグメント",
+   "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBL.pdf",
+   "note": "親会社の有報本文で確認。セグメント間の内部売上を含む合計。外部顧客向けだけなら3,962億円でA。阪急阪神不動産1社の営業収益は1,823億円でA"
+  },
+  {
+   "name": "森トラスト",
+   "tier": "A",
+   "listed_oku": 3210,
+   "checked_oku": 3210,
+   "period": "2026年3月期",
+   "basis": "連結",
+   "source_url": "https://zaikei.co.jp/releases/3442447/",
+   "note": "会社発表"
+  },
+  {
+   "name": "日鉄興和不動産",
+   "tier": "A",
+   "listed_oku": 2822,
+   "checked_oku": 2822,
+   "period": "2026年3月期",
+   "basis": "連結",
+   "source_url": "https://edinetdb.jp/company/E11467",
+   "note": "有報の集計サイトのFY2026（2026/6/24提出分）。282,216百万円"
+  },
+  {
+   "name": "東急（不動産セグメント）",
+   "tier": "A",
+   "listed_oku": 2629,
+   "checked_oku": 2630,
+   "period": "2026年3月期",
+   "basis": "セグメント",
+   "source_url": "https://kitaishihon.com/company/9005/business",
+   "note": "セグメント間の内部売上を含む合計。外部顧客向けだけなら2,127億円"
+  },
+  {
+   "name": "サンケイビル",
+   "tier": "A",
+   "listed_oku": 1962,
+   "checked_oku": 1961,
+   "period": "2026年3月期",
+   "basis": "不明",
+   "source_url": "https://bunshun.jp/denshiban/articles/b15008",
+   "note": "報道で確認。連結か単体かは記載なし"
+  },
+  {
+   "name": "中央日本土地建物グループ",
+   "tier": "A",
+   "listed_oku": 1661,
+   "checked_oku": 1661,
+   "period": "2026年3月期",
+   "basis": "連結",
+   "source_url": "https://edinetdb.jp/company/E35360",
+   "note": "166,111百万円"
+  },
+  {
+   "name": "霞ヶ関キャピタル",
+   "tier": "A",
+   "listed_oku": 1638,
+   "checked_oku": 1638,
+   "period": "2026年8月期",
+   "basis": "連結",
+   "source_url": "https://s.minkabu.jp/stock/3498/settlement",
+   "note": "163,756百万円（実績）"
+  },
+  {
+   "name": "近鉄不動産",
+   "tier": "A",
+   "listed_oku": 1472,
+   "checked_oku": 1738,
+   "period": "2026年3月期",
+   "basis": "セグメント",
+   "source_url": "https://kitaishihon.com/company/9041/business",
+   "note": "近鉄グループHDの不動産セグメント。セグメント間の内部売上を含む合計。外部顧客向けだけなら1,472億円"
+  },
+  {
+   "name": "関電不動産開発",
+   "tier": "A",
+   "listed_oku": 1419,
+   "checked_oku": 1419,
+   "period": "2026年3月期",
+   "basis": "不明",
+   "source_url": "https://catr.jp/number/5120001059630",
+   "note": "官報決算の集計サイト（検索結果で確認）。141,892百万円。単体かの明記なし"
+  },
+  {
+   "name": "エスコン（旧 日本エスコン）",
+   "tier": "A",
+   "listed_oku": 1370,
+   "checked_oku": 1370,
+   "period": "2026年3月期",
+   "basis": "連結",
+   "source_url": "https://s.minkabu.jp/stock/8892/settlement",
+   "note": "137,029百万円"
+  },
+  {
+   "name": "京阪電鉄不動産",
+   "tier": "A",
+   "listed_oku": 1311,
+   "checked_oku": 1462,
+   "period": "2026年3月期",
+   "basis": "セグメント",
+   "source_url": "https://kitaishihon.com/company/9045/business",
+   "note": "京阪HDの不動産業セグメント。セグメント間の内部売上を含む合計。外部顧客向けだけなら1,311億円"
+  },
+  {
+   "name": "NTT都市開発",
+   "tier": "A",
+   "listed_oku": 1245,
+   "checked_oku": 2408,
+   "period": "2026年3月期",
+   "basis": "連結",
+   "source_url": "https://www.nttud.co.jp/company/ir/library/pdf/ir_news_260511_001.pdf",
+   "note": "会社の決算概況で確認。前期は2,085億円。画像は古い22/3期の値"
+  },
+  {
+   "name": "大成有楽不動産",
+   "tier": "A",
+   "listed_oku": 1186,
+   "checked_oku": 1186,
+   "period": "2026年3月期",
+   "basis": "単体",
+   "source_url": "https://www.taisei-yuraku.co.jp/company/files/financial-notice-20260331.pdf",
+   "note": "決算公告で確認。118,617百万円"
+  },
+  {
+   "name": "小田急不動産",
+   "tier": "B",
+   "listed_oku": 962,
+   "checked_oku": 962,
+   "period": "2026年3月期",
+   "basis": "セグメント",
+   "source_url": "https://kitaishihon.com/company/9007/business",
+   "note": "小田急電鉄の不動産業セグメント。セグメント間の内部売上を含む合計。外部顧客向けだけなら848億円。小田急不動産の単体は397億円でC"
+  },
+  {
+   "name": "日本郵政不動産",
+   "tier": "B",
+   "listed_oku": 879,
+   "checked_oku": 879,
+   "period": "2026年3月期",
+   "basis": "セグメント",
+   "source_url": "https://files.japanpost.jp/assets/34d9d11432734cfaa759e78fe395b688/30b81dee654f4fa086249525b61ff523/20260515_01.pdf",
+   "note": "日本郵政の決算説明資料で確認。日本郵便の不動産事業なども含む。外部顧客向けだけなら851億円"
+  },
+  {
+   "name": "伊藤忠都市開発",
+   "tier": "B",
+   "listed_oku": 716,
+   "checked_oku": 545,
+   "period": "2024年3月期",
+   "basis": "不明",
+   "source_url": "https://catr.jp/companies/34d7d/17476/settlements/7faca/361721",
+   "note": "最新期は未確認。716億円（2025年度）は検索結果の要約に出たが、元ページでは見つからず。2026年10月にJR東日本不動産と統合"
+  },
+  {
+   "name": "相鉄不動産",
+   "tier": "B",
+   "listed_oku": 688,
+   "checked_oku": 732,
+   "period": "2026年3月期",
+   "basis": "セグメント",
+   "source_url": "https://kitaishihon.com/company/9003/business",
+   "note": "相鉄HDの不動産業セグメント。セグメント間の内部売上を含む合計。外部顧客向けだけなら688億円"
+  },
+  {
+   "name": "モリモト",
+   "tier": "B",
+   "listed_oku": 645,
+   "checked_oku": 835,
+   "period": "2026年（決算月の記載なし）",
+   "basis": "不明",
+   "source_url": "https://www.onecareer.jp/companies/81069",
+   "note": "就活サイトのみで確度は低め。画像の645億円とは合わない（どちらでもB）"
+  },
+  {
+   "name": "長谷工不動産",
+   "tier": "B",
+   "listed_oku": 630,
+   "checked_oku": 630,
+   "period": "2025年3月期",
+   "basis": "不明",
+   "source_url": "https://job.mynavi.jp/28/pc/search/corp85113/outline.html",
+   "note": "長谷工グループの採用ページ。26/3期は未確認"
+  },
+  {
+   "name": "大京",
+   "tier": "B",
+   "listed_oku": 625,
+   "checked_oku": 625,
+   "period": "2026年3月期",
+   "basis": "不明",
+   "source_url": "https://catr.jp/companies/57a3c/65613",
+   "note": "決算公告の集計サイト（検索結果で確認）。62,453百万円。URLは検索結果の候補で、ページ自体は開けず"
+  },
+  {
+   "name": "総合地所",
+   "tier": "B",
+   "listed_oku": 596,
+   "checked_oku": 596,
+   "period": "2025年3月期",
+   "basis": "不明",
+   "source_url": "https://job.mynavi.jp/28/pc/search/corp85113/outline.html",
+   "note": "長谷工グループの採用ページ。26/3期は未確認"
+  },
+  {
+   "name": "東神開発",
+   "tier": "B",
+   "listed_oku": 520,
+   "checked_oku": 520,
+   "period": "2026年2月期",
+   "basis": "単体",
+   "source_url": "https://www.toshin-dev.co.jp/assets/images/about/outline/kessan_vol63.pdf",
+   "note": "第63期決算公告で確認。52,035百万円"
+  },
+  {
+   "name": "平和不動産",
+   "tier": "B",
+   "listed_oku": 509,
+   "checked_oku": 509,
+   "period": "2026年3月期",
+   "basis": "連結",
+   "source_url": "https://s.minkabu.jp/stock/8803/settlement",
+   "note": "50,855百万円。前期は42,075百万円でC相当"
+  },
+  {
+   "name": "京急不動産",
+   "tier": "C",
+   "listed_oku": 451,
+   "checked_oku": 510,
+   "period": "2026年3月期",
+   "basis": "セグメント",
+   "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YK5J.pdf",
+   "note": "京急電鉄の有報本文で50,996百万円。セグメント間の内部売上を含む合計。外部顧客向けだけなら451億円でC。どちらで数えるかで段が変わる"
+  },
+  {
+   "name": "安田不動産",
+   "tier": "C",
+   "listed_oku": 374,
+   "checked_oku": 374,
+   "period": "2026年3月期",
+   "basis": "不明",
+   "source_url": "https://www.yasuda-re.co.jp/company/profile/",
+   "note": "公式サイトの2025年度 37,380百万円。連結か単体かは記載なし"
+  },
+  {
+   "name": "三菱商事都市開発",
+   "tier": "C",
+   "listed_oku": 306,
+   "checked_oku": null,
+   "period": null,
+   "basis": "不明",
+   "source_url": null,
+   "note": "未確認。見つかったのは2018年3月期の215億円だけ"
+  },
+  {
+   "name": "三井物産都市開発",
+   "tier": "C",
+   "listed_oku": 277,
+   "checked_oku": null,
+   "period": null,
+   "basis": "不明",
+   "source_url": null,
+   "note": "未確認。実績の数字が見つからない"
+  },
+  {
+   "name": "トヨタ不動産",
+   "tier": "C",
+   "listed_oku": 270,
+   "checked_oku": 270,
+   "period": "2026年3月期",
+   "basis": "不明",
+   "source_url": "https://catr.jp/industries/11",
+   "note": "決算公告の集計サイトの検索結果。269億7,300万円は純利益・総資産の並びと前期217億円からの伸び率+24.32%が合うため同社と判断。原本は未見"
+  },
+  {
+   "name": "清水総合開発",
+   "tier": "C",
+   "listed_oku": 250,
+   "checked_oku": 250,
+   "period": "2025年3月期",
+   "basis": "不明",
+   "source_url": "https://job.mynavi.jp/28/pc/search/corp112359/outline.html",
+   "note": "採用ページ。26/3期は未確認"
+  },
+  {
+   "name": "丸紅都市開発",
+   "tier": "C",
+   "listed_oku": 148,
+   "checked_oku": 148,
+   "period": "2025年3月期",
+   "basis": "不明",
+   "source_url": "https://job.mynavi.jp/28/pc/search/corp289310/outline.html",
+   "note": "採用ページ。14,752百万円。2025年7月に丸紅の国内不動産事業を引き継いだため26/3期は変わる可能性"
+  },
+  {
+   "name": "NOT A HOTEL",
+   "tier": "C",
+   "listed_oku": 129,
+   "checked_oku": 129,
+   "period": "2026年3月期",
+   "basis": "連結",
+   "source_url": "https://the-shashi.com/tse/673A/financials/sales/",
+   "note": "12,878百万円。現社名はNOTA（673A）"
+  }
+ ]
+}
