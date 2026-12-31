@@ -5805,6 +5805,20 @@
    ],
    "memo": "公式病院概要で西・東病棟が18階まであることを確認（https://www.omu.ac.jp/hosp/_media/%E5%A4%A7%E9%98%AA%E5%85%AC%E7%AB%8B%E5%A4%A7%E5%AD%A6%E5%8C%BB%E5%AD%A6%E9%83%A8%E9%99%84%E5%B1%9E%E7%97%85%E9%99%A2-Guide_Book_2026-original_02-original.pdf）。地図位置は旭町1丁目の病院敷地内と一致。地図データの100mという高さは確認できていないため未修正"
   },
+  "way/661994264": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "関西経理専門学校",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "学校法人大阪学院大学",
+     "source_url": "https://www.kbc.ast.ac.jp/access/index.php",
+     "note": "公式サイトで施設名を「関西経理専門学校（AST College 本校舎）」とし、所在地を大阪市北区天神橋二丁目北1番2号と掲載。サイト名義は学校法人 大阪学院大学"
+    }
+   ],
+   "memo": "地図上の名称・天神橋二丁目の位置が公式案内と一致。地図データの高さ53.9mは未確認"
+  },
   "way/157084824": {
    "checked_at": "2026-11-08",
    "unknown": [],
