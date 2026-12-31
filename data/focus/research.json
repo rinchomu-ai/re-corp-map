@@ -992166,6 +992166,12 @@
      "company": "久米設計",
      "source_url": "https://bb-building.net/tokyo/deta/602.html",
      "note": "資料の「設計」欄：久米設計"
+    },
+    {
+     "role": "general_contractor",
+     "company": "飛鳥建設",
+     "source_url": "https://bb-building.net/tokyo/deta/602.html",
+     "note": "資料の「施工」欄：大成建設、東急建設、新井組、青木建設、飛鳥建設、鴻池組、伊藤組土建、五洋建設、前田建設工業"
     }
    ],
    "memo": "三田1-4-3、地上32階・107.97mが一致。Wikipediaでは分譲住宅に変わったとある",
@@ -992379,6 +992385,12 @@
      "company": "日本ハウズイング",
      "source_url": "http://www.tatemonokiroku.com/2021/08/blog-post_27.html",
      "note": "資料の「管理会社」欄（2021年の記事の時点）"
+    },
+    {
+     "role": "developer",
+     "company": "カテリーナ三田タワースイート",
+     "source_url": "http://www.tatemonokiroku.com/2021/08/blog-post_27.html",
+     "note": "資料の「分譲会社」欄：日本ハウズイング株式会社、有限会社カテリーナ三田タワースイート"
     }
    ],
    "memo": "芝4-16-2、地上36階・125.37mが一致",
@@ -1009825,6 +1009837,16 @@
      "note": "所在地（千住曙町41番）の位置と最高高さ93.6m（地図93.8m）で地図の建物に対応。資料の表記は「竹中・青木JV」"
     }
    ]
+  },
+  "way/788060987": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": null,
+   "relations": [],
+   "memo": "見つからなかった：地図の名前は「Tepco」だけ。建物は7階・約30mで、国土地理院の航空写真で屋上に赤白の鉄塔が見え、100.7mはその鉄塔の高さと考えられる。東京電力の施設と思われるが、正式な建物名と所有会社を示す資料がなかった（東京電力パワーグリッドの八王子の窓口案内は、北口からバスの別の場所とみられる）"
   }
  }
 }
