@@ -86,7 +86,7 @@ export function NationalCard({ b: picked, onClose, hintsOn = false }: { b: Natio
           <dl className="kv">
             <dt>所在地</dt>
             <dd>
-              <AddressText lng={b.lng} lat={b.lat} />
+              <AddressText lng={b.lng} lat={b.lat} cid={b.cid} />
             </dd>
             {ov?.completion_year && (
               <>
@@ -183,7 +183,7 @@ export function NationalDetailPage({ cid, building, isDemo, hintsOn = false }: {
             </dd>
             <dt>所在地</dt>
             <dd>
-              <AddressText lng={b.lng} lat={b.lat} note />
+              <AddressText lng={b.lng} lat={b.lat} cid={b.cid} note />
             </dd>
             <dt>高さ</dt>
             {/* 地図の立体と同じ高さ（以前は OSM の高さタグだけで、実測の高さがあっても「不明」と出ていた。2026-12-06） */}

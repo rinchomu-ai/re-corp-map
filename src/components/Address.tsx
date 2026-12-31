@@ -1,21 +1,29 @@
 import { useEffect, useState } from "react";
 import { REVERSE_GEOCODER_ENABLED, reverseGeocode } from "../domain/address";
+import { loadBuildingAddress } from "../data/buildingAddress";
 
-/** タップ地点の住所（町丁目までの目安）。取得中・取得できないときの表示も含む */
-export function AddressText({ lng, lat, note = false }: { lng: number; lat: number; note?: boolean }) {
-  const [state, setState] = useState<{ key: string; text: string | null } | null>(null);
-  const key = `${lng.toFixed(5)},${lat.toFixed(5)}`;
+/**
+ * 建物の住所。番まで分かる建物（cid で引く）はそれを、分からなければタップ地点の町丁目までの目安を出す。
+ * 番まで分かるときは国土地理院へ問い合わせない
+ */
+export function AddressText({ lng, lat, cid, note = false }: { lng: number; lat: number; cid?: string; note?: boolean }) {
+  const [state, setState] = useState<{ key: string; text: string | null; exact: boolean } | null>(null);
+  const key = `${cid ?? ""}@${lng.toFixed(5)},${lat.toFixed(5)}`;
   useEffect(() => {
     let alive = true;
-    reverseGeocode(lng, lat).then((text) => alive && setState({ key, text }));
+    void (async () => {
+      const found = cid ? await loadBuildingAddress(cid) : null;
+      const text = found ?? (await reverseGeocode(lng, lat));
+      if (alive) setState({ key, text, exact: !!found });
+    })();
     return () => {
       alive = false;
     };
-  }, [key, lng, lat]);
+  }, [key, cid, lng, lat]);
   const link = <> <MapLink lng={lng} lat={lat} /></>;
-  if (!REVERSE_GEOCODER_ENABLED) return <>不明{link}</>;
-  if (!state || state.key !== key) return <span className="muted">住所を取得中…</span>;
+  if (!state || state.key !== key) return REVERSE_GEOCODER_ENABLED || cid ? <span className="muted">住所を取得中…</span> : <>不明{link}</>;
   if (!state.text) return <>不明{link}</>;
+  if (state.exact) return <>{state.text}{link}{note && <span className="muted">（番まで。デジタル庁の住所データから推定）</span>}</>;
   return (
     <>
       {state.text}付近{link}{note && <span className="muted">（目安・国土地理院）</span>}

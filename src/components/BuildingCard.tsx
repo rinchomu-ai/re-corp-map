@@ -105,7 +105,7 @@ export function BuildingCard({ vm, fid, nearby, today, isDemo, onClose, onPick, 
               <FragmentKV key={r} k={r === "general_contractor" ? "施工会社" : r === "designer" ? "設計" : r === "developer" ? "開発会社" : "所有者"} v={companyNames(byRole.get(r)!, vm.companyById)} />
             ))}
             <dt>所在地</dt>
-            <dd>{b?.address ?? f.properties.address ?? (center ? <AddressText lng={center[0]} lat={center[1]} /> : UNKNOWN)}{(b?.address || f.properties.address) && center && <> <MapLink lng={center[0]} lat={center[1]} /></>}</dd>
+            <dd>{b?.address ?? f.properties.address ?? (center ? <AddressText lng={center[0]} lat={center[1]} cid={f.properties.candidate_id} /> : UNKNOWN)}{(b?.address || f.properties.address) && center && <> <MapLink lng={center[0]} lat={center[1]} /></>}</dd>
             {(ov?.completion_year || b?.completion_year) && (
               <>
                 <dt>竣工</dt>

@@ -5,11 +5,13 @@
  */
 import { readFileSync, writeFileSync } from "node:fs";
 const NG = /^(house|detached|terrace|roof|bridge|industrial|retail|commercial|office|hospital|garages?|farm_auxiliary|warehouse|train_station|transportation|service|greenhouse|shrine|temple|church|hotel|supermarket)$/;
-const src = new Map(JSON.parse(readFileSync("../re-corp-map-work/opendata/extra.json", "utf8")).map((x) => [x.name + x.lat, x]));
+const src = new Map(["extra", "extra2"].flatMap((f) => JSON.parse(readFileSync(`../re-corp-map-work/opendata/${f}.json`, "utf8"))).map((x) => [x.name + x.lat, x]));
+/** 住居番号の点（玄関前の道路側）から：8m以内・200㎡以上・一番大きい・2番目と4m以上の差（保育園で92%正しかった条件） */
+const front = (x) => x.how === "外" && x.glv === "号" && !x.dup && x.nd <= 8 && x.nm2 >= 200 && x.nd2 - x.nd >= 4 && x.nm2 >= 0.95 * x.nbig && ((x.m2 = x.nm2), (x.big = x.nbig), (x.building = x.nb), true);
 const by = new Map(), cnt = {}; const inc = (k) => (cnt[k] = (cnt[k] ?? 0) + 1);
 for (const f of process.argv.slice(2)) {
   const m = JSON.parse(readFileSync(f, "utf8"));
-  for (const [x, named] of [...m.A.map((x) => [x, true]), ...m.B.filter((x) => x.how === "番地").map((x) => [x, false])]) {
+  for (const [x, named] of [...m.A.map((x) => [x, true]), ...m.B.filter((x) => x.how === "番地" || front(x)).map((x) => [x, false])]) {
     const s = src.get(x.name + x.lat); if (!s || s.org.length < 2) continue;
     if (x.t === "公営住宅" && !/営住宅/.test(s.title) && !/[市町村区都県府道][営立]/.test(x.name)) { inc("住宅：設置者が決められない"); continue; }
     if (named && x.d > 60 && !x.hits.includes(x.in)) { inc("名前は合うが遠い"); continue; }
@@ -27,7 +29,8 @@ for (const [cid, L] of by) {
 }
 // ここdeサーチ（保育園・幼稚園）で、設置者が市区町村のもの（scripts/focus/public-lists/koko-*.mjs）
 const have = new Set(out.map((x) => x.cid));
-for (const x of JSON.parse(readFileSync("../re-corp-map-work/opendata/koko-pub.json", "utf8"))) if (!have.has(x.cid)) out.push(x);
+// と、県有建物（big-name.mjs）
+for (const f of ["koko-pub", "big-pub"]) for (const x of JSON.parse(readFileSync(`../re-corp-map-work/opendata/${f}.json`, "utf8"))) if (!have.has(x.cid)) { have.add(x.cid); out.push(x); }
 out.sort((a, b) => (a.cid < b.cid ? -1 : 1));
 writeFileSync("data/ingest/public-facilities/open-lists.json", `{"license":"各自治体のオープンデータ（CC BY など、出典を書けば使えるもの）","buildings":[\n${out.map((x) => JSON.stringify(x)).join(",\n")}\n]}\n`);
 console.table(cnt); console.log("棟", out.length);

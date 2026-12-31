@@ -1,0 +1,2 @@
+import {readFileSync as R,writeFileSync as W} from "node:fs";const e=JSON.parse(R("extra2.json","utf8"));const o=[];for(const x of e){if(x.org==="会津若松市"){if(/私立|投票所|消防|警察|交番|駐在|郵便|学校法人|社会福祉法人|幼稚園|保育園|こども園|包括支援|クリニック|医院|病院|デイ|ホーム|国立|税務|裁判|ハローワーク|営業所|合同庁舎|駅$|大学|分署|こどもクラブ/.test(x.name))continue;if(/県立|福島県/.test(x.name)){x.org="福島県"}}
+ if(x.pref==="東京都"&&!/[区市町村]営|アパート|住宅|団地|ハイツ/.test(x.name))continue;if(/シルバーピア|借上|コーポラス/.test(x.name))continue;o.push(x)}W("extra2.json",JSON.stringify(o));console.log(e.length,"→",o.length);

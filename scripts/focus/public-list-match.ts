@@ -18,7 +18,7 @@ const W = join(import.meta.dirname, "..", "..", "..", "re-corp-map-work");
 const D = join(W, "opendata");
 const J = (p: string) => JSON.parse(readFileSync(p, "utf8"));
 type Item = { t: string; name: string; org: string; pref: string; addr: string; url: string; bld: string; lng?: number | null; lat?: number | null; size?: number | null };
-const OPEN = ["kaigo", "wam", "extra", "kokom", "tkom"]; // 緯度経度と法人名が最初から入っている一覧
+const OPEN = ["kaigo", "wam", "extra", "kokom", "tkom", "extra2"]; // 緯度経度と法人名が最初から入っている一覧
 const BUREAU: [RegExp, string][] = [
   [/北海道/, "https://kouseikyoku.mhlw.go.jp/hokkaido/gyomu/gyomu/hoken_kikan/code_ichiran.html"],
   [/青森|岩手|宮城|秋田|山形|福島/, "https://kouseikyoku.mhlw.go.jp/tohoku/gyomu/gyomu/hoken_kikan/itiran.html"],
