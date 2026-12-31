@@ -1009540,6 +1009540,101 @@
    ],
    "memo": "地上9階・地下1階",
    "completed_year": 1961
+  },
+  "way/209510186": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "東大阪市役所 本庁舎",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東大阪市",
+     "source_url": "https://www.pref.osaka.lg.jp/o130170/kenshi_kikaku/sityoson-bareerfree/bf-s-386.html",
+     "note": "市の本庁舎（大阪府の施設情報に23階建てと記載）。住所の位置と高さ97.5mで地図の建物に対応"
+    }
+   ]
+  },
+  "way/633283935": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "高知市文化プラザかるぽーと",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "高知市",
+     "source_url": "https://city.kochi.kochi.jp/uploaded/attachment/146336.pdf",
+     "note": "市の文化施設（市の資料に地上11階・地下3階、2001年10月竣工と記載）。所在地で地図の建物に対応"
+    }
+   ],
+   "completed_year": 2001
+  },
+  "way/721879453": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "リヴァリエ（A棟かC棟）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/city/info/0609.html",
+     "note": "同じ敷地のB棟の資料にある会社。高さと広さがB棟とほぼ同じ棟（A棟かC棟かは未確認）"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/city/info/0609.html",
+     "note": "同じ敷地のB棟の資料にある会社。高さと広さがB棟とほぼ同じ棟（A棟かC棟かは未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "京浜急行電鉄",
+     "source_url": "https://bb-building.net/city/info/0609.html",
+     "note": "同じ敷地のB棟の資料にある会社。高さと広さがB棟とほぼ同じ棟（A棟かC棟かは未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://bb-building.net/city/info/0609.html",
+     "note": "同じ敷地のB棟の資料にある会社。高さと広さがB棟とほぼ同じ棟（A棟かC棟かは未確認）"
+    }
+   ]
+  },
+  "way/531888116": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "ポートピアプラザ",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/city/info/3382.html",
+     "note": "同じ敷地のB棟の資料にある会社。高さと広さがB棟と同じ棟（どの棟かは未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://bb-building.net/city/info/3382.html",
+     "note": "同じ敷地のB棟の資料にある会社。高さと広さがB棟と同じ棟（どの棟かは未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "三菱商事",
+     "source_url": "https://bb-building.net/city/info/3382.html",
+     "note": "同じ敷地のB棟の資料にある会社。高さと広さがB棟と同じ棟（どの棟かは未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/city/info/3382.html",
+     "note": "同じ敷地のB棟の資料にある会社。高さと広さがB棟と同じ棟（どの棟かは未確認）"
+    },
+    {
+     "role": "developer",
+     "company": "川鉄商事",
+     "source_url": "https://bb-building.net/city/info/3382.html",
+     "note": "同じ敷地のB棟の資料にある会社。高さと広さがB棟と同じ棟（どの棟かは未確認）"
+    }
+   ]
   }
  }
 }
