@@ -1009265,8 +1009265,16 @@
      "company": "大林新星和不動産",
      "source_url": "https://osre.co.jp/rent/list.html",
      "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「北海道札幌市中央区北四条西6-1-1」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "北海道毎日サービス",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/hokkaido/id002.pdf",
+     "note": "公式の物件資料の「管理」欄に記載。建物名が一致"
     }
-   ]
+   ],
+   "memo": "地上9階・地下3階",
+   "completed_year": 1971
   },
   "way/223355673": {
    "checked_at": "2026-12-31",
@@ -1009433,6 +1009441,99 @@
     }
    ],
    "memo": "2023年10月31日に営業を終了し、同年12月から解体工事。新しい建物の用途・規模・完成時期は未発表"
+  },
+  "way/172386844": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク大宮ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。建物名と階数が一致"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/saitama/id003.pdf",
+     "note": "公式の物件資料の「管理」欄に記載。建物名と階数が一致"
+    }
+   ],
+   "memo": "地上7階",
+   "completed_year": 1980
+  },
+  "way/109978195": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク仙台ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。建物名と階数が一致"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/sendai/id001.pdf",
+     "note": "公式の物件資料の「管理」欄に記載。建物名と階数が一致"
+    }
+   ],
+   "memo": "地上7階・地下1階",
+   "completed_year": 1984
+  },
+  "way/196467541": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "目黒東山ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。住所の位置から約7mで、1階分の広さが合う建物に対応（未確認）"
+    },
+    {
+     "role": "property_manager",
+     "company": "大星ビル管理",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/meguro_shinagawa/id002.pdf",
+     "note": "公式の物件資料の「管理」欄に記載。住所の位置から約7mで、1階分の広さが合う建物に対応（未確認）"
+    }
+   ],
+   "memo": "地上8階",
+   "completed_year": 1995
+  },
+  "way/231785047": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "飯田橋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。住所の位置から約5mで、1階分の広さが合う建物に対応（未確認）"
+    }
+   ],
+   "memo": "地上8階",
+   "completed_year": 1987
+  },
+  "way/150609454": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク神田小川町ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。同じ番の街区で、1階分の広さが合う建物に対応（未確認）"
+    }
+   ],
+   "memo": "地上9階・地下1階",
+   "completed_year": 1961
   }
  }
 }
