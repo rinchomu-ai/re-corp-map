@@ -47,7 +47,7 @@ for (const [cid, L] of by) {
   if (!/法人|会社|機構|連合会|赤十字|組合|連合$|企業団|公社|大学|協会|(?:市|町|村|区|県|都|府|道)$|^国$|協議会$|事業団$/.test(org) || /代表|理事|\d{4,}|[?？�]/.test(org) || org.length < 2 || org.length > 45) { inc("法人名がおかしい"); continue; }
   const cur = [...(R[cid]?.relations ?? []).filter((r) => r.role === "operator").map((r) => r.company), ...(I.buildings[cid]?.[4] ?? []).filter((r) => opRole.has(r[1])).map((r) => I.companies[r[0]]?.[0] ?? I.companies[r[0]] ?? "")].map(String);
   if (cur.length) { inc(cur.some((c) => n(c) === n(org)) ? "すでに同じ運営者" : "すでに別の運営者"); continue; }
-  const label = LABEL[x.t] ?? "厚生労働省「介護サービス情報の公表」の法人名";
+  const label = x.label ?? LABEL[x.t] ?? "厚生労働省「介護サービス情報の公表」の法人名";
   const how = x.how === "名前" ? "施設名と所在地で地図の建物に対応" : "所在地だけで地図の建物に対応（未確認）";
   const name = x.name.normalize("NFKC").replace(/\s+/g, " ").trim();
   if (R[cid]?.name && x.how !== "名前" && n(R[cid].name) !== n(name)) { inc("調査済みの名前と違う"); continue; }

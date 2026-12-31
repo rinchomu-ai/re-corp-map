@@ -1212766,6 +1212766,630 @@
      "note": "東京都の公有財産（建物、平成31年3月末現在）の「東京都葛飾福祉工場(立石工場)」。所在地の街区と延床面積で地図の建物に対応（未確認）"
     }
    ]
+  },
+  "way/568282190": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ハッピーホーム舞阪",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社5Doors'",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/221309_yuryo_roujin_home/221309_yuryo_roujin_home.csv",
+     "note": "浜松市の有料老人ホーム一覧の設置者・事業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/542354841": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "シニアマンション半田山九重",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "社会福祉法人慈悲庵",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/221309_yuryo_roujin_home/221309_yuryo_roujin_home.csv",
+     "note": "浜松市の有料老人ホーム一覧の設置者・事業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/696861496": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "なごやかレジデンス・浜松助信",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社やまねメディカル",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/servicekoureisyajyutaku/servicekoureisyajyutaku.csv",
+     "note": "浜松市のサービス付き高齢者向け住宅一覧の設置者・事業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/548696749": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "おおるり天竜川駅前",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社バイ・スティックケアサービス",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/servicekoureisyajyutaku/servicekoureisyajyutaku.csv",
+     "note": "浜松市のサービス付き高齢者向け住宅一覧の設置者・事業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/1212794608": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ビジネスホテルパル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "有限会社よしのや住宅サービス",
+     "source_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/3ce0dba1-ad1a-416f-a2ad-288ec9014353/resource/80ec2033-9919-400d-9f0b-0e4e6fa8b38e/download/092011_seikatsueisei_kankyo_ryokanhotel.csv",
+     "note": "自治体の旅館業許可一覧の営業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/366940568": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ホテル丸治",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社丸治",
+     "source_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/3ce0dba1-ad1a-416f-a2ad-288ec9014353/resource/80ec2033-9919-400d-9f0b-0e4e6fa8b38e/download/092011_seikatsueisei_kankyo_ryokanhotel.csv",
+     "note": "自治体の旅館業許可一覧の営業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/116915423": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ホテルサンルート宇都宮",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "坂本商事株式会社",
+     "source_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/3ce0dba1-ad1a-416f-a2ad-288ec9014353/resource/80ec2033-9919-400d-9f0b-0e4e6fa8b38e/download/092011_seikatsueisei_kankyo_ryokanhotel.csv",
+     "note": "自治体の旅館業許可一覧の営業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/451632204": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "スマイルホテル宇都宮西口駅前",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社ホスピタリティオペレーションズ",
+     "source_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/3ce0dba1-ad1a-416f-a2ad-288ec9014353/resource/80ec2033-9919-400d-9f0b-0e4e6fa8b38e/download/092011_seikatsueisei_kankyo_ryokanhotel.csv",
+     "note": "自治体の旅館業許可一覧の営業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/116848523": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ホテルニューイタヤ",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社ホテルニューイタヤ",
+     "source_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/3ce0dba1-ad1a-416f-a2ad-288ec9014353/resource/80ec2033-9919-400d-9f0b-0e4e6fa8b38e/download/092011_seikatsueisei_kankyo_ryokanhotel.csv",
+     "note": "自治体の旅館業許可一覧の営業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/116848529": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ホテル・ザ・セントレ宇都宮",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社丸治",
+     "source_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/3ce0dba1-ad1a-416f-a2ad-288ec9014353/resource/80ec2033-9919-400d-9f0b-0e4e6fa8b38e/download/092011_seikatsueisei_kankyo_ryokanhotel.csv",
+     "note": "自治体の旅館業許可一覧の営業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/100583684": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "東武ホテルグランデ",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社東武ホテルマネジメント",
+     "source_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/3ce0dba1-ad1a-416f-a2ad-288ec9014353/resource/80ec2033-9919-400d-9f0b-0e4e6fa8b38e/download/092011_seikatsueisei_kankyo_ryokanhotel.csv",
+     "note": "自治体の旅館業許可一覧の営業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/376613424": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "サン・ロイヤル宇都宮",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "木村商事株式会社",
+     "source_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/3ce0dba1-ad1a-416f-a2ad-288ec9014353/resource/80ec2033-9919-400d-9f0b-0e4e6fa8b38e/download/092011_seikatsueisei_kankyo_ryokanhotel.csv",
+     "note": "自治体の旅館業許可一覧の営業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/371686316": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ホテルノーブル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社ムーンコーポレーション",
+     "source_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/3ce0dba1-ad1a-416f-a2ad-288ec9014353/resource/80ec2033-9919-400d-9f0b-0e4e6fa8b38e/download/092011_seikatsueisei_kankyo_ryokanhotel.csv",
+     "note": "自治体の旅館業許可一覧の営業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/365217742": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ホテル北王",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "有限会社紅雪",
+     "source_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/3ce0dba1-ad1a-416f-a2ad-288ec9014353/resource/80ec2033-9919-400d-9f0b-0e4e6fa8b38e/download/092011_seikatsueisei_kankyo_ryokanhotel.csv",
+     "note": "自治体の旅館業許可一覧の営業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/310648059": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ホテルコトニ札幌",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "有限会社幸栄システム",
+     "source_url": "https://ckan.pf-sapporo.jp/dataset/0be3aa70-e0b3-4ac1-8674-35e995195627/resource/bc02a78a-0b05-419f-80cf-a08c5a7f4d59/download/sapporo-eigyoshisetsu-ryokan-r60331.csv",
+     "note": "自治体の旅館業許可一覧の営業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/435574251": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ホテル ロロ",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "有限会社藻岩観光商事",
+     "source_url": "https://ckan.pf-sapporo.jp/dataset/0be3aa70-e0b3-4ac1-8674-35e995195627/resource/bc02a78a-0b05-419f-80cf-a08c5a7f4d59/download/sapporo-eigyoshisetsu-ryokan-r60331.csv",
+     "note": "自治体の旅館業許可一覧の営業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/447034920": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ホテル 縁",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社丸信企画",
+     "source_url": "https://ckan.pf-sapporo.jp/dataset/0be3aa70-e0b3-4ac1-8674-35e995195627/resource/bc02a78a-0b05-419f-80cf-a08c5a7f4d59/download/sapporo-eigyoshisetsu-ryokan-r60331.csv",
+     "note": "自治体の旅館業許可一覧の営業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/447033955": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ホテル アーデン",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社東日商事",
+     "source_url": "https://ckan.pf-sapporo.jp/dataset/0be3aa70-e0b3-4ac1-8674-35e995195627/resource/bc02a78a-0b05-419f-80cf-a08c5a7f4d59/download/sapporo-eigyoshisetsu-ryokan-r60331.csv",
+     "note": "自治体の旅館業許可一覧の営業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/447034762": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ホテル シエロ",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "有限会社北雄",
+     "source_url": "https://ckan.pf-sapporo.jp/dataset/0be3aa70-e0b3-4ac1-8674-35e995195627/resource/bc02a78a-0b05-419f-80cf-a08c5a7f4d59/download/sapporo-eigyoshisetsu-ryokan-r60331.csv",
+     "note": "自治体の旅館業許可一覧の営業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/453335096": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "メディケアホーム厚別中央",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社健康会",
+     "source_url": "https://ckan.pf-sapporo.jp/dataset/bd05802f-c245-4ed6-a7c6-45fe021e5f22/resource/4cc6e5d7-ac8e-441e-af91-90a3e9f05170/download/roujinn20171201.csv",
+     "note": "札幌市の有料老人ホーム一覧の設置者・事業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "relation/11025005": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ホテルアクアムーン",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "有限会社富士興産",
+     "source_url": "https://ckan.pf-sapporo.jp/dataset/0be3aa70-e0b3-4ac1-8674-35e995195627/resource/bc02a78a-0b05-419f-80cf-a08c5a7f4d59/download/sapporo-eigyoshisetsu-ryokan-r60331.csv",
+     "note": "自治体の旅館業許可一覧の営業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/456779643": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "イリーゼ厚別",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "HITOWAケアサービス株式会社",
+     "source_url": "https://ckan.pf-sapporo.jp/dataset/bd05802f-c245-4ed6-a7c6-45fe021e5f22/resource/4cc6e5d7-ac8e-441e-af91-90a3e9f05170/download/roujinn20171201.csv",
+     "note": "札幌市の有料老人ホーム一覧の設置者・事業者。施設名と所在地で地図の建物に対応"
+    }
+   ]
+  },
+  "way/432867069": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "みかんの郷",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社浜名湖ライフサポート",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/221309_yuryo_roujin_home/221309_yuryo_roujin_home.csv",
+     "note": "浜松市の有料老人ホーム一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/564090461": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ウェルネス浜名湖",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社ウェルネスパートーナー",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/221309_yuryo_roujin_home/221309_yuryo_roujin_home.csv",
+     "note": "浜松市の有料老人ホーム一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/589722020": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ふるさとホーム浜松いなさ",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社ヴァティー",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/servicekoureisyajyutaku/servicekoureisyajyutaku.csv",
+     "note": "浜松市のサービス付き高齢者向け住宅一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/590984964": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ライフケア金指",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "藤花会ライフケアサービス株式会社",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/221309_yuryo_roujin_home/221309_yuryo_roujin_home.csv",
+     "note": "浜松市の有料老人ホーム一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/601288068": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "サニーライフ浜松",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社川島コーポレーション",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/221309_yuryo_roujin_home/221309_yuryo_roujin_home.csv",
+     "note": "浜松市の有料老人ホーム一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/1084345939": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ふるさとホーム浜松西",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社ヴァティー",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/servicekoureisyajyutaku/servicekoureisyajyutaku.csv",
+     "note": "浜松市のサービス付き高齢者向け住宅一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/543434030": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "カームステージ佐鳴台",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "浜松ケアステーション株式会社",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/221309_yuryo_roujin_home/221309_yuryo_roujin_home.csv",
+     "note": "浜松市の有料老人ホーム一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/1163022675": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "アンジェス浜松佐鳴台",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社T.S.I",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/servicekoureisyajyutaku/servicekoureisyajyutaku.csv",
+     "note": "浜松市のサービス付き高齢者向け住宅一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/399190849": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "プレアデス和合",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社emicia",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/221309_yuryo_roujin_home/221309_yuryo_roujin_home.csv",
+     "note": "浜松市の有料老人ホーム一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/391114568": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "クレセント和合",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社いにしえの里大瀬",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/servicekoureisyajyutaku/servicekoureisyajyutaku.csv",
+     "note": "浜松市のサービス付き高齢者向け住宅一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/929087157": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "おおるり富塚",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社バイ・スティックケアサービス",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/servicekoureisyajyutaku/servicekoureisyajyutaku.csv",
+     "note": "浜松市のサービス付き高齢者向け住宅一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/871570628": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "なごやかレジデンス浜松山手",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社やまねメディカル",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/servicekoureisyajyutaku/servicekoureisyajyutaku.csv",
+     "note": "浜松市のサービス付き高齢者向け住宅一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/944892134": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "鴨江 謝老夢",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "リリーズ株式会社",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/221309_yuryo_roujin_home/221309_yuryo_roujin_home.csv",
+     "note": "浜松市の有料老人ホーム一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/787857767": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "アイケア おおるり上島",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社バイ・スティックケアサービス",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/servicekoureisyajyutaku/servicekoureisyajyutaku.csv",
+     "note": "浜松市のサービス付き高齢者向け住宅一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/260734491": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "櫻乃苑浜松鍛冶町",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社知創",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/servicekoureisyajyutaku/servicekoureisyajyutaku.csv",
+     "note": "浜松市のサービス付き高齢者向け住宅一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/1497598558": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "天王 謝老夢",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "リリーズ株式会社",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/221309_yuryo_roujin_home/221309_yuryo_roujin_home.csv",
+     "note": "浜松市の有料老人ホーム一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/876011892": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ベストライフ浜松東",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社ベストライフ中部",
+     "source_url": "https://static.hamamatsu.odpf.net/opendata/v01/221309_yuryo_roujin_home/221309_yuryo_roujin_home.csv",
+     "note": "浜松市の有料老人ホーム一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/544831456": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "Fortuna inn",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "有限会社TerraAgency",
+     "source_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/3ce0dba1-ad1a-416f-a2ad-288ec9014353/resource/80ec2033-9919-400d-9f0b-0e4e6fa8b38e/download/092011_seikatsueisei_kankyo_ryokanhotel.csv",
+     "note": "自治体の旅館業許可一覧の営業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/198361975": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ホテルキング",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社キング",
+     "source_url": "https://ckan.pf-sapporo.jp/dataset/0be3aa70-e0b3-4ac1-8674-35e995195627/resource/bc02a78a-0b05-419f-80cf-a08c5a7f4d59/download/sapporo-eigyoshisetsu-ryokan-r60331.csv",
+     "note": "自治体の旅館業許可一覧の営業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/1086323820": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ふれあいの里八軒",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "有限会社ティージー・サポート",
+     "source_url": "https://ckan.pf-sapporo.jp/dataset/bd05802f-c245-4ed6-a7c6-45fe021e5f22/resource/4cc6e5d7-ac8e-441e-af91-90a3e9f05170/download/roujinn20171201.csv",
+     "note": "札幌市の有料老人ホーム一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/220876259": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "かがやき八軒",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社輝",
+     "source_url": "https://ckan.pf-sapporo.jp/dataset/bd05802f-c245-4ed6-a7c6-45fe021e5f22/resource/4cc6e5d7-ac8e-441e-af91-90a3e9f05170/download/roujinn20171201.csv",
+     "note": "札幌市の有料老人ホーム一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/305582438": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "札幌ホテルヤマチ",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ヤマチ産業株式会社",
+     "source_url": "https://ckan.pf-sapporo.jp/dataset/0be3aa70-e0b3-4ac1-8674-35e995195627/resource/bc02a78a-0b05-419f-80cf-a08c5a7f4d59/download/sapporo-eigyoshisetsu-ryokan-r60331.csv",
+     "note": "自治体の旅館業許可一覧の営業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/385126140": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "海陽亭",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社ろく舎",
+     "source_url": "https://ckan.pf-sapporo.jp/dataset/bd05802f-c245-4ed6-a7c6-45fe021e5f22/resource/4cc6e5d7-ac8e-441e-af91-90a3e9f05170/download/roujinn20171201.csv",
+     "note": "札幌市の有料老人ホーム一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/380093125": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "メディカルホームボンセジュール山鼻",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社ベネッセスタイルケア",
+     "source_url": "https://ckan.pf-sapporo.jp/dataset/bd05802f-c245-4ed6-a7c6-45fe021e5f22/resource/4cc6e5d7-ac8e-441e-af91-90a3e9f05170/download/roujinn20171201.csv",
+     "note": "札幌市の有料老人ホーム一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/453336168": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "プチ・ラメール",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "サッポロホールディング有限会社",
+     "source_url": "https://ckan.pf-sapporo.jp/dataset/0be3aa70-e0b3-4ac1-8674-35e995195627/resource/bc02a78a-0b05-419f-80cf-a08c5a7f4d59/download/sapporo-eigyoshisetsu-ryokan-r60331.csv",
+     "note": "自治体の旅館業許可一覧の営業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
+  },
+  "way/628368980": {
+   "checked_at": "2027-01-01",
+   "unknown": [],
+   "name": "ノアガーデンレジェンド",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "株式会社ノアコンツェル",
+     "source_url": "https://ckan.pf-sapporo.jp/dataset/bd05802f-c245-4ed6-a7c6-45fe021e5f22/resource/4cc6e5d7-ac8e-441e-af91-90a3e9f05170/download/roujinn20171201.csv",
+     "note": "札幌市の有料老人ホーム一覧の設置者・事業者。所在地だけで地図の建物に対応（未確認）"
+    }
+   ]
   }
  }
 }
