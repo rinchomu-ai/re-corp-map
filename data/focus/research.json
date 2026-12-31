@@ -12812,7 +12812,7 @@
    ]
   },
   "way/1245122629": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "新虎通りCORE",
    "relations": [
@@ -12845,6 +12845,12 @@
      "company": "大林組一級建築士事務所",
      "source_url": "https://bb-building.net/tokyo/deta/2153.html",
      "note": "設計 大林組一級建築士事務所。新虎通りCORE（2018年・地上15階・地下1階／約75m）bb-building。照合:名前一致・30m"
+    },
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（2026年12月に見た時点）"
     }
    ],
    "completed_year": 2018
@@ -13264,7 +13270,7 @@
    ]
   },
   "way/163562827": {
-   "checked_at": "2026-12-02",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "oak港南品川",
    "relations": [
@@ -13291,6 +13297,12 @@
      "company": "大林組",
      "source_url": "https://www.obayashi.co.jp/works/detail/work_2696.html",
      "note": "設計（施工会社自身）／oak港南品川／竣工2022／新築（ページに工事種別の明記なし）／設計:大林組"
+    },
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（2026年12月に見た時点）"
     }
    ],
    "completed_year": 2022
@@ -231513,8 +231525,13 @@
    "memo": "位置と階数が近い物件「ライオンズマンション白壁の丘」（愛知県名古屋市東区白壁３丁目２７－８、10階、管理会社 大京アステージ・旧分譲主 大京・施工 不明、https://t23m-navi.jp/indexes/d/464094）と対応する可能性（推定・距離7m）。名前で確認できないため未登録"
   },
   "way/1315678398": {
-   "checked_at": "2026-11-21",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
    "name": "ダイナース白壁",
    "relations": [],
    "memo": "位置と階数が近い物件「ダイナース白壁」（愛知県名古屋市東区白壁３丁目３－１５、14階、管理会社 トーショウ・旧分譲主 ピボット社・施工 森組、https://t23m-navi.jp/indexes/d/339459）と対応する可能性（推定・距離17m）。名前で確認できないため未登録"
@@ -234454,12 +234471,16 @@
    ]
   },
   "way/199768213": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor"
+    "general_contractor",
+    "developer",
+    "owner",
+    "designer"
    ],
    "name": "名駅セブンスタービル",
-   "relations": []
+   "relations": [],
+   "memo": "見つからなかった。分譲マンションとみられる"
   },
   "way/577919975": {
    "checked_at": "2026-12-17",
@@ -235149,11 +235170,19 @@
    ]
   },
   "way/200244722": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "ダイアパレス白川公園",
-   "relations": [],
-   "memo": "位置と階数が近い物件「ダイアパレス白川公園」（愛知県名古屋市中区栄１丁目２１－３１、15階、管理会社 合人社計画研究所・旧分譲主 ダイア建設・施工 西松建設、https://t23m-navi.jp/indexes/d/339430）と対応する可能性（推定・距離25m）。名前で確認できないため未登録"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ダイア建設",
+     "source_url": "https://wendy-net.com/mansion/interview/interview02/itv2048/",
+     "note": "マンション管理の情報紙の記事に「事業主」として掲載（記事の表記は「ダイヤ建設」）"
+    }
+   ],
+   "memo": "位置と階数が近い物件「ダイアパレス白川公園」（愛知県名古屋市中区栄１丁目２１－３１、15階、管理会社 合人社計画研究所・旧分譲主 ダイア建設・施工 西松建設、https://t23m-navi.jp/indexes/d/339430）と対応する可能性（推定・距離25m）。名前で確認できないため未登録",
+   "completed_year": 1999
   },
   "way/1257781560": {
    "checked_at": "2026-11-21",
@@ -241367,8 +241396,13 @@
    "memo": "位置と階数が近い物件「ナビシティ牛牧」（愛知県名古屋市守山区大牧町２－３、15階、管理会社 ミソノサービス・旧分譲主 シンコーホーム・施工 熊谷組、https://t23m-navi.jp/indexes/d/320378）と対応する可能性（推定・距離37m）。名前で確認できないため未登録"
   },
   "way/1324611947": {
-   "checked_at": "2026-11-21",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
    "name": "グレイス守山",
    "relations": [],
    "memo": "位置と階数が近い物件「グレイス守山」（愛知県名古屋市守山区大牧町３－２２、13階、管理会社 ミソノサービス・旧分譲主 不明・施工 矢作建設、https://t23m-navi.jp/indexes/d/482279）と対応する可能性（推定・距離21m）。名前で確認できないため未登録"
@@ -471784,7 +471818,7 @@
    "memo": []
   },
   "way/96369982": {
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "オーク表参道",
    "relations": [
@@ -471805,9 +471839,22 @@
      "company": "大林不動産",
      "source_url": "https://nikkenren.com/kenchiku/sb/pdf/243/03-027.pdf",
      "note": "未確認：事例シートに大林不動産の記載（建築主とみられる）"
+    },
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://www.nikkenren.com/kenchiku/sb/pdf/243/03-027.pdf",
+     "note": "日本建設業連合会の建築事例集に記載"
     }
    ],
-   "memo": []
+   "memo": [],
+   "completed_year": 2013
   },
   "way/96377734": {
    "checked_at": "2026-11-27",
@@ -828613,13 +828660,26 @@
    "memo": "名古屋市アセス資料に「サンクレア池下建設事業」（旧住宅・都市整備公団中部支社）。施工は検索で出ず"
   },
   "way/509785676": {
-   "checked_at": "2026-11-21",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor",
-    "property_manager"
+    "general_contractor"
    ],
    "name": "雲竜フレックスビル 東館",
-   "relations": []
+   "relations": [
+    {
+     "role": "developer",
+     "company": "雲竜山 乾徳寺",
+     "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%B2%E7%AB%9C%E3%83%95%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%93%E3%83%AB",
+     "note": "寺が境内の一角に作ったビル。今の所有者かは書かれていない"
+    },
+    {
+     "role": "property_manager",
+     "company": "ケン・コーポレーション",
+     "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%B2%E7%AB%9C%E3%83%95%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%93%E3%83%AB",
+     "note": "「管理運営」に名古屋支店の部署が載っている（2026年12月に確認）"
+    }
+   ],
+   "memo": "地上10階・地下1階。竣工年の1973年は西館のものなので入れていない。施工（フジタ）も東館のものか分からず入れていない"
   },
   "relation/3812077": {
    "checked_at": "2026-11-25",
@@ -829365,15 +829425,25 @@
    "memo": "野村不動産マスターファンド投資法人が保有していたが 2026-03-17 に譲渡（開示 https://www.nre-mf.co.jp/file/news-89b1aa2c1e61d925ac590f793f73677b48ffbb07.pdf）。譲渡先は開示に記載なし（非開示）のため所有者は出していない。"
   },
   "way/199929539": {
-   "checked_at": "2026-11-28",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
    "name": "東海ビルディング",
    "relations": [],
    "memo": "対応する可能性：野村不動産マスターファンド投資法人の「NMF 名古屋柳橋ビル」（愛知県名古屋市中村区名駅南一丁目16番28号、住所の位置から11m。名前で確認できず関係は入れていない）出典 https://www.nre-mf.co.jp/file/news-b28b1a6b8a14e190719f4acd08ef9b0d4ef2a997.pdf"
   },
   "way/200117714": {
-   "checked_at": "2026-11-28",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
    "name": "MEIKO building",
    "relations": [],
    "memo": "対応する可能性：One リート投資法人の「(物件番号) 名古屋伏見スクエアビル(OO-5)」（愛知県名古屋市中区錦一丁目13番26号、住所の位置から38m。名前で確認できず関係は入れていない）出典 https://one-reit.com/file/news-0b3a72a852194cef4def781021ab380eecdbce98.pdf"
@@ -832523,7 +832593,7 @@
    "completed_year": 1926
   },
   "way/88597105": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "オーク関内ビル",
    "relations": [
@@ -832544,9 +832614,22 @@
      "company": "麒麟麦酒",
      "source_url": "https://bb-building.net/city/info/3155.html",
      "note": "建築主 麒麟麦酒。オーク関内ビル（旧・キリン横浜ビル）（1999年・地上9階・地下1階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「神奈川県横浜市中区尾上町5-78」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/kanagawa/id003.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「神奈川県横浜市中区尾上町5-78」と建物名で地図の建物に対応"
     }
    ],
-   "completed_year": 1999
+   "completed_year": 1999,
+   "memo": "地上9階・地下1階"
   },
   "way/222976241": {
    "checked_at": "2026-12-09",
@@ -835931,7 +836014,7 @@
    "completed_year": 1973
   },
   "way/175878649": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "中津センタービル",
    "relations": [
@@ -835946,9 +836029,22 @@
      "company": "大林組",
      "source_url": "https://bb-building.net/tatemono/osaka/472.html",
      "note": "未確認（位置だけで対応）。設計 大林組。中津センタービル（1991年・地上14階・地下1階）bb-building.net。照合:位置だけ（名前未照合・未確認）"
+    },
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「大阪府大阪市北区中津1-11-1」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/osaka/id009.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「大阪府大阪市北区中津1-11-1」と建物名で地図の建物に対応"
     }
    ],
-   "completed_year": 1991
+   "completed_year": 1991,
+   "memo": "地上14階・地下1階"
   },
   "way/179074594": {
    "checked_at": "2026-12-09",
@@ -994996,6 +995092,12 @@
      "company": "NTTファシリティーズ",
      "source_url": "https://bb-building.net/tatemono/osaka/1564.html",
      "note": "設計 NTTファシリティーズ"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://saitoshika-west.com/blog-entry-3500.html",
+     "note": "施工者：鹿島建設（2015年12月の建設状況の記事）"
     }
    ],
    "memo": "地図の形と資料の位置の差は約12m。資料は大阪府大阪市西区西本町2丁目2-16、11階／最高高さ66.5m。実測73.1m。資料の最高高さ66.5mとの差は6.6m。位置と面積（敷地1,630m2）から判断",
@@ -1005167,17 +1005269,16 @@
      "role": "owner",
      "company": "愛知県",
      "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/096/3-7-002r5keikaku_gancenter.pdf",
-     "note": "届出の「建築物の所有形態」が自社ビル等（自ら所有し自ら使用）。センター全体の届出（令和5年度の計画）。届出者は愛知県病院事業庁"
+     "note": "届出の「建築物の所有形態」が自社ビル等（自ら所有し自ら使用）。センター全体の届出（令和6〜8年度の計画）。届出者は愛知県病院事業庁"
     },
     {
      "role": "operator",
      "company": "愛知県",
      "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/096/3-7-002r5keikaku_gancenter.pdf",
-     "note": "愛知県がんセンターの届出者（令和5年度の計画）。届出者は愛知県病院事業庁"
+     "note": "愛知県がんセンターの届出者（令和6〜8年度の計画）。届出者は愛知県病院事業庁"
     }
    ],
-   "memo": "竣工年は愛知県がんセンターの施設概要による。設計・施工は見つからなかった",
-   "completed_year": 1994
+   "memo": "設計・施工と竣工年は見つからなかった"
   },
   "way/1304065751": {
    "checked_at": "2026-12-31",
@@ -1007532,6 +1007633,1806 @@
      "note": "自社サイトの「自社所有物件」に掲載（2026年12月に見た時点）"
     }
    ]
+  },
+  "way/200266512": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "CTV錦ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "中京テレビクリエイション",
+     "source_url": "https://www.ctvc.co.jp/business/build",
+     "note": "公式サイトのビル事業に、自社で保有するビジネスビルとして掲載。2026年12月時点"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.ctvc.co.jp/business/build",
+     "note": "公式サイトの建物概要に「設計・施工」として掲載"
+    },
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://www.ctvc.co.jp/business/build",
+     "note": "公式サイトの建物概要に「設計・施工」として掲載"
+    }
+   ],
+   "memo": "地下1階・地上9階。昭和58年1月竣工。平成20年9月に耐震補強。住所の座標から22m",
+   "completed_year": 1983
+  },
+  "way/200117880": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "名古屋ATビル",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "朝日不動産管理",
+     "source_url": "https://www.asahirem.jp/building/nagoyaat/",
+     "note": "管理物件として公式サイトに掲載（ビル内に管理事務所）。2026年12月時点"
+    }
+   ],
+   "memo": "地上12階。1981年12月竣工。住所の座標から37m。所有者は見つからなかった",
+   "completed_year": 1981
+  },
+  "way/200266114": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "久屋パークビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "名古屋ビルディング",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "Wikipediaの「保有物件」に掲載。いつの時点かは書かれていない（2026年12月に確認）"
+    }
+   ],
+   "memo": "1990年10月竣工。住所の座標から9m。会社の公式サイトは時間切れで開けず、施工（検索の抜粋では清水建設）は確かめられない",
+   "completed_year": 1990
+  },
+  "way/199673650": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "本州名駅ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "本州建設",
+     "source_url": "https://www.honshu.co.jp/company/history",
+     "note": "会社の沿革に「本州名駅ビル竣工」とある（平成20年1月）。今の所有者ではない"
+    }
+   ],
+   "memo": "平成20年1月竣工。一時は「Daiwa名駅ビル」という名前。大和証券オフィス投資法人が持っていたが、2017年12月20日に83億円で売却（売却先は非開示）。今の所有者は不明 http://www.japan-reit.com/meigara/8976/topic/2017/3092",
+   "completed_year": 2008
+  },
+  "way/290516207": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "MIテラス名古屋葵（旧セントラル名古屋葵ビル）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "投資法人みらい",
+     "source_url": "https://3476.jp/ja/portfolio/index.html",
+     "note": "2026年12月時点の保有物件一覧に掲載。2025年3月10日取得の予定と2025年2月17日に発表。前の所有者は合同会社名古屋葵"
+    }
+   ],
+   "memo": "建築は1991年3月22日（別棟は1996年10月）。住所の座標から13m",
+   "completed_year": 1991
+  },
+  "way/168686800": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "MIテラス名古屋伏見（旧マルカン酢伏見ビル）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "投資法人みらい",
+     "source_url": "https://3476.jp/ja/portfolio/index.html",
+     "note": "2026年12月時点の保有物件一覧に掲載"
+    }
+   ],
+   "memo": "建築は1993年2月。住所の座標から25m。名前が変わったことは検索の抜粋で見た（住所が同じ錦一丁目10-1）",
+   "completed_year": 1993
+  },
+  "way/231784656": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "トヨタホーム栄ビル",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "トヨタ不動産",
+     "source_url": "https://www.toyotafudosan.com/business/portfoliolist/nagoya/%E3%83%88%E3%83%A8%E3%82%BF%E3%83%9B%E3%83%BC%E3%83%A0%E6%A0%84%E3%83%93%E3%83%AB/",
+     "note": "公式サイトに「受託管理を請け負っているビルの一つ」とある。2026年12月時点"
+    }
+   ],
+   "memo": "公式の高さは29.2m（塔屋を除く）で、実測の46mと差がある。塔屋や設備を含む高さの可能性。1970年12月竣工。隣の名古屋パナソニックビルと一体で建て替える構想がある",
+   "completed_year": 1970
+  },
+  "way/230295084": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "錦中央ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "堤地所",
+     "source_url": "https://www.tutumijisyo.co.jp/building/nishiki.html",
+     "note": "自社サイトの「ビル賃貸情報」に掲載し募集している。2026年12月時点"
+    }
+   ],
+   "memo": "地下1階・地上11階。1987年6月竣工。住所の座標から22m。所有者とはっきり書いた資料は見つからなかった",
+   "completed_year": 1987
+  },
+  "way/118416447": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "大橋ビルディング",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大橋物産",
+     "source_url": "https://www.ohashi-bussan.com/company.html",
+     "note": "公式サイトに「大橋ビルディングを運営」とある。業種は不動産賃貸業。2026年12月時点"
+    }
+   ],
+   "memo": "住所の座標から15m。竣工年・施工は仲介サイトにしかなく使っていない"
+  },
+  "way/1246814772": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "μPLAT神宮前",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "名古屋鉄道",
+     "source_url": "https://travel.watch.impress.co.jp/docs/news/1327865.html",
+     "note": "神宮前駅東街区で商業施設と賃貸住宅の開発を進めたとの記事（2021年5月28日発表）"
+    }
+   ],
+   "memo": "2021年7月21日開業。1〜4階が商業施設、上は賃貸住宅「meLiV神宮前」",
+   "completed_year": 2021
+  },
+  "way/1148123786": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "安心お宿プレミア名古屋栄店",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "サンザ",
+     "source_url": "https://www.value-press.com/pressrelease/212637",
+     "note": "発表資料の「事業者」（2018年12月発表、開業前）"
+    }
+   ],
+   "memo": "2019年12月開業。11階建。カプセルホテル。建物の所有者・施工は見つからなかった",
+   "completed_year": 2019
+  },
+  "way/310531072": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "ベッセルホテルカンパーナ名古屋",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "NTT西日本アセット・プランニング",
+     "source_url": "https://www.ntt-west.co.jp/newscms/nagoya/6571/20170629.pdf",
+     "note": "ホテルを建てる会社（2017年6月29日発表）。今も所有しているかは未確認"
+    },
+    {
+     "role": "operator",
+     "company": "ベッセルホテル開発",
+     "source_url": "https://www.vessel-hotel.jp/company/",
+     "note": "会社概要の運営ホテルに掲載。2026年12月時点。建物は借りて運営"
+    }
+   ],
+   "memo": "2018年10月開業の計画。住所の座標から20m。施工・設計は見つからなかった",
+   "completed_year": 2018
+  },
+  "way/199929528": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "ニッタ名古屋ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ニッタ",
+     "source_url": "https://www.nitta.co.jp/recruit/company/02.html",
+     "note": "公式の採用サイトに「名古屋の中心地に自社ビルを保有」「名古屋支店のあるニッタ名古屋ビル」とある。2026年12月時点"
+    }
+   ],
+   "memo": "住所の座標から17m。竣工年・施工は仲介サイトにしかなく使っていない"
+  },
+  "way/176744924": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "井門名古屋ビル",
+   "relations": [],
+   "memo": "見つからなかった。Wikipediaの井門グループの「主な井門ビル」に名前と住所（椿町1-16）が載るが、所有とは書かれていない https://ja.wikipedia.org/wiki/%E4%BA%95%E9%96%80%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97"
+  },
+  "way/199929534": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "EDGE名駅（旧NMF名古屋柳橋ビル）",
+   "relations": [],
+   "memo": "見つからなかった。検索の抜粋では野村不動産マスターファンド投資法人の旧保有ビルで、2023年に44.1億円で売却（売却先は非開示）。今の所有者は不明 http://en.japan-reit.com/meigara/3462/topic/2023/4559"
+  },
+  "way/235440285": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "加藤憲ビル",
+   "relations": [],
+   "memo": "見つからなかった。加藤憲ホールディングスの本社が入る（公式サイト）が、所有と書いた資料はない"
+  },
+  "way/230295090": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "オーキッドプレイス名古屋錦ビル",
+   "relations": [],
+   "memo": "見つからなかった。旧ジブラルタ生命名古屋錦ビル"
+  },
+  "way/229497220": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "大林組名古屋支店",
+   "relations": [],
+   "memo": "見つからなかった。会社の拠点名だけで、建物の所有を書いた資料がない"
+  },
+  "way/200532752": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "日本貿易振興機構名古屋貿易情報センタ",
+   "relations": [],
+   "memo": "見つからなかった。ジェトロ名古屋は愛知県産業労働センター（名駅四丁目）に移っていて、この棟の今の名前も分からない"
+  },
+  "way/187794380": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "名鉄交通ビル",
+   "relations": [],
+   "memo": "見つからなかった。名鉄交通・名鉄タクシーホールディングスの住所と同じだが、所有と書いた資料はない"
+  },
+  "way/200265088": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "スカイオアシス栄",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/455243236": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "栄ナナイロ",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/188164295": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "エスポア金山",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/230294674": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "サウスハウス",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/310531170": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ザサイプレスメルキュルホテル名古屋",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/200266637": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "矢場町中駒ビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/199760769": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "名古屋若宮ビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/246784611": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "プロト葵ビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/200393671": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "日経名古屋支社ビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/611961643": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "敷島製パン",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/231777387": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "dpスクエア東桜",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/199957294": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "名駅イーストビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/223784175": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "那古野ビル南館",
+   "relations": [],
+   "memo": "見つからなかった。分譲マンションとみられる（名古屋市住宅供給公社の分譲という抜粋は仲介サイトのみ）"
+  },
+  "way/221850668": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "プロシドカナヤマ2",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/135416429": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "アパヴィラホテル名古屋丸の内駅前",
+   "relations": [],
+   "memo": "見つからなかった。アパヴィラホテルは2005年開業（アパの資料の抜粋）だが、この建物の運営会社・所有者を書いた本文は確かめられない"
+  },
+  "way/1245484910": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "御器所ステーションビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/200265066": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "名古屋日興證券ビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/235273996": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "川本ビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/231670924": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "桜通大津ktビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/230653303": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ヒシタビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/199957605": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "花車ビル南館",
+   "relations": [],
+   "memo": "見つからなかった。区分所有のビルとみられる"
+  },
+  "way/126866463": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "花車ビル北館",
+   "relations": [],
+   "memo": "見つからなかった。区分所有のビルとみられる"
+  },
+  "way/200117856": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ヤマハ名古屋ビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/200245186": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "アク白川公園ビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/338913522": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "エスレジデンス名駅west",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/474775708": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "トミタビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/263350359": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "覚王山センタービル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/620358482": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "名古屋合同庁舎第3号館",
+   "relations": [],
+   "memo": "見つからなかった。国の合同庁舎とみられるが、所有や階数を書いた資料が見つからない"
+  },
+  "way/658319182": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "日興ビルヂング",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/1262049668": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "名古屋再生医療幹細胞免疫センタビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/231316260": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "くれたけイン",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/200266551": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "フォーティーンヒルズセンタービル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/151322972": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "東郷産業",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/338760504": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "プランセシオン名古屋駅ファスト",
+   "relations": [],
+   "memo": "見つからなかった。分譲マンションとみられる"
+  },
+  "way/290516209": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "nttデタ葵ビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/200265580": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "アク栄本町ビル",
+   "relations": [],
+   "memo": "見つからなかった。アーク証券の賃貸物件という検索結果があるが、サイトを開けず確かめられない"
+  },
+  "way/130216506": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "広小路ymdビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/230623062": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "オアシス栄ビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/231675397": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "教育産業",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/228780229": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "名古屋ディアイシビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/199929465": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "近鉄新名古屋ビル",
+   "relations": [],
+   "memo": "見つからなかった。近鉄新名古屋ビル（いまの桜通豊田ビル）は名駅四丁目の別のビル。この棟とは決められない"
+  },
+  "way/666280548": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "名古屋フラワホテル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/300886243": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "東和高岳ビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/1311913986": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "dpスクエア東桜",
+   "relations": [],
+   "memo": "見つからなかった。N66と同じ名前。同じビルの低い部分とみられる"
+  },
+  "way/200266284": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ywcaビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/228780226": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "シャインシグマビル",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "日本開発",
+     "source_url": "http://nihonkaihatu.co.jp/buildings/shine-sigma/",
+     "note": "「管理ビル」として公式サイトに掲載。2026年12月時点"
+    }
+   ],
+   "memo": "地上13階・地下2階。住所の座標から17m。会社サイトは「所有・管理ビル14棟」と書くだけで、この棟が所有か管理のみかは分からない"
+  },
+  "way/171640393": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "LUCID SQUARE NAGOYA（旧名古屋KSビル）",
+   "relations": [],
+   "memo": "見つからなかった。いまの名前は株式会社エスカの会社概要（入居者）の住所で確認。旧名との対応は検索の抜粋 https://www.esca-sc.com/company/"
+  },
+  "way/183128273": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "長谷川ビル",
+   "relations": [],
+   "memo": "見つからなかった。店名で登録されていた棟。ビル名は愛知県すし商生活衛生同業組合の店舗案内の住所による。住所の座標から23m http://www.sushi-japan.or.jp/kameiten/nagoya/nakaku/7.html"
+  },
+  "way/200266610": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "新生銀行",
+   "relations": [],
+   "memo": "見つからなかった。旧広小路第一生命ビル（いまの広小路本町ビルディング、栄三丁目1-1）の可能性があるが、座標から37mで同じ棟とは決められない"
+  },
+  "way/173239813": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "nittoビル",
+   "relations": [],
+   "memo": "見つからなかった。日東建設の本社の住所（伊勢山二丁目11-33）と同じとみられるが、所有と書いた公式資料がない https://www.nitto-kensetsu.co.jp/profile/outline.html"
+  },
+  "way/231769197": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "保育介護ビジネス名古屋専門学校",
+   "relations": [],
+   "memo": "見つからなかった。運営は学校法人たちばな学園という検索の抜粋があるが、県の資料を開けず確かめられない。2026年4月に「心理・福祉・ビジネス名古屋専門学校」へ校名変更とのこと"
+  },
+  "way/816764042": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ラドゥセル新栄",
+   "relations": [],
+   "memo": "見つからなかった。検索の抜粋では旧カスタリア新栄（投資法人の旧保有物件の可能性）だが、本文は確かめられない"
+  },
+  "way/100300584": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "愛知県自治センタ",
+   "relations": [],
+   "memo": "見つからなかった。愛知県の施設とみられるが、階数・所有を書いた資料が見つからない"
+  },
+  "way/89231314": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ntt西日本",
+   "relations": [],
+   "memo": "見つからなかった。NTT西日本の拠点名だけで、建物の所有を書いた資料がない"
+  },
+  "way/437411933": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "venusneo",
+   "relations": [],
+   "memo": "見つからなかった。同じ名前のビルが検索に出ない"
+  },
+  "way/200265098": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "名古屋西館",
+   "relations": [],
+   "memo": "見つからなかった。何の建物の「西館」か決められない"
+  },
+  "way/199924911": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "愛知銀行",
+   "relations": [],
+   "memo": "見つからなかった。支店名だけで、ビル名と所有者が分からない"
+  },
+  "way/658319226": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "コープ野村東桜",
+   "relations": [],
+   "memo": "見つからなかった。分譲マンション。仲介・ポータルサイトにしか情報がなく、使える出典がない"
+  },
+  "way/474935601": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "サンパーク名駅スクエア",
+   "relations": [],
+   "memo": "見つからなかった。分譲マンション。仲介・ポータルサイトにしか情報がなく、使える出典がない"
+  },
+  "way/231404701": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "グランステト丸の内",
+   "relations": [],
+   "memo": "見つからなかった。分譲マンション。仲介・ポータルサイトにしか情報がなく、使える出典がない"
+  },
+  "way/151323003": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ヴァンクル鶴舞",
+   "relations": [],
+   "memo": "見つからなかった。賃貸マンション。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/446029929": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "lisblanc東別院",
+   "relations": [],
+   "memo": "見つからなかった。賃貸マンション。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/207997257": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "4号館",
+   "relations": [],
+   "memo": "見つからなかった。何の学校・施設の「4号館」か決められない"
+  },
+  "way/446225617": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ホテルクリスタルゲト",
+   "relations": [],
+   "memo": "見つからなかった。運営会社を書いた資料が出ない"
+  },
+  "way/576330827": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ホテルフェリチェ名駅",
+   "relations": [],
+   "memo": "見つからなかった。運営会社を書いた資料が出ない"
+  },
+  "way/199919482": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "メイヨンビル",
+   "relations": [],
+   "memo": "見つからなかった。検索では仲介・賃貸サイトしか出ず、使える出典がない"
+  },
+  "way/150719383": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "名古屋通信ビル",
+   "relations": [],
+   "memo": "見つからなかった。通信会社の施設とみられるが、確かめられない"
+  },
+  "way/200117855": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "名古屋第一ビル アネックス",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "名古屋ビルディング",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+     "note": "Wikipediaの「保有物件」に掲載。いつの時点かは書かれていない（2026年12月に確認）"
+    }
+   ],
+   "memo": "1965年6月の建物。Wikipediaに錦一丁目19-25とある。会社の公式サイトは時間切れで開けなかった",
+   "completed_year": 1965
+  },
+  "way/293391518": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "S-RESIDENCE南堀江",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "サムティ",
+     "source_url": "https://www.samty.co.jp/ja/bukken/s-residence/kansai.html",
+     "note": "自社の開発実績（2017年、大阪市西区）"
+    }
+   ],
+   "memo": "施工会社は本文で確かめられなかった",
+   "completed_year": 2017
+  },
+  "way/220229626": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "芝田グランドビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "寛永商事",
+     "source_url": "https://kanei-kk.com/shibata_ground_bldg",
+     "note": "「自社物件に特化した不動産賃貸業」とする会社の物件紹介に掲載。所有とは書かれていない（2026年12月に見た時点）"
+    }
+   ],
+   "memo": "施工会社は見つからなかった",
+   "completed_year": 1981
+  },
+  "way/227463279": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "栗原工業ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "栗原工業",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/22130/p15-16.pdf",
+     "note": "建築主（大阪府の建築賞の資料）"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://www.pref.osaka.lg.jp/documents/22130/p15-16.pdf",
+     "note": "設計"
+    }
+   ],
+   "memo": "地上8階。施工会社の記載はなかった"
+  },
+  "way/225782548": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "辰野本町ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "辰野",
+     "source_url": "http://www.tatuno.jp/property/",
+     "note": "公式の「保有物件」に「所有 辰野株式会社」と記載（2026年12月に見た時点）"
+    }
+   ],
+   "completed_year": 1992
+  },
+  "way/187756634": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク東京ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都千代田区神田司町2-3」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/minato_chiyoda_chuo/id005.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「東京都千代田区神田司町2-3」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.nikkenren.com/kenchiku/sb/pdf/12/03-009.pdf",
+     "note": "日本建設業連合会の建築事例集に記載（1999年の改修の設計・施工。元は1961年にできた大林組の東京本社ビル）"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://www.nikkenren.com/kenchiku/sb/pdf/12/03-009.pdf",
+     "note": "日本建設業連合会の建築事例集に記載（1999年の改修の設計・施工。元は1961年にできた大林組の東京本社ビル）"
+    }
+   ],
+   "memo": "地上9階・地下2階",
+   "completed_year": 1961
+  },
+  "way/187756608": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク神田ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都千代田区神田司町2-1」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上9階",
+   "completed_year": 2008
+  },
+  "way/171225122": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "oak神田鍛冶町",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都千代田区神田鍛冶町3-4」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/minato_chiyoda_chuo/id012.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「東京都千代田区神田鍛冶町3-4」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.nikkenren.com/kenchiku/sb/pdf/424/03-048.pdf",
+     "note": "日本建設業連合会のサステナブル建築事例集に記載"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://www.nikkenren.com/kenchiku/sb/pdf/424/03-048.pdf",
+     "note": "日本建設業連合会のサステナブル建築事例集に記載"
+    },
+    {
+     "role": "developer",
+     "company": "大林新星和不動産",
+     "source_url": "https://www.nikkenren.com/kenchiku/sb/pdf/424/03-048.pdf",
+     "note": "日本建設業連合会のサステナブル建築事例集に記載"
+    }
+   ],
+   "memo": "地上9階・地下1階",
+   "completed_year": 2017
+  },
+  "way/144504008": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "麹町ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都千代田区九段南3-3-6」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上7階・地下1階",
+   "completed_year": 1988
+  },
+  "way/297868457": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク入船ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都中央区入船3-6-14」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上7階・地下1階",
+   "completed_year": 1990
+  },
+  "way/150795573": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク銀座木挽町ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都中央区銀座7-17-15」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上8階・地下1階",
+   "completed_year": 1985
+  },
+  "way/146343128": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク赤坂ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都港区赤坂7-1-16」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/minato_chiyoda_chuo/id004.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「東京都港区赤坂7-1-16」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上11階・地下2階",
+   "completed_year": 1979
+  },
+  "way/154877507": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "芝一丁目ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都港区芝1-12-7」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/minato_chiyoda_chuo/id002.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「東京都港区芝1-12-7」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上8階・地下1階",
+   "completed_year": 1992
+  },
+  "way/187654880": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "oak meguro",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都品川区上大崎2-13-30」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.nikkenren.com/kenchiku/sb/pdf/375/03-044.pdf",
+     "note": "日本建設業連合会の建築事例集に記載"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://www.nikkenren.com/kenchiku/sb/pdf/375/03-044.pdf",
+     "note": "日本建設業連合会の建築事例集に記載"
+    },
+    {
+     "role": "developer",
+     "company": "大林組",
+     "source_url": "https://www.nikkenren.com/kenchiku/sb/pdf/375/03-044.pdf",
+     "note": "日本建設業連合会の建築事例集に記載"
+    }
+   ],
+   "memo": "地上10階・地下2階",
+   "completed_year": 2016
+  },
+  "way/575171966": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク五反田ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都品川区西五反田7-25-5」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上9階・地下1階",
+   "completed_year": 1978
+  },
+  "way/231785072": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "福升ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都新宿区揚場町1-20」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "ルコ・ネットワークサービス",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/shinjuku_shibuya/id002.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「東京都新宿区揚場町1-20」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上8階",
+   "completed_year": 1991
+  },
+  "way/156246361": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク池袋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都豊島区東池袋1-21-11」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/toshima_bunkyo/id004.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「東京都豊島区東池袋1-21-11」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上12階",
+   "completed_year": 1986
+  },
+  "way/580167039": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク東池袋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都豊島区東池袋1-11-1」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/toshima_bunkyo/id002.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「東京都豊島区東池袋1-11-1」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上7階・地下1階",
+   "completed_year": 1980
+  },
+  "way/176484840": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク大塚ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都豊島区北大塚1-13-4」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大星ビル管理",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/toshima_bunkyo/id001.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「東京都豊島区北大塚1-13-4」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上6階",
+   "completed_year": 1985
+  },
+  "way/1423499808": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク南大塚ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都豊島区南大塚3-10-10」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上7階",
+   "completed_year": 1987
+  },
+  "way/170407890": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "湯島台ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都文京区湯島2-31-27」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上9階・地下1階",
+   "completed_year": 1991
+  },
+  "way/215167581": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク音羽ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都文京区大塚2-15-6」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大星ビル管理",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/toshima_bunkyo/id008.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「東京都文京区大塚2-15-6」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上9階・地下1階",
+   "completed_year": 1994
+  },
+  "way/261083840": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "ナカノエステートビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都中野区中野5-36-14」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/toshima_bunkyo/id006.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「東京都中野区中野5-36-14」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上4階",
+   "completed_year": 1988
+  },
+  "way/205040858": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "武蔵野ニッセイプラザ",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「東京都武蔵野市中町1-11-4」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大星ビル管理",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/tama_musashino/id001.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「東京都武蔵野市中町1-11-4」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上9階・地下1階",
+   "completed_year": 1991
+  },
+  "way/88534301": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク桜木町ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「神奈川県横浜市中区相生町6-113」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/kanagawa/id001.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「神奈川県横浜市中区相生町6-113」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上10階・地下1階",
+   "completed_year": 1993
+  },
+  "way/191410163": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク札幌ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「北海道札幌市中央区北1条西2-9」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/hokkaido/id001.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「北海道札幌市中央区北1条西2-9」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上8階・地下1階",
+   "completed_year": 1983
+  },
+  "way/36534115": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "毎日札幌会館",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「北海道札幌市中央区北四条西6-1-1」と建物名で地図の建物に対応"
+    }
+   ]
+  },
+  "way/223355673": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク心斎橋ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「大阪府大阪市中央区南船場3-5-8」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/osaka/id001.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「大阪府大阪市中央区南船場3-5-8」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上10階・地下2階",
+   "completed_year": 1972
+  },
+  "way/171997954": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク堺筋本町ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「大阪府大阪市中央区本町1-8-12」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/osaka/id002.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「大阪府大阪市中央区本町1-8-12」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上10階・地下2階",
+   "completed_year": 1982
+  },
+  "way/227895944": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク江坂ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「大阪府吹田市広芝町10-28」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/osaka/id006.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「大阪府吹田市広芝町10-28」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上10階",
+   "completed_year": 1987
+  },
+  "way/221966339": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク堂島ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「大阪府大阪市北区堂島2-2-28」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/osaka/id007.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「大阪府大阪市北区堂島2-2-28」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上6階",
+   "completed_year": 1988
+  },
+  "way/179074579": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "オーク西天満ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「大阪府大阪市北区西天満2-3-9」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/osaka/id008.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「大阪府大阪市北区西天満2-3-9」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上6階",
+   "completed_year": 2001
+  },
+  "way/508164860": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "ポラール2番館",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大林新星和不動産",
+     "source_url": "https://osre.co.jp/rent/list.html",
+     "note": "公式の「管理・保有ビル一覧」に掲載（所有か管理だけかは書かれていない。2026年12月に見た時点）。公式資料の住所「兵庫県神戸市北区鳴子2-17-2」と建物名で地図の建物に対応"
+    },
+    {
+     "role": "property_manager",
+     "company": "大林ファシリティーズ",
+     "source_url": "https://osre.co.jp/rent/pdf/basic/hanshin/id002.pdf",
+     "note": "公式の物件資料の「管理」欄に記載（2026年12月に見た時点）。公式資料の住所「兵庫県神戸市北区鳴子2-17-2」と建物名で地図の建物に対応"
+    }
+   ],
+   "memo": "地上3階",
+   "completed_year": 1986
+  },
+  "way/145495510": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "参議院議員会館",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mlit.go.jp/gobuild/gobuild_fr6_000031.html",
+     "note": "国土交通省の官庁営繕の事業紹介に掲載。国が整備した国会の施設（完成後に国が所有する方式）"
+    }
+   ]
+  },
+  "plateau/13101-bldg-350": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "衆議院第二議員会館",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.mlit.go.jp/gobuild/gobuild_fr6_000031.html",
+     "note": "国土交通省の官庁営繕の事業紹介に掲載。国が整備した国会の施設（完成後に国が所有する方式）"
+    }
+   ]
+  },
+  "plateau/13101-bldg-451": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "東急不動産赤坂ビル（解体中・建替え予定）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "東急不動産",
+     "source_url": "https://www.watch.impress.co.jp/docs/news/1551441.html",
+     "note": "建替えのため解体中。跡地に同社が新しい施設を開発する予定と報道"
+    }
+   ],
+   "memo": "2023年10月31日に営業を終了し、同年12月から解体工事。新しい建物の用途・規模・完成時期は未発表"
   }
  }
 }

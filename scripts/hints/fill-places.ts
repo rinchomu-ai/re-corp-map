@@ -5,6 +5,7 @@
  * 使い方: 4本並列 `npx tsx scripts/hints/fill-places.ts 0/4` … `3/4` のあと `npx tsx scripts/hints/fill-places.ts merge`
  *   `merge` は既にある位置を変えず、まだ無い建物だけ足す（棟ごとに分けた建物など、手で直した位置を消さないため。2026-12-23）。全部取り直すときは `merge all`
  *   いっしょに、地図の形に付いている高さ・階数・種別（OSM のタグ）を data/curated/building-tags.json に書く（{ "way/1": [高さ, 階数, 種別] }。値が何もない建物は入れない）
+ *   環境変数 CIDS=<建物番号の配列の json> を付けると、その建物だけを足す（会社データにない、指摘で会社や名前が入った建物。2026-12-31）
  * 出力: data/curated/building-places.json（{ "way/1": [経度, 緯度] }）。publish.ts（会社データの位置）と build-places.ts が使う
  */
 import { openSync, readdirSync, readFileSync, readSync, rmSync, writeFileSync } from "node:fs";
@@ -20,6 +21,7 @@ const FILE = process.env.TILES ?? "../re-corp-map-work/out/japan-buildings.pmtil
 const OUT = "data/curated/building-places.json";
 const TAGS = "data/curated/building-tags.json";
 const num = (v: unknown) => (typeof v === "number" && v > 0 ? v : null);
+const ONLY = process.env.CIDS ? (JSON.parse(readFileSync(process.env.CIDS, "utf8")) as string[]) : null;
 const part = (i: number | string) => join(tmpdir(), `rcm-places-${i}.json`);
 const arg = process.argv[2] ?? "";
 type Tags = [number | null, number | null, string | null]; // 高さ・階数・種別
@@ -37,12 +39,13 @@ if (arg === "merge") {
   const added = [...best].filter(([cid]) => !old[cid]).map(([cid, h]): [string, unknown] => [cid, [+h[0].toFixed(6), +h[1].toFixed(6)]]);
   if (added.length) writeFileSync(OUT, lines([...Object.entries(old), ...added]));
   const tags = [...best].filter(([, h]) => h[3].some((v) => v !== null)).map(([cid, h]): [string, unknown] => [cid, h[3]]);
-  writeFileSync(TAGS, lines(tags));
+  const oldTags = ONLY ? Object.entries(JSON.parse(readFileSync(TAGS, "utf8")) as Record<string, Tags>).filter(([cid]) => !best.has(cid)) : [];
+  writeFileSync(TAGS, lines([...oldTags, ...tags]));
   console.log(`位置を取れた建物: ${best.size.toLocaleString()}棟（新しく足した ${added.length.toLocaleString()}棟）。高さ・階数・種別のある建物: ${tags.length.toLocaleString()}棟`);
 } else {
   const [i, n] = arg.split("/").map(Number);
-  const need = new Set<string>();
-  for (const f of readdirSync("public/data/hd"))
+  const need = new Set<string>(ONLY ?? []);
+  if (!ONLY) for (const f of readdirSync("public/data/hd"))
     for (const [cid] of Object.entries(JSON.parse(readFileSync(`public/data/hd/${f}`, "utf8")) as Record<string, unknown>)) need.add(cid);
   const fd = openSync(FILE, "r");
   const read = (o: number, l: number) => {

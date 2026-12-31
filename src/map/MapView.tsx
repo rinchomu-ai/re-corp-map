@@ -252,10 +252,28 @@ const L_NAME_LABEL = "building-name-label";
 const SRC_EXTRA = "plateau-extra";
 const L_EXTRA = "plateau-extra-3d";
 const EXTRA_MSG = "今の地図（OpenStreetMap）にない建物です。国の3D都市モデル（PLATEAU）の測量データから足しています。企業情報はまだありません（下から建物名や会社を送れます）。";
-/** PLATEAU の建物の色：高さ15m以上は建物候補と同じ色、それより低いものは対象外の色 */
-function extraColor(defaultColor: string, nonTarget: string) {
-  return ["case", ["boolean", ["feature-state", "selected"], false], SELECTED_COLOR, [">=", ["get", "h"], 15], defaultColor, nonTarget];
+/** PLATEAU の建物の色：指摘で会社や名前が付いた建物は全国の建物と同じ色（2026-12-31 利用者の指摘「色ないんだけど」）。ほかは高さ15m以上なら建物候補と同じ色、低ければ対象外の色 */
+export function extraColor(defaultColor: string, nonTarget: string) {
+  return [
+    "case",
+    ["boolean", ["feature-state", "selected"], false],
+    SELECTED_COLOR,
+    ["to-boolean", ["feature-state", "company"]],
+    ["feature-state", "company"],
+    ["boolean", ["feature-state", "hint"], false],
+    HINT_MATCH_COLOR,
+    ["any", ["boolean", ["feature-state", "info"], false], ["boolean", ["feature-state", "ovinfo"], false]],
+    INFO_COLOR,
+    ["boolean", ["feature-state", "named"], false],
+    NAMED_COLOR,
+    [">=", ["get", "h"], 15],
+    defaultColor,
+    nonTarget,
+  ];
 }
+/** 独自データにない建物の色を付ける先。"plateau/…" は PLATEAU だけの建物の層、ほかは全国の建物のタイル */
+export const stateTarget = (cid: string) =>
+  cid.startsWith("plateau/") ? { source: SRC_EXTRA, id: cid.slice("plateau/".length) } : { source: SRC_NATIONAL, sourceLayer: "building", id: cid };
 const L_PIN_DOT = "hint-pin-dot";
 const L_PIN_LABEL = "hint-pin-label";
 /** 計画中・工事中の建物（通常の建物と同じ見た目。public/data/planned.json。会社の色は companyColorByCid の "planned/<id>"） */
@@ -607,7 +625,7 @@ export function MapView(p: Props) {
           p.then((hs) => {
             if (mapRef.current !== map) return;
             const nat = !!map.getSource(SRC_NATIONAL);
-            for (const [cid, h] of hs) if (nat) setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { ph: h });
+            for (const [cid, h] of hs) if (nat) setFS(map, stateTarget(cid), { ph: h });
             // 独自データの建物候補にも入れる（候補の cid は "osm:way/…"、高さの表は "way/…"。2026-12-06：そろえずに引いていて、候補には実測の高さが1棟も入っていなかった）
             if (hs.size) applyCandidateHeights(map, latest.current.candidates); // 新しい高さが届いたときだけ（毎回やると全候補に付け直して重い）
           });
@@ -625,7 +643,7 @@ export function MapView(p: Props) {
         void loadTextHeights().then((hs) => {
           if (mapRef.current !== map) return;
           for (const [cid, t] of hs)
-            setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { th: t.height ?? 0, tl: t.levels ? Math.round(t.levels * 3.3 * 10) / 10 : (t.guess ?? 0) });
+            setFS(map, stateTarget(cid), { th: t.height ?? 0, tl: t.levels ? Math.round(t.levels * 3.3 * 10) / 10 : (t.guess ?? 0) });
         });
       };
       map.on("moveend", loadHeights);
@@ -651,7 +669,7 @@ export function MapView(p: Props) {
               for (const cid of Object.keys(m)) {
                 if (namedCids.current.has(cid)) continue;
                 namedCids.current.add(cid);
-                setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { named: true });
+                setFS(map, stateTarget(cid), { named: true });
               }
             });
             // 名前の分からない工場の🏭の位置
@@ -980,7 +998,7 @@ export function MapView(p: Props) {
     const set = (cid: string, v: boolean) => {
       const fid = localFidByCid.current!.get(cid);
       if (fid !== undefined) setFS(map, { source: SRC, id: fid }, { hint: v });
-      else if (map.getSource(SRC_NATIONAL)) setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { hint: v });
+      else if (map.getSource(SRC_NATIONAL)) setFS(map, stateTarget(cid), { hint: v });
     };
     for (const cid of appliedHint.current) if (!next.has(cid)) set(cid, false);
     for (const cid of next) if (!appliedHint.current.has(cid)) set(cid, true);
@@ -997,7 +1015,7 @@ export function MapView(p: Props) {
     const set = (cid: string, v: string | null) => {
       const fid = localFidByCid.current!.get(cid);
       if (fid !== undefined) setFS(map, { source: SRC, id: fid }, { company: v });
-      else if (map.getSource(SRC_NATIONAL)) setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { company: v });
+      else if (map.getSource(SRC_NATIONAL)) setFS(map, stateTarget(cid), { company: v });
     };
     for (const cid of appliedCompany.current.keys()) if (!next.has(cid)) set(cid, null);
     for (const [cid, c] of next) if (appliedCompany.current.get(cid) !== c) set(cid, c);
@@ -1015,7 +1033,7 @@ export function MapView(p: Props) {
     const set = (cid: string, v: boolean) => {
       const fid = localFidByCid.current!.get(cid);
       if (fid !== undefined) setFS(map, { source: SRC, id: fid }, { info: v });
-      else if (map.getSource(SRC_NATIONAL)) setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: cid }, { info: v });
+      else if (map.getSource(SRC_NATIONAL)) setFS(map, stateTarget(cid), { info: v });
     };
     for (const cid of appliedInfo.current) if (!next.has(cid)) set(cid, false);
     for (const cid of next) if (!appliedInfo.current.has(cid)) set(cid, true);
@@ -1047,8 +1065,8 @@ export function MapView(p: Props) {
     for (const k of overrideKeys.company) want.set(k, "info");
     for (const [k, v] of want) {
       if (appliedMarks.current.get(k) === v) continue;
-      if (/^(?:way|relation)\//.test(k)) {
-        setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id: k }, v === "info" ? { ovinfo: true } : { named: true });
+      if (/^(?:way|relation|plateau)\//.test(k)) {
+        setFS(map, stateTarget(k), v === "info" ? { ovinfo: true } : { named: true });
         namedCids.current.add(k);
       }
       appliedMarks.current.set(k, v);

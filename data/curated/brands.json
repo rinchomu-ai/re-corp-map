@@ -4283,6 +4283,17 @@
    "pattern": "^(?:ザ[・･ ]?|THE ?)?ロワイヤル(?![ァ-ヶー])",
    "flags": "i",
    "note": "開発会社の記録 5/6棟（2026-12-10 追加・未確認）"
+  },
+  {
+   "id": "c-モディア",
+   "name": "モディア",
+   "category": "賃貸マンション",
+   "company": "京王不動産",
+   "role": "developer",
+   "pattern": "^(?:モディア|MODIER)(?![ァ-ヶー])",
+   "flags": "i",
+   "source": "https://www.keio.co.jp/news/update/recommend/recommend2021/20211102_keiofudousan.pdf",
+   "note": "京王不動産の発表資料に「当社が手掛ける賃貸マンション」と記載（2021年。2026-12-31 追加）"
   }
  ]
 }

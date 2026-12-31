@@ -29,6 +29,13 @@ for (const f of readdirSync(src)) {
     n++;
   }
 }
+// 会社データにまだない建物（指摘で名前や会社が入った建物など）も、位置が分かっていればリンクで示せるようにする（2026-12-31）
+for (const [cid, at] of Object.entries(extra)) {
+  const b = buckets[placeBucket(cid)];
+  if (b[cid]) continue;
+  b[cid] = [null, at[0], at[1], ...(tags[cid]?.some((v) => v !== null) ? tags[cid] : [])] as PlaceRow;
+  n++;
+}
 if (n < 1000) throw new Error(`建物の位置が ${n} 件しかありません（${src} を確かめてください）`);
 mkdirSync(out, { recursive: true });
 let bytes = 0;
