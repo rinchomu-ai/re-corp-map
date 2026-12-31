@@ -1010412,6 +1010412,126 @@
      "note": "大林組公式実績に設計者として記載。中央区の公式資料にある建物名・新川二丁目3番・高さ81.25mが候補の位置・高さ81.3mと一致。"
     }
    ]
+  },
+  "way/506670467": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "国立国際医療研究センター 新中央棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "国立国際医療研究センター",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_1420.html",
+     "note": "大林組公式実績で発注者として記載。"
+    },
+    {
+     "role": "designer",
+     "company": "厚生労働省",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_1420.html",
+     "note": "大林組公式実績で設計者として記載。"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_1420.html",
+     "note": "大林組公式実績で設計者として記載。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://t-cw.co.jp/project/%E5%9B%BD%E7%AB%8B%E5%9B%BD%E9%9A%9B%E5%8C%BB%E7%99%82%E7%A0%94%E7%A9%B6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/",
+     "note": "建物外装の施工会社が当該工事の施工会社として記載。"
+    }
+   ],
+   "memo": "IDと棟の対応は未確認。候補高さ78.4mは公表値78.5mに近く、位置は戸山1-21-1の医療研究センター構内。建築面積の棟別一致は未確認。"
+  },
+  "way/802180155": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "福岡プリンスホテル ももち浜",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "百道浜プロパティ特定目的会社",
+     "source_url": "https://www.city.fukuoka.lg.jp/gikaizimukyoku/giji/shisei/documents/20220218-kowan-hokoku.pdf",
+     "note": "福岡市議会の公式資料に事業者として記載。"
+    },
+    {
+     "role": "designer",
+     "company": "鹿島建設",
+     "source_url": "https://www.city.fukuoka.lg.jp/gikaizimukyoku/giji/shisei/documents/20220218-kowan-hokoku.pdf",
+     "note": "福岡市議会の公式資料に設計・施工者として記載。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.city.fukuoka.lg.jp/gikaizimukyoku/giji/shisei/documents/20220218-kowan-hokoku.pdf",
+     "note": "福岡市議会の公式資料に設計・施工者として記載。"
+    },
+    {
+     "role": "operator",
+     "company": "西武・プリンスホテルズワールドワイド",
+     "source_url": "https://www.princehotels.co.jp/press/250709_02/",
+     "note": "運営会社の公式発表で当ホテルの名称と開業を告知。"
+    }
+   ],
+   "memo": "IDと棟の対応は未確認。公式住所は福岡市早良区百道浜2-3-23、地上20階。候補高さ74.5mは市資料の76mに近いが、候補建築面積762㎡と棟別形状は未確認。"
+  },
+  "way/223666903": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "JRホテルクレメント徳島",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "徳島ターミナルビル",
+     "source_url": "https://www.obayashi.co.jp/chronicle/works/08400.html",
+     "note": "大林組公式の工事記録に発注者として記載。"
+    },
+    {
+     "role": "designer",
+     "company": "観光企画設計社",
+     "source_url": "https://www.obayashi.co.jp/chronicle/works/08400.html",
+     "note": "大林組公式の工事記録に設計者として記載。"
+    },
+    {
+     "role": "designer",
+     "company": "彈建築設計事務所",
+     "source_url": "https://www.obayashi.co.jp/chronicle/works/08400.html",
+     "note": "大林組公式の工事記録に設計者として記載。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/chronicle/works/08400.html",
+     "note": "大林組公式の工事記録に施工者として記載。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://www.obayashi.co.jp/chronicle/works/08400.html",
+     "note": "大林組公式の工事記録に施工者として記載。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.obayashi.co.jp/chronicle/works/08400.html",
+     "note": "大林組公式の工事記録に施工者として記載。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "新日本製鐵",
+     "source_url": "https://www.obayashi.co.jp/chronicle/works/08400.html",
+     "note": "大林組公式の工事記録に施工者として記載。"
+    },
+    {
+     "role": "operator",
+     "company": "JR四国ホテルズ",
+     "source_url": "https://www.jrclement.co.jp/company/",
+     "note": "同社公式のホテル一覧にJRホテルクレメント徳島を掲載。"
+    }
+   ],
+   "memo": "IDと棟の対応は未確認。ホテル公式住所は徳島市寺島本町西1丁目61番地。大林組の記録では同駅前複合ビルに18階建てホテル棟がある。候補高さ74.1m・面積2028㎡がホテル棟の輪郭に合う可能性が高い。"
   }
  }
 }
