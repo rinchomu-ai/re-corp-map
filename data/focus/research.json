@@ -990537,14 +990537,20 @@
    "checked_at": "2026-12-31",
    "unknown": [
     "developer",
-    "owner",
     "operator",
     "property_manager",
     "general_contractor",
     "designer"
    ],
    "name": "大阪合同庁舎第4号館",
-   "relations": [],
+   "relations": [
+    {
+     "role": "owner",
+     "company": "国",
+     "source_url": "https://www.kkr.mlit.go.jp/n_info/kekka/katei/r7/koji/c9us5e0000010s60-att/a1764577342602.pdf",
+     "note": "国の地方合同庁舎。国土交通省近畿地方整備局が「大阪第4地方合同庁舎」の改修工事を発注（所有の名義を書いた資料は未確認）"
+    }
+   ],
    "memo": "大手前4丁目1-76。17階・地下3階。高さの資料は見つからず、地図の建物名・階数・番地で特定。国の庁舎。",
    "completed_year": 1993
   },

@@ -17,7 +17,8 @@ for (const f of fs.readdirSync(PL)) {
   if (j.heights) for (const [c, v] of Object.entries(j.heights)) if (v > MIN) h.set(c, { v, src: f });
 }
 const POS = rd("../re-corp-map-work/tall/pos40.json"); // tall-pos.ts。仮の値の建物はここに入らない
-for (const c of [...h.keys()]) if (!POS[c]) h.delete(c);
+const FIX = new Set(rd(`public/data/heights/fix.json`).cids); // 値の誤りと分かり、地図でも使わない高さ
+for (const c of [...h.keys()]) if (!POS[c] || FIX.has(c)) h.delete(c);
 const SHOP = /^(?:セブン|ローソン|ファミリーマート|ミニストップ|スターバックス|ドトール|タリーズ|サイゼリヤ|なか卯|日高屋|ドコモショップ|ツルハ|エニタイム|.*(?:デッキ|駐車場|駐輪場|展望台)|[a-zA-Z\d]*号?棟|.{0,2}タワー?棟)/;
 const names = new Map();
 for (const [n, l] of Object.entries(rd("../re-corp-map-work/out/osm-name-index.json"))) if (!SHOP.test(n)) for (const x of l) if (h.has(x.cid)) names.set(x.cid, n);
