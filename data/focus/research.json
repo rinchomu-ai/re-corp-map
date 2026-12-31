@@ -5791,6 +5791,20 @@
    ],
    "completed_year": 2003
   },
+  "way/172233595": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "大阪公立大学医学部附属病院",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "公立大学法人大阪",
+     "source_url": "https://kouseikyoku.mhlw.go.jp/kinki/2026.12_kikanzentai_osaka_sikaheisetu.pdf",
+     "note": "厚生局の医療機関一覧に病院の開設者として記載。所在地は大阪市阿倍野区旭町1丁目5番7号"
+    }
+   ],
+   "memo": "公式病院概要で西・東病棟が18階まであることを確認（https://www.omu.ac.jp/hosp/_media/%E5%A4%A7%E9%98%AA%E5%85%AC%E7%AB%8B%E5%A4%A7%E5%AD%A6%E5%8C%BB%E5%AD%A6%E9%83%A8%E9%99%84%E5%B1%9E%E7%97%85%E9%99%A2-Guide_Book_2026-original_02-original.pdf）。地図位置は旭町1丁目の病院敷地内と一致。地図データの100mという高さは確認できていないため未修正"
+  },
   "way/157084824": {
    "checked_at": "2026-11-08",
    "unknown": [],

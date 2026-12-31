@@ -844,27 +844,27 @@
    }
   },
   "2026-12-31": {
-   "buildings": 62210,
-   "with_relations": 47076,
-   "relations": 93400,
+   "buildings": 62211,
+   "with_relations": 47077,
+   "relations": 93401,
    "by_role": {
     "developer": 26658,
     "owner": 7470,
-    "operator": 15710,
+    "operator": 15711,
     "property_manager": 12491,
     "general_contractor": 24707
    },
    "checked_not_found": 1025,
-   "commit": "65ceab19b",
+   "commit": "ca8abc4bc",
    "pending": {
     "buildings": 1356,
     "relations": 2237
    },
    "map": {
     "buildings": 241774,
-    "relations": 389552,
+    "relations": 389553,
     "by_role": {
-     "operator": 61889,
+     "operator": 61890,
      "general_contractor": 28692,
      "developer": 36615,
      "owner": 13881,
