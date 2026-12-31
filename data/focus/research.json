@@ -1010287,6 +1010287,80 @@
    ],
    "memo": "公式概要の住所は北烏山6-11-3、29階、2005年竣工。公開地図の地点は候補建物から約21mで、最高部高さ96.2mも実測95.8mと一致。",
    "completed_year": 2005
+  },
+  "way/208525504": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "芝浦ルネサイトタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "新日鉄都市開発",
+     "source_url": "https://www.chuo-nittochi.co.jp/news/200903/061100.html",
+     "note": "2009年の公式竣工発表で共同開発者として記載。建物名・港区芝浦三丁目9番1号・高さ92.85mがOSM候補の位置と高さ92.9mに合致。候補の建築面積1396㎡は公式資料で未確認。"
+    },
+    {
+     "role": "developer",
+     "company": "日本土地建物",
+     "source_url": "https://www.chuo-nittochi.co.jp/news/200903/061100.html",
+     "note": "2009年の公式竣工発表で共同開発者として記載。建物名・港区芝浦三丁目9番1号・高さ92.85mがOSM候補の位置と高さ92.9mに合致。候補の建築面積1396㎡は公式資料で未確認。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://www.chuo-nittochi.co.jp/news/200903/061100.html",
+     "note": "公式建築概要に施工会社として記載。"
+    },
+    {
+     "role": "designer",
+     "company": "戸田建設",
+     "source_url": "https://www.chuo-nittochi.co.jp/news/200903/061100.html",
+     "note": "公式建築概要に設計・監理の共同企業体構成社として記載。"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://www.chuo-nittochi.co.jp/news/200903/061100.html",
+     "note": "公式建築概要に設計・監理の共同企業体構成社として記載。"
+    }
+   ]
+  },
+  "way/94058696": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "グランドプリンスホテル広島",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "金輪",
+     "source_url": "https://www.kit.daas.jp/search_site/detailInfo.php?a_id=24667",
+     "note": "竣工時の施主として記載。住所は南区元宇品町23-1。候補高さ91.4mは公表高さ91mに近い。候補面積1533㎡は建物全体の建築面積7579.59㎡と異なるが、高層棟の個別形状として位置が合う可能性が高い。"
+    },
+    {
+     "role": "designer",
+     "company": "池原義郎建築設計事務所",
+     "source_url": "https://www.pref.hiroshima.lg.jp/soshiki_file/tatemonogatari/page095.html",
+     "note": "広島県の建物紹介で設計者として記載。住所は南区元宇品町23-1。"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/chronicle/works/14800.html",
+     "note": "大林組公式工事実績で設計者として記載。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/chronicle/works/14800.html",
+     "note": "大林組公式工事実績で施工者として記載。"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西武建設",
+     "source_url": "https://www.kit.daas.jp/search_site/detailInfo.php?a_id=24667",
+     "note": "竣工時の施工者として記載。"
+    }
+   ]
   }
  }
 }
