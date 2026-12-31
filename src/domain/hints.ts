@@ -198,14 +198,14 @@ export function hintRegion(lng: number | null, lat: number | null, cid?: string)
 }
 
 /**
- * 詳細ファイル（hints/r/）の地域キー。混み合う地域（東京の都心）は、1ファイルが Cloudflare Pages の25MiB上限に近づくので、
- * 0.125度の4つ（_0〜_3）に分ける。索引の分割（ix/）と、名前・高層のファイルは、これまでの hintRegion のまま
+ * 詳細ファイル（hints/r/）の地域キー。混み合う地域（東京・大阪の都心）は、1ファイルが Cloudflare Pages の25MiB上限に近づくので、
+ * 0.0625度の16個（_0〜_15）に分ける（2027-01-01 に4つから変更。都心の1つが24MBになったため）。索引の分割（ix/）と、名前・高層のファイルは、これまでの hintRegion のまま
  */
-export const DENSE_DETAIL_CELLS: ReadonlySet<string> = new Set(["142_558", "142_559"]);
+export const DENSE_DETAIL_CELLS: ReadonlySet<string> = new Set(["142_558", "142_559", "138_541", "138_542"]);
 export function hintDetailRegion(lng: number | null, lat: number | null, cid?: string): string {
   const base = hintRegion(lng, lat, cid);
   if (lng == null || lat == null || !DENSE_DETAIL_CELLS.has(base)) return base;
-  return `${base}_${(Math.floor(lat * 8) & 1) * 2 + (Math.floor(lng * 8) & 1)}`;
+  return `${base}_${(Math.floor(lat * 16) & 3) * 4 + (Math.floor(lng * 16) & 3)}`;
 }
 
 /** 索引の建物：[名前, WikidataID, 経度, 緯度, [[会社番号, 役割番号, 終了日|0, 情報源番号, 推定なら1], …]] */

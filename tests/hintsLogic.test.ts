@@ -77,12 +77,12 @@ describe("参考情報の地域分割", () => {
   });
 });
 
-describe("hintDetailRegion（混み合う地域の詳細ファイルを4つに分ける）", () => {
-  it("東京の都心の格子だけ _0〜_3 に分け、ほかは hintRegion と同じ", async () => {
+describe("hintDetailRegion（混み合う地域の詳細ファイルを16に分ける）", () => {
+  it("東京・大阪の都心の格子だけ _0〜_15 に分け、ほかは hintRegion と同じ", async () => {
     const { hintDetailRegion, hintRegion } = await import("../src/domain/hints");
-    expect(hintDetailRegion(139.7, 35.66)).toMatch(/^142_558_[0-3]$/);
+    expect(hintDetailRegion(139.7, 35.66)).toMatch(/^142_558_([0-9]|1[0-5])$/);
     expect(new Set([139.51, 139.65, 139.51, 139.65].map((lng, i) => hintDetailRegion(lng, [35.51, 35.51, 35.65, 35.65][i]))).size).toBe(4);
-    expect(hintDetailRegion(135.5, 34.7)).toBe(hintRegion(135.5, 34.7));
+    expect(hintDetailRegion(136.9, 35.17)).toBe(hintRegion(136.9, 35.17));
     expect(hintDetailRegion(null, null, "way/3")).toBe(hintRegion(null, null, "way/3"));
   });
 });
