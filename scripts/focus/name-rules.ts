@@ -132,4 +132,6 @@ if (process.argv.includes("--check")) {
   }
   for (const [k, z] of Object.entries(r)) console.log("答え合わせ", k, z[0] + "/" + z[1], z[2].slice(0, 9).join(" ｜ "));
 }
+const onlyOut = process.argv.find((a) => a.startsWith("--out="))?.slice(6); // 敷地の名前から設置者を決めるとき用（site-inherit.mjs）
+if (onlyOut) writeFileSync(onlyOut, JSON.stringify(Object.fromEntries((pub as { cid: string; body: string }[]).map((x) => [x.cid, x.body]))));
 if (process.argv.includes("--write")) { writeFileSync("data/ingest/public-facilities/names2.json", `{"license":"建物名は © OpenStreetMap contributors (ODbL)。市区町村の判定に国土数値情報（学校 P29・市町村役場等 P05、CC BY 4.0）","buildings":[\n${pub.map((x) => JSON.stringify(x)).join(",\n")}\n]}\n`); writeFileSync("data/focus/tenants/name-tenants.json", "{\n" + Object.entries(ten).map(([c, v]) => `${JSON.stringify(c)}:${JSON.stringify(v)}`).join(",\n") + "\n}\n"); }

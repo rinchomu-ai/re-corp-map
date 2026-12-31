@@ -630,14 +630,36 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
   console.log({ jv_split: jvSplit, jv_kept_unsplit: jvKept });
 }
 
+// 「国立大学法人」など法人の種類だけの会社名は、建物名の大学名から正式名に直す。分からないものは出さない（2027-01-01。大学名→設置者は文部科学省「全国大学一覧」）
+{
+  const uni = read<Record<string, string>>("data/curated/univ-owner.json", {});
+  const keys = Object.keys(uni).sort((x, y) => y.length - x.length);
+  const BARE = /^(?:(?:国立|公立)大学法人|学校法人|医療法人(?:社団|財団)?|社会福祉法人|宗教法人|(?:公益|一般)(?:財団|社団)法人|独立行政法人|株式会社|有限会社|(?:県営|市営|町営|都営)(?:住宅|団地))$/;
+  let fixed = 0, dropped = 0;
+  for (const h of Object.values(hints)) {
+    const items = h.items as { key: string; role: string; company: string; company_wikidata: string; flags: string[] }[];
+    if (!items.some((i) => BARE.test(i.company.trim()))) continue;
+    const name = String(h.building_label ?? "").normalize("NFKC").replace(/\s/g, "");
+    const u = keys.find((k) => name.includes(k));
+    h.items = items.flatMap((i) => {
+      if (!BARE.test(i.company.trim())) return [i];
+      const c = u && /大学法人|学校法人/.test(i.company) && uni[u].startsWith(i.company.trim()) ? uni[u] : null;
+      if (!c || items.some((x) => x !== i && x.role === i.role && x.company === c)) { dropped++; return []; }
+      fixed++;
+      return [{ ...i, key: `${i.role}|research:${c}`, company: c, company_wikidata: `research:${c}`, flags: [`原文：${i.company}`, ...i.flags] }];
+    }) as never;
+  }
+  console.log({ bare_type_fixed: fixed, bare_type_dropped: dropped });
+}
+
 // 企業名の候補の掃除（2026-12-09 利用者指示：2社連結・変な文字・「など」・事業部付き・共同体は候補に出さない。基準は src/domain/companyClean.ts）
 // 利用者・管理者が直したもの（利用者の指摘で修正）は触らない。JV は構成会社に分け、JV名は注記に残す
 {
   const cnt = new Map<string, number>();
   for (const h of Object.values(hints)) for (const i of h.items as { company: string }[]) cnt.set(i.company, (cnt.get(i.company) ?? 0) + 1);
   const known = buildKnown([...cnt].filter(([, c]) => c >= 2).map(([n]) => n));
-  const solid = new Set([...cnt].filter(([, c]) => c >= 5).map(([n]) => n.normalize("NFKC").replace(/株式会社|有限会社|s/g, "")));
-  const nk2 = (n: string) => n.normalize("NFKC").replace(/株式会社|有限会社|(株)|(有)|s/g, "");
+  const solid = new Set([...cnt].filter(([, c]) => c >= 5).map(([n]) => n.normalize("NFKC").replace(/株式会社|有限会社|\s/g, "")));
+  const nk2 = (n: string) => n.normalize("NFKC").replace(/株式会社|有限会社|\(株\)|\(有\)|\s/g, "");
   const stat: Record<string, number> = {};
   for (const h of Object.values(hints)) {
     const items = h.items as { key: string; role: string; company: string; company_wikidata: string; flags: string[]; reference_urls: string[] }[];

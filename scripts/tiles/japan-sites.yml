@@ -1,0 +1,65 @@
+# 大学・学校・病院・工場・団地などの「敷地の形」を OSM から取り出す（2027-01-01）
+#   java -Xmx4g -jar ../re-corp-map-work/tools/planetiler.jar generate-custom --schema=scripts/tiles/japan-sites.yml \
+#        --osm_path=<japan-latest.osm.pbf> --output=../re-corp-map-work/out/japan-sites.pmtiles
+# 使い道：scripts/focus/site-inherit.ts（敷地の中の棟に、敷地の持ち主を付ける）
+schema_name: Japan sites
+schema_description: Named campus-like polygons for Japan
+attribution: <a href="https://www.openstreetmap.org/copyright" target="_blank">&copy; OpenStreetMap contributors</a>
+args:
+  osm_path:
+    description: Path to the Japan OSM extract
+    default: data/japan.osm.pbf
+  minzoom: 14
+  maxzoom: 14
+sources:
+  osm:
+    type: osm
+    local_path: '${ args.osm_path }'
+layers:
+  - id: site
+    features:
+      - source: osm
+        geometry: polygon
+        min_zoom: 14
+        min_size: 0
+        include_when:
+          amenity: [university, college, school, hospital, clinic, kindergarten, social_facility, prison, research_institute, police, fire_station, townhall, courthouse, driving_school]
+          landuse: [industrial, residential, education, military, commercial, retail, institutional]
+          tourism: [theme_park, zoo, museum, hotel, resort]
+          leisure: [resort, golf_course, stadium, sports_centre, water_park]
+          man_made: [works, wastewater_plant, water_works]
+          office: __any__
+          shop: [mall, department_store, supermarket, doityourself]
+          power: [plant, substation]
+          place: [neighbourhood]
+        exclude_when:
+          building: __any__
+        attributes:
+          - key: sid
+            value: '${ feature.osm_type + "/" + string(feature.id) }'
+          - key: name
+            coalesce:
+              - tag_value: 'name:ja'
+              - tag_value: name
+          - key: operator
+            tag_value: operator
+          - key: owner
+            tag_value: owner
+          - key: amenity
+            tag_value: amenity
+          - key: landuse
+            tag_value: landuse
+          - key: tourism
+            tag_value: tourism
+          - key: leisure
+            tag_value: leisure
+          - key: man_made
+            tag_value: man_made
+          - key: office
+            tag_value: office
+          - key: shop
+            tag_value: shop
+          - key: residential
+            tag_value: residential
+          - key: power
+            tag_value: power
