@@ -1009847,6 +1009847,117 @@
    "name": null,
    "relations": [],
    "memo": "見つからなかった：地図の名前は「Tepco」だけ。建物は7階・約30mで、国土地理院の航空写真で屋上に赤白の鉄塔が見え、100.7mはその鉄塔の高さと考えられる。東京電力の施設と思われるが、正式な建物名と所有会社を示す資料がなかった（東京電力パワーグリッドの八王子の窓口案内は、北口からバスの別の場所とみられる）"
+  },
+  "way/149860792": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "アジュール竹芝",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "竹芝地域開発",
+     "source_url": "https://skyscraperclub.com/?p=20610",
+     "note": "建築主として掲載（1991年竣工）"
+    },
+    {
+     "role": "developer",
+     "company": "東京都職員共済組合",
+     "source_url": "https://skyscraperclub.com/?p=20610",
+     "note": "建築主として掲載（1991年竣工）"
+    },
+    {
+     "role": "developer",
+     "company": "東京都港湾局",
+     "source_url": "https://skyscraperclub.com/?p=20610",
+     "note": "建築主として掲載（1991年竣工）"
+    },
+    {
+     "role": "owner",
+     "company": "東京都職員共済組合",
+     "source_url": "https://www.atpress.ne.jp/news/115744",
+     "note": "2016年の発表時点で同組合が保有すると記載"
+    },
+    {
+     "role": "operator",
+     "company": "TKP",
+     "source_url": "https://www.hotel-azur.com/contact/",
+     "note": "公式サイトの問い合わせ案内に運営会社として掲載（2026年12月に確認）"
+    },
+    {
+     "role": "designer",
+     "company": "日本設計",
+     "source_url": "https://skyscraperclub.com/?p=20610",
+     "note": "設計者として掲載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=20610",
+     "note": "施工共同企業体の構成会社として掲載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyscraperclub.com/?p=20610",
+     "note": "施工共同企業体の構成会社として掲載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "間組",
+     "source_url": "https://skyscraperclub.com/?p=20610",
+     "note": "施工共同企業体の構成会社として掲載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://skyscraperclub.com/?p=20610",
+     "note": "施工共同企業体の構成会社として掲載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://skyscraperclub.com/?p=20610",
+     "note": "施工共同企業体の構成会社として掲載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://skyscraperclub.com/?p=20610",
+     "note": "施工共同企業体の構成会社として掲載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "日産建設",
+     "source_url": "https://skyscraperclub.com/?p=20610",
+     "note": "施工共同企業体の構成会社として掲載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大都工業",
+     "source_url": "https://skyscraperclub.com/?p=20610",
+     "note": "施工共同企業体の構成会社として掲載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大木建設",
+     "source_url": "https://skyscraperclub.com/?p=20610",
+     "note": "施工共同企業体の構成会社として掲載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株木建設",
+     "source_url": "https://skyscraperclub.com/?p=20610",
+     "note": "施工共同企業体の構成会社として掲載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "アイザワ工業",
+     "source_url": "https://skyscraperclub.com/?p=20610",
+     "note": "施工共同企業体の構成会社として掲載"
+    }
+   ],
+   "memo": "地図上の地点は東京都港区海岸一丁目。資料の所在地は海岸1-11-2、地上23階・最高部99.8mで、高さ99.1mの建物に対応。",
+   "completed_year": 1991
   }
  }
 }
