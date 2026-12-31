@@ -89,6 +89,9 @@
   {"cid":"way/1194869646","role":"general_contractor","company":"松尾建設","reason":"出典は別のホテル（アパホテル平河町）の実績。この建物は熊谷組 https://www.kumagaigumi.co.jp/works/002400.html","checked_at":"2026-12-30"},
   {"cid":"way/172281405","role":"general_contractor","company":"キヤノン販売品川本社ビル建設工事","reason":"会社名ではなく工事名","checked_at":"2026-12-30"},
   {"cid": "way/170598633", "role": "owner", "company": "One リート投資法人", "reason": "投資法人の開示の読み取り失敗（物件名が「(物件番号)」）で、位置だけで付いたもの。ここは文京区の庁舎・ホール", "checked_at": "2026-12-31"},
-  {"cid": "way/154329506", "role": "owner", "company": "日本ビルファンド投資法人", "reason": "2025年3月にトヨタ不動産が取得（旧 芝NBFタワー）https://www.toyotafudosan.com/company/history/", "checked_at": "2026-12-31"}
+  {"cid": "way/154329506", "role": "owner", "company": "日本ビルファンド投資法人", "reason": "2025年3月にトヨタ不動産が取得（旧 芝NBFタワー）https://www.toyotafudosan.com/company/history/", "checked_at": "2026-12-31"},
+  {"cid": "way/131991973", "role": "designer", "company": "三井純建築設計事務所", "reason": "光井純の誤記。https://bb-building.net/tokyo/deta/866.html", "checked_at": "2026-12-31"},
+  {"cid": "way/161726565", "role": "developer", "company": "丸紅", "reason": "ブランドからの推定。物件公式の売主は丸紅都市開発", "checked_at": "2026-12-31"},
+  {"cid": "way/161726565", "role": "developer", "company": "オープンハウス・ディベロップメント", "reason": "近くの別のマンション（オープンレジデンシア麻布六本木、六本木3-16-19）の情報", "checked_at": "2026-12-31"}
  ]
 }
