@@ -45,6 +45,8 @@ function facilityOf(name: string): { base: string; kind: string; radius: number 
   const w = n.match(WING);
   if (w) {
     const base = w[1].replace(/[\s・（(]+$/, "").trim();
+    // 合同庁舎の「1号館・4号館」は別々に建った建物なので、1つの施設にまとめない（2026-12-31）
+    if (/合同庁舎$/.test(base)) return null;
     // 「工学部」「5街区」のように、それだけでは施設が決まらない短い名前は使わない
     if (base.length >= 3 && !GENERIC.test(base) && !/^[0-9A-Z\s-]+$/.test(base) && !/^(?:.{1,4}学部|[0-9]*街区|本館|新館|別館|第?[0-9一二三四五六七八九十]*(?:学舎|校舎|講義棟|研究棟)|パブリック|.{0,4}寮|.{0,4}宿舎|共通教育棟|総合研究|[0-9]+号館)$/.test(base)) return { base, kind: "号棟", radius: 400 };
   }
