@@ -23327,10 +23327,22 @@
    "memo": "名前なし。OSMの地図データで建物内に企業・施設名なし。マンション情報サイト（t23m-navi.jp）の沼津市内18町の一覧64物件と、住所の位置（国土地理院の住所検索）・階数で照合したが一致する物件なし（2026-11-09）"
   },
   "way/278795627": {
-   "checked_at": "2026-11-09",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
    "name": null,
-   "relations": [],
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東京電力パワーグリッド",
+     "source_url": "https://www.tepco.co.jp/pg/consignment/workshop-search/shizuoka/detail/misima.html",
+     "note": "静岡総支社の所在地・7階建てと記載。所有者の記載ではない"
+    }
+   ],
    "memo": "名前なし。OSMの地図データで建物内に企業・施設名なし。マンション情報サイト（t23m-navi.jp）の沼津市内18町の一覧64物件と、住所の位置（国土地理院の住所検索）・階数で照合したが一致する物件なし（2026-11-09）"
   },
   "way/278795713": {
@@ -206949,11 +206961,59 @@
    "memo": "位置と階数が近い物件「コーポ昭和」（大阪府大阪市大正区小林東３丁目６－９、5階、管理会社 不明・旧分譲主 不明・施工 不明、https://t23m-navi.jp/indexes/d/4190069）と対応する可能性（推定・距離65m）。名前で確認できないため未登録"
   },
   "way/171997790": {
-   "checked_at": "2026-11-21",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
    "name": "ウェリス上本町ローレルタワー",
-   "relations": [],
-   "memo": "位置と階数が近い物件「ウェリス上本町ローレルタワー」（大阪府大阪市天王寺区上本町７丁目１－１６、41階、管理会社 NTTアーバンバリューサポート・旧分譲主 近鉄不動産・施工 清水建設、https://t23m-navi.jp/indexes/d/473554）と対応する可能性（推定・距離15m）。名前で確認できないため未登録"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "エヌ・ティ・ティ都市開発",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-uehonmachi41F.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "近鉄不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-uehonmachi41F.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "NTTファシリティーズ",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-uehonmachi41F.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-uehonmachi41F.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-uehonmachi41F.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-uehonmachi41F.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "共立建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-uehonmachi41F.htm",
+     "note": "資料の「施工者」欄（JV）"
+    }
+   ],
+   "memo": "位置と階数が近い物件「ウェリス上本町ローレルタワー」（大阪府大阪市天王寺区上本町７丁目１－１６、41階、管理会社 NTTアーバンバリューサポート・旧分譲主 近鉄不動産・施工 清水建設、https://t23m-navi.jp/indexes/d/473554）と対応する可能性（推定・距離15m）。名前で確認できないため未登録",
+   "completed_year": 2008
   },
   "way/282440554": {
    "checked_at": "2026-12-09",
@@ -208149,11 +208209,35 @@
    ]
   },
   "way/755391281": {
-   "checked_at": "2026-11-21",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
    "name": "シティタワー天王寺真田山",
-   "relations": [],
-   "memo": "位置と階数が近い物件「シティタワー天王寺真田山」（大阪府大阪市天王寺区玉造元町８－４、34階、管理会社 住友不動産建物サービス・旧分譲主 住友不動産・施工 清水建設、https://t23m-navi.jp/indexes/d/380589）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://bb-building.net/tatemono/100/sanadayama.html",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "IAO竹田設計",
+     "source_url": "https://bb-building.net/tatemono/100/sanadayama.html",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://bb-building.net/tatemono/100/sanadayama.html",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "位置と階数が近い物件「シティタワー天王寺真田山」（大阪府大阪市天王寺区玉造元町８－４、34階、管理会社 住友不動産建物サービス・旧分譲主 住友不動産・施工 清水建設、https://t23m-navi.jp/indexes/d/380589）と対応する可能性（推定・距離43m）。名前で確認できないため未登録",
+   "completed_year": 2012
   },
   "way/285201996": {
    "checked_at": "2026-11-21",
@@ -208426,11 +208510,53 @@
    ]
   },
   "way/494984451": {
-   "checked_at": "2026-11-21",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
    "name": "ルネッサなんばタワー",
-   "relations": [],
-   "memo": "位置と階数が近い物件「ルネッサなんばタワー」（大阪府大阪市浪速区湊町２丁目２－１０、38階、管理会社 三菱地所コミュニティ・旧分譲主 丸紅・施工 鹿島建設、https://t23m-navi.jp/indexes/d/331830）と対応する可能性（推定・距離43m）。名前で確認できないため未登録"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "丸紅",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-127rnt.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-127rnt.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-127rnt.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "京阪電鉄不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-127rnt.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "鹿島建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-127rnt.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-127rnt.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "位置と階数が近い物件「ルネッサなんばタワー」（大阪府大阪市浪速区湊町２丁目２－１０、38階、管理会社 三菱地所コミュニティ・旧分譲主 丸紅・施工 鹿島建設、https://t23m-navi.jp/indexes/d/331830）と対応する可能性（推定・距離43m）。名前で確認できないため未登録",
+   "completed_year": 2006
   },
   "way/224958697": {
    "checked_at": "2026-12-09",
@@ -215627,11 +215753,41 @@
    "memo": "位置と階数が近い物件「ライオンズ放出セントアリーナ」（大阪府大阪市鶴見区放出東３丁目３４－３、15階、管理会社 大京アステージ・旧分譲主 大京・施工 長谷工コーポレーション、https://t23m-navi.jp/indexes/d/450494）と対応する可能性（推定・距離46m）。名前で確認できないため未登録"
   },
   "way/162287876": {
-   "checked_at": "2026-11-21",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
    "name": "ロイヤルアークグランデールタワー",
-   "relations": [],
-   "memo": "位置と階数が近い物件「ロイヤルアークグランデールタワー」（大阪府大阪市鶴見区放出東３丁目３４－７、31階、管理会社 阪急阪神ハウジングサポート・旧分譲主 栄泉不動産・施工 大鉄工業、https://t23m-navi.jp/indexes/d/474818）と対応する可能性（推定・距離49m）。名前で確認できないため未登録"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "栄泉不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/ooroiyaru.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "浅井謙建築研究所",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/ooroiyaru.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/ooroiyaru.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大鉄工業",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/ooroiyaru.htm",
+     "note": "資料の「施工者」欄（JV）"
+    }
+   ],
+   "memo": "位置と階数が近い物件「ロイヤルアークグランデールタワー」（大阪府大阪市鶴見区放出東３丁目３４－７、31階、管理会社 阪急阪神ハウジングサポート・旧分譲主 栄泉不動産・施工 大鉄工業、https://t23m-navi.jp/indexes/d/474818）と対応する可能性（推定・距離49m）。名前で確認できないため未登録",
+   "completed_year": 2004
   },
   "way/385664579": {
    "checked_at": "2026-11-21",
@@ -220638,11 +220794,41 @@
    "completed_year": 2010
   },
   "way/243278510": {
-   "checked_at": "2026-11-21",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
    "name": "マストタワー安堂寺",
-   "relations": [],
-   "memo": "位置と階数が近い物件「マストタワー安堂寺」（大阪府大阪市中央区安堂寺町２丁目３－８、32階、管理会社 積和管理関東・旧分譲主 積水ハウス・施工 不明、https://t23m-navi.jp/indexes/d/428254）と対応する可能性（推定・距離37m）。名前で確認できないため未登録"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "積和不動産関西",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-99andoji.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "積水ハウス",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-99andoji.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "積水ハウス",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-99andoji.htm",
+     "note": "資料「（元請負人）積水ハウス（一括下請負人）竹中工務店」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-99andoji.htm",
+     "note": "資料「（元請負人）積水ハウス（一括下請負人）竹中工務店」"
+    }
+   ],
+   "memo": "位置と階数が近い物件「マストタワー安堂寺」（大阪府大阪市中央区安堂寺町２丁目３－８、32階、管理会社 積和管理関東・旧分譲主 積水ハウス・施工 不明、https://t23m-navi.jp/indexes/d/428254）と対応する可能性（推定・距離37m）。名前で確認できないため未登録",
+   "completed_year": 2009
   },
   "way/243499431": {
    "checked_at": "2026-11-21",
@@ -827359,11 +827545,45 @@
    "memo": "[ゼネコン実績・名前の一部一致で未確定] フジタの実績「マルシェ玉川学園前」（https://www.fujita.co.jp/works/512/）。施工:フジタ 発注:小田急電鉄。"
   },
   "way/190439262": {
-   "checked_at": "2026-11-17",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
    "name": "札幌センタービル共用部(リニューアル)",
-   "relations": [],
-   "memo": "[ゼネコン実績・名前の一部一致で未確定] 鹿島建設の実績「札幌センタービル共用部（リニューアル）」（https://www.kajima.co.jp/project/detail/202108scb.html）。施工:鹿島建設 発注:明治安田生命保険。"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "明治生命保険",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/011.html",
+     "note": "建築主欄に記載（「明治生命」。施工は「鹿島･竹中･大成･三菱J.V」と略記）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/011.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/011.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/011.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/011.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 鹿島建設の実績「札幌センタービル共用部（リニューアル）」（https://www.kajima.co.jp/project/detail/202108scb.html）。施工:鹿島建設 発注:明治安田生命保険。",
+   "completed_year": 1987
   },
   "way/155381720": {
    "checked_at": "2026-11-17",
@@ -833727,8 +833947,12 @@
    "completed_year": 1993
   },
   "way/178958688": {
-   "checked_at": "2026-12-09",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
    "name": "NTT テレパーク堂島 第2ビル",
    "relations": [
     {
@@ -833736,9 +833960,40 @@
      "company": "NTTファシリティーズ",
      "source_url": "https://bb-building.net/tatemono/osaka/157.html",
      "note": "設計 NTTファシリティーズ。NTTテレパーク堂島第2ビル（1986年・地上19階／99.95m）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "西日本電信電話",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oontt2.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oontt2.htm",
+     "note": "資料の「施工者」欄（増床工事のJV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oontt2.htm",
+     "note": "資料の「施工者」欄（増床工事のJV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oontt2.htm",
+     "note": "資料の「施工者」欄（増床工事のJV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "共立建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oontt2.htm",
+     "note": "資料の「施工者」欄（増床工事のJV）"
     }
    ],
-   "completed_year": 1986
+   "completed_year": 1986,
+   "memo": "堂島3丁目。資料の高さ99.95m・19階、実測103.5m（差3.6m）。竣工年は8階建ての上に増築した2002年8月。"
   },
   "way/162158153": {
    "checked_at": "2026-12-09",
@@ -896787,13 +897042,47 @@
    ]
   },
   "way/127528801": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor"
+    "owner",
+    "operator",
+    "property_manager"
    ],
    "name": "キングスクエア ザ・タワー ランドレックス",
-   "relations": [],
-   "memo": "「施工会社」で検索・公開資料に出ず（e-mansion掲示板にも名前なし）"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "阪神住建",
+     "source_url": "https://bb-building.net/tatemono/100/randrex.html",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "TOKI設計",
+     "source_url": "https://bb-building.net/tatemono/100/randrex.html",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "designer",
+     "company": "東海興業",
+     "source_url": "https://bb-building.net/tatemono/100/randrex.html",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西武建設",
+     "source_url": "https://bb-building.net/tatemono/100/randrex.html",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東海興業",
+     "source_url": "https://bb-building.net/tatemono/100/randrex.html",
+     "note": "資料の「施工者」欄（JV）"
+    }
+   ],
+   "memo": "「施工会社」で検索・公開資料に出ず（e-mansion掲示板にも名前なし）",
+   "completed_year": 2006
   },
   "way/415418133": {
    "checked_at": "2026-12-30",
@@ -896863,15 +897152,35 @@
    "memo": "「施工会社 設計」で検索・1974年竣工で資料に出ず"
   },
   "way/585828639": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor",
-    "developer",
-    "designer"
+    "owner",
+    "operator",
+    "property_manager"
    ],
    "name": "KDDI大阪第2ビル",
-   "relations": [],
-   "memo": "「施工」で検索・出ず（KDDI自社ビル・2015年竣工）"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "KDDI",
+     "source_url": "https://bb-building.net/tatemono/100/kddi2.html",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/tatemono/100/kddi2.html",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/tatemono/100/kddi2.html",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "「施工」で検索・出ず（KDDI自社ビル・2015年竣工）",
+   "completed_year": 2015
   },
   "way/968643529": {
    "checked_at": "2026-12-30",
@@ -896950,14 +897259,59 @@
    ]
   },
   "way/657632738": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor",
-    "developer"
+    "owner",
+    "operator",
+    "property_manager"
    ],
    "name": "D棟 ルナタワーレジデンス",
-   "relations": [],
-   "memo": "「施工会社 売主」で検索・出ず"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三洋ホームズ",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanD.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanD.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "大和システム",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanD.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanD.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanD.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanD.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanD.htm",
+     "note": "資料の「施工者」欄（JV）"
+    }
+   ],
+   "memo": "「施工会社 売主」で検索・出ず",
+   "completed_year": 2008
   },
   "way/394747112": {
    "checked_at": "2026-12-12",
@@ -897141,13 +897495,33 @@
    "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
   },
   "way/271914048": {
-   "checked_at": "2026-12-10",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor"
+    "owner"
    ],
    "name": "ティアラタワー 中島倶楽部",
-   "relations": [],
-   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "田中エンタープライズ",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/009.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/009.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "前田建設工業",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/009.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）",
+   "completed_year": 2005
   },
   "way/214872688": {
    "checked_at": "2026-12-10",
@@ -897159,13 +897533,39 @@
    "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
   },
   "way/506840490": {
-   "checked_at": "2026-12-10",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor"
+    "owner"
    ],
    "name": "パシフィックタワー札幌",
-   "relations": [],
-   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "トランスポジション",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/015.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "本庄倉庫",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/015.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/015.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "谷内建築研究所",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/015.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）",
+   "completed_year": 2008
   },
   "way/327551363": {
    "checked_at": "2026-12-31",
@@ -897211,22 +897611,68 @@
    "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
   },
   "way/768980935": {
-   "checked_at": "2026-12-10",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor"
+    "owner"
    ],
    "name": "知事公館前タワーレジデンス",
-   "relations": [],
-   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "明和地所",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/016.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/016.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "企画設計事務所オルト",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/016.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）",
+   "completed_year": 2006
   },
   "way/507126301": {
-   "checked_at": "2026-12-10",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor"
+    "owner"
    ],
    "name": "ラフィネタワー札幌南3条",
-   "relations": [],
-   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "マーズ・プラニング",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/022.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/022.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "高階澄人建築事務所",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/022.html",
+     "note": "設計欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/022.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "調査済み（2026-12-10）：施工・開発は不動産サイト・自治体資料・運営会社ページで確認できず（建物名+施工会社で検索）",
+   "completed_year": 2009
   },
   "way/378887282": {
    "checked_at": "2026-12-10",
@@ -898091,14 +898537,39 @@
    ]
   },
   "way/123458551": {
-   "checked_at": "2026-12-11",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor",
-    "developer"
+    "owner"
    ],
    "name": "ルネッサンスシティ（川崎）",
-   "relations": [],
-   "memo": "「ルネッサンスシティ武蔵小杉 施工 事業主」で検索1回、該当なし（名称は川崎駅周辺の可能性。2026-12-10）"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本電気",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/02/011.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/02/011.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/02/011.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/02/011.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "「ルネッサンスシティ武蔵小杉 施工 事業主」で検索1回、該当なし（名称は川崎駅周辺の可能性。2026-12-10）",
+   "completed_year": 2005
   },
   "relation/2736237": {
    "checked_at": "2026-12-11",
@@ -898601,14 +899072,41 @@
    "memo": "「施工会社 設計」で検索・出ず（京都の情報のみ）"
   },
   "way/194059963": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor",
-    "developer"
+    "owner",
+    "operator",
+    "property_manager"
    ],
    "name": "リバーサイドタワー中之島",
-   "relations": [],
-   "memo": "「施工会社 売主」で検索・賃貸サイトのみ"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "太平不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-102dojima.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "奥村組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-102dojima.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "designer",
+     "company": "ライフデザイン研究所",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-102dojima.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-102dojima.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "「施工会社 売主」で検索・賃貸サイトのみ",
+   "completed_year": 2010
   },
   "way/161549957": {
    "checked_at": "2026-12-09",
@@ -898692,14 +899190,53 @@
    "completed_year": 1990
   },
   "way/254340559": {
-   "checked_at": "2026-12-09",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor",
-    "designer"
+    "owner",
+    "operator",
+    "property_manager"
    ],
    "name": "肥後橋センタービル",
-   "relations": [],
-   "memo": "「施工会社 設計」で検索・出ず"
+   "relations": [
+    {
+     "role": "designer",
+     "company": "IAO竹田設計",
+     "source_url": "https://bb-building.net/tatemono/100/edohori.html",
+     "note": "資料の「設計」欄（2社目は資料では「東畑設計事務所」。東畑建築事務所の誤記とみて直した）"
+    },
+    {
+     "role": "designer",
+     "company": "東畑建築事務所",
+     "source_url": "https://bb-building.net/tatemono/100/edohori.html",
+     "note": "資料の「設計」欄（2社目は資料では「東畑設計事務所」。東畑建築事務所の誤記とみて直した）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://bb-building.net/tatemono/100/edohori.html",
+     "note": "資料の「施工者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/tatemono/100/edohori.html",
+     "note": "資料の「施工者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "淺沼組",
+     "source_url": "https://bb-building.net/tatemono/100/edohori.html",
+     "note": "資料の「施工者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "新日本製鐵",
+     "source_url": "https://bb-building.net/tatemono/100/edohori.html",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "「施工会社 設計」で検索・出ず",
+   "completed_year": 1996
   },
   "way/109949444": {
    "checked_at": "2026-12-31",
@@ -940360,8 +940897,12 @@
    "memo": "賃貸サイトのみで出ず"
   },
   "way/657632739": {
-   "checked_at": "2026-12-11",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
    "name": "G棟 サンタワーレジデンス",
    "relations": [
     {
@@ -940387,8 +940928,28 @@
      "company": "三洋ホームズ",
      "source_url": "https://www.livable.co.jp/mansion/library/000000230566/",
      "note": "同上・未確認"
+    },
+    {
+     "role": "developer",
+     "company": "大和システム",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanG.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanG.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanG.htm",
+     "note": "資料の「施工者」欄（JV）"
     }
-   ]
+   ],
+   "memo": "守口市大日東町。資料の高さ134.6m・40階と実測135.1mが合う。同じ高さの棟が3つあるが、地図の棟名（G棟）で区別した。",
+   "completed_year": 2009
   },
   "way/260689738": {
    "checked_at": "2026-12-11",
@@ -940666,14 +941227,59 @@
    "memo": "同名の資料が出ず"
   },
   "way/657632741": {
-   "checked_at": "2026-12-12",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor",
-    "developer"
+    "owner",
+    "operator",
+    "property_manager"
    ],
    "name": "A棟 ジアスタワーレジデンス",
-   "relations": [],
-   "memo": "同名の資料が出ず"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三洋ホームズ",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanA.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanA.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "大和システム",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanA.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanA.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanA.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanA.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-134sanA.htm",
+     "note": "資料の「施工者」欄（JV）"
+    }
+   ],
+   "memo": "同名の資料が出ず",
+   "completed_year": 2007
   },
   "way/657632742": {
    "checked_at": "2026-12-12",
@@ -987167,6 +987773,3162 @@
      "note": "長谷工の実績「プライヴブルー東京」。東京都江東区（地図は豊洲4丁目10番18号）、SRC造20階、513戸、2005年3月竣工。設計"
     }
    ]
+  },
+  "way/191520554": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "NTT大通4丁目ビル",
+   "relations": [],
+   "memo": "OpenStreetMapの名前と国土地理院の空中写真（屋上に赤白の通信鉄塔）で確認。130.4mは鉄塔込みの高さとみられ、建物は7階建て。会社を書いた資料は見つからなかった（NTTグループのどの会社の所有か書いた資料なし）"
+  },
+  "way/380322312": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "AMS TOWER",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "不動産リサーチ",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/010.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/010.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "環境設計",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/010.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "南9条西4丁目3-1、地上34階、高さ105.60mで実測104.9mと一致。竣工時の名前は「AMS NEW TOWER 中島」",
+   "completed_year": 2006
+  },
+  "way/429965610": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": null,
+   "relations": [],
+   "memo": "見つからなかった。空中写真では屋上に赤白の鉄塔がある通信施設のような建物で、107mは鉄塔込みとみられる。北33条西8丁目の建物名・会社を書いた公開資料が出てこなかった"
+  },
+  "way/389191433": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "D'グラフォート東札幌ビエントタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東札幌1条地区第一種市街地再開発組合",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/012.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/012.html",
+     "note": "「大和ハウス工業が分譲しました」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/012.html",
+     "note": "「奥村西松・新日鐵JV」と略記"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/012.html",
+     "note": "「奥村西松・新日鐵JV」と略記"
+    },
+    {
+     "role": "general_contractor",
+     "company": "新日本製鐵",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/012.html",
+     "note": "「奥村西松・新日鐵JV」と略記"
+    },
+    {
+     "role": "designer",
+     "company": "山下設計",
+     "source_url": "https://skyskysky.net/building-japan/01hokkaido/01/012.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "東札幌1条3丁目、地上30階、高さ104mで実測103.6mと一致",
+   "completed_year": 2006
+  },
+  "relation/9906062": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "NTT東日本岩手支店ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "NTT東日本",
+     "source_url": "https://www.ntt-east.co.jp/iwate/information/detail/pdf/20230329_01.pdf",
+     "note": "2023年3月の発表で、支店の所在地が盛岡市中央通1-2-2、支店ビル1階に自社の交流スペースと記載。所有者の記載ではない"
+    }
+   ],
+   "memo": "中央通1丁目。空中写真で屋上に赤白の通信鉄塔があり、117.1mは鉄塔込みとみられる"
+  },
+  "relation/21811869": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ダイアシティ2000茂庭C1リッヂ アトラスタワー33",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ダイア建設",
+     "source_url": "https://skyskysky.net/building-japan/04miyagi/01/009.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyskysky.net/building-japan/04miyagi/01/009.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://skyskysky.net/building-japan/04miyagi/01/009.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://skyskysky.net/building-japan/04miyagi/01/009.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "茂庭台4丁目3-3、地上33階、最高部108.7mで実測108.8mと一致",
+   "completed_year": 1993
+  },
+  "way/300182274": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ドコモ福島ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "NTTドコモビジネスソリューションズ",
+     "source_url": "https://www.pref.fukushima.lg.jp/site/sdgs-pf/sdgs00800.html",
+     "note": "福島支店の所在地として「ドコモ福島ビル」を記載（入居の記載。所有者とは書かれていない）"
+    }
+   ],
+   "memo": "福島県の公開ページに「福島市吉倉字名倉29-1 ドコモ福島ビル」。空中写真では屋上に赤白の通信鉄塔があり、101.5mは鉄塔込みとみられる。町名と通信鉄塔で判断し、高さの資料はない。住所検索の点は約100m西で、番地の完全な一致は未確認"
+  },
+  "relation/3805450": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "パークシティ大宮セントラルタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/012.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "三鋼都市開発",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/012.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "東和不動産",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/012.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "三井物産",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/012.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/012.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "三井建設",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/012.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "上落合7、地上33階、高さ107.3mで実測106.9mと一致",
+   "completed_year": 2000
+  },
+  "way/203865329": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "アルーサ北与野 ノースピア上落合2号棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住宅・都市整備公団",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/007.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/007.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/007.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "間組",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/007.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "designer",
+     "company": "住宅・都市整備公団",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/007.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "上落合2丁目4-2、地上35階、高さ110mで実測109.5mと一致",
+   "completed_year": 1992
+  },
+  "relation/13564747": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "リビオタワー川口ミドリノ",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "川口1丁目2番地区共同ビル建設組合",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/02/008.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "新日鉄都市開発",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/02/008.html",
+     "note": "建設組合の参加組合員として記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/02/008.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "GA建築設計社",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/02/008.html",
+     "note": "設計・監理欄に記載"
+    }
+   ],
+   "memo": "川口1丁目2番8号、地上32階。街区の位置（1丁目2番）が一致。資料の高さは99.95m（建築物高さ）、実測108.4mで差8.5m（屋上の塔屋込みとみられる）。同じ1丁目のほかの高層棟（1丁目1番・5番）は位置が違う",
+   "completed_year": 2006
+  },
+  "relation/13516545": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "キャメリアタワー川口",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "川口本町4丁目地区市街地再開発組合",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/02/005.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "埼玉県住宅供給公社",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/02/005.html",
+     "note": "参加組合員として記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/02/005.html",
+     "note": "共同企業体の1社として記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西武建設",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/02/005.html",
+     "note": "共同企業体の1社として記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "埼玉建興",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/02/005.html",
+     "note": "共同企業体の1社として記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "川口土建工業",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/02/005.html",
+     "note": "共同企業体の1社として記載"
+    },
+    {
+     "role": "designer",
+     "company": "久米設計",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/02/005.html",
+     "note": "設計・監理の共同企業体として記載"
+    },
+    {
+     "role": "designer",
+     "company": "アイテック計画",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/02/005.html",
+     "note": "設計・監理の共同企業体として記載"
+    }
+   ],
+   "memo": "本町4丁目5番26号、地上30階、最高部106.967mで実測104.5mと差2.5m。1階の西友は店舗",
+   "completed_year": 2004
+  },
+  "way/770752130": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "シティタワー上尾駅前",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "上尾中山道東側地区市街地再開発組合",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/syutoken/ageo-99ageo.htm",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/syutoken/ageo-99ageo.htm",
+     "note": "売主として記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/syutoken/ageo-99ageo.htm",
+     "note": "施工者欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "アイテック計画",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/syutoken/ageo-99ageo.htm",
+     "note": "設計者欄に記載"
+    }
+   ],
+   "memo": "宮本町3-2、地上28階。再開発全体の名前がA-GEO・TOWN（エージオタウン）。最高部99.84mで実測104.1mと差4.3m。空中写真で駅のデッキにつながる高層棟を確認",
+   "completed_year": 2012
+  },
+  "way/733875155": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "パークシティ柏の葉キャンパス 一番街 A棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://skyskysky.net/building-japan/12chiba/04/003.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://skyskysky.net/building-japan/12chiba/04/003.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "三井住友建設",
+     "source_url": "https://skyskysky.net/building-japan/12chiba/04/003.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "若柴173-8、地上35階、資料の計測高さ116.9mが実測と一致",
+   "completed_year": 2008
+  },
+  "way/733875154": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "パークシティ柏の葉キャンパス 一番街 E棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://skyskysky.net/building-japan/12chiba/04/005.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://skyskysky.net/building-japan/12chiba/04/005.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "三井住友建設",
+     "source_url": "https://skyskysky.net/building-japan/12chiba/04/005.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "若柴173-8、地上32階、資料の計測高さ109.9mが実測と一致",
+   "completed_year": 2009
+  },
+  "way/733875153": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "パークシティ柏の葉キャンパス 一番街 C棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://skyskysky.net/building-japan/12chiba/04/004.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://skyskysky.net/building-japan/12chiba/04/004.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "三井住友建設",
+     "source_url": "https://skyskysky.net/building-japan/12chiba/04/004.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "若柴173-8、地上34階、資料の計測高さ115.6mが実測と一致",
+   "completed_year": 2008
+  },
+  "way/183011292": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "The Kashiwa Tower",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "柏駅東口A街区第二地区市街地再開発組合",
+     "source_url": "https://skyskysky.net/building-japan/12chiba/04/006.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://skyskysky.net/building-japan/12chiba/04/006.html",
+     "note": "売主として記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "五洋建設",
+     "source_url": "https://skyskysky.net/building-japan/12chiba/04/006.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "日建ハウジングシステム",
+     "source_url": "https://skyskysky.net/building-japan/12chiba/04/006.html",
+     "note": "設計・監理欄に記載"
+    }
+   ],
+   "memo": "柏2丁目10-2、地上29階、資料の計測高さ106.1mが実測と一致",
+   "completed_year": 2010
+  },
+  "way/72879090": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "M.M.TOWERS the East",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://bb-building.net/city/info/3052.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "前田建設工業",
+     "source_url": "https://bb-building.net/city/info/3052.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://bb-building.net/city/info/3052.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/city/info/3052.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所設計",
+     "source_url": "https://bb-building.net/city/info/3052.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "みなとみらい4丁目、地上30階。横浜市の資料で高さ約100m、実測との差は8m前後（屋上の塔屋込みとみられる）。名前と位置はOpenStreetMapでも一致",
+   "completed_year": 2003
+  },
+  "way/187652316": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "横浜東口ウィスポートビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日産自動車",
+     "source_url": "https://bb-building.net/city/info/3075.html",
+     "note": "建築主欄に記載（1991年竣工時）。2014年に所有者変更とあるので今の所有者ではない"
+    },
+    {
+     "role": "developer",
+     "company": "日産自動車厚生年金基金",
+     "source_url": "https://bb-building.net/city/info/3075.html",
+     "note": "建築主欄に記載（1991年竣工時）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/city/info/3075.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://bb-building.net/city/info/3075.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://bb-building.net/city/info/3075.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "日産建設",
+     "source_url": "https://bb-building.net/city/info/3075.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "日本国土開発",
+     "source_url": "https://bb-building.net/city/info/3075.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/city/info/3075.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "高島2-6-32、地上22階、高さ103mで実測103.7mと一致。円い屋上も空中写真と合う。旧・日産横浜ビル。今の所有者は不明（2014年に所有者が変わって改名）",
+   "completed_year": 1991
+  },
+  "way/930678644": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "M.M.TOWERS the West",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://bb-building.net/city/info/3051.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "前田建設工業",
+     "source_url": "https://bb-building.net/city/info/3051.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://bb-building.net/city/info/3051.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/city/info/3051.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所設計",
+     "source_url": "https://bb-building.net/city/info/3051.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "みなとみらい4丁目、地上30階。横浜市の資料で高さ約100m、実測との差は8m前後（屋上の塔屋込みとみられる）。名前と位置はOpenStreetMapでも一致",
+   "completed_year": 2003
+  },
+  "relation/2828562": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "M.M.MID SQUARE THE TOWER RESIDENCE",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ランド",
+     "source_url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/mm21/mmkaihatsu/index39-49.html",
+     "note": "横浜市の街区開発状況に事業主体として記載"
+    },
+    {
+     "role": "developer",
+     "company": "オリックス不動産",
+     "source_url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/mm21/mmkaihatsu/index39-49.html",
+     "note": "横浜市の街区開発状況に事業主体として記載"
+    },
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/mm21/mmkaihatsu/index39-49.html",
+     "note": "横浜市の街区開発状況に事業主体として記載"
+    },
+    {
+     "role": "developer",
+     "company": "三井物産",
+     "source_url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/mm21/mmkaihatsu/index39-49.html",
+     "note": "横浜市の街区開発状況に事業主体として記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://bb-building.net/city/info/3061.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "東急設計コンサルタント",
+     "source_url": "https://bb-building.net/city/info/3061.html",
+     "note": "設計欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "三井住友建設",
+     "source_url": "https://bb-building.net/city/info/3061.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "みなとみらい4-7（41街区）、地上31階、高さ約100m、実測106.4m（差は塔屋込みとみられる）。名前と位置が一致",
+   "completed_year": 2007
+  },
+  "way/72879755": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "M.M.TOWERS FORESIS R棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://bb-building.net/city/info/3046.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "東京急行電鉄",
+     "source_url": "https://bb-building.net/city/info/3046.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "三菱倉庫",
+     "source_url": "https://bb-building.net/city/info/3046.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/city/info/3046.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所設計",
+     "source_url": "https://bb-building.net/city/info/3046.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "みなとみらい4丁目、地上30階。横浜市の資料で高さ約100m、実測との差は8m前後（屋上の塔屋込みとみられる）。名前と位置はOpenStreetMapでも一致",
+   "completed_year": 2007
+  },
+  "way/908453242": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "神奈川大学みなとみらいキャンパス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "神奈川大学",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/202062.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/202062.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所設計",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/202062.html",
+     "note": "設計欄に記載"
+    },
+    {
+     "role": "operator",
+     "company": "神奈川大学",
+     "source_url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/mm21/mmkaihatsu/index39-49.html",
+     "note": "横浜市の街区開発状況に事業主体として記載、2021年4月開校"
+    }
+   ],
+   "memo": "みなとみらい4丁目5-3、地上21階、高さ99.90mで実測100.3mと一致",
+   "completed_year": 2020
+  },
+  "way/386461822": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ロイヤルタワー横濱鶴見",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "都市再生機構",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/021.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "ナイス",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/021.html",
+     "note": "「ナイスが分譲しました」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/021.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/021.html",
+     "note": "基本設計・実施設計に記載"
+    },
+    {
+     "role": "designer",
+     "company": "都市再生機構",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/021.html",
+     "note": "設計欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "石本建築事務所",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/021.html",
+     "note": "基本設計に記載"
+    },
+    {
+     "role": "designer",
+     "company": "森村設計",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/021.html",
+     "note": "基本設計に記載"
+    }
+   ],
+   "memo": "鶴見中央1丁目31-2、地上31階、高さ117.96mで実測118.4mと一致。再開発街区の名前はシークレイン",
+   "completed_year": 2010
+  },
+  "way/123277083": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "NTTドコモ川崎ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "NTTドコモ",
+     "source_url": "https://bb-building.net/city/info/0583.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kawasaki/birukawasaki3.htm",
+     "note": "施工者欄に共同施工として記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kawasaki/birukawasaki3.htm",
+     "note": "施工者欄に共同施工として記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kawasaki/birukawasaki3.htm",
+     "note": "施工者欄に共同施工として記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kawasaki/birukawasaki3.htm",
+     "note": "施工者欄に共同施工として記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "ハザマ",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kawasaki/birukawasaki3.htm",
+     "note": "施工者欄に共同施工として記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "小田急建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kawasaki/birukawasaki3.htm",
+     "note": "施工者欄に共同施工として記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "第一建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kawasaki/birukawasaki3.htm",
+     "note": "施工者欄に共同施工として記載"
+    },
+    {
+     "role": "designer",
+     "company": "NTTファシリティーズ",
+     "source_url": "https://bb-building.net/city/info/0583.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "日進町59-16、地上19階。屋上に3本の塔。別の資料では最高部130mで、実測109.8mと差があるが、名前と位置が一致",
+   "completed_year": 2002
+  },
+  "way/1148273064": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "石名坂環境事業所の煙突",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "藤沢市",
+     "source_url": "https://www.city.fujisawa.kanagawa.jp/documents/682/ishinaza_panhu_a.pdf",
+     "note": "市の施設パンフレットに煙突120mと記載。市が建設した清掃センター（所有者という言葉での記載はない）"
+    }
+   ],
+   "memo": "建物でない：藤沢市のごみ焼却施設の煙突。市のパンフレットの煙突（三筒集合式）120mと実測118.8mが一致",
+   "completed_year": 1983
+  },
+  "way/389153681": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "NHK静岡放送局 宮竹ラジオ放送所",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "日本放送協会",
+     "source_url": "https://ja.wikipedia.org/wiki/NHK%E9%9D%99%E5%B2%A1%E6%94%BE%E9%80%81%E5%B1%80",
+     "note": "「1959年4月1日 ラジオ送信所を静岡市高松（現・駿河区宮竹二丁目）に移転」「送信所：宮竹ラジオ放送所」"
+    }
+   ],
+   "memo": "建物でない：137.4mはラジオの送信アンテナの高さとみられ、下の建物は小さい。空中写真で空き地の中の局舎と細い鉄塔を確認。宮竹二丁目の町名が一致",
+   "completed_year": 1959
+  },
+  "way/179051973": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "ドコモ静岡ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "NTTドコモ東海",
+     "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/016.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "owner",
+     "company": "NTTドコモ",
+     "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/016.html",
+     "note": "「2008年7月1日付でNTTドコモに併合され解散したため、現在はNTTドコモの所有」（ページの日付はなし、2026年12月に確認）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/016.html",
+     "note": "「大成・熊谷・住友・第一・木内建設共同企業体」と略記"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/016.html",
+     "note": "「大成・熊谷・住友・第一・木内建設共同企業体」と略記"
+    },
+    {
+     "role": "general_contractor",
+     "company": "住友建設",
+     "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/016.html",
+     "note": "「大成・熊谷・住友・第一・木内建設共同企業体」と略記"
+    },
+    {
+     "role": "general_contractor",
+     "company": "木内建設",
+     "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/016.html",
+     "note": "「大成・熊谷・住友・第一・木内建設共同企業体」と略記"
+    },
+    {
+     "role": "designer",
+     "company": "NTTファシリティーズ",
+     "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/016.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "東静岡1丁目3-43、地上18階。建物82.7m、アンテナ込みで160m。実測170.5mとは差10mあるが、名前と位置が一致",
+   "completed_year": 2003
+  },
+  "way/389340949": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "マークス・ザ・タワー東静岡",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "静岡鉄道",
+     "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/006.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "静鉄不動産",
+     "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/006.html",
+     "note": "分譲会社として記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/006.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/building-japan/22shizuoka/01/006.html",
+     "note": "設計・監理欄に記載"
+    }
+   ],
+   "memo": "曲金6丁目8番5号、地上28階、高さ108.3mで実測105.3mと差3m。番地の位置も一致",
+   "completed_year": 2009
+  },
+  "way/1280743998": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "designer"
+   ],
+   "name": "新名古屋火力発電所 8号系列煙突",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "中部電力",
+     "source_url": "https://www.mhi.com/jp/business/products-services/energy-environment/air-pollution-control/chimney/case09",
+     "note": "客先として記載。環境アセスメントの事業者も中部電力"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三菱重工業",
+     "source_url": "https://www.mhi.com/jp/business/products-services/energy-environment/air-pollution-control/chimney/case09",
+     "note": "自社の実績「8号系列煙突新設工事」、2007年7月20日完成"
+    },
+    {
+     "role": "operator",
+     "company": "JERA",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%90%8D%E5%8F%A4%E5%B1%8B%E7%81%AB%E5%8A%9B%E7%99%BA%E9%9B%BB%E6%89%80",
+     "note": "「JERAの天然ガス火力発電所」。中部電力からJERAに承継（2019年4月時点の記載）"
+    }
+   ],
+   "memo": "建物でない：発電所の煙突。資料の高さ150mと実測150.7mが一致。空中写真で2本の筒が並ぶ形（二筒連立型）を確認し、四つ葉形の7号系列と見分けた",
+   "completed_year": 2007
+  },
+  "way/1280428737": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "designer"
+   ],
+   "name": "新名古屋火力発電所 7号系列煙突",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "中部電力",
+     "source_url": "https://www.mhi.com/jp/business/products-services/energy-environment/air-pollution-control/chimney/case09",
+     "note": "客先として記載。環境アセスメントの事業者も中部電力"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三菱重工業",
+     "source_url": "https://www.mhi.com/jp/business/products-services/energy-environment/air-pollution-control/chimney/case09",
+     "note": "7号系列用煙突を1997年に納入と記載"
+    },
+    {
+     "role": "operator",
+     "company": "JERA",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%90%8D%E5%8F%A4%E5%B1%8B%E7%81%AB%E5%8A%9B%E7%99%BA%E9%9B%BB%E6%89%80",
+     "note": "「JERAの天然ガス火力発電所」。中部電力からJERAに承継（2019年4月時点の記載）"
+    }
+   ],
+   "memo": "建物でない：発電所の煙突。空中写真で四つ葉形の筒を確認し、2筒の8号系列と見分けた。実測152.4m",
+   "completed_year": 1997
+  },
+  "way/237320112": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ナゴヤセンタータワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三交不動産",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/022.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "三重交通",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/022.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/022.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "IAO竹田設計",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/022.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "上前津2丁目5-25、地上29階、高さ103.32mで実測102.8mと一致",
+   "completed_year": 2008
+  },
+  "way/381408493": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "NTTコム名古屋熱田ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "NTTドコモビジネス",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/094/1-10-007nttcom-atsutar4.pdf",
+     "note": "2023年の名古屋市への届出で「自社ビル等（自ら所有し自ら使用している建築物）」。届出者は当時の社名エヌ・ティ・ティ・コミュニケーションズ"
+    },
+    {
+     "role": "operator",
+     "company": "NTTドコモビジネス",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/094/1-10-007nttcom-atsutar4.pdf",
+     "note": "同じ届出で電気通信事業に使用と記載（2023年、当時の社名はNTTコミュニケーションズ）"
+    }
+   ],
+   "memo": "新尾頭3丁目4番43号で、番地の位置が建物と一致。空中写真で屋上に赤白の通信鉄塔があり、100.2mは鉄塔込みとみられる（建物は7階・約28m）。2025年以降の届出では「NTTドコモビジネス名古屋熱田ビル」に改名"
+  },
+  "way/149841999": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ザ・ライオンズ ミッドキャピタルタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/010.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/010.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/010.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "六野1丁目2-21、地上47階、高さ161.85mで実測163.1mと一致",
+   "completed_year": 2009
+  },
+  "way/1341762000": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ブリリアタワー名古屋グランスイート",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "名駅2丁目開発特定目的会社",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/020.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/020.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "developer",
+     "company": "丸紅",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/020.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/020.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/020.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "形は29平方メートルの小さな付属部分で、名駅2丁目のこの棟の北東角に接している（地上29階、資料の高さ106.23m、実測100.3m、差5.9m）。すぐ北の名古屋プライムセントラルタワー（那古野2丁目）は町名が違う。両棟は同じ開発で、建築主・設計・施工は同じ",
+   "completed_year": 2009
+  },
+  "way/231316247": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "シティタワー名古屋 久屋大通公園",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/028.html",
+     "note": "建築主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/028.html",
+     "note": "施工欄に記載"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/028.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "泉1丁目12-25、地上31階。資料の高さ99.86m、実測105.5m（差5.6m、塔屋込みとみられる）。番地の位置が建物のすぐ南で、空中写真でも近くの高層棟はこれだけ",
+   "completed_year": 2012
+  },
+  "way/223784165": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "名古屋国際センタービル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "名古屋市",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/024.html",
+     "note": "建築主欄に記載（「名古屋市、第一生命保険 他」）"
+    },
+    {
+     "role": "developer",
+     "company": "第一生命保険",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/024.html",
+     "note": "建築主欄に記載（「名古屋市、第一生命保険 他」）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/024.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/024.html",
+     "note": "施工欄に記載（共同施工）"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://skyskysky.net/building-japan/23aichi/01/024.html",
+     "note": "設計欄に記載"
+    }
+   ],
+   "memo": "形は20平方メートルの小さな付属部分で、ビルの北側に接している。那古野1丁目47-1、地上26階、高さ102.0mで実測102.3mと一致",
+   "completed_year": 1984
+  },
+  "way/200266170": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "NTT栄ビル",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "NTT西日本",
+     "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/026/094/1-10-009ntt-sakaer4.pdf",
+     "note": "2023年の名古屋市への届出で、NTT栄ビル（新栄町2-10）を「自社ビル等（自ら所有し自ら使用している建築物）」と記載。棟の対応は未確認"
+    }
+   ],
+   "memo": "新栄町2-10。空中写真で屋上に赤白の通信鉄塔がある棟で、137.8mは鉄塔込みとみられる。同じ2-10に「NTT栄ビル」（NTT西日本）と「NTTコム名古屋栄ビル」（NTTコミュニケーションズ、今のNTTドコモビジネス）の2つの届出があり、鉄塔の棟がどちらかは確定できていない。両社とも自社所有と届け出ている"
+  },
+  "way/245266263": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "property_manager"
+   ],
+   "name": "グランドプリンスホテル大阪ベイ（旧ハイアット リージェンシー 大阪）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大林組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo55.htm",
+     "note": "資料の「建築主」欄（1994年の建設当時）"
+    },
+    {
+     "role": "developer",
+     "company": "三井物産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo55.htm",
+     "note": "資料の「建築主」欄（1994年の建設当時）"
+    },
+    {
+     "role": "developer",
+     "company": "日本生命保険",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo55.htm",
+     "note": "資料の「建築主」欄（1994年の建設当時）"
+    },
+    {
+     "role": "developer",
+     "company": "住友生命保険",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo55.htm",
+     "note": "資料の「建築主」欄（1994年の建設当時）"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo55.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo55.htm",
+     "note": "資料の「施工者」欄"
+    },
+    {
+     "role": "owner",
+     "company": "星野リゾート・リート投資法人",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%9B%E3%83%86%E3%83%AB%E5%A4%A7%E9%98%AA%E3%83%99%E3%82%A4",
+     "note": "2023年の改称後の記事で施設を保有と記載"
+    },
+    {
+     "role": "operator",
+     "company": "西武・プリンスホテルズワールドワイド",
+     "source_url": "https://www.travelvoice.jp/20230330-153205",
+     "note": "2023年7月から運営を受託（ハイアットからの改称）"
+    }
+   ],
+   "memo": "南港北1丁目13-11。資料の高さ112.35m・28階と実測114.9mが合う。地図（OSM）でも同じ場所がグランドプリンスホテル大阪ベイ。",
+   "completed_year": 1994
+  },
+  "way/257458138": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "ホテル京阪 ユニバーサル・タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "綜合商事",
+     "source_url": "https://bb-building.net/tatemono/100/usj.html",
+     "note": "資料の「建築主」欄（建設当時はホテル日航ベイサイド大阪）"
+    },
+    {
+     "role": "designer",
+     "company": "村井敬合同設計",
+     "source_url": "https://bb-building.net/tatemono/100/usj.html",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/tatemono/100/usj.html",
+     "note": "資料の「施工者」欄（JV。ハザマは現・安藤ハザマ）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/tatemono/100/usj.html",
+     "note": "資料の「施工者」欄（JV。ハザマは現・安藤ハザマ）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/tatemono/100/usj.html",
+     "note": "資料の「施工者」欄（JV。ハザマは現・安藤ハザマ）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "ハザマ",
+     "source_url": "https://bb-building.net/tatemono/100/usj.html",
+     "note": "資料の「施工者」欄（JV。ハザマは現・安藤ハザマ）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大鉄工業",
+     "source_url": "https://bb-building.net/tatemono/100/usj.html",
+     "note": "資料の「施工者」欄（JV。ハザマは現・安藤ハザマ）"
+    }
+   ],
+   "memo": "島屋6丁目2-45。資料の高さ135.75m（137.75m・138mの資料もあり）・33階と実測135.9mが合う。この形は122㎡でタワーの足元にある一部分とみられ、地図のホテル本体の形（約46m先）と重複の可能性あり。",
+   "completed_year": 2002
+  },
+  "way/245269145": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "ドコモ大阪南港ビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "NTTファシリティーズ",
+     "source_url": "https://bb-building.net/tatemono/osaka/441.html",
+     "note": "検索結果本文「設計者：NTTファシリティーズ」"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/tatemono/osaka/441.html",
+     "note": "施工は共同企業体と記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://bb-building.net/tatemono/osaka/441.html",
+     "note": "施工は共同企業体と記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/tatemono/osaka/441.html",
+     "note": "施工は共同企業体と記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://bb-building.net/tatemono/osaka/441.html",
+     "note": "施工は共同企業体と記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "共立建設",
+     "source_url": "https://bb-building.net/tatemono/osaka/441.html",
+     "note": "施工は共同企業体と記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "ナカノフドー建設",
+     "source_url": "https://bb-building.net/tatemono/osaka/441.html",
+     "note": "施工は共同企業体と記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "新井組",
+     "source_url": "https://bb-building.net/tatemono/osaka/441.html",
+     "note": "施工は共同企業体と記載"
+    }
+   ],
+   "memo": "南港北1丁目9-9、12階。建物本体は約55m、屋上の通信鉄塔の頂部は約198〜200mという資料。実測160.3mは鉄塔の途中を測ったとみられ、高さは一致しないが、地図のNTTドコモ・通信塔の位置と、面積の大きい建物に鉄塔がある点で特定。",
+   "completed_year": 2004
+  },
+  "way/387939398": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "高見フローラルタウン7番街 16号棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住宅・都市整備公団",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo56.htm",
+     "note": "資料の「建築主」欄（現・都市再生機構の前身）"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo56.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo56.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "高見1丁目。資料の高さ102m・31階と実測102.6mが合う。地図でも16号棟。",
+   "completed_year": 1992
+  },
+  "way/273208602": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "ブランズタワー南堀江",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://bb-building.net/tatemono/100/branzminamihorie.html",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠都市開発",
+     "source_url": "https://bb-building.net/tatemono/100/branzminamihorie.html",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "東急設計コンサルタント",
+     "source_url": "https://bb-building.net/tatemono/100/branzminamihorie.html",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井住友建設",
+     "source_url": "https://bb-building.net/tatemono/100/branzminamihorie.html",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "南堀江1丁目。資料の高さ121.7m・35階と実測122mが合う。",
+   "completed_year": 2014
+  },
+  "way/290551289": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "エルザグレース堀江タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大京",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oominamihorie-kanden.htm",
+     "note": "資料の「建築主」欄（大京60%・関電不動産40%）"
+    },
+    {
+     "role": "developer",
+     "company": "関電不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oominamihorie-kanden.htm",
+     "note": "資料の「建築主」欄（大京60%・関電不動産40%）"
+    },
+    {
+     "role": "designer",
+     "company": "日建ハウジングシステム",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oominamihorie-kanden.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oominamihorie-kanden.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oominamihorie-kanden.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "南堀江1丁目26-15。資料の高さ136.2m・38階、実測138.8m。道頓堀川に面した位置も合う。",
+   "completed_year": 2007
+  },
+  "way/292354036": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "サンクタスタワー心斎橋ミラノ・グランデ",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "オリックス・リアルエステート",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-105sanctus.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-105sanctus.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-105sanctus.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "新町1丁目77-2（地番）。資料の高さ105.05m・33階と実測105.3mが合う。ライオンズマンション大阪スカイタワーの東北東すぐという説明も地図と合う。",
+   "completed_year": 2006
+  },
+  "way/293393484": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "シティタワー堀江",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-100kitahorie.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "東洋プロパティ",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-100kitahorie.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "前田建設工業",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-100kitahorie.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-100kitahorie.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "北堀江1丁目23-25。資料の最高部100.00m・32階に対し実測111.1mで差が11mある。北堀江1丁目で高さ100m以上の建物は一覧でこれだけ（屋上の塔屋2階分を含まない数字の可能性）。確度はやや低め。",
+   "completed_year": 2005
+  },
+  "way/404847564": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "property_manager",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "NTTコミュニケーションズ 今宮ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "NTTコミュニケーションズ",
+     "source_url": "https://telecom.blog.jp/archives/16733291.html",
+     "note": "ビル名と一覧に「NTTコミュニケーションズ 今宮ビル」（2011年7月訪問時点。会社は現在NTTドコモビジネスに改称）"
+    }
+   ],
+   "memo": "花園北2丁目。航空写真と地理院地図で同じ位置に紅白の無線塔（電波塔の記号）があり、資料も「花園北2丁目・鉄塔あり」とする。高さの資料はなく、121.8mは鉄塔の頂部とみられる。"
+  },
+  "way/135624699": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "大阪駅前第3ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大阪市",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo17.htm",
+     "note": "資料の「建築主」欄（大阪市都市開発局）"
+    },
+    {
+     "role": "designer",
+     "company": "大阪市都市開発局",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo17.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "designer",
+     "company": "大建設計",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo17.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo17.htm",
+     "note": "竹中工務店・鴻池組JVと記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo17.htm",
+     "note": "竹中工務店・鴻池組JVと記載"
+    }
+   ],
+   "memo": "梅田1丁目1-3。資料の高さ142m・34階、実測144.9m。位置も一致。",
+   "completed_year": 1979
+  },
+  "way/162185736": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "大阪モード学園",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "レールシティ西開発",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo57.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "鹿島建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo57.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo57.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo57.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "長谷川コーポレーション",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo57.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo57.htm",
+     "note": "資料の「施工者」欄（JV）"
+    }
+   ],
+   "memo": "梅田3丁目3-2。資料の高さ100.3m・21階と実測100.3mが合う。HAL大阪も入る校舎。",
+   "completed_year": 1999
+  },
+  "way/233086723": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "淀屋橋アップルタワーレジデンス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "アパ",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/ooapa40F.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "アパ大阪高麗橋特定目的会社",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/ooapa40F.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "日企設計",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/ooapa40F.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/ooapa40F.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "高麗橋3丁目14。資料の高さ152.5m・46階と実測152.1mが合う。",
+   "completed_year": 2007
+  },
+  "way/236984227": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "リーガルタワー大阪・淡路町",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "創生",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-100-32awazi.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "日企設計",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-100-32awazi.htm",
+     "note": "設計は日企設計、構造設計は大成建設と記載"
+    },
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-100-32awazi.htm",
+     "note": "設計は日企設計、構造設計は大成建設と記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-100-32awazi.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "淡路町3丁目。資料の高さ113.32m・32階と実測114.9mが合う。",
+   "completed_year": 2008
+  },
+  "way/238182499": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "アーバンライフ御堂筋本町タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "アーバンライフ",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/ooaban30F.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/ooaban30F.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/ooaban30F.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "南本町3丁目1-11。資料の高さ106.25m・33階と実測106mが合う。",
+   "completed_year": 2007
+  },
+  "way/611406806": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "パークタワー梅田",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://bb-building.net/tatemono/100/parktowerumeda.html",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "熊谷組",
+     "source_url": "https://bb-building.net/tatemono/100/parktowerumeda.html",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://bb-building.net/tatemono/100/parktowerumeda.html",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "扇町2丁目、北野病院の西隣（地図でも病院の西隣）。資料の最高部115.275m・31階と実測116.3mが合う（107.455mとする資料は塔屋を含まない高さとみられる）。",
+   "completed_year": 2013
+  },
+  "way/161623588": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "operator",
+    "property_manager",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "大阪合同庁舎第4号館",
+   "relations": [],
+   "memo": "大手前4丁目1-76。17階・地下3階。高さの資料は見つからず、地図の建物名・階数・番地で特定。国の庁舎。",
+   "completed_year": 1993
+  },
+  "way/236254272": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager",
+    "designer"
+   ],
+   "name": "D'グランセ上町台ハイレジデンス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://bb-building.net/tatemono/osaka/492.html",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://bb-building.net/tatemono/osaka/492.html",
+     "note": "資料の「施工」欄"
+    }
+   ],
+   "memo": "内久宝寺町2丁目9-1。28階建てで実測100.1mに見合い、町内のもう1棟（グランドメゾン上町台 ザ・タワー、130.69m）とは高さが30m違う。高さそのものの資料はなし。地図の階数は30。",
+   "completed_year": 2009
+  },
+  "relation/15376834": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "セントプレイスシティ セントプレイスタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東レ建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-133miyakojima.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "名鉄不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-133miyakojima.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "三洋ホームズ",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-133miyakojima.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "阪急不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-133miyakojima.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-133miyakojima.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-133miyakojima.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo-133miyakojima.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "善源寺町2丁目21-1。資料の高さ133.53m・38階、実測135.7m。",
+   "completed_year": 2012
+  },
+  "relation/4254203": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "ザ・コムズシティ・ツインタワーズ C棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ゼネラル",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oocomuzu-c.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "菅原賢二設計スタジオ",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oocomuzu-c.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oocomuzu-c.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "中央2丁目。南側の低いほうの棟で31階。資料100.55mに対し実測110.6mと10m高いが、隣のD棟も同じように約14m高く出ており、南北の並びが資料の説明と合う。",
+   "completed_year": 2003
+  },
+  "relation/17055841": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "ザ・コムズシティ・ツインタワーズ D棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ゼネラル",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oocomuzu-d.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "菅原賢二設計スタジオ",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oocomuzu-d.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oocomuzu-d.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "中央2丁目。北側の高いほうの棟で35階（地図の階数も35）。資料114.75mに対し実測128.8mと差が14mあるが、位置と階数で特定。",
+   "completed_year": 2003
+  },
+  "way/388611241": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "ガデンツァ・ザ・タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日商岩井不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo49.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "不二建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo49.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "IAO竹田設計",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo49.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "間組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo49.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "不二建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/oosaka/oo49.htm",
+     "note": "資料の「施工者」欄（JV）"
+    }
+   ],
+   "memo": "鶴見3丁目12-10、今福鶴見駅の東。資料105.30m・31階に対し実測113.2mで差が8mあるが、町内で100m超の棟はほかにない。",
+   "completed_year": 1992
+  },
+  "way/294198566": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "プレミスト千早タワー ツインマークス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/01/006.html",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "第一交通産業",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/01/006.html",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "日建ハウジングシステム",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/01/006.html",
+     "note": "設計監理共同企業体"
+    },
+    {
+     "role": "designer",
+     "company": "アール・アイ・エー",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/01/006.html",
+     "note": "設計監理共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/01/006.html",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "千早4丁目21-55。資料の高さ111.4m・31階と実測約110.5mが合う。同じ高さの2棟（エアタワー・ブライトタワー）が並んでおり、この棟がどちらかは資料から決められないため棟名は付けていない。",
+   "completed_year": 2011
+  },
+  "way/294198570": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "プレミスト千早タワー ツインマークス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/01/006.html",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "第一交通産業",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/01/006.html",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "日建ハウジングシステム",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/01/006.html",
+     "note": "設計監理共同企業体"
+    },
+    {
+     "role": "designer",
+     "company": "アール・アイ・エー",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/01/006.html",
+     "note": "設計監理共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/01/006.html",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "千早4丁目21-55。資料の高さ111.4m・31階と実測約110.4mが合う。同じ高さの2棟（エアタワー・ブライトタワー）が並んでおり、この棟がどちらかは資料から決められないため棟名は付けていない。",
+   "completed_year": 2011
+  },
+  "way/703311958": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "リベーラガーデン マリナタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "リクルートコスモス",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/01/004.html",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "博多港開発",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/01/004.html",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/01/004.html",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/01/004.html",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "愛宕浜2丁目3-9。資料の高さ115.3m・33階と実測115.1mが合う。",
+   "completed_year": 2007
+  },
+  "way/207839939": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "property_manager",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "NTTコミュニケーションズ福岡天神ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "NTTコミュニケーションズ",
+     "source_url": "https://www.nishinippon.co.jp/item/1361830/",
+     "note": "新聞記事の建物名「NTTコミュニケーションズ福岡天神ビル」（2025年6月10日の報道時点）"
+    }
+   ],
+   "memo": "天神2丁目5番（岩田屋本館の西隣）。地理院地図と航空写真で同じ位置に電波塔がある。鉄塔の高さは約115mとする資料があり、実測101.3mとは差があるが、付近でほかに100m級のものはない。鉄塔は2025年5〜6月の報道で撤去工事中のため、いまは100mを超えていない可能性が高い。"
+  },
+  "way/694983043": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "property_manager",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "大阪広域環境施設組合 平野工場（ごみ焼却工場）",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "大阪広域環境施設組合",
+     "source_url": "https://www.osaka-env-paa.jp/kojo/hirano/",
+     "note": "組合の公式サイトの工場ページ（建設当時は大阪市の工場）"
+    }
+   ],
+   "memo": "瓜破南1丁目3-14。平成15年3月竣工、450t×2基。約12,000㎡の工場建屋で、121.6mは建屋に近接する煙突の高さとみられる（煙突の高さの資料は見つからず）。炉は「NKK式」とあるが、建屋の施工会社は確認できない。",
+   "completed_year": 2003
+  },
+  "way/1416640488": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "プレミスト千早タワー ツインマークス（センターレジデンス・駐車場棟）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大和ハウス工業",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/fukuoka/fukuoka-111tihaya.htm",
+     "note": "資料の「建築主」欄（大和ハウス工業75%・第一交通産業25%）"
+    },
+    {
+     "role": "developer",
+     "company": "第一交通産業",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/fukuoka/fukuoka-111tihaya.htm",
+     "note": "資料の「建築主」欄（大和ハウス工業75%・第一交通産業25%）"
+    },
+    {
+     "role": "designer",
+     "company": "日建ハウジングシステム",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/fukuoka/fukuoka-111tihaya.htm",
+     "note": "設計監理共同企業体"
+    },
+    {
+     "role": "designer",
+     "company": "アール・アイ・エー",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/fukuoka/fukuoka-111tihaya.htm",
+     "note": "設計監理共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_1510.html",
+     "note": "大林組の実績ページ「プレミスト千早タワー ツインマークス」"
+    }
+   ],
+   "memo": "千早4丁目21-55。航空写真ではツインの2棟の間にある8階ほどの低い棟で、資料のセンターレジデンス（約30m）・駐車場棟（8階）の位置。実測110mは隣のタワーの高さを拾った誤りとみられ、実際は100mを超えない。",
+   "completed_year": 2011
+  },
+  "way/326929930": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "NO.71 オリエントトラストタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "CYインベスト",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/02/004.html",
+     "note": "資料の「建築主」欄（オリエントキャピタルグループ。2009年の建設当時）"
+    },
+    {
+     "role": "designer",
+     "company": "山本建設工房",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/02/004.html",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://skyskysky.net/building-japan/40fukuoka/02/004.html",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "小倉北区馬借2丁目6-11。資料の高さ103m（102.7m）・33階と実測102.5mが合う。",
+   "completed_year": 2009
+  },
+  "way/289127827": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "小倉D.C.タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "西小倉駅前第一地区市街地開発管理組合",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_1469.html",
+     "note": "大林組の実績ページの「発注者」（名称は資料のまま）"
+    },
+    {
+     "role": "designer",
+     "company": "梓設計",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_1469.html",
+     "note": "基本設計は梓設計と大林組、実施設計は大林組と記載"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_1469.html",
+     "note": "基本設計は梓設計と大林組、実施設計は大林組と記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.obayashi.co.jp/works/detail/work_1469.html",
+     "note": "大林組の施工実績ページに掲載"
+    }
+   ],
+   "memo": "小倉北区室町2丁目。資料の高さ145.7m・41階と実測145.8mが合う。",
+   "completed_year": 2011
+  },
+  "way/1271679568": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "property_manager"
+   ],
+   "name": "リーガロイヤルホテル小倉",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "小倉興産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/fukuoka/kitakyu-132ro.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/fukuoka/kitakyu-132ro.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/fukuoka/kitakyu-132ro.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "奥村組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/fukuoka/kitakyu-132ro.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/fukuoka/kitakyu-132ro.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/fukuoka/kitakyu-132ro.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "owner",
+     "company": "ユナイテッド・アーバン投資法人",
+     "source_url": "https://nfm.nikkeibp.co.jp/atcl/fc/news/15/011203564/",
+     "note": "2018年1月12日の記事で取得を発表（信託受益権）。その後の異動は未確認"
+    },
+    {
+     "role": "operator",
+     "company": "リーガロイヤルホテル小倉",
+     "source_url": "https://job.mynavi.jp/27/pc/search/corp241842/outline.html",
+     "note": "2025年10月時点の会社概要に、このホテルを運営する会社として掲載"
+    }
+   ],
+   "memo": "小倉北区浅野2丁目14-2。資料の高さ132m・30階と実測131.6mが合う。",
+   "completed_year": 1993
+  },
+  "way/654382093": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "パークタワー南千里丘",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-143senrioka.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-143senrioka.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-143senrioka.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "摂津市南千里丘。資料の高さ118.3m・35階、実測122.6m（差4.3m）。地図の建物名も一致。",
+   "completed_year": 2014
+  },
+  "way/346549825": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "希来里（きらり）若江岩田",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "若江岩田駅前地区市街地再開発組合",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/k12.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "久米設計",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/k12.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/k12.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/k12.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "モリタ",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/k12.htm",
+     "note": "資料の「施工者」欄（JV）"
+    }
+   ],
+   "memo": "東大阪市岩田町4丁目。資料の高さ103.55m・29階、実測101.1m。若江岩田駅前の再開発ビル。",
+   "completed_year": 2001
+  },
+  "relation/18571669": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager",
+    "general_contractor"
+   ],
+   "name": "Tio舞子（ティオ舞子）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "神戸市",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko27.htm",
+     "note": "資料の「建築主」欄（舞子駅前地区の市街地再開発事業）"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko27.htm",
+     "note": "資料の「設計者」欄（神戸市都市計画局再開発部との連名）"
+    }
+   ],
+   "memo": "垂水区東舞子町10-1、26階。資料の高さ101.12mに対し実測は108.3mで6〜7m高いが、地図の階数（26）と番地が一致。way/1352334106と同じ建物の重複。舞子駅前郵便局は中の店子。",
+   "completed_year": 2001
+  },
+  "way/1352334106": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager",
+    "general_contractor"
+   ],
+   "name": "Tio舞子（ティオ舞子）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "神戸市",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko27.htm",
+     "note": "資料の「建築主」欄（舞子駅前地区の市街地再開発事業）"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko27.htm",
+     "note": "資料の「設計者」欄（神戸市都市計画局再開発部との連名）"
+    }
+   ],
+   "memo": "垂水区東舞子町10-1、26階。資料の高さ101.12mに対し実測は107.4mで6〜7m高いが、地図の階数（26）と番地が一致。relation/18571669と同じ建物の重複。舞子駅前郵便局は中の店子。",
+   "completed_year": 2001
+  },
+  "relation/13016937": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "ラ・フォルテ西神中央2番館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "神戸市住宅供給公社",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/037.html",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/037.html",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "designer",
+     "company": "戸田建設",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/037.html",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "designer",
+     "company": "三井建設",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/037.html",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "designer",
+     "company": "前田建設工業",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/037.html",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/037.html",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/037.html",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/037.html",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/037.html",
+     "note": "資料の「施工者」欄（JV）"
+    }
+   ],
+   "memo": "西区竹の台6丁目6-2。資料の高さ108m・34階、実測103.1m（差4.9m）。",
+   "completed_year": 1994
+  },
+  "way/354717738": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "須磨コーストタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "伊藤忠都市開発",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko-115suma.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "MID都市開発",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko-115suma.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "オリックス不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko-115suma.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "浅井謙建築研究所",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko-115suma.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko-115suma.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "須磨区行幸町1丁目4（地番）。資料の高さ115.99m・36階と実測115.8mが合う。隣にガソリンスタンドがある点も一致。",
+   "completed_year": 2009
+  },
+  "way/685079993": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "property_manager"
+   ],
+   "name": "キャナルタウンウェスト（超高層棟）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住宅・都市整備公団",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko11.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "鹿島建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko11.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko11.htm",
+     "note": "資料の「施工者」欄（JV。「浅沼建設」は資料の表記で、淺沼組とみられる）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "日本国土開発",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko11.htm",
+     "note": "資料の「施工者」欄（JV。「浅沼建設」は資料の表記で、淺沼組とみられる）"
+    },
+    {
+     "role": "operator",
+     "company": "都市再生機構",
+     "source_url": "https://www.ur-net.go.jp/chintai/kansai/hyogo/80_3930.html",
+     "note": "UR賃貸住宅として掲載（37階建の棟を含む）"
+    }
+   ],
+   "memo": "兵庫区駅南通5丁目。資料は37階・最高部118.55m、軒高106.55m。実測109.1mは最高部より9m低いが軒高に近く、駅南通5丁目で100m超の棟はほかにない。",
+   "completed_year": 1999
+  },
+  "way/333507584": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "トア山手 ザ・神戸タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "中山手地区市街地再開発組合",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/kotoa-yamate.htm",
+     "note": "資料の「建築主」欄は中山手地区市街地再開発組合、売主が住友商事・コスモスイニシア"
+    },
+    {
+     "role": "developer",
+     "company": "住友商事",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/kotoa-yamate.htm",
+     "note": "資料の「建築主」欄は中山手地区市街地再開発組合、売主が住友商事・コスモスイニシア"
+    },
+    {
+     "role": "developer",
+     "company": "コスモスイニシア",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/kotoa-yamate.htm",
+     "note": "資料の「建築主」欄は中山手地区市街地再開発組合、売主が住友商事・コスモスイニシア"
+    },
+    {
+     "role": "designer",
+     "company": "環境再開発研究所",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/kotoa-yamate.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/kotoa-yamate.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "森組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/kotoa-yamate.htm",
+     "note": "資料の「施工者」欄（JV）"
+    }
+   ],
+   "memo": "中央区中山手通3丁目。資料の最高部123.40m・35階、実測120.8m。地図も35階のタワー棟。",
+   "completed_year": 2008
+  },
+  "way/182543315": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "property_manager"
+   ],
+   "name": "神戸関電ビルディング",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "関電産業",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/002.html",
+     "note": "資料の「建築主」欄（現・関電不動産開発の前身）"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/002.html",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "designer",
+     "company": "ニュージェック",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/002.html",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/002.html",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/002.html",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/002.html",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/002.html",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "operator",
+     "company": "関電不動産開発",
+     "source_url": "https://www.kanden-rd.co.jp/building/property/kobe_kanden/",
+     "note": "同社の賃貸ビルとして掲載。所有とは書かれていないため運営とした"
+    }
+   ],
+   "memo": "中央区加納町6丁目2-1。資料の高さは170m（18階）で実測119.2mと51m違う。資料の170mは屋上の鉄塔を含む高さとみられ、地図の建物名（関西電力・19階）と番地で特定。",
+   "completed_year": 2000
+  },
+  "way/247610782": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "property_manager",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "NTTドコモ神戸ビル",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "NTTドコモ",
+     "source_url": "https://denwakyoku.jp/DoCoMokobe.html",
+     "note": "「NTTドコモ神戸ビル」として掲載"
+    }
+   ],
+   "memo": "中央区新港町、国道2号の京橋交差点の南東角。航空写真でも屋上に鉄塔がある。高さの資料はなく、119mは鉄塔を含む高さとみられる。北隣のNTT西日本神戸中央ビル（118.15m）は海岸通の別の建物。"
+  },
+  "way/319368692": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "シティタワー神戸三宮",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "旭通4丁目地区市街地再開発組合",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/001.html",
+     "note": "資料の「建築主」欄は再開発組合、売主が住友不動産"
+    },
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/001.html",
+     "note": "資料の「建築主」欄は再開発組合、売主が住友不動産"
+    },
+    {
+     "role": "designer",
+     "company": "環境再開発研究所",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/001.html",
+     "note": "資料の「設計者」欄（JV）"
+    },
+    {
+     "role": "designer",
+     "company": "東急設計コンサルタント",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/001.html",
+     "note": "資料の「設計者」欄（JV）"
+    },
+    {
+     "role": "designer",
+     "company": "織本構造設計",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/001.html",
+     "note": "資料の「設計者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyskysky.net/building-japan/28hyogo/01/001.html",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "中央区旭通4丁目。資料の高さ190m・54階に対し実測178.3m。35㎡の小さな形はタワーの南東側の張り出し部分とみられ、本体（way/249541037）と重複。",
+   "completed_year": 2013
+  },
+  "way/182701647": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "ワールド本社ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ワールド",
+     "source_url": "https://bb-building.net/city/info/3374.html",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://bb-building.net/city/info/3374.html",
+     "note": "資料の「設計」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://bb-building.net/city/info/3374.html",
+     "note": "資料の「施工」欄"
+    }
+   ],
+   "memo": "中央区港島中町6丁目8-1。資料の高さ117.43m・26階と実測118.1mが合う。ワールドは2026年1月に売却を発表（2月末引き渡し予定、買主は非公表）したため、今の所有者は不明。",
+   "completed_year": 1984
+  },
+  "way/314788883": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "property_manager",
+    "designer"
+   ],
+   "name": "HAT神戸・脇の浜 18番館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住宅・都市整備公団",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/kohatwaki.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "間組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/kohatwaki.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "藤木工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/kohatwaki.htm",
+     "note": "資料の「施工者」欄（JV）"
+    },
+    {
+     "role": "operator",
+     "company": "都市再生機構",
+     "source_url": "https://www.ur-net.go.jp/chintai/kansai/hyogo/80_4310.html",
+     "note": "UR賃貸住宅として掲載。18号棟を超高層棟と記載"
+    }
+   ],
+   "memo": "中央区脇浜海岸通3丁目。資料の高さ108.557m・33階と実測107.3mが合う。地図でも18番館。",
+   "completed_year": 1999
+  },
+  "way/413045875": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "ワコーレKOBE灘タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "和田興産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko-104nada.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko-104nada.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko-104nada.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "灘区灘北通10丁目2、JR灘駅北口の西側。資料の最高部104.7m・32階、実測101m（差3.7m）。",
+   "completed_year": 2006
+  },
+  "way/556996679": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "HAT神戸・灘の浜 1番館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住宅・都市整備公団",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko15.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kobe/ko15.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "灘区摩耶海岸通2丁目。資料の高さ103m・31階、実測108m（差5m）。東隣の2番館（114.25m）とツインで、資料の「1番館は西側・ヘリポートが四角い」と航空写真が合う。",
+   "completed_year": 1999
+  },
+  "way/158680709": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "セントラルガーデンタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友商事",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/k11.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/k11.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/k11.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "西宮市六湛寺町2-2。資料の高さ106m・30階と実測106.5mが合う。隣の海清寺の位置も一致。",
+   "completed_year": 1998
+  },
+  "way/367240682": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "ジオタワー宝塚 EAST",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "阪急不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-110takaraduka.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "オリックス不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-110takaraduka.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-110takaraduka.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-110takaraduka.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "宝塚市武庫川町。東側の棟。資料の高さ111.4m・32階、実測107.9m（差3.5m）。関西学院初等部の隣という点も一致。",
+   "completed_year": 2009
+  },
+  "way/367240683": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "ジオタワー宝塚 WEST",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "阪急不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-113takaraduka.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "developer",
+     "company": "オリックス不動産",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-113takaraduka.htm",
+     "note": "資料の「建築主」欄"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-113takaraduka.htm",
+     "note": "資料の「設計者」欄"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.eonet.ne.jp/~building-pc/kinki/ki-113takaraduka.htm",
+     "note": "資料の「施工者」欄"
+    }
+   ],
+   "memo": "宝塚市武庫川町。西側の少し高い棟。資料の高さ113.4m・33階、実測110.4m（差3m）。",
+   "completed_year": 2010
+  },
+  "way/406201221": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "operator",
+    "property_manager"
+   ],
+   "name": "さきタワー・サンクタス尼崎駅前",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "オリックス不動産",
+     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_482.html",
+     "note": "西松建設の実績ページの「発注者」"
+    },
+    {
+     "role": "designer",
+     "company": "都市設計連合",
+     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_482.html",
+     "note": "同ページの設計者"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://www.nishimatsu.co.jp/ourworks/facility/housing/post_482.html",
+     "note": "西松建設の施工実績ページに掲載"
+    }
+   ],
+   "memo": "尼崎市御園町。資料の高さ102.72m・29階、実測107.3m（差4.6m）。地図の「カーム尼崎」は29階で、低層部の施設名とみられる。",
+   "completed_year": 2008
   }
  }
 }
