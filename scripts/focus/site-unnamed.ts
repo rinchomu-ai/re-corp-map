@@ -29,4 +29,6 @@ for (let x = tx(h.minLon); x <= tx(h.maxLon); x++) for (let y = ty(h.maxLat); y 
   const lat0 = (Math.atan(Math.sinh(Math.PI * (1 - (2 * (y + 0.5)) / n))) * 180) / Math.PI, px = (40075016.7 * Math.cos((lat0 * Math.PI) / 180)) / n / M.extent;
   for (let i = 0; i < M.length; i++) { const f = M.feature(i), q = f.properties, c = String(q.cid); if (q.name || H[c] || seen.has(c) || /^(?:roof|carport|garage|shed|greenhouse)$/.test(String(q.building))) continue; const r = f.loadGeometry()[0]; if (!r?.length) continue; let ar = 0, cx = 0, cy = 0; for (let j = 0; j < r.length - 1; j++) ar += r[j].x * r[j + 1].y - r[j + 1].x * r[j].y; const m2 = (Math.abs(ar) / 2) * px * px; if (m2 < +min) continue; for (const p of r) { cx += p.x; cy += p.y; } cx /= r.length; cy /= r.length; if (cx < 0 || cy < 0 || cx >= M.extent || cy >= M.extent) continue;
     const t = s.find((z) => inside(cx, cy, z.g)); if (!t) continue; seen.add(c); const e = (cnt[t.k] ??= {}); for (const w of [500, 1000, 2000]) if (m2 >= w) e[w] = (e[w] ?? 0) + 1;
-    const X = (x + cx / M.extent) / n, Y = (y + cy / M.extent) / n; res.push([c, "", 0, +(X * 360 - 180
+    const X = (x + cx / M.extent) / n, Y = (y + cy / M.extent) / n; res.push([c, "", 0, +(X * 360 - 180).toFixed(6), +((Math.atan(Math.sinh(Math.PI * (1 - 2 * Y))) * 180) / Math.PI).toFixed(6), t.p, Math.round(m2)]); }
+}
+writeFileSync(out, JSON.stringify(res)); console.log("棟", res.length, cnt); process.exit(0);
