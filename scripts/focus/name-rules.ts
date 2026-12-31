@@ -31,6 +31,12 @@ const NOTPUB = /農業協同|農協|JA|漁協|漁業|組合|商工会|社会福�
 function establisher(raw: string, lng: number, lat: number): { body: string; why: string; kind: string } | null {
   const s = N(raw); if (DROP.test(s)) return null;
   if (/(?:交番|駐在所|警察署|警察署(?:本館|別館|庁舎)|幹部交番|警察署.{1,10}(?:交番|駐在所|警察官派出所|分庁舎))$/.test(s) && !/防犯|ふれあい|自主|民間|皇宮|店/.test(s)) { const p = same(near(lng, lat), prefOf); return p ? { body: p, why: "警察の施設なので、所在地の都道府県", kind: "警察" } : null; }
+  // 国の庁舎。貸しビルに入ることの多いハローワーク・年金事務所は入れない
+  if (/^(?:[^店駅前]{0,14})(?:税務署|国税局|(?:地方|家庭|簡易|高等)裁判所|(?:地方|区)検察庁|法務局|労働基準監督署|刑務所|拘置所|少年院|少年鑑別所|海上保安(?:部|署|本部)|自衛隊[^ ]{0,10}|駐屯地|気象台|(?:河川|国道|河川国道|砂防|港湾)事務所)(?:庁舎|本館|別館|.{1,6}(?:支部|支局|出張所))?$/.test(s) && !/県|都道|府|市営|協力|税理/.test(s.replace(/都|京都/, ""))) return { body: "国", why: "国の機関の庁舎の名前", kind: "国の庁舎" };
+  if (/消防団/.test(s) && !/本部町|協議会|記念|会館/.test(s) || /分団.{0,6}(?:詰所|屯所|器具庫|機械器具置場|消防小屋)$/.test(s)) { const o = near(lng, lat); const w = s.match(/^(.{1,6}?[市町村])消防団/)?.[1], b = (w && o.filter((x) => x.d < 6).map((x) => cityOf(x.c)).find((c) => c && N(c) === w)) || same(o, cityOf); return b && prefOf(o[0].c) !== "東京都" ? { body: b, why: "消防団の施設は市町村のもの", kind: "消防団" } : null; }
+  if (/^UR都市機構/.test(s)) return { body: "UR都市機構", why: "名前がUR都市機構", kind: "UR" };
+  if (/^NHK.{0,10}(?:放送局|放送会館|放送センター|支局|送信所|放送所|中継局|会館)/.test(s)) return { body: "日本放送協会", why: "NHKの施設の名前", kind: "NHK" };
+  if (/^NTT(?:西日本|東日本)/.test(s) || /^NTT.{1,12}(?:電話交換(?:センター?|センタ|所|局)|交換局|交換所|電話局)$/.test(s)) { const pr = same(near(lng, lat), prefOf); if (!pr) return null; const east = PREFS.indexOf(pr) <= 14 || /山梨県|長野県/.test(pr); const b = east ? "NTT東日本" : "NTT西日本"; return (/^NTT[西東]日本/.test(s) && !s.startsWith(b)) ? null : { body: b, why: "NTTの電話局の名前と所在地（東日本・西日本の営業地域）", kind: "NTT" }; }
   if (!/[都道府県市区町村][立営]/.test(s) && !(PUB.test(s) && !NOTPUB.test(s) && /[市区町村]/.test(s))) return null;
   const o = near(lng, lat); if (!o.length || o[0].d > 8) return null;
   const pref = prefOf(o[0].c), cities = [...new Set(o.filter((x) => x.d < 6).slice(0, 80).map((x) => x.c))];
@@ -51,14 +57,14 @@ const NOTBANK = /機械銀行|情報銀行|血液|人材|骨髄|種子|加島|�
 const ROKIN = /^(?:北海道|東北|中央|新潟県|長野県|静岡県|北陸|東海|近畿|中国|四国|九州|沖縄県)労働金庫$/; // 今ある13の労働金庫
 const BR = "(?:.{0,16}(?:支店|本店|本部|本店営業部|出張所|営業部|支所|事業部|営業所|センター|本館|別館|ビル))?";
 /** 店の名前：まぎらわしいものは大きさ（㎡）で絞る。0 は「○○店」と付くときだけ */
-const SIZE: Record<string, [number, number]> = { コスモス: [700, 9999], ライフ: [700, 30000], イオン: [1500, 1e6], 松屋: [60, 500], 吉野家: [60, 500], ジョイフル: [150, 700], トライアル: [900, 1e5], 万代: [600, 20000], 原信: [900, 20000], ベルク: [900, 20000], カスミ: [900, 20000], バロー: [900, 1e5], ベイシア: [900, 1e5], サンキ: [500, 9999], サンディ: [400, 9999], ナフコ: [700, 1e5], 西友: [700, 1e5], ココス: [150, 900], ガスト: [150, 900], ニトリ: [900, 1e5], カインズ: [900, 1e5], ポプラ: [0, 0], コスモ: [0, 0], au: [0, 0], GU: [0, 0], ドコモ: [0, 0], タイムズ: [0, 0], ネオス: [0, 0], 郵便局: [0, 0], 日本郵便: [0, 0], ドミノ: [0, 0], 出光: [40, 900], かつや: [80, 500] };
+const SIZE: Record<string, [number, number]> = { コジマ: [900, 30000], サンエー: [900, 1e5], ユニバース: [900, 30000], アベイル: [300, 9999], バースデイ: [300, 9999], シャンブル: [300, 9999], コスモス: [700, 9999], ライフ: [700, 30000], イオン: [1500, 1e6], 松屋: [60, 500], 吉野家: [60, 500], ジョイフル: [150, 700], トライアル: [900, 1e5], 万代: [600, 20000], 原信: [900, 20000], ベルク: [900, 20000], カスミ: [900, 20000], バロー: [900, 1e5], ベイシア: [900, 1e5], サンキ: [500, 9999], サンディ: [400, 9999], ナフコ: [700, 1e5], 西友: [700, 1e5], ココス: [150, 900], ガスト: [150, 900], ニトリ: [900, 1e5], カインズ: [900, 1e5], ポプラ: [0, 0], コスモ: [0, 0], au: [0, 0], GU: [0, 0], ドコモ: [0, 0], タイムズ: [0, 0], ネオス: [0, 0], 郵便局: [0, 0], 日本郵便: [0, 0], ドミノ: [0, 0], 出光: [40, 900], かつや: [80, 500] };
 const SHOP = Object.entries({ ...BRAND_CO, ...NAME_BRAND_CO }).map(([b, c]) => [N(b), c] as const).sort((a, b) => b[0].length - a[0].length);
 function shop(raw: string, m2: number): { company: string; kind: string } | null {
   const s = N(raw); if (DROP.test(s) || /アパート|マンション|ハイツ|コーポ|荘$|寮|薬局.*薬局/.test(s)) return null;
   for (const [b, c] of SHOP) {
     if (!s.startsWith(b)) continue;
     const rest = raw.normalize("NFKC").trim().slice(0, 40).replace(/\s+/g, " "), tail = s.slice(b.length), z = SIZE[b];
-    const spaced = new RegExp("^" + b.replace(/[.*+?^${}()|[\]\\]/g, "\\/** 使っている会社（入居） */") + " ").test(rest);
+    const spaced = new RegExp("^" + b.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + " ").test(rest);
     if (tail && !/^.{1,14}(?:店|営業所|支店|センター|SS|支社)$/.test(tail) && !(spaced && tail.length <= 12)) return null;
     if (z && !tail && !(m2 >= z[0] && m2 <= z[1])) return null;
     if (z && z[1] === 0 && !/店$/.test(tail)) return null;
@@ -81,6 +87,8 @@ function legal(raw: string): { company: string; kind: string } | null {
   const front = s.startsWith(form);
   return { company: form === "株式会社" ? body : front ? form + body : body + form, kind: "会社名入り" };
 }
+const SECT: [RegExp, string][] = [[/^創価学会/, "創価学会"], [/^立正佼成会/, "立正佼成会"], [/^幸福の科学/, "幸福の科学"], [/^真如苑/, "真如苑"]];
+const sect = (n: string) => { const s = N(n), x = DROP.test(s) ? null : SECT.find(([r]) => r.test(s)); return x ? { company: x[1], kind: "宗教法人" } : null; };
 /** 使っている会社（入居） */
 function user(raw: string): { company: string; kind: string } | null {
   const s = N(raw).replace(/^(?:株式会社|\(株\))/, "").replace(/\(.*?\)/g, ""); if (DROP.test(s) || NOTBANK.test(s) || /寮|社宅|研修|グラウンド|体育館|博物館|資料館|記念館/.test(s)) return null;
@@ -100,7 +108,7 @@ const banks = new Map<string, number>(); const rows: [string, Row][] = files.fla
 for (const [, r] of rows) { const u = user(r[0]); if (u && u.kind !== "郵便局") banks.set(u.company, (banks.get(u.company) ?? 0) + 1); }
 for (const [cid, r] of rows) {
   const [name, b, lng, lat, m2] = r; if (m2 < 20 || /^(?:roof|garages?|shed|carport)$/.test(b ?? "")) continue;
-  const osm = `https://www.openstreetmap.org/${cid}`, u = user(name) ?? legal(name) ?? shop(name, m2);
+  const osm = `https://www.openstreetmap.org/${cid}`, u = user(name) ?? sect(name) ?? legal(name) ?? shop(name, m2);
   if (u) { if (/銀行|信金/.test(u.kind) && banks.get(u.company)! < 2) continue; if (u.company === "中国銀行" && (lng < 131.5 || lng > 135.6)) continue; if (m2 < 40) continue; inc(u.kind, `${name}→${u.company}`); ten[cid] = { name, lng, lat, relations: [{ role: "operator", company: u.company, source_url: osm, note: `入居（支店・店舗）：地図の建物名「${name}」から。未確認` }] }; continue; }
   const e = establisher(name, lng, lat); if (!e) continue; inc(e.kind, `${name}→${e.body}`);
   pub.push({ cid, name, body: e.body, note: `建物名「${name}」から判定（${e.why}。未確認）`, url: osm, lng, lat, by: "建物名" });
