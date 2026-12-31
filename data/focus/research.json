@@ -18639,13 +18639,33 @@
    "memo": "「日本橋加藤ビルディング 施工者」で検索。位置（日本橋二丁目14）が日本橋2-1-14と一致。2025年1〜3月の工事の看板に施工者 大成建設とあるが、工期2か月で改修とみられるため新築時の施工会社としては採用しない"
   },
   "way/145397120": {
-   "checked_at": "2026-11-09",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor"
+    "owner"
    ],
    "name": "NTTコミュニケーションズ大手町ビル別館",
-   "relations": [],
-   "memo": "「NTTコミュニケーションズ大手町ビル 別館 施工」で検索。施工を大林組とする資料と鹿島建設とする資料があり食い違うため記録しない"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本電信電話公社",
+     "source_url": "https://bb-building.net/tokyo/deta/1266.html",
+     "note": "建築主＝日本電信電話公社、設計＝同公社建築局、施工＝鹿島建設（1969年）"
+    },
+    {
+     "role": "designer",
+     "company": "日本電信電話公社",
+     "source_url": "https://bb-building.net/tokyo/deta/1266.html",
+     "note": "建築主＝日本電信電話公社、設計＝同公社建築局、施工＝鹿島建設（1969年）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1266.html",
+     "note": "建築主＝日本電信電話公社、設計＝同公社建築局、施工＝鹿島建設（1969年）"
+    }
+   ],
+   "memo": "「NTTコミュニケーションズ大手町ビル 別館 施工」で検索。施工を大林組とする資料と鹿島建設とする資料があり食い違うため記録しない",
+   "completed_year": 1969
   },
   "way/199584126": {
    "checked_at": "2026-11-09",
@@ -23035,13 +23055,45 @@
    "completed_year": 1999
   },
   "way/131706846": {
-   "checked_at": "2026-11-10",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor"
+    "owner"
    ],
    "name": "ビュータワー本駒込B棟",
-   "relations": [],
-   "memo": "「ビュータワー本駒込 施工会社」で検索したが確認できず"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住宅・都市整備公団",
+     "source_url": "https://skyscraperclub.com/?p=10318",
+     "note": "建築主：住宅・都市整備公団東京支社、施工：戸田・藤木・日産建設共同企業体"
+    },
+    {
+     "role": "designer",
+     "company": "戸田建設",
+     "source_url": "https://skyscraperclub.com/?p=10318",
+     "note": "建築主：住宅・都市整備公団東京支社、施工：戸田・藤木・日産建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://skyscraperclub.com/?p=10318",
+     "note": "建築主：住宅・都市整備公団東京支社、施工：戸田・藤木・日産建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "藤木工務店",
+     "source_url": "https://skyscraperclub.com/?p=10318",
+     "note": "建築主：住宅・都市整備公団東京支社、施工：戸田・藤木・日産建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "日産建設",
+     "source_url": "https://skyscraperclub.com/?p=10318",
+     "note": "建築主：住宅・都市整備公団東京支社、施工：戸田・藤木・日産建設共同企業体"
+    }
+   ],
+   "memo": "「ビュータワー本駒込 施工会社」で検索したが確認できず",
+   "completed_year": 1997
   },
   "way/278795573": {
    "checked_at": "2026-11-09",
@@ -133881,11 +133933,23 @@
    "memo": "対応する可能性：ユナイテッド・アーバン投資法人の「丸増麹町ビル」（東京都千代田区麹町三丁目3番地、住所の位置から36m。名前で確認できず関係は入れていない）出典 https://www.united-reit.co.jp/file/press_1080178325992.pdf"
   },
   "way/165179300": {
-   "checked_at": "2026-11-25",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
    "name": "1番館",
-   "relations": [],
-   "memo": "対応する可能性：森トラストリート投資法人の「橋本 MTR ビル(旧名称:コーナン相模原西橋本店)」（神奈川県相模原市緑区西橋本五丁目4番3号、住所の位置から51m。名前で確認できず関係は入れていない）出典 https://www.mt-reit.jp/file/news-975f71c14be2b2da5a5fcff8c29efc8bfc91c683.pdf"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "神奈川県住宅供給公社",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/03/005.html",
+     "note": "オラリオンサイト全4棟は神奈川県住宅供給公社の開発。1番館は2番館と同じ2003年1月竣工（設計・施工は2番館の欄の記載で、1番館と書いた欄ではないため入れていない）"
+    }
+   ],
+   "memo": "対応する可能性：森トラストリート投資法人の「橋本 MTR ビル(旧名称:コーナン相模原西橋本店)」（神奈川県相模原市緑区西橋本五丁目4番3号、住所の位置から51m。名前で確認できず関係は入れていない）出典 https://www.mt-reit.jp/file/news-975f71c14be2b2da5a5fcff8c29efc8bfc91c683.pdf",
+   "completed_year": 2003
   },
   "way/161163964": {
    "checked_at": "2026-12-09",
@@ -141920,11 +141984,45 @@
    ]
   },
   "way/163871329": {
-   "checked_at": "2026-11-17",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
    "name": "高輪コミュニティーぷらざ改修",
-   "relations": [],
-   "memo": "[ゼネコン実績・名前の一部一致で未確定] 安藤ハザマの実績「高輪コミュニティーぷらざ改修」（https://www.ad-hzm.co.jp/works/japan/0461.php）。施工:安藤ハザマ 発注:東京都港区。"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "港区",
+     "source_url": "https://bb-building.net/tokyo/deta/1126.html",
+     "note": "建築主＝東京都港区、設計＝佐藤総合計画、施工＝ハザマ・長谷工・千代田建設JV"
+    },
+    {
+     "role": "designer",
+     "company": "佐藤総合計画",
+     "source_url": "https://bb-building.net/tokyo/deta/1126.html",
+     "note": "建築主＝東京都港区、設計＝佐藤総合計画、施工＝ハザマ・長谷工・千代田建設JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "ハザマ",
+     "source_url": "https://bb-building.net/tokyo/deta/1126.html",
+     "note": "建築主＝東京都港区、設計＝佐藤総合計画、施工＝ハザマ・長谷工・千代田建設JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://bb-building.net/tokyo/deta/1126.html",
+     "note": "建築主＝東京都港区、設計＝佐藤総合計画、施工＝ハザマ・長谷工・千代田建設JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "千代田建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1126.html",
+     "note": "建築主＝東京都港区、設計＝佐藤総合計画、施工＝ハザマ・長谷工・千代田建設JV"
+    }
+   ],
+   "memo": "[ゼネコン実績・名前の一部一致で未確定] 安藤ハザマの実績「高輪コミュニティーぷらざ改修」（https://www.ad-hzm.co.jp/works/japan/0461.php）。施工:安藤ハザマ 発注:東京都港区。",
+   "completed_year": 1995
   },
   "way/149586576": {
    "checked_at": "2026-11-17",
@@ -174378,13 +174476,34 @@
    ]
   },
   "way/1066227161": {
-   "checked_at": "2026-11-19",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor",
-    "property_manager"
+    "property_manager",
+    "owner"
    ],
    "name": "スカイフラッツ",
-   "relations": []
+   "relations": [
+    {
+     "role": "developer",
+     "company": "相模大野駅西側地区市街地再開発組合",
+     "source_url": "https://www.taisei.co.jp/works/01864.html",
+     "note": "大成建設の実績「相模大野」（2013年2月竣工、地上26階、プラウドタワー相模大野などを含む再開発全体）。発注：相模大野駅西側地区市街地再開発組合、設計：アール・アイ・エー。再開発の一部の棟として採用"
+    },
+    {
+     "role": "designer",
+     "company": "アール・アイ・エー",
+     "source_url": "https://www.taisei.co.jp/works/01864.html",
+     "note": "大成建設の実績「相模大野」（2013年2月竣工、地上26階、プラウドタワー相模大野などを含む再開発全体）。発注：相模大野駅西側地区市街地再開発組合、設計：アール・アイ・エー。再開発の一部の棟として採用"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.taisei.co.jp/works/01864.html",
+     "note": "大成建設の実績「相模大野」（2013年2月竣工、地上26階、プラウドタワー相模大野などを含む再開発全体）。発注：相模大野駅西側地区市街地再開発組合、設計：アール・アイ・エー。再開発の一部の棟として採用"
+    }
+   ],
+   "memo": "相模大野3-3-1、地上20階・82mで一致（skyscrapers-and-urbandevelopment.com の一覧）。",
+   "completed_year": 2013
   },
   "way/1033360496": {
    "checked_at": "2026-11-19",
@@ -827292,13 +827411,33 @@
    "relations": []
   },
   "way/176649853": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "general_contractor",
     "developer"
    ],
    "name": "田端ASUKAタワー",
-   "relations": []
+   "relations": [
+    {
+     "role": "owner",
+     "company": "第一生命保険",
+     "source_url": "http://www.tatemonokiroku.com/2017/02/asuka.html",
+     "note": "所有者 第一生命保険（記事の時点）、設計・施工 清水建設（1993年9月竣工）"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "http://www.tatemonokiroku.com/2017/02/asuka.html",
+     "note": "所有者 第一生命保険（記事の時点）、設計・施工 清水建設（1993年9月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "http://www.tatemonokiroku.com/2017/02/asuka.html",
+     "note": "所有者 第一生命保険（記事の時点）、設計・施工 清水建設（1993年9月竣工）"
+    }
+   ],
+   "memo": "田端6-1-1、地上19階・84.65mで一致。",
+   "completed_year": 1993
   },
   "way/176484797": {
    "checked_at": "2026-11-15",
@@ -827971,11 +828110,29 @@
    "memo": "東急リアル・エステート投資法人が保有していたが 2021-11-22 に譲渡（開示 https://www.tokyu-reit.co.jp/ir/detail?id=1100&file=pdf）。譲渡先は開示に記載なし（非開示）のため所有者は出していない。"
   },
   "way/88444055": {
-   "checked_at": "2026-11-17",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "general_contractor",
+    "designer"
+   ],
    "name": "セルテ",
-   "relations": [],
-   "memo": "対応する可能性：ユナイテッド・アーバン投資法人の「アクティオーレ関内」（神奈川県横浜市中区真砂町三丁目31番、住所の位置から41m。名前で確認できず関係は入れていない）出典 https://www.united-reit.co.jp/file/news-bad363ecb803ddad6bf5917844e09d4a6c3c0dba.pdf"
+   "relations": [
+    {
+     "role": "owner",
+     "company": "日本開発",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%AB%E3%83%86",
+     "note": "施設所有者・施設管理者：日本開発株式会社（2025年12月の閉館時点）"
+    },
+    {
+     "role": "property_manager",
+     "company": "日本開発",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%AB%E3%83%86",
+     "note": "施設所有者・施設管理者：日本開発株式会社（2025年12月の閉館時点）"
+    }
+   ],
+   "memo": "対応する可能性：ユナイテッド・アーバン投資法人の「アクティオーレ関内」（神奈川県横浜市中区真砂町三丁目31番、住所の位置から41m。名前で確認できず関係は入れていない）出典 https://www.united-reit.co.jp/file/news-bad363ecb803ddad6bf5917844e09d4a6c3c0dba.pdf",
+   "completed_year": 1967
   },
   "way/138876453": {
    "checked_at": "2026-12-09",
@@ -828090,13 +828247,87 @@
    "relations": []
   },
   "way/99289007": {
-   "checked_at": "2026-11-25",
+   "checked_at": "2026-12-31",
    "unknown": [
-    "developer",
-    "general_contractor"
+    "owner"
    ],
    "name": "池袋",
-   "relations": []
+   "relations": [
+    {
+     "role": "developer",
+     "company": "池袋ターミナルビル",
+     "source_url": "https://skyscraperclub.com/?p=13728",
+     "note": "建築主：池袋ターミナルビル、東日本旅客鉄道、東武鉄道ほか。設計：アール・ビー都市建築設計、安井建築設計事務所。施工：共同企業体の構成会社"
+    },
+    {
+     "role": "developer",
+     "company": "東日本旅客鉄道",
+     "source_url": "https://skyscraperclub.com/?p=13728",
+     "note": "建築主：池袋ターミナルビル、東日本旅客鉄道、東武鉄道ほか。設計：アール・ビー都市建築設計、安井建築設計事務所。施工：共同企業体の構成会社"
+    },
+    {
+     "role": "developer",
+     "company": "東武鉄道",
+     "source_url": "https://skyscraperclub.com/?p=13728",
+     "note": "建築主：池袋ターミナルビル、東日本旅客鉄道、東武鉄道ほか。設計：アール・ビー都市建築設計、安井建築設計事務所。施工：共同企業体の構成会社"
+    },
+    {
+     "role": "developer",
+     "company": "常盤興業",
+     "source_url": "https://skyscraperclub.com/?p=13728",
+     "note": "建築主：池袋ターミナルビル、東日本旅客鉄道、東武鉄道ほか。設計：アール・ビー都市建築設計、安井建築設計事務所。施工：共同企業体の構成会社"
+    },
+    {
+     "role": "developer",
+     "company": "国際観光興業",
+     "source_url": "https://skyscraperclub.com/?p=13728",
+     "note": "建築主：池袋ターミナルビル、東日本旅客鉄道、東武鉄道ほか。設計：アール・ビー都市建築設計、安井建築設計事務所。施工：共同企業体の構成会社"
+    },
+    {
+     "role": "designer",
+     "company": "アール・ビー都市建築設計",
+     "source_url": "https://skyscraperclub.com/?p=13728",
+     "note": "建築主：池袋ターミナルビル、東日本旅客鉄道、東武鉄道ほか。設計：アール・ビー都市建築設計、安井建築設計事務所。施工：共同企業体の構成会社"
+    },
+    {
+     "role": "designer",
+     "company": "安井建築設計事務所",
+     "source_url": "https://skyscraperclub.com/?p=13728",
+     "note": "建築主：池袋ターミナルビル、東日本旅客鉄道、東武鉄道ほか。設計：アール・ビー都市建築設計、安井建築設計事務所。施工：共同企業体の構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyscraperclub.com/?p=13728",
+     "note": "建築主：池袋ターミナルビル、東日本旅客鉄道、東武鉄道ほか。設計：アール・ビー都市建築設計、安井建築設計事務所。施工：共同企業体の構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://skyscraperclub.com/?p=13728",
+     "note": "建築主：池袋ターミナルビル、東日本旅客鉄道、東武鉄道ほか。設計：アール・ビー都市建築設計、安井建築設計事務所。施工：共同企業体の構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=13728",
+     "note": "建築主：池袋ターミナルビル、東日本旅客鉄道、東武鉄道ほか。設計：アール・ビー都市建築設計、安井建築設計事務所。施工：共同企業体の構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://skyscraperclub.com/?p=13728",
+     "note": "建築主：池袋ターミナルビル、東日本旅客鉄道、東武鉄道ほか。設計：アール・ビー都市建築設計、安井建築設計事務所。施工：共同企業体の構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東鉄工業",
+     "source_url": "https://skyscraperclub.com/?p=13728",
+     "note": "建築主：池袋ターミナルビル、東日本旅客鉄道、東武鉄道ほか。設計：アール・ビー都市建築設計、安井建築設計事務所。施工：共同企業体の構成会社"
+    }
+   ],
+   "memo": "西池袋1-11-1、地上22階・98.80m、1992年開業で一致。地図の形は池袋駅と名付けられている。",
+   "completed_year": 1992
   },
   "way/137626195": {
    "checked_at": "2026-11-27",
@@ -831984,8 +832215,11 @@
    "completed_year": 1990
   },
   "way/88597102": {
-   "checked_at": "2026-12-09",
-   "unknown": [],
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
    "name": "神奈川中小企業センタービル",
    "relations": [
     {
@@ -831993,9 +832227,16 @@
      "company": "金子設計",
      "source_url": "https://bb-building.net/city/info/3152.html",
      "note": "設計 金子設計。神奈川中小企業センタービル（1994年・14階）bb-building.net。照合:名前一致・0m"
+    },
+    {
+     "role": "developer",
+     "company": "神奈川中小企業センター",
+     "source_url": "https://bb-building.net/city/info/3152.html",
+     "note": "主：財団法人神奈川中小企業センター、設計：金子設計（1994年の建設時）"
     }
    ],
-   "completed_year": 1994
+   "completed_year": 1994,
+   "memo": "尾上町5-80、地上14階・60.5m、1994年11月竣工。"
   },
   "way/88597106": {
    "checked_at": "2026-12-09",
@@ -998034,6 +998275,3599 @@
    ],
    "memo": "舞鶴3丁目9-39。位置と名前が一致。手元にあるビル景の記録による",
    "completed_year": 2022
+  },
+  "way/144791409": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ヨドバシHD千葉ビル（旧・オーロラモールジュンヌ）",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ヨドバシホールディングス",
+     "source_url": "https://pedia.3rd-in.co.jp/wiki/%E3%83%A8%E3%83%89%E3%83%90%E3%82%B7HD%E5%8D%83%E8%91%89%E3%83%93%E3%83%AB",
+     "note": "2023年10月にヨドバシホールディングスが土地と建物を取得（ウィキペディア系の記事。2024年11月に現名称）"
+    }
+   ],
+   "memo": "千葉市中央区新町1001、17階で町名・位置（13m）が一致。竣工年はビル景。",
+   "completed_year": 1993
+  },
+  "way/219916486": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "千葉ポートスクエア 商業棟（千葉ポートタウン）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "千葉新都心開発",
+     "source_url": "https://bb-building.net/city/info/0770.html",
+     "note": "千葉ポートスクエア全体の建築主・設計・施工（資料はホテル棟のページ。商業棟も同じ一体開発・1993年）。設計・施工は代表的な会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://bb-building.net/city/info/0770.html",
+     "note": "千葉ポートスクエア全体の建築主・設計・施工（資料はホテル棟のページ。商業棟も同じ一体開発・1993年）。設計・施工は代表的な会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/city/info/0770.html",
+     "note": "千葉ポートスクエア全体の建築主・設計・施工（資料はホテル棟のページ。商業棟も同じ一体開発・1993年）。設計・施工は代表的な会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "川崎製鉄",
+     "source_url": "https://bb-building.net/city/info/0770.html",
+     "note": "千葉ポートスクエア全体の建築主・設計・施工（資料はホテル棟のページ。商業棟も同じ一体開発・1993年）。設計・施工は代表的な会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "ハザマ",
+     "source_url": "https://bb-building.net/city/info/0770.html",
+     "note": "千葉ポートスクエア全体の建築主・設計・施工（資料はホテル棟のページ。商業棟も同じ一体開発・1993年）。設計・施工は代表的な会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "新日鐵",
+     "source_url": "https://bb-building.net/city/info/0770.html",
+     "note": "千葉ポートスクエア全体の建築主・設計・施工（資料はホテル棟のページ。商業棟も同じ一体開発・1993年）。設計・施工は代表的な会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://bb-building.net/city/info/0770.html",
+     "note": "千葉ポートスクエア全体の建築主・設計・施工（資料はホテル棟のページ。商業棟も同じ一体開発・1993年）。設計・施工は代表的な会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東亜建設工業",
+     "source_url": "https://bb-building.net/city/info/0770.html",
+     "note": "千葉ポートスクエア全体の建築主・設計・施工（資料はホテル棟のページ。商業棟も同じ一体開発・1993年）。設計・施工は代表的な会社"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://bb-building.net/city/info/0770.html",
+     "note": "千葉ポートスクエア全体の建築主・設計・施工（資料はホテル棟のページ。商業棟も同じ一体開発・1993年）。設計・施工は代表的な会社"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/city/info/0770.html",
+     "note": "千葉ポートスクエア全体の建築主・設計・施工（資料はホテル棟のページ。商業棟も同じ一体開発・1993年）。設計・施工は代表的な会社"
+    },
+    {
+     "role": "designer",
+     "company": "川崎製鉄",
+     "source_url": "https://bb-building.net/city/info/0770.html",
+     "note": "千葉ポートスクエア全体の建築主・設計・施工（資料はホテル棟のページ。商業棟も同じ一体開発・1993年）。設計・施工は代表的な会社"
+    },
+    {
+     "role": "designer",
+     "company": "ハザマ",
+     "source_url": "https://bb-building.net/city/info/0770.html",
+     "note": "千葉ポートスクエア全体の建築主・設計・施工（資料はホテル棟のページ。商業棟も同じ一体開発・1993年）。設計・施工は代表的な会社"
+    },
+    {
+     "role": "designer",
+     "company": "川崎エンジニアリング",
+     "source_url": "https://bb-building.net/city/info/0770.html",
+     "note": "千葉ポートスクエア全体の建築主・設計・施工（資料はホテル棟のページ。商業棟も同じ一体開発・1993年）。設計・施工は代表的な会社"
+    }
+   ],
+   "memo": "問屋町1-35。千葉ポートスクエアの商業棟（8階）。実測88mは隣のホテル棟（88.2m）の高さが混じった可能性がある。",
+   "completed_year": 1993
+  },
+  "relation/20632336": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "name": "船堀駅前トキタワー（トキビル）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "増岡組",
+     "source_url": "http://www.tatemonokiroku.com/2018/04/blog-post_26.html",
+     "note": "施工会社／増岡組（1991年7月竣工）"
+    }
+   ],
+   "memo": "船堀3-5-7、地上27階・89.90mで一致。",
+   "completed_year": 1991
+  },
+  "way/151234554": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "明治東陽町ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "明治",
+     "source_url": "http://www.tatemonokiroku.com/2017/10/blog-post_69.html",
+     "note": "建築主／株式会社明治、設計／安井建築設計事務所"
+    },
+    {
+     "role": "designer",
+     "company": "安井建築設計事務所",
+     "source_url": "http://www.tatemonokiroku.com/2017/10/blog-post_69.html",
+     "note": "建築主／株式会社明治、設計／安井建築設計事務所"
+    }
+   ],
+   "memo": "新砂1-2-10、地上14階・59.28mで町名一致（塔屋込みの実測65.6m）。",
+   "completed_year": 2001
+  },
+  "relation/17369647": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ツインタワーすみとし毛利館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住吉・毛利地区市街地再開発組合",
+     "source_url": "https://skyscraperclub.com/?p=13349",
+     "note": "住吉・毛利地区第一種市街地再開発事業 第1街区。施工は第1・2街区の共同企業体の構成会社"
+    },
+    {
+     "role": "developer",
+     "company": "首都圏不燃建築公社",
+     "source_url": "https://skyscraperclub.com/?p=13349",
+     "note": "住吉・毛利地区第一種市街地再開発事業 第1街区。施工は第1・2街区の共同企業体の構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=13349",
+     "note": "住吉・毛利地区第一種市街地再開発事業 第1街区。施工は第1・2街区の共同企業体の構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "安藤建設",
+     "source_url": "https://skyscraperclub.com/?p=13349",
+     "note": "住吉・毛利地区第一種市街地再開発事業 第1街区。施工は第1・2街区の共同企業体の構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "多田建設",
+     "source_url": "https://skyscraperclub.com/?p=13349",
+     "note": "住吉・毛利地区第一種市街地再開発事業 第1街区。施工は第1・2街区の共同企業体の構成会社"
+    },
+    {
+     "role": "designer",
+     "company": "都市建築研究所",
+     "source_url": "https://skyscraperclub.com/?p=13349",
+     "note": "住吉・毛利地区第一種市街地再開発事業 第1街区。施工は第1・2街区の共同企業体の構成会社"
+    },
+    {
+     "role": "designer",
+     "company": "共同建築設計事務所",
+     "source_url": "https://skyscraperclub.com/?p=13349",
+     "note": "住吉・毛利地区第一種市街地再開発事業 第1街区。施工は第1・2街区の共同企業体の構成会社"
+    }
+   ],
+   "memo": "毛利一丁目8-1、地上21階・70.55mで一致。",
+   "completed_year": 1994
+  },
+  "way/171275893": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "東武ホテルレバント東京",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "錦糸町駅北口地区市街地再開発組合",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/07/009.html",
+     "note": "建築主：錦糸町駅北口地区市街地再開発組合、設計：日建設計、施工：共同企業体の構成会社"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/07/009.html",
+     "note": "建築主：錦糸町駅北口地区市街地再開発組合、設計：日建設計、施工：共同企業体の構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/07/009.html",
+     "note": "建築主：錦糸町駅北口地区市街地再開発組合、設計：日建設計、施工：共同企業体の構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/07/009.html",
+     "note": "建築主：錦糸町駅北口地区市街地再開発組合、設計：日建設計、施工：共同企業体の構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/07/009.html",
+     "note": "建築主：錦糸町駅北口地区市街地再開発組合、設計：日建設計、施工：共同企業体の構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/07/009.html",
+     "note": "建築主：錦糸町駅北口地区市街地再開発組合、設計：日建設計、施工：共同企業体の構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/07/009.html",
+     "note": "建築主：錦糸町駅北口地区市街地再開発組合、設計：日建設計、施工：共同企業体の構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "多田建設",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/07/009.html",
+     "note": "建築主：錦糸町駅北口地区市街地再開発組合、設計：日建設計、施工：共同企業体の構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "不二建設",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/07/009.html",
+     "note": "建築主：錦糸町駅北口地区市街地再開発組合、設計：日建設計、施工：共同企業体の構成会社"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東武谷内田建設",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/07/009.html",
+     "note": "建築主：錦糸町駅北口地区市街地再開発組合、設計：日建設計、施工：共同企業体の構成会社"
+    },
+    {
+     "role": "operator",
+     "company": "東武ホテルマネジメント",
+     "source_url": "http://www.tatemonokiroku.com/2018/04/blog-post_48.html",
+     "note": "運営／株式会社東武ホテルマネジメント"
+    }
+   ],
+   "memo": "錦糸1-2-2、地上24階・94.60mで一致。",
+   "completed_year": 1997
+  },
+  "way/154080995": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "東京ビッグサイト（東京国際展示場）西展示棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京都",
+     "source_url": "https://skyscraperclub.com/?p=10110",
+     "note": "建築主：東京都労働経済局、設計：東京都財務局・佐藤総合計画、施工：フジタ・飛鳥・鴻池・東海・大本・地崎・株木建設共同企業体"
+    },
+    {
+     "role": "designer",
+     "company": "東京都",
+     "source_url": "https://skyscraperclub.com/?p=10110",
+     "note": "建築主：東京都労働経済局、設計：東京都財務局・佐藤総合計画、施工：フジタ・飛鳥・鴻池・東海・大本・地崎・株木建設共同企業体"
+    },
+    {
+     "role": "designer",
+     "company": "佐藤総合計画",
+     "source_url": "https://skyscraperclub.com/?p=10110",
+     "note": "建築主：東京都労働経済局、設計：東京都財務局・佐藤総合計画、施工：フジタ・飛鳥・鴻池・東海・大本・地崎・株木建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://skyscraperclub.com/?p=10110",
+     "note": "建築主：東京都労働経済局、設計：東京都財務局・佐藤総合計画、施工：フジタ・飛鳥・鴻池・東海・大本・地崎・株木建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "飛島建設",
+     "source_url": "https://skyscraperclub.com/?p=10110",
+     "note": "建築主：東京都労働経済局、設計：東京都財務局・佐藤総合計画、施工：フジタ・飛鳥・鴻池・東海・大本・地崎・株木建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鴻池組",
+     "source_url": "https://skyscraperclub.com/?p=10110",
+     "note": "建築主：東京都労働経済局、設計：東京都財務局・佐藤総合計画、施工：フジタ・飛鳥・鴻池・東海・大本・地崎・株木建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東海興業",
+     "source_url": "https://skyscraperclub.com/?p=10110",
+     "note": "建築主：東京都労働経済局、設計：東京都財務局・佐藤総合計画、施工：フジタ・飛鳥・鴻池・東海・大本・地崎・株木建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大本組",
+     "source_url": "https://skyscraperclub.com/?p=10110",
+     "note": "建築主：東京都労働経済局、設計：東京都財務局・佐藤総合計画、施工：フジタ・飛鳥・鴻池・東海・大本・地崎・株木建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "地崎工業",
+     "source_url": "https://skyscraperclub.com/?p=10110",
+     "note": "建築主：東京都労働経済局、設計：東京都財務局・佐藤総合計画、施工：フジタ・飛鳥・鴻池・東海・大本・地崎・株木建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "株木建設",
+     "source_url": "https://skyscraperclub.com/?p=10110",
+     "note": "建築主：東京都労働経済局、設計：東京都財務局・佐藤総合計画、施工：フジタ・飛鳥・鴻池・東海・大本・地崎・株木建設共同企業体"
+    }
+   ],
+   "memo": "有明3-11-1、1995年11月竣工。西展示棟は38.8mで、実測65.5mは隣の会議棟（64.95m）の高さが混じったとみられる。",
+   "completed_year": 1995
+  },
+  "way/145582008": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "バンダイ本社ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "バンダイ",
+     "source_url": "http://www.tatemonokiroku.com/2018/10/blog-post_28.html",
+     "note": "建築主／株式会社バンダイ、設計・監理／大成建設一級建築士事務所、施工／大成建設（2004年4月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "http://www.tatemonokiroku.com/2018/10/blog-post_28.html",
+     "note": "建築主／株式会社バンダイ、設計・監理／大成建設一級建築士事務所、施工／大成建設（2004年4月竣工）"
+    },
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "http://www.tatemonokiroku.com/2018/10/blog-post_28.html",
+     "note": "建築主／株式会社バンダイ、設計・監理／大成建設一級建築士事務所、施工／大成建設（2004年4月竣工）"
+    }
+   ],
+   "memo": "駒形1-4-8、地上14階で一致。",
+   "completed_year": 2004
+  },
+  "way/517250576": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "designer"
+   ],
+   "name": "エミエルタワー竹の塚",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "竹ノ塚駅西口南地区市街地再開発組合",
+     "source_url": "http://www.tatemonokiroku.com/2017/02/blog-post_832.html",
+     "note": "施行者／竹ノ塚駅西口南地区市街地再開発組合（清水建設、三平建設、東武谷内田建設、金沢建設）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "http://www.tatemonokiroku.com/2017/02/blog-post_832.html",
+     "note": "施行者／竹ノ塚駅西口南地区市街地再開発組合（清水建設、三平建設、東武谷内田建設、金沢建設）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三平建設",
+     "source_url": "http://www.tatemonokiroku.com/2017/02/blog-post_832.html",
+     "note": "施行者／竹ノ塚駅西口南地区市街地再開発組合（清水建設、三平建設、東武谷内田建設、金沢建設）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東武谷内田建設",
+     "source_url": "http://www.tatemonokiroku.com/2017/02/blog-post_832.html",
+     "note": "施行者／竹ノ塚駅西口南地区市街地再開発組合（清水建設、三平建設、東武谷内田建設、金沢建設）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "金沢建設",
+     "source_url": "http://www.tatemonokiroku.com/2017/02/blog-post_832.html",
+     "note": "施行者／竹ノ塚駅西口南地区市街地再開発組合（清水建設、三平建設、東武谷内田建設、金沢建設）"
+    }
+   ],
+   "memo": "西竹の塚一丁目、駅西口で西友が入る棟。再開発の計画は地上27階・約95mで、実測90.5mと合う。",
+   "completed_year": 2005
+  },
+  "way/208981376": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "マークスタワー（M-AXE TOWER）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "町屋駅前南地区市街地再開発組合",
+     "source_url": "https://skyscraperclub.com/?p=5324",
+     "note": "町屋駅前南地区第一種市街地再開発事業（2006年3月竣工）"
+    },
+    {
+     "role": "designer",
+     "company": "山下設計",
+     "source_url": "https://skyscraperclub.com/?p=5324",
+     "note": "町屋駅前南地区第一種市街地再開発事業（2006年3月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://skyscraperclub.com/?p=5324",
+     "note": "町屋駅前南地区第一種市街地再開発事業（2006年3月竣工）"
+    }
+   ],
+   "memo": "荒川七丁目46-1、地上28階・92.95mで一致。",
+   "completed_year": 2006
+  },
+  "way/185258048": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ツインシティ 区立町屋五丁目住宅",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "荒川区",
+     "source_url": "https://skyscraperclub.com/?p=8454",
+     "note": "建築主：荒川区、住宅・都市整備公団。施工：西松・松井・福田JV"
+    },
+    {
+     "role": "developer",
+     "company": "住宅・都市整備公団",
+     "source_url": "https://skyscraperclub.com/?p=8454",
+     "note": "建築主：荒川区、住宅・都市整備公団。施工：西松・松井・福田JV"
+    },
+    {
+     "role": "designer",
+     "company": "住宅・都市整備公団",
+     "source_url": "https://skyscraperclub.com/?p=8454",
+     "note": "建築主：荒川区、住宅・都市整備公団。施工：西松・松井・福田JV"
+    },
+    {
+     "role": "designer",
+     "company": "西松建設",
+     "source_url": "https://skyscraperclub.com/?p=8454",
+     "note": "建築主：荒川区、住宅・都市整備公団。施工：西松・松井・福田JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "https://skyscraperclub.com/?p=8454",
+     "note": "建築主：荒川区、住宅・都市整備公団。施工：西松・松井・福田JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "松井建設",
+     "source_url": "https://skyscraperclub.com/?p=8454",
+     "note": "建築主：荒川区、住宅・都市整備公団。施工：西松・松井・福田JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "福田組",
+     "source_url": "https://skyscraperclub.com/?p=8454",
+     "note": "建築主：荒川区、住宅・都市整備公団。施工：西松・松井・福田JV"
+    }
+   ],
+   "memo": "町屋五丁目9-2、地上22階・最高部75.55mで一致。",
+   "completed_year": 1997
+  },
+  "way/196947883": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "アイエムタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "アイエムプロパティー",
+     "source_url": "http://www.tatemonokiroku.com/2017/09/blog-post_93.html",
+     "note": "建築主：アイエムプロパティー合同会社（石原コーポレーション合同会社）、施工：前田・國場建設共同企業体"
+    },
+    {
+     "role": "designer",
+     "company": "前田建設工業",
+     "source_url": "http://www.tatemonokiroku.com/2017/09/blog-post_93.html",
+     "note": "建築主：アイエムプロパティー合同会社（石原コーポレーション合同会社）、施工：前田・國場建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "http://www.tatemonokiroku.com/2017/09/blog-post_93.html",
+     "note": "建築主：アイエムプロパティー合同会社（石原コーポレーション合同会社）、施工：前田・國場建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "國場組",
+     "source_url": "http://www.tatemonokiroku.com/2017/09/blog-post_93.html",
+     "note": "建築主：アイエムプロパティー合同会社（石原コーポレーション合同会社）、施工：前田・國場建設共同企業体"
+    }
+   ],
+   "memo": "東上野1-14-7、地上14階で町名・番地が一致。",
+   "completed_year": 2016
+  },
+  "way/172599546": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "三菱UFJ銀行日本橋支店ビル（旧・東京銀行本店）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京銀行",
+     "source_url": "https://bb-building.net/tokyo/deta/300.html",
+     "note": "建築主＝東京銀行、設計＝三菱地所、施工＝竹中工務店（1979年）"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所",
+     "source_url": "https://bb-building.net/tokyo/deta/300.html",
+     "note": "建築主＝東京銀行、設計＝三菱地所、施工＝竹中工務店（1979年）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://bb-building.net/tokyo/deta/300.html",
+     "note": "建築主＝東京銀行、設計＝三菱地所、施工＝竹中工務店（1979年）"
+    }
+   ],
+   "memo": "日本橋本石町1-3-2、地上12階・66.5mで一致（位置もほぼ同じ）。",
+   "completed_year": 1979
+  },
+  "way/309517868": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "銀座タワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "http://www.tatemonokiroku.com/2019/08/blog-post_79.html",
+     "note": "分譲会社／三菱地所、施工会社／鹿島建設、設計会社／三菱地所設計、管理会社／三菱地所コミュニティ"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "http://www.tatemonokiroku.com/2019/08/blog-post_79.html",
+     "note": "分譲会社／三菱地所、施工会社／鹿島建設、設計会社／三菱地所設計、管理会社／三菱地所コミュニティ"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所設計",
+     "source_url": "http://www.tatemonokiroku.com/2019/08/blog-post_79.html",
+     "note": "分譲会社／三菱地所、施工会社／鹿島建設、設計会社／三菱地所設計、管理会社／三菱地所コミュニティ"
+    },
+    {
+     "role": "property_manager",
+     "company": "三菱地所コミュニティ",
+     "source_url": "http://www.tatemonokiroku.com/2019/08/blog-post_79.html",
+     "note": "分譲会社／三菱地所、施工会社／鹿島建設、設計会社／三菱地所設計、管理会社／三菱地所コミュニティ"
+    }
+   ],
+   "memo": "銀座1-22-1、地上25階・94.6mで一致。",
+   "completed_year": 2003
+  },
+  "way/297868238": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner"
+   ],
+   "name": "コンワビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "日本総合建築事務所",
+     "source_url": "http://www.tatemonokiroku.com/2013/08/blog-post_20.html",
+     "note": "設計／日本総合建築事務所、施工／株式会社大林組（1971年5月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "http://www.tatemonokiroku.com/2013/08/blog-post_20.html",
+     "note": "設計／日本総合建築事務所、施工／株式会社大林組（1971年5月竣工）"
+    }
+   ],
+   "memo": "築地1-12-22、地上13階で一致。",
+   "completed_year": 1971
+  },
+  "way/231665597": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "千代田小川町クロスタ",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "セコムホームライフ",
+     "source_url": "https://bb-building.net/tokyo/deta/1365.html",
+     "note": "建築主＝セコムホームライフほか、設計＝佐藤工業（2010年）"
+    },
+    {
+     "role": "designer",
+     "company": "佐藤工業",
+     "source_url": "https://bb-building.net/tokyo/deta/1365.html",
+     "note": "建築主＝セコムホームライフほか、設計＝佐藤工業（2010年）"
+    }
+   ],
+   "memo": "神田小川町1-11-1、地上14階。位置が6mで一致。",
+   "completed_year": 2010
+  },
+  "way/1427231405": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "銀座6丁目-SQUARE（旧・日産自動車本社ビル本館）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日産自動車",
+     "source_url": "https://bb-building.net/tokyo/deta/142.html",
+     "note": "建築主＝日産自動車、設計＝三菱地所、施工＝清水建設（1968年）。日産は2009年に本社を移転しており今の所有者ではない"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所",
+     "source_url": "https://bb-building.net/tokyo/deta/142.html",
+     "note": "建築主＝日産自動車、設計＝三菱地所、施工＝清水建設（1968年）。日産は2009年に本社を移転しており今の所有者ではない"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://bb-building.net/tokyo/deta/142.html",
+     "note": "建築主＝日産自動車、設計＝三菱地所、施工＝清水建設（1968年）。日産は2009年に本社を移転しており今の所有者ではない"
+    }
+   ],
+   "memo": "銀座6-17-1、地上16階・59.5m（塔屋込みで実測63m）。位置一致。",
+   "completed_year": 1968
+  },
+  "way/149379736": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ホテル ザ セレスティン銀座",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "SuSuMu",
+     "source_url": "https://bb-building.net/tokyo/deta/2163.html",
+     "note": "建築主＝株式会社SuSuMu、設計＝日建設計、施工＝工新建設（2017年）"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://bb-building.net/tokyo/deta/2163.html",
+     "note": "建築主＝株式会社SuSuMu、設計＝日建設計、施工＝工新建設（2017年）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "工新建設",
+     "source_url": "https://bb-building.net/tokyo/deta/2163.html",
+     "note": "建築主＝株式会社SuSuMu、設計＝日建設計、施工＝工新建設（2017年）"
+    }
+   ],
+   "memo": "銀座8-4-22、地上14階・63.89mで一致。",
+   "completed_year": 2017
+  },
+  "way/387485879": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ザ・タワー芝浦（旧・パシフィックタワー芝浦）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "http://www.tatemonokiroku.com/2017/08/blog-post_2.html",
+     "note": "建築主／東急不動産、設計・監理／UG都市建築、施工者／東急建設、管理会社／サニーライフ"
+    },
+    {
+     "role": "designer",
+     "company": "UG都市建築",
+     "source_url": "http://www.tatemonokiroku.com/2017/08/blog-post_2.html",
+     "note": "建築主／東急不動産、設計・監理／UG都市建築、施工者／東急建設、管理会社／サニーライフ"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "http://www.tatemonokiroku.com/2017/08/blog-post_2.html",
+     "note": "建築主／東急不動産、設計・監理／UG都市建築、施工者／東急建設、管理会社／サニーライフ"
+    },
+    {
+     "role": "property_manager",
+     "company": "サニーライフ",
+     "source_url": "http://www.tatemonokiroku.com/2017/08/blog-post_2.html",
+     "note": "建築主／東急不動産、設計・監理／UG都市建築、施工者／東急建設、管理会社／サニーライフ"
+    }
+   ],
+   "memo": "芝浦1-4-11、地上19階、建築面積342㎡（実測346㎡）で一致。",
+   "completed_year": 2007
+  },
+  "relation/9323146": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "西神田コスモス館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "都市基盤整備公団",
+     "source_url": "https://skyscraperclub.com/?p=10893",
+     "note": "建築主：都市基盤整備公団東京支社、千代田区。施工：清水・飛鳥・鉄建建設共同企業体（1999年10月竣工）"
+    },
+    {
+     "role": "developer",
+     "company": "千代田区",
+     "source_url": "https://skyscraperclub.com/?p=10893",
+     "note": "建築主：都市基盤整備公団東京支社、千代田区。施工：清水・飛鳥・鉄建建設共同企業体（1999年10月竣工）"
+    },
+    {
+     "role": "designer",
+     "company": "都市基盤整備公団",
+     "source_url": "https://skyscraperclub.com/?p=10893",
+     "note": "建築主：都市基盤整備公団東京支社、千代田区。施工：清水・飛鳥・鉄建建設共同企業体（1999年10月竣工）"
+    },
+    {
+     "role": "designer",
+     "company": "久米設計",
+     "source_url": "https://skyscraperclub.com/?p=10893",
+     "note": "建築主：都市基盤整備公団東京支社、千代田区。施工：清水・飛鳥・鉄建建設共同企業体（1999年10月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=10893",
+     "note": "建築主：都市基盤整備公団東京支社、千代田区。施工：清水・飛鳥・鉄建建設共同企業体（1999年10月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "飛島建設",
+     "source_url": "https://skyscraperclub.com/?p=10893",
+     "note": "建築主：都市基盤整備公団東京支社、千代田区。施工：清水・飛鳥・鉄建建設共同企業体（1999年10月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鉄建建設",
+     "source_url": "https://skyscraperclub.com/?p=10893",
+     "note": "建築主：都市基盤整備公団東京支社、千代田区。施工：清水・飛鳥・鉄建建設共同企業体（1999年10月竣工）"
+    }
+   ],
+   "memo": "西神田2-6-1、地上25階・95.64mで一致。",
+   "completed_year": 1999
+  },
+  "way/754627021": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "東京慈恵会医科大学 大学1号館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "学校法人慈恵大学",
+     "source_url": "http://www.tatemonokiroku.com/2014/05/1.html",
+     "note": "発注者／学校法人慈恵大学、設計・監理／伊藤喜三郎建築研究所"
+    },
+    {
+     "role": "designer",
+     "company": "伊藤喜三郎建築研究所",
+     "source_url": "http://www.tatemonokiroku.com/2014/05/1.html",
+     "note": "発注者／学校法人慈恵大学、設計・監理／伊藤喜三郎建築研究所"
+    }
+   ],
+   "memo": "西新橋3-19-18、地上18階・93mで一致。",
+   "completed_year": 2002
+  },
+  "way/163551932": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "リバージュ品川",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "高栄不動産",
+     "source_url": "http://www.tatemonokiroku.com/2017/03/blog-post_473.html",
+     "note": "発注者／高栄不動産、日本生命保険、設計者／竹中工務店、施工者／竹中工務店、大林組、ユタカ建設工業"
+    },
+    {
+     "role": "developer",
+     "company": "日本生命保険",
+     "source_url": "http://www.tatemonokiroku.com/2017/03/blog-post_473.html",
+     "note": "発注者／高栄不動産、日本生命保険、設計者／竹中工務店、施工者／竹中工務店、大林組、ユタカ建設工業"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "http://www.tatemonokiroku.com/2017/03/blog-post_473.html",
+     "note": "発注者／高栄不動産、日本生命保険、設計者／竹中工務店、施工者／竹中工務店、大林組、ユタカ建設工業"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "http://www.tatemonokiroku.com/2017/03/blog-post_473.html",
+     "note": "発注者／高栄不動産、日本生命保険、設計者／竹中工務店、施工者／竹中工務店、大林組、ユタカ建設工業"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "http://www.tatemonokiroku.com/2017/03/blog-post_473.html",
+     "note": "発注者／高栄不動産、日本生命保険、設計者／竹中工務店、施工者／竹中工務店、大林組、ユタカ建設工業"
+    },
+    {
+     "role": "general_contractor",
+     "company": "ユタカ建設工業",
+     "source_url": "http://www.tatemonokiroku.com/2017/03/blog-post_473.html",
+     "note": "発注者／高栄不動産、日本生命保険、設計者／竹中工務店、施工者／竹中工務店、大林組、ユタカ建設工業"
+    }
+   ],
+   "memo": "港南4-1-8、地上16階、建築面積2,745㎡（実測2,891㎡）で一致。",
+   "completed_year": 1993
+  },
+  "way/34287872": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor"
+   ],
+   "name": "ジャパンタイムズ・ニフコ共同ビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "坂倉建築研究所",
+     "source_url": "http://www.tatemonokiroku.com/2018/01/blog-post_18.html",
+     "note": "設計／坂倉インターナショナル＋坂倉建築研究所（1992年竣工）"
+    }
+   ],
+   "memo": "芝浦4-5-4、地上14階・67.00m、建築面積1,119㎡で一致。",
+   "completed_year": 1992
+  },
+  "way/157573565": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "SSJ品川ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "芝浦シヤリング",
+     "source_url": "http://www.tatemonokiroku.com/2017/03/ssj.html",
+     "note": "建築主／芝浦シヤリング、設計者／三菱地所設計、施工者／鹿島建設東京建築支店（2011年2月竣工）"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所設計",
+     "source_url": "http://www.tatemonokiroku.com/2017/03/ssj.html",
+     "note": "建築主／芝浦シヤリング、設計者／三菱地所設計、施工者／鹿島建設東京建築支店（2011年2月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "http://www.tatemonokiroku.com/2017/03/ssj.html",
+     "note": "建築主／芝浦シヤリング、設計者／三菱地所設計、施工者／鹿島建設東京建築支店（2011年2月竣工）"
+    }
+   ],
+   "memo": "港南1-6-27、85.45m、建築面積1,718㎡で一致。ソニー・インタラクティブエンタテインメントが一棟借りし、1階にセブン-イレブンがあることも合う。",
+   "completed_year": 2011
+  },
+  "way/114902867": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner"
+   ],
+   "name": "慶應義塾ミュージアム・コモンズ KeMCo（三田キャンパス東別館）",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "三菱地所設計",
+     "source_url": "http://www.tatemonokiroku.com/2022/01/kemco.html",
+     "note": "設計者／三菱地所設計、施工者／東急建設東日本建築支店（2020年9月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "http://www.tatemonokiroku.com/2022/01/kemco.html",
+     "note": "設計者／三菱地所設計、施工者／東急建設東日本建築支店（2020年9月竣工）"
+    }
+   ],
+   "memo": "三田2-15-45。名前と町名は一致。地上11階に対し実測67.9mは高めで、隣の高い建物が混じった可能性がある。",
+   "completed_year": 2020
+  },
+  "way/182186605": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "name": "小石川パークタワー",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://www.shimz.co.jp/works/jp_resi_199108_koishikawa.html",
+     "note": "清水建設の施工実績（1991年8月）"
+    }
+   ],
+   "memo": "小石川四丁目。名前と町名が一致。",
+   "completed_year": 1991
+  },
+  "way/148435308": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "SKIビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ソフトウエア情報開発",
+     "source_url": "http://www.tatemonokiroku.com/2017/03/ski.html",
+     "note": "発注者／ソフトウエア情報開発、設計・監理／松田平田設計（2009年8月竣工）"
+    },
+    {
+     "role": "designer",
+     "company": "松田平田設計",
+     "source_url": "http://www.tatemonokiroku.com/2017/03/ski.html",
+     "note": "発注者／ソフトウエア情報開発、設計・監理／松田平田設計（2009年8月竣工）"
+    }
+   ],
+   "memo": "赤坂2-5-27で町名・名前が一致。資料は地上10階で、実測67.4mは高め。",
+   "completed_year": 2009
+  },
+  "way/146179287": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "赤坂ザ・レジデンス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京放送",
+     "source_url": "http://www.tatemonokiroku.com/2015/12/blog-post_28.html",
+     "note": "発注者：株式会社東京放送、施工者：TBS開発・開発建設工事JV（鹿島建設・大林組・清水建設）、管理：三井不動産住宅サービス"
+    },
+    {
+     "role": "designer",
+     "company": "久米設計",
+     "source_url": "http://www.tatemonokiroku.com/2015/12/blog-post_28.html",
+     "note": "発注者：株式会社東京放送、施工者：TBS開発・開発建設工事JV（鹿島建設・大林組・清水建設）、管理：三井不動産住宅サービス"
+    },
+    {
+     "role": "designer",
+     "company": "久米エンジニアリングシステム",
+     "source_url": "http://www.tatemonokiroku.com/2015/12/blog-post_28.html",
+     "note": "発注者：株式会社東京放送、施工者：TBS開発・開発建設工事JV（鹿島建設・大林組・清水建設）、管理：三井不動産住宅サービス"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "http://www.tatemonokiroku.com/2015/12/blog-post_28.html",
+     "note": "発注者：株式会社東京放送、施工者：TBS開発・開発建設工事JV（鹿島建設・大林組・清水建設）、管理：三井不動産住宅サービス"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "http://www.tatemonokiroku.com/2015/12/blog-post_28.html",
+     "note": "発注者：株式会社東京放送、施工者：TBS開発・開発建設工事JV（鹿島建設・大林組・清水建設）、管理：三井不動産住宅サービス"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "http://www.tatemonokiroku.com/2015/12/blog-post_28.html",
+     "note": "発注者：株式会社東京放送、施工者：TBS開発・開発建設工事JV（鹿島建設・大林組・清水建設）、管理：三井不動産住宅サービス"
+    },
+    {
+     "role": "property_manager",
+     "company": "三井不動産住宅サービス",
+     "source_url": "http://www.tatemonokiroku.com/2015/12/blog-post_28.html",
+     "note": "発注者：株式会社東京放送、施工者：TBS開発・開発建設工事JV（鹿島建設・大林組・清水建設）、管理：三井不動産住宅サービス"
+    }
+   ],
+   "memo": "赤坂五丁目のTBS敷地内。名前と町名が一致。",
+   "completed_year": 2008
+  },
+  "way/137663261": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "六本木ヒルズゲートタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "森ビル",
+     "source_url": "https://bb-building.net/tokyo/deta/762.html",
+     "note": "建築主＝森ビル、設計＝森ビル・入江三宅設計事務所、施工＝大林組（2001年）"
+    },
+    {
+     "role": "designer",
+     "company": "森ビル",
+     "source_url": "https://bb-building.net/tokyo/deta/762.html",
+     "note": "建築主＝森ビル、設計＝森ビル・入江三宅設計事務所、施工＝大林組（2001年）"
+    },
+    {
+     "role": "designer",
+     "company": "入江三宅設計事務所",
+     "source_url": "https://bb-building.net/tokyo/deta/762.html",
+     "note": "建築主＝森ビル、設計＝森ビル・入江三宅設計事務所、施工＝大林組（2001年）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://bb-building.net/tokyo/deta/762.html",
+     "note": "建築主＝森ビル、設計＝森ビル・入江三宅設計事務所、施工＝大林組（2001年）"
+    }
+   ],
+   "memo": "六本木6-11-1、地上15階。資料の座標が実測の建物の真上。TSUTAYA（六本木 蔦屋書店）の住所も6-11-1。",
+   "completed_year": 2001
+  },
+  "way/146371148": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "アクシア青山",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "豊田通商",
+     "source_url": "http://www.tatemonokiroku.com/2017/04/axia.html",
+     "note": "分譲会社／豊田通商、施工会社／新日本製鐵、飛島建設（2002年6月竣工）"
+    },
+    {
+     "role": "designer",
+     "company": "新日本製鐵",
+     "source_url": "http://www.tatemonokiroku.com/2017/04/axia.html",
+     "note": "分譲会社／豊田通商、施工会社／新日本製鐵、飛島建設（2002年6月竣工）"
+    },
+    {
+     "role": "designer",
+     "company": "UG都市建築",
+     "source_url": "http://www.tatemonokiroku.com/2017/04/axia.html",
+     "note": "分譲会社／豊田通商、施工会社／新日本製鐵、飛島建設（2002年6月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "新日本製鐵",
+     "source_url": "http://www.tatemonokiroku.com/2017/04/axia.html",
+     "note": "分譲会社／豊田通商、施工会社／新日本製鐵、飛島建設（2002年6月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "飛島建設",
+     "source_url": "http://www.tatemonokiroku.com/2017/04/axia.html",
+     "note": "分譲会社／豊田通商、施工会社／新日本製鐵、飛島建設（2002年6月竣工）"
+    }
+   ],
+   "memo": "赤坂8-5-28、地上21階・69m、建築面積682㎡で一致。",
+   "completed_year": 2002
+  },
+  "way/146011004": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "青山タワープレイス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "相互住宅",
+     "source_url": "http://www.tatemonokiroku.com/2014/06/blog-post_47.html",
+     "note": "事業主：相互住宅、第一生命保険相互会社。設計：竹中工務店。施工：竹中工務店、日本建設"
+    },
+    {
+     "role": "developer",
+     "company": "第一生命保険",
+     "source_url": "http://www.tatemonokiroku.com/2014/06/blog-post_47.html",
+     "note": "事業主：相互住宅、第一生命保険相互会社。設計：竹中工務店。施工：竹中工務店、日本建設"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "http://www.tatemonokiroku.com/2014/06/blog-post_47.html",
+     "note": "事業主：相互住宅、第一生命保険相互会社。設計：竹中工務店。施工：竹中工務店、日本建設"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "http://www.tatemonokiroku.com/2014/06/blog-post_47.html",
+     "note": "事業主：相互住宅、第一生命保険相互会社。設計：竹中工務店。施工：竹中工務店、日本建設"
+    },
+    {
+     "role": "general_contractor",
+     "company": "日本建設",
+     "source_url": "http://www.tatemonokiroku.com/2014/06/blog-post_47.html",
+     "note": "事業主：相互住宅、第一生命保険相互会社。設計：竹中工務店。施工：竹中工務店、日本建設"
+    }
+   ],
+   "memo": "赤坂8-4-14、地上22階で一致（資料79.8m、塔屋込み87.3m）。",
+   "completed_year": 2003
+  },
+  "way/36823068": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "designer"
+   ],
+   "name": "早稲田大学 26号館（大隈記念タワー）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "学校法人早稲田大学",
+     "source_url": "https://bb-building.net/tokyo/deta/1850.html",
+     "note": "建築主＝学校法人早稲田大学、施工＝前田・りんかい日産・佐藤・西武建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://bb-building.net/tokyo/deta/1850.html",
+     "note": "建築主＝学校法人早稲田大学、施工＝前田・りんかい日産・佐藤・西武建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "りんかい日産建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1850.html",
+     "note": "建築主＝学校法人早稲田大学、施工＝前田・りんかい日産・佐藤・西武建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "https://bb-building.net/tokyo/deta/1850.html",
+     "note": "建築主＝学校法人早稲田大学、施工＝前田・りんかい日産・佐藤・西武建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西武建設",
+     "source_url": "https://bb-building.net/tokyo/deta/1850.html",
+     "note": "建築主＝学校法人早稲田大学、施工＝前田・りんかい日産・佐藤・西武建設共同企業体"
+    }
+   ],
+   "memo": "早稲田鶴巻町516、75.75mで一致。",
+   "completed_year": 2006
+  },
+  "way/214002013": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "上池袋タワーレジデンス（旧・ソルクレスト池袋）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友林業",
+     "source_url": "http://www.tatemonokiroku.com/2016/07/blog-post_24.html",
+     "note": "分譲会社：住友林業、設計会社：WATアソシエイツ、施工会社：大末建設（2006年1月竣工）"
+    },
+    {
+     "role": "designer",
+     "company": "WATアソシエイツ",
+     "source_url": "http://www.tatemonokiroku.com/2016/07/blog-post_24.html",
+     "note": "分譲会社：住友林業、設計会社：WATアソシエイツ、施工会社：大末建設（2006年1月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大末建設",
+     "source_url": "http://www.tatemonokiroku.com/2016/07/blog-post_24.html",
+     "note": "分譲会社：住友林業、設計会社：WATアソシエイツ、施工会社：大末建設（2006年1月竣工）"
+    }
+   ],
+   "memo": "上池袋1-26-6、地上22階で一致。",
+   "completed_year": 2006
+  },
+  "relation/3201778": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor"
+   ],
+   "name": "早稲田大学 3号館",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "久米設計",
+     "source_url": "https://data.shinkenchiku.online/articles/SK_2015_06_158-0",
+     "note": "設計は久米設計（新建築2015年6月号の掲載情報）"
+    }
+   ],
+   "memo": "西早稲田一丁目。地下2階・地上14階・高さ67.84mで一致。"
+  },
+  "way/140349304": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "青山タワービル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本アメリカーナ",
+     "source_url": "https://bb-building.net/tokyo/deta/1940.html",
+     "note": "建築主＝日本アメリカーナ、設計＝吉村設計事務所、施工＝竹中工務店（1969年）"
+    },
+    {
+     "role": "designer",
+     "company": "吉村設計事務所",
+     "source_url": "https://bb-building.net/tokyo/deta/1940.html",
+     "note": "建築主＝日本アメリカーナ、設計＝吉村設計事務所、施工＝竹中工務店（1969年）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://bb-building.net/tokyo/deta/1940.html",
+     "note": "建築主＝日本アメリカーナ、設計＝吉村設計事務所、施工＝竹中工務店（1969年）"
+    }
+   ],
+   "memo": "南青山2-24-15、地上16階。位置一致。",
+   "completed_year": 1969
+  },
+  "way/217919850": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "あいおいニッセイ同和損保本社ビル（本館）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "千代田火災海上保険",
+     "source_url": "https://bb-building.net/tokyo/deta/592.html",
+     "note": "建築主＝千代田火災海上保険、設計・施工＝大成建設（1996年）"
+    },
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/tokyo/deta/592.html",
+     "note": "建築主＝千代田火災海上保険、設計・施工＝大成建設（1996年）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/tokyo/deta/592.html",
+     "note": "建築主＝千代田火災海上保険、設計・施工＝大成建設（1996年）"
+    },
+    {
+     "role": "property_manager",
+     "company": "MS&ADビジネスサポート",
+     "source_url": "http://www.tatemonokiroku.com/2017/06/blog-post_7.html",
+     "note": "管理／MS&ADビジネスサポート"
+    }
+   ],
+   "memo": "恵比寿1-28-1、地上14階、位置一致。",
+   "completed_year": 1996
+  },
+  "way/204351412": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "日本工学院専門学校 蒲田キャンパス3号館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "学校法人片柳学園",
+     "source_url": "http://www.tatemonokiroku.com/2018/04/3.html",
+     "note": "建築主／学校法人片柳学園、設計者／久米設計、施工者／熊谷組首都圏支店"
+    },
+    {
+     "role": "designer",
+     "company": "久米設計",
+     "source_url": "http://www.tatemonokiroku.com/2018/04/3.html",
+     "note": "建築主／学校法人片柳学園、設計者／久米設計、施工者／熊谷組首都圏支店"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "http://www.tatemonokiroku.com/2018/04/3.html",
+     "note": "建築主／学校法人片柳学園、設計者／久米設計、施工者／熊谷組首都圏支店"
+    }
+   ],
+   "memo": "西蒲田5-23-22、地上20階・87.00mで一致。",
+   "completed_year": 2010
+  },
+  "way/138910695": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "渋谷アインス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "エフ・ティー都市開発",
+     "source_url": "http://www.tatemonokiroku.com/2014/02/blog-post_3.html",
+     "note": "分譲会社：エフ・ティー都市開発、施工会社：フジタ東京支店、設計会社：アーキテクトファイブほか、管理会社：三菱地所藤和コミュニティ（記事の時点）"
+    },
+    {
+     "role": "designer",
+     "company": "アーキテクトファイブ",
+     "source_url": "http://www.tatemonokiroku.com/2014/02/blog-post_3.html",
+     "note": "分譲会社：エフ・ティー都市開発、施工会社：フジタ東京支店、設計会社：アーキテクトファイブほか、管理会社：三菱地所藤和コミュニティ（記事の時点）"
+    },
+    {
+     "role": "designer",
+     "company": "梅沢建築構造研究所",
+     "source_url": "http://www.tatemonokiroku.com/2014/02/blog-post_3.html",
+     "note": "分譲会社：エフ・ティー都市開発、施工会社：フジタ東京支店、設計会社：アーキテクトファイブほか、管理会社：三菱地所藤和コミュニティ（記事の時点）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "http://www.tatemonokiroku.com/2014/02/blog-post_3.html",
+     "note": "分譲会社：エフ・ティー都市開発、施工会社：フジタ東京支店、設計会社：アーキテクトファイブほか、管理会社：三菱地所藤和コミュニティ（記事の時点）"
+    }
+   ],
+   "memo": "渋谷1-20-11、地上18階、建築面積1,442㎡（実測と同じ）で一致。",
+   "completed_year": 2001
+  },
+  "way/528134332": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "徳真会クオーツタワー",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "ユナイテッド・アーバン投資法人",
+     "source_url": "http://www.tatemonokiroku.com/2018/03/blog-post_3.html",
+     "note": "所有者／ユナイテッド・アーバン投資法人（2018年3月の記事の時点）"
+    }
+   ],
+   "memo": "渋谷2-10-10、地上12階、敷地354㎡で町名・名前が一致。",
+   "completed_year": 2015
+  },
+  "way/136379452": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "TELEHOUSE東京 渋谷（KDDI渋谷データセンター）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "KDDI",
+     "source_url": "http://www.tatemonokiroku.com/2018/03/kddi.html",
+     "note": "建築主／KDDI、設計／日建設計（2002年3月竣工）"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "http://www.tatemonokiroku.com/2018/03/kddi.html",
+     "note": "建築主／KDDI、設計／日建設計（2002年3月竣工）"
+    }
+   ],
+   "memo": "青葉台4-4-8、高層棟は地上14階で番地が一致。",
+   "completed_year": 2002
+  },
+  "way/68327921": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner"
+   ],
+   "name": "中野坂上セントラルビル",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "ユニテ設計・計画",
+     "source_url": "http://www.tatemonokiroku.com/2016/03/blog-post_1.html",
+     "note": "設計者：ユニテ設計・計画、施工者：フジタ、錢高組、不動建設（1996年5月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "http://www.tatemonokiroku.com/2016/03/blog-post_1.html",
+     "note": "設計者：ユニテ設計・計画、施工者：フジタ、錢高組、不動建設（1996年5月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "http://www.tatemonokiroku.com/2016/03/blog-post_1.html",
+     "note": "設計者：ユニテ設計・計画、施工者：フジタ、錢高組、不動建設（1996年5月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "不動建設",
+     "source_url": "http://www.tatemonokiroku.com/2016/03/blog-post_1.html",
+     "note": "設計者：ユニテ設計・計画、施工者：フジタ、錢高組、不動建設（1996年5月竣工）"
+    }
+   ],
+   "memo": "本町2-46（みずほ銀行中野坂上支店が入る棟）。竣工1996年・18階が地図の記録と合う。隣はサンブライトツイン。",
+   "completed_year": 1996
+  },
+  "way/798095268": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "プラウドタワー武蔵浦和テラス（ナリアテラス）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "武蔵浦和駅第4街区市街地再開発組合",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/017.html",
+     "note": "建築主：武蔵浦和駅第4街区市街地再開発組合（売主：野村不動産、大栄不動産）、設計：アイテック計画、施工：大成建設・青木あすなろ建設JV"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/017.html",
+     "note": "建築主：武蔵浦和駅第4街区市街地再開発組合（売主：野村不動産、大栄不動産）、設計：アイテック計画、施工：大成建設・青木あすなろ建設JV"
+    },
+    {
+     "role": "developer",
+     "company": "大栄不動産",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/017.html",
+     "note": "建築主：武蔵浦和駅第4街区市街地再開発組合（売主：野村不動産、大栄不動産）、設計：アイテック計画、施工：大成建設・青木あすなろ建設JV"
+    },
+    {
+     "role": "designer",
+     "company": "アイテック計画",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/017.html",
+     "note": "建築主：武蔵浦和駅第4街区市街地再開発組合（売主：野村不動産、大栄不動産）、設計：アイテック計画、施工：大成建設・青木あすなろ建設JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/017.html",
+     "note": "建築主：武蔵浦和駅第4街区市街地再開発組合（売主：野村不動産、大栄不動産）、設計：アイテック計画、施工：大成建設・青木あすなろ建設JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "青木あすなろ建設",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/017.html",
+     "note": "建築主：武蔵浦和駅第4街区市街地再開発組合（売主：野村不動産、大栄不動産）、設計：アイテック計画、施工：大成建設・青木あすなろ建設JV"
+    }
+   ],
+   "memo": "沼影一丁目13、資料の座標が14m。実測74.1mは低層の商業棟を含むため低めに出たとみられる（資料98.59m）。",
+   "completed_year": 2008
+  },
+  "way/351148221": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "日土地山下町ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本土地建物",
+     "source_url": "https://bb-building.net/city/info/3258.html",
+     "note": "主：日本土地建物、設計：日土地綜合設計、施工：竹中工務店・増岡組（2010年）"
+    },
+    {
+     "role": "designer",
+     "company": "日土地綜合設計",
+     "source_url": "https://bb-building.net/city/info/3258.html",
+     "note": "主：日本土地建物、設計：日土地綜合設計、施工：竹中工務店・増岡組（2010年）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://bb-building.net/city/info/3258.html",
+     "note": "主：日本土地建物、設計：日土地綜合設計、施工：竹中工務店・増岡組（2010年）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "増岡組",
+     "source_url": "https://bb-building.net/city/info/3258.html",
+     "note": "主：日本土地建物、設計：日土地綜合設計、施工：竹中工務店・増岡組（2010年）"
+    }
+   ],
+   "memo": "山下町23、14階。資料の座標が2m。",
+   "completed_year": 2010
+  },
+  "way/743562816": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "GRC横浜ベイリサーチパーク（旧・テクノウェイブ100）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "インテック",
+     "source_url": "http://www.tatemonokiroku.com/2018/12/100.html",
+     "note": "建築主／インテック、住友商事、住友生命保険。設計・施工／竹中工務店、佐藤工業、千代田化工建設。所有はインベスコ・オフィス・ジェイリート（2018年12月の記事の時点。その後の変化は未確認なので所有者には入れていない）"
+    },
+    {
+     "role": "developer",
+     "company": "住友商事",
+     "source_url": "http://www.tatemonokiroku.com/2018/12/100.html",
+     "note": "建築主／インテック、住友商事、住友生命保険。設計・施工／竹中工務店、佐藤工業、千代田化工建設。所有はインベスコ・オフィス・ジェイリート（2018年12月の記事の時点。その後の変化は未確認なので所有者には入れていない）"
+    },
+    {
+     "role": "developer",
+     "company": "住友生命保険",
+     "source_url": "http://www.tatemonokiroku.com/2018/12/100.html",
+     "note": "建築主／インテック、住友商事、住友生命保険。設計・施工／竹中工務店、佐藤工業、千代田化工建設。所有はインベスコ・オフィス・ジェイリート（2018年12月の記事の時点。その後の変化は未確認なので所有者には入れていない）"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "http://www.tatemonokiroku.com/2018/12/100.html",
+     "note": "建築主／インテック、住友商事、住友生命保険。設計・施工／竹中工務店、佐藤工業、千代田化工建設。所有はインベスコ・オフィス・ジェイリート（2018年12月の記事の時点。その後の変化は未確認なので所有者には入れていない）"
+    },
+    {
+     "role": "designer",
+     "company": "佐藤工業",
+     "source_url": "http://www.tatemonokiroku.com/2018/12/100.html",
+     "note": "建築主／インテック、住友商事、住友生命保険。設計・施工／竹中工務店、佐藤工業、千代田化工建設。所有はインベスコ・オフィス・ジェイリート（2018年12月の記事の時点。その後の変化は未確認なので所有者には入れていない）"
+    },
+    {
+     "role": "designer",
+     "company": "千代田化工建設",
+     "source_url": "http://www.tatemonokiroku.com/2018/12/100.html",
+     "note": "建築主／インテック、住友商事、住友生命保険。設計・施工／竹中工務店、佐藤工業、千代田化工建設。所有はインベスコ・オフィス・ジェイリート（2018年12月の記事の時点。その後の変化は未確認なので所有者には入れていない）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "http://www.tatemonokiroku.com/2018/12/100.html",
+     "note": "建築主／インテック、住友商事、住友生命保険。設計・施工／竹中工務店、佐藤工業、千代田化工建設。所有はインベスコ・オフィス・ジェイリート（2018年12月の記事の時点。その後の変化は未確認なので所有者には入れていない）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "佐藤工業",
+     "source_url": "http://www.tatemonokiroku.com/2018/12/100.html",
+     "note": "建築主／インテック、住友商事、住友生命保険。設計・施工／竹中工務店、佐藤工業、千代田化工建設。所有はインベスコ・オフィス・ジェイリート（2018年12月の記事の時点。その後の変化は未確認なので所有者には入れていない）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "千代田化工建設",
+     "source_url": "http://www.tatemonokiroku.com/2018/12/100.html",
+     "note": "建築主／インテック、住友商事、住友生命保険。設計・施工／竹中工務店、佐藤工業、千代田化工建設。所有はインベスコ・オフィス・ジェイリート（2018年12月の記事の時点。その後の変化は未確認なので所有者には入れていない）"
+    }
+   ],
+   "memo": "新浦島町1-1-25、地上18階・78.9mで一致。",
+   "completed_year": 1990
+  },
+  "way/89181063": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "横浜地方裁判所庁舎",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "国土交通省関東地方整備局",
+     "source_url": "https://bb-building.net/city/info/3236.html",
+     "note": "建築主：国土交通省関東地方整備局、設計：梓設計、施工：大成建設・間組など（2000年）"
+    },
+    {
+     "role": "designer",
+     "company": "梓設計",
+     "source_url": "https://bb-building.net/city/info/3236.html",
+     "note": "建築主：国土交通省関東地方整備局、設計：梓設計、施工：大成建設・間組など（2000年）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://bb-building.net/city/info/3236.html",
+     "note": "建築主：国土交通省関東地方整備局、設計：梓設計、施工：大成建設・間組など（2000年）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "間組",
+     "source_url": "https://bb-building.net/city/info/3236.html",
+     "note": "建築主：国土交通省関東地方整備局、設計：梓設計、施工：大成建設・間組など（2000年）"
+    }
+   ],
+   "memo": "日本大通9、13階。資料の座標が4m。",
+   "completed_year": 2000
+  },
+  "way/23877042": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "NTT東日本 さいたま新都心ビル（さいたまメディアウェーブ）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東日本電信電話",
+     "source_url": "http://www.tatemonokiroku.com/2014/06/ntt.html",
+     "note": "建築主：東日本電信電話、設計・監理：エヌ・ティ・ティ ファシリティーズ、施工：共同企業体の構成会社（2004年7月竣工）"
+    },
+    {
+     "role": "designer",
+     "company": "エヌ・ティ・ティ ファシリティーズ",
+     "source_url": "http://www.tatemonokiroku.com/2014/06/ntt.html",
+     "note": "建築主：東日本電信電話、設計・監理：エヌ・ティ・ティ ファシリティーズ、施工：共同企業体の構成会社（2004年7月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "http://www.tatemonokiroku.com/2014/06/ntt.html",
+     "note": "建築主：東日本電信電話、設計・監理：エヌ・ティ・ティ ファシリティーズ、施工：共同企業体の構成会社（2004年7月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "http://www.tatemonokiroku.com/2014/06/ntt.html",
+     "note": "建築主：東日本電信電話、設計・監理：エヌ・ティ・ティ ファシリティーズ、施工：共同企業体の構成会社（2004年7月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "共立建設",
+     "source_url": "http://www.tatemonokiroku.com/2014/06/ntt.html",
+     "note": "建築主：東日本電信電話、設計・監理：エヌ・ティ・ティ ファシリティーズ、施工：共同企業体の構成会社（2004年7月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "http://www.tatemonokiroku.com/2014/06/ntt.html",
+     "note": "建築主：東日本電信電話、設計・監理：エヌ・ティ・ティ ファシリティーズ、施工：共同企業体の構成会社（2004年7月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "西松建設",
+     "source_url": "http://www.tatemonokiroku.com/2014/06/ntt.html",
+     "note": "建築主：東日本電信電話、設計・監理：エヌ・ティ・ティ ファシリティーズ、施工：共同企業体の構成会社（2004年7月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "錢高組",
+     "source_url": "http://www.tatemonokiroku.com/2014/06/ntt.html",
+     "note": "建築主：東日本電信電話、設計・監理：エヌ・ティ・ティ ファシリティーズ、施工：共同企業体の構成会社（2004年7月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "ナカノフドー建設",
+     "source_url": "http://www.tatemonokiroku.com/2014/06/ntt.html",
+     "note": "建築主：東日本電信電話、設計・監理：エヌ・ティ・ティ ファシリティーズ、施工：共同企業体の構成会社（2004年7月竣工）"
+    }
+   ],
+   "memo": "中央区新都心9、地上15階・約78mで一致。",
+   "completed_year": 2004
+  },
+  "way/172386953": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "プラティーヌ大宮",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "http://www.tatemonokiroku.com/2014/06/blog-post_56.html",
+     "note": "建築主：住友不動産（2010年2月竣工）"
+    }
+   ],
+   "memo": "仲町3-36-1、地上16階で一致。",
+   "completed_year": 2010
+  },
+  "way/307559311": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "藤澤ビルディング",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "不二ビルディング",
+     "source_url": "http://www.tatemonokiroku.com/2018/05/blog-post.html",
+     "note": "所有者／株式会社不二ビルディング（2018年5月の記事の時点）"
+    }
+   ],
+   "memo": "荻窪4-30-16、地上17階・75.70mで一致。",
+   "completed_year": 1987
+  },
+  "way/281562629": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "シーノ大宮サウスウィング",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大宮鐘塚A地区市街地再開発組合",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/028.html",
+     "note": "建築主：大宮鐘塚A地区市街地再開発組合、施工：大成・大林・東亜・三ツ和建設工事特別共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/028.html",
+     "note": "建築主：大宮鐘塚A地区市街地再開発組合、施工：大成・大林・東亜・三ツ和建設工事特別共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/028.html",
+     "note": "建築主：大宮鐘塚A地区市街地再開発組合、施工：大成・大林・東亜・三ツ和建設工事特別共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東亜建設工業",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/028.html",
+     "note": "建築主：大宮鐘塚A地区市街地再開発組合、施工：大成・大林・東亜・三ツ和建設工事特別共同企業体"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所",
+     "source_url": "http://www.tatemonokiroku.com/2014/05/blog-post_50.html",
+     "note": "設計：三菱地所、施工：大成建設"
+    }
+   ],
+   "memo": "桜木町1-10-17、地上19階・86.57mで一致。",
+   "completed_year": 2004
+  },
+  "way/769176176": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "武蔵野銀行本店ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "武蔵野銀行",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/202126.html",
+     "note": "建築主：武蔵野銀行、設計：日建設計、施工：共同企業体の構成会社（2021年9月竣工）"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/202126.html",
+     "note": "建築主：武蔵野銀行、設計：日建設計、施工：共同企業体の構成会社（2021年9月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/202126.html",
+     "note": "建築主：武蔵野銀行、設計：日建設計、施工：共同企業体の構成会社（2021年9月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "ユーディケー",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/202126.html",
+     "note": "建築主：武蔵野銀行、設計：日建設計、施工：共同企業体の構成会社（2021年9月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "伊田テクノス",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/202126.html",
+     "note": "建築主：武蔵野銀行、設計：日建設計、施工：共同企業体の構成会社（2021年9月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "住協建設",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/202126.html",
+     "note": "建築主：武蔵野銀行、設計：日建設計、施工：共同企業体の構成会社（2021年9月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "田中工務店",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/202126.html",
+     "note": "建築主：武蔵野銀行、設計：日建設計、施工：共同企業体の構成会社（2021年9月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "千代本興業",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/202126.html",
+     "note": "建築主：武蔵野銀行、設計：日建設計、施工：共同企業体の構成会社（2021年9月竣工）"
+    }
+   ],
+   "memo": "桜木町1-10-8、地上13階・91.20mで一致。",
+   "completed_year": 2021
+  },
+  "way/27216915": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "シーノ大宮ノースウィング",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "大宮鐘塚A地区市街地再開発組合",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/026.html",
+     "note": "建築主：大宮鐘塚A地区市街地再開発組合、施工：大成・大林・東亜・三ツ和建設工事特別共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/026.html",
+     "note": "建築主：大宮鐘塚A地区市街地再開発組合、施工：大成・大林・東亜・三ツ和建設工事特別共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/026.html",
+     "note": "建築主：大宮鐘塚A地区市街地再開発組合、施工：大成・大林・東亜・三ツ和建設工事特別共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東亜建設工業",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/01/026.html",
+     "note": "建築主：大宮鐘塚A地区市街地再開発組合、施工：大成・大林・東亜・三ツ和建設工事特別共同企業体"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所",
+     "source_url": "http://www.tatemonokiroku.com/2014/05/blog-post_21.html",
+     "note": "設計：三菱地所、所有者：日本ビルファンド投資法人（2014年5月の記事の時点）"
+    },
+    {
+     "role": "owner",
+     "company": "日本ビルファンド投資法人",
+     "source_url": "http://www.tatemonokiroku.com/2014/05/blog-post_21.html",
+     "note": "設計：三菱地所、所有者：日本ビルファンド投資法人（2014年5月の記事の時点）"
+    }
+   ],
+   "memo": "桜木町1-10-16、地上20階・89.68mで一致。",
+   "completed_year": 2004
+  },
+  "way/584382655": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "グレーシアタワー二俣川",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "二俣川駅南口地区市街地再開発組合",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/201833.html",
+     "note": "建築主：二俣川駅南口地区市街地再開発組合、参加組合員：相鉄不動産・三井不動産レジデンシャル・野村不動産、施工：大成建設"
+    },
+    {
+     "role": "developer",
+     "company": "相鉄不動産",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/201833.html",
+     "note": "建築主：二俣川駅南口地区市街地再開発組合、参加組合員：相鉄不動産・三井不動産レジデンシャル・野村不動産、施工：大成建設"
+    },
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/201833.html",
+     "note": "建築主：二俣川駅南口地区市街地再開発組合、参加組合員：相鉄不動産・三井不動産レジデンシャル・野村不動産、施工：大成建設"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/201833.html",
+     "note": "建築主：二俣川駅南口地区市街地再開発組合、参加組合員：相鉄不動産・三井不動産レジデンシャル・野村不動産、施工：大成建設"
+    },
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/201833.html",
+     "note": "建築主：二俣川駅南口地区市街地再開発組合、参加組合員：相鉄不動産・三井不動産レジデンシャル・野村不動産、施工：大成建設"
+    },
+    {
+     "role": "designer",
+     "company": "アール・アイ・エー",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/201833.html",
+     "note": "建築主：二俣川駅南口地区市街地再開発組合、参加組合員：相鉄不動産・三井不動産レジデンシャル・野村不動産、施工：大成建設"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyskysky.net/building-japan/14kanagawa/01/201833.html",
+     "note": "建築主：二俣川駅南口地区市街地再開発組合、参加組合員：相鉄不動産・三井不動産レジデンシャル・野村不動産、施工：大成建設"
+    }
+   ],
+   "memo": "二俣川2-50-1、地上29階・99.73mで一致。",
+   "completed_year": 2018
+  },
+  "way/875192060": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "あいおいニッセイ同和損保 聖蹟桜ヶ丘センター",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "あいおいニッセイ同和損害保険",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/224/202136.html",
+     "note": "建築主：あいおいニッセイ同和損害保険、設計・施工：大成建設（2020年6月竣工）"
+    },
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/224/202136.html",
+     "note": "建築主：あいおいニッセイ同和損害保険、設計・施工：大成建設（2020年6月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/224/202136.html",
+     "note": "建築主：あいおいニッセイ同和損害保険、設計・施工：大成建設（2020年6月竣工）"
+    }
+   ],
+   "memo": "関戸1-7-2、地上17階・82.62m、建築面積3,893㎡で一致。",
+   "completed_year": 2020
+  },
+  "way/847529122": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "帝京大学八王子キャンパス SORATIO SQUARE",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "学校法人帝京大学",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/201/201546.html",
+     "note": "建築主：学校法人帝京大学、設計・監理：NTTファシリティーズ、施工：大林組"
+    },
+    {
+     "role": "designer",
+     "company": "NTTファシリティーズ",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/201/201546.html",
+     "note": "建築主：学校法人帝京大学、設計・監理：NTTファシリティーズ、施工：大林組"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyskysky.net/building-japan/13tokyo/201/201546.html",
+     "note": "建築主：学校法人帝京大学、設計・監理：NTTファシリティーズ、施工：大林組"
+    }
+   ],
+   "memo": "多摩市和田1208ほか・八王子市大塚359、地上22階・99.79mで一致。",
+   "completed_year": 2015
+  },
+  "way/169597597": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "リプレ川口一番街 1号棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住宅・都市整備公団",
+     "source_url": "https://skyskysky.net/building-japan/11saitama/02/018.html",
+     "note": "建築主：住宅・都市整備公団（1993年3月工事完了公告）"
+    }
+   ],
+   "memo": "川口三丁目、地上25階の団地型の再開発。棟ごとの施工会社は資料で分かれていないため入れていない。",
+   "completed_year": 1993
+  },
+  "way/145247148": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "麹町会館（ホテル ルポール麹町）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "地方職員共済組合",
+     "source_url": "https://skyscraperclub.com/?p=13275",
+     "note": "建築主：地方職員共済組合、設計：佐藤総合計画、施工：竹中工務店・日東建設共同企業体"
+    },
+    {
+     "role": "designer",
+     "company": "佐藤総合計画",
+     "source_url": "https://skyscraperclub.com/?p=13275",
+     "note": "建築主：地方職員共済組合、設計：佐藤総合計画、施工：竹中工務店・日東建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyscraperclub.com/?p=13275",
+     "note": "建築主：地方職員共済組合、設計：佐藤総合計画、施工：竹中工務店・日東建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "日東建設",
+     "source_url": "https://skyscraperclub.com/?p=13275",
+     "note": "建築主：地方職員共済組合、設計：佐藤総合計画、施工：竹中工務店・日東建設共同企業体"
+    }
+   ],
+   "memo": "平河町2-4-3、地上15階・最高65.36m（実測70m）。",
+   "completed_year": 1998
+  },
+  "way/149861775": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "バーク芝浦（BARQUE芝浦）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京都",
+     "source_url": "https://skyscraperclub.com/?p=16579",
+     "note": "建築主：東京都、設計：梓設計、施工：大成・三井・徳倉JV"
+    },
+    {
+     "role": "designer",
+     "company": "梓設計",
+     "source_url": "https://skyscraperclub.com/?p=16579",
+     "note": "建築主：東京都、設計：梓設計、施工：大成・三井・徳倉JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=16579",
+     "note": "建築主：東京都、設計：梓設計、施工：大成・三井・徳倉JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://skyscraperclub.com/?p=16579",
+     "note": "建築主：東京都、設計：梓設計、施工：大成・三井・徳倉JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "徳倉建設",
+     "source_url": "https://skyscraperclub.com/?p=16579",
+     "note": "建築主：東京都、設計：梓設計、施工：大成・三井・徳倉JV"
+    }
+   ],
+   "memo": "海岸3-26-1、地上14階・63.90mで一致。",
+   "completed_year": 1992
+  },
+  "way/1058030656": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "北里大学プラチナタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "学校法人北里研究所",
+     "source_url": "https://skyscraperclub.com/?p=26774",
+     "note": "建築主：学校法人北里研究所、設計：日本設計、施工：戸田建設東京支店"
+    },
+    {
+     "role": "designer",
+     "company": "日本設計",
+     "source_url": "https://skyscraperclub.com/?p=26774",
+     "note": "建築主：学校法人北里研究所、設計：日本設計、施工：戸田建設東京支店"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://skyscraperclub.com/?p=26774",
+     "note": "建築主：学校法人北里研究所、設計：日本設計、施工：戸田建設東京支店"
+    }
+   ],
+   "memo": "白金5-9-1、地上14階・67.03mで一致。",
+   "completed_year": 2017
+  },
+  "way/162082935": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ソアールタワー市ヶ谷の丘",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東急不動産",
+     "source_url": "https://skyscraperclub.com/?p=24932",
+     "note": "建築主：東急不動産、東京建物、セントラル総合開発。設計：UG都市建築、施工：戸田建設"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://skyscraperclub.com/?p=24932",
+     "note": "建築主：東急不動産、東京建物、セントラル総合開発。設計：UG都市建築、施工：戸田建設"
+    },
+    {
+     "role": "developer",
+     "company": "セントラル総合開発",
+     "source_url": "https://skyscraperclub.com/?p=24932",
+     "note": "建築主：東急不動産、東京建物、セントラル総合開発。設計：UG都市建築、施工：戸田建設"
+    },
+    {
+     "role": "designer",
+     "company": "UG都市建築",
+     "source_url": "https://skyscraperclub.com/?p=24932",
+     "note": "建築主：東急不動産、東京建物、セントラル総合開発。設計：UG都市建築、施工：戸田建設"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://skyscraperclub.com/?p=24932",
+     "note": "建築主：東急不動産、東京建物、セントラル総合開発。設計：UG都市建築、施工：戸田建設"
+    }
+   ],
+   "memo": "市谷甲良町2-14、地上19階・66.85mで一致。",
+   "completed_year": 2003
+  },
+  "way/158475241": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "シタディーン・ノース新宿東京（旧・ハンドレッドステイ東京新宿、ホテル海洋）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本海事科学振興財団",
+     "source_url": "https://skyscraperclub.com/?p=15989",
+     "note": "建築主：財団法人日本海事科学振興財団、設計：日本設計、施工：戸田建設（1992年の建設時。今の所有者は未確認）"
+    },
+    {
+     "role": "designer",
+     "company": "日本設計",
+     "source_url": "https://skyscraperclub.com/?p=15989",
+     "note": "建築主：財団法人日本海事科学振興財団、設計：日本設計、施工：戸田建設（1992年の建設時。今の所有者は未確認）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://skyscraperclub.com/?p=15989",
+     "note": "建築主：財団法人日本海事科学振興財団、設計：日本設計、施工：戸田建設（1992年の建設時。今の所有者は未確認）"
+    }
+   ],
+   "memo": "百人町2-27、最高90.00mで一致（地図の高さも90m）。",
+   "completed_year": 1992
+  },
+  "way/227907878": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "東京科学大学（旧・東京医科歯科大学）3号館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京医科歯科大学",
+     "source_url": "https://skyscraperclub.com/?p=8808",
+     "note": "建築主：東京医科歯科大学、設計：同大学施設部、施工：戸田建設"
+    },
+    {
+     "role": "designer",
+     "company": "東京医科歯科大学",
+     "source_url": "https://skyscraperclub.com/?p=8808",
+     "note": "建築主：東京医科歯科大学、設計：同大学施設部、施工：戸田建設"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://skyscraperclub.com/?p=8808",
+     "note": "建築主：東京医科歯科大学、設計：同大学施設部、施工：戸田建設"
+    }
+   ],
+   "memo": "湯島1-5-45、地上20階・最高90.65mで一致。",
+   "completed_year": 2004
+  },
+  "way/137625399": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "東京大学 医学部教育研究棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "国立大学法人東京大学",
+     "source_url": "https://skyscraperclub.com/?p=25884",
+     "note": "建築主：国立大学法人東京大学、設計：同施設部、施工：大成・戸田・辻特定建設工事共同企業体"
+    },
+    {
+     "role": "designer",
+     "company": "国立大学法人東京大学",
+     "source_url": "https://skyscraperclub.com/?p=25884",
+     "note": "建築主：国立大学法人東京大学、設計：同施設部、施工：大成・戸田・辻特定建設工事共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://skyscraperclub.com/?p=25884",
+     "note": "建築主：国立大学法人東京大学、設計：同施設部、施工：大成・戸田・辻特定建設工事共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://skyscraperclub.com/?p=25884",
+     "note": "建築主：国立大学法人東京大学、設計：同施設部、施工：大成・戸田・辻特定建設工事共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "辻建設",
+     "source_url": "https://skyscraperclub.com/?p=25884",
+     "note": "建築主：国立大学法人東京大学、設計：同施設部、施工：大成・戸田・辻特定建設工事共同企業体"
+    }
+   ],
+   "memo": "本郷7-3-1、地上14階・72.1mで一致。",
+   "completed_year": 2005
+  },
+  "way/152621662": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "住宅金融支援機構本店ビル（旧・住宅金融公庫本店）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱信託銀行",
+     "source_url": "https://skyscraperclub.com/?p=11882",
+     "note": "建築主：三菱信託銀行、設計：日建設計、施工：鹿島ほか4社JV"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://skyscraperclub.com/?p=11882",
+     "note": "建築主：三菱信託銀行、設計：日建設計、施工：鹿島ほか4社JV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=11882",
+     "note": "建築主：三菱信託銀行、設計：日建設計、施工：鹿島ほか4社JV"
+    }
+   ],
+   "memo": "後楽1-4-10、地上16階・90.70mで一致。",
+   "completed_year": 1994
+  },
+  "way/173873508": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "中央大学 後楽園キャンパス 3号館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "学校法人中央大学",
+     "source_url": "https://skyscraperclub.com/?p=25998",
+     "note": "建築主：学校法人中央大学、設計：日建設計、施工：清水建設"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://skyscraperclub.com/?p=25998",
+     "note": "建築主：学校法人中央大学、設計：日建設計、施工：清水建設"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=25998",
+     "note": "建築主：学校法人中央大学、設計：日建設計、施工：清水建設"
+    }
+   ],
+   "memo": "春日1-13-27、地上14階・71.20mで一致。",
+   "completed_year": 2003
+  },
+  "way/170465329": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "平和本社ビル",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "平和",
+     "source_url": "https://skyscraperclub.com/?p=20529",
+     "note": "建築主：平和、設計・監理：前田建設工業、施工：前田建設工業東京建築支店（2013年11月竣工）"
+    },
+    {
+     "role": "designer",
+     "company": "前田建設工業",
+     "source_url": "https://skyscraperclub.com/?p=20529",
+     "note": "建築主：平和、設計・監理：前田建設工業、施工：前田建設工業東京建築支店（2013年11月竣工）"
+    },
+    {
+     "role": "general_contractor",
+     "company": "前田建設工業",
+     "source_url": "https://skyscraperclub.com/?p=20529",
+     "note": "建築主：平和、設計・監理：前田建設工業、施工：前田建設工業東京建築支店（2013年11月竣工）"
+    }
+   ],
+   "memo": "東上野1-16-1、地上16階・80.30mで一致。",
+   "completed_year": 2013
+  },
+  "way/245015715": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "昭和医科大学病院 入院棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "学校法人昭和大学",
+     "source_url": "https://skyscraperclub.com/?p=24480",
+     "note": "建築主：学校法人昭和大学、設計：アルコム・設備技術研究所、施工：清水建設・戸田建設共同企業体"
+    },
+    {
+     "role": "designer",
+     "company": "アルコム",
+     "source_url": "https://skyscraperclub.com/?p=24480",
+     "note": "建築主：学校法人昭和大学、設計：アルコム・設備技術研究所、施工：清水建設・戸田建設共同企業体"
+    },
+    {
+     "role": "designer",
+     "company": "設備技術研究所",
+     "source_url": "https://skyscraperclub.com/?p=24480",
+     "note": "建築主：学校法人昭和大学、設計：アルコム・設備技術研究所、施工：清水建設・戸田建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=24480",
+     "note": "建築主：学校法人昭和大学、設計：アルコム・設備技術研究所、施工：清水建設・戸田建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://skyscraperclub.com/?p=24480",
+     "note": "建築主：学校法人昭和大学、設計：アルコム・設備技術研究所、施工：清水建設・戸田建設共同企業体"
+    }
+   ],
+   "memo": "旗の台1-5-8、地上17階・最高74.55mで一致。",
+   "completed_year": 1980
+  },
+  "way/511991759": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ステーションツインタワーズ糀谷 フロントウエスト",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "糀谷駅前地区市街地再開発組合",
+     "source_url": "https://skyscraperclub.com/?p=14477",
+     "note": "建築主：糀谷駅前地区市街地再開発組合（参加組合員：首都圏不燃建築公社、旭化成不動産レジデンス）、設計：山下設計、施工：戸田建設東京支店"
+    },
+    {
+     "role": "developer",
+     "company": "首都圏不燃建築公社",
+     "source_url": "https://skyscraperclub.com/?p=14477",
+     "note": "建築主：糀谷駅前地区市街地再開発組合（参加組合員：首都圏不燃建築公社、旭化成不動産レジデンス）、設計：山下設計、施工：戸田建設東京支店"
+    },
+    {
+     "role": "developer",
+     "company": "旭化成不動産レジデンス",
+     "source_url": "https://skyscraperclub.com/?p=14477",
+     "note": "建築主：糀谷駅前地区市街地再開発組合（参加組合員：首都圏不燃建築公社、旭化成不動産レジデンス）、設計：山下設計、施工：戸田建設東京支店"
+    },
+    {
+     "role": "designer",
+     "company": "山下設計",
+     "source_url": "https://skyscraperclub.com/?p=14477",
+     "note": "建築主：糀谷駅前地区市街地再開発組合（参加組合員：首都圏不燃建築公社、旭化成不動産レジデンス）、設計：山下設計、施工：戸田建設東京支店"
+    },
+    {
+     "role": "general_contractor",
+     "company": "戸田建設",
+     "source_url": "https://skyscraperclub.com/?p=14477",
+     "note": "建築主：糀谷駅前地区市街地再開発組合（参加組合員：首都圏不燃建築公社、旭化成不動産レジデンス）、設計：山下設計、施工：戸田建設東京支店"
+    }
+   ],
+   "memo": "西糀谷4-29-16、地上20階・最高64.75mで一致。",
+   "completed_year": 2016
+  },
+  "way/219902032": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ル・サンク アイリスタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "NIPPOコーポレーション",
+     "source_url": "https://skyscraperclub.com/?p=14466",
+     "note": "建築主：NIPPOコーポレーション、設計：石本・吉井・竹中設計共同企業体、施工：竹中工務店"
+    },
+    {
+     "role": "designer",
+     "company": "石本建築事務所",
+     "source_url": "https://skyscraperclub.com/?p=14466",
+     "note": "建築主：NIPPOコーポレーション、設計：石本・吉井・竹中設計共同企業体、施工：竹中工務店"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://skyscraperclub.com/?p=14466",
+     "note": "建築主：NIPPOコーポレーション、設計：石本・吉井・竹中設計共同企業体、施工：竹中工務店"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyscraperclub.com/?p=14466",
+     "note": "建築主：NIPPOコーポレーション、設計：石本・吉井・竹中設計共同企業体、施工：竹中工務店"
+    }
+   ],
+   "memo": "蒲田3-19-4、地上20階・最高72.05mで一致。",
+   "completed_year": 2005
+  },
+  "way/127879236": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "キヤノン本社棟（ビルH）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "キヤノン",
+     "source_url": "https://skyscraperclub.com/?p=10089",
+     "note": "建築主：キヤノン、設計：大林組、リチャード・マイヤー＆パートナーズ、施工：大林組"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://skyscraperclub.com/?p=10089",
+     "note": "建築主：キヤノン、設計：大林組、リチャード・マイヤー＆パートナーズ、施工：大林組"
+    },
+    {
+     "role": "designer",
+     "company": "リチャード・マイヤー＆パートナーズ",
+     "source_url": "https://skyscraperclub.com/?p=10089",
+     "note": "建築主：キヤノン、設計：大林組、リチャード・マイヤー＆パートナーズ、施工：大林組"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyscraperclub.com/?p=10089",
+     "note": "建築主：キヤノン、設計：大林組、リチャード・マイヤー＆パートナーズ、施工：大林組"
+    }
+   ],
+   "memo": "下丸子3-30-2、最高86.96m（実測89.5m）。敷地内でこの高さは本社棟だけ。",
+   "completed_year": 2002
+  },
+  "way/127879219": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "キヤノン研究所 A棟（ビルA）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "キヤノン",
+     "source_url": "https://skyscraperclub.com/?p=14566",
+     "note": "建築主：キヤノン、設計：日建設計、施工：大林・フジタJV"
+    },
+    {
+     "role": "designer",
+     "company": "日建設計",
+     "source_url": "https://skyscraperclub.com/?p=14566",
+     "note": "建築主：キヤノン、設計：日建設計、施工：大林・フジタJV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大林組",
+     "source_url": "https://skyscraperclub.com/?p=14566",
+     "note": "建築主：キヤノン、設計：日建設計、施工：大林・フジタJV"
+    },
+    {
+     "role": "general_contractor",
+     "company": "フジタ",
+     "source_url": "https://skyscraperclub.com/?p=14566",
+     "note": "建築主：キヤノン、設計：日建設計、施工：大林・フジタJV"
+    }
+   ],
+   "memo": "下丸子3-30-3、地上14階・72.85mで一致。",
+   "completed_year": 1992
+  },
+  "way/628518610": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ヴィルヌーブタワー駒沢",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野沢四丁目地区市街地再開発組合",
+     "source_url": "https://skyscraperclub.com/?p=20637",
+     "note": "建築主：野沢四丁目地区市街地再開発組合、設計：日建ハウジングシステム、施工：鹿島建設"
+    },
+    {
+     "role": "designer",
+     "company": "日建ハウジングシステム",
+     "source_url": "https://skyscraperclub.com/?p=20637",
+     "note": "建築主：野沢四丁目地区市街地再開発組合、設計：日建ハウジングシステム、施工：鹿島建設"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=20637",
+     "note": "建築主：野沢四丁目地区市街地再開発組合、設計：日建ハウジングシステム、施工：鹿島建設"
+    }
+   ],
+   "memo": "野沢4-24-1、地上23階・最高82.50mで一致。",
+   "completed_year": 1999
+  },
+  "way/1415798567": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "アーバンフラッツ池袋プレミアム（旧・池袋デュープレックスタワー）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "デュープレックス・イレブンス",
+     "source_url": "https://skyscraperclub.com/?p=5453",
+     "note": "建築主：デュープレックス・イレブンス、設計：トルテック都市建築設計事務所、施工：福田組"
+    },
+    {
+     "role": "designer",
+     "company": "トルテック都市建築設計事務所",
+     "source_url": "https://skyscraperclub.com/?p=5453",
+     "note": "建築主：デュープレックス・イレブンス、設計：トルテック都市建築設計事務所、施工：福田組"
+    },
+    {
+     "role": "general_contractor",
+     "company": "福田組",
+     "source_url": "https://skyscraperclub.com/?p=5453",
+     "note": "建築主：デュープレックス・イレブンス、設計：トルテック都市建築設計事務所、施工：福田組"
+    }
+   ],
+   "memo": "西池袋1-9-2、地上27階・85.82mで一致。",
+   "completed_year": 2007
+  },
+  "way/249847152": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "東京メガシティ",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住友不動産",
+     "source_url": "https://skyscraperclub.com/?p=21030",
+     "note": "建築主：住友不動産、ニチモ。設計：エンドウ・アソシエイツ、長谷工コーポレーション。施工：長谷工コーポレーション"
+    },
+    {
+     "role": "developer",
+     "company": "ニチモ",
+     "source_url": "https://skyscraperclub.com/?p=21030",
+     "note": "建築主：住友不動産、ニチモ。設計：エンドウ・アソシエイツ、長谷工コーポレーション。施工：長谷工コーポレーション"
+    },
+    {
+     "role": "designer",
+     "company": "エンドウ・アソシエイツ",
+     "source_url": "https://skyscraperclub.com/?p=21030",
+     "note": "建築主：住友不動産、ニチモ。設計：エンドウ・アソシエイツ、長谷工コーポレーション。施工：長谷工コーポレーション"
+    },
+    {
+     "role": "designer",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://skyscraperclub.com/?p=21030",
+     "note": "建築主：住友不動産、ニチモ。設計：エンドウ・アソシエイツ、長谷工コーポレーション。施工：長谷工コーポレーション"
+    },
+    {
+     "role": "general_contractor",
+     "company": "長谷工コーポレーション",
+     "source_url": "https://skyscraperclub.com/?p=21030",
+     "note": "建築主：住友不動産、ニチモ。設計：エンドウ・アソシエイツ、長谷工コーポレーション。施工：長谷工コーポレーション"
+    }
+   ],
+   "memo": "赤羽北3-26、59.94mで一致。5棟のうちどの棟かは決めていない（会社は全棟共通）。",
+   "completed_year": 2004
+  },
+  "way/637588620": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "光が丘パークタウン プロムナード十番街 1号棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "住宅・都市整備公団",
+     "source_url": "https://skyscraperclub.com/?p=10944",
+     "note": "建築主：住宅・都市整備公団東京支社、設計：同公団・竹中工務店、施工：竹中工務店"
+    },
+    {
+     "role": "designer",
+     "company": "住宅・都市整備公団",
+     "source_url": "https://skyscraperclub.com/?p=10944",
+     "note": "建築主：住宅・都市整備公団東京支社、設計：同公団・竹中工務店、施工：竹中工務店"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://skyscraperclub.com/?p=10944",
+     "note": "建築主：住宅・都市整備公団東京支社、設計：同公団・竹中工務店、施工：竹中工務店"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://skyscraperclub.com/?p=10944",
+     "note": "建築主：住宅・都市整備公団東京支社、設計：同公団・竹中工務店、施工：竹中工務店"
+    }
+   ],
+   "memo": "光が丘2-10-1、地上30階・93.85mで一致。",
+   "completed_year": 1987
+  },
+  "way/163037175": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "清新中央ハイツ 1-6号棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "日本住宅公団",
+     "source_url": "https://skyscraperclub.com/?p=16164",
+     "note": "建築主・設計：日本住宅公団、施工：三井建設"
+    },
+    {
+     "role": "designer",
+     "company": "日本住宅公団",
+     "source_url": "https://skyscraperclub.com/?p=16164",
+     "note": "建築主・設計：日本住宅公団、施工：三井建設"
+    },
+    {
+     "role": "general_contractor",
+     "company": "三井建設",
+     "source_url": "https://skyscraperclub.com/?p=16164",
+     "note": "建築主・設計：日本住宅公団、施工：三井建設"
+    }
+   ],
+   "memo": "清新町1-1-6、地上23階・最高74.2mで一致（地図の元の名前も「1-6号棟」）。",
+   "completed_year": 1985
+  },
+  "way/27762380": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "東京工科大学 片柳研究所棟",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "学校法人片柳学園",
+     "source_url": "https://skyscraperclub.com/?p=20186",
+     "note": "建築主：学校法人片柳学園、設計：久米設計、施工：鹿島建設・熊谷組建設共同企業体"
+    },
+    {
+     "role": "designer",
+     "company": "久米設計",
+     "source_url": "https://skyscraperclub.com/?p=20186",
+     "note": "建築主：学校法人片柳学園、設計：久米設計、施工：鹿島建設・熊谷組建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=20186",
+     "note": "建築主：学校法人片柳学園、設計：久米設計、施工：鹿島建設・熊谷組建設共同企業体"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://skyscraperclub.com/?p=20186",
+     "note": "建築主：学校法人片柳学園、設計：久米設計、施工：鹿島建設・熊谷組建設共同企業体"
+    }
+   ],
+   "memo": "片倉町1404-1、地上16階・高さ78m（最高86m）で一致。",
+   "completed_year": 2003
+  },
+  "way/813343619": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "ガーデンセシア弐番館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://skyscraperclub.com/?p=14870",
+     "note": "建築主：三菱地所、東京建物。設計：三菱地所、施工：東急建設、小松建設工業"
+    },
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://skyscraperclub.com/?p=14870",
+     "note": "建築主：三菱地所、東京建物。設計：三菱地所、施工：東急建設、小松建設工業"
+    },
+    {
+     "role": "designer",
+     "company": "三菱地所",
+     "source_url": "https://skyscraperclub.com/?p=14870",
+     "note": "建築主：三菱地所、東京建物。設計：三菱地所、施工：東急建設、小松建設工業"
+    },
+    {
+     "role": "general_contractor",
+     "company": "東急建設",
+     "source_url": "https://skyscraperclub.com/?p=14870",
+     "note": "建築主：三菱地所、東京建物。設計：三菱地所、施工：東急建設、小松建設工業"
+    },
+    {
+     "role": "general_contractor",
+     "company": "小松建設工業",
+     "source_url": "https://skyscraperclub.com/?p=14870",
+     "note": "建築主：三菱地所、東京建物。設計：三菱地所、施工：東急建設、小松建設工業"
+    }
+   ],
+   "memo": "南町田5-14-2、地上20階・最高63.90mで一致。",
+   "completed_year": 2000
+  },
+  "way/49697017": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "明星大学 日野キャンパス 27号館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "学校法人明星学苑",
+     "source_url": "https://skyscraperclub.com/?p=17520",
+     "note": "建築主：学校法人明星学苑、27号館の設計・施工：清水建設"
+    },
+    {
+     "role": "designer",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=17520",
+     "note": "建築主：学校法人明星学苑、27号館の設計・施工：清水建設"
+    },
+    {
+     "role": "general_contractor",
+     "company": "清水建設",
+     "source_url": "https://skyscraperclub.com/?p=17520",
+     "note": "建築主：学校法人明星学苑、27号館の設計・施工：清水建設"
+    }
+   ],
+   "memo": "地上19階・80.8mで一致。資料の住所は日野市程久保2-1-1で、キャンパスが八王子市東中野の境にまたがる。",
+   "completed_year": 2007
+  },
+  "way/91713928": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "明星大学 日野キャンパス 29号館（理工学部棟）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "学校法人明星学苑",
+     "source_url": "https://skyscraperclub.com/?p=17516",
+     "note": "建築主：学校法人明星学苑、設計・施工：鹿島建設"
+    },
+    {
+     "role": "designer",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=17516",
+     "note": "建築主：学校法人明星学苑、設計・施工：鹿島建設"
+    },
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://skyscraperclub.com/?p=17516",
+     "note": "建築主：学校法人明星学苑、設計・施工：鹿島建設"
+    }
+   ],
+   "memo": "地上17階・74.77mで一致。資料の住所は日野市程久保2-1-1で、キャンパスが八王子市東中野の境にまたがる。",
+   "completed_year": 2007
+  },
+  "way/449631682": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner"
+   ],
+   "name": "関東学院大学 横浜・関内キャンパス",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "学校法人関東学院",
+     "source_url": "https://digitalpr.jp/r/28268",
+     "note": "2018年の大学の発表。建設事業の共同提案者：東畑建築事務所、フジタ。計画時点の資料で、役割（設計・施工）は社名からの読み取り。完成時の確認はできていない"
+    }
+   ],
+   "memo": "万代町1-1-1、地上17階・地下2階。",
+   "completed_year": 2022
+  },
+  "way/88595155": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor"
+   ],
+   "name": "横浜メディア・ビジネスセンター",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "山下設計",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%BB%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+     "note": "設計者：山下設計"
+    }
+   ],
+   "memo": "太田町2-23、地上13階・高さ68m、2004年2月竣工。5〜7階を持っていた横浜企業経営支援財団は2019年に売却したため、所有には入れていない。",
+   "completed_year": 2004
+  },
+  "way/296784924": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "横浜ビジネスパーク NRIタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.nomura-re.co.jp/news/pdf/n2014021300781.pdf",
+     "note": "横浜ビジネスパーク全体の物件概要（2014年2月の野村不動産の発表）。建築主：野村不動産、設計管理：横浜ビジネスパーク設計室（野村不動産・大林組の共同設計）。棟ごとの記載ではない"
+    },
+    {
+     "role": "designer",
+     "company": "野村不動産",
+     "source_url": "https://www.nomura-re.co.jp/news/pdf/n2014021300781.pdf",
+     "note": "横浜ビジネスパーク全体の物件概要（2014年2月の野村不動産の発表）。建築主：野村不動産、設計管理：横浜ビジネスパーク設計室（野村不動産・大林組の共同設計）。棟ごとの記載ではない"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://www.nomura-re.co.jp/news/pdf/n2014021300781.pdf",
+     "note": "横浜ビジネスパーク全体の物件概要（2014年2月の野村不動産の発表）。建築主：野村不動産、設計管理：横浜ビジネスパーク設計室（野村不動産・大林組の共同設計）。棟ごとの記載ではない"
+    }
+   ],
+   "memo": "神戸町134、地上21階・87m（1990年3月）で一致。施工は確認できなかった。",
+   "completed_year": 1990
+  },
+  "way/296784925": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "横浜ビジネスパーク イーストタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://www.nomura-re.co.jp/news/pdf/n2014021300781.pdf",
+     "note": "横浜ビジネスパーク全体の物件概要（2014年2月の野村不動産の発表）。建築主：野村不動産、設計管理：横浜ビジネスパーク設計室（野村不動産・大林組の共同設計）。棟ごとの記載ではない"
+    },
+    {
+     "role": "designer",
+     "company": "野村不動産",
+     "source_url": "https://www.nomura-re.co.jp/news/pdf/n2014021300781.pdf",
+     "note": "横浜ビジネスパーク全体の物件概要（2014年2月の野村不動産の発表）。建築主：野村不動産、設計管理：横浜ビジネスパーク設計室（野村不動産・大林組の共同設計）。棟ごとの記載ではない"
+    },
+    {
+     "role": "designer",
+     "company": "大林組",
+     "source_url": "https://www.nomura-re.co.jp/news/pdf/n2014021300781.pdf",
+     "note": "横浜ビジネスパーク全体の物件概要（2014年2月の野村不動産の発表）。建築主：野村不動産、設計管理：横浜ビジネスパーク設計室（野村不動産・大林組の共同設計）。棟ごとの記載ではない"
+    }
+   ],
+   "memo": "神戸町134。施工は確認できなかった。"
+  },
+  "way/911314764": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "general_contractor",
+    "designer"
+   ],
+   "name": "KTビル（コーエーテクモゲームス本社・横浜東急REIホテル・KT Zepp Yokohama）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://www.kanaloco.jp/news/economy/entry-22842.html",
+     "note": "2016年の神奈川新聞。三菱地所が開発し、完成後にオフィスとホール部分をコーエーテクモゲームスに譲渡する計画。ホテルは東急REIホテル"
+    }
+   ],
+   "memo": "みなとみらい4-3-2、地上15階・81.41mで一致。鹿島の実績にある「KTビル」（2016年）は東京都の別の建物なので使っていない。",
+   "completed_year": 2020
+  },
+  "way/553427314": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "designer"
+   ],
+   "name": "志木ニュータウン 中央の森壱番街1号棟（ガーデンタワー）",
+   "relations": [
+    {
+     "role": "general_contractor",
+     "company": "鹿島建設",
+     "source_url": "https://www.kajima.co.jp/project/detail/complex_1510_011.html",
+     "note": "鹿島の実績「志木ニュータウン」（埼玉県志木市、総戸数3,201戸、1971年）。ニュータウン全体の記載で、この棟だけの施工の記載ではない"
+    }
+   ],
+   "memo": "館2丁目、20階。",
+   "completed_year": 1988
+  },
+  "way/352629466": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "東京電機大学 東京千住キャンパス5号館",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京電機大学",
+     "source_url": "https://www.nikkan.co.jp/articles/view/00415171",
+     "note": "2017年1月30日の日刊工業新聞。東京電機大学が増設棟（5号館）を完成させた"
+    }
+   ],
+   "memo": "2017年1月完成の増設棟。施工は確認できなかった。",
+   "completed_year": 2017
+  },
+  "way/243799271": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "有明の丘基幹的広域防災拠点施設 本部棟（東京臨海広域防災公園）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "内閣府",
+     "source_url": "https://www.bousai.go.jp/kohou/kouhoubousai/h20/07/news_01.html",
+     "note": "内閣府と国土交通省が整備（2008年）"
+    },
+    {
+     "role": "developer",
+     "company": "国土交通省",
+     "source_url": "https://www.bousai.go.jp/kohou/kouhoubousai/h20/07/news_01.html",
+     "note": "内閣府と国土交通省が整備（2008年）"
+    }
+   ],
+   "memo": "本部棟は地上2階で、実測73.3mは周辺の建物が混じった可能性が高い。",
+   "completed_year": 2008
+  },
+  "way/1357127326": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner"
+   ],
+   "name": "ヴィラフォンテーヌ グランド 東京有明",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "住友不動産ヴィラフォンテーヌ",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E6%98%8E%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3",
+     "note": "ホテルの欄に、設計・施工：竹中工務店、運営：住友不動産ヴィラフォンテーヌ"
+    },
+    {
+     "role": "designer",
+     "company": "竹中工務店",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E6%98%8E%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3",
+     "note": "ホテルの欄に、設計・施工：竹中工務店、運営：住友不動産ヴィラフォンテーヌ"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E6%98%8E%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3",
+     "note": "ホテルの欄に、設計・施工：竹中工務店、運営：住友不動産ヴィラフォンテーヌ"
+    }
+   ],
+   "memo": "有明2-1-5、地上16階・749室、2020年8月開業。建物の所有者は確認していない（隣の商業施設「有明ガーデン」は住友不動産の所有）。",
+   "completed_year": 2020
+  },
+  "way/419607680": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "コットンハーバータワーズ シーイースト",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%83%E3%83%88%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC%E5%9C%B0%E5%8C%BA",
+     "note": "三菱地所・野村不動産・JFE都市開発により「コットンハーバータワーズ」4棟（ベイウエスト、ベイイースト、シーウエスト、シーイースト）が建設"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%83%E3%83%88%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC%E5%9C%B0%E5%8C%BA",
+     "note": "三菱地所・野村不動産・JFE都市開発により「コットンハーバータワーズ」4棟（ベイウエスト、ベイイースト、シーウエスト、シーイースト）が建設"
+    },
+    {
+     "role": "developer",
+     "company": "JFE都市開発",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%83%E3%83%88%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC%E5%9C%B0%E5%8C%BA",
+     "note": "三菱地所・野村不動産・JFE都市開発により「コットンハーバータワーズ」4棟（ベイウエスト、ベイイースト、シーウエスト、シーイースト）が建設"
+    }
+   ],
+   "memo": "橋本町2-5-3、地上23階・75.5mで一致。施工は、同じ団地の別の棟（ベイウエスト・シーウエスト）が前田建設工業だが、この棟について使える出典がなく入れていない。",
+   "completed_year": 2006
+  },
+  "way/419607670": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "コットンハーバータワーズ ベイイースト",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三菱地所",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%83%E3%83%88%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC%E5%9C%B0%E5%8C%BA",
+     "note": "三菱地所・野村不動産・JFE都市開発により「コットンハーバータワーズ」4棟（ベイウエスト、ベイイースト、シーウエスト、シーイースト）が建設"
+    },
+    {
+     "role": "developer",
+     "company": "野村不動産",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%83%E3%83%88%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC%E5%9C%B0%E5%8C%BA",
+     "note": "三菱地所・野村不動産・JFE都市開発により「コットンハーバータワーズ」4棟（ベイウエスト、ベイイースト、シーウエスト、シーイースト）が建設"
+    },
+    {
+     "role": "developer",
+     "company": "JFE都市開発",
+     "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%83%E3%83%88%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC%E5%9C%B0%E5%8C%BA",
+     "note": "三菱地所・野村不動産・JFE都市開発により「コットンハーバータワーズ」4棟（ベイウエスト、ベイイースト、シーウエスト、シーイースト）が建設"
+    }
+   ],
+   "memo": "橋本町2-5-3、地上23階・75.5mで一致。施工は、同じ団地の別の棟（ベイウエスト・シーウエスト）が前田建設工業だが、この棟について使える出典がなく入れていない。",
+   "completed_year": 2006
+  },
+  "way/129533371": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ノクティ2（マルイファミリー溝口）",
+   "relations": [
+    {
+     "role": "property_manager",
+     "company": "みぞのくち新都市",
+     "source_url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000186/186024/17_mizonokuchishintoshi.pdf",
+     "note": "川崎市の資料。再開発ビル（ノクティプラザ）の管理・運営を行う第3セクター"
+    }
+   ],
+   "memo": "溝口1-4-1、1997年9月開業。所有者は「ノクティ2店舗施設共有者組合」で、会社ではないため入れていない。施工・設計は確認できなかった。",
+   "completed_year": 1997
+  },
+  "way/182329318": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "アトラスタワー向ヶ丘遊園",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "旭化成ホームズ",
+     "source_url": "https://www.city.kawasaki.jp/300/cmsfiles/contents/0000014/14204/193-3.pdf",
+     "note": "川崎市の環境影響評価の縦覧資料「（仮称）向ケ丘遊園駅前地区再開発事業」。指定開発行為者：旭化成ホームズ。資料の高さ79.0mがこの棟と合う"
+    }
+   ],
+   "memo": "登戸2130-2、地上23階・78.94mで一致。1階にマツモトキヨシ。施工は使える出典がなく入れていない（仲介サイトだけに記載）。",
+   "completed_year": 2008
+  },
+  "way/801840385": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "創価大学 本部棟",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "創価大学",
+     "source_url": "https://ja.wikipedia.org/wiki/%E5%89%B5%E4%BE%A1%E5%A4%A7%E5%AD%A6",
+     "note": "本部棟は1999年9月落成。法学部・法科大学院などが使用"
+    }
+   ],
+   "memo": "丹木町、地上18階、1999年9月落成。設計・施工は確認できなかった。",
+   "completed_year": 1999
+  },
+  "way/1375052660": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "創価大学 中央教育棟（地図の名前「ディスカバリーホール」は地下1階のホール）",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "創価大学",
+     "source_url": "https://souken.shingakunet.com/publication/.assets/2014_RCM188_82.pdf",
+     "note": "2014年の大学紹介記事。講演などで使う地下1階「ディスカバリーホール」、2013年9月に中央教育棟がオープン"
+    }
+   ],
+   "memo": "中央教育棟「GLOBAL SQUARE」は2013年9月オープンのツインタワー。設計・施工は確認できなかった。",
+   "completed_year": 2013
+  },
+  "way/316169845": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "横浜市立大学附属市民総合医療センター",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "公立大学法人横浜市立大学",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%A6%E9%99%84%E5%B1%9E%E5%B8%82%E6%B0%91%E7%B7%8F%E5%90%88%E5%8C%BB%E7%99%82%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+     "note": "開設者：公立大学法人横浜市立大学"
+    }
+   ],
+   "memo": "浦舟町4-57。完成年・設計・施工は確認できなかった。"
+  },
+  "way/173915892": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "東洋大学 白山キャンパス1号館",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "東洋大学",
+     "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%B4%8B%E5%A4%A7%E5%AD%A6%E7%99%BD%E5%B1%B1%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9",
+     "note": "東洋大学のキャンパス。1号館は講義棟"
+    }
+   ],
+   "memo": "白山5-28-20。設計・施工・完成年は確認できなかった。"
+  },
+  "way/362340979": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "NTTドコモビジネス千葉港ビル（旧・NTT千葉港ビル）",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "NTTドコモビジネス",
+     "source_url": "https://www.city.chiba.jp/kankyo/junkan/sangyohaikibutsu/documents/r8_pcb_mokuji.pdf",
+     "note": "千葉市の令和8年度の届出一覧に、事業者「NTTドコモビジネス株式会社」、場所「NTTドコモビジネス千葉港ビル」とある。使っている事業者としての記載で、所有の記載ではない"
+    }
+   ],
+   "memo": "千葉港8-3。建物の所有者・施工・設計は確認できなかった。"
+  },
+  "way/478536869": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "リバーシティ21 イーストタワーズ8号棟",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "都市再生機構",
+     "source_url": "https://www.ur-net.go.jp/east/news/lrmhph000000c4dg-att/ur2016_e0714_rivercity.pdf",
+     "note": "2016年7月の都市再生機構の発表。同機構が事業者に貸し、運営協定（2016年10月〜2026年9月）を結んだ。事業者に譲渡の優先交渉権があり、2026年10月以降の所有は未確認。運営の共同体の代表者：アール・エー・アセット・マネジメント"
+    },
+    {
+     "role": "operator",
+     "company": "アール・エー・アセット・マネジメント",
+     "source_url": "https://www.ur-net.go.jp/east/news/lrmhph000000c4dg-att/ur2016_e0714_rivercity.pdf",
+     "note": "2016年7月の都市再生機構の発表。同機構が事業者に貸し、運営協定（2016年10月〜2026年9月）を結んだ。事業者に譲渡の優先交渉権があり、2026年10月以降の所有は未確認。運営の共同体の代表者：アール・エー・アセット・マネジメント"
+    }
+   ],
+   "memo": "佃2-2。イーストタワーズの管理開始は1988年4月〜1999年7月で、8号棟の完成年は確認できなかった。"
+  },
+  "way/350095250": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor"
+   ],
+   "name": "ウエリス六本木",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "NTT都市開発",
+     "source_url": "https://www.t-sekkei.co.jp/%E3%82%A6%E3%82%A8%E3%83%AA%E3%82%B9%E5%85%AD%E6%9C%AC%E6%9C%A8/",
+     "note": "T設計工房の作品紹介。施主：NTT都市開発（検索結果の本文で確認）"
+    },
+    {
+     "role": "designer",
+     "company": "T設計工房",
+     "source_url": "https://www.t-sekkei.co.jp/%E3%82%A6%E3%82%A8%E3%83%AA%E3%82%B9%E5%85%AD%E6%9C%AC%E6%9C%A8/",
+     "note": "T設計工房の作品紹介。施主：NTT都市開発（検索結果の本文で確認）"
+    }
+   ],
+   "memo": "六本木3丁目、地上17階・94戸、2014年3月竣工。施工は仲介サイトだけに記載があり入れていない。",
+   "completed_year": 2014
+  },
+  "way/210722862": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "広尾タワーズ",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "磯野不動産",
+     "source_url": "http://www.hiroo-plaza.com/company/",
+     "note": "磯野不動産の会社情報。南麻布4-1-12のマンション部の仕事として「自社所有マンション管理」「当社が管理する賃貸マンションの管理・運営」とある（2026年12月閲覧）"
+    },
+    {
+     "role": "property_manager",
+     "company": "磯野不動産",
+     "source_url": "http://www.hiroo-plaza.com/company/",
+     "note": "磯野不動産の会社情報。南麻布4-1-12のマンション部の仕事として「自社所有マンション管理」「当社が管理する賃貸マンションの管理・運営」とある（2026年12月閲覧）"
+    }
+   ],
+   "memo": "南麻布4-1-12、17階。完成年と施工は使える出典がなく入れていない。"
+  },
+  "way/230522296": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ブリリア武蔵小杉",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "東京建物",
+     "source_url": "https://musashikosugi.blog.shinobi.jp/Entry/916/",
+     "note": "地域ブログ（2009年）。売主は東京建物・伊藤忠都市開発・東京機械製作所で、土地の持分は50%・49%・1%とある"
+    },
+    {
+     "role": "developer",
+     "company": "伊藤忠都市開発",
+     "source_url": "https://musashikosugi.blog.shinobi.jp/Entry/916/",
+     "note": "地域ブログ（2009年）。売主は東京建物・伊藤忠都市開発・東京機械製作所で、土地の持分は50%・49%・1%とある"
+    },
+    {
+     "role": "developer",
+     "company": "東京機械製作所",
+     "source_url": "https://musashikosugi.blog.shinobi.jp/Entry/916/",
+     "note": "地域ブログ（2009年）。売主は東京建物・伊藤忠都市開発・東京機械製作所で、土地の持分は50%・49%・1%とある"
+    }
+   ],
+   "memo": "新丸子東3-1204、地上20階。施工・設計は仲介系のサイトだけに記載があり入れていない。",
+   "completed_year": 2011
+  },
+  "way/345644640": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "チサン ホテル 横浜伊勢佐木町（旧・横浜伊勢佐木町ワシントンホテル）",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "ソラーレホテルズアンドリゾーツ",
+     "source_url": "https://www.traicy.com/?p=210165",
+     "note": "2022年6月1日にチサン ホテルとして開業、運営はソラーレ（検索結果の本文で確認）。会社名は「ソラーレ」との略記から補った"
+    }
+   ],
+   "memo": "長者町5-53、地上19階・72mで一致。1990年の開業から2021年まで藤田観光が運営。建物の所有者・施工は確認できなかった。",
+   "completed_year": 1990
+  },
+  "way/1123272406": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "埼玉医科大学病院 本館",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "学校法人埼玉医科大学",
+     "source_url": "https://www.saitama-med.ac.jp/hospital/outline/info/history.html",
+     "note": "埼玉医科大学病院の沿革。昭和49年7月 本館使用開始"
+    }
+   ],
+   "memo": "毛呂本郷38。1974年7月に本館の使用を開始（病院の沿革）。設計・施工は確認できなかった。",
+   "completed_year": 1974
+  },
+  "way/516106997": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "中央大学 市ヶ谷田町キャンパス（ミドルブリッジ）",
+   "relations": [
+    {
+     "role": "operator",
+     "company": "中央大学",
+     "source_url": "https://www.chuo-u.ac.jp/uploads/2018/10/コラム18.pdf",
+     "note": "中央大学の資料。2010年4月に市ヶ谷田町キャンパスを開校、通称「中央大学ミドルブリッジ」（検索結果の本文で確認）"
+    }
+   ],
+   "memo": "市谷田町1-18、地上15階・地下1階。既存の建物を改修して2010年4月に開校。建物の完成年・設計・施工・所有は確認できなかった。"
+  },
+  "way/196607480": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "MAX TOWER 千葉中央（マックスタワー千葉中央）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "フージャースコーポレーション",
+     "source_url": "https://www.hoosiers.co.jp/ir/lib/yuka/20080630155556.pdf",
+     "note": "フージャースコーポレーションの2008年3月期の有価証券報告書。引き渡した新築マンションに「マックスタワー千葉中央」（検索結果の本文で確認）"
+    }
+   ],
+   "memo": "新宿2-6-1、地上20階・65m、2007年6月。施工は仲介サイトだけに記載があり入れていない。",
+   "completed_year": 2007
+  },
+  "way/802059265": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ライオンズステーションタワー北越谷（パルテきたこし）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "北越谷駅東口A街区市街地再開発組合",
+     "source_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/saikaihatsu/kitakosigaya.html",
+     "note": "越谷市の公式ページ。事業主体：北越谷駅東口A街区市街地再開発組合（2002年3月に解散認可）"
+    }
+   ],
+   "memo": "大沢3-6-1、地下1階・地上28階、2001年4月竣工。大京・熊谷組の名前は仲介サイトだけに記載があり入れていない。",
+   "completed_year": 2001
+  },
+  "way/560000261": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "朝日マンション五反田",
+   "relations": [
+    {
+     "role": "owner",
+     "company": "朝日コーポレーション",
+     "source_url": "http://www.asahimansion.jp/outline.html",
+     "note": "建物の公式サイト。所有者：朝日コーポレーション、管理会社：朝日管理（検索結果の本文で確認、2026年12月時点）"
+    },
+    {
+     "role": "property_manager",
+     "company": "朝日管理",
+     "source_url": "http://www.asahimansion.jp/outline.html",
+     "note": "建物の公式サイト。所有者：朝日コーポレーション、管理会社：朝日管理（検索結果の本文で確認、2026年12月時点）"
+    }
+   ],
+   "memo": "西五反田2-28-4、地上18階・92戸、2013年4月竣工。施工は仲介サイトだけに記載があり入れていない。",
+   "completed_year": 2013
+  },
+  "way/278492505": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "クレストシティタワーズ横浜 ガーデンタワー",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ゴールドクレスト",
+     "source_url": "https://www.goldcrest.co.jp/brand/supply/",
+     "note": "ゴールドクレストの供給実績に「クレストシティタワーズ横浜」がある"
+    }
+   ],
+   "memo": "子安通3丁目、地上20階。地図の名前「ガーデンタワー」と団地名は、同じ子安通3丁目にあることから結び付けたもので、棟名を書いた資料は見つかっていない。施工は仲介サイトだけに記載があり入れていない。",
+   "completed_year": 2007
+  },
+  "way/86586786": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "developer"
+   ],
+   "name": "プロシード山下公園ザ・タワー（旧・スタイリオ山下公園ザ・タワー）",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "日生建築計画研究所",
+     "source_url": "https://www.sc.mufg.jp/products/stock/po_secondary/pdf/221017_8979_2.pdf",
+     "note": "スターツプロシード投資法人の目論見書（2022年10月）。設計者：日生建築計画研究所・大成建設、施工者：大成建設横浜支店"
+    },
+    {
+     "role": "designer",
+     "company": "大成建設",
+     "source_url": "https://www.sc.mufg.jp/products/stock/po_secondary/pdf/221017_8979_2.pdf",
+     "note": "スターツプロシード投資法人の目論見書（2022年10月）。設計者：日生建築計画研究所・大成建設、施工者：大成建設横浜支店"
+    },
+    {
+     "role": "general_contractor",
+     "company": "大成建設",
+     "source_url": "https://www.sc.mufg.jp/products/stock/po_secondary/pdf/221017_8979_2.pdf",
+     "note": "スターツプロシード投資法人の目論見書（2022年10月）。設計者：日生建築計画研究所・大成建設、施工者：大成建設横浜支店"
+    },
+    {
+     "role": "owner",
+     "company": "スターツプロシード投資法人",
+     "source_url": "https://www.sp-inv.co.jp/ja/portfolio/detail/?idPortfolio=73",
+     "note": "投資法人のポートフォリオに掲載（2022年11月取得。2026年3月26日の発表の一覧にもある）。信託受益権での保有"
+    }
+   ],
+   "memo": "山下町27、地上18階・地下2階・65m。地図の名前「クリエイトSD」は店名。実測の64.5mと合い、27番地の位置とも合う（42m）。2017年4月に東急からスターツコーポレーションへ、2022年11月に投資法人へ移った。",
+   "completed_year": 2007
+  },
+  "way/1335315411": {
+   "checked_at": "2026-12-31",
+   "unknown": [],
+   "name": "アリーナタワー（ARENA TOWER）",
+   "relations": [
+    {
+     "role": "designer",
+     "company": "入江三宅設計事務所",
+     "source_url": "https://www.united-reit.co.jp/file/portfolio_files-e18387c8056ec5790dfcc45d5d4f73ebd7efc38b.pdf",
+     "note": "ユナイテッド・アーバン投資法人の取得の発表（2011年5月）。建築主：アリーナタワー有限会社（旧・ニューシティ・リアルエステイト・トレーディング13）、設計者：入江三宅設計事務所、施工者：竹中工務店横浜支店"
+    },
+    {
+     "role": "general_contractor",
+     "company": "竹中工務店",
+     "source_url": "https://www.united-reit.co.jp/file/portfolio_files-e18387c8056ec5790dfcc45d5d4f73ebd7efc38b.pdf",
+     "note": "ユナイテッド・アーバン投資法人の取得の発表（2011年5月）。建築主：アリーナタワー有限会社（旧・ニューシティ・リアルエステイト・トレーディング13）、設計者：入江三宅設計事務所、施工者：竹中工務店横浜支店"
+    },
+    {
+     "role": "owner",
+     "company": "ユナイテッド・アーバン投資法人",
+     "source_url": "https://www.united-reit.co.jp/ja/portfolio/",
+     "note": "投資法人のポートフォリオ一覧に掲載（2011年6月16日取得、2026年12月閲覧）"
+    }
+   ],
+   "memo": "新横浜3-1-9、地上15階・地下1階、2008年5月。",
+   "completed_year": 2008
+  },
+  "way/161829367": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "EPIC TOWER SHIN YOKOHAMA（旧・常和新横浜ビル、ユニゾ新横浜ビル）",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "常和興産",
+     "source_url": "https://shin-yoko.net/2022/06/15/shinyoko_company2022-4/",
+     "note": "新横浜新聞（2022年6月）。当時の常和興産（現ユニゾ不動産）が所有する敷地に1993年に建てた"
+    }
+   ],
+   "memo": "新横浜3-2-3、地上20階・地下3階・89m、1993年7月。2021年4月に外資系ファンドのPAGインベストメント・マネジメントが取得したと報じられているが、取得額などが推定の伝聞なので所有には入れていない。",
+   "completed_year": 1993
+  },
+  "way/1410858933": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ヨコハマタワーリングスクエア ザ・イースト",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ランド",
+     "source_url": "https://www.land.jp/company/sales.html",
+     "note": "ランドの販売実績に「ヨコハマタワーリングスクエア（西区）」がある"
+    }
+   ],
+   "memo": "西平沼町4-1、地上25階。ほかの売主（オリックス・リアルエステート、相模鉄道など）と施工（三井住友建設）は仲介サイトだけに記載があり入れていない。",
+   "completed_year": 2005
+  },
+  "way/165370518": {
+   "checked_at": "2026-12-31",
+   "unknown": [
+    "owner",
+    "general_contractor",
+    "designer"
+   ],
+   "name": "ヨコハマタワーリングスクエア ザ・ウエスト",
+   "relations": [
+    {
+     "role": "developer",
+     "company": "ランド",
+     "source_url": "https://www.land.jp/company/sales.html",
+     "note": "ランドの販売実績に「ヨコハマタワーリングスクエア（西区）」がある"
+    }
+   ],
+   "memo": "西平沼町4-1、地上25階。ほかの売主（オリックス・リアルエステート、相模鉄道など）と施工（三井住友建設）は仲介サイトだけに記載があり入れていない。",
+   "completed_year": 2005
   }
  }
 }
