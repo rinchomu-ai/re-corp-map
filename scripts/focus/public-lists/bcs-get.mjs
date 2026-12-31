@@ -1,0 +1,4 @@
+// BCS賞（日本建設業連合会）の受賞作一覧 → bcs.json。1秒に1回
+import {writeFileSync as W,existsSync as X,readFileSync as R} from "node:fs";const o=X("bcs.json")?JSON.parse(R("bcs.json")):{};
+for(let y=1960;y<=2026;y++){if(o[y])continue;const fd=new FormData();fd.append("year",y);const r=await fetch("https://www.nikkenren.com/kenchiku/bcs/apis/get_item_list_in_the_year.php",{method:"POST",body:fd,signal:AbortSignal.timeout(30000),headers:{"User-Agent":"re-corp-map-ingest/0.1"}});if(!r.ok){console.log(y,r.status);break}const j=await r.json();o[y]=j.items??j;if(y===1960)console.log(Object.keys(j),JSON.stringify(j.items?.[0]??null).slice(0,1200));await new Promise(r=>setTimeout(r,1000))}
+W("bcs.json",JSON.stringify(o));console.log(Object.keys(o).length,Object.values(o).reduce((a,b)=>a+(b.length??0),0),JSON.stringify(o[2005]?.[2]??null).slice(0,900));
