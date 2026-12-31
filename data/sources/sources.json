@@ -59,5 +59,29 @@
     "geometry_accuracy_note": "所在地を国土地理院の住所検索で座標化（番地まで一致したものだけ使用）",
     "approval": "approved",
     "checked_at": "2026-11-09"
+  },
+  "kaigo": {
+    "name": "介護サービス情報公表システム（厚生労働省）",
+    "attribution_text": "介護サービス情報公表システムから抽出したデータ（厚生労働省）を加工して作成",
+    "license": "CC BY",
+    "license_url": "https://www.mhlw.go.jp/stf/kaigo-kouhyou_opendata.html"
+  },
+  "wamnet": {
+    "name": "障害福祉サービス等情報公表システム（WAM NET・福祉医療機構）",
+    "attribution_text": "障害福祉サービス等情報公表システムのオープンデータを加工して作成",
+    "license": "同サイトのオープンデータ利用規約（商用・非商用とも二次利用可）",
+    "license_url": "https://www.wam.go.jp/content/wamnet/pcpub/top/sfkopendata/"
+  },
+  "kouseikyoku": {
+    "name": "地方厚生局の医療機関一覧・医療情報ネット（厚生労働省）",
+    "attribution_text": "コード内容別医療機関一覧表（地方厚生局）と医療情報ネットのオープンデータ（厚生労働省）を加工して作成",
+    "license": "厚生労働省ホームページ利用規約（出典を書けば利用可）",
+    "license_url": "https://www.mhlw.go.jp/chosakuken/index.html"
+  },
+  "opendata": {
+    "name": "自治体のオープンデータ（公共施設・公営住宅・旅館業・特定建築物の一覧）",
+    "attribution_text": "各自治体のオープンデータを加工して作成。自治体名と元のページは、建物ごとの出典に書いています",
+    "license": "CC BY など",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
   }
 }

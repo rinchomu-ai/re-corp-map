@@ -127,7 +127,7 @@ function bundle(mode: BundleMode, dir: string): PublicBundle {
     evidence: g.evidence,
     facilities,
     images,
-    attributions: ["osm", "openfreemap"].map((k) => ({
+    attributions: ["osm", "openfreemap", "plateau", "houjin", "kaigo", "wamnet", "kouseikyoku", "opendata"].map((k) => ({
       source: sources[k]?.name ?? k,
       text: sources[k]?.attribution_text ?? "",
       license: sources[k]?.license ?? "",
@@ -376,7 +376,9 @@ for (const t of read<{ buildings: HoujinHit[] }>("data/ingest/houjin/relations.j
 type PubFac = { cid: string; name: string; body: string; note: string; url: string; lng: number; lat: number; by: string };
 {
   let added = 0, replaced = 0, otherName = 0;
-  for (const t of read<{ buildings: PubFac[] }>("data/ingest/public-facilities/relations.json", { buildings: [] }).buildings) {
+  // open-lists.json は自治体オープンデータの公共施設・公営住宅の一覧（2027-01-01。scripts/public-facilities/open-lists-pick.mjs）
+  const pubLists = ["relations", "open-lists"].flatMap((f) => read<{ buildings: PubFac[] }>(`data/ingest/public-facilities/${f}.json`, { buildings: [] }).buildings);
+  for (const t of pubLists) {
     const lc = localCentroid.get(t.cid);
     // 位置だけで合わせたもので、その建物がすでに別の名前で登録されていれば付けない（民間ビルに入っている役所の窓口など）
     const old = hints[t.cid]?.building_label;

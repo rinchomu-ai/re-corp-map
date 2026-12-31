@@ -1,0 +1,6 @@
+import {readFileSync as R} from "node:fs";const m=[1,2,3].map(i=>JSON.parse(R(`mk${i}.json`)));const A=m.flatMap(x=>x.A),B=m.flatMap(x=>x.B);console.log(A.length,B.length);
+const bins=[0,150,250,400,700,1200,1e9];const T={};for(const x of A.filter(x=>x.in)){const ok=x.hits.includes(x.in);const b=bins.findIndex((v,i)=>x.inm2<bins[i+1]);const big=x.inm2>=0.95*x.big?"一番大きい":"他に大きい";const k=x.t+" "+bins[b]+"㎡〜 "+big;(T[k]??=[0,0])[ok?0:1]++}
+const S={};for(const[k,v]of Object.entries(T)){const kk=k.replace(/^\S+/,/グループ/.test(k)?"GH":"大型");(S[kk]??=[0,0]);S[kk][0]+=v[0];S[kk][1]+=v[1]}for(const k of Object.keys(S).sort())console.log(k,"正",S[k][0],"誤",S[k][1],Math.round(100*S[k][0]/(S[k][0]+S[k][1]))+"%");
+console.log("建物の外",A.filter(x=>!x.in).length);const c={};for(const x of B.filter(x=>x.how==="番地")){const b=bins.findIndex((v,i)=>x.m2<bins[i+1]);const k=(/グループ/.test(x.t)?"GH":"大型")+" "+bins[b]+"㎡〜 "+(x.m2>=0.95*x.big?"一番大きい":"他に大きい");c[k]=(c[k]??0)+1}console.log(c);
+console.log("誤りの例");for(const x of A.filter(x=>x.in&&!x.hits.includes(x.in)&&x.inm2>400).slice(0,12))console.log(x.t,x.name,"⇔",x.bname,x.d+"m",x.m2,"中:",x.in,x.inm2);
+const bt={};for(const x of B.filter(x=>x.how==="番地"))bt[x.building]=(bt[x.building]??0)+1;console.log(bt);

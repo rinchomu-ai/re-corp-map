@@ -1,0 +1,9 @@
+import {readFileSync as R,writeFileSync as W,existsSync as X} from "node:fs";
+function parseCsv(t){const o=[];let r=[],c="",q=false;for(let i=0;i<t.length;i++){const h=t[i];if(q){if(h==='"'){if(t[i+1]==='"'){c+='"';i++}else q=false}else c+=h}else if(h==='"')q=true;else if(h===","){r.push(c);c=""}else if(h==="\n"){r.push(c.replace(/\r$/,""));o.push(r);r=[];c=""}else c+=h}if(c||r.length){r.push(c);o.push(r)}return o}
+const g=u=>fetch(u,{signal:AbortSignal.timeout(60000),headers:{"User-Agent":"re-corp-map-ingest/0.1"}});const h=await(await g("https://www.mhlw.go.jp/stf/kaigo-kouhyou_opendata.html")).text();
+const L=[...h.matchAll(/href="([^"]*jigyosho_(\d+)_all_(\d+)\.csv)"/g)];const want={510:"特養",520:"老健",550:"介護医療院",540:"地域特養",331:"有料",332:"軽費",334:"サ高住",361:"地域有料",362:"地域軽費",364:"地域サ高住",320:"グループホーム"};
+const out=[];const cnt={};let head=null;const seen=new Set();
+for(const [,u,c] of L){if(!want[c]||seen.has(c))continue;seen.add(c);const f="kaigo/"+c+".csv";if(!X(f)){const r=await g(new URL(u,"https://www.mhlw.go.jp"));W(f,Buffer.from(await r.arrayBuffer()))}const rows=parseCsv(R(f,"utf8").replace(/^\ufeff/,""));const H=rows[0];if(!head){head=H;console.log(H.join(","));console.log(rows[5].join(","))}
+ const i=n=>H.findIndex(x=>x.trim()===n);const I={n:i("事業所名"),a:i("住所"),b:i("方書（ビル名等）"),y:i("緯度"),x:i("経度"),o:i("法人の名称"),p:i("都道府県名"),z:i("定員"),h:i("法人番号")};if(c==="510")console.log(I);
+ let n=0;for(const r of rows.slice(1)){if(!r[I.n]||!r[I.o])continue;out.push({t:want[c],name:r[I.n],org:r[I.o],pref:r[I.p],addr:r[I.a],bld:I.b<0?"":r[I.b],lat:+r[I.y]||null,lng:+r[I.x]||null,size:+r[I.z]||null,no:r[I.h]});n++}cnt[want[c]]=n}
+W("kaigo.json",JSON.stringify(out));console.log(cnt,out.length,"座標なし",out.filter(x=>!x.lat).length);for(const x of out.filter((_,i)=>i%Math.floor(out.length/14)===0))console.log(Object.values(x).join(" | "));
