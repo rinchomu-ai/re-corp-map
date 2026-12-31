@@ -170628,11 +170628,30 @@
    "memo": "位置と階数が近い物件「アパタワーズ八千代緑が丘」（千葉県八千代市緑が丘１丁目２－２、20階、管理会社 合人社計画研究所・旧分譲主 アパマンション・施工 アパ建設、https://t23m-navi.jp/indexes/d/167109）と対応する可能性（推定・距離18m）。名前で確認できないため未登録"
   },
   "way/438914585": {
-   "checked_at": "2026-11-19",
+   "checked_at": "2026-12-31",
    "unknown": [],
    "name": "パークタワー八千代緑が丘",
-   "relations": [],
-   "memo": "位置と階数が近い物件「パークタワー八千代緑が丘」（千葉県八千代市緑が丘１丁目２－１、31階、管理会社 三井不動産レジデンシャルサービス・旧分譲主 三井不動産レジデンシャル・施工 不明、https://t23m-navi.jp/indexes/d/1750868）と対応する可能性（推定・距離52m）。名前で確認できないため未登録"
+   "relations": [
+    {
+     "role": "developer",
+     "company": "三井不動産レジデンシャル",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2011/1124/",
+     "note": "公式発表の事業主欄に記載"
+    },
+    {
+     "role": "general_contractor",
+     "company": "熊谷組",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2011/1124/",
+     "note": "公式発表に設計施工と記載"
+    },
+    {
+     "role": "designer",
+     "company": "熊谷組",
+     "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2011/1124/",
+     "note": "公式発表に設計施工と記載"
+    }
+   ],
+   "memo": "三井不動産の公式発表に名称、所在地（緑が丘1丁目2-1ほか）、事業主、設計施工、地上31階・高さ約100mと記載。地図位置は住所から約52mで、地図の高さ99.8mとも一致"
   },
   "way/442998775": {
    "checked_at": "2026-11-19",
