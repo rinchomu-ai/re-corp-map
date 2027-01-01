@@ -15,7 +15,7 @@ const byN = new Map(); for (const [cid, r] of Object.entries(B)) if (r[0]) { con
 const dup = new Map(), ban = (a) => a.normalize("NFKC").replace(/[一二三四五六七八九十]+/g, " ").replace(/[^0-9]+/g, " ").trim().split(" ").slice(-2).join("-");
 const PL = new Map(); if (existsSync(D + "place.json")) for (const p of Object.values(J(D + "place.json"))) if (p.cid && p.lv !== "名前も一致") (dup.get(p.cid) ?? dup.set(p.cid, new Set()).get(p.cid)).add(ban(p.addr));
  if (existsSync(D + "place.json")) for (const [k, p] of Object.entries(J(D + "place.json"))) { if (p.lng == null) continue; if (p.cid && p.lv !== "名前も一致" && dup.get(p.cid).size > 1) p.cid = null; const i = k.indexOf("|"); PL.set(k.slice(0, i) + "|" + key(k.slice(i + 1)), p); }
-const why = (p) => (p?.lv === "広さが合う" ? "延床面積" : p?.lv === "階数と広さが合う" ? "階数・延床面積" : "建物名");
+const why = (p) => (p?.lv === "測った高さと広さが合う" ? "国の3Dデータの高さ・延床面積" : p?.lv === "広さが合う" ? "延床面積" : p?.lv === "階数と広さが合う" ? "階数・延床面積" : "建物名");
 const LAND = /底地|敷地\)|\(敷地|土地/, far = (c, p) => Math.hypot((B[c][2] - p.lng) * 91e3, (B[c][3] - p.lat) * 111e3);
 const find = (corp0, name) => { const corp = RE2[corp0] ?? corp0, c1 = cand.get(`${corp}|${key(name)}`); if (c1?.size === 1) return [[...c1][0], "公式"]; const p = PL.get(`${corp0}|${key(name)}`), a = byN.get(key(name)) ?? [];
   if (p?.cid && p.lv === "名前も一致") return [p.cid, "所在地", p]; if (p) { const n = a.filter((c) => far(c, p) < 250); if (n.length === 1) return [n[0], "所在地", p]; if (a.length && !n.length && a.every((c) => far(c, p) > 3000)) a.length = 0; } else if (a.length === 1 && key(name).length >= 6) return [a[0], "名前"];
