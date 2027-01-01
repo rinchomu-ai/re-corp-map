@@ -176,7 +176,7 @@ export function pinLabel(b: HintBuilding): { company: string; role_label: string
 
 // ---- 推定の見分け ----
 // 資料にその建物の名前で書いてある情報は印なし。位置だけ・名前の一部・同名の法人・ブランドから推したものだけ「推定」（2026-11-29 ユーザー決定）
-const ESTIMATED = /位置だけ|名前がなく|名前は不一致|近くの建物|名前の一部一致|同じ名前の法人|同名の法人|から推定|^推定|隣の建物|施設名の地点の位置|所在地の点を含む|@近接|^入居（/;
+const ESTIMATED = /位置だけ|からの推定|この建物と推定|自社ビルと推定|位置・階数・高さ(?:から|と|、)|位置・高さ・広さ|名前がなく|名前は不一致|近くの建物|名前の一部一致|同じ名前の法人|同名の法人|から推定|^推定|隣の建物|施設名の地点の位置|所在地の点を含む|@近接|^入居（/;
 export function isEstimatedItem(i: Pick<HintItem, "source" | "flags">): boolean {
   return i.source === "brand" || i.source === "houjin" || (i.flags ?? []).some((f) => ESTIMATED.test(f));
 }
