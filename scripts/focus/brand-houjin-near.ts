@@ -1,0 +1,11 @@
+/** 法人の所在地にあるブランド名つきの建物（hb/addr.json）のまわりの棟を集める（2027-01-02）。 npx tsx scripts/focus/brand-houjin-near.ts 1/3 → hb/near-1.json。手順は docs/効率的な調べ方.md 2.45 */
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { TileLocator } from "../lib/locate";
+const W = "../re-corp-map-work/", J = (f: string) => JSON.parse(readFileSync(f, "utf8")), [p, n] = process.argv[2].split("/").map(Number);
+const geo = Object.assign({}, ...[1, 2, 3].map((i) => J(`${W}opendata/hb-g${i}.json`))) as Record<string, [string, number, number][]>, key = (a: string) => a.normalize("NFKC").replace(/\s+/g, "").replace(/[（(].*?[)）]/g, "").split(/[、,]/)[0].slice(0, 60);
+const all = (J(W + "hb/addr.json") as { i: number; addr: string }[]).map((h) => ({ i: h.i, g: geo[key(h.addr)]?.[0] })).filter((h) => h.g).sort((a, b) => a.g[1] - b.g[1]), part = all.slice(Math.floor((all.length * (p - 1)) / n), Math.floor((all.length * p) / n));
+const PL = "public/data/plateau/", areas = J(PL + "index.json").areas as { key: string; bbox: number[] }[], cache = new Map<string, { heights?: Record<string, number>; floors?: Record<string, [number, number]> }>();
+const t = await TileLocator.open(W + "out/japan-buildings.pmtiles"), out: Record<string, unknown> = {};
+for (const h of part) { const [, x, y] = h.g, F = areas.filter((a) => a.bbox[0] - 0.002 < x && a.bbox[2] + 0.002 > x && a.bbox[1] - 0.002 < y && a.bbox[3] + 0.002 > y).map((a) => { let c = cache.get(a.key); if (!c) { if (cache.size > 40) cache.clear(); c = existsSync(`${PL}${a.key}.json`) ? J(`${PL}${a.key}.json`) : {}; cache.set(a.key, c!); } return c!; });
+  out[h.i] = { lng: x, lat: y, near: (await t.near(x, y, 160)).slice(0, 40).filter((b) => !/garage|roof|shed|carport|hut/.test(b.building ?? "")).map((b) => { let m: number | null = null, f: number | null = null; for (const q of F) { const v = q.heights?.[b.cid]; if (v && v > 0 && v < 700) m = v; const g = q.floors?.[b.cid]?.[0]; if (g) f = g; } return [b.cid, b.name ?? null, b.levels ?? null, m ?? b.height ?? null, f, Math.round(b.area), +(b.d / 2).toFixed(1), b.building ?? null]; }) }; }
+await t.close(); writeFileSync(`${W}hb/near-${p}.json`, JSON.stringify(out)); console.log(p, "件", Object.keys(out).length);
