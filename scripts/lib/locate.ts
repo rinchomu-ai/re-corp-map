@@ -117,12 +117,13 @@ export class TileLocator {
     return best ? { ...props(L.feature(best.i).properties), exact: false } : null;
   }
   /** 座標の近く（半径 r タイル座標単位。z14 で 1 ≒ 0.6m）の建物を、近い順に全部（隣のタイルも見る） */
-  async near(lng: number, lat: number, r = 150): Promise<(TileBuilding & { d: number })[]> {
+  async near(lng: number, lat: number, r = 150): Promise<(TileBuilding & { d: number; area: number })[]> {
     const n = 2 ** 14;
     const fx = ((lng + 180) / 360) * n;
     const rad = (lat * Math.PI) / 180;
     const fy = ((1 - Math.asinh(Math.tan(rad)) / Math.PI) / 2) * n;
-    const out = new Map<string, TileBuilding & { d: number }>();
+    const out = new Map<string, TileBuilding & { d: number; area: number }>();
+    const mpu = (40075016.7 * Math.cos(rad)) / n / 4096; // タイルの1目盛りの長さ（m、約0.5m）。d は目盛り、area は㎡
     for (let dx = -1; dx <= 1; dx++)
       for (let dy = -1; dy <= 1; dy++) {
         const tx = Math.floor(fx) + dx, ty = Math.floor(fy) + dy;
@@ -136,8 +137,10 @@ export class TileLocator {
           if (d) for (const ring of rings) for (const p of ring) d = Math.min(d, Math.hypot(p.x - px, p.y - py));
           if (d > r) continue;
           const b = props(f.properties);
-          const cur = out.get(b.cid);
-          if (!cur || d < cur.d) out.set(b.cid, { ...b, d });
+          const area = Math.abs(rings.reduce((t, r0) => t + r0.reduce((a, p, k) => { const q = r0[(k + 1) % r0.length]; return a + p.x * q.y - q.x * p.y; }, 0) / 2, 0)) * mpu * mpu;
+          const cur = out.get(b.cid); // タイルの境で切れた建物は、広いほうの面積を使う
+          if (!cur || d < cur.d) out.set(b.cid, { ...b, d, area: Math.max(area, cur?.area ?? 0) });
+          else cur.area = Math.max(cur.area, area);
         }
       }
     return [...out.values()].sort((a, b) => a.d - b.d);
