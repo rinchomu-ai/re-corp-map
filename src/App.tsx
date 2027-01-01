@@ -42,7 +42,7 @@ import { NotTargetInfo } from "./components/NotTargetInfo";
 import { LegalPage } from "./pages/Legal";
 import { AboutPage, BuildingDetailPage, CandidateDetailPage, CompanyDetailPage } from "./pages/Pages";
 import { href, isBuildingCid, useRoute } from "./router";
-import { useBuildingPlace } from "./data/buildingPlace";
+import { useBuildingPlaceState } from "./data/buildingPlace";
 import { useViewModel } from "./viewModel";
 import { AddressText } from "./components/Address";
 import { ColorKey } from "./components/ColorKey";
@@ -59,6 +59,10 @@ const DEFAULT_MODE = (import.meta.env.VITE_DEFAULT_MODE || "auto") as "auto" | D
 const GSI_ENABLED = import.meta.env.VITE_ENABLE_GSI_GEOCODER === "true";
 const NATIONAL_TILES_URL: string | undefined = import.meta.env.VITE_NATIONAL_TILES_URL || undefined;
 const MapView = lazy(() => loadOrHeal(() => import("./map/MapView")).then(({ MapView }) => ({ default: MapView })));
+
+/** 建物リンクで開いた建物の位置が、データに無いとき／読めなかったときの案内 */
+const NO_PLACE_MSG = "この建物は場所のデータがまだないため、地図で示せません。";
+const PLACE_FAILED_MSG = "この建物の場所のデータを読み込めませんでした。通信の状態を確かめて、もう一度読み込んでください。";
 
 function initialMode(): DataMode | "auto" {
   const q = new URLSearchParams(location.search).get("mode");
@@ -413,25 +417,37 @@ export default function App() {
   }, [listRows, vm, selected, national]);
   // 地図で建物を選んだら、アドレスバーを #/sel/<建物ID> にする（#/osm/ は詳細ページ用なので別にする。開き直したら地図でその建物を選ぶ）（そのまま共有できる）。画面は切り替えず、履歴も増やさない
   const selectedCidForUrl = selected ? vm?.featureByFid.get(selected.fid)?.properties.candidate_id.replace(/^osm:/, "") ?? null : national?.cid ?? (notice !== null ? noticeSize?.cid?.replace(/^osm:/, "") ?? null : null);
+  // URL に付ける位置。会社の情報がない建物（名前だけの建物・対象外の建物）は位置のデータに入っていないので、付けないと読み込み直したときに「地図で示せません」になる（2027-01-02）
+  const selectedAtForUrl = selected ? null : national ?? (notice !== null ? noticeAt : null);
+  const wantHash = selectedCidForUrl && isBuildingCid(selectedCidForUrl) ? href.sel(selectedCidForUrl, selectedAtForUrl?.lng, selectedAtForUrl?.lat) : null;
   const initialSel = route.page === "map" ? (route.sel ?? null) : null;
   const initialAt = route.page === "map" ? route.at : undefined;
   const selDone = useRef<string | null>(null);
   const selTried = useRef(false);
-  const selPlace = useBuildingPlace(initialSel);
+  const { status: selStatus, place: selPlace, retry: retryPlace } = useBuildingPlaceState(initialSel);
+  /** リンクを開いた時点で選んであったもの。これと違うものが選ばれたら、利用者がほかの建物を選んだと分かる */
+  const selBefore = useRef<{ sel: string; selected: typeof selected; national: typeof national; notice: typeof notice } | null>(null);
+  /** もう出した案内（同じ案内を、閉じたあとにまた出さない） */
+  const selTold = useRef<string | null>(null);
   useEffect(() => {
     if (route.page !== "map") return;
-    const want = selectedCidForUrl && isBuildingCid(selectedCidForUrl) ? `#/sel/${selectedCidForUrl}` : null;
-    if (want) {
-      if (location.hash !== want) history.replaceState(null, "", want);
+    if (wantHash) {
+      if (location.hash !== wantHash) history.replaceState(null, "", wantHash);
     } else if (location.hash.startsWith("#/sel/") && !(initialSel && selDone.current !== initialSel)) {
       history.replaceState(null, "", location.pathname + location.search);
     }
-  }, [route.page, selectedCidForUrl, initialSel]);
+  }, [route.page, wantHash, initialSel]);
   // #/sel/<建物ID> を開いたとき（共有リンク・読み込み直し）、地図でその建物を選んだ状態にする。位置が分からない建物は選べない
   useEffect(() => {
     if (!initialSel) {
       selDone.current = null; // 詳細ページなどから同じ建物に戻ったときも、もう一度場所を示す
+      selBefore.current = null;
+      selTold.current = null;
       return;
+    }
+    if (selBefore.current?.sel !== initialSel) {
+      selBefore.current = { sel: initialSel, selected, national, notice };
+      selTold.current = null;
     }
     if (selDone.current === initialSel || !vm) return;
     // もう選んである建物（地図 → 詳細 → 「← 地図」）は、目印を立てる。見えていれば地図は動かさない
@@ -445,6 +461,17 @@ export default function App() {
       setFly({ lng, lat, zoom: 16, key: Date.now(), link: true });
       return;
     }
+    // 位置を待つ間（または位置が無いと伝えたあと）に別の建物を押したら、リンクの建物はあきらめる。
+    // 前はここで止めなかったので、何を押しても選択が消えて「地図で示せません」に戻っていた（開き直すと直った。2027-01-02）
+    const before = selBefore.current;
+    const other =
+      (selected && selected !== before.selected) ||
+      (national && national !== before.national) ||
+      (notice && notice !== before.notice && notice !== NO_PLACE_MSG && notice !== PLACE_FAILED_MSG);
+    if (other) {
+      selDone.current = initialSel;
+      return;
+    }
     const f = vm.candidates.features.find((x) => x.properties.candidate_id === `osm:${initialSel}`);
     const h = hintIndex.byCid.get(initialSel);
     let at: [number, number] | null = null;
@@ -453,13 +480,20 @@ export default function App() {
     else if (initialAt) at = initialAt;
     else if (selPlace) at = [selPlace.lng, selPlace.lat];
     if (!at) {
-      // 位置がどこにも無い建物。黙って別の場所を出さず、示せないと伝える（あとで会社データに出てきたら、そのとき示す）
-      if (selPlace === null) {
+      if (selStatus === "loading") {
+        if (notice === PLACE_FAILED_MSG) setNotice(null); // 読み直している間は、前の失敗の案内を消す
+        selTold.current = null;
+        return;
+      }
+      // 位置がどこにも無い建物と、位置を読めなかった建物は別の案内にする。黙って別の場所を出さず、示せないと伝える（あとで会社データに出てきたら、そのとき示す）
+      const msg = selStatus === "failed" ? PLACE_FAILED_MSG : NO_PLACE_MSG;
+      if (selTold.current !== msg) {
+        selTold.current = msg;
         setSelected(null);
         setNational(null);
         setNoticeAt(null);
         setNoticeSize(null);
-        setNotice("この建物は場所のデータがまだないため、地図で示せません。");
+        setNotice(msg);
       }
       return;
     }
@@ -481,7 +515,7 @@ export default function App() {
       /* 使えないブラウザは気にしない */
     }
     openHintBuilding(initialSel, at[0], at[1], { name: selPlace?.name ?? null });
-  }, [initialSel, initialAt, selPlace, vm, hintIndex, openHintBuilding, selected, national]);
+  }, [initialSel, initialAt, selPlace, selStatus, vm, hintIndex, openHintBuilding, selected, national, notice]);
   // 名前があとから分かったら、開いているカードに入れる（会社データが届く前は「名称未登録」と出ていた）
   useEffect(() => {
     const name = selPlace?.name;
@@ -530,7 +564,7 @@ export default function App() {
       ) : route.page === "candidate" ? (
         <CandidateDetailPage vm={vm} fid={route.fid} today={today} isDemo={isDemo} />
       ) : route.page === "national" ? (
-        <NationalDetailPage cid={route.cid} building={national?.cid === route.cid ? national : null} isDemo={isDemo} hintsOn={hintsActive} />
+        <NationalDetailPage cid={route.cid} building={national?.cid === route.cid ? national : null} at={route.at} isDemo={isDemo} hintsOn={hintsActive} />
       ) : route.page === "company" ? (
         <CompanyDetailPage
           vm={vm}
@@ -734,6 +768,14 @@ export default function App() {
         <div className="notice" role="status">
           <span>
             {notice}
+            {notice === PLACE_FAILED_MSG && (
+              <>
+                {" "}
+                <button className="btn btn--small" onClick={retryPlace}>
+                  もう一度読み込む
+                </button>
+              </>
+            )}
             {noticeAt && (
               <span className="notice__addr">
                 所在地：<AddressText lng={noticeAt.lng} lat={noticeAt.lat} />

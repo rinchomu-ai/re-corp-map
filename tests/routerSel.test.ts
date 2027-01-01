@@ -36,4 +36,9 @@ describe("建物の場所を示すリンク", () => {
     expect(href.back("planned/planned-tokyo-torch-tower")).toBe("#/");
     expect(href.back(undefined)).toBe("#/");
   });
+  it("詳細ページのリンクにも位置を付けられる（名前だけの建物用）", () => {
+    expect(href.national("way/12", 129.7171, 33.1801)).toBe("#/osm/way/12/129.717100,33.180100");
+    expect(href.national("way/12")).toBe("#/osm/way/12");
+    expect(parseHash("#/osm/way/12/129.717100,33.180100")).toEqual({ page: "national", cid: "way/12", at: [129.7171, 33.1801] });
+  });
 });

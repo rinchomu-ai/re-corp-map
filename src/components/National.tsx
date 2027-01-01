@@ -2,10 +2,11 @@
  * 全国の建物候補（自動生成タイル由来）の概要カード・詳細ページ。
  * 企業関係は未調査のため表示しない。値はソース（OSM）のタグのみで、推測しない。
  */
+import { useMemo } from "react";
 import { UnknownReason } from "./UnknownReason";
 import type { NationalBuilding } from "../map/MapView";
 import { href, isBuildingCid } from "../router";
-import { useBuildingPlace } from "../data/buildingPlace";
+import { useBuildingPlaceState, type PlaceStatus } from "../data/buildingPlace";
 import { isAreaPending } from "../data/hintShards";
 import { BuildingGlyph } from "./BuildingCard";
 import { floorNumber, floorsText, heightText, UNKNOWN } from "./info";
@@ -28,16 +29,18 @@ const osmUrl = (cid: string) => `https://www.openstreetmap.org/${cid}`;
  * リンク・検索・ピンから開いた建物は、地図の形に付いている高さ・階数・種別を持っていない（地図で押したときだけ付く）。
  * 建物リンク用のデータから足す（高さが「不明」と出ていた。2026-12-23）
  */
-function useTagged<T extends NationalBuilding | null>(cid: string, b: T): T | NationalBuilding {
+function useTagged<T extends NationalBuilding | null>(cid: string, b: T): { b: T | NationalBuilding; status: PlaceStatus; retry: () => void } {
   const bare = !b || (b.height === null && b.levels === null && b.building === null);
-  const place = useBuildingPlace(bare && isBuildingCid(cid) ? cid : null);
-  if (!bare || !place) return b;
+  const known = isBuildingCid(cid);
+  const { status: s, place, retry } = useBuildingPlaceState(bare && known ? cid : null);
+  const status = known ? s : "none"; // 建物の番号でなければ、読むデータがない
+  if (!bare || !place) return { b, status, retry };
   const { height, levels, building } = place;
-  return b ? { ...b, height, levels, building } : { cid, name: place.name, height, levels, building, lng: place.lng, lat: place.lat };
+  return { b: b ? { ...b, name: b.name ?? place.name, height, levels, building } : { cid, name: place.name, height, levels, building, lng: place.lng, lat: place.lat }, status, retry };
 }
 
 export function NationalCard({ b: picked, onClose, hintsOn = false }: { b: NationalBuilding; onClose: () => void; hintsOn?: boolean }) {
-  const b = useTagged(picked.cid, picked);
+  const { b } = useTagged(picked.cid, picked);
   const hintName = useHintName(b.cid, b.lng, b.lat, !b.name);
   const ov = useBuildingOverride(b.cid);
   // 管理ページで「違う」とした推定の名前は出さない（2026-12-06）
@@ -72,7 +75,7 @@ export function NationalCard({ b: picked, onClose, hintsOn = false }: { b: Natio
         </div>
         <div className="card__main">
           <h2 className="card__title">
-            <a href={href.national(b.cid)}>{name}</a>
+            <a href={href.national(b.cid, b.lng, b.lat)}>{name}</a>
           </h2>
           {!b.name && !hintName && poi && <PoiNote label={poi} cid={b.cid} />}
           <div className="badges">
@@ -129,7 +132,7 @@ export function NationalCard({ b: picked, onClose, hintsOn = false }: { b: Natio
       {hintsOn && !locked && !isAreaPending(b.lng, b.lat) && <UnknownReason cid={b.cid} hasName={name !== "名称未登録の建物"} />}
       <TriviaSection cid={b.cid} />
       <div className="card__actions">
-        <a className="btn btn--primary" href={href.national(b.cid)}>
+        <a className="btn btn--primary" href={href.national(b.cid, b.lng, b.lat)}>
           詳細を見る
         </a>
         <ReportIssue buildingId={b.cid} buildingName={name} cid={b.cid} completionYear={ov?.completion_year ?? null} height={ov?.height ?? (b.height ?? measured)?.toString() ?? null} levels={ov?.levels ?? b.levels?.toString() ?? null} basement={ov?.basement ?? textH?.basement?.toString() ?? null} />
@@ -138,9 +141,16 @@ export function NationalCard({ b: picked, onClose, hintsOn = false }: { b: Natio
   );
 }
 
-export function NationalDetailPage({ cid, building, isDemo, hintsOn = false }: { cid: string; building: NationalBuilding | null; isDemo: boolean; hintsOn?: boolean }) {
+export function NationalDetailPage({ cid, building, at, isDemo, hintsOn = false }: { cid: string; building: NationalBuilding | null; at?: [number, number]; isDemo: boolean; hintsOn?: boolean }) {
   // リンクで直接開いたとき（地図で選んでいないとき）も、名前と所在地を出す（2026-12-22）
-  const b = useTagged(cid, building);
+  // 位置のデータにない建物（名前だけの建物など）は、リンクに付いている位置を使う（2027-01-02）
+  const lng = at?.[0];
+  const lat = at?.[1];
+  const given = useMemo<NationalBuilding | null>(
+    () => building ?? (lng !== undefined && lat !== undefined ? { cid, name: null, height: null, levels: null, building: null, lng, lat } : null),
+    [building, cid, lng, lat],
+  );
+  const { b, status, retry } = useTagged(cid, given);
   const hintName = useHintName(cid, b?.lng, b?.lat, !!b && !b.name);
   const poiFound = usePoiLabel(cid, b?.lng, b?.lat, !!b && !b.name && !hintName);
   // 管理ページで「違う」とした推定の名前は出さない（2026-12-06）
@@ -209,7 +219,21 @@ export function NationalDetailPage({ cid, building, isDemo, hintsOn = false }: {
             </dd>
           </dl>
         ) : (
-          <p className="muted">詳細は地図上で建物を選択すると表示されます。</p>
+          // 「読み込み中」「読めなかった」「データがない」を分けて伝える（2027-01-02）
+          <p className="muted" role="status">
+            {status === "loading" ? (
+              "建物の名前と場所を読み込み中…"
+            ) : status === "failed" ? (
+              <>
+                建物の名前と場所を読み込めませんでした。{" "}
+                <button className="btn btn--small" onClick={retry}>
+                  もう一度読み込む
+                </button>
+              </>
+            ) : (
+              "この建物は名前と場所のデータがまだありません。地図で建物を選ぶと、分かっている情報が表示されます。"
+            )}
+          </p>
         )}
         <p className="muted small">
           {isPlateau ? (

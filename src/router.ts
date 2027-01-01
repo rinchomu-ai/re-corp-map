@@ -5,7 +5,7 @@ export type Route =
   | { page: "building"; id: string }
   | { page: "candidate"; fid: number }
   | { page: "company"; id: string }
-  | { page: "national"; cid: string }
+  | { page: "national"; cid: string; at?: [number, number] }
   | { page: "about" }
   | { page: "trivia" }
   | { page: "reits" }
@@ -26,12 +26,11 @@ export const buildingKeyHref = (key: string) => {
 export function parseHash(hash: string): Route {
   const h = hash.replace(/^#\/?/, "");
   const [kind, raw, rest, pos] = h.split("/");
-  if (kind === "osm" && isBuildingCid(`${raw}/${rest}`))
-    return { page: "national", cid: `${raw}/${rest}` };
-  if (kind === "sel" && isBuildingCid(`${raw}/${rest}`)) {
+  if ((kind === "osm" || kind === "sel") && isBuildingCid(`${raw}/${rest}`)) {
     const at = /^(\d+(?:\.\d+)?),(\d+(?:\.\d+)?)$/.exec(pos ?? "");
     const ok = at && +at[1] >= 120 && +at[1] <= 155 && +at[2] >= 20 && +at[2] <= 46; // 日本の範囲だけ
-    return { page: "map", sel: `${raw}/${rest}`, ...(ok ? { at: [+at[1], +at[2]] as [number, number] } : {}) };
+    const where = ok ? { at: [+at[1], +at[2]] as [number, number] } : {};
+    return kind === "osm" ? { page: "national", cid: `${raw}/${rest}`, ...where } : { page: "map", sel: `${raw}/${rest}`, ...where };
   }
   const id = raw ? decodeURIComponent(raw) : "";
   if (kind === "building" && id) return { page: "building", id };
@@ -48,18 +47,21 @@ export function parseHash(hash: string): Route {
   return { page: "map" };
 }
 
+const posPart = (lng?: number | null, lat?: number | null) => (lng != null && lat != null ? `/${lng.toFixed(6)},${lat.toFixed(6)}` : "");
+
 export const href = {
   map: () => "#/",
   /** 地図でその建物を選んだ状態（共有用。cid は "way/123" など）。位置が分かるときは付けると、会社の情報がない建物でも場所を示せる */
   sel: (cid: string, lng?: number | null, lat?: number | null) =>
-    `#/sel/${cid.replace(/^osm:/, "")}${lng != null && lat != null ? `/${lng.toFixed(6)},${lat.toFixed(6)}` : ""}`,
+    `#/sel/${cid.replace(/^osm:/, "")}${posPart(lng, lat)}`,
   /** 詳細ページの「← 地図」。その建物を選んだ地図に戻す（OSM の建物でなければ、ただの地図） */
   back: (cid: string | null | undefined, lng?: number | null, lat?: number | null) =>
     cid && isBuildingCid(cid.replace(/^osm:/, "")) ? href.sel(cid, lng, lat) : href.map(),
   building: (id: string) => `#/building/${encodeURIComponent(id)}`,
   candidate: (fid: number) => `#/candidate/${fid}`,
   company: (id: string) => `#/company/${encodeURIComponent(id)}`,
-  national: (cid: string) => `#/osm/${cid}`,
+  /** 詳細ページ。位置を付けると、会社の情報がない建物（名前だけの建物など）でも、読み込み直したときに名前と所在地が出る（2027-01-02） */
+  national: (cid: string, lng?: number | null, lat?: number | null) => `#/osm/${cid}${isBuildingCid(cid) ? posPart(lng, lat) : ""}`,
   about: () => "#/about",
   trivia: () => "#/trivia",
   reits: () => "#/reits",

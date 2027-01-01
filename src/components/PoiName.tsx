@@ -14,8 +14,15 @@ export function loadPoiRegion(region: string) {
   let p = cache.get(region);
   if (!p) {
     p = fetch(`${import.meta.env.BASE_URL}data/names/r/${region}.json`)
-      .then((r) => (r.ok ? (r.json() as Promise<Record<string, Poi[]>>) : {}))
-      .catch(() => ({}));
+      .then((r) => {
+        if (r.ok) return r.json() as Promise<Record<string, Poi[]>>;
+        if (r.status === 404) return {}; // この地域のファイルが無い
+        throw new Error(String(r.status));
+      })
+      .catch(() => {
+        cache.delete(region); // 失敗は覚えない（次に使うときにもう一度読む。2027-01-02）
+        return {};
+      });
     cache.set(region, p);
   }
   return p;

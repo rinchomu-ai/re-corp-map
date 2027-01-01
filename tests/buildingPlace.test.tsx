@@ -1,8 +1,9 @@
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { BuildingKeyLink } from "../src/components/BuildingKeyLink";
 import { NationalCard, NationalDetailPage } from "../src/components/National";
-import { loadBuildingPlace, placeBucket } from "../src/data/buildingPlace";
+import { loadPoiRegion } from "../src/components/PoiName";
+import { fetchBuildingPlace, loadBuildingPlace, placeBucket } from "../src/data/buildingPlace";
 
 const serve = (rows: Record<string, unknown>) =>
   vi.stubGlobal(
@@ -46,5 +47,42 @@ describe("建物IDから名前と位置を引く", () => {
     cleanup();
     render(<NationalCard b={{ cid: "way/507", name: "高さビル", height: null, levels: null, building: null, lng: 139.7, lat: 35.6 }} onClose={() => {}} />);
     expect(await screen.findByText(/52\.5 m/)).toBeTruthy();
+  });
+  it("「データに無い」は null、「読めなかった」は例外で分かれる。読み直しはブラウザの覚えている失敗を使わない", async () => {
+    vi.stubGlobal("fetch", vi.fn(async () => new Response("", { status: 503 })));
+    await expect(fetchBuildingPlace("way/608")).rejects.toThrow();
+    serve({});
+    expect(await fetchBuildingPlace("way/608")).toBeNull();
+    expect(vi.mocked(fetch).mock.calls[0][1]).toEqual({ cache: "reload" });
+  });
+  it("詳細ページ：データに無い建物も、リンクに位置が付いていれば、中の施設からの名前と位置が出る", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async (u: string) =>
+        /data\/places\//.test(u) ? new Response("{}") : /data\/names\/r\//.test(u) ? new Response(JSON.stringify({ "way/709": [["テスト会館", "公民館", 1]] })) : new Response("", { status: 404 }),
+      ),
+    );
+    render(<NationalDetailPage cid="way/709" building={null} at={[141.3, 43.1]} isDemo={false} />);
+    expect(await screen.findByText(/43\.10000, 141\.30000/)).toBeTruthy();
+    expect((await screen.findByRole("heading", { level: 1 })).textContent).toContain("テスト会館");
+  });
+  it("詳細ページ：位置の付いていないリンクは、読み込み中・読めなかった・データがない、を分けて出す", async () => {
+    serve({});
+    render(<NationalDetailPage cid="way/810" building={null} isDemo={false} />);
+    expect(screen.getByText("建物の名前と場所を読み込み中…")).toBeTruthy();
+    expect(await screen.findByText(/名前と場所のデータがまだありません/)).toBeTruthy();
+    cleanup();
+    vi.stubGlobal("fetch", vi.fn(async () => new Response("", { status: 503 })));
+    render(<NationalDetailPage cid="way/911" building={null} isDemo={false} />);
+    const again = await screen.findByRole("button", { name: "もう一度読み込む" }, { timeout: 8000 });
+    serve({ "way/911": ["戻ったビル", 139.7, 35.6] });
+    fireEvent.click(again);
+    expect(await screen.findByRole("heading", { name: "戻ったビル" })).toBeTruthy();
+  }, 15000);
+  it("名前だけの建物のデータも、読めなかった結果は覚え続けない", async () => {
+    vi.stubGlobal("fetch", vi.fn(async () => Promise.reject(new TypeError("Load failed"))));
+    expect(await loadPoiRegion("1_1")).toEqual({});
+    vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ "way/1": [] }))));
+    expect(await loadPoiRegion("1_1")).toEqual({ "way/1": [] });
   });
 });
