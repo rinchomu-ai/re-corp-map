@@ -1,0 +1,14 @@
+/** ビル名のない本店の所在地を、事務所・店舗・工場・倉庫と分かっている棟と、会社名と同じ名前の棟に当てる（2027-01-02）。 npx tsx scripts/focus/plain-hq-near.ts 1/6 → op/r-1.json。まとめるのは plain-hq-judge.mjs */
+import { readFileSync, writeFileSync } from "node:fs";
+import { fastNear } from "../lib/fastNear";
+const W = "../re-corp-map-work/", J = (f: string) => JSON.parse(readFileSync(f, "utf8")), [p, n] = process.argv[2].split("/").map(Number), key = (a: string) => a.normalize("NFKC").replace(/\s+/g, "").replace(/[（(].*?[)）]/g, "").split(/[、,]/)[0].slice(0, 60);
+const geo = Object.assign({}, ...[1, 2, 3].map((i) => J(`${W}opendata/op-g${i}.json`))) as Record<string, [string, number, number][]>;
+export const core = (s: string) => s.normalize("NFKC").toLowerCase().replace(/株式会社|有限会社|\(株\)/g, "").replace(/[\s・･.,\-‐－―ー'’&「」()]/g, "");
+const all = [1, 2, 3].flatMap((i) => J(`${W}op/s${i}.json`) as [string, [string, string][]][]).flatMap(([k, c]) => { const a = k.replace("|", ""), g = geo[key(a)]?.[0]; return g ? [{ a, c, lng: g[1], lat: g[2] }] : []; }).sort((x, y) => x.lng - y.lng), part = all.slice(Math.floor((all.length * (p - 1)) / n), Math.floor((all.length * p) / n)).map((x, i) => ({ ...x, i }));
+const KIND = /^(office|commercial|industrial|warehouse|factory|retail|manufacture)$/, st: Record<string, number> = {}, inc = (k: string) => (st[k] = (st[k] ?? 0) + 1), out: unknown[] = [];
+for (let s = 0; s < part.length; s += 40000) { const ch = part.slice(s, s + 40000), R = await fastNear(W + "out/japan-buildings.pmtiles", ch, 30);
+  for (const x of ch) { const near = R.get(x.i) ?? []; if (!near.length) continue; const same = near.find((b) => b[1] && x.c.some(([, c]) => { const k = core(c), v = core(b[1]!); return k.length >= 3 && v.length >= 3 && (v === k || (k.length >= 4 && v.includes(k)) || (v.length >= 4 && k.startsWith(v))); }));
+    const b = near.find((z) => z[5] >= 30), t = near.filter((z) => z !== b && z[5] >= 80)[0], ok = b && b[6] <= 1 && b[5] >= 150 && (!t || t[6] >= 5 || b[5] >= t[5] * 3); if (same && b && !(b[1] && b !== same)) { const good = same[0] === b[0] ? "○" : "×"; for (const [nm, c] of [["内側", b[6] === 0], ["内側＋種類", b[6] === 0 && KIND.test(b[7] ?? "")], ["内側＋150", b[6] === 0 && b[5] >= 150], ["内側＋300", b[6] === 0 && b[5] >= 300], ["内側＋150＋隣6m", b[6] === 0 && b[5] >= 150 && (!t || t[6] >= 6)], ["内側＋150＋隣10m", b[6] === 0 && b[5] >= 150 && (!t || t[6] >= 10)], ["1m＋300＋隣10m", b[6] <= 1 && b[5] >= 300 && (!t || t[6] >= 10)], ["内側＋種類＋150", b[6] === 0 && b[5] >= 150 && KIND.test(b[7] ?? "")]] as [string, boolean][]) if (c) inc(nm + good); }
+    if (same && ok) { if (same[0] === b![0]) inc("一致"); else if (!b![1]) inc("ちがう"); }
+    if (same) out.push(["n", same, x.a, x.c, x.lng, x.lat]); else if (ok && KIND.test(b![7] ?? "")) out.push(["k", b, x.a, x.c, x.lng, x.lat, t?.[6] ?? 99, t?.[5] ?? 0]); else if (ok) inc("種類が分からない棟"); } }
+writeFileSync(`${W}op/r-${p}.json`, JSON.stringify(out)); console.log(p, "点", part.length, "当たり", out.length, st);
