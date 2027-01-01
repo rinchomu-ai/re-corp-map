@@ -9,7 +9,7 @@ const inBr = new Set(cb.map((r) => r[0])), resi = J(D + "siteres.json").filter((
 // 地図になく国の3Dデータだけにある棟（site-extra.ts → sitex.json、その敷地の名前から sitebody-x.json）も同じ決め方
 // 施設と会社の敷地（site-unnamed.ts --facility）。発電所・変電所・ごみ処理は入れない
 const NG = /発電|変電|開閉所|清掃|クリーンセンター|クリーンパーク|産廃|処分場|処理場.*ごみ|ごみ|リサイクル|資源|エコ|焼却|環境センター|衛生/, fa = J(D + "sitefa.json").filter((r) => r[6] >= 300 && !r[5].power && !/waste_transfer|recycling|incineration/.test(r[5].amenity ?? "") && !NG.test(r[5].name ?? ""));
-const H = J("public/data/hints/index.json"), rows = [...J(D + "site.json"), ...J(D + "siteunall.json").filter((r) => r[6] >= 300), ...fa, ...condo, ...resi, ...J(D + "sitex.json")], body = { ...J(D + "sitebody.json"), ...J(D + "sitebody-x.json") }, uni = J(D + "uni.json"); let old = {}; try { old = J(T); } catch {}
+const H = J("public/data/hints/index.json"), rows = [...J(D + "site.json"), ...J(D + "siteunall.json").filter((r) => r[6] >= (r[5].landuse === "residential" ? 150 : 200)), ...fa, ...condo, ...resi, ...J(D + "sitex.json")], body = { ...J(D + "sitebody.json"), ...J(D + "sitebody-x.json") }, uni = J(D + "uni.json"); let old = {}; try { old = J(T); } catch {}
 const B = J("data/curated/brands.json"), brands = (B.brands ?? B).filter((b) => /マンション/.test(b.category) && b.role === "developer").map((b) => [new RegExp(b.pattern, b.flags ?? "i"), b.company]);
 const coOf = J(D + "sitebody-co.json");
 const N = (s) => String(s ?? "").normalize("NFKC").trim(), K = (s) => N(s).replace(/[\s・()（）]/g, "").replace(/株式会社|学校法人|国立大学法人|公立大学法人|独立行政法人|地方独立行政法人|社会福祉法人|医療法人(?:社団|財団)?|一般財団法人|公益財団法人|国立研究開発法人/g, "").replace(/都市再生機構/, "UR都市機構").replace(/(\D)市立$/, "$1市");
