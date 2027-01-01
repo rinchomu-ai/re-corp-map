@@ -4,7 +4,7 @@
 // 物件の決め方：①PDFに物件が1つで施工の欄も1つ ②施工の欄の前（同じ物件の説明の中）に、その物件の名前か所在地（○丁目○番）が書いてある
 import { existsSync, readFileSync as R, writeFileSync as W } from "node:fs";
 const D = "../re-corp-map-work/reitweb/", sq = (s) => String(s ?? "").normalize("NFKC").replace(/&amp;/g, "&").replace(/\s+/g, "");
-const LAB = { gc: /^(?:建物)?施工(?:会社|者|業者)?$/, design: /^(?:建物)?設計(?:会社|者|事務所)?$/, dev: /^(?:建築主|事業主)$/ };
+const LAB = { gc: /^(?:建物|工事)?施工(?:会社|者|業者)?$/, design: /^(?:建物)?設計(?:会社|者|事務所)?$/, dev: /^(?:建築主|事業主)$/ };
 const STOP = /^(?:建築主|事業主|施主|施工|(?:建物|構造|設備|意匠)?設計|構造計算|構造|階高|建築確認|確認検査|地震|PML|所有|取得|鑑定|評価|竣工|建築時期|用途|面積|延床|テナント|担保|備考|特記|その他|駐車|空調|主な設備|PM会社|総戸数|総賃貸|築年|工事監理|調査|検査|ML|マスター|土壌|前所有|権利|規模|登記|最寄|交通|信託|稼働|賃貸)/;
 const KAN = "〇一二三四五六七八九", num = (s) => s.replace(/([一二三四五六七八九])?十([一二三四五六七八九])?/g, (_, a, b) => String((a ? KAN.indexOf(a) : 1) * 10 + (b ? KAN.indexOf(b) : 0))).replace(/[一二三四五六七八九]/g, (c) => String(KAN.indexOf(c)));
 const banchi = (a) => { const m = num(sq(a)).replace(/[‐－―–−]/g, "-").match(/([^0-9都道府県市区]{1,10})(\d+)(?:丁目|-)(\d+)(?:番地?|-|$)(\d+)?/); return m ? `${m[1]}${m[2]}-${m[3]}${m[4] ? "-" + m[4] : ""}` : null; };
@@ -28,6 +28,9 @@ for (const [f, pr] of by) {
         hits.push({ i, k, v: clean(v), x: x0 }); a = b; break; } } }
   // 「設計者/施工者　A/B」の形
   for (const [i, l] of lines.entries()) { const m = l.s.match(/^設計者?[\/・]施工者?(.+)$/); if (!m) continue; const q = m[1].split("/"); if (q.length !== 2) continue; for (let j = hits.length - 1; j >= 0; j--) if (hits[j].i === i) hits.splice(j, 1); hits.push({ i, k: "design", v: clean(q[0]), x: 0 }, { i, k: "gc", v: clean(q[1]), x: 0 }); }
+  // 「設計：○○」「施工：○○」のように、欄の名前と値が1つの文字になっている形（日本ビルファンド・アドバンス）
+  for (const [i, l] of lines.entries()) { if (hits.some((h) => h.i === i)) continue; const t = l.s.replace(/^\d{1,2}\)/, "").replace(/^設計・施工(?=設計)/, ""), m = t.match(/^(設計(?:・監理)?|(?:工事)?施工者?):(.{3,60})$/) ?? t.match(/^(工事施工者|施工)((?:株式会社|[一-龥ァ-ヶー・]{2,14}(?:株式会社|共同企業体)).{0,30})$/); if (m && !STOP.test(m[2])) hits.push({ i, k: /施工/.test(m[1]) ? "gc" : "design", v: clean(m[2]), x: 0 }); }
+  hits.sort((a, b) => a.i - b.i);
   const gcs = hits.filter((h) => h.k === "gc" && h.v.length >= 2); if (!gcs.length) { inc("施工の欄なし"); continue; }
   let prev = -1; for (const g of gcs) { const near = (k) => hits.filter((h) => h.k === k && Math.abs(h.i - g.i) <= 6).sort((a, b) => Math.abs(a.i - g.i) - Math.abs(b.i - g.i))[0]?.v ?? "";
     const from = Math.max(prev + 1, g.i - 110), txt = lines.slice(from, g.i + 1).map((l) => l.s).join(""), T = flat(txt), N = name(txt.replace(/[※(（【]/g, "")); prev = g.i; let who = [];
