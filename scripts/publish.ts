@@ -378,7 +378,7 @@ type PubFac = { cid: string; name: string; body: string; note: string; url: stri
 {
   let added = 0, replaced = 0, otherName = 0;
   // open-lists.json は自治体オープンデータの公共施設・公営住宅の一覧（2027-01-01。scripts/public-facilities/open-lists-pick.mjs）
-  const pubLists = ["relations", "open-lists", "names2"].flatMap((f) => read<{ buildings: PubFac[] }>(`data/ingest/public-facilities/${f}.json`, { buildings: [] }).buildings);
+  const pubLists = ["relations", "open-lists", "names2", "names3"].flatMap((f) => read<{ buildings: PubFac[] }>(`data/ingest/public-facilities/${f}.json`, { buildings: [] }).buildings);
   for (const t of pubLists) {
     const lc = localCentroid.get(t.cid);
     // 位置だけで合わせたもので、その建物がすでに別の名前で登録されていれば付けない（民間ビルに入っている役所の窓口など）
@@ -603,7 +603,7 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
 {
   const norm = (n: string) => n.normalize("NFKC").replace(/株式会社|有限会社|\(株\)|\(有\)|\s/g, "");
   const known = new Set<string>();
-  for (const h of Object.values(hints)) for (const i of h.items as { company: string; flags: string[] }[]) if (!isJvName(i.company) && !/[・、／/]/.test(i.company) && !i.flags.some((x) => /^入居（本店）.*(?:建物は住所の位置・階数・高さからの推定|会社名と建物名・位置で対応|建物は住所の位置と種類からの推定)/.test(x))) known.add(norm(i.company));
+  for (const h of Object.values(hints)) for (const i of h.items as { company: string; flags: string[] }[]) if (!isJvName(i.company) && !/[・、／/]/.test(i.company) && !i.flags.some((x) => /^入居（本店）.*(?:建物は住所の位置・階数・高さからの推定|会社名と建物名・位置で対応|同じ市区町村で同じ名前の建物が1つだけ|建物は住所の位置と種類からの推定)/.test(x))) known.add(norm(i.company));
   let jvSplit = 0, jvKept = 0;
   for (const h of Object.values(hints)) {
     const items = h.items as { key: string; role: string; company: string; company_wikidata: string; flags: string[]; reference_urls: string[] }[];
@@ -657,7 +657,7 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
 // 利用者・管理者が直したもの（利用者の指摘で修正）は触らない。JV は構成会社に分け、JV名は注記に残す
 {
   const cnt = new Map<string, number>();
-  for (const h of Object.values(hints)) for (const i of h.items as { company: string; flags: string[] }[]) if (!i.flags.some((x) => /^入居（本店）.*(?:建物は住所の位置・階数・高さからの推定|会社名と建物名・位置で対応|建物は住所の位置と種類からの推定)/.test(x))) cnt.set(i.company, (cnt.get(i.company) ?? 0) + 1); // 推定の入居（office-hq.json）は小さな会社が多く、「サンヨープレジャー」を「サンヨー」「プレジャー」に分けてしまうので数えない（2027-01-02）
+  for (const h of Object.values(hints)) for (const i of h.items as { company: string; flags: string[] }[]) if (!i.flags.some((x) => /^入居（本店）.*(?:建物は住所の位置・階数・高さからの推定|会社名と建物名・位置で対応|同じ市区町村で同じ名前の建物が1つだけ|建物は住所の位置と種類からの推定)/.test(x))) cnt.set(i.company, (cnt.get(i.company) ?? 0) + 1); // 推定の入居（office-hq.json）は小さな会社が多く、「サンヨープレジャー」を「サンヨー」「プレジャー」に分けてしまうので数えない（2027-01-02）
   const known = buildKnown([...cnt].filter(([, c]) => c >= 2).map(([n]) => n));
   const solid = new Set([...cnt].filter(([, c]) => c >= 5).map(([n]) => n.normalize("NFKC").replace(/株式会社|有限会社|\s/g, "")));
   const nk2 = (n: string) => n.normalize("NFKC").replace(/株式会社|有限会社|\(株\)|\(有\)|\s/g, "");

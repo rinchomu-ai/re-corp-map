@@ -4434,6 +4434,16 @@
    "flags": "i",
    "source": "https://www.keio.co.jp/news/update/recommend/recommend2021/20211102_keiofudousan.pdf",
    "note": "京王不動産の発表資料に「当社が手掛ける賃貸マンション」と記載（2021年。2026-12-31 追加）"
+  },
+  {
+   "id": "koop-nomura",
+   "name": "コープ野村",
+   "category": "分譲マンション",
+   "company": "野村不動産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?)?コープ野村(?!.*(?:店|管理組合|駐車場))",
+   "flags": "i",
+   "note": "2027-01-02：名前が同じ31棟がすべて野村不動産（国交省・公式の資料から）。未確認"
   }
  ]
 }
