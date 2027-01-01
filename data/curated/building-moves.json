@@ -1,0 +1,685 @@
+{
+ "note": "違う棟に付いていた情報を正しい棟へ移す表。publish.ts が読む（src/domain/buildingMoves.ts）。元の棟の名前が name と同じときだけ移す。作るのは scripts/focus/reit-web-place.mjs",
+ "moves": [
+  {
+   "from": "way/146193807",
+   "to": "way/146193799",
+   "name": "Ｄａｉｗａ赤坂ビル",
+   "lng": 139.73778694868088,
+   "lat": 35.67234319855332,
+   "why": "大和証券オフィス投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約1943㎡に対し2109㎡（元の棟は1558㎡、42m離れている）",
+   "source_url": "https://www.daiwa-office.co.jp/ja/portfolio/detail.html?id=0025",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/231523984",
+   "to": "way/231524124",
+   "name": "Ｄａｉｗａ神田美倉町ビル",
+   "lng": 139.77433741092682,
+   "lat": 35.691015864220105,
+   "why": "大和証券オフィス投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約310㎡に対し290㎡（元の棟は152㎡、7m離れている）",
+   "source_url": "https://www.daiwa-office.co.jp/ja/portfolio/detail.html?id=0041",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/206612165",
+   "to": "way/206612130",
+   "name": "Ｄａｉｗａ浜松町スクエア",
+   "lng": 139.7536886,
+   "lat": 35.6529802,
+   "why": "大和証券オフィス投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約222㎡に対し216㎡（元の棟は253㎡、34m離れている）",
+   "source_url": "https://www.daiwa-office.co.jp/ja/portfolio/detail.html?id=0063",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/154329505",
+   "to": "way/151354414",
+   "name": "UURコート芝大門",
+   "lng": 139.75455343723297,
+   "lat": 35.66011626906866,
+   "why": "ユナイテッド・アーバン投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約124㎡に対し176㎡（元の棟は251㎡、79m離れている）",
+   "source_url": "https://www.united-reit.co.jp/ja/portfolio/detail.html?id=00034",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/585083411",
+   "to": "way/252221443",
+   "name": "クリオ文京小石川",
+   "lng": 139.75188463926315,
+   "lat": 35.7128240386205,
+   "why": "ユナイテッド・アーバン投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約391㎡に対し675㎡（元の棟は19㎡、18m離れている）",
+   "source_url": "https://www.united-reit.co.jp/ja/portfolio/detail.html?id=00043",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/169847082",
+   "to": "way/169847122",
+   "name": "フォーシーズンビル",
+   "lng": 139.7078776359558,
+   "lat": 35.6888469094698,
+   "why": "ユナイテッド・アーバン投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約632㎡に対し604㎡（元の棟は122㎡、12m離れている）",
+   "source_url": "https://www.united-reit.co.jp/ja/portfolio/detail.html?id=00052",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/219935830",
+   "to": "way/222626056",
+   "name": "Luz自由が丘",
+   "lng": 139.66814875602722,
+   "lat": 35.609013559672015,
+   "why": "ユナイテッド・アーバン投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約346㎡に対し622㎡（元の棟は46㎡、19m離れている）",
+   "source_url": "https://www.united-reit.co.jp/ja/portfolio/detail.html?id=00091",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/208353008",
+   "to": "way/963518241",
+   "name": "スマイルホテルプレミアム札幌すすきの",
+   "lng": 141.35750770000004,
+   "lat": 43.0565474,
+   "why": "ユナイテッド・アーバン投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約597㎡に対し640㎡（元の棟は230㎡、6m離れている）",
+   "source_url": "https://www.united-reit.co.jp/ja/portfolio/detail.html?id=00153",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/442926035",
+   "to": "way/442926329",
+   "name": "札幌米里物流センター",
+   "lng": 141.4271994,
+   "lat": 43.0772162,
+   "why": "ユナイテッド・アーバン投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約1847㎡に対し3220㎡（元の棟は782㎡、72m離れている）",
+   "source_url": "https://www.united-reit.co.jp/ja/portfolio/detail.html?id=00176",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/154329448",
+   "to": "way/142156994",
+   "name": "クローバー芝公園",
+   "lng": 139.7519352,
+   "lat": 35.6593763,
+   "why": "ジャパンリアルエステイト投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約388㎡に対し403㎡（元の棟は176㎡、43m離れている）",
+   "source_url": "https://www.j-re.co.jp/ja_cms/portfolio/detail.html?id=0071",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/536613220",
+   "to": "way/536613232",
+   "name": "DeLCCS　KASAI",
+   "lng": 139.8716364091713,
+   "lat": 35.661525897856,
+   "why": "日本リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約285㎡に対し359㎡（元の棟は117㎡、24m離れている）",
+   "source_url": "https://www.nippon-reit.com/ja/portfolio/detail.html?id=106",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/221060310",
+   "to": "way/746064633",
+   "name": "マイスターハウス川崎",
+   "lng": 139.69168831114084,
+   "lat": 35.533967445406596,
+   "why": "日本リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約96㎡に対し117㎡（元の棟は536㎡、36m離れている）",
+   "source_url": "https://www.nippon-reit.com/ja/portfolio/detail.html?id=111",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/569021690",
+   "to": "way/569021691",
+   "name": "ミューズ両国Ⅱ",
+   "lng": 139.7919096,
+   "lat": 35.6924766,
+   "why": "日本リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約100㎡に対し161㎡（元の棟は255㎡、12m離れている）",
+   "source_url": "https://www.nippon-reit.com/ja/portfolio/detail.html?id=124",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/195493282",
+   "to": "way/195493281",
+   "name": "ホテルリソルステイ秋葉原",
+   "lng": 139.7732619,
+   "lat": 35.6964382,
+   "why": "日本リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約272㎡に対し280㎡（元の棟は175㎡、9m離れている）",
+   "source_url": "https://www.nippon-reit.com/ja/portfolio/detail.html?id=142",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/137613987",
+   "to": "way/137613993",
+   "name": "FORECAST三田",
+   "lng": 139.74355365214956,
+   "lat": 35.65455480581774,
+   "why": "日本リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約388㎡に対し404㎡（元の棟は301㎡、8m離れている）",
+   "source_url": "https://www.nippon-reit.com/ja/portfolio/detail.html?id=006",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/297684322",
+   "to": "way/297684334",
+   "name": "イトーピア岩本町一丁目ビル",
+   "lng": 139.77803540000002,
+   "lat": 35.6924592,
+   "why": "日本リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約453㎡に対し511㎡（元の棟は213㎡、9m離れている）",
+   "source_url": "https://www.nippon-reit.com/ja/portfolio/detail.html?id=029",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/158466151",
+   "to": "way/137626390",
+   "name": "西新宿三晃ビル",
+   "lng": 139.6963806,
+   "lat": 35.6965674,
+   "why": "日本リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約905㎡に対し1301㎡（元の棟は232㎡、27m離れている）",
+   "source_url": "https://www.nippon-reit.com/ja/portfolio/detail.html?id=035",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/149720668",
+   "to": "way/149720713",
+   "name": "虎ノ門桜ビル",
+   "lng": 139.7481133,
+   "lat": 35.6615953,
+   "why": "日本リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約701㎡に対し733㎡（元の棟は333㎡、38m離れている）",
+   "source_url": "https://www.nippon-reit.com/ja/portfolio/detail.html?id=055",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/145127391",
+   "to": "way/145127394",
+   "name": "ラ・ベリテ AKASAKA",
+   "lng": 139.73377779999998,
+   "lat": 35.6777152,
+   "why": "日本リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約253㎡に対し242㎡（元の棟は615㎡、45m離れている）",
+   "source_url": "https://www.nippon-reit.com/ja/portfolio/detail.html?id=056",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/654619924",
+   "to": "way/654619925",
+   "name": "FORECAST茅場町",
+   "lng": 139.78184120000003,
+   "lat": 35.6769612,
+   "why": "日本リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約621㎡に対し721㎡（元の棟は44㎡、15m離れている）",
+   "source_url": "https://www.nippon-reit.com/ja/portfolio/detail.html?id=059",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/813670911",
+   "to": "way/813670912",
+   "name": "友泉東日本橋駅前ビル",
+   "lng": 139.78438699651826,
+   "lat": 35.691114446925305,
+   "why": "日本リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約209㎡に対し223㎡（元の棟は238㎡、11m離れている）",
+   "source_url": "https://www.nippon-reit.com/ja/portfolio/detail.html?id=070",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/210907864",
+   "to": "way/210907890",
+   "name": "Primegate 飯田橋",
+   "lng": 139.74264979362488,
+   "lat": 35.70717891014076,
+   "why": "日本リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約658㎡に対し845㎡（元の棟は1976㎡、26m離れている）",
+   "source_url": "https://www.nippon-reit.com/ja/portfolio/detail.html?id=079",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/778184213",
+   "to": "way/778184214",
+   "name": "ドーミー北赤羽",
+   "lng": 139.71163468054033,
+   "lat": 35.78707917116413,
+   "why": "日本リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約346㎡に対し526㎡（元の棟は187㎡、32m離れている）",
+   "source_url": "https://www.nippon-reit.com/ja/portfolio/detail.html?id=084",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/140116457",
+   "to": "way/140116632",
+   "name": "日本地所南青山ビル",
+   "lng": 139.7148607,
+   "lat": 35.6643496,
+   "why": "オリックス不動産投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約493㎡に対し523㎡（元の棟は111㎡、15m離れている）",
+   "source_url": "https://www.orixjreit.com/ja/portfolio/detail.html?id=47",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/731101340",
+   "to": "way/731101326",
+   "name": "クロスレジデンス蒲田",
+   "lng": 139.7207839,
+   "lat": 35.5623178,
+   "why": "オリックス不動産投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約544㎡に対し588㎡（元の棟は11㎡、31m離れている）",
+   "source_url": "https://www.orixjreit.com/ja/portfolio/detail.html?id=81",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/1058235828",
+   "to": "way/221454716",
+   "name": "クロスレジデンス白金高輪",
+   "lng": 139.733145428836,
+   "lat": 35.64297013787866,
+   "why": "オリックス不動産投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約339㎡に対し408㎡（元の棟は77㎡、39m離れている）",
+   "source_url": "https://www.orixjreit.com/ja/portfolio/detail.html?id=139",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/1075259440",
+   "to": "way/1075259439",
+   "name": "クロスレジデンス大崎",
+   "lng": 139.73339387301635,
+   "lat": 35.619820678151534,
+   "why": "オリックス不動産投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約179㎡に対し269㎡（元の棟は29㎡、2m離れている）",
+   "source_url": "https://www.orixjreit.com/ja/portfolio/detail.html?id=158",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/227933637",
+   "to": "way/227933644",
+   "name": "JPR日本橋堀留ビル",
+   "lng": 139.7793357,
+   "lat": 35.6890829,
+   "why": "日本プライムリアルティ投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約799㎡に対し792㎡（元の棟は239㎡、12m離れている）",
+   "source_url": "https://www.jpr-reit.co.jp/ja/portfolio/detail.html?id=0020",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/139495755",
+   "to": "way/139495757",
+   "name": "JPR神宮前432",
+   "lng": 139.7066044,
+   "lat": 35.6696225,
+   "why": "日本プライムリアルティ投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約152㎡に対し150㎡（元の棟は192㎡、14m離れている）",
+   "source_url": "https://www.jpr-reit.co.jp/ja/portfolio/detail.html?id=0042",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/88530145",
+   "to": "way/88530138",
+   "name": "横浜弁天通第一生命ビルディング",
+   "lng": 139.63734210000007,
+   "lat": 35.4481212,
+   "why": "ジャパンエクセレント投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約326㎡に対し387㎡（元の棟は541㎡、29m離れている）",
+   "source_url": "https://www.excellent-reit.co.jp/ja/portfolio/detail.html?id=0024",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/466846361",
+   "to": "way/466846365",
+   "name": "コンフォリア日本橋人形町",
+   "lng": 139.7807613015175,
+   "lat": 35.68667275441603,
+   "why": "コンフォリア・レジデンシャル投資法人の公式サイトの地図の印が建物の中にあり、広さは333㎡（元の棟は57㎡、8m離れている）",
+   "source_url": "https://www.comforia-reit.co.jp/ja/portfolio/detail.html?id=0001",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/759953926",
+   "to": "way/759953943",
+   "name": "コンフォリア下落合",
+   "lng": 139.69423592090607,
+   "lat": 35.71741041110891,
+   "why": "コンフォリア・レジデンシャル投資法人の公式サイトの地図の印が建物の中にあり、広さは708㎡（元の棟は53㎡、37m離れている）",
+   "source_url": "https://www.comforia-reit.co.jp/ja/portfolio/detail.html?id=0003",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/1382925889",
+   "to": "way/162360948",
+   "name": "コンフォリア市谷薬王寺",
+   "lng": 139.72671711543626,
+   "lat": 35.697154502106265,
+   "why": "コンフォリア・レジデンシャル投資法人の公式サイトの地図の印が建物の中にあり、広さは311㎡（元の棟は51㎡、25m離れている）",
+   "source_url": "https://www.comforia-reit.co.jp/ja/portfolio/detail.html?id=0103",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/217546992",
+   "to": "way/217547051",
+   "name": "プライムメゾン三田綱町",
+   "lng": 139.73857406360366,
+   "lat": 35.651098913959956,
+   "why": "積水ハウス・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約444㎡に対し644㎡（元の棟は130㎡、56m離れている）",
+   "source_url": "https://www.sekisuihouse-reit.co.jp/ja/portfolio/detail.html?id=117",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/962442026",
+   "to": "way/962442030",
+   "name": "エスティメゾン登戸",
+   "lng": 139.5671894,
+   "lat": 35.6224546,
+   "why": "積水ハウス・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約160㎡に対し222㎡（元の棟は164㎡、15m離れている）",
+   "source_url": "https://www.sekisuihouse-reit.co.jp/ja/portfolio/detail.html?id=134",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/524388698",
+   "to": "way/299974288",
+   "name": "エスティメゾン西横浜",
+   "lng": 139.6068191,
+   "lat": 35.4544976,
+   "why": "積水ハウス・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約117㎡に対し197㎡（元の棟は439㎡、28m離れている）",
+   "source_url": "https://www.sekisuihouse-reit.co.jp/ja/portfolio/detail.html?id=153",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/692168236",
+   "to": "way/692168279",
+   "name": "エスティメゾン目黒",
+   "lng": 139.7107784,
+   "lat": 35.63936376,
+   "why": "積水ハウス・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約257㎡に対し345㎡（元の棟は35㎡、21m離れている）",
+   "source_url": "https://www.sekisuihouse-reit.co.jp/ja/portfolio/detail.html?id=011",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/713419575",
+   "to": "way/713419532",
+   "name": "エスティメゾン南麻布",
+   "lng": 139.7347547,
+   "lat": 35.65080706,
+   "why": "積水ハウス・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約211㎡に対し265㎡（元の棟は83㎡、12m離れている）",
+   "source_url": "https://www.sekisuihouse-reit.co.jp/ja/portfolio/detail.html?id=019",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/206475020",
+   "to": "way/206475049",
+   "name": "エスティメゾン麻布十番",
+   "lng": 139.7361924,
+   "lat": 35.65589826,
+   "why": "積水ハウス・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約175㎡に対し237㎡（元の棟は61㎡、33m離れている）",
+   "source_url": "https://www.sekisuihouse-reit.co.jp/ja/portfolio/detail.html?id=022",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/175403627",
+   "to": "way/175403781",
+   "name": "エスティメゾン秋葉原",
+   "lng": 139.773725867271,
+   "lat": 35.7034915019617,
+   "why": "積水ハウス・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約235㎡に対し321㎡（元の棟は48㎡、15m離れている）",
+   "source_url": "https://www.sekisuihouse-reit.co.jp/ja/portfolio/detail.html?id=045",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/1386527567",
+   "to": "way/215694508",
+   "name": "エスティメゾン白金台",
+   "lng": 139.7208373,
+   "lat": 35.6344591,
+   "why": "積水ハウス・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約400㎡に対し559㎡（元の棟は36㎡、21m離れている）",
+   "source_url": "https://www.sekisuihouse-reit.co.jp/ja/portfolio/detail.html?id=056",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/692792487",
+   "to": "way/692792513",
+   "name": "エスティメゾン都立大学",
+   "lng": 139.682262539863,
+   "lat": 35.6145086354856,
+   "why": "積水ハウス・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約467㎡に対し515㎡（元の棟は8㎡、23m離れている）",
+   "source_url": "https://www.sekisuihouse-reit.co.jp/ja/portfolio/detail.html?id=059",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/609630751",
+   "to": "way/609628707",
+   "name": "エスティメゾン武蔵小山ll",
+   "lng": 139.7065481994005,
+   "lat": 35.61955514809947,
+   "why": "積水ハウス・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約287㎡に対し369㎡（元の棟は234㎡、27m離れている）",
+   "source_url": "https://www.sekisuihouse-reit.co.jp/ja/portfolio/detail.html?id=060",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/175994111",
+   "to": "way/175994045",
+   "name": "プライムメゾン神保町",
+   "lng": 139.7581202,
+   "lat": 35.698374,
+   "why": "積水ハウス・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約167㎡に対し215㎡（元の棟は175㎡、12m離れている）",
+   "source_url": "https://www.sekisuihouse-reit.co.jp/ja/portfolio/detail.html?id=071",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/383917824",
+   "to": "way/217268693",
+   "name": "アーバンパーク麻布十番",
+   "lng": 139.7349388,
+   "lat": 35.65439569999999,
+   "why": "スターアジア不動産投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約214㎡に対し292㎡（元の棟は93㎡、20m離れている）",
+   "source_url": "https://starasia-reit.com/ja/portfolio/detail.html?id=0009",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/911253742",
+   "to": "way/190406043",
+   "name": "船橋ロジスティクス",
+   "lng": 139.9820842,
+   "lat": 35.6845924,
+   "why": "スターアジア不動産投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約4859㎡に対し6691㎡（元の棟は5088㎡、64m離れている）",
+   "source_url": "https://starasia-reit.com/ja/portfolio/detail.html?id=0016",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/1536038301",
+   "to": "way/1536038385",
+   "name": "所沢ロジスティクス",
+   "lng": 139.46721760000003,
+   "lat": 35.8314342,
+   "why": "スターアジア不動産投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約2997㎡に対し3429㎡（元の棟は264㎡、83m離れている）",
+   "source_url": "https://starasia-reit.com/ja/portfolio/detail.html?id=0021",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/158366735",
+   "to": "way/158366744",
+   "name": "アーバンパーク代々木",
+   "lng": 139.7012926,
+   "lat": 35.68025,
+   "why": "スターアジア不動産投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約177㎡に対し194㎡（元の棟は154㎡、10m離れている）",
+   "source_url": "https://starasia-reit.com/ja/portfolio/detail.html?id=0065",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/1408389817",
+   "to": "way/986094084",
+   "name": "アーバンパーク溝の口",
+   "lng": 139.6221686,
+   "lat": 35.5997929,
+   "why": "スターアジア不動産投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約1061㎡に対し1224㎡（元の棟は707㎡、50m離れている）",
+   "source_url": "https://starasia-reit.com/ja/portfolio/detail.html?id=0074",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/385197547",
+   "to": "way/385197465",
+   "name": "アーバンパーク鶴見",
+   "lng": 139.69186264774632,
+   "lat": 35.504096786826274,
+   "why": "スターアジア不動産投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約528㎡に対し673㎡（元の棟は1159㎡、35m離れている）",
+   "source_url": "https://starasia-reit.com/ja/portfolio/detail.html?id=0076",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/174248725",
+   "to": "way/174248532",
+   "name": "KOKO HOTEL Residence 浅草かっぱ橋",
+   "lng": 139.7894135,
+   "lat": 35.7158294,
+   "why": "スターアジア不動産投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約134㎡に対し160㎡（元の棟は153㎡、5m離れている）",
+   "source_url": "https://starasia-reit.com/ja/portfolio/detail.html?id=0093",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/449805926",
+   "to": "way/449805972",
+   "name": "長者町デュオビル",
+   "lng": 139.63269830000002,
+   "lat": 35.4405776,
+   "why": "トーセイ・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約442㎡に対し391㎡（元の棟は1169㎡、49m離れている）",
+   "source_url": "https://www.tosei-reit.co.jp/ja/portfolio/detail.html?id=024",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/319803634",
+   "to": "way/319803627",
+   "name": "和紅ビル",
+   "lng": 140.07425349999994,
+   "lat": 35.6283675,
+   "why": "トーセイ・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約812㎡に対し714㎡（元の棟は350㎡、13m離れている）",
+   "source_url": "https://www.tosei-reit.co.jp/ja/portfolio/detail.html?id=025",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/1018257857",
+   "to": "way/1018257903",
+   "name": "ルミエール３番館",
+   "lng": 139.7032418,
+   "lat": 35.8324555,
+   "why": "トーセイ・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約830㎡に対し1176㎡（元の棟は20㎡、32m離れている）",
+   "source_url": "https://www.tosei-reit.co.jp/ja/portfolio/detail.html?id=028",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/1107990339",
+   "to": "way/1107990340",
+   "name": "T&#039;s garden西船橋",
+   "lng": 139.94954189999999,
+   "lat": 35.7108935,
+   "why": "トーセイ・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約479㎡に対し649㎡（元の棟は194㎡、14m離れている）",
+   "source_url": "https://www.tosei-reit.co.jp/ja/portfolio/detail.html?id=029",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/1368387731",
+   "to": "way/1368387747",
+   "name": "グランドゥールふじみ野",
+   "lng": 139.52539750000005,
+   "lat": 35.8641852,
+   "why": "トーセイ・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約462㎡に対し679㎡（元の棟は86㎡、35m離れている）",
+   "source_url": "https://www.tosei-reit.co.jp/ja/portfolio/detail.html?id=044",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/685040380",
+   "to": "way/685040383",
+   "name": "T’s garden梶ヶ谷",
+   "lng": 139.6067567938454,
+   "lat": 35.58965123844058,
+   "why": "トーセイ・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約226㎡に対し354㎡（元の棟は685㎡、31m離れている）",
+   "source_url": "https://www.tosei-reit.co.jp/ja/portfolio/detail.html?id=060",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/157391203",
+   "to": "way/157391328",
+   "name": "カスタリア新宿御苑",
+   "lng": 139.7090239,
+   "lat": 35.6906823,
+   "why": "大和ハウスリート投資法人の公式サイトの地図の印が建物の中にあり、広さは379㎡（元の棟は52㎡、10m離れている）",
+   "source_url": "https://www.daiwahouse-reit.co.jp/ja/portfolio/detail.html?id=1033",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/717859296",
+   "to": "way/717859344",
+   "name": "カスタリア旗の台",
+   "lng": 139.7000528,
+   "lat": 35.602201,
+   "why": "大和ハウスリート投資法人の公式サイトの地図の印が建物の中にあり、広さは143㎡（元の棟は58㎡、10m離れている）",
+   "source_url": "https://www.daiwahouse-reit.co.jp/ja/portfolio/detail.html?id=2023",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/982133786",
+   "to": "way/982133788",
+   "name": "カスタリア森下II",
+   "lng": 139.794915318489,
+   "lat": 35.6889645474321,
+   "why": "大和ハウスリート投資法人の公式サイトの地図の印が建物の中にあり、広さは171㎡（元の棟は56㎡、6m離れている）",
+   "source_url": "https://www.daiwahouse-reit.co.jp/ja/portfolio/detail.html?id=2029",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/624145074",
+   "to": "way/624145070",
+   "name": "カスタリア大井町",
+   "lng": 139.73343908786774,
+   "lat": 35.6040938382518,
+   "why": "大和ハウスリート投資法人の公式サイトの地図の印が建物の中にあり、広さは219㎡（元の棟は50㎡、11m離れている）",
+   "source_url": "https://www.daiwahouse-reit.co.jp/ja/portfolio/detail.html?id=2041",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/979391374",
+   "to": "way/979391362",
+   "name": "カスタリア武蔵小杉",
+   "lng": 139.652833,
+   "lat": 35.577444,
+   "why": "大和ハウスリート投資法人の公式サイトの地図の印が建物の中にあり、広さは627㎡（元の棟は48㎡、18m離れている）",
+   "source_url": "https://www.daiwahouse-reit.co.jp/ja/portfolio/detail.html?id=3019",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/598893910",
+   "to": "way/598894365",
+   "name": "カスタリア壬生",
+   "lng": 135.7447761,
+   "lat": 35.0008176,
+   "why": "大和ハウスリート投資法人の公式サイトの地図の印が建物の中にあり、広さは644㎡（元の棟は39㎡、27m離れている）",
+   "source_url": "https://www.daiwahouse-reit.co.jp/ja/portfolio/detail.html?id=4030",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/978179140",
+   "to": "way/978179137",
+   "name": "Ｄプロジェクト仙台泉",
+   "lng": 140.84633659999997,
+   "lat": 38.3565903,
+   "why": "大和ハウスリート投資法人の公式サイトの地図の印が建物の中にあり、広さは7615㎡（元の棟は1137㎡、147m離れている）",
+   "source_url": "https://www.daiwahouse-reit.co.jp/ja/portfolio/detail.html?id=5040",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/449363138",
+   "to": "way/449363176",
+   "name": "ダイワロイネットホテル横浜関内",
+   "lng": 139.63323149999997,
+   "lat": 35.4433467,
+   "why": "大和ハウスリート投資法人の公式サイトの地図の印が建物の中にあり、広さは696㎡（元の棟は36㎡、24m離れている）",
+   "source_url": "https://www.daiwahouse-reit.co.jp/ja/portfolio/detail.html?id=7001",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/1181762343",
+   "to": "way/123685339",
+   "name": "オリエンタルホテル広島",
+   "lng": 132.464100122451,
+   "lat": 34.3884029715346,
+   "why": "ジャパン・ホテル・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約598㎡に対し597㎡（元の棟は834㎡、12m離れている）",
+   "source_url": "https://www.jhrth.co.jp/ja/portfolio/detail.html?id=0005",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/1383259571",
+   "to": "way/187748881",
+   "name": "スマイルホテル日本橋三越前",
+   "lng": 139.776075482368,
+   "lat": 35.6862806159345,
+   "why": "ジャパン・ホテル・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約310㎡に対し347㎡（元の棟は31㎡、20m離れている）",
+   "source_url": "https://www.jhrth.co.jp/ja/portfolio/detail.html?id=0022",
+   "checked": "2027-01-01"
+  },
+  {
+   "from": "way/689933003",
+   "to": "way/689933004",
+   "name": "チサン イン 京急蒲田",
+   "lng": 139.72150609999994,
+   "lat": 35.5605319,
+   "why": "ジャパン・ホテル・リート投資法人の公式サイトの地図の印が建物の中にあり、1階あたり約125㎡に対し142㎡（元の棟は494㎡、8m離れている）",
+   "source_url": "https://www.jhrth.co.jp/ja/portfolio/detail.html?id=0026",
+   "checked": "2027-01-01"
+  }
+ ]
+}

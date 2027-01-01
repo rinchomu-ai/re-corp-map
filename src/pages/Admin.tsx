@@ -4,7 +4,7 @@
  */
 import { Fragment, useEffect, useRef, useState } from "react";
 import { supabase, useAuth } from "../auth/auth";
-import { href } from "../router";
+import { buildingKeyHref, href } from "../router";
 import { BuildingKeyLink } from "../components/BuildingKeyLink";
 import { monthKey } from "../plan/quota";
 import { countNewReports, ReportsPanel } from "./AdminReports";
@@ -105,11 +105,7 @@ function downloadCsv(text: string, name: string) {
 
 const date = (s: string | null | undefined) => (s ? new Date(s).toLocaleDateString("ja-JP") : "—");
 
-/** 建物の記録のキーから地図のページへのリンク（OSM の建物だけ） */
-const buildingHref = (key: string) => {
-  const m = key.replace(/^osm:/, "").match(/^(way|relation)\/(\d+)$/);
-  return m ? href.sel(`${m[1]}/${m[2]}`) : null;
-};
+const buildingHref = buildingKeyHref;
 
 function StatCells({ r }: { r: Row }) {
   return (

@@ -5,7 +5,7 @@
 import { useEffect, useState } from "react";
 import { supabase } from "../auth/auth";
 import { formatPeriod } from "../domain/period";
-import { href } from "../router";
+import { buildingKeyHref } from "../router";
 import { useReloadOverrides } from "../data/overrides";
 
 interface Change {
@@ -57,10 +57,7 @@ async function api(path: string, init: RequestInit = {}) {
   }
 }
 
-const buildingLink = (id: string) => {
-  const m = id.replace(/^osm:/, "").match(/^(way|relation)\/(\d+)$/);
-  return m ? href.sel(`${m[1]}/${m[2]}`) : null;
-};
+const buildingLink = buildingKeyHref;
 
 function ReportCard({ r, onDone }: { r: Report; onDone: () => void }) {
   // 送信と同時に反映済み（確実）の項目は、チェックを外して二重に反映しない

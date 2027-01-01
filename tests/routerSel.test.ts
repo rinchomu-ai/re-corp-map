@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { href, parseHash } from "../src/router";
+import { buildingKeyHref, href, parseHash } from "../src/router";
 
 describe("地図で選んだ建物のURL（#/sel/）", () => {
   it("#/sel/way/数字 は地図のまま、その建物を選ぶ", () => {
@@ -8,6 +8,14 @@ describe("地図で選んだ建物のURL（#/sel/）", () => {
   });
   it("#/osm/ は今までどおり詳細ページ", () => {
     expect(parseHash("#/osm/way/855400419")).toEqual({ page: "national", cid: "way/855400419" });
+  });
+  it("国の3D都市モデルだけの建物（plateau/…）も、地図と詳細ページで開ける", () => {
+    expect(parseHash("#/sel/plateau/13105-bldg-83")).toEqual({ page: "map", sel: "plateau/13105-bldg-83" });
+    expect(parseHash("#/osm/plateau/13105-bldg-83")).toEqual({ page: "national", cid: "plateau/13105-bldg-83" });
+    expect(href.back("plateau/13105-bldg-83")).toBe("#/sel/plateau/13105-bldg-83");
+    expect(buildingKeyHref("osm:way/12")).toBe("#/sel/way/12");
+    expect(buildingKeyHref("planned/x")).toBeNull();
+    expect(parseHash("#/sel/plateau/x")).toEqual({ page: "map" });
   });
   it("数字でないIDは地図（選択なし）", () => {
     expect(parseHash("#/sel/way/abc")).toEqual({ page: "map" });

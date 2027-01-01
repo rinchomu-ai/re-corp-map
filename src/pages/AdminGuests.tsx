@@ -5,7 +5,7 @@
 import { useEffect, useState } from "react";
 import { supabase } from "../auth/auth";
 import { peekVisitorId } from "../plan/quota";
-import { href } from "../router";
+import { buildingKeyHref, href } from "../router";
 import { BuildingKeyLink } from "../components/BuildingKeyLink";
 
 interface RecentView {
@@ -20,10 +20,7 @@ export const jstDateTime = (s: string) =>
 
 /** 建物の記録のキーから、地図でその建物を選んだ状態へのリンク（計画中の建物は「計画中の建物」の一覧へ） */
 const buildingHref = (key: string) => {
-  const k = key.replace(/^osm:/, "");
-  const m = k.match(/^(way|relation)\/(\d+)$/);
-  if (m) return href.sel(`${m[1]}/${m[2]}`);
-  return k.startsWith("planned/") ? href.planned() : null;
+  return buildingKeyHref(key) ?? (key.startsWith("planned/") ? href.planned() : null);
 };
 
 interface Counts {

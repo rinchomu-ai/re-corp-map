@@ -2,13 +2,14 @@
 //   node scripts/focus/reit-yuho.mjs → ../re-corp-map-work/edinet/rows.json   手順は docs/効率的な調べ方.md 2.36
 // 入力：edinet/<書類番号>.json（pdf-read.mjs の出力。ページごとの [x, y, 文字]）
 import { readFileSync as R, writeFileSync as W, readdirSync } from "node:fs";
-const D = "../re-corp-map-work/edinet/", sq = (s) => s.normalize("NFKC").replace(/\s+/g, "");
+// 「取得のお知らせ」の横並びの表も読める：node scripts/focus/reit-yuho.mjs ../re-corp-map-work/reitweb/pdf/ → その中の rows.json（reit-press.mjs が使う）
+const D = process.argv[2] ?? "../re-corp-map-work/edinet/", sq = (s) => s.normalize("NFKC").replace(/\s+/g, "");
 const LAB = [["設計者", /^(?:建物)?設計(?:者|会社|監理者?)/], ["構造", /^構造(?:設計|計算)/], ["施工者", /^施工(?:者|会社)/], ["確認", /^(?:建築)?確認(?:検査)?機関|^(?:建築)?確認検査|^指定確認/], ["検査", /^建築検査/], ["調査", /^調査|^構造計算適合|^判定/], ["名", /^(?:物件名称?|不動産等の名称|名称|物件名)/], ["番", /^(?:物件|番号|物件番号|No\.?|地域|用途|分類|区分)$/]];
 // 1物件1ページの形（施工者の欄の右に会社名。物件名称の欄、なければページのいちばん上の文字が建物名）
 const right = (it, z) => { const o = []; let x = z[0]; for (const a of it.filter((a) => Math.abs(a[1] - z[1]) <= 2 && a[0] > z[0]).sort((a, b) => a[0] - b[0])) { if (o.length && a[0] - x > 130) break; if (/^(?:設計者|施工者|[(（]?\d?[)）]?NOI|不動産賃貸|用途|構造|PML)/.test(a[2])) break; o.push(a[2]); x = a[0]; } return o.join(""); };
 const card = (it) => { const g = it.filter((z) => /^施工(?:者|会社)$/.test(z[2])); if (g.length !== 1) return null; const gc = right(it, g[0]); if (!/[一-龥ァ-ヶ]{2}/.test(gc)) return null; const d = it.find((z) => /^設計(?:者|会社)$/.test(z[2])), nm = it.find((z) => /^物件名称?$/.test(z[2])); const name = nm ? right(it, nm) : it.filter((a) => a[1] < 800 && !/^(?:EDINET|有価証券|.*投資法人)/.test(a[2])).sort((a, b) => b[1] - a[1] || a[0] - b[0])[0]?.[2] ?? ""; return { name, design: d ? right(it, d) : "", gc, card: 1 }; };
 const all = [], st = {};
-for (const f of readdirSync(D).filter((x) => /^S100.*\.json$/.test(x))) {
+for (const f of readdirSync(D).filter((x) => (process.argv[2] ? x !== "rows.json" && /\.json$/.test(x) : /^S100.*\.json$/.test(x)))) {
   const P = JSON.parse(R(D + f)), id = f.slice(0, -5), corp = ((h) => h.match(/(投資法人みらい)/)?.[1] ?? h.match(/([^()（）【】:：]{2,30}?投資法人)/)?.[1] ?? "?")(sq(P.slice(0, 3).flat().map((x) => x[2]).join(""))); let n = 0, pg = 0;
   for (const [pi, p] of P.entries()) {
     const it = p.flatMap(([x, y, s]) => { const m = s.normalize("NFKC").match(/^\s*([A-Z]{1,4}-\d{1,3})\s+(\S.*)$/); return m ? [[x, y, m[1]], [x + 27, y, sq(m[2])]] : [[x, y, sq(s)]]; }).filter((z) => z[2]); const g = it.filter((z) => /^施工(?:者|会社)/.test(z[2])), s0 = it.filter((z) => /^(?:建物)?設計(?:者|会社)/.test(z[2])); const top = g.find((a) => s0.some((b) => Math.abs(a[1] - b[1]) <= 14 && b[0] < a[0])); if (!top) { const c = card(it); if (c) { pg++; n++; all.push({ id, corp, page: pi + 1, num: "", struct: "", ...c }); } continue; }

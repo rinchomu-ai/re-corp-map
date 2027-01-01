@@ -15,12 +15,20 @@ export type Route =
   | { page: "admin" }
   | { page: "legal"; doc: "tokushoho" | "terms" | "privacy" };
 
+/** 地図で場所を示せる建物の番号。OSM の建物（way/123）と、国の3D都市モデルだけにある建物（plateau/13105-bldg-83。2027-01-01 からリンクでも開ける） */
+export const isBuildingCid = (cid: string) => /^(?:(?:way|relation)\/\d+|plateau\/\d+-bldg-\d+)$/.test(cid);
+/** 建物の記録のキー（osm:way/123 など）→ 地図でその建物を選んだ状態へのリンク。建物の番号でなければ null */
+export const buildingKeyHref = (key: string) => {
+  const cid = key.replace(/^osm:/, "");
+  return isBuildingCid(cid) ? href.sel(cid) : null;
+};
+
 export function parseHash(hash: string): Route {
   const h = hash.replace(/^#\/?/, "");
   const [kind, raw, rest, pos] = h.split("/");
-  if (kind === "osm" && (raw === "way" || raw === "relation") && rest && /^\d+$/.test(rest))
+  if (kind === "osm" && isBuildingCid(`${raw}/${rest}`))
     return { page: "national", cid: `${raw}/${rest}` };
-  if (kind === "sel" && (raw === "way" || raw === "relation") && rest && /^\d+$/.test(rest)) {
+  if (kind === "sel" && isBuildingCid(`${raw}/${rest}`)) {
     const at = /^(\d+(?:\.\d+)?),(\d+(?:\.\d+)?)$/.exec(pos ?? "");
     const ok = at && +at[1] >= 120 && +at[1] <= 155 && +at[2] >= 20 && +at[2] <= 46; // 日本の範囲だけ
     return { page: "map", sel: `${raw}/${rest}`, ...(ok ? { at: [+at[1], +at[2]] as [number, number] } : {}) };
@@ -47,7 +55,7 @@ export const href = {
     `#/sel/${cid.replace(/^osm:/, "")}${lng != null && lat != null ? `/${lng.toFixed(6)},${lat.toFixed(6)}` : ""}`,
   /** 詳細ページの「← 地図」。その建物を選んだ地図に戻す（OSM の建物でなければ、ただの地図） */
   back: (cid: string | null | undefined, lng?: number | null, lat?: number | null) =>
-    cid && /^(osm:)?(way|relation)\/\d+$/.test(cid) ? href.sel(cid, lng, lat) : href.map(),
+    cid && isBuildingCid(cid.replace(/^osm:/, "")) ? href.sel(cid, lng, lat) : href.map(),
   building: (id: string) => `#/building/${encodeURIComponent(id)}`,
   candidate: (fid: number) => `#/candidate/${fid}`,
   company: (id: string) => `#/company/${encodeURIComponent(id)}`,

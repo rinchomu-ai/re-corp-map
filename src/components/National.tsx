@@ -4,7 +4,7 @@
  */
 import { UnknownReason } from "./UnknownReason";
 import type { NationalBuilding } from "../map/MapView";
-import { href } from "../router";
+import { href, isBuildingCid } from "../router";
 import { useBuildingPlace } from "../data/buildingPlace";
 import { isAreaPending } from "../data/hintShards";
 import { BuildingGlyph } from "./BuildingCard";
@@ -30,7 +30,7 @@ const osmUrl = (cid: string) => `https://www.openstreetmap.org/${cid}`;
  */
 function useTagged<T extends NationalBuilding | null>(cid: string, b: T): T | NationalBuilding {
   const bare = !b || (b.height === null && b.levels === null && b.building === null);
-  const place = useBuildingPlace(bare && /^(way|relation)\/\d+$/.test(cid) ? cid : null);
+  const place = useBuildingPlace(bare && isBuildingCid(cid) ? cid : null);
   if (!bare || !place) return b;
   const { height, levels, building } = place;
   return b ? { ...b, height, levels, building } : { cid, name: place.name, height, levels, building, lng: place.lng, lat: place.lat };
@@ -157,6 +157,7 @@ export function NationalDetailPage({ cid, building, isDemo, hintsOn = false }: {
   // useHints は毎回呼ぶ（hintsOn && useHints(...) だと、会社の情報を出す設定が変わったときに部品の数がずれてページが真っ白になった。2026-12-06）
   const hintItems = useHints(cid)?.items.length ?? 0;
   const locked = useLocked(cid, hintsOn && hintItems > 0);
+  const isPlateau = cid.startsWith("plateau/");
   return (
     <div className="page" role="dialog" aria-modal="true" aria-label="建物候補の詳細">
       <header className="page__head">
@@ -169,7 +170,7 @@ export function NationalDetailPage({ cid, building, isDemo, hintsOn = false }: {
       <div className="page__body">
         <p className="badge badge--status badge--warn">企業関係未確認（全国の建物候補）</p>
         <p>
-          この建物は公開データ（OpenStreetMap）から自動取得した<strong>建物候補</strong>です。関係企業の調査・レビューは行っていないため、確認済みの企業情報はまだありません。
+          この建物は公開データ（{isPlateau ? "国の3D都市モデル PLATEAU" : "OpenStreetMap"}）から自動取得した<strong>建物候補</strong>です。関係企業の調査・レビューは行っていないため、確認済みの企業情報はまだありません。
           企業関係が「ない」という意味ではありません。
         </p>
         {locked ? <QuotaLock /> : hintsOn && <HintsSection cid={cid} />}
@@ -211,10 +212,16 @@ export function NationalDetailPage({ cid, building, isDemo, hintsOn = false }: {
           <p className="muted">詳細は地図上で建物を選択すると表示されます。</p>
         )}
         <p className="muted small">
-          ソース: OpenStreetMap {cid}（© OpenStreetMap contributors, ODbL）。形状・名称・高さの精度は保証されません。1つのOSM地物が1棟に対応するとは限りません。{" "}
-          <a href={osmUrl(cid)} target="_blank" rel="noreferrer noopener">
-            OSMで見る
-          </a>
+          {isPlateau ? (
+            <>ソース: 国の3D都市モデル（PLATEAU、国土交通省、CC BY 4.0 を加工）{cid.replace("plateau/", "")}。形状・名称・高さの精度は保証されません。</>
+          ) : (
+            <>
+              ソース: OpenStreetMap {cid}（© OpenStreetMap contributors, ODbL）。形状・名称・高さの精度は保証されません。1つのOSM地物が1棟に対応するとは限りません。{" "}
+              <a href={osmUrl(cid)} target="_blank" rel="noreferrer noopener">
+                OSMで見る
+              </a>
+            </>
+          )}
         </p>
       </div>
     </div>

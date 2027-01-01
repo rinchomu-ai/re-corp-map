@@ -28,6 +28,7 @@ import { applySplitTakes, splitFeatures, withoutCleared, type BuildingSplits } f
 import { insidePoint } from "../src/domain/insidePoint";
 import { indexJoins, joinSplitNames, type NameJoin } from "../src/domain/nameJoins";
 import { applyRelationExclusions, isExcludedRelation, type RelationExclusion } from "../src/domain/relationExclusions";
+import { applyBuildingMoves, type BuildingMove } from "../src/domain/buildingMoves";
 import { plannedFeatureCollection, plannedHintEntries, type PlannedBuilding } from "../src/domain/planned";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -730,6 +731,10 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
 // 同じ建物の別ポリゴン（名前が同じで辺を共有。scripts/groups/build-groups.ts が data/curated/building-groups.json に作る）に、
 // 形を分けた棟へ、元の建物に付いていた会社を移す
 applySplitTakes(hints as never, splits);
+// 建物名に残った「&#039;」「&amp;」を元の文字に戻す（2027-01-01）
+for (const h of Object.values(hints)) if (/&(?:#0?39|amp|quot);/.test(h.building_label ?? "")) h.building_label = h.building_label!.replace(/&#0?39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
+// 違う棟に付いていた情報を、正しい棟へ移す（一覧は scripts/focus/reit-web-place.mjs が作る。2027-01-01）
+console.log({ building_moves: applyBuildingMoves(hints as never, read<{ moves: BuildingMove[] }>("data/curated/building-moves.json", { moves: [] }).moves) });
 // 情報のある部分の会社を出す。情報のない部分だけに入れる（既にあるものは変えない）。元データは変えない
 {
   const g = read<{ groups: BuildingGroup[] }>("data/curated/building-groups.json", { groups: [] });

@@ -1101,8 +1101,9 @@ export function MapView(p: Props) {
     const sel = p.selectedNationalCid ?? null;
     const next = sel ? (selFac && !selFac.isSeparate ? [...new Set([sel, ...selFac.core.map((c) => (sel.startsWith("osm:") ? `osm:${c}` : c))])] : [sel]) : [];
     if (appliedNatSel.current.join() === next.join()) return;
-    for (const id of appliedNatSel.current) setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id }, { selected: false });
-    for (const id of next) setFS(map, { source: SRC_NATIONAL, sourceLayer: "building", id }, { selected: true });
+    // 国の3D都市モデルだけの建物（plateau/…）は層が違うので、番号から決める（2027-01-01）
+    for (const id of appliedNatSel.current) setFS(map, stateTarget(id), { selected: false });
+    for (const id of next) setFS(map, stateTarget(id), { selected: true });
     appliedNatSel.current = next;
   }, [p.selectedNationalCid, selFac, ready]);
   useEffect(applyPins, [p.pins, p.selectedFid]);

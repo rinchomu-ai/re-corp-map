@@ -41,7 +41,7 @@ import { PlannedListPage } from "./pages/PlannedList";
 import { NotTargetInfo } from "./components/NotTargetInfo";
 import { LegalPage } from "./pages/Legal";
 import { AboutPage, BuildingDetailPage, CandidateDetailPage, CompanyDetailPage } from "./pages/Pages";
-import { href, useRoute } from "./router";
+import { href, isBuildingCid, useRoute } from "./router";
 import { useBuildingPlace } from "./data/buildingPlace";
 import { useViewModel } from "./viewModel";
 import { AddressText } from "./components/Address";
@@ -420,7 +420,7 @@ export default function App() {
   const selPlace = useBuildingPlace(initialSel);
   useEffect(() => {
     if (route.page !== "map") return;
-    const want = selectedCidForUrl && /^(way|relation)\/\d+$/.test(selectedCidForUrl) ? `#/sel/${selectedCidForUrl}` : null;
+    const want = selectedCidForUrl && isBuildingCid(selectedCidForUrl) ? `#/sel/${selectedCidForUrl}` : null;
     if (want) {
       if (location.hash !== want) history.replaceState(null, "", want);
     } else if (location.hash.startsWith("#/sel/") && !(initialSel && selDone.current !== initialSel)) {
@@ -566,6 +566,13 @@ export default function App() {
           nonTargetColor={vm.matchedFids ? DIMMED_COLOR : NON_TARGET_COLOR}
           onNotice={(msg, at, size) => {
             setSelected(null);
+            // 国の3D都市モデルだけの建物でも、会社の情報があれば普通のカードを出す（色が付いているのに「企業情報はまだありません」と出ていた。2027-01-01）
+            const known = at && size?.cid && size.cid.startsWith("plateau/") ? hintIndex.byCid.get(size.cid) : undefined;
+            if (known && at && size?.cid) {
+              setNotice(null);
+              setNational({ cid: size.cid, name: known.building_label ?? null, height: size.height, levels: size.levels, building: null, lng: at.lng, lat: at.lat });
+              return;
+            }
             setNational(null);
             setNotice(msg);
             setNoticeAt(at ?? null);
