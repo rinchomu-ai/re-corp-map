@@ -890,6 +890,8 @@ console.log(buildTrivia(ROOT));
     console.log({ navi_plateau_names: added });
   }
   const h3 = read<{ buildings: Record<string, { lng: number; lat: number; names: [string, string][] }> }>("data/ingest/osm/houjin-names3.json", { buildings: {} });
+  // マンション・アパートの名前（答え合わせ約96%。scripts/focus/mansion-name-judge.mjs。2027-01-02）
+  h3.buildings = { ...read<typeof h3>("data/ingest/osm/houjin-names4.json", { buildings: {} }).buildings, ...h3.buildings };
   // 本店の住所に書かれたビル名（国税庁 法人番号公表データ。号の位置から一番近い建物。scripts/ingest/houjin-names.ts。2026-12-21）
   // 地図に名前のある建物の一致は約7割なので、ほかの資料の名前がない建物にだけ、いちばん後ろの順で付ける
   {
