@@ -889,11 +889,14 @@ console.log(buildTrivia(ROOT));
     }
     console.log({ navi_plateau_names: added });
   }
+  const h3 = read<{ buildings: Record<string, { lng: number; lat: number; names: [string, string][] }> }>("data/ingest/osm/houjin-names3.json", { buildings: {} });
   // 本店の住所に書かれたビル名（国税庁 法人番号公表データ。号の位置から一番近い建物。scripts/ingest/houjin-names.ts。2026-12-21）
   // 地図に名前のある建物の一致は約7割なので、ほかの資料の名前がない建物にだけ、いちばん後ろの順で付ける
   {
     // 2026-12-22：近い建物が2つある住所も、広さ・階数・隣の住所などで見分ける版（scripts/ingest/houjin-match.ts）に差し替え
-    const hn = read<{ buildings: Record<string, { lng: number; lat: number; names: [string, string][] }> }>("data/ingest/osm/houjin-names2.json", { buildings: {} }).buildings;
+    const old = read<{ buildings: Record<string, { lng: number; lat: number; names: [string, string][] }> }>("data/ingest/osm/houjin-names2.json", { buildings: {} }).buildings;
+    // 2027-01-02：階数・高さ・まわりの棟まで見て当てたもの（答え合わせ約97%。scripts/focus/office-tenant-judge.mjs --names）を優先する
+    const hn = { ...old, ...h3.buildings };
     let added = 0;
     for (const [cid, b] of Object.entries(hn)) {
       const key = `${Math.floor(b.lat * 4)}_${Math.floor(b.lng * 4)}`;
@@ -974,6 +977,14 @@ console.log(buildTrivia(ROOT));
       put(cid, b.lng, b.lat, b.names[0][0]);
     }
     for (const [cid, b] of Object.entries(tn.buildings)) if (!seen.has(cid)) {
+      seen.add(cid);
+      put(cid, b.lng, b.lat, b.names[0][0]);
+    }
+    // 本店の住所のビル名（約97%のもの）。会社の情報があっても名前のない建物には出す。ほかの資料の名前があるときは出さない
+    for (const [cid, b] of Object.entries(h3.buildings)) {
+      if (hi.buildings[cid]?.[0] || en.buildings[cid] || tn.buildings[cid]) continue;
+      const r = byRegion.get(`${Math.floor(b.lat * 4)}_${Math.floor(b.lng * 4)}`)?.[cid];
+      if (r?.find(([, k]) => k.startsWith("name:"))?.[0] !== b.names[0][0]) continue;
       seen.add(cid);
       put(cid, b.lng, b.lat, b.names[0][0]);
     }
