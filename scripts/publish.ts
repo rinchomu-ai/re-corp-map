@@ -1005,6 +1005,13 @@ console.log(buildTrivia(ROOT));
     for (const [key, a] of labels) write(`public/data/names/l/${key}.json`, a);
     console.log({ label_regions: labels.size, labels: [...labels.values()].reduce((n, a) => n + a.length, 0) });
   }
+  // 隣の棟へずれた疑いのある推定の名前を出さない（scripts/focus/dup-est-names.ts。2027-01-02）
+  {
+    const drop = read<{ buildings: Record<string, string> }>("data/ingest/osm/est-name-drop.json", { buildings: {} }).buildings;
+    let n = 0;
+    for (const m of byRegion.values()) for (const c of Object.keys(m)) if (drop[c] && m[c][0]?.[1].startsWith("name:")) (m[c] = m[c].slice(1)), n++, m[c].length || delete m[c];
+    console.log({ dropped_shifted_names: n });
+  }
   // HTML の記号（D&#039;クラディア など）を文字に戻す（2027-01-02）
   for (const m of byRegion.values()) for (const v of Object.values(m)) for (const x of v) if (x[0]?.includes("&")) x[0] = x[0].replace(/&#0?39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
   for (const [key, m] of byRegion) write(`public/data/names/r/${key}.json`, m);
