@@ -6,7 +6,7 @@
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { Geocoder, TileLocator } from "../lib/locate";
-const W = "../re-corp-map-work/", J = (f: string) => JSON.parse(readFileSync(f, "utf8")), SET = process.argv.find((a) => a === "setsubi" || a === "gc23"), D = W + (SET ? SET + "/ad-" : "hq/"), G = SET ? SET + "-g" : "hq-g", hq = J(W + (SET ? SET + "/addr.json" : "hq/hq.json")) as { i: number; pref: string; addr: string }[];
+const W = "../re-corp-map-work/", J = (f: string) => JSON.parse(readFileSync(f, "utf8")), SET = process.argv.find((a) => a === "setsubi" || /^gc\d+$/.test(a)), D = W + (SET ? SET + "/ad-" : "hq/"), G = SET ? SET + "-g" : "hq-g", hq = J(W + (SET ? SET + "/addr.json" : "hq/hq.json")) as { i: number; pref: string; addr: string }[];
 if (process.argv[2] === "geo") {
   const geo = Object.assign({}, ...[1, 2, 3].map((i) => J(`${W}opendata/${G}${i}.json`))) as Record<string, [string, number, number][]>, key = (a: string) => a.normalize("NFKC").replace(/\s+/g, "").replace(/[（(].*?[)）]/g, "").split(/[、,]/)[0].slice(0, 60);
   const g = new Geocoder("data/ingest/geocode-cache.json"), out: Record<string, [number, number, string]> = {}; let n = 0;
