@@ -352,6 +352,12 @@ export function AboutPage({ vm, isDemo }: { vm: ViewModel; isDemo: boolean }) {
           </a>
         </li>
         <li>
+          障害福祉の事業所の運営法人：WAM NET「障害福祉サービス等情報公表システム」オープンデータ（2026年9月）を加工して作成{" "}
+          <a href="https://www.wam.go.jp/content/wamnet/pcpub/top/sfkopendata/" target="_blank" rel="noreferrer noopener">
+            利用条件
+          </a>
+        </li>
+        <li>
           一部のマンション名の位置：「位置参照情報ダウンロードサービス」（国土交通省、街区レベル位置参照情報 2025年度版）を加工して作成{" "}
           <a href="https://nlftp.mlit.go.jp/isj/" target="_blank" rel="noreferrer noopener">
             利用条件
