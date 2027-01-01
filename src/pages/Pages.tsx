@@ -339,6 +339,18 @@ export function AboutPage({ vm, isDemo }: { vm: ViewModel; isDemo: boolean }) {
             </a>
           </li>
         ))}
+        <li>
+          保育施設の運営会社・名前：子ども・子育て支援情報公表システム「ここdeサーチ」（2026年12月31日版）を加工して作成（公共データ利用規約 第1.0版）{" "}
+          <a href="https://www.wam.go.jp/content/wamnet/pcpub/jidou/kdmsyspub/public/kd003.html" target="_blank" rel="noreferrer noopener">
+            利用条件
+          </a>
+        </li>
+        <li>
+          一部のマンション名の位置：「位置参照情報ダウンロードサービス」（国土交通省、街区レベル位置参照情報 2025年度版）を加工して作成{" "}
+          <a href="https://nlftp.mlit.go.jp/isj/" target="_blank" rel="noreferrer noopener">
+            利用条件
+          </a>
+        </li>
       </ul>
       <p className="muted small">建物形状・高さ・名称の精度はソースに依存し、保証されません。企業関係は人による出典確認を経たもののみ掲載します。</p>
       <LegalLinks />

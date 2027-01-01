@@ -603,7 +603,7 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
 {
   const norm = (n: string) => n.normalize("NFKC").replace(/株式会社|有限会社|\(株\)|\(有\)|\s/g, "");
   const known = new Set<string>();
-  for (const h of Object.values(hints)) for (const i of h.items as { company: string; flags: string[] }[]) if (!isJvName(i.company) && !/[・、／/]/.test(i.company) && !i.flags.some((x) => /^入居（本店）.*(?:建物は住所の位置・階数・高さからの推定|会社名と建物名・位置で対応|同じ市区町村で同じ名前の建物が1つだけ|建物は住所の位置と種類からの推定)/.test(x))) known.add(norm(i.company));
+  for (const h of Object.values(hints)) for (const i of h.items as { company: string; flags: string[] }[]) if (!isJvName(i.company) && !/[・、／/]/.test(i.company) && !i.flags.some((x) => /^(?:入居（(?:本店|保育施設)）|運営)：?.*(?:施設名と建物名が同じため対応|と市区町村・位置で対応|建物は住所の位置・階数・高さからの推定|会社名と建物名・位置で対応|同じ市区町村で同じ名前の建物が1つだけ|建物は住所の位置と種類からの推定)/.test(x))) known.add(norm(i.company));
   let jvSplit = 0, jvKept = 0;
   for (const h of Object.values(hints)) {
     const items = h.items as { key: string; role: string; company: string; company_wikidata: string; flags: string[]; reference_urls: string[] }[];
@@ -657,7 +657,7 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
 // 利用者・管理者が直したもの（利用者の指摘で修正）は触らない。JV は構成会社に分け、JV名は注記に残す
 {
   const cnt = new Map<string, number>();
-  for (const h of Object.values(hints)) for (const i of h.items as { company: string; flags: string[] }[]) if (!i.flags.some((x) => /^入居（本店）.*(?:建物は住所の位置・階数・高さからの推定|会社名と建物名・位置で対応|同じ市区町村で同じ名前の建物が1つだけ|建物は住所の位置と種類からの推定)/.test(x))) cnt.set(i.company, (cnt.get(i.company) ?? 0) + 1); // 推定の入居（office-hq.json）は小さな会社が多く、「サンヨープレジャー」を「サンヨー」「プレジャー」に分けてしまうので数えない（2027-01-02）
+  for (const h of Object.values(hints)) for (const i of h.items as { company: string; flags: string[] }[]) if (!i.flags.some((x) => /^(?:入居（(?:本店|保育施設)）|運営)：?.*(?:施設名と建物名が同じため対応|と市区町村・位置で対応|建物は住所の位置・階数・高さからの推定|会社名と建物名・位置で対応|同じ市区町村で同じ名前の建物が1つだけ|建物は住所の位置と種類からの推定)/.test(x))) cnt.set(i.company, (cnt.get(i.company) ?? 0) + 1); // 推定の入居（office-hq.json）は小さな会社が多く、「サンヨープレジャー」を「サンヨー」「プレジャー」に分けてしまうので数えない（2027-01-02）
   const known = buildKnown([...cnt].filter(([, c]) => c >= 2).map(([n]) => n));
   const solid = new Set([...cnt].filter(([, c]) => c >= 5).map(([n]) => n.normalize("NFKC").replace(/株式会社|有限会社|\s/g, "")));
   const nk2 = (n: string) => n.normalize("NFKC").replace(/株式会社|有限会社|\(株\)|\(有\)|\s/g, "");
@@ -891,7 +891,8 @@ console.log(buildTrivia(ROOT));
   }
   const h3 = read<{ buildings: Record<string, { lng: number; lat: number; names: [string, string][] }> }>("data/ingest/osm/houjin-names3.json", { buildings: {} });
   // マンション・アパートの名前（答え合わせ約96%。scripts/focus/mansion-name-judge.mjs。2027-01-02）
-  h3.buildings = { ...read<typeof h3>("data/ingest/osm/houjin-names4.json", { buildings: {} }).buildings, ...h3.buildings };
+  // names5＝地番の地域のマンション名（国交省 位置参照情報。約98%）、hoiku-names＝保育施設の名前（ここdeサーチ。約96%）
+  for (const f of ["houjin-names4", "houjin-names5", "hoiku-names"]) h3.buildings = { ...read<typeof h3>(`data/ingest/osm/${f}.json`, { buildings: {} }).buildings, ...h3.buildings };
   // 本店の住所に書かれたビル名（国税庁 法人番号公表データ。号の位置から一番近い建物。scripts/ingest/houjin-names.ts。2026-12-21）
   // 地図に名前のある建物の一致は約7割なので、ほかの資料の名前がない建物にだけ、いちばん後ろの順で付ける
   {
@@ -905,7 +906,7 @@ console.log(buildTrivia(ROOT));
       let m = byRegion.get(key);
       if (!m) byRegion.set(key, (m = {}));
       if ((m[cid] ?? []).some(([, k]) => k.startsWith("name:"))) continue;
-      m[cid] = [[b.names[0][0], "name:国税庁法人番号の本店所在地"] as [string, string], ...(m[cid] ?? [])].slice(0, 5);
+      m[cid] = [[b.names[0][0], h3.buildings[cid] ? b.names[0][1] : "name:国税庁法人番号の本店所在地"] as [string, string], ...(m[cid] ?? [])].slice(0, 5);
       added++;
     }
     console.log({ houjin_names: added });
