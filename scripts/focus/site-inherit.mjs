@@ -29,7 +29,7 @@ const SHOP = /ローソン|セブン|ファミリーマート|ファミマ|ミ�
 const BLD = /^(?:第?[0-9一二三四五六七八九十A-Za-zイロハニホヘトチⅠ-Ⅹ東西南北]{1,4}[\-‐－―ー・ ]?)*(?:号|番|街区)?(?:棟|号棟|号館|番館|館|号)?$|集会(?:所|室)$|管理(?:棟|事務所)$/;
 const GRP = (r) => ({ 所有者: "owner", 運営者: "operator", 設置者: "operator", "開発・建築主": "developer", 施工: "general_contractor", 設計者: "designer", 管理会社: "property_manager" })[H.roles[r]?.[1]];
 const site = new Map(), bl = new Map(); for (const [c, name, has, x, y, a] of rows) { (site.get(a.sid) ?? site.set(a.sid, { a, b: new Map() }).get(a.sid)).b.set(c, 1); (bl.get(c) ?? bl.set(c, { c, name: N(name), has, x, y, s: [] }).get(c)).s.push(a); }
-const rel = (c, l) => old[c] ? [] : H.buildings[c]?.[4].flatMap((r) => r.slice(1).filter((i) => (H.roles[i]?.[1]) === l).map(() => H.companies[r[0]][1])) ?? [];
+const rel = (c, l) => old[c] ? [] : H.buildings[c]?.[4].flatMap((r) => r.slice(1, 2).filter((i) => (H.roles[i]?.[1]) === l).map(() => H.companies[r[0]][1])) ?? [];
 const out = {}, st = {}, bad = {}, cnt = {}, ex = {}, near = new Map();
 const add = (m, k, i) => ((m[k] ??= [0, 0])[i]++);
 for (const b of bl.values()) { const s = [...b.s].filter((a) => RANK[kind(a)] != null).sort((p, q) => RANK[kind(p)] - RANK[kind(q)])[0]; if (!s) continue; const k = kind(s), sn = N(s.name), un = !b.name, num = un || BLD.test(b.name) || (sn.length >= 3 && b.name.replace(/\s/g, "").includes(sn.replace(/^UR(?:都市機構)?|\s/g, "")));

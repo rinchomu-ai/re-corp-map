@@ -1,0 +1,49 @@
+# 名前のある店・事務所・公共施設の「点」を OSM から取り出す（2027-01-01）
+#   java -Xmx4g -jar ../re-corp-map-work/tools/planetiler.jar generate-custom --schema=scripts/tiles/japan-points.yml \
+#        --osm_path=<japan-latest.osm.pbf> --output=../re-corp-map-work/out/japan-points.pmtiles
+# 使い道：scripts/focus/point-names.ts（点が入っている建物に、点の名前から会社・設置者を付ける）
+schema_name: Japan named points
+schema_description: Named shops, offices and public facilities mapped as points
+attribution: <a href="https://www.openstreetmap.org/copyright" target="_blank">&copy; OpenStreetMap contributors</a>
+args:
+  osm_path:
+    description: Path to the Japan OSM extract
+    default: data/japan.osm.pbf
+  minzoom: 14
+  maxzoom: 14
+sources:
+  osm:
+    type: osm
+    local_path: '${ args.osm_path }'
+layers:
+  - id: pt
+    features:
+      - source: osm
+        geometry: point
+        min_zoom: 14
+        include_when:
+          office: __any__
+          shop: __any__
+          amenity: __any__
+          healthcare: __any__
+          tourism: [hotel, museum, hostel, motel, gallery, information]
+          leisure: [sports_centre, fitness_centre, stadium]
+          craft: __any__
+          man_made: [works]
+        exclude_when:
+          name: ''
+        attributes:
+          - key: name
+            tag_value: name
+          - key: operator
+            tag_value: operator
+          - key: brand
+            tag_value: brand
+          - key: amenity
+            tag_value: amenity
+          - key: office
+            tag_value: office
+          - key: shop
+            tag_value: shop
+          - key: pid
+            value: '${ feature.id }'
