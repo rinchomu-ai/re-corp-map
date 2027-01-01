@@ -346,6 +346,12 @@ export function AboutPage({ vm, isDemo }: { vm: ViewModel; isDemo: boolean }) {
           </a>
         </li>
         <li>
+          介護・医療の施設の運営法人・名前：厚生労働省「介護サービス情報の公表」オープンデータ、地方厚生局「コード内容別医療機関一覧表」を加工して作成{" "}
+          <a href="https://www.mhlw.go.jp/stf/kaigo-kouhyou_opendata.html" target="_blank" rel="noreferrer noopener">
+            利用条件
+          </a>
+        </li>
+        <li>
           一部のマンション名の位置：「位置参照情報ダウンロードサービス」（国土交通省、街区レベル位置参照情報 2025年度版）を加工して作成{" "}
           <a href="https://nlftp.mlit.go.jp/isj/" target="_blank" rel="noreferrer noopener">
             利用条件
