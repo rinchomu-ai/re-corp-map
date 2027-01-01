@@ -734,7 +734,7 @@ applySplitTakes(hints as never, splits);
 // 建物名に残った「&#039;」「&amp;」を元の文字に戻す（2027-01-01）
 for (const h of Object.values(hints)) if (/&(?:#0?39|amp|quot);/.test(h.building_label ?? "")) h.building_label = h.building_label!.replace(/&#0?39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
 // 違う棟に付いていた情報を、正しい棟へ移す（一覧は scripts/focus/reit-web-place.mjs が作る。2027-01-01）
-console.log({ building_moves: applyBuildingMoves(hints as never, read<{ moves: BuildingMove[] }>("data/curated/building-moves.json", { moves: [] }).moves) });
+console.log({ building_moves: applyBuildingMoves(hints as never, ["building-moves", "building-moves-height"].flatMap((f) => read<{ moves: BuildingMove[] }>(`data/curated/${f}.json`, { moves: [] }).moves)) });
 // 情報のある部分の会社を出す。情報のない部分だけに入れる（既にあるものは変えない）。元データは変えない
 {
   const g = read<{ groups: BuildingGroup[] }>("data/curated/building-groups.json", { groups: [] });

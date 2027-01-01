@@ -10,6 +10,8 @@ export interface BuildingMove {
   name: string;
   lng: number;
   lat: number;
+  /** 移した情報に付ける断り書き（推定で移したものだけ） */
+  flag?: string;
 }
 type Item = { role: string; company: string; reference_urls: string[]; flags: string[] };
 type Hint = { building_label: string | null; lng: number | null; lat: number | null; items: Item[] };
@@ -32,7 +34,7 @@ export function applyBuildingMoves(hints: Record<string, Hint>, moves: BuildingM
       skipped++;
       continue;
     }
-    taken.push([m, h]);
+    taken.push([m, m.flag ? { ...h, items: h.items.map((i) => ({ ...i, flags: [...i.flags, m.flag!] })) } : h]);
     delete hints[m.from];
   }
   const nk = (c: string) => c.normalize("NFKC").replace(/株式会社|有限会社|\s/g, "");

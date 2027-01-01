@@ -22,6 +22,13 @@ describe("違う棟に付いた情報を正しい棟へ移す", () => {
     expect(h["way/2"].items[0].reference_urls).toHaveLength(2);
     expect(h["way/3"].items).toHaveLength(1);
   });
+  it("推定で移したものには断り書きを付け、もとの情報は変えない", () => {
+    const src = item("general_contractor", "施工社");
+    const h = { a: { building_label: "甲", ...at, items: [src] } } as Record<string, { building_label: string; lng: number; lat: number; items: ReturnType<typeof item>[] }>;
+    applyBuildingMoves(h as never, [{ from: "a", to: "b", name: "甲", ...at, flag: "結び直した・未確認" }]);
+    expect(h.b.items[0].flags).toEqual(["結び直した・未確認"]);
+    expect(src.flags).toEqual([]);
+  });
   it("A→B、B→C と続いても混ざらない", () => {
     const h: Record<string, { building_label: string; lng: number; lat: number; items: ReturnType<typeof item>[] }> = {
       a: { building_label: "甲", ...at, items: [item("owner", "甲社")] },
