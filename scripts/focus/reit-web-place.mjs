@@ -20,5 +20,8 @@ for (const c of J(D + "props.json")) {
   inc(`${pin ? "印" : "住居番号"}・${lv || "決まらない"}`); if (ok && b && lv !== "名前も一致") inc(`公式の棟と ${lv}・${ok === b.cid ? "同じ" : "ちがう"}`);
   const t = ok ?? b?.cid ?? null; out.push({ ...c, lng: q.lng, lat: q.lat, cid: t, lv: ok ? "公式" : lv });
 }
+// 記事一覧から読む法人（reit-web-list.mjs の NEWS）：棟は有価証券報告書の照合の結果を使う。所有者は付けない（sold）
+const NEWS = { いちごオフィスリート投資法人: "ichigo", 野村不動産マスターファンド投資法人: "nmf", 日本アコモデーションファンド投資法人: "naf", "アドバンス・レジデンス投資法人": "adr" };
+for (const p of Object.values(J("../re-corp-map-work/edinet/place.json"))) if (NEWS[p.corp]) { const ok = off.get(p.corp + "|" + nk(p.name)); out.push({ s: NEWS[p.corp], corp: p.corp, url: "", id: p.name, name: p.name, sold: true, addr: p.addr, fl: p.fl, gfa: p.gfa, lng: p.lng ?? null, lat: p.lat ?? null, cid: ok ?? p.cid ?? null, lv: ok ? "公式" : p.lv }); }
 W(D + "place.json", JSON.stringify(out)); W("data/curated/building-moves.json", JSON.stringify({ note: "違う棟に付いていた情報を正しい棟へ移す表。publish.ts が読む（src/domain/buildingMoves.ts）。元の棟の名前が name と同じときだけ移す。作るのは scripts/focus/reit-web-place.mjs", moves: [...moves.values()] }, null, 1) + "\n");
 console.log(st); console.log("棟が決まった", out.filter((x) => x.cid).length, "/", out.length, "移す", moves.size); for (const m of [...moves.values()].filter((_, i) => i % 6 === 0)) console.log(m.name, m.from, "→", m.to, m.why);

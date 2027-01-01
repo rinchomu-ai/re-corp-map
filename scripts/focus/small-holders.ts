@@ -10,7 +10,7 @@ import { PMTiles } from "pmtiles";
 import { VectorTile } from "@mapbox/vector-tile";
 import Pbf from "pbf";
 const out = process.argv[2], [pi, pn] = (process.argv.find((a) => a.startsWith("--part="))?.slice(7) ?? "0/1").split("/").map(Number), MAX = 50, BIG = 120, R = 35;
-const H = JSON.parse(readFileSync("public/data/hints/index.json", "utf8")).buildings as Record<string, [string | null, unknown, number, number, unknown[]]>, n = 2 ** 14;
+const H = JSON.parse(readFileSync(process.env.HINTS ?? "public/data/hints/index.json", "utf8")).buildings as Record<string, [string | null, unknown, number, number, unknown[]]>, n = 2 ** 14;
 const byT = new Map<string, string[]>();
 for (const [cid, v] of Object.entries(H)) { if (!/^(?:way|relation)\//.test(cid) || v[2] == null || !v[0]) continue; const t = (v[3] * Math.PI) / 180, k = `${Math.floor(((v[2] + 180) / 360) * n)}/${Math.floor(((1 - Math.asinh(Math.tan(t)) / Math.PI) / 2) * n)}`; (byT.get(k) ?? byT.set(k, []).get(k)!).push(cid); }
 const fh = await open("../re-corp-map-work/out/japan-buildings.pmtiles", "r"), T = new PMTiles({ getKey: () => "b", getBytes: async (o: number, l: number) => { const b = Buffer.alloc(l); await fh.read(b, 0, l, o); return { data: b.buffer.slice(b.byteOffset, b.byteOffset + l) }; } } as never);

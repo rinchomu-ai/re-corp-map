@@ -32,7 +32,7 @@ for (const [f, pr] of by) {
   let prev = -1; for (const g of gcs) { const near = (k) => hits.filter((h) => h.k === k && Math.abs(h.i - g.i) <= 6).sort((a, b) => Math.abs(a.i - g.i) - Math.abs(b.i - g.i))[0]?.v ?? "";
     const from = Math.max(prev + 1, g.i - 110), txt = lines.slice(from, g.i + 1).map((l) => l.s).join(""), T = flat(txt), N = name(txt.replace(/[※(（【]/g, "")); prev = g.i; let who = [];
     const byA = props.filter((p) => { const b = banchi(p.addr); return b && T.includes(b); }); const byN = props.filter((p) => { const n = name(p.name); return n.length >= 4 && N.includes(n); });
-    let how = ""; if (byA.length === 1) (who = byA), (how = "所在地"); else if (byN.length === 1) (who = byN), (how = "名前"); else if (props.length === 1 && gcs.length === 1) (who = props), (how = "1物件だけ");
+    let how = ""; if (byA.length === 1) (who = byA), (how = "所在地"); else if (byN.length === 1) (who = byN), (how = "名前"); else if (props.length === 1 && gcs.length === 1 && props[0].name) (who = props), (how = "1物件だけ");
     if (!who.length) { const q = [...(ofS.get(pr[0].s)?.values() ?? [])].filter((p) => p.b && /-.*\d/.test(p.b) && new RegExp(p.b.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?!\\d)").test(T)); if (q.length === 1) { who = [{ ...q[0], url: pr[0].url, t: pr[0].t }]; how = "別の物件の所在地"; } }
     if (who.length !== 1) { inc("物件が決まらない"); continue; }
     if (how === "名前" && gcs.length > 1 && g === gcs[0]) { inc("先頭の欄で名前だけ"); continue; }
