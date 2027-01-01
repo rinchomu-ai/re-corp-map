@@ -256,7 +256,7 @@
    "category": "分譲マンション",
    "company": "阪急阪神不動産",
    "role": "developer",
-   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:ジオ|geo)(?=[ 　・･]|[一-龯]|グランデ|タワー|ガーデン|ステーション|$)",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:ジオ(?=[ 　・･]|[一-龯]|グランデ|タワー|ガーデン|ステーション|$)|geo ?(?=Grande|Nishinomiya|Takana?wa|Chiyoda|Kachidoki|Takatsuki))",
    "flags": "i"
   },
   {
