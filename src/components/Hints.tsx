@@ -13,7 +13,7 @@ import { isSuspectName } from "../domain/companyClean";
 import { formatPeriod, isEnded } from "../domain/period";
 import { facilityItems, isSiblingItem, siblingIndexSteps, siblingItems, type SiblingSource } from "../domain/siblings";
 import { facilityDisplayName, useFacility } from "../data/facilities";
-import { expandHintsIndex, hintIndexSteps, isEstimatedItem, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile } from "../domain/hints";
+import { expandHintsIndex, hintIndexSteps, isEstimatedItem, hintSourceLabel, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile } from "../domain/hints";
 import { supabase } from "../auth/auth";
 
 import { loadBuildingPlace } from "../data/buildingPlace";
@@ -248,7 +248,7 @@ export function HintsSection({ cid, compact = false }: { cid: string | null | un
           <li key={i.key}>
             <span className="hints__role">{i.role_label}</span> {label(i.company)}
             {(i.estimated || isEstimatedItem(i)) && <span className="tag-unverified" title="位置や名前から推した情報です。間違いは指摘できます">推定</span>}
-            <span className="muted"> ・{i.source === "official_site" ? "公式サイト" : i.source === "jawiki" ? "ウィキペディア" : i.source === "osm" ? "OSM" : i.source === "brand" ? "建物名から推定" : i.source === "research" ? "個別調査" : i.source === "houjin" ? "同名法人から推定" : "Wikidata"}</span>
+            <span className="muted"> ・{hintSourceLabel(i)}</span>
             {i.flags.some((f) => f === "Wikidataと一致" || f === "公式サイトの物件一覧にも掲載" || f === "ウィキペディアにも記載" || f === "OSMのタグにも記載" || f === "建物名のブランドとも一致" || f === "公式サイトにも掲載" || f === "個別調査でも確認") ? <span className="badge badge--ok">2つの情報源で一致</span> : null}
             {(i.valid_from || i.valid_to) && <span className="muted">（{formatPeriod(i.valid_from, i.valid_to)}）</span>}
             {i.ownership && (

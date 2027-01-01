@@ -181,6 +181,12 @@ export function isEstimatedItem(i: Pick<HintItem, "source" | "flags">): boolean 
   return i.source === "brand" || i.source === "houjin" || (i.flags ?? []).some((f) => ESTIMATED.test(f));
 }
 
+/** 情報源の表示名。建物名のブランドなどからの推定は jawiki と同じ経路で入るので、ウィキペディアのURLがあるときだけ「ウィキペディア」と出す（2027-01-02） */
+export function hintSourceLabel(i: Pick<HintItem, "source" | "reference_urls">): string {
+  if (i.source === "jawiki" && !(i.reference_urls ?? []).some((u) => /wikipedia\.org/.test(u))) return "建物名などから推定";
+  return { official_site: "公式サイト", jawiki: "ウィキペディア", osm: "OSM", brand: "建物名から推定", research: "個別調査", houjin: "同名法人から推定", wikidata: "Wikidata" }[i.source ?? "wikidata"];
+}
+
 // ---- 地域分割配信 ----
 // 起動時は軽い索引（hints/index.json：会社・役割・建物の位置と名前だけ）を読み、
 // 出典URL・注意書きなどの詳細は、建物を開いたときにその地域のファイル（hints/r/{地域}.json）だけを読む。
