@@ -6,11 +6,11 @@
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { Geocoder, TileLocator } from "../lib/locate";
-const W = "../re-corp-map-work/", J = (f: string) => JSON.parse(readFileSync(f, "utf8")), SET = process.argv.includes("setsubi"), D = W + (SET ? "setsubi/ad-" : "hq/"), G = SET ? "setsubi-g" : "hq-g", hq = J(W + (SET ? "setsubi/addr.json" : "hq/hq.json")) as { i: number; pref: string; addr: string }[];
+const W = "../re-corp-map-work/", J = (f: string) => JSON.parse(readFileSync(f, "utf8")), SET = process.argv.find((a) => a === "setsubi" || a === "gc23"), D = W + (SET ? SET + "/ad-" : "hq/"), G = SET ? SET + "-g" : "hq-g", hq = J(W + (SET ? SET + "/addr.json" : "hq/hq.json")) as { i: number; pref: string; addr: string }[];
 if (process.argv[2] === "geo") {
   const geo = Object.assign({}, ...[1, 2, 3].map((i) => J(`${W}opendata/${G}${i}.json`))) as Record<string, [string, number, number][]>, key = (a: string) => a.normalize("NFKC").replace(/\s+/g, "").replace(/[（(].*?[)）]/g, "").split(/[、,]/)[0].slice(0, 60);
   const g = new Geocoder("data/ingest/geocode-cache.json"), out: Record<string, [number, number, string]> = {}; let n = 0;
-  for (const h of hq) { const a = geo[key(h.addr)]?.[0]; if (a) { out[h.i] = [a[1], a[2], "住居番号"]; continue; } const q = await g.locate(h.addr.normalize("NFKC")); n++; if (q) out[h.i] = [q[0], q[1], "番地検索"]; }
+  for (const h of hq) { const a = geo[key(h.addr)]?.[0]; if (a) { out[h.i] = [a[1], a[2], "住居番号"]; continue; } const q = await g.locate(h.addr.normalize("NFKC")); n++; if (n % 100 === 0) { g.save(); console.log(n); } if (q) out[h.i] = [q[0], q[1], "番地検索"]; }
   g.save(); writeFileSync(D + "ll.json", JSON.stringify(out)); console.log("問い合わせ", n, "位置あり", Object.keys(out).length); process.exit(0);
 }
 const ll = J(D + "ll.json") as Record<string, [number, number, string]>, PL = "public/data/plateau/", areas = J(PL + "index.json").areas as { key: string; bbox: number[] }[], cache = new Map<string, { heights?: Record<string, number>; floors?: Record<string, [number, number]> }>();
