@@ -879,7 +879,10 @@ console.log(buildTrivia(ROOT));
       ...Object.entries(pl).map(([cid, b]) => [cid, b.lng, b.lat, b.names[0]] as [string, number, number, [string, string]]),
     ];
     let added = 0;
-    for (const [cid, lng, lat, nm] of more) {
+    for (const [cid, lng, lat, nm0] of more) {
+      // 元データの空欄が「Null」と書かれているものは名前にしない。HTML の記号（&#039; など）は文字に戻す（2027-01-02）
+      if (/^(?:null|none|undefined|nan)$/i.test(nm0[0].trim())) continue;
+      const nm: [string, string] = [nm0[0].replace(/&#0?39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&"), nm0[1]];
       const key = `${Math.floor(lat * 4)}_${Math.floor(lng * 4)}`;
       let m = byRegion.get(key);
       if (!m) byRegion.set(key, (m = {}));
@@ -1002,6 +1005,8 @@ console.log(buildTrivia(ROOT));
     for (const [key, a] of labels) write(`public/data/names/l/${key}.json`, a);
     console.log({ label_regions: labels.size, labels: [...labels.values()].reduce((n, a) => n + a.length, 0) });
   }
+  // HTML の記号（D&#039;クラディア など）を文字に戻す（2027-01-02）
+  for (const m of byRegion.values()) for (const v of Object.values(m)) for (const x of v) if (x[0]?.includes("&")) x[0] = x[0].replace(/&#0?39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
   for (const [key, m] of byRegion) write(`public/data/names/r/${key}.json`, m);
   console.log({ poi_named_buildings: Object.keys(pn.buildings).length, poi_regions: byRegion.size });
 }
