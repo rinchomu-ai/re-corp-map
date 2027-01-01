@@ -4444,6 +4444,17 @@
    "pattern": "^(?:ザ[・･ ]?)?コープ野村(?!.*(?:店|管理組合|駐車場))",
    "flags": "i",
    "note": "2027-01-02：名前が同じ31棟がすべて野村不動産（国交省・公式の資料から）。未確認"
+  },
+  {
+   "id": "enclest",
+   "name": "エンクレスト",
+   "category": "分譲マンション",
+   "company": "えんホールディングス",
+   "role": "developer",
+   "pattern": "^(?:エンクレスト|ENCLEST)",
+   "flags": "i",
+   "source": "https://data-max.co.jp/article/73336",
+   "inside": "エンクレスト"
   }
  ]
 }
