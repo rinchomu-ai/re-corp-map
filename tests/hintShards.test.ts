@@ -79,3 +79,28 @@ describe("近い順に1つずつ選ぶ", () => {
     expect(checks).toBeLessThan(1350 * 3);
   });
 });
+
+describe("入居（テナント）だけの建物の色", () => {
+  it("今いる場所の周りの入居は、遠い地域の会社データより先に読んで反映する。会社データは消えない", async () => {
+    const regions: Record<string, number> = { "142_559": 1, "131_519": 1, "120_500": 1 };
+    const order: string[] = [];
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async (url: string) => {
+        const k = /ix\/([^/]+)\.json/.exec(url)![1];
+        if (k === "dict")
+          return { ok: true, json: async () => ({ regions, tenantRegions: { "142_559": 1, "131_519": 1 }, companies: [], roles: [["owner", "所有者"], ["tenant", "入居"]], sources: [] }) };
+        order.push(k);
+        if (k === "142_559") return { ok: true, json: async () => ({ companies: { 0: ["a", "持ち主"] }, buildings: { "way/1": ["甲ビル", "", 139.76, 35.68, [[0, 0]]] } }) };
+        if (k === "t_142_559") return { ok: true, json: async () => ({ companies: { 1: ["b", "店"] }, buildings: { "way/1": ["甲ビル", "", 139.76, 35.68, [[1, 1]]], "way/2": ["乙ビル", "", 139.76, 35.68, [[1, 1]]] } }) };
+        return { ok: true, json: async () => ({ companies: {}, buildings: {} }) };
+      }),
+    );
+    const seen: Record<string, number>[] = [];
+    await loadHintShards("/", () => TOKYO, (ix) => seen.push(Object.fromEntries(Object.entries(ix.buildings).map(([c, b]) => [c, b[4].length]))));
+    expect(order.slice().sort()).toEqual(["120_500", "131_519", "142_559", "t_131_519", "t_142_559"]); // 1回ずつ
+    expect(order.indexOf("t_142_559")).toBeLessThan(order.indexOf("t_131_519"));
+    expect(seen.length).toBeGreaterThan(1);
+    expect(seen.at(-1)).toEqual({ "way/1": 2, "way/2": 1 });
+  });
+});

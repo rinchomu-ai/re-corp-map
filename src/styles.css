@@ -1192,6 +1192,18 @@ a.iconbtn {
   color: var(--primary);
   cursor: pointer;
 }
+.colorkey__info {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  margin: 4px 0 0;
+  font-size: 11px;
+  line-height: 1.35;
+}
+.colorkey__info .swatch {
+  flex: none;
+  margin-top: 1px;
+}
 .colorkey__note {
   margin: 6px 0 0;
   font-size: 11px;

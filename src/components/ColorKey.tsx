@@ -21,6 +21,9 @@ import { MAJOR_COMPANIES, MAJOR_GCS, OTHER_COMPANY_COLOR } from "../domain/compa
 import { DEVELOPER_RANKS, RANK_OTHER_COLOR } from "../domain/developerRanks";
 import { href } from "../router";
 
+/** 持ち主・開発・運営の会社が分からず、会社の色が付かない建物 */
+const INFO_LABEL = "持ち主は未確認（テナント・施工会社などだけ判明）";
+
 const STORE_KEY = "colorkey-open-v2"; // 既定を「開く」に変えたので、前の版で覚えた開閉は使わない
 
 function initialOpen(): boolean {
@@ -66,6 +69,14 @@ export function ColorKey({
 
   const companyColoring = hintsActive && mode === "normal";
   const majors = colorByGc ? MAJOR_GCS : MAJOR_COMPANIES;
+
+  // 会社の色が付かないベージュの建物（約3分の1）の意味を、いつも見える所に出す（2027-01-01 利用者の指摘「情報あるのに色がない」）
+  const infoKey = (
+    <p className="colorkey__info">
+      <Swatch color={INFO_COLOR} />
+      {colorByGc ? "施工会社は未確認（ほかの情報あり）" : INFO_LABEL}
+    </p>
+  );
 
   return (
     <aside className={`colorkey ${open ? "colorkey--open" : ""}`} aria-label="色の見方">
@@ -113,6 +124,7 @@ export function ColorKey({
                   40社以外の会社
                 </li>
               </ul>
+              {infoKey}
             </section>
           )}
           {companyColoring && !colorByRank && (
@@ -130,6 +142,7 @@ export function ColorKey({
                   その他
                 </li>
               </ul>
+              {infoKey}
             </section>
           )}
           {companyColoring && (
@@ -163,12 +176,6 @@ export function ColorKey({
                     <Swatch color={NEUTRAL_VERIFIED_COLOR} />
                     確認済み・運営会社は不明
                   </li>
-                  {hintsActive && (
-                    <li>
-                      <Swatch color={INFO_COLOR} />
-                      施工・管理会社などだけ判明
-                    </li>
-                  )}
                   <li>
                     <Swatch color={NAMED_COLOR} />
                     建物名だけ判明（押して会社などの情報を送れます）

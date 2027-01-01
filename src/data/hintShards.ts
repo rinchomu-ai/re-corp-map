@@ -11,6 +11,9 @@ import { pause, whenCalm, whenMapIdle } from "../map/calm";
 
 const NEAR_DEG = 0.3; // この範囲（約30km四方。0.25度の地域で3×3ほど）を最初にまとめて読んで反映する。広いと東京のような大きい地域ばかりで反映が遅れる
 
+/** 入居だけの地域ファイルを、会社データのすぐ後に読む範囲（今いる地域と隣まで） */
+const TENANT_NEAR_DEG = 0.3;
+
 /** iPhone・iPad の Safari は、ページが使えるメモリが小さく（会社データ全件で約400MB超になると強制終了され、「問題が繰り返し起きました」になる）、読む建物の数に上限を置く。近い地域から読むので、見ている場所の周りは必ず入る */
 const isIOS = typeof navigator !== "undefined" && (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1));
 const IOS_BUILDING_CAP = 50000;
@@ -143,6 +146,31 @@ export async function loadHintShards(base: string, center: () => [number, number
   };
   const next = nearestFirst(keys, here, (k) => done.has(k) || inflight.has(k));
   const nearPending = () => next.pendingWithin(NEAR_DEG, (k) => done.has(k));
+  // 入居（本店・支店・店舗）だけの地域ファイル（t_<地域>。2026-12-17）。入居しか分かっていない建物が約14.5万棟あり、これを読むまで「参考情報あり」の色が付かない。
+  // 前は全国の会社データを読み終えてから読んでいたので、目の前の建物の色がいちばん最後になった。今いる場所の周りだけは先に読む（2027-01-01 利用者の指摘「情報あるのに色がない」）
+  const tenantKeys = Object.keys(d.tenantRegions ?? {});
+  const tTaken = new Set<string>();
+  const tDone = new Set<string>();
+  const tnext = nearestFirst(tenantKeys, here, (x) => tTaken.has(x));
+  const tenantNearPending = () => tnext.pendingWithin(TENANT_NEAR_DEG, (x) => tDone.has(x));
+  /** 入居を足すのは、その地域の会社データが入った後（先に足すと、後から届いた会社データで上書きされて消える） */
+  const loadTenants = async (k: string) => {
+    tTaken.add(k);
+    try {
+      const r = await fetch(versioned(`${base}data/hints/ix/t_${k}.json`), { priority: "low" } as RequestInit);
+      if (!r.ok) throw new Error(String(r.status));
+      const j = (await r.json()) as HintShard;
+      for (const [n, c] of Object.entries(j.companies ?? {})) d.companies[+n] = c;
+      for (const [cid, b] of Object.entries(j.buildings)) {
+        const m = buildings[cid];
+        buildings[cid] = m ? [m[0], m[1], m[2], m[3], [...m[4], ...b[4]]] : b;
+      }
+      await warm(Object.keys(j.buildings));
+    } catch {
+      // 入居が読めなくても、ほかの情報はそのまま使える
+    }
+    tDone.add(k);
+  };
   const load = async (k: string) => {
     inflight.add(k);
     try {
@@ -168,6 +196,16 @@ export async function loadHintShards(base: string, center: () => [number, number
     let nextBulk = 2; // 途中の大きな反映はしない（反映のたびに全件の索引を作り直すため、約2秒止まる）。今いる場所の周りと、最後だけ
     let nearFlushed = false;
     let lastNearKey = "";
+    /** 今いる場所の周りの入居を読んで、1回反映する */
+    const nearTenants = async () => {
+      if (!tenantNearPending()) return;
+      const one = async () => {
+        for (let k = tnext.peek(); k && dist(k, here()) <= TENANT_NEAR_DEG && !nearPending(); k = tnext.peek()) await loadTenants(k);
+      };
+      await Promise.all([one(), one(), one()]);
+      await whenCalm();
+      flush();
+    };
     const step = async (): Promise<void> => {
       for (;;) {
         const k = next.peek();
@@ -196,6 +234,7 @@ export async function loadHintShards(base: string, center: () => [number, number
           nearFlushed = true;
           await whenCalm();
           flush();
+          await nearTenants();
         } else if (done.size / total >= nextBulk && done.size > flushedAt) {
           nextBulk = nextBulk < 0.8 ? 0.8 : 2;
           flush();
@@ -207,39 +246,14 @@ export async function loadHintShards(base: string, center: () => [number, number
       await whenCalm();
       flush();
     }
-    // 入居（本店・支店・店舗）だけの地域ファイル（t_<地域>）は、入居以外を読み終えてから読む。今いる場所の周りを先に読んで1回反映し、最後にもう1回（2026-12-17）
-    // iOS はメモリが小さいので、今いる場所の周りだけ
-    const tenantKeys = Object.keys(d.tenantRegions ?? {});
+    // 残りの地域の入居は、入居以外を読み終えてから読み、最後に1回反映する。iOS はメモリが小さいので、今いる場所の周りだけ
     if (tenantKeys.length) {
-      const tdone = new Set<string>();
-      const tdoneAll = new Set<string>();
-      const tnext = nearestFirst(tenantKeys, here, (x) => tdone.has(x));
-      let tNearFlushed = false;
       const tstep = async (): Promise<void> => {
         for (;;) {
           const k = tnext.peek();
           if (!k) return;
-          tdone.add(k);
-          if (isIOS && dist(k, here()) > NEAR_DEG) continue;
-          try {
-            const r = await fetch(versioned(`${base}data/hints/ix/t_${k}.json`), { priority: "low" } as RequestInit);
-            if (!r.ok) throw new Error(String(r.status));
-            const j = (await r.json()) as HintShard;
-            for (const [n, c] of Object.entries(j.companies ?? {})) d.companies[+n] = c;
-            for (const [cid, b] of Object.entries(j.buildings)) {
-              const m = buildings[cid];
-              buildings[cid] = m ? [m[0], m[1], m[2], m[3], [...m[4], ...b[4]]] : b;
-            }
-            await warm(Object.keys(j.buildings));
-          } catch {
-            // 入居が読めなくても、ほかの情報はそのまま使える
-          }
-          tdoneAll.add(k);
-          if (!tNearFlushed && !tnext.pendingWithin(NEAR_DEG, (x) => tdoneAll.has(x))) {
-            tNearFlushed = true;
-            await whenCalm();
-            flush();
-          }
+          if (isIOS && dist(k, here()) > NEAR_DEG) tTaken.add(k);
+          else await loadTenants(k);
         }
       };
       await Promise.all(Array.from({ length: 6 }, () => tstep()));
