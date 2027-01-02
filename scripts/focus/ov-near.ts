@@ -8,7 +8,7 @@ import { createInterface } from "node:readline";
 import { PMTiles } from "pmtiles";
 import { VectorTile } from "@mapbox/vector-tile";
 import Pbf from "pbf";
-const [pi, pn] = (process.argv.find((a) => a.startsWith("--part="))?.slice(7) ?? "0/1").split("/").map(Number), D3 = process.argv.includes("--3d"), W = "../re-corp-map-work/ov/", R = 30;
+const [pi, pn] = (process.argv.find((a) => a.startsWith("--part="))?.slice(7) ?? "0/1").split("/").map(Number), D3 = process.argv.includes("--3d"), W = "../re-corp-map-work/" + (process.env.OVDIR ?? "ov") + "/", R = 30;
 type B = [string, string, string, number, number]; type P = { i: number; x: number; y: number; b: B[] };
 const hit = new Set<number>(); for (const f of ["hit-0", "hit-1", "hit-2", "hit3d-0", "hit3d-1"]) for await (const l of createInterface({ input: createReadStream(`${W}${f}.ndjson`) })) hit.add(+l.slice(1, l.indexOf(",")));
 const n = 2 ** 14, E = 4096, T = new Map<string, P[]>(), C = 400, G = new Map<number, P[]>(); let all = 0;

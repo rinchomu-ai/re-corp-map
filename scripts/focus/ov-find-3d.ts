@@ -4,7 +4,7 @@
  */
 import { createReadStream, createWriteStream, readdirSync, readFileSync } from "node:fs";
 import { createInterface } from "node:readline";
-const [pi, pn] = (process.argv.find((a) => a.startsWith("--part="))?.slice(7) ?? "0/1").split("/").map(Number), W = "../re-corp-map-work/ov/";
+const [pi, pn] = (process.argv.find((a) => a.startsWith("--part="))?.slice(7) ?? "0/1").split("/").map(Number), W = "../re-corp-map-work/" + (process.env.OVDIR ?? "ov") + "/";
 const hit = new Set<number>();
 for (const i of [0, 1, 2]) for await (const l of createInterface({ input: createReadStream(`${W}hit-${i}.ndjson`) })) hit.add(+l.slice(1, l.indexOf(",")));
 const G = new Map<number, number[]>(), C = 500, cell = (x: number, y: number) => Math.floor(x * C) * 100000 + Math.floor(y * C);
