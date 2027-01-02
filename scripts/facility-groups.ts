@@ -167,7 +167,7 @@ if (CAMPUS.every((f) => existsSync(f))) {
 // 工場・会社の敷地の中の棟も、敷地ごとに1つの施設にする（2027-01-03 ユーザー指示「ワンクリックでその施設全体」）。もと：factory-site.json（地図の棟）と factory-extra.json（国の3Dデータだけの棟）
 {
   const bySid = new Map<string, { name: string; pts: B[] }>();
-  for (const f of ["factory-site", "factory-extra"]) {
+  for (const f of ["factory-site", "factory-extra", "facility-extra"]) {
     const o = JSON.parse(readFileSync(`data/focus/tenants/${f}.json`, "utf8")) as Record<string, { lng: number; lat: number; relations: { source_url: string; note: string }[] }>;
     for (const [cid, r] of Object.entries(o)) {
       const sid = r.relations[0].source_url.match(/openstreetmap\.org\/((?:way|relation)\/\d+)/)?.[1];
@@ -188,7 +188,7 @@ if (CAMPUS.every((f) => existsSync(f))) {
       const set = new Set(c.map((p) => p.cid));
       for (const g of groups) if (!g.id.startsWith("c:")) (g.members = g.members.filter((x) => !set.has(x))), (g.separate = g.separate.filter((x) => !set.has(x)));
       const members = [...set].sort();
-      groups.push({ id: `c:f:${members[0]}`, name, kind: "工場・研究所", members, separate: [] });
+      groups.push({ id: `c:f:${members[0]}`, name, kind: /競馬|競輪|オートレース|遊園|ランド$|パーク$|動物|サーキット|スタジアム|運動|体育|公園/.test(name) ? "スポーツ・レジャー" : /浄水|水再生|下水|浄化|配水|ポンプ|役所|役場|刑務所|拘置|少年院|警察|消防|税関|庁舎/.test(name) ? "官公庁" : "工場・研究所", members, separate: [] });
       n++, (t += members.length);
     }
   }

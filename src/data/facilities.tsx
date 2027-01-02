@@ -6,6 +6,7 @@
  */
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { type PackedFacilities, unpackCids } from "../domain/facilityCodec";
+import { versioned } from "./dataVersion";
 
 export interface FacilityGroup {
   id: string;
@@ -21,7 +22,8 @@ export interface Facility extends FacilityGroup {
   core: string[];
 }
 
-export const FACILITIES_URL = `${import.meta.env.BASE_URL}data/facility-groups.json`;
+/** 番号を付けないと、公開から最大1時間は古い表が使われ、名前を施設の表だけに持つ棟が「名称未登録」になる（2027-01-03 本番で確認） */
+export const FACILITIES_URL = versioned(`${import.meta.env.BASE_URL}data/facility-groups.json`);
 const key = (cid: string) => cid.replace(/^osm:/, "");
 
 /**

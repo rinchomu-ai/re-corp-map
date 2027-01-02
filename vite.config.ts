@@ -67,7 +67,7 @@ function preloadMap(styleUrl: string, v: string): Plugin {
 /** 公開データの中身から作る番号（src/data/dataVersion.ts が URL に付ける） */
 function dataVersion(): string {
   const h = createHash("sha1");
-  for (const f of ["public/data/hints/index.json", "public/data/name-overrides.json", "public/data/planned.json", "data/curated/building-places.json", "public/data/candidates.geojson", "public/data/trivia.json"]) if (existsSync(f)) h.update(readFileSync(f));
+  for (const f of ["public/data/hints/index.json", "public/data/name-overrides.json", "public/data/planned.json", "data/curated/building-places.json", "public/data/candidates.geojson", "public/data/trivia.json", "public/data/facility-groups.json"]) if (existsSync(f)) h.update(readFileSync(f));
   return h.digest("hex").slice(0, 10);
 }
 
