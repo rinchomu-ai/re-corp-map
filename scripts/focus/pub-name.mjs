@@ -1,9 +1,10 @@
 // 地図に名前があるのに運営者が付いていない施設を、公的名簿の「名前」と「位置」の両方で当てる（2027-01-02・通信なし。手順は docs/効率的な調べ方.md 2.64）
 //   node scripts/focus/pub-name.mjs [--write] → data/focus/tenants/pub-name.json
 // pub-pos.mjs は番地の点がその棟に入ることが条件だった。こちらは名前が同じなら点が少し離れていても（敷地の入口・隣の棟など）当てる
-import { readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 const W = "../re-corp-map-work/", P = W + "pp/", J = (f) => JSON.parse(readFileSync(f, "utf8")), IDX = J(process.env.BASE ?? "public/data/hints/index.json"), H = IDX.buildings, GP = new Set(JSON.stringify(J("data/curated/building-groups.json").groups).match(/(?:way|relation)\/\d+/g));
 const pos = {}; for (const i of [0, 1, 2]) Object.assign(pos, J(`${P}cidpos-${i}.json`)); for (const f of readdirSync("data/ingest/osm")) if (/names.*\.json$/.test(f)) { try { for (const [c, v] of Object.entries(J("data/ingest/osm/" + f).buildings ?? {})) if (v?.lng) pos[c] ??= [v.lng, v.lat]; } catch {} }
+const OV = process.env.OV, NM = OV ? `${W}ov/names` : "public/data/names", OUTF = OV ? "data/focus/tenants/ov-pub.json" : "data/focus/tenants/pub-name.json", OLD = OV && existsSync(OUTF) ? J(OUTF) : {}; if (OV) Object.assign(pos, J(`${W}ov/names/pos.json`)); // OV=1：Overture の店・施設の点の名前を使う（2.76）
 const CORP = /(?:社会福祉|医療|学校|宗教|特定非営利活動|(?:一般|公益)(?:社団|財団))法人(?:社団|財団)?[^\s　]*[\s　]+/g;
 const KIND = /(?:地域密着型)?(?:介護老人福祉施設)?特別養護老人ホーム|養護老人ホーム|軽費老人ホーム|介護老人保健施設|老人保健施設|(?:介護付き?|住宅型)?有料老人ホーム|サービス付き高齢者向け住宅|(?:老人)?デイサービス(?:センター)?|ケアハウス|(?:幼保連携型|幼稚園型|保育所型)?認定こども園|指定/g;
 const Z = (s) => s.toLowerCase().replace(/[\s・･.,\-‐－―ー'’&「」『』()（）"“”]/g, "").replace(/ヶ/g, "ケ").replace(/クリニツク/g, "クリニック"), core = (s) => Z(String(s).normalize("NFKC").replace(/[（(][^)）]*[)）]/g, "").replace(CORP, "").replace(KIND, ""));
@@ -14,8 +15,8 @@ for (const S of ["care", "med", "wam"]) for (const x of J(P + S + ".json")) { co
 const FIX = (o) => o.replace(/^(独立行政法人国立病院機構).+$/, "$1").replace(/^(社会福祉法人恩賜財団済生会).+$/, "$1"); for (const e of E) e.org = FIX(e.org); // 支部・病院名が後ろに付いた書き方をそろえる
 const G = new Map(), cell = (x, y) => `${Math.floor(x * 200)}_${Math.floor(y * 200)}`; for (const e of E) { e.c = core(e.name); e.t = e.S === "med" ? TYPE(e.name) || "医" : e.S === "hoiku" ? "子" : TYPE(e.name) || "介"; if (e.c.length < 2) continue; const k = cell(...e.p); (G.get(k) ?? G.set(k, []).get(k)).push(e); }
 const dm = (a, b) => Math.hypot((a[0] - b[0]) * 91000, (a[1] - b[1]) * 111000), CN = (s) => s.normalize("NFKC").replace(/\s|株式会社|有限会社/g, "").toLowerCase();
-const T = []; for (const d of ["l", "r"]) for (const f of readdirSync("public/data/names/" + d)) for (const [c, v] of Object.entries(J(`public/data/names/${d}/${f}`))) { if (d === "l") continue; const p = H[c]?.[2] ? [H[c][2], H[c][3]] : pos[c]; if (p) for (const [n, s] of v) T.push([c, n, p, /^name:/.test(s) ? "棟" : "店"]); }
-for (const [c, h] of Object.entries(H)) if (h[0] && h[2]) T.push([c, h[0], [h[2], h[3]], "棟"]);
+const T = []; for (const d of ["l", "r"]) for (const f of readdirSync(NM + "/" + d)) for (const [c, v] of Object.entries(J(`${NM}/${d}/${f}`))) { if (d === "l") continue; const p = OV ? pos[c] : H[c]?.[2] ? [H[c][2], H[c][3]] : pos[c]; if (p) for (const [n, s] of v) T.push([c, n, p, /^name:/.test(s) ? "棟" : "店"]); }
+if (!OV) for (const [c, h] of Object.entries(H)) if (h[0] && h[2]) T.push([c, h[0], [h[2], h[3]], "棟"]);
 const out = {}, st = {}, amb = []; let same0 = 0, diff0 = 0; const dif = [];
 for (const [c, n, p, how] of T) { if (GP.has(c)) continue; const k = core(n), t = TYPE(n); if (k.length < 2 || !t || t === "動物") continue; const L = []; const X = Math.floor(p[0] * 200), Y = Math.floor(p[1] * 200);
   for (let i = -1; i < 2; i++) for (let j = -1; j < 2; j++) for (const e of G.get(`${X + i}_${Y + j}`) ?? []) { const d = dm(e.p, p); if (e.t !== t && !(t === "介" && e.S !== "med")) continue; if (e.c === k && d <= 300 || d <= 100 && Math.min(e.c.length, k.length) >= 5 && (e.c.includes(k) || k.includes(e.c))) L.push([e, d]); }
@@ -24,7 +25,7 @@ for (const [c, n, p, how] of T) { if (GP.has(c)) continue; const k = core(n), t 
   if (ex.length || q.some((z) => CN(IDX.companies[z[0]][1]) === CN(e.org)) || out[c]?.relations.some((r) => CN(r.company) === CN(e.org))) continue;
   const op = (how === "棟" || /病院$|保育園$|幼稚園$|こども園$/.test(n.trim())) && !/薬/.test(t), src = e.S === "wam" ? ["福祉の事業所", "https://www.wam.go.jp/content/wamnet/pcpub/top/sfkopendata/", "WAM NET「障害福祉サービス等情報公表システム」", "運営法人"] : e.S === "med" ? ["医療機関", "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/index.html", "厚生局の医療機関一覧", "開設者"] : e.S === "hoiku" ? ["保育施設", "https://www.wam.go.jp/content/wamnet/pcpub/top/kokodesearch/", "子ども・子育て支援情報公表システム（ここdeサーチ）", "設置法人"] : ["介護の事業所", "https://www.mhlw.go.jp/stf/kaigo-kouhyou_opendata.html", "厚生労働省「介護サービス情報の公表」", "運営法人"];
   const o = (out[c] ??= { name: H[c]?.[0] ?? "", lng: p[0], lat: p[1], checked_at: "2027-01-02", relations: [] }); if (o.relations.length >= 6) continue;
-  o.relations.push({ role: "operator", company: e.org, source_url: src[1], note: `${op ? "運営" : `入居（${src[0]}）`}：${src[0]}「${e.name}」の${src[3]}（${src[2]}）・地図の名前「${n}」と位置（${Math.round(d)}m）で対応・未確認` }); const z = e.S + (op ? "運営" : "入居"); st[z] = (st[z] ?? 0) + 1; }
+  o.relations.push({ role: "operator", company: e.org, source_url: src[1], note: `${op ? "運営" : `入居（${src[0]}）`}：${src[0]}「${e.name}」の${src[3]}（${src[2]}）・${OV ? "店・施設の地点データ（Overture Maps）" : "地図"}の名前「${n}」と位置（${Math.round(d)}m）${OV ? "からの推定" : "で対応"}・未確認` }); const z = e.S + (op ? "運営" : "入居"); st[z] = (st[z] ?? 0) + 1; }
 const O = Object.entries(out); console.log("名簿", E.length, "相手", T.length, "棟", O.length, "情報のなかった棟", O.filter(([c]) => !H[c]?.[4]?.length).length, st, "法人が分かれて保留", amb.length, "答え合わせ（付いている運営者と）", same0, diff0);
 console.log(dif.filter((_, i) => i % Math.ceil(dif.length / 25) === 0).join("\n")); for (let i = 0; i < 22; i++) { const e = O[Math.floor((i * O.length) / 22)]; if (e) console.log(e[0], "|", e[1].relations[0].company, "|", e[1].relations[0].note); }
-if (process.argv.includes("--write")) writeFileSync("data/focus/tenants/pub-name.json", "{\n" + O.map(([k, v]) => JSON.stringify(k) + ":" + JSON.stringify(v)).join(",\n") + "\n}\n");
+if (process.argv.includes("--write")) { for (const [c, v] of Object.entries(OLD)) out[c] ??= v; writeFileSync(OUTF, "{\n" + Object.entries(out).map(([k, v]) => JSON.stringify(k) + ":" + JSON.stringify(v)).join(",\n") + "\n}\n"); }
