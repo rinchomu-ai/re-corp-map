@@ -63,3 +63,15 @@ describe("資料の見出しを外す", () => {
     expect(cleanCompany("橋本店", known).names).toEqual(["橋本店"]);
   });
 });
+
+describe("工事の名前（2027-01-03）", () => {
+  it("建物・計画の工事名は会社ではない", () => {
+    for (const n of ["帝国ホテル本館新築工事", "新宿パークタワー建設工事", "日本興亜損保日本橋ビル建設工事", "TAビル新築工事建設", "横浜新都市センタービル新築工事JV", "大成京橋3-1プロジェクト新築工事", "カムテックス事務所棟新築工事"]) expect(stripLabels(n)).toEqual([]);
+  });
+  it("会社名に付いた語は外し、共同企業体はそのまま", () => {
+    expect(stripLabels("フジタ建設工事")).toEqual(["フジタ"]);
+    expect(stripLabels("発注者=グローバル・リート・パートナーズC号")).toEqual(["グローバル・リート・パートナーズC号"]);
+    expect(stripLabels("鉄建建設工事共同企業体")).toBeNull();
+    expect(stripLabels("清水建設株式会社")).toBeNull();
+  });
+});

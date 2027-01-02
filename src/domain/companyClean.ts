@@ -204,6 +204,9 @@ export function stripTitle(name: string): string | null {
   return t !== s && t.length >= 2 ? t : null;
 }
 
+/** 工事の名前（建物・計画の名前＋新築工事・建設工事） */
+const WORK_NAME = /(?:新築工事(?:建設|JV|共同企業体)?|(?:ビル|タワー|センター|パーク|プロジェクト|計画|棟)建設工事(?:JV|共同企業体)?)$/;
+
 /**
  * 「発注者:◯◯」などの見出しを外した会社名（2026-12-30）。「原発注者:小学館発注者:小学館不動産」は2社に分ける。
  * 見出しだけ・URL・画像名・営業時間で会社名がないものは []。直すところがなければ null
@@ -217,6 +220,11 @@ export function stripLabels(name: string): string[] | null {
   // 投資法人の開示の表で、となりの欄がくっついたもの（「竹中工務店九州支店稼働率100.0%」「○○敷金・保証金-」）
   const cut = s.replace(/(?:稼働率\s*[\d.]+\s*%|敷金・保証金.*|<!--.*)$/, "").trim();
   if (cut && cut !== s) return [cut];
+  // 会社ではなく工事の名前（「帝国ホテル本館新築工事」）。会社名＋「建設工事」（「フジタ建設工事」）は会社だけ残す（2027-01-03）
+  if (WORK_NAME.test(s)) return [];
+  const work = s.match(/^(.{2,12}?)建設工事$/);
+  if (work) return [work[1]];
+  if (/^原?発注者=/.test(s)) return [s.replace(/^原?発注者=/, "").trim()].filter(Boolean);
   const body = stripTitle(s);
   if (body) return [body];
   if (!LABEL_HEAD.test(s) || /\n/.test(s)) return null;
