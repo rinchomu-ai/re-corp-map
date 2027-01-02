@@ -164,6 +164,37 @@ if (CAMPUS.every((f) => existsSync(f))) {
   for (const m of use) groups.push({ id: m.id, name: m.name, kind: m.kind, members: [...new Set(m.members)].sort(), separate: [] });
   console.log({ campus: use.length, campus_members: taken.size });
 } else console.log("大学・病院の敷地の一覧がない（scripts/campus-groups.ts を先に）");
+// 工場・会社の敷地の中の棟も、敷地ごとに1つの施設にする（2027-01-03 ユーザー指示「ワンクリックでその施設全体」）。もと：factory-site.json（地図の棟）と factory-extra.json（国の3Dデータだけの棟）
+{
+  const bySid = new Map<string, { name: string; pts: B[] }>();
+  for (const f of ["factory-site", "factory-extra"]) {
+    const o = JSON.parse(readFileSync(`data/focus/tenants/${f}.json`, "utf8")) as Record<string, { lng: number; lat: number; relations: { source_url: string; note: string }[] }>;
+    for (const [cid, r] of Object.entries(o)) {
+      const sid = r.relations[0].source_url.match(/openstreetmap\.org\/((?:way|relation)\/\d+)/)?.[1];
+      const name = r.relations[0].note.match(/敷地(?:の名前)?「(.+?)」（/)?.[1]?.normalize("NFKC").trim();
+      if (!sid || !name || r.lng == null) continue;
+      (bySid.get(name) ?? bySid.set(name, { name, pts: [] }).get(name)!).pts.push({ cid, name: sid, lng: r.lng, lat: r.lat });
+    }
+  }
+  const busy = new Set(groups.filter((g) => g.id.startsWith("c:")).flatMap((g) => g.members));
+  let n = 0, t = 0;
+  for (const { name, pts } of bySid.values()) {
+    // 同じ名前でも、300m以上離れていれば別の施設
+    const rest = pts.filter((p) => !busy.has(p.cid));
+    while (rest.length) {
+      const c = [rest.pop()!];
+      for (let i = 0; i < c.length; i++) for (let j = rest.length - 1; j >= 0; j--) if (c[i].name === rest[j].name || dist(c[i], rest[j]) <= 300) c.push(...rest.splice(j, 1));
+      if (c.length < 2) continue;
+      const set = new Set(c.map((p) => p.cid));
+      for (const g of groups) if (!g.id.startsWith("c:")) (g.members = g.members.filter((x) => !set.has(x))), (g.separate = g.separate.filter((x) => !set.has(x)));
+      const members = [...set].sort();
+      groups.push({ id: `c:f:${members[0]}`, name, kind: "工場・研究所", members, separate: [] });
+      n++, (t += members.length);
+    }
+  }
+  for (let i = groups.length - 1; i >= 0; i--) if (groups[i].members.length < 2) groups.splice(i, 1);
+  console.log({ factory_sites: n, factory_members: t });
+}
 // 手で足す施設（data/facilities/extra.json。名前のデータがない棟など）。同じ棟が自動の施設にあれば、そちらから外す
 try {
   const extra = JSON.parse(readFileSync("data/facilities/extra.json", "utf8")) as { groups: { name: string; kind: string; members: string[]; separate?: string[] }[] };
