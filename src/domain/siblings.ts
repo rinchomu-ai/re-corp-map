@@ -132,7 +132,7 @@ export function facilityRoles(f: { id: string; kind: string }): string[] {
 }
 
 /**
- * 同じ施設の棟（facilities.json）から、その棟にない役割の会社を集める（名前や距離は見ない）
+ * 同じ施設の棟（facility-groups.json）から、その棟にない役割の会社を集める（名前や距離は見ない）
  * 印は「同じ建物の別の棟から」と同じ
  */
 export function facilityItems(target: { cid: string; items: HintItem[] }, sources: SiblingSource[], roles: string[] = SHARED_ROLES): HintItem[] {

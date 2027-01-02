@@ -1,5 +1,5 @@
 /**
- * 施設の表（facilities.json）を小さくする書き方（2027-01-03）。棟の番号を並べ替え、前の番号との差を36進数で書く（約5分の1）
+ * 施設の表（facility-groups.json）を小さくする書き方（2027-01-03）。棟の番号を並べ替え、前の番号との差を36進数で書く（約5分の1）
  * 例：["way/100","way/136","relation/5"] → "2s.10~5"（~ の後ろは relation。それ以外の番号は ! の後ろにそのまま）
  */
 export function packCids(cids: string[]): string {

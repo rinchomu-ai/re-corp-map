@@ -6,7 +6,7 @@
  * - 施設名：名前の「病院」「大学」「団地」「工場」などまでを施設の名前とみなす（例：名古屋掖済会病院 入院棟 → 名古屋掖済会病院）
  * - 同じ施設名で近く（大学は1km、ほかは600m）にある棟を1つの施設にまとめる（つながっていればひとかたまり）
  * - 駐車場・体育館・寮・保育園・変電所などは「役割が違う棟」として separate に入れる（形は別のまま、名前だけそろえる）
- * - 出力：public/data/facilities.json  { groups: [{ id, name, kind, members, separate }] }
+ * - 出力：public/data/facility-groups.json  { groups: [{ id, name, kind, members, separate }] }
  * 使い方：npx tsx scripts/facility-groups.ts
  */
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -180,7 +180,7 @@ try {
 groups.sort((a, b) => b.members.length - a.members.length || a.name.localeCompare(b.name, "ja"));
 const KIND_LIST = [...new Set(groups.map((g) => g.kind))];
 const packed = groups.map((g): PackedGroup => { const r: PackedGroup = [g.id, g.name, KIND_LIST.indexOf(g.kind), packCids(g.members)]; if (g.separate.length) r.push(packCids(g.separate)); return r; });
-writeFileSync("public/data/facilities.json", JSON.stringify({ generated_at: new Date().toISOString(), note: "scripts/facility-groups.ts で作成。同じ施設の棟（members）。separate は役割が違う棟（名前だけそろえる）", kinds: KIND_LIST, packed }) + "\n", "utf8");
+writeFileSync("public/data/facility-groups.json", JSON.stringify({ generated_at: new Date().toISOString(), note: "scripts/facility-groups.ts で作成。同じ施設の棟（members）。separate は役割が違う棟（名前だけそろえる）", kinds: KIND_LIST, packed }) + "\n", "utf8");
 const byKind: Record<string, number> = {};
 for (const g of groups) byKind[g.kind] = (byKind[g.kind] ?? 0) + 1;
 console.log({ buildings: all.size, groups: groups.length, members: groups.reduce((s, g) => s + g.members.length, 0), separate: groups.reduce((s, g) => s + g.separate.length, 0), byKind });

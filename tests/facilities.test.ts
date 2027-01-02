@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { facilityDisplayName, facilityIndex } from "../src/data/facilities";
+import { facilityDisplayName, facilityIndex, unpackFacilities } from "../src/data/facilities";
 import { packCids, unpackCids } from "../src/domain/facilityCodec";
 // @ts-expect-error 型のない小さな決まりのファイル
 import { own } from "../scripts/focus/campus-rules.mjs";
@@ -38,6 +38,11 @@ describe("広い施設を1つにまとめる", () => {
     const got = mainOperatorSources([s("way/1", "東京都交通局"), s("way/2", "国立大学法人東京大学"), s("way/3", "東京大学")]);
     expect(got.flatMap((x) => x.b.items.map((i) => i.company))).toEqual(["国立大学法人東京大学"]);
     expect(mainOperatorSources([s("way/1", "甲"), s("way/2", "乙"), s("way/3", "丙")])).toEqual([]);
+  });
+  it("古い形・知らない形の表が来ても止まらない（ブラウザに残った古いファイル）", () => {
+    expect(unpackFacilities({ groups: [] } as never)).toEqual([]);
+    expect(unpackFacilities(null)).toEqual([]);
+    expect(unpackFacilities({ kinds: ["大学"], packed: [["c:way/1", "岩手大学", 0, "1.1"]] })).toEqual([{ id: "c:way/1", name: "岩手大学", kind: "大学", members: ["way/1", "way/2"], separate: [] }]);
   });
   it("棟の番号を小さく書いて、元に戻せる", () => {
     const a = ["way/100", "way/136", "way/1563938352", "relation/5", "plateau/x-1"];

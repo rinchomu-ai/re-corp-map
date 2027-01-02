@@ -1,6 +1,6 @@
 /**
  * 広い施設（病院・学校・大学／団地・大きなマンション／工場・研究所・官公庁）を1つの施設として扱う（2026-11-30 ユーザー指示）
- * - 表は public/data/facilities.json（scripts/facility-groups.ts で作る）。同じ施設の棟（members）と、役割が違う棟（separate）
+ * - 表は public/data/facility-groups.json（scripts/facility-groups.ts で作る）。同じ施設の棟（members）と、役割が違う棟（separate）
  * - 同じ施設の棟は、どれを押しても同じ名前・会社・指摘の修正が出る。地図では施設全体がまとめて選ばれる
  * - 役割が違う棟（駐車場・体育館・寮など）は、形も情報も別のまま、名前だけ施設にそろえる
  */
@@ -21,11 +21,15 @@ export interface Facility extends FacilityGroup {
   core: string[];
 }
 
-export const FACILITIES_URL = `${import.meta.env.BASE_URL}data/facilities.json`;
+export const FACILITIES_URL = `${import.meta.env.BASE_URL}data/facility-groups.json`;
 const key = (cid: string) => cid.replace(/^osm:/, "");
 
-/** 小さくした表を元の形に戻す */
-export const unpackFacilities = (j: PackedFacilities): FacilityGroup[] => j.packed.map(([id, name, k, m, s]) => ({ id, name, kind: j.kinds[k], members: unpackCids(m), separate: s ? unpackCids(s) : [] }));
+/**
+ * 小さくした表を元の形に戻す。知らない形のときは空（画面を止めない）。
+ * 2027-01-03：形を変えたのに同じファイル名のままにして、ブラウザに残っていた古い表で画面が真っ白になった。形を変えるときは FACILITIES_URL のファイル名も変える
+ */
+export const unpackFacilities = (j: PackedFacilities | null | undefined): FacilityGroup[] =>
+  !Array.isArray(j?.packed) || !Array.isArray(j.kinds) ? [] : j.packed.map(([id, name, k, m, s]) => ({ id, name, kind: j.kinds[k], members: unpackCids(m), separate: s ? unpackCids(s) : [] }));
 
 /** 表から、棟 → 施設 の引き当てを作る */
 export function facilityIndex(groups: FacilityGroup[]): Map<string, Facility> {
@@ -71,7 +75,12 @@ export function FacilitiesProvider({ children }: { children: React.ReactNode }) 
     let alive = true;
     fetch(FACILITIES_URL, { priority: "low" } as RequestInit)
       .then((r) => (r.ok ? (r.json() as Promise<PackedFacilities>) : null))
-      .then((j) => alive && j && setMap((m) => new Map([...facilityIndex(unpackFacilities(j)), ...m])))
+      .then((j) => {
+        if (!alive || !j) return;
+        // 表を組み立てるのは setMap の外で（中で失敗すると画面全体が消えるため）
+        const index = facilityIndex(unpackFacilities(j));
+        if (index.size) setMap((m) => new Map([...index, ...m]));
+      })
       .catch(() => undefined);
     return () => {
       alive = false;
