@@ -128,7 +128,7 @@ for (const [base, list] of byBase) {
 }
 // 大学・病院の敷地の中の棟は、名前がなくても敷地ごとに1つの施設にする（2027-01-03 ユーザー指示「ワンクリックで施設全体」）。
 // 附属病院・附属学校・銀行・店など別の施設は入れない（scripts/focus/campus-rules.mjs）。もと：scripts/campus-groups.ts
-const CAMPUS = [0, 1, 2, 3].map((i) => `../re-corp-map-work/campus-${i}.json`);
+const CAMPUS = [0, 1, 2, 3, 4].map((i) => `../re-corp-map-work/campus-${i}.json`);
 if (CAMPUS.every((f) => existsSync(f))) {
   type Site = { name: string; k: string; b: [string, string, string, number, number, number][] };
   const sites = Object.entries(mergeSites(CAMPUS.map((f) => JSON.parse(readFileSync(f, "utf8")))) as Record<string, Site>);

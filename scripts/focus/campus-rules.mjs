@@ -8,6 +8,7 @@ export function own(kind, site, name, building) {
   if (/保育|幼稚園|こども園/.test(n) && !/保育|幼稚園|こども/.test(s)) return true;
   if (/(?:小学校|中学校|高等学校|中等部|高等部|特別支援学校|高校)/.test(n) && !/(?:小学校|中学校|高等学校|特別支援|高校)/.test(s)) return true;
   if (kind === "大学" && /(?<!動物)病院|医療センター/.test(n) && !/動物|獣医/.test(n) && !/病院/.test(s)) return true;
+  if (kind === "病院" && /クリニック/.test(n) && !/附属|付属/.test(n) && !n.includes(s.slice(0, 3))) return true; // 敷地の中のほかの診療所
   if (kind === "病院" && /大学(?!.*病院)|看護(?:専門)?学校|老人|ケアハウス|訪問看護|介護老人/.test(n) && !/病院/.test(n)) return true;
   return false;
 }
