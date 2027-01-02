@@ -195,6 +195,39 @@ if (CAMPUS.every((f) => existsSync(f))) {
   for (let i = groups.length - 1; i >= 0; i--) if (groups[i].members.length < 2) groups.splice(i, 1);
   console.log({ factory_sites: n, factory_members: t });
 }
+// 敷地の中の、国の3Dデータだけにある棟（site-3d.mjs）：同じ敷地の棟がいる施設に足す。その棟がどの施設にもいなければ、敷地の名前で新しくまとめる（2027-01-03）
+if (existsSync("data/curated/site-3d-with.json")) {
+  const w = JSON.parse(readFileSync("data/curated/site-3d-with.json", "utf8")) as Record<string, [string, string, string]>;
+  const at = new Map<string, (typeof groups)[number]>();
+  for (const g of groups) for (const c of g.members) at.set(c, g);
+  let n = 0, made = 0;
+  for (const [cid, [near, name, kind]] of Object.entries(w)) {
+    if (at.has(cid)) continue;
+    // 近くの棟が別の施設に入っているとき（広島県庁の棟と広島中央警察署）は、敷地の名前で分ける
+    const same = (x: string, y: string) => x.includes(y) || y.includes(x);
+    const z = (t: string) => t.normalize("NFKC").replace(/\s/g, "");
+    const own3d = `${near}|${name}`;
+    const hit = at.get(near);
+    let g = hit && same(z(hit.name), z(name)) ? hit : at.get(own3d);
+    if (!g && hit) {
+      g = { id: `c:d:${cid}`, name, kind, members: [], separate: [] };
+      groups.push(g);
+      at.set(own3d, g);
+    }
+    if (!g) {
+      g = { id: `c:d:${near}`, name, kind, members: [near], separate: [] };
+      for (const o of groups) o.separate = o.separate.filter((c) => c !== near);
+      groups.push(g);
+      at.set(near, g);
+      made++;
+    }
+    g.members.push(cid);
+    at.set(cid, g);
+    n++;
+  }
+  for (const g of groups) g.members.sort();
+  console.log({ site3d_added: n, site3d_new_groups: made });
+}
 // 手で足す施設（data/facilities/extra.json。名前のデータがない棟など）。同じ棟が自動の施設にあれば、そちらから外す
 try {
   const extra = JSON.parse(readFileSync("data/facilities/extra.json", "utf8")) as { groups: { name: string; kind: string; members: string[]; separate?: string[] }[] };
