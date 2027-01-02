@@ -626,6 +626,7 @@ button {
 }
 
 .notice {
+  white-space: pre-line;
   position: absolute;
   left: 8px;
   right: 8px;
@@ -1203,6 +1204,18 @@ a.iconbtn {
 .colorkey__info .swatch {
   flex: none;
   margin-top: 1px;
+}
+.swatch--construction {
+  background: repeating-linear-gradient(135deg, #ffcc00 0 3px, #3a3a3a 3px 6px);
+}
+.construction-note {
+  margin: 8px 0;
+  padding: 6px 8px;
+  border-left: 3px solid #ffcc00;
+  background: rgba(255, 204, 0, 0.14);
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: pre-line;
 }
 .colorkey__note {
   margin: 6px 0 0;

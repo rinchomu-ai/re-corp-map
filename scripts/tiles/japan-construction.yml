@@ -1,0 +1,62 @@
+# 建設中・建設予定の場所を OSM から取り出す（2027-01-03）
+#   java -Xmx4g -jar ../re-corp-map-work/tools/planetiler.jar generate-custom --schema=scripts/tiles/japan-construction.yml \
+#        --osm_path=<japan-latest.osm.pbf> --output=../re-corp-map-work/out/japan-construction.pmtiles
+# 使い道：scripts/focus/construction.ts（public/data/construction.json を作る）
+schema_name: Japan construction
+schema_description: Construction sites and buildings under construction
+attribution: <a href="https://www.openstreetmap.org/copyright" target="_blank">&copy; OpenStreetMap contributors</a>
+args:
+  osm_path:
+    description: Path to the Japan OSM extract
+    default: data/japan.osm.pbf
+  minzoom: 14
+  maxzoom: 14
+sources:
+  osm:
+    type: osm
+    local_path: '${ args.osm_path }'
+layers:
+  - id: con
+    features:
+      - source: osm
+        geometry: polygon
+        min_zoom: 14
+        min_size: 0
+        include_when:
+          building: [construction, proposed]
+          landuse: construction
+          'construction:building': __any__
+          'proposed:building': __any__
+        attributes:
+          - key: sid
+            value: '${ feature.osm_type + "/" + string(feature.id) }'
+          - key: name
+            coalesce:
+              - tag_value: 'name:ja'
+              - tag_value: name
+          - tag_value: building
+            key: building
+          - tag_value: landuse
+            key: landuse
+          - tag_value: construction
+            key: construction
+          - tag_value: operator
+            key: operator
+          - tag_value: owner
+            key: owner
+          - tag_value: opening_date
+            key: opening_date
+          - tag_value: start_date
+            key: start_date
+          - tag_value: 'building:levels'
+            key: levels
+          - tag_value: height
+            key: height
+          - tag_value: check_date
+            key: check_date
+          - tag_value: description
+            key: description
+          - tag_value: note
+            key: note
+          - tag_value: website
+            key: website

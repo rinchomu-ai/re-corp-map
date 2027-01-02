@@ -358,6 +358,13 @@ export function AboutPage({ vm, isDemo }: { vm: ViewModel; isDemo: boolean }) {
           </a>
         </li>
         <li>
+          駅の鉄道会社：「国土数値情報（鉄道データ）」（国土交通省、2023年度版）を加工して作成（CC BY 4.0）{" "}
+          <a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2023.html" target="_blank" rel="noreferrer noopener">
+            利用条件
+          </a>
+        </li>
+        <li>工事中・建設予定の場所：© OpenStreetMap contributors（ODbL、2026年11月時点）</li>
+        <li>
           一部のマンション名の位置：「位置参照情報ダウンロードサービス」（国土交通省、街区レベル位置参照情報 2025年度版）を加工して作成{" "}
           <a href="https://nlftp.mlit.go.jp/isj/" target="_blank" rel="noreferrer noopener">
             利用条件

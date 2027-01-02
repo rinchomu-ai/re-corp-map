@@ -6,6 +6,8 @@
  *       （= 地図SDK標準の3D建物IDに依存しないため、ID安定性・独自形状・着色の要件を満たす）
  */
 import { versioned } from "../data/dataVersion";
+import { loadConstruction } from "../data/construction";
+import { siteNotice } from "../domain/construction";
 import { useEffect, useRef, useState } from "react";
 import * as maplibregl from "maplibre-gl";
 import type { Map as MLMap, GeoJSONSource } from "maplibre-gl";
@@ -286,6 +288,19 @@ function applyPlanned(map: MLMap, fc: { features?: { properties: Record<string, 
   const features = fc.features.map((f) => ({ ...f, properties: { ...f.properties, color: colors?.get(plannedCid(f.properties.id)) ?? null } }));
   (map.getSource(SRC_PLANNED) as GeoJSONSource | undefined)?.setData({ ...fc, features } as never);
 }
+/** 建設中・建設予定の場所（斜めしまの印。public/data/construction.json。2027-01-03 ユーザー指示） */
+const SRC_CON = "construction-sites";
+const L_CON_FILL = "construction-fill";
+const L_CON_LINE = "construction-line";
+const L_CON_LABEL = "construction-label";
+const CON_MIN_ZOOM = 13;
+/** 黄色と黒の斜めしまの模様（工事の柵の色） */
+function stripeImage(): { width: number; height: number; data: Uint8ClampedArray } {
+  const n = 16;
+  const data = new Uint8ClampedArray(n * n * 4);
+  for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) data.set((x + y) % n < n / 2 ? [255, 204, 0, 255] : [58, 58, 58, 255], (y * n + x) * 4);
+  return { width: n, height: n, data };
+}
 const EMPTY_FC = { type: "FeatureCollection", features: [] };
 
 /** 独自データの建物候補に、読み込み済みの PLATEAU の実測の高さ（feature-state "ph"）を入れる */
@@ -491,6 +506,22 @@ export function MapView(p: Props) {
         },
         firstSymbol,
       );
+      // 建設中・建設予定の場所：地面に斜めしま。建物の立体より先（下）に描く。近づいたときに初めてデータを読む
+      if (!map.hasImage("construction-stripe")) map.addImage("construction-stripe", stripeImage(), { pixelRatio: 2 });
+      map.addSource(SRC_CON, { type: "geojson", data: EMPTY_FC as never, attribution: "建設中の場所: © OpenStreetMap contributors (ODbL)" });
+      const underBuildings = map.getLayer(L_NATIONAL) ? L_NATIONAL : L_3D;
+      map.addLayer({ id: L_CON_FILL, type: "fill", source: SRC_CON, minzoom: CON_MIN_ZOOM, paint: { "fill-pattern": "construction-stripe", "fill-opacity": 0.55 } }, underBuildings);
+      map.addLayer({ id: L_CON_LINE, type: "line", source: SRC_CON, minzoom: CON_MIN_ZOOM, paint: { "line-color": "#3a3a3a", "line-width": 1.2, "line-dasharray": [3, 2] } }, underBuildings);
+      const loadCon = () => {
+        if (map.getZoom() < CON_MIN_ZOOM) return;
+        map.off("moveend", loadCon);
+        void loadConstruction().then((d) => {
+          if (d && mapRef.current === map) (map.getSource(SRC_CON) as GeoJSONSource | undefined)?.setData(d as never);
+          else if (!d && mapRef.current === map) map.on("moveend", loadCon);
+        });
+      };
+      map.on("moveend", loadCon);
+      loadCon();
       // 計画中・工事中の建物（形を手で入れたもの）。既存の建物と見分けがつくよう半透明＋点線
       map.addSource(SRC_PLANNED, { type: "geojson", data: EMPTY_FC as never });
       map.addLayer({ id: L_PLANNED, type: "fill-extrusion", source: SRC_PLANNED, paint: { "fill-extrusion-color": ["coalesce", ["get", "color"], latest.current.defaultColor] as never, "fill-extrusion-height": ["get", "h"], "fill-extrusion-base": 0, "fill-extrusion-opacity": BUILDING_OPACITY } }, firstSymbol);
@@ -577,6 +608,18 @@ export function MapView(p: Props) {
             "text-halo-color": "#ffffff",
             "text-halo-width": 1.4,
           },
+        },
+        L_PIN_DOT,
+      );
+      // 建設中・建設予定の場所の文字
+      map.addLayer(
+        {
+          id: L_CON_LABEL,
+          type: "symbol",
+          source: SRC_CON,
+          minzoom: 16,
+          layout: { "text-field": ["case", ["==", ["get", "name"], ""], "🚧", ["concat", "🚧 ", ["get", "name"]]] as never, "text-font": textFont as never, "text-size": 11, "text-max-width": 10, "text-optional": true },
+          paint: { "text-color": "#8a4b00", "text-halo-color": "#ffffff", "text-halo-width": 1.4 },
         },
         L_PIN_DOT,
       );
@@ -854,14 +897,21 @@ export function MapView(p: Props) {
         return selectLocal(front.f, at, near);
       }
       onSelectRef.current(null, []);
+      const conAt = (q: maplibregl.PointLike) => (map.getLayer(L_CON_FILL) ? map.queryRenderedFeatures(q, { layers: [L_CON_FILL] })[0] : undefined);
       // 地図（OSM）にない、PLATEAU の建物：住所と実測の高さを案内に出す
       if (front?.kind === "extra") {
         const f = front.f;
         setExtraSelected(String(f.properties.id));
         // 建物番号を渡して、この建物にも指摘（建物名・会社など）を送れるようにする（PLATEAU の建物ID に plateau/ を付ける。2026-12-07）
-        return latest.current.onNotice?.(EXTRA_MSG, at, { height: Number(f.properties.h) || null, levels: null, cid: `plateau/${String(f.properties.id)}` });
+        const con = conAt(map.project([at.lng, at.lat]));
+        return latest.current.onNotice?.(con ? `${siteNotice(con.properties as never, true)}\n${EXTRA_MSG}` : EXTRA_MSG, at, { height: Number(f.properties.h) || null, levels: null, cid: `plateau/${String(f.properties.id)}` });
       }
-      if (!front) return;
+      if (!front) {
+        // 建物のない所で、建設中・建設予定の場所を押した
+        const con = conAt(pt);
+        if (con) latest.current.onNotice?.(siteNotice(con.properties as never, false), tapped);
+        return;
+      }
       if (!map.getSource(SRC_NATIONAL)) return latest.current.onNationalClick?.(at);
       selectNational(front.f, at);
     });

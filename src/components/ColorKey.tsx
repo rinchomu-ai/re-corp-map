@@ -78,6 +78,13 @@ export function ColorKey({
     </p>
   );
 
+  const constructionKey = (
+    <p className="colorkey__info">
+      <Swatch className="swatch--construction" />
+      工事中・建設予定の場所（斜めしま）
+    </p>
+  );
+
   return (
     <aside className={`colorkey ${open ? "colorkey--open" : ""}`} aria-label="色の見方">
       <button className="colorkey__toggle" aria-expanded={open} onClick={toggle}>
@@ -125,6 +132,7 @@ export function ColorKey({
                 </li>
               </ul>
               {infoKey}
+              {constructionKey}
             </section>
           )}
           {companyColoring && !colorByRank && (
@@ -143,6 +151,7 @@ export function ColorKey({
                 </li>
               </ul>
               {infoKey}
+              {constructionKey}
             </section>
           )}
           {companyColoring && (

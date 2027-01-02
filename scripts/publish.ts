@@ -30,6 +30,7 @@ import { indexJoins, joinSplitNames, type NameJoin } from "../src/domain/nameJoi
 import { applyRelationExclusions, isExcludedRelation, type RelationExclusion } from "../src/domain/relationExclusions";
 import { applyBuildingMoves, type BuildingMove } from "../src/domain/buildingMoves";
 import { plannedFeatureCollection, plannedHintEntries, type PlannedBuilding } from "../src/domain/planned";
+import { constructionPublic, type ConstructionSite } from "../src/domain/construction";
 
 const ROOT = join(import.meta.dirname, "..");
 const read = <T>(p: string, fb: T): T => (existsSync(join(ROOT, p)) ? (JSON.parse(readFileSync(join(ROOT, p), "utf8")) as T) : fb);
@@ -839,6 +840,14 @@ console.log({ reit_sponsors: Object.keys(sponsorsOut).length, withheld: Object.k
   const fc = plannedFeatureCollection(src.buildings);
   write("public/data/planned.json", fc);
   console.log({ planned_buildings: fc.features.length });
+}
+
+// 建設中・建設予定の場所（OpenStreetMap。scripts/focus/construction.ts が作る）
+{
+  const src = read<{ sites: ConstructionSite[] }>("data/curated/construction-sites.json", { sites: [] });
+  const fc = constructionPublic(src.sites);
+  write("public/data/construction.json", fc);
+  console.log({ construction_sites: fc.features.length, construction_inside: Object.keys(fc.inside).length });
 }
 
 // 資料で確かめた建物名（建物の鍵 → 表示名）。画面の起動時に読み、利用者の修正より先に重ねる
