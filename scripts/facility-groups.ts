@@ -17,7 +17,7 @@ import { packCids, type PackedGroup } from "../src/domain/facilityCodec";
 type B = { cid: string; name: string; lng: number; lat: number };
 
 const KINDS: { kind: string; re: RegExp; radius: number }[] = [
-  { kind: "大学", re: /^(.*?(?:大学校|短期大学|大学|高等専門学校|専門学校))/, radius: 1000 },
+  { kind: "大学", re: /^(.*?(?:大学校|短期大学|大学(?!法人)|高等専門学校|専門学校))/, radius: 1000 },
   { kind: "病院", re: /^(.*?(?:医療センター|病院))/, radius: 600 },
   // 小学校・中学校などを先に（「修学院小学校」が「修学院」で切れて中学校とまとまらないように）
   { kind: "学校", re: /^(.*?(?:義務教育学校|中等教育学校|特別支援学校|支援学校|高等学校|中学校|小学校|幼稚園|保育園|保育所|こども園))/, radius: 600 },
