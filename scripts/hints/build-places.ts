@@ -36,6 +36,17 @@ for (const [cid, at] of Object.entries(extra)) {
   b[cid] = [null, at[0], at[1], ...(tags[cid]?.some((v) => v !== null) ? tags[cid] : [])] as PlaceRow;
   n++;
 }
+// 店などの名前だけが分かっている建物（会社の情報はまだない）も、位置の入っていない古いリンクで開けるようにする（2027-01-02）。名前は地図と同じ（public/data/names/r）
+const nameOnly = JSON.parse(readFileSync("data/curated/name-only-places.json", "utf8")) as Record<string, [number, number]>;
+for (const f of readdirSync("public/data/names/r")) {
+  for (const [cid, v] of Object.entries(JSON.parse(readFileSync(`public/data/names/r/${f}`, "utf8")) as Record<string, [string, string][]>)) {
+    const at = nameOnly[cid];
+    const b = buckets[placeBucket(cid)];
+    if (!at || b[cid]) continue;
+    b[cid] = [v[0]?.[0] ?? null, at[0], at[1], ...(tags[cid]?.some((t) => t !== null) ? tags[cid] : [])] as PlaceRow;
+    n++;
+  }
+}
 if (n < 1000) throw new Error(`建物の位置が ${n} 件しかありません（${src} を確かめてください）`);
 mkdirSync(out, { recursive: true });
 let bytes = 0;

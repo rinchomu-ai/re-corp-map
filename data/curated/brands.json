@@ -24,6 +24,30 @@
    35.03,
    137.06,
    35.27
+  ],
+  "九州": [
+   128.5,
+   30.9,
+   132.1,
+   34.3
+  ],
+  "東海": [
+   136.4,
+   34.5,
+   138.6,
+   35.6
+  ],
+  "関東": [
+   138.9,
+   34.9,
+   140.9,
+   36.9
+  ],
+  "関西": [
+   134.2,
+   33.8,
+   136.3,
+   35.4
   ]
  },
  "brands": [
@@ -4455,6 +4479,272 @@
    "flags": "i",
    "source": "https://data-max.co.jp/article/73336",
    "inside": "エンクレスト"
+  },
+  {
+   "id": "towa-rest",
+   "name": "藤和",
+   "category": "分譲マンション",
+   "company": "藤和不動産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?藤和(?:ハイタウン|コープ|ホームズ|ライブタウン|.{1,14}(?:コープ|ホームズ|ハイタウン|コーポ|シティコープ))",
+   "flags": "i",
+   "note": "2027-01-02：三菱地所レジデンスの前身の会社。開発会社の記録 248/250棟。未確認"
+  },
+  {
+   "id": "belista",
+   "name": "ベリスタ",
+   "category": "分譲マンション",
+   "company": "藤和不動産",
+   "role": "developer",
+   "pattern": "^(?:ザ[・･ ]?|THE ?)?(?:ベリスタ|BELISTA)",
+   "flags": "i",
+   "source": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E5%9C%B0%E6%89%80%E3%83%AC%E3%82%B8%E3%83%87%E3%83%B3%E3%82%B9",
+   "note": "2027-01-02：記録 5/5棟・ウィキペディア（三菱地所レジデンス）にブランドの記載。未確認"
+  },
+  {
+   "id": "nisshin-palace",
+   "name": "日神パレス",
+   "category": "分譲マンション",
+   "company": "日神不動産",
+   "role": "developer",
+   "pattern": "^日神(?:パレス|デュオ)",
+   "flags": "i",
+   "note": "2027-01-02：記録 105/106棟。未確認"
+  },
+  {
+   "id": "takara-m",
+   "name": "宝マンション",
+   "category": "分譲マンション",
+   "company": "宝交通",
+   "role": "developer",
+   "pattern": "^宝マンション",
+   "flags": "i",
+   "area": [
+    "東海"
+   ],
+   "source": "https://www.takara-f.jp/corporate/",
+   "note": "2027-01-02：記録 21/22棟。宝グループ（宝交通・宝不動産）の公式サイトに分譲の記載。未確認"
+  },
+  {
+   "id": "louvre",
+   "name": "ルーブル",
+   "category": "分譲マンション",
+   "company": "TFDコーポレーション",
+   "role": "developer",
+   "pattern": "^ルーブル(?!.*(?:美容|サロン|館$))",
+   "flags": "i",
+   "area": [
+    "関東"
+   ],
+   "source": "https://www.tfd-corp.co.jp/",
+   "note": "2027-01-02：記録 18/19棟・公式サイト。未確認"
+  },
+  {
+   "id": "granforet",
+   "name": "グランフォーレ",
+   "category": "分譲マンション",
+   "company": "コーセーアールイー",
+   "role": "developer",
+   "pattern": "^グランフォーレ",
+   "flags": "i",
+   "area": [
+    "九州"
+   ],
+   "source": "https://www.fse.or.jp/files/lis_new/3246i.pdf",
+   "note": "2027-01-02：記録 3/3棟・有価証券報告書に自社ブランドの記載。未確認"
+  },
+  {
+   "id": "stork-sanwa",
+   "name": "ストーク",
+   "category": "分譲マンション",
+   "company": "三和建物",
+   "role": "developer",
+   "pattern": "^ストーク(?!ス)",
+   "flags": "i",
+   "area": [
+    "関東"
+   ],
+   "note": "2027-01-02：記録 42/43棟。未確認"
+  },
+  {
+   "id": "arthur-kyushu",
+   "name": "アーサー",
+   "category": "分譲マンション",
+   "company": "アーサーヒューマネット",
+   "role": "developer",
+   "pattern": "^アーサー",
+   "flags": "i",
+   "area": [
+    "九州"
+   ],
+   "note": "2027-01-02：記録 5/5棟。未確認"
+  },
+  {
+   "id": "firnest",
+   "name": "ファーネスト",
+   "category": "分譲マンション",
+   "company": "ファミリー",
+   "role": "developer",
+   "pattern": "^ファーネスト",
+   "flags": "i",
+   "area": [
+    "九州"
+   ],
+   "note": "2027-01-02：記録 6/6棟。未確認"
+  },
+  {
+   "id": "puredome",
+   "name": "ピュアドーム",
+   "category": "分譲マンション",
+   "company": "シックス",
+   "role": "developer",
+   "pattern": "^ピュアドーム",
+   "flags": "i",
+   "area": [
+    "九州"
+   ],
+   "note": "2027-01-02：記録 5/5棟。未確認"
+  },
+  {
+   "id": "cartia",
+   "name": "カルティア",
+   "category": "分譲マンション",
+   "company": "イワクラゴールデンホーム",
+   "role": "developer",
+   "pattern": "^カルティア",
+   "flags": "i",
+   "area": [
+    "東海"
+   ],
+   "note": "2027-01-02：記録 10/10棟。未確認"
+  },
+  {
+   "id": "ovision",
+   "name": "オーヴィジョン",
+   "category": "分譲マンション",
+   "company": "エストラスト",
+   "role": "developer",
+   "pattern": "^オーヴィジョン",
+   "flags": "i",
+   "note": "2027-01-02：記録 9/9棟。未確認"
+  },
+  {
+   "id": "perle-kyushu",
+   "name": "ペルル",
+   "category": "分譲マンション",
+   "company": "日選開発",
+   "role": "developer",
+   "pattern": "^ペルル",
+   "flags": "i",
+   "area": [
+    "九州"
+   ],
+   "note": "2027-01-02：記録 10/10棟。未確認"
+  },
+  {
+   "id": "navicity",
+   "name": "ナビシティ",
+   "category": "分譲マンション",
+   "company": "シンコーホーム",
+   "role": "developer",
+   "pattern": "^ナビシティ",
+   "flags": "i",
+   "area": [
+    "東海"
+   ],
+   "note": "2027-01-02：記録 6/6棟。未確認"
+  },
+  {
+   "id": "placession",
+   "name": "プラセシオン",
+   "category": "分譲マンション",
+   "company": "丸美産業",
+   "role": "developer",
+   "pattern": "^プラセシオン",
+   "flags": "i",
+   "area": [
+    "東海"
+   ],
+   "note": "2027-01-02：記録 6/6棟。未確認"
+  },
+  {
+   "id": "ryowa-palace",
+   "name": "菱和パレス",
+   "category": "分譲マンション",
+   "company": "菱和ライフクリエイト",
+   "role": "developer",
+   "pattern": "^(?:菱和パレス|パレステュディオ|ステュディオ菱和)",
+   "flags": "i",
+   "note": "2027-01-02：記録 8/8棟。未確認"
+  },
+  {
+   "id": "king-m",
+   "name": "キングマンション",
+   "category": "分譲マンション",
+   "company": "阪神住建",
+   "role": "developer",
+   "pattern": "^キングマンション",
+   "flags": "i",
+   "area": [
+    "関西"
+   ],
+   "note": "2027-01-02：記録 5/5棟。未確認"
+  },
+  {
+   "id": "alphalife",
+   "name": "アルファライフ",
+   "category": "分譲マンション",
+   "company": "穴吹興産",
+   "role": "developer",
+   "pattern": "^アルファライフ",
+   "flags": "i",
+   "note": "2027-01-02：記録 5/5棟。未確認"
+  },
+  {
+   "id": "ilecity",
+   "name": "アイルシティ",
+   "category": "分譲マンション",
+   "company": "NST",
+   "role": "developer",
+   "pattern": "^アイルシティ",
+   "flags": "i",
+   "area": [
+    "東海"
+   ],
+   "note": "2027-01-02：記録 3/3棟。未確認"
+  },
+  {
+   "id": "eclair-kyushu",
+   "name": "エクレール",
+   "category": "分譲マンション",
+   "company": "ホリウチコーポレーション",
+   "role": "developer",
+   "pattern": "^エクレール",
+   "flags": "i",
+   "area": [
+    "九州"
+   ],
+   "note": "2027-01-02：記録 11/15棟（残り4棟は旧社名の堀内建設）。未確認"
+  },
+  {
+   "id": "unihaim",
+   "name": "ユニハイム",
+   "category": "分譲マンション",
+   "company": "ユニチカエステート",
+   "role": "developer",
+   "pattern": "^ユニハイム",
+   "flags": "i",
+   "note": "2027-01-02：記録 12棟がユニチカエステート、12棟が前身のユニチカ興発。未確認"
+  },
+  {
+   "id": "makes-design",
+   "name": "メイクスデザイン",
+   "category": "分譲マンション",
+   "company": "メイクス",
+   "role": "developer",
+   "pattern": "^メイクスデザイン",
+   "flags": "i",
+   "note": "2027-01-02：記録 3/3棟。未確認"
   }
  ]
 }
