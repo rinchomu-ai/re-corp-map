@@ -190,6 +190,20 @@ const LABEL =
 const LABEL_HEAD = new RegExp(`^${LABEL}:`);
 const LABEL_ANY = new RegExp(`(?:原|元)?${LABEL}:`);
 
+/** 会社名のうしろに付いた役職と個人名を外す（「大垣市長○○」→大垣市、「国立大学法人△△大学長○○」→大学。個人の名前は載せない。2027-01-03）。なければ null */
+export function stripTitle(name: string): string | null {
+  const s = name.normalize("NFKC").trim();
+  if (!/会社|法人|組合|学校|事務所|有限|協会|地区|自治/.test(s)) {
+    const m = s.match(/^(?:.{2,4}県 )?(\S{1,12}?[都道府県市区町村]) ?(?:\1)?(?:知事|[市区町村]?長)(?: ?[\u4e00-\u9fff々ぁ-ん]{1,4} ?[\u4e00-\u9fff々ぁ-ん]{1,4}様?)?$/);
+    if (m && !/[町村市]$/.test(s)) return m[1];
+  }
+  const t = s
+    .replace(/^(.*共済組合).*?(?:本部長|支部長).*$|^(.*株式会社.*?)シニアフェロー.*$/, "$1$2")
+    .replace(/^((?:国立|公立)大学法人.{2,14}?(?:大学|機構))(?:理事長|学長|機構長|長)(?!岡|崎|野|浜).*$/, "$1")
+    .replace(/\s*(?:常務|専務|上席|代表)?執行役(?:員|社長)?(?:\s*[\u4e00-\u9fff々ぁ-んァ-ン\s]{2,12})?$/, "");
+  return t !== s && t.length >= 2 ? t : null;
+}
+
 /**
  * 「発注者:◯◯」などの見出しを外した会社名（2026-12-30）。「原発注者:小学館発注者:小学館不動産」は2社に分ける。
  * 見出しだけ・URL・画像名・営業時間で会社名がないものは []。直すところがなければ null
@@ -203,6 +217,8 @@ export function stripLabels(name: string): string[] | null {
   // 投資法人の開示の表で、となりの欄がくっついたもの（「竹中工務店九州支店稼働率100.0%」「○○敷金・保証金-」）
   const cut = s.replace(/(?:稼働率\s*[\d.]+\s*%|敷金・保証金.*|<!--.*)$/, "").trim();
   if (cut && cut !== s) return [cut];
+  const body = stripTitle(s);
+  if (body) return [body];
   if (!LABEL_HEAD.test(s) || /\n/.test(s)) return null;
   return [...new Set(s.split(LABEL_ANY).map((p) => p.trim()).filter(Boolean))];
 }

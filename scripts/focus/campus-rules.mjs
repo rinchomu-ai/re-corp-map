@@ -11,3 +11,19 @@ export function own(kind, site, name, building) {
   if (kind === "病院" && /大学(?!.*病院)|看護(?:専門)?学校|老人|ケアハウス|訪問看護|介護老人/.test(n) && !/病院/.test(n)) return true;
   return false;
 }
+
+/** 地図で「学校」や種類なしになっている敷地のうち、名前から大学・短大・大学校と分かるもの（2027-01-03。約200校が抜けていた） */
+export function uniName(name, amenity) {
+  const n = String(name ?? "").normalize("NFKC").trim();
+  if (!/大学|短期/.test(n) || /附属|付属|系属|高等学校|高等学院|中等|中学|小学校|幼稚園|高校|こども園|保育|特別支援|第[一二三四]学園|土浦日本|寮|宿舎|ハウス|マンション|会館|店$|大学前|銀行|薬局|変電|発電|駐車場|ラーメン|予定地|跡/.test(n)) return false;
+  return amenity === "school" || (!amenity && /(?:大学|学部|短期大学部?|大学校)[)]?$|キャンパス|校地|校舎|研究所|センター|グラ?ウ?ンド|運動場|競技場|農場|号館/.test(n));
+}
+/** 敷地の一覧（campus-0〜3.json）をまとめる。区画をまたぐ敷地は複数のファイルに分かれているので、棟を足し合わせる（上書きすると棟が消える） */
+export function mergeSites(list) {
+  const out = {};
+  for (const part of list) for (const [sid, s] of Object.entries(part)) {
+    const o = (out[sid] ??= { ...s, b: [] }), have = new Set(o.b.map((x) => x[0]));
+    for (const b of s.b) if (!have.has(b[0])) o.b.push(b);
+  }
+  return out;
+}

@@ -41,6 +41,12 @@ describe("企業名の掃除", () => {
 describe("資料の見出しを外す", () => {
   it("見出しを外し、2つ続くものは分ける", () => {
     expect(stripLabels("発注者:MM42開発")).toEqual(["MM42開発"]);
+    // 役職と個人名は載せない（2027-01-03）
+    expect(stripLabels("甲山市長山田太郎")).toEqual(["甲山市"]);
+    expect(stripLabels("国立大学法人甲乙大学長山田")).toEqual(["国立大学法人甲乙大学"]);
+    expect(stripLabels("出雲市長浜地区自治協会")).toBeNull();
+    expect(stripLabels("株式会社長谷川工務店")).toBeNull();
+    expect(stripLabels("上田市長和町中学校組合")).toBeNull();
     expect(stripLabels("原発注者:小学館発注者:小学館不動産")).toEqual(["小学館", "小学館不動産"]);
     expect(stripLabels(":鹿島建設")).toEqual(["鹿島建設"]);
   });

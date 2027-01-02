@@ -13,7 +13,7 @@ import { join } from "node:path";
 import type { BuildingCandidate } from "./lib/candidate";
 import { nameSimilarity } from "./lib/locate";
 import { isJvName, splitJv, splitMulti } from "../src/domain/jv";
-import { buildKnown, cleanCompany, stripLabels } from "../src/domain/companyClean";
+import { buildKnown, cleanCompany, stripLabels, stripTitle } from "../src/domain/companyClean";
 import { buildTenure } from "./lib/tenure";
 import { shardHintsIndex, splitHints, type HintsFile } from "../src/domain/hints";
 import { hintBucket } from "../src/domain/hintBucket";
@@ -583,7 +583,7 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
   let fixed = 0, dropped = 0;
   for (const h of Object.values(hints)) {
     const items = h.items as { key: string; role: string; company: string; company_wikidata: string; flags: string[]; reference_urls: string[] }[];
-    if (!items.some((i) => /[:：]|稼働率|敷金|<!--|-->/.test(i.company))) continue;
+    if (!items.some((i) => /[:：]|稼働率|敷金|<!--|-->|執行役|知事|[市区町村]長|大学長|理事長|機構長|本部長|支部長|シニアフェロー/.test(i.company))) continue;
     const out: typeof items = [];
     for (const it of items) {
       const names = it.flags.includes("利用者の指摘で修正") ? null : stripLabels(it.company);
@@ -592,7 +592,7 @@ for (const [cid, r] of [...Object.entries(read<{ buildings: Record<string, Resea
       else dropped++;
       for (const c of names) {
         if (items.some((x) => x !== it && x.role === it.role && x.company === c)) continue;
-        out.push({ ...it, key: `${it.role}|research:${c}`, company: c, company_wikidata: `research:${c}`, flags: [`原文：${it.company}`, ...it.flags] });
+        out.push({ ...it, key: `${it.role}|research:${c}`, company: c, company_wikidata: `research:${c}`, flags: [stripTitle(it.company) ? "役職と個人名を外した" : `原文：${it.company}`, ...it.flags] });
       }
     }
     h.items = out as never;
