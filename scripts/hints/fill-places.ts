@@ -8,7 +8,10 @@
  *   環境変数 CIDS=<建物番号の配列の json> を付けると、その建物だけを足す（会社データにない、指摘で会社や名前が入った建物。2026-12-31）
  * 出力: data/curated/building-places.json（{ "way/1": [経度, 緯度] }）。publish.ts（会社データの位置）と build-places.ts が使う
  */
-import { openSync, readdirSync, readFileSync, readSync, rmSync, writeFileSync } from "node:fs";
+import { openSync, readdirSync, readFileSync, readSync, renameSync, rmSync, writeFileSync } from "node:fs";
+
+/** 別のプログラムが開いていると上書きが失敗する（UNKNOWN -4094）ので、一時ファイルに書いて入れ替える */
+const save = (f: string, t: string) => (writeFileSync(`${f}.tmp`, t), renameSync(`${f}.tmp`, f));
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { gunzipSync } from "node:zlib";
@@ -37,10 +40,10 @@ if (arg === "merge") {
   const lines = (rows: [string, unknown][]) => `{\n${rows.sort(byCid).map(([cid, v]) => `${JSON.stringify(cid)}:${JSON.stringify(v)}`).join(",\n")}\n}\n`;
   const old = (process.argv[3] === "all" ? {} : JSON.parse(readFileSync(OUT, "utf8"))) as Record<string, [number, number]>;
   const added = [...best].filter(([cid]) => !old[cid]).map(([cid, h]): [string, unknown] => [cid, [+h[0].toFixed(6), +h[1].toFixed(6)]]);
-  if (added.length) writeFileSync(OUT, lines([...Object.entries(old), ...added]));
+  if (added.length) save(OUT, lines([...Object.entries(old), ...added]));
   const tags = [...best].filter(([, h]) => h[3].some((v) => v !== null)).map(([cid, h]): [string, unknown] => [cid, h[3]]);
   const oldTags = ONLY ? Object.entries(JSON.parse(readFileSync(TAGS, "utf8")) as Record<string, Tags>).filter(([cid]) => !best.has(cid)) : [];
-  writeFileSync(TAGS, lines([...oldTags, ...tags]));
+  save(TAGS, lines([...oldTags, ...tags]));
   console.log(`位置を取れた建物: ${best.size.toLocaleString()}棟（新しく足した ${added.length.toLocaleString()}棟）。高さ・階数・種別のある建物: ${tags.length.toLocaleString()}棟`);
 } else {
   const [i, n] = arg.split("/").map(Number);
