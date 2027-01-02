@@ -50,7 +50,7 @@ export function NationalCard({ b: picked, onClose, hintsOn = false }: { b: Natio
   // 病院・学校・団地などの施設の棟は、施設の名前にそろえる
   const fac = useFacility(b.cid);
   const own = b.name ?? hintName ?? poi?.label ?? null;
-  const name = ov?.name ?? (fac ? facilityDisplayName(fac, own) : own) ?? "名称未登録の建物";
+  const name = (fac?.id.startsWith("c:") ? facilityDisplayName(fac, ov?.name ?? own) : (ov?.name ?? (fac ? facilityDisplayName(fac, own) : own))) ?? "名称未登録の建物";
   const measured = useMeasuredHeight(b.cid);
   // PLATEAU の地上階・地下階・建築年（OSM の階数がないときに使う。2026-12-17）
   const pa = plateauAttrsOf(b.cid);

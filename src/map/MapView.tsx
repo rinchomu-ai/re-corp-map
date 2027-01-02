@@ -321,6 +321,8 @@ export function MapView(p: Props) {
   const removedNamesRef = useRef(removedNames);
   removedNamesRef.current = removedNames;
   const facilityKeys = useFacilityKeys();
+  const facilityKeysRef = useRef(facilityKeys);
+  facilityKeysRef.current = facilityKeys;
   // 広い敷地（皇居・公園・病院や学校の敷地など）の中の建物を、その場で1つの施設にまとめる
   const addFacility = useAddFacility();
   const addFacilityRef = useRef(addFacility);
@@ -826,6 +828,8 @@ export function MapView(p: Props) {
      */
     const groupInGround = (cid: string, at: { lng: number; lat: number }): string | null => {
       if (!map.getSource("openmaptiles") || !map.getSource(SRC_NATIONAL)) return null;
+      // 表で大学・病院などの施設になっている棟は、その施設のまま使う（2027-01-03）
+      if (facilityKeysRef.current.has(cid.replace(/^osm:/, ""))) return null;
       const pick = (layer: "park" | "landuse") => map.querySourceFeatures("openmaptiles", { sourceLayer: layer }).map((f) => ({ layer, f: f as never }));
       const ground = groundAt([at.lng, at.lat], groundsFrom([...pick("park"), ...pick("landuse")]));
       if (!ground) return null;
@@ -836,6 +840,8 @@ export function MapView(p: Props) {
         const c = centroidOf(f.geometry as never);
         if (c && inGround(c, ground)) members.set(id, (f.properties?.name as string) ?? null);
       }
+      // 敷地の棟がもう施設の表に入っているのに押した棟だけ入っていない＝附属病院・銀行など別の施設。まとめない
+      if ([...members.keys()].filter((c) => facilityKeysRef.current.has(c)).length * 2 > members.size) return null;
       members.set(cid, members.get(cid) ?? null);
       if (members.size < 3) return null;
       const name = ground.name ?? [...members.values()].map(facilityBaseName).find(Boolean) ?? null;
@@ -856,7 +862,7 @@ export function MapView(p: Props) {
       // 広い敷地の中の建物は、小さくても施設として選ぶ（皇居のように1棟ずつ押さなくてよいように）
       const groundName = groupInGround(String(pr.cid), at);
       if (groundName) return latest.current.onNationalSelect?.({ cid: String(pr.cid), ...tags, name: tags.name ?? groundName, lng: at.lng, lat: at.lat });
-      if (!latest.current.companyColorByCid?.has(String(pr.cid)) && !namedCids.current.has(String(pr.cid)) && !tags.name && !isTappableCandidate({ ...tags, height: tags.height ?? measuredHeightOf(String(pr.cid)) }))
+      if (!latest.current.companyColorByCid?.has(String(pr.cid)) && !namedCids.current.has(String(pr.cid)) && !facilityKeysRef.current.has(String(pr.cid)) && !tags.name && !isTappableCandidate({ ...tags, height: tags.height ?? measuredHeightOf(String(pr.cid)) }))
         return latest.current.onNotice?.(NOT_TARGET_MSG, at, { height: tags.height, levels: tags.levels, cid: String(pr.cid) });
       latest.current.onNationalSelect?.({ cid: String(pr.cid), ...tags, lng: at.lng, lat: at.lat });
     };
@@ -1110,7 +1116,9 @@ export function MapView(p: Props) {
     const map = mapRef.current;
     if (!map || !readyRef.current || !map.getSource(SRC_NATIONAL)) return;
     const want = new Map<string, "info" | "named">();
-    for (const k of facilityKeys) want.set(k, "named");
+    // 会社の色が付いている棟は印がいらない。会社の色を読み込んでから、残りの棟だけに付ける（2027-01-03 施設の棟が約13万になったため）
+    const colored = p.companyColorByCid;
+    if (colored?.size) for (const k of facilityKeys) if (!colored.has(k)) want.set(k, "named");
     for (const k of overrideKeys.other) want.set(k, "named");
     for (const k of overrideKeys.company) want.set(k, "info");
     for (const [k, v] of want) {
@@ -1121,7 +1129,7 @@ export function MapView(p: Props) {
       }
       appliedMarks.current.set(k, v);
     }
-  }, [overrideKeys, facilityKeys, ready]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [overrideKeys, facilityKeys, p.companyColorByCid, ready]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // 指摘で直した高さ・階数を、地図の立体の高さにも使う（カードに書いた高さと立体の高さをそろえる。2026-12-02）
   const appliedHeights = useRef(new Map<string, string>());

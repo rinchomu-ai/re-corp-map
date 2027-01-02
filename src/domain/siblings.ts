@@ -103,17 +103,46 @@ export function siblingItems(
 export const isSiblingItem = (i: HintItem) => (i.flags ?? []).includes(SIBLING_FLAG);
 
 /**
+ * 敷地でまとめた大学・病院（c:…）で写してよい運営会社：敷地の棟の半分以上で同じ会社のものだけ。
+ * 敷地の中にある別の会社の棟（例：東京大学の中の交通局の施設）が、ほかの棟に写らないように（2027-01-03）
+ */
+export function mainOperatorSources(sources: SiblingSource[]): SiblingSource[] {
+  const norm = (s: string) => s.normalize("NFKC").replace(/^(?:国立大学|公立大学|学校|独立行政)法人/, "");
+  const n = new Map<string, number>();
+  let all = 0;
+  for (const s of sources) {
+    const co = new Set(s.b.items.filter((i) => i.role === "operator").map((i) => norm(i.company)));
+    if (co.size) all++;
+    for (const c of co) n.set(c, (n.get(c) ?? 0) + 1);
+  }
+  const top = [...n].sort((a, b) => b[1] - a[1])[0];
+  if (!top || top[1] * 2 < all) return [];
+  const one = sources.find((s) => s.b.items.some((i) => i.role === "operator" && norm(i.company) === top[0]))!;
+  return [{ cid: one.cid, b: { ...one.b, items: one.b.items.filter((i) => i.role === "operator" && norm(i.company) === top[0]).slice(0, 1) } }];
+}
+
+/**
+ * 施設の種類ごとに、棟どうしで分け合ってよい役割（2027-01-03）。
+ * 団地・番号の付いた棟は同じ計画で建つので全部。大学・病院・学校・工場などは棟ごとに施工・設計・開発が違うので、運営・所有・管理だけ。
+ * 敷地でまとめた大学・病院（c:…）は棟が多く、建物ごとに持ち主や管理が違うことがあるので運営だけ
+ */
+export function facilityRoles(f: { id: string; kind: string }): string[] {
+  if (f.id.startsWith("c:")) return ["operator"];
+  return f.kind === "団地" || f.kind === "号棟" ? SHARED_ROLES : ["operator", "owner", "property_manager"];
+}
+
+/**
  * 同じ施設の棟（facilities.json）から、その棟にない役割の会社を集める（名前や距離は見ない）
  * 印は「同じ建物の別の棟から」と同じ
  */
-export function facilityItems(target: { cid: string; items: HintItem[] }, sources: SiblingSource[]): HintItem[] {
+export function facilityItems(target: { cid: string; items: HintItem[] }, sources: SiblingSource[], roles: string[] = SHARED_ROLES): HintItem[] {
   const have = new Set(target.items.map((i) => i.role));
   const out: HintItem[] = [];
   const seen = new Set<string>();
   for (const s of sources) {
     if (s.cid === target.cid) continue;
     for (const i of s.b.items) {
-      if (!SHARED_ROLES.includes(i.role) || have.has(i.role) || (i.flags ?? []).some((f) => f === SIBLING_FLAG || f.includes("特定テナント等事業者") || f.includes("入居（本店）"))) continue;
+      if (!roles.includes(i.role) || have.has(i.role) || (i.flags ?? []).some((f) => f === SIBLING_FLAG || f.includes("特定テナント等事業者") || f.includes("入居（本店）"))) continue;
       const key = `${i.role}:${i.company}`;
       if (seen.has(key)) continue;
       seen.add(key);

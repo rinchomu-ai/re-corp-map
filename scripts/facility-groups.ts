@@ -9,7 +9,10 @@
  * - 出力：public/data/facilities.json  { groups: [{ id, name, kind, members, separate }] }
  * 使い方：npx tsx scripts/facility-groups.ts
  */
-import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+// @ts-expect-error 型のない小さな決まりのファイル
+import { own } from "./focus/campus-rules.mjs";
+import { packCids, type PackedGroup } from "../src/domain/facilityCodec";
 
 type B = { cid: string; name: string; lng: number; lat: number };
 
@@ -123,6 +126,44 @@ for (const [base, list] of byBase) {
     groups.push({ id: `f:${members[0]}`, name: base, kind: c[0].kind, members, separate: separate.sort() });
   }
 }
+// 大学・病院の敷地の中の棟は、名前がなくても敷地ごとに1つの施設にする（2027-01-03 ユーザー指示「ワンクリックで施設全体」）。
+// 附属病院・附属学校・銀行・店など別の施設は入れない（scripts/focus/campus-rules.mjs）。もと：scripts/campus-groups.ts
+const CAMPUS = [0, 1, 2].map((i) => `../re-corp-map-work/campus-${i}.json`);
+if (CAMPUS.every((f) => existsSync(f))) {
+  type Site = { name: string; k: string; b: [string, string, string, number, number, number][] };
+  const sites = CAMPUS.flatMap((f) => Object.entries(JSON.parse(readFileSync(f, "utf8")) as Record<string, Site>));
+  // 道路などで敷地の形が分かれている同じ名前の敷地（300m以内）は1つにする
+  const merged: { id: string; name: string; kind: string; pts: B[]; members: string[] }[] = [];
+  for (const [sid, s] of sites) {
+    const b = s.b.filter((x) => !own(s.k, s.name, x[1], x[2]));
+    if (!b.length) continue;
+    const pts = b.map((x) => ({ cid: x[0], name: "", lng: x[4], lat: x[5] }));
+    const name = s.name.normalize("NFKC").replace(/\s+/g, " ").trim();
+    const same = merged.find((m) => m.name === name && m.pts.some((p) => pts.some((q) => dist(p, q) <= 300)));
+    if (same) {
+      same.pts.push(...pts);
+      same.members.push(...pts.map((p) => p.cid));
+    } else merged.push({ id: `c:${sid}`, name, kind: s.k, pts, members: pts.map((p) => p.cid) });
+  }
+  // 国の3Dデータだけにある棟（plateau/…）は「○○大学（敷地内の棟）」の名前で足す
+  const byName = new Map<string, typeof merged>();
+  for (const m of merged) byName.set(m.name, [...(byName.get(m.name) ?? []), m]);
+  for (const [cid, v] of Object.entries<any>(ix.buildings)) {
+    if (!cid.startsWith("plateau/") || !/（敷地内の棟）$/.test(v[0]) || v[2] == null) continue;
+    const n = v[0].replace(/（敷地内の棟）$/, "").normalize("NFKC").replace(/\s+/g, " ").trim();
+    const p = { cid, name: "", lng: v[2], lat: v[3] };
+    (byName.get(n) ?? []).find((m) => m.pts.some((q) => dist(p, q) <= 300))?.members.push(cid);
+  }
+  const use = merged.filter((m) => m.members.length >= 2);
+  const taken = new Set(use.flatMap((m) => m.members));
+  for (const g of groups) {
+    g.members = g.members.filter((c) => !taken.has(c));
+    g.separate = g.separate.filter((c) => !taken.has(c));
+  }
+  for (let i = groups.length - 1; i >= 0; i--) if (groups[i].members.length < 2) groups.splice(i, 1);
+  for (const m of use) groups.push({ id: m.id, name: m.name, kind: m.kind, members: [...new Set(m.members)].sort(), separate: [] });
+  console.log({ campus: use.length, campus_members: taken.size });
+} else console.log("大学・病院の敷地の一覧がない（scripts/campus-groups.ts を先に）");
 // 手で足す施設（data/facilities/extra.json。名前のデータがない棟など）。同じ棟が自動の施設にあれば、そちらから外す
 try {
   const extra = JSON.parse(readFileSync("data/facilities/extra.json", "utf8")) as { groups: { name: string; kind: string; members: string[]; separate?: string[] }[] };
@@ -137,7 +178,9 @@ try {
   // 手で足す施設がなければそのまま
 }
 groups.sort((a, b) => b.members.length - a.members.length || a.name.localeCompare(b.name, "ja"));
-writeFileSync("public/data/facilities.json", JSON.stringify({ generated_at: new Date().toISOString(), note: "scripts/facility-groups.ts で作成。同じ施設の棟（members）。separate は役割が違う棟（名前だけそろえる）", groups }) + "\n", "utf8");
+const KIND_LIST = [...new Set(groups.map((g) => g.kind))];
+const packed = groups.map((g): PackedGroup => { const r: PackedGroup = [g.id, g.name, KIND_LIST.indexOf(g.kind), packCids(g.members)]; if (g.separate.length) r.push(packCids(g.separate)); return r; });
+writeFileSync("public/data/facilities.json", JSON.stringify({ generated_at: new Date().toISOString(), note: "scripts/facility-groups.ts で作成。同じ施設の棟（members）。separate は役割が違う棟（名前だけそろえる）", kinds: KIND_LIST, packed }) + "\n", "utf8");
 const byKind: Record<string, number> = {};
 for (const g of groups) byKind[g.kind] = (byKind[g.kind] ?? 0) + 1;
 console.log({ buildings: all.size, groups: groups.length, members: groups.reduce((s, g) => s + g.members.length, 0), separate: groups.reduce((s, g) => s + g.separate.length, 0), byKind });

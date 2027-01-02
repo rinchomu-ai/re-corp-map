@@ -5,6 +5,7 @@
  * - 役割が違う棟（駐車場・体育館・寮など）は、形も情報も別のまま、名前だけ施設にそろえる
  */
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
+import { type PackedFacilities, unpackCids } from "../domain/facilityCodec";
 
 export interface FacilityGroup {
   id: string;
@@ -23,13 +24,19 @@ export interface Facility extends FacilityGroup {
 export const FACILITIES_URL = `${import.meta.env.BASE_URL}data/facilities.json`;
 const key = (cid: string) => cid.replace(/^osm:/, "");
 
+/** 小さくした表を元の形に戻す */
+export const unpackFacilities = (j: PackedFacilities): FacilityGroup[] => j.packed.map(([id, name, k, m, s]) => ({ id, name, kind: j.kinds[k], members: unpackCids(m), separate: s ? unpackCids(s) : [] }));
+
 /** 表から、棟 → 施設 の引き当てを作る */
 export function facilityIndex(groups: FacilityGroup[]): Map<string, Facility> {
   const m = new Map<string, Facility>();
   for (const g of groups) {
     const sep = new Set(g.separate);
     const core = g.members.filter((c) => !sep.has(c));
-    for (const c of g.members) m.set(key(c), { ...g, isSeparate: sep.has(c), core });
+    // 棟ごとに作らず、同じ施設の棟は同じものを指す（施設が多くても重くならないように）
+    const main: Facility = { ...g, isSeparate: false, core };
+    const other: Facility | null = sep.size ? { ...g, isSeparate: true, core } : null;
+    for (const c of g.members) m.set(key(c), other && sep.has(c) ? other : main);
   }
   return m;
 }
@@ -37,9 +44,10 @@ export function facilityIndex(groups: FacilityGroup[]): Map<string, Facility> {
 /** 役割が違う棟の名前：施設の名前にそろえる（例：東京海洋大学 体育館。棟の名前に施設名がなければ「施設名（棟の名前）」） */
 export function facilityDisplayName(f: Facility, own: string | null | undefined): string {
   const o = (own ?? "").trim();
-  if (!o || /が入る建物$|^名称未登録/.test(o)) return f.name;
+  if (!o || /が入る建物$|^名称未登録|（敷地内の棟）$/.test(o)) return f.name;
   if (o.normalize("NFKC").startsWith(f.name)) return o;
-  return f.isSeparate ? `${f.name}（${o}）` : o;
+  // 大学・病院の敷地でまとめた施設（c:…）は、どの棟を押しても施設の名前を先に出す（2027-01-03）
+  return f.isSeparate || f.id.startsWith("c:") ? `${f.name}（${o}）` : o;
 }
 
 const Ctx = createContext<Map<string, Facility>>(new Map());
@@ -62,8 +70,8 @@ export function FacilitiesProvider({ children }: { children: React.ReactNode }) 
   useEffect(() => {
     let alive = true;
     fetch(FACILITIES_URL, { priority: "low" } as RequestInit)
-      .then((r) => (r.ok ? (r.json() as Promise<{ groups: FacilityGroup[] }>) : null))
-      .then((j) => alive && j && setMap((m) => new Map([...facilityIndex(j.groups), ...m])))
+      .then((r) => (r.ok ? (r.json() as Promise<PackedFacilities>) : null))
+      .then((j) => alive && j && setMap((m) => new Map([...facilityIndex(unpackFacilities(j)), ...m])))
       .catch(() => undefined);
     return () => {
       alive = false;

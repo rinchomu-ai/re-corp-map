@@ -11,7 +11,7 @@ import { applyOverrides, mergeOverridesIntoHints, useBuildingOverride, useOverri
 import { canonicalCompany, companyKey } from "../domain/companyName";
 import { isSuspectName } from "../domain/companyClean";
 import { formatPeriod, isEnded } from "../domain/period";
-import { facilityItems, isSiblingItem, siblingIndexSteps, siblingItems, type SiblingSource } from "../domain/siblings";
+import { facilityItems, facilityRoles, mainOperatorSources, isSiblingItem, siblingIndexSteps, siblingItems, type SiblingSource } from "../domain/siblings";
 import { facilityDisplayName, useFacility } from "../data/facilities";
 import { expandHintsIndex, hintIndexSteps, isEstimatedItem, hintSourceLabel, type HintBuilding, type HintItem, type HintIndex, type HintsFile, type HintsIndexFile } from "../domain/hints";
 import { supabase } from "../auth/auth";
@@ -205,7 +205,7 @@ export function useHints(cid: string | null | undefined, withDetail = false) {
     // 同じ施設の棟から、その棟にない役割の会社
     if (fac && !fac.isSeparate && data) {
       const srcs = fac.core.map((c) => c.replace(/^osm:/, "")).filter((c) => c !== key && data.buildings[c]).map((c) => ({ cid: c, b: tenantsApart(data.buildings[c]) }));
-      const add = facilityItems({ cid: key, items: b.items }, srcs);
+      const add = facilityItems({ cid: key, items: b.items }, fac.id.startsWith("c:") ? mainOperatorSources(srcs) : srcs, facilityRoles(fac));
       if (add.length) b = { ...b, items: [...b.items, ...add] };
     }
     // その棟にない役割だけ、同じ名前の近くの棟から（あてはめた印付き）

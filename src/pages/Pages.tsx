@@ -365,6 +365,13 @@ export function AboutPage({ vm, isDemo }: { vm: ViewModel; isDemo: boolean }) {
         </li>
         <li>工事中・建設予定の場所：© OpenStreetMap contributors（ODbL、2026年11月時点）</li>
         <li>
+          店・会社の地点（2026年12月版。入居の推定に使用）：© OpenStreetMap contributors, Overture Maps Foundation（
+          <a href="https://docs.overturemaps.org/attribution/" target="_blank" rel="noreferrer noopener">
+            overturemaps.org
+          </a>
+          。Meta・Microsoft ほか：CDLA-Permissive-2.0、AllThePlaces：CC0、Foursquare：Copyright 2024 Foursquare Labs, Inc.、Apache-2.0）。位置と会社は当サイトが加工
+        </li>
+        <li>
           一部のマンション名の位置：「位置参照情報ダウンロードサービス」（国土交通省、街区レベル位置参照情報 2025年度版）を加工して作成{" "}
           <a href="https://nlftp.mlit.go.jp/isj/" target="_blank" rel="noreferrer noopener">
             利用条件

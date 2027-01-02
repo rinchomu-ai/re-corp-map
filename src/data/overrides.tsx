@@ -248,7 +248,8 @@ export function useBuildingOverride(cid: string | null | undefined): BuildingOve
   return useMemo(() => {
     if (!k) return null;
     // 同じ施設の棟（役割の違う棟を除く）は、どの棟に入れた修正も施設の全部の棟に出す
-    if (fac && !fac.isSeparate) {
+    // 敷地でまとめた大学・病院（c:…）は棟が多く、高さも名前も棟ごとに違うので、その棟の修正だけ（2027-01-03）
+    if (fac && !fac.isSeparate && !fac.id.startsWith("c:")) {
       const all = fac.core.flatMap((c) => rows.get(c.replace(/^osm:/, "")) ?? []);
       if (!all.length) return null;
       return groupOverrides(all.map((r) => ({ ...r, building_key: k }))).get(k) ?? null;
